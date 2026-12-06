@@ -1,0 +1,277 @@
+[Script Info]
+Title: English (US)
+Original Script: abcasahi  [http://www.crunchyroll.com/user/abcasahi]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,55,1
+Style: italics,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,180,180,55,1
+Style: top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,180,180,55,1
+Style: flashback,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00013E12,&H00000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,55,1
+Style: italicstop,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,8,180,180,55,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.05,0:00:09.66,Default,Unika,0,0,0,,Starting the infiltration.
+Dialogue: 0,0:02:06.15,0:02:07.57,top,Elphelt,0,0,0,,That bomb?!
+Dialogue: 0,0:02:07.57,0:02:08.54,Default,Ramlethal,0,0,0,,An unexploded bomb.
+Dialogue: 0,0:02:08.54,0:02:09.54,Default,Elphelt,0,0,0,,Eek!
+Dialogue: 0,0:02:09.54,0:02:12.01,Default,Ramlethal,0,0,0,,But I've sealed it, so it's fine now.
+Dialogue: 0,0:02:12.82,0:02:16.25,italicstop,Narrator,0,0,0,,Ramlethal Valentine. Acting under \Nthe orders of the United King,
+Dialogue: 0,0:02:16.25,0:02:20.01,italicstop,Narrator,0,0,0,,she and Elphelt are tasked \Nwith guarding the sealed barrier.
+Dialogue: 0,0:02:22.59,0:02:24.89,Default,Ramlethal,0,0,0,,This is the spell formula to lift the barrier.
+Dialogue: 0,0:02:25.18,0:02:28.21,Default,Elphelt,0,0,0,,Could that be a clue?
+Dialogue: 0,0:02:29.02,0:02:32.17,Default,Elphelt,0,0,0,,Maybe we could catch the mastermind ourselves!
+Dialogue: 0,0:02:32.72,0:02:35.91,Default,Ramlethal,0,0,0,,Go on... I can handle things here alone.
+Dialogue: 0,0:02:35.91,0:02:37.99,Default,Elphelt,0,0,0,,Then I, Elphelt Valentine...
+Dialogue: 0,0:02:37.99,0:02:42.24,Default,Elphelt,0,0,0,,am off to catch the big bad villain!
+Dialogue: 0,0:03:04.27,0:03:05.48,Default,Jack-O’,0,0,0,,Stop right there.
+Dialogue: 0,0:03:06.07,0:03:11.23,Default,Jack-O’,0,0,0,,I recommend you surrender. \NI'm far stronger than a human.
+Dialogue: 0,0:03:16.25,0:03:17.28,Default,Jack-O’,0,0,0,,Told you so.
+Dialogue: 0,0:03:28.02,0:03:29.63,Default,Elphelt,0,0,0,,Hello, Jack-O'?
+Dialogue: 0,0:03:30.21,0:03:34.38,Default,Elphelt,0,0,0,,There's something I wanted to ask... \NHave you heard anything about us lately?
+Dialogue: 0,0:03:34.90,0:03:40.66,Default,Elphelt,0,0,0,,Yeah... We were guarding the seal, \Nbut someone attacked the site just now.
+Dialogue: 0,0:03:41.20,0:03:42.84,italicstop,Narrator,0,0,0,,Elphelt Valentine.
+Dialogue: 0,0:03:42.84,0:03:46.32,italicstop,Narrator,0,0,0,,A creation of the higher being known \Nas the Universal Will...
+Dialogue: 0,0:03:46.32,0:03:48.58,italicstop,Narrator,0,0,0,,one of the Valentine series...
+Dialogue: 0,0:03:48.58,0:03:50.77,italicstop,Narrator,0,0,0,,Recently started a band.
+Dialogue: 0,0:03:51.23,0:03:54.15,Default,Jack-O’,0,0,0,,You're talking about the tech used to \Nbreak the Thunderseal's barrier...
+Dialogue: 0,0:03:54.69,0:03:56.99,Default,Jack-O’,0,0,0,,In that case, we should be \Nable to track it down quickly.
+Dialogue: 0,0:03:56.99,0:04:01.01,Default,Elphelt,0,0,0,,That's what I thought, but no luck. \NI even asked around, and nothing.
+Dialogue: 0,0:04:01.01,0:04:04.01,Default,Elphelt,0,0,0,,No researchers have gone missing \Nor anything either.
+Dialogue: 0,0:04:04.01,0:04:06.71,Default,Elphelt,0,0,0,,It's like they just dropped \Nout of the sky all of a sudden...
+Dialogue: 0,0:04:06.71,0:04:08.41,Default,Jack-O’,0,0,0,,An unknown genius, huh?
+Dialogue: 0,0:04:08.41,0:04:10.04,Default,Jack-O’,0,0,0,,Do you have any leads?
+Dialogue: 0,0:04:10.40,0:04:14.36,Default,Elphelt,0,0,0,,Just one anonymous tip\Nwe received from someone.
+Dialogue: 0,0:04:14.82,0:04:15.94,Default,Jack-O’,0,0,0,,Sounds like a trap.
+Dialogue: 0,0:04:15.94,0:04:17.24,Default,Elphelt,0,0,0,,Right?
+Dialogue: 0,0:04:17.24,0:04:20.77,Default,Elphelt,0,0,0,,But when someone plays you like this, \Nyou can't help but get curious.
+Dialogue: 0,0:04:20.77,0:04:21.93,Default,Elphelt,0,0,0,,So I...
+Dialogue: 0,0:04:22.85,0:04:24.61,Default,Elphelt,0,0,0,,I'm going to dive in.
+Dialogue: 0,0:04:24.61,0:04:27.06,Default,Elphelt,0,0,0,,You need to look someone in the eye \Nand speak from the heart...
+Dialogue: 0,0:04:27.06,0:04:29.44,Default,Elphelt,0,0,0,,or your feelings won't get through, right?
+Dialogue: 0,0:04:30.24,0:04:31.88,italics,Elphelt,0,0,0,,How's everything on your end?
+Dialogue: 0,0:04:31.88,0:04:34.96,Default,Jack-O’,0,0,0,,Same as you... \NI've been digging into this case too.
+Dialogue: 0,0:04:34.96,0:04:38.82,Default,Jack-O’,0,0,0,,Just tracked down the ones stirring up \Nthe anti-Gear demonstrations.
+Dialogue: 0,0:04:39.14,0:04:41.95,Default,Jack-O’,0,0,0,,They're using weapons from \Nthe military's special forces.
+Dialogue: 0,0:04:41.95,0:04:45.34,Default,Elphelt,0,0,0,,Wait, if it's the military, does that\Nmean the president's behind this?
+Dialogue: 0,0:04:45.34,0:04:46.90,Default,Jack-O’,0,0,0,,I doubt it...
+Dialogue: 0,0:04:47.44,0:04:49.52,Default,Jack-O’,0,0,0,,We're starting to get stretched thin here...
+Dialogue: 0,0:05:00.48,0:05:02.15,Default,Sin,0,0,0,,That weird feeling...
+Dialogue: 0,0:05:08.76,0:05:10.25,Default,Sin,0,0,0,,What was that?
+Dialogue: 0,0:05:11.59,0:05:12.48,Default,Sin,0,0,0,,Huh?
+Dialogue: 0,0:05:12.48,0:05:13.94,Default,Sin,0,0,0,,What's that?
+Dialogue: 0,0:05:13.94,0:05:15.23,Default,Sol,0,0,0,,Science.
+Dialogue: 0,0:05:15.71,0:05:20.24,italics,Narrator,0,0,0,,Sol noticed a unique electromagnetic wave \Nemitted whenever Unika uses magic
+Dialogue: 0,0:05:20.24,0:05:22.82,italics,Narrator,0,0,0,,and built a device to detect it.
+Dialogue: 0,0:05:23.32,0:05:25.50,italics,Narrator,0,0,0,,In this era where science has declined,
+Dialogue: 0,0:05:25.50,0:05:28.29,italics,Narrator,0,0,0,,detection through electromagnetic \Nwaves is a blind spot.
+Dialogue: 0,0:05:28.93,0:05:30.74,Default,Sol,0,0,0,,It's old tech...
+Dialogue: 0,0:05:30.74,0:05:35.00,Default,Sol,0,0,0,,Back in the day, it went out of control... \Nand was abandoned.
+Dialogue: 0,0:05:39.30,0:05:42.75,Default,Agent,0,0,0,,Mr. Sol Badguy, Mr. Sin Kiske,
+Dialogue: 0,0:05:42.75,0:05:45.70,Default,Agent,0,0,0,,By order of the president, \Nwe've come to escort you.
+Dialogue: 0,0:05:45.70,0:05:47.05,Default,Agent,0,0,0,,Please come with us.
+Dialogue: 0,0:05:50.47,0:05:51.98,Default,Sol,0,0,0,,We're in the middle of something!
+Dialogue: 0,0:05:52.81,0:05:54.27,Default,Agent,0,0,0,,P-Please wait!
+Dialogue: 0,0:05:54.27,0:05:55.06,Default,Agent,0,0,0,,Tch!
+Dialogue: 0,0:06:02.33,0:06:03.70,Default,Sol,0,0,0,,Hang on tight.
+Dialogue: 0,0:06:13.98,0:06:17.78,italics,Command,0,0,0,,Target on the move. \NCharlie, circle around and block the route!
+Dialogue: 0,0:07:02.75,0:07:04.65,Default,Nervil,0,0,0,,Hehehe...
+Dialogue: 0,0:07:04.65,0:07:06.37,Default,Nervil,0,0,0,,Having a bit of trouble, are we?
+Dialogue: 0,0:07:13.22,0:07:16.14,Default,Sin,0,0,0,,You really saved our butts, old man. \NMy name is Sin Kiske!
+Dialogue: 0,0:07:24.22,0:07:27.28,Default,Sol,0,0,0,,Senator Nerville, anti-Gear hardliner.
+Dialogue: 0,0:07:30.02,0:07:31.53,Default,Sol,0,0,0,,What's this about?
+Dialogue: 0,0:07:31.53,0:07:36.16,Default,Nervil,0,0,0,,I'm a politician. My job is to meet and talk.
+Dialogue: 0,0:07:37.14,0:07:40.41,Default,Sin,0,0,0,,Hey... You're against Gears, right?
+Dialogue: 0,0:07:40.41,0:07:42.17,Default,Sin,0,0,0,,So... what does that feel like?
+Dialogue: 0,0:07:42.50,0:07:46.10,Default,Nervil,0,0,0,,The very existence of Gears \Nis too dangerous for humanity.
+Dialogue: 0,0:07:46.10,0:07:47.80,Default,Sin,0,0,0,,But you don't know that for sure.
+Dialogue: 0,0:07:48.19,0:07:50.94,Default,Nervil,0,0,0,,You're from a generation \Nthat doesn't remember the Crusades.
+Dialogue: 0,0:07:50.94,0:07:55.93,Default,Nervil,0,0,0,,Still... you're right. That's exactly \Nwhy we're having this conversation.
+Dialogue: 0,0:07:56.44,0:08:00.32,Default,Nervil,0,0,0,,If I'm to judge whether Sin Kiske, \Na Gear, is dangerous...
+Dialogue: 0,0:08:00.32,0:08:03.58,Default,Nervil,0,0,0,,then talking to you face-to-face is \Nthe only place to start, don't you think?
+Dialogue: 0,0:08:03.58,0:08:06.32,Default,Sin,0,0,0,,Face-to-face, huh... Yeah, that makes sense.
+Dialogue: 0,0:08:06.32,0:08:08.57,Default,Sol,0,0,0,,This is fine. Let us off.
+Dialogue: 0,0:08:16.97,0:08:19.96,Default,Nervil,0,0,0,,A handshake. It's a gesture of respect.
+Dialogue: 0,0:08:19.96,0:08:22.58,Default,Nervil,0,0,0,,I will likely become your enemy...
+Dialogue: 0,0:08:23.03,0:08:26.17,Default,Nervil,0,0,0,,But not out of hatred.
+Dialogue: 0,0:08:26.17,0:08:29.34,Default,Nervil,0,0,0,,I want you to remember that.
+Dialogue: 0,0:08:30.60,0:08:31.84,Default,Sin,0,0,0,,Got it!
+Dialogue: 0,0:08:42.48,0:08:45.96,Default,Sin,0,0,0,,Huh... So there are some decent folks \Neven among the anti-Gear crowd.
+Dialogue: 0,0:08:45.96,0:08:47.24,Default,Sol,0,0,0,,Don't take him seriously.
+Dialogue: 0,0:08:47.24,0:08:50.00,Default,Sin,0,0,0,,Man, you're so cynical, Old Man.
+Dialogue: 0,0:08:53.11,0:08:55.87,Default,Elphelt,0,0,0,,Thanks for worrying about me, Ram.
+Dialogue: 0,0:08:55.87,0:08:56.80,Default,Elphelt,0,0,0,,But you know what?
+Dialogue: 0,0:08:56.80,0:09:02.95,Default,Elphelt,0,0,0,,A band travels the world in search \Nof fans they haven't met yet!
+Dialogue: 0,0:09:05.28,0:09:09.09,Default,Elphelt,0,0,0,,Hello? Is anyone here?
+Dialogue: 0,0:09:12.76,0:09:16.69,Default,Elphelt,0,0,0,,Used up and thrown out... Horrible.
+Dialogue: 0,0:09:19.08,0:09:21.85,Default,Elphelt,0,0,0,,No traps detected in the area...
+Dialogue: 0,0:09:28.36,0:09:29.85,Default,Elphelt,0,0,0,,Which means...
+Dialogue: 0,0:09:40.55,0:09:42.78,Default,Sin,0,0,0,,This is where she's hiding?
+Dialogue: 0,0:09:44.27,0:09:49.17,Default,Sol,0,0,0,,No sane person would come out here. \NPerfect place to lay low.
+Dialogue: 0,0:09:51.87,0:09:54.18,Default,Man A,0,0,0,,What the hell are you doing here?
+Dialogue: 0,0:09:54.18,0:09:57.05,Default,Sin,0,0,0,,We're looking for someone. A girl named Unika.
+Dialogue: 0,0:09:57.05,0:10:00.06,Default,Sin,0,0,0,,She's got wings like this.
+Dialogue: 0,0:10:00.32,0:10:02.18,Default,Man A,0,0,0,,You guys cops or something?
+Dialogue: 0,0:10:02.18,0:10:04.61,Default,Sol,0,0,0,,Just bounty hunters.
+Dialogue: 0,0:10:07.69,0:10:09.38,Default,Man B,0,0,0,,You're an eyesore.
+Dialogue: 0,0:10:09.38,0:10:11.63,Default,Man A,0,0,0,,Do what you came to do, and get lost.
+Dialogue: 0,0:10:14.30,0:10:15.33,Default,Sin,0,0,0,,Old Man.
+Dialogue: 0,0:10:21.10,0:10:25.16,Default,Elderly Man,0,0,0,,Sir Sol Badguy of the \NSacred Order of Holy Knights...
+Dialogue: 0,0:10:26.33,0:10:31.84,Default,Elderly Man,0,0,0,,We were able to live to see \Nthe end of the Crusades thanks to you.
+Dialogue: 0,0:10:32.19,0:10:35.22,Default,Elderly Man,0,0,0,,But... What brings you to a place like this?
+Dialogue: 0,0:10:35.22,0:10:36.32,Default,Sin,0,0,0,,Ah-uh, well...
+Dialogue: 0,0:10:36.32,0:10:40.10,Default,Little Girl,0,0,0,,I saw her! An angel with wings.
+Dialogue: 0,0:10:40.10,0:10:42.12,Default,Little Girl,0,0,0,,She flew toward that building over there!
+Dialogue: 0,0:10:43.55,0:10:46.23,Default,Little Girl,0,0,0,,Are you going to fight the angel?
+Dialogue: 0,0:10:47.44,0:10:49.62,Default,Sin,0,0,0,,Nah... We're just gonna talk.
+Dialogue: 0,0:10:49.62,0:10:52.19,Default,Sin,0,0,0,,I believe Gears and humans can get along.
+Dialogue: 0,0:10:52.19,0:10:57.86,Default,Elderly Man,0,0,0,,Those born after the Crusades \Nwill never understand that suffering.
+Dialogue: 0,0:10:58.35,0:11:01.12,Default,Elderly Man,0,0,0,,And they don't need to.
+Dialogue: 0,0:11:04.95,0:11:07.33,Default,Sin,0,0,0,,You really think another \NCrusade's gonna happen?
+Dialogue: 0,0:11:07.33,0:11:10.38,Default,Sol,0,0,0,,If you don't stay sharp, who will?
+Dialogue: 0,0:11:10.38,0:11:11.78,Default,Sin,0,0,0,,Huh?! Me?
+Dialogue: 0,0:11:11.78,0:11:14.13,Default,Sol,0,0,0,,You're a Command-Type Gear, aren't you?
+Dialogue: 0,0:11:14.46,0:11:20.39,Default,Sol,0,0,0,,Justice, the Command-Type Gear who led \Nthe Gear rebellion and started the Crusades.
+Dialogue: 0,0:11:20.82,0:11:24.24,Default,Sol,0,0,0,,You and Dizzy carry that bloodline.
+Dialogue: 0,0:11:24.24,0:11:25.42,Default,Sin,0,0,0,,Yeah, I know...
+Dialogue: 0,0:11:25.42,0:11:28.57,Default,Sin,0,0,0,,So, wait... If I told that \NGear to move, they would?
+Dialogue: 0,0:11:29.77,0:11:31.79,Default,Sol,0,0,0,,Don't you ever try it.
+Dialogue: 0,0:11:31.79,0:11:33.53,Default,Sin,0,0,0,,I won't!
+Dialogue: 0,0:11:33.53,0:11:38.59,Default,Sin,0,0,0,,But like... If another Crusade was about to \Nstart, I could just tell them to stop, right?
+Dialogue: 0,0:11:39.03,0:11:43.03,Default,Sin,0,0,0,,Then why not just tell Unika \Nand that politician guy?!
+Dialogue: 0,0:11:44.37,0:11:46.07,Default,Jack-O’,0,0,0,,Frederick, can you hear me?
+Dialogue: 0,0:11:46.07,0:11:47.96,Default,Jack-O’,0,0,0,,I figured out Unika's next target.
+Dialogue: 0,0:11:48.79,0:11:49.92,Default,Jack-O’,0,0,0,,It's Illyria.
+Dialogue: 0,0:11:51.18,0:11:53.55,italics,Jack-O’,0,0,0,,This is footage we just recovered.
+Dialogue: 0,0:11:58.93,0:12:00.08,Default,Sin,0,0,0,,Whoa, this is...
+Dialogue: 0,0:12:00.08,0:12:02.18,Default,Sol,0,0,0,,A magic weapon from the Crusades.
+Dialogue: 0,0:12:02.18,0:12:03.93,Default,Sol,0,0,0,,The access key?
+Dialogue: 0,0:12:04.25,0:12:05.86,italics,Jack-O’,0,0,0,,Looks like a demonstration.
+Dialogue: 0,0:12:05.86,0:12:09.69,italics,Jack-O’,0,0,0,,Attacking the End-of-War Commemoration Festival \Nwas probably all part of the plan.
+Dialogue: 0,0:12:09.69,0:12:11.81,italics,Jack-O’,0,0,0,,Now she's threatening \Nto drop it on Illyria next.
+Dialogue: 0,0:12:12.69,0:12:14.25,Default,Sol,0,0,0,,What are their demands?
+Dialogue: 0,0:12:14.25,0:12:16.58,italics,Jack-O’,0,0,0,,There are demands, but they're all absurd.
+Dialogue: 0,0:12:16.58,0:12:18.70,italics,Jack-O’,0,0,0,,They probably intended \Nto launch it from the start.
+Dialogue: 0,0:12:18.70,0:12:22.32,italics,Jack-O’,0,0,0,,Also... we lost contact with Elphelt \Nafter she headed out toward that location.
+Dialogue: 0,0:12:22.32,0:12:23.41,Default,Sin,0,0,0,,El's in danger?!
+Dialogue: 0,0:12:23.41,0:12:25.14,Default,Jack-O’,0,0,0,,You two be careful too.
+Dialogue: 0,0:12:25.14,0:12:26.29,Default,Sol,0,0,0,,Got it.
+Dialogue: 0,0:12:27.86,0:12:29.96,Default,Sin,0,0,0,,You think El's okay?
+Dialogue: 0,0:12:29.96,0:12:33.84,Default,Sol,0,0,0,,She's a Valentine too. \NShe's tougher than she looks.
+Dialogue: 0,0:12:34.24,0:12:37.59,Default,Sin,0,0,0,,Still... Unika's really planning \Nto burn down Illyria?
+Dialogue: 0,0:12:38.04,0:12:39.64,Default,Sin,0,0,0,,She can't be serious, right?
+Dialogue: 0,0:12:41.63,0:12:43.88,italics,Leo,0,0,0,,On behalf of the United Kingdom of Illyria,
+Dialogue: 0,0:12:43.88,0:12:46.22,italics,Leo,0,0,0,,we thank the United States for assisting.
+Dialogue: 0,0:12:46.63,0:12:51.86,italics,Leo,0,0,0,,That said, I was told the access key to the \Nmagic weapon was successfully protected...
+Dialogue: 0,0:12:51.86,0:12:54.48,Default,Vernon,0,0,0,,It looks like it was copied \Nin the brief moment it was taken.
+Dialogue: 0,0:12:54.48,0:12:56.48,italics,Leo,0,0,0,,A terrifying bit of tech...
+Dialogue: 0,0:12:56.89,0:13:00.14,Default,Vernon,0,0,0,,According to intel from Jack-O',
+Dialogue: 0,0:13:00.14,0:13:02.24,Default,Vernon,0,0,0,,a special forces unit \Nreporting to the president
+Dialogue: 0,0:13:02.24,0:13:04.38,Default,Vernon,0,0,0,,was involved with the anti-Gear movement.
+Dialogue: 0,0:13:04.38,0:13:07.20,italics,Leo,0,0,0,,Someone on the inside is \Nfeeding them information.
+Dialogue: 0,0:13:07.20,0:13:10.76,Default,Vernon,0,0,0,,We've got a skilled bounty hunter \Ntracking Unika now.
+Dialogue: 0,0:13:10.76,0:13:12.82,italics,Leo,0,0,0,,Hm? Not Sol?
+Dialogue: 0,0:13:12.82,0:13:15.06,Default,Vernon,0,0,0,,We tried to retrieve him, \Nbut someone interfered.
+Dialogue: 0,0:13:15.06,0:13:17.75,italics,Leo,0,0,0,,They've outplayed us at every turn.
+Dialogue: 0,0:13:17.75,0:13:21.13,italics,Leo,0,0,0,,It's about time we took the flight back. \NFor the sake of the people.
+Dialogue: 0,0:13:21.68,0:13:23.50,Default,Vernon,0,0,0,,That's exactly what we intend to do.
+Dialogue: 0,0:13:25.47,0:13:28.15,italics,Announcer A,0,0,0,,A nationwide evacuation order \Nhas just been issued across Illyria.
+Dialogue: 0,0:13:28.15,0:13:31.40,italics,Announcer A,0,0,0,,All citizens, please evacuate \Nimmediately. I repeat...
+Dialogue: 0,0:13:31.40,0:13:33.97,italics,Announcer A,0,0,0,,All citizens, please evacuate immediately.
+Dialogue: 0,0:13:37.23,0:13:38.64,Default,Sol,0,0,0,,That's the place.
+Dialogue: 0,0:13:38.64,0:13:40.65,Default,Sol,0,0,0,,Go. I'll cover you.
+Dialogue: 0,0:13:40.65,0:13:41.74,Default,Sin,0,0,0,,Got it.
+Dialogue: 0,0:13:55.66,0:13:57.05,Default,Unika,0,0,0,,Father...
+Dialogue: 0,0:14:06.22,0:14:10.06,Default,Sin,0,0,0,,Unika!
+Dialogue: 0,0:14:14.69,0:14:15.90,Default,Sin,0,0,0,,You've done enough!
+Dialogue: 0,0:14:15.90,0:14:17.29,Default,Unika,0,0,0,,What are you talking about?
+Dialogue: 0,0:14:17.29,0:14:19.69,Default,Sin,0,0,0,,You don't have to kill so many people...
+Dialogue: 0,0:14:19.69,0:14:21.56,Default,Sin,0,0,0,,You don't have to do something so sad!
+Dialogue: 0,0:14:21.56,0:14:24.31,Default,Unika,0,0,0,,No matter how many sacrifices it takes...
+Dialogue: 0,0:14:24.31,0:14:26.70,Default,Unika,0,0,0,,It's nothing compared \Nto the extinction of humanity.
+Dialogue: 0,0:14:28.55,0:14:30.50,Default,Unika,0,0,0,,Let tragedy be the lesson!
+Dialogue: 0,0:14:30.50,0:14:32.27,Default,Sin,0,0,0,,By humanity being wiped out...
+Dialogue: 0,0:14:32.27,0:14:35.12,Default,Sin,0,0,0,,you mean war between Gears \Nand humans, right?
+Dialogue: 0,0:14:35.12,0:14:38.76,Default,Sin,0,0,0,,Then don't worry... I'll stop the Crusade!
+Dialogue: 0,0:14:39.24,0:14:42.11,Default,Sin,0,0,0,,Because I'm a Gear!
+Dialogue: 0,0:14:43.48,0:14:45.65,Default,Unika,0,0,0,,A Gear? You?
+Dialogue: 0,0:14:45.65,0:14:47.36,Default,Sin,0,0,0,,Yeah, my old man told me...
+Dialogue: 0,0:14:47.86,0:14:52.39,Default,Sin,0,0,0,,I'm some kinda super Gear or whatever... So.
+Dialogue: 0,0:14:56.90,0:14:58.77,Default,Sin,0,0,0,,Stop! I didn't come here to fight!
+Dialogue: 0,0:14:58.77,0:15:00.65,Default,Unika,0,0,0,,Then perish where you stand!
+Dialogue: 0,0:15:16.22,0:15:18.58,Default,Bridget,0,0,0,,That's... Sin's...
+Dialogue: 0,0:16:05.31,0:16:07.35,flashback,Baiken,0,0,0,,Keep your eyes open...
+Dialogue: 0,0:16:07.86,0:16:10.05,flashback,Baiken,0,0,0,,Or you'll miss the chance \Nto save lives that can be saved.
+Dialogue: 0,0:16:12.34,0:16:14.18,Default,Sin,0,0,0,,Stop, Unika!
+Dialogue: 0,0:16:14.18,0:16:15.35,Default,Unika,0,0,0,,Listen to me!
+Dialogue: 0,0:16:15.35,0:16:19.83,Default,Unika,0,0,0,,If you keep defending the Gears, \Nanother Crusade will happen!
+Dialogue: 0,0:16:22.69,0:16:24.32,Default,Unika,0,0,0,,Damn you!
+Dialogue: 0,0:16:26.32,0:16:28.88,Default,Sin,0,0,0,,I said stop!
+Dialogue: 0,0:16:46.71,0:16:48.22,Default,Unika,0,0,0,,You still don't get it, do you!?
+Dialogue: 0,0:16:48.22,0:16:50.34,Default,Unika,0,0,0,,In the future... \Nhumanity won't be the victors!
+Dialogue: 0,0:16:50.73,0:16:53.20,Default,Sin,0,0,0,,Th... That's not true...
+Dialogue: 0,0:16:55.60,0:16:58.60,Default,Sin,0,0,0,,The Crusade... I'll...
+Dialogue: 0,0:17:01.85,0:17:03.23,Default,Sin,0,0,0,,I'll stop it!
+Dialogue: 0,0:17:05.65,0:17:06.70,Default,Unika,0,0,0,,What
+Dialogue: 0,0:17:09.47,0:17:11.57,Default,Unika,0,0,0,,can you possibly do?!
+Dialogue: 0,0:17:21.25,0:17:23.50,Default,Sin,0,0,0,,Just stop already... okay?
+Dialogue: 0,0:17:26.55,0:17:28.55,Default,Unika,0,0,0,,Shut up!
+Dialogue: 0,0:17:35.68,0:17:37.01,Default,Unika,0,0,0,,Go away!
+Dialogue: 0,0:17:40.61,0:17:44.25,Default,Sin,0,0,0,,I told you! I didn't come here to fight!
+Dialogue: 0,0:17:49.05,0:17:51.32,Default,Sin,0,0,0,,You want to stop the Crusade, don't you?
+Dialogue: 0,0:17:56.20,0:17:59.08,Default,Sin,0,0,0,,But this...
+Dialogue: 0,0:17:59.08,0:18:01.83,Default,Sin,0,0,0,,This isn't how you do it!
+Dialogue: 0,0:18:03.03,0:18:05.02,Default,Unika,0,0,0,,There's no other way...
+Dialogue: 0,0:18:05.02,0:18:06.21,Default,Unika,0,0,0,,There isn't!
+Dialogue: 0,0:18:17.35,0:18:19.17,Default,Sin,0,0,0,,If we all worked together...
+Dialogue: 0,0:18:19.17,0:18:21.64,Default,Sin,0,0,0,,We might actually have a shot!
+Dialogue: 0,0:18:23.85,0:18:27.81,Default,Sin,0,0,0,,You don't have to do this alone!
+Dialogue: 0,0:18:35.12,0:18:36.35,Default,Unika,0,0,0,,Not again!
+Dialogue: 0,0:18:36.68,0:18:40.25,flashback,Young Unika,0,0,0,,Mom... Dad...
+Dialogue: 0,0:18:40.25,0:18:43.41,flashback,Nervil,0,0,0,,Your life is worth more than theirs.
+Dialogue: 0,0:18:44.61,0:18:46.21,flashback,Unika,0,0,0,,Father...
+Dialogue: 0,0:18:46.46,0:18:50.58,flashback,Nervil,0,0,0,,Unika... You are my precious daughter.
+Dialogue: 0,0:18:51.42,0:18:54.55,Default,Unika,0,0,0,,I... I...
+Dialogue: 0,0:18:54.55,0:18:55.68,Default,Sin,0,0,0,,Unika!
+Dialogue: 0,0:19:09.68,0:19:13.65,Default,Unika,0,0,0,,I... I'm not alone!
+Dialogue: 0,0:19:14.47,0:19:17.53,Default,Sol,0,0,0,,Tch. You idiot...
+Dialogue: 0,0:19:23.79,0:19:25.96,Default,Sol,0,0,0,,That's a reinforced plastic round.
+Dialogue: 0,0:19:26.46,0:19:29.42,Default,Sol,0,0,0,,Your electromagnetic barrier can't block that.
+Dialogue: 0,0:19:32.88,0:19:34.09,Default,Sin,0,0,0,,Unika...
+Dialogue: 0,0:20:24.23,0:20:27.23,Default,Sin,0,0,0,,U... Uni... ka...
+Dialogue: 0,0:20:27.79,0:20:30.49,Default,Resident A,0,0,0,,I saw it! He controlled a Gear!
+Dialogue: 0,0:20:30.49,0:20:31.69,Default,Resident B,0,0,0,,Yeah, I saw it too!
+Dialogue: 0,0:20:31.69,0:20:33.53,Default,Resident C,0,0,0,,A m-monster!
+Dialogue: 0,0:20:33.53,0:20:34.69,Default,Commander,0,0,0,,Clear the way!
+Dialogue: 0,0:20:35.56,0:20:36.57,Default,Residents,0,0,0,,What're you doing?!
+Dialogue: 0,0:20:36.57,0:20:39.16,Default,Commander,0,0,0,,Stay out of the way, you squatters.
+Dialogue: 0,0:20:39.16,0:20:40.82,Default,Resident,0,0,0,,The hell did you just say?!
+Dialogue: 0,0:20:44.30,0:20:45.45,Default,Baiken,0,0,0,,Seriously?
+Dialogue: 0,0:20:47.74,0:20:50.21,Default,Baiken,0,0,0,,You all need to cool your heads!
+Dialogue: 0,0:20:50.21,0:20:52.71,Default,Baiken,0,0,0,,This ain't your fight to begin with.
+Dialogue: 0,0:20:53.20,0:20:57.87,Default,Baiken,0,0,0,,I was called in to back them up, \Nbut the president's army...
+Dialogue: 0,0:20:57.87,0:21:00.99,Default,Baiken,0,0,0,,What, are they reckless enough to start \Nspraying bullets everywhere they go?!
+Dialogue: 0,0:21:08.67,0:21:11.60,Default,Baiken,0,0,0,,What the hell are you doing here, showoff?
+Dialogue: 0,0:21:11.92,0:21:15.23,Default,Johnny,0,0,0,,I've got a soft spot for married women.
+Dialogue: 0,0:21:26.47,0:21:28.54,Default,Baiken,0,0,0,,Just like Vernon said...
+Dialogue: 0,0:21:28.96,0:21:32.12,Default,Baiken,0,0,0,,If this had been revealed, \Nwe would've been in serious trouble.
+Dialogue: 0,0:21:32.12,0:21:34.85,Default,Johnny,0,0,0,,Yeah, we made it in time.
+Dialogue: 0,0:21:34.85,0:21:37.84,Default,Johnny,0,0,0,,She's hurt, but she's alive.
+Dialogue: 0,0:21:37.84,0:21:40.38,italics,Jack-O’,0,0,0,,You really saved us. I owe you one.
+Dialogue: 0,0:21:41.56,0:21:47.33,Default,Johnny,0,0,0,,Well then, miss... \NCare to join me for a cup of tea?
+Dialogue: 0,0:23:34.37,0:23:39.21,Default,Bridget,0,0,0,,You're... the one from the \NEnd-of-War Commemoration Festival, right?
+

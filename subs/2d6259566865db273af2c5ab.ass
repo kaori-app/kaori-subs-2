@@ -1,0 +1,410 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0.5,2,0010,0010,0018,1
+Style: OS,Arial,18.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0001,0001,0015,0
+Style: Italics,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,1,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0020,0020,0022,0
+Style: On Top,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,8,0020,0020,0022,0
+Style: DefaultLow,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0020,0020,0010,0
+Style: DefaultMed,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0020,0270,0070,0
+Style: DefaultHigh,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0020,0020,0070,0
+Style: DefaultLTop,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,7,0060,0270,0060,0
+Style: DefaultRHigh,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,1,0200,0020,0070,0
+Style: DefaultRaisedL,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0020,0270,0070,0
+Style: DefaultRaisedR,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,2,0270,0020,0070,0
+Style: DefaultTopR,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,9,0020,0020,0090,0
+Style: DefaultLTopNoMargin,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,9,0020,0020,0010,0
+Style: DefaultUpperR,Arial,20.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100.0,100.0,0.0,0.0,1,1,0.5,9,0020,0020,0100,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.04,0:00:06.83,Default,NTP,0000,0000,0000,,Tanjiro! Long time no see!
+Dialogue: 0,0:00:06.83,0:00:08.75,Default,NTP,0000,0000,0000,,Welcome to my humble abode!
+Dialogue: 0,0:00:09.13,0:00:10.63,Default,NTP,0000,0000,0000,,It's been a long time!
+Dialogue: 0,0:00:10.63,0:00:12.55,Default,NTP,0000,0000,0000,,I'm so glad to see you doing well!
+Dialogue: 0,0:00:12.55,0:00:14.26,Default,NTP,0000,0000,0000,,You, too, Tanjiro!
+Dialogue: 0,0:00:14.55,0:00:16.51,Default,NTP,0000,0000,0000,,At three o'clock,\NI'm going to brew some black tea...
+Dialogue: 0,0:00:17.01,0:00:20.31,Default,NTP,0000,0000,0000,,and make you some pancakes!\NSo, put heaps of butter on them, okay?
+Dialogue: 0,0:00:20.31,0:00:22.02,Default,NTP,0000,0000,0000,,{\i1}B-Butter?{\i0}
+Dialogue: 0,0:00:20.76,0:00:25.27,Default,OS,0000,0000,0000,,{\an6}BUTTER
+Dialogue: 0,0:00:22.02,0:00:23.73,Default,NTP,0000,0000,0000,,{\i1}Pancakes?{\i0}
+Dialogue: 0,0:00:22.02,0:00:25.27,Default,OS,0000,0000,0000,,{\an4}PANCAKES
+Dialogue: 0,0:00:23.73,0:00:25.27,Default,NTP,0000,0000,0000,,{\i1}I just barely know\Nwhat black tea is!{\i0}
+Dialogue: 0,0:00:25.60,0:00:27.10,Default,NTP,0000,0000,0000,,Sweets!
+Dialogue: 0,0:00:27.10,0:00:28.27,Default,NTP,0000,0000,0000,,Bread!
+Dialogue: 0,0:00:28.27,0:00:30.77,Default,NTP,0000,0000,0000,,Pancakes!
+Dialogue: 0,0:00:31.57,0:00:33.57,Default,NTP,0000,0000,0000,,There you go! Enjoy!
+Dialogue: 0,0:00:34.53,0:00:35.78,Default,NTP,0000,0000,0000,,Oh...
+Dialogue: 0,0:00:36.28,0:00:38.24,Default,NTP,0000,0000,0000,,Go on, Tanjiro!
+Dialogue: 0,0:00:38.24,0:00:40.62,Default,NTP,0000,0000,0000,,How am I supposed to eat this?
+Dialogue: 0,0:00:41.20,0:00:42.95,Default,NTP,0000,0000,0000,,Well, here...
+Dialogue: 0,0:00:43.95,0:00:46.21,Default,NTP,0000,0000,0000,,Tanjiro, open up and say "Ah!"
+Dialogue: 0,0:00:46.54,0:00:48.08,Default,NTP,0000,0000,0000,,Uh... Okay!
+Dialogue: 0,0:00:52.80,0:00:54.97,Default,NTP,0000,0000,0000,,{\an8}How does it taste, Tanjiro?
+Dialogue: 0,0:00:55.84,0:00:58.26,Default,NTP,0000,0000,0000,,It's so tasty, it's to die for!
+Dialogue: 0,0:00:58.26,0:01:00.64,Default,NTP,0000,0000,0000,,Isn't it mind-bogglingly yummy?
+Dialogue: 0,0:01:00.64,0:01:01.97,Default,NTP,0000,0000,0000,,Yes!
+Dialogue: 0,0:01:02.26,0:01:03.85,Default,NTP,0000,0000,0000,,All right, Tanjiro...
+Dialogue: 0,0:01:03.85,0:01:06.48,Default,NTP,0000,0000,0000,,when you're done eating,\Ncan you change into this?
+Dialogue: 0,0:02:42.32,0:02:43.45,Default,NTP,0000,0000,0000,,Yes!
+Dialogue: 0,0:02:42.32,0:02:43.45,Default,OS,0000,0000,0000,,{\an8}YES!!
+Dialogue: 0,0:02:43.82,0:02:46.70,Default,NTP,0000,0000,0000,,All right, everyone stay in sync now!
+Dialogue: 0,0:02:46.99,0:02:48.87,Default,NTP,0000,0000,0000,,Extend your arms!
+Dialogue: 0,0:02:49.16,0:02:51.04,Default,NTP,0000,0000,0000,,Jump as far as you can!
+Dialogue: 0,0:02:51.83,0:02:54.58,Default,NTP,0000,0000,0000,,Okay! Twirl all the way around!
+Dialogue: 0,0:02:58.71,0:03:03.22,Default,NTP,0000,0000,0000,,It's extremely important to have a flexible body\Nso you can make your moves crisper!
+Dialogue: 0,0:03:04.14,0:03:07.06,Default,NTP,0000,0000,0000,,Limber up, get loose now!\NLet's limber up like there's no tomorrow!
+Dialogue: 0,0:03:09.06,0:03:11.06,Default,NTP,0000,0000,0000,,Oh, no, that's not right at all!
+Dialogue: 0,0:03:11.73,0:03:14.31,Default,NTP,0000,0000,0000,,I'll show you how it's done,\Nso can I take your place?
+Dialogue: 0,0:03:17.07,0:03:18.53,Default,NTP,0000,0000,0000,,Here we go!
+Dialogue: 0,0:03:20.07,0:03:23.24,Default,OS,0000,0000,0000,,{\an7}OWWWWW
+Dialogue: 0,0:03:22.11,0:03:23.24,Default,NTP,0000,0000,0000,,Hang in there!
+Dialogue: 0,0:03:24.24,0:03:27.24,Default,NTP,0000,0000,0000,,{\i1}This isn't limbering up,\Nit's more like a power move!{\i0}
+Dialogue: 0,0:03:27.24,0:03:28.04,Default,NTP,0000,0000,0000,,All right!
+Dialogue: 0,0:03:28.04,0:03:28.83,Default,NTP,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:29.16,0:03:31.25,Default,NTP,0000,0000,0000,,Why don't you give it a try, too?
+Dialogue: 0,0:03:31.25,0:03:32.46,Default,NTP,0000,0000,0000,,What?
+Dialogue: 0,0:03:33.00,0:03:34.71,Default,NTP,0000,0000,0000,,Are you ready?
+Dialogue: 0,0:03:34.71,0:03:35.96,Default,NTP,0000,0000,0000,,Let's go!
+Dialogue: 0,0:03:35.96,0:03:37.50,Default,NTP,0000,0000,0000,,Flexibility...
+Dialogue: 0,0:03:38.80,0:03:40.05,Default,NTP,0000,0000,0000,,{\an8}is hell!
+Dialogue: 0,0:03:47.30,0:03:49.60,Default,NTP,0000,0000,0000,,Tanjiro Kamado...
+Dialogue: 0,0:03:49.60,0:03:52.56,Default,NTP,0000,0000,0000,,I've been waiting for you.
+Dialogue: 0,0:03:54.10,0:03:59.27,Default,OS,0000,0000,0000,,{\an8}EPISODE 5:\NI EVEN ATE DEMONS
+Dialogue: 0,0:03:59.82,0:04:01.65,Default,NTP,0000,0000,0000,,- I'm looking forward to training—\N- Shut up.
+Dialogue: 0,0:04:01.65,0:04:03.24,Default,NTP,0000,0000,0000,,- Or I'll kill you.\N- What?
+Dialogue: 0,0:04:03.90,0:04:07.28,Default,NTP,0000,0000,0000,,Kanroji told me all about you.
+Dialogue: 0,0:04:07.74,0:04:12.75,Default,NTP,0000,0000,0000,,It sure sounds like it was awfully fun\Ntraining under her.
+Dialogue: 0,0:04:13.04,0:04:13.91,Default,NTP,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:15.42,0:04:18.34,Default,NTP,0000,0000,0000,,{\an8}So, training was fun, huh?
+Dialogue: 0,0:04:18.34,0:04:21.05,Default,NTP,0000,0000,0000,,{\an8}Here's a letter from Lady Kanroji!
+Dialogue: 0,0:04:24.01,0:04:26.72,Default,NTP,0000,0000,0000,,{\i1}Mr. Iguro, how are you?{\i0}
+Dialogue: 0,0:04:26.72,0:04:30.68,Default,NTP,0000,0000,0000,,{\i1}After training today,\NI had tea with Tanjiro!{\i0}
+Dialogue: 0,0:04:31.39,0:04:32.77,Default,NTP,0000,0000,0000,,{\an8}{\i1}That Tanjiro...{\i0}
+Dialogue: 0,0:04:32.77,0:04:37.02,Default,NTP,0000,0000,0000,,{\an8}{\i1}When he eats or drinks something sweet,\Nhe looks like he died and went to heaven!{\i0}
+Dialogue: 0,0:04:37.02,0:04:38.52,Default,NTP,0000,0000,0000,,{\an8}{\i1}He's so adorable!{\i0}
+Dialogue: 0,0:04:40.32,0:04:43.40,Default,NTP,0000,0000,0000,,Kamado!
+Dialogue: 0,0:04:45.65,0:04:49.74,Default,NTP,0000,0000,0000,,I'm not soft like Kanroji, all right?
+Dialogue: 0,0:04:50.28,0:04:53.75,Default,NTP,0000,0000,0000,,{\i1}From Day One he hates me with a passion!{\i0}
+Dialogue: 0,0:04:54.20,0:04:56.75,Default,NTP,0000,0000,0000,,{\an8}This is the training\NI have in store for you.
+Dialogue: 0,0:05:03.09,0:05:04.21,Default,NTP,0000,0000,0000,,Wha...
+Dialogue: 0,0:05:04.59,0:05:10.10,Default,NTP,0000,0000,0000,,I'm going to have you swing your sword\Nwhile dodging these obstacles.
+Dialogue: 0,0:05:10.97,0:05:13.35,Default,NTP,0000,0000,0000,,To refine your swordsmanship skills.
+Dialogue: 0,0:05:13.85,0:05:15.31,Default,NTP,0000,0000,0000,,Right.
+Dialogue: 0,0:05:15.31,0:05:17.94,Default,NTP,0000,0000,0000,,So, is this place...
+Dialogue: 0,0:05:18.48,0:05:20.40,Default,NTP,0000,0000,0000,,{\i1}an execution ground?{\i0}
+Dialogue: 0,0:05:20.94,0:05:25.44,Default,NTP,0000,0000,0000,,The people tied up in here...\NDid they commit some kind of crime?
+Dialogue: 0,0:05:25.78,0:05:28.03,Default,NTP,0000,0000,0000,,Well, you could say that.
+Dialogue: 0,0:05:28.49,0:05:31.91,Default,NTP,0000,0000,0000,,The crime of weakness,\Nthe crime of failing to learn...
+Dialogue: 0,0:05:31.91,0:05:37.29,Default,NTP,0000,0000,0000,,the crime of wasting my time, the crime\Nof annoying me. That's it in a nutshell.
+Dialogue: 0,0:05:37.75,0:05:40.42,Default,NTP,0000,0000,0000,,{\i1}Oh boy! What am I going to do?{\i0}
+Dialogue: 0,0:05:40.71,0:05:42.13,Default,NTP,0000,0000,0000,,Take this.
+Dialogue: 0,0:05:43.96,0:05:47.13,Default,NTP,0000,0000,0000,,I'm going to show you\Nhow it's done, just once.
+Dialogue: 0,0:05:57.52,0:05:59.31,Default,NTP,0000,0000,0000,,That's it.
+Dialogue: 0,0:05:59.90,0:06:04.65,Default,NTP,0000,0000,0000,,{\i1}To swing with accuracy while navigating the space\Nbetween the Demon Slayers at that speed...{\i0}
+Dialogue: 0,0:06:05.48,0:06:07.15,Default,NTP,0000,0000,0000,,Let's see you do it.
+Dialogue: 0,0:06:10.11,0:06:12.07,Default,NTP,0000,0000,0000,,{\i1}- Don't hit me!\N- Don't hit me!{\i0}
+Dialogue: 0,0:06:12.07,0:06:14.58,Default,NTP,0000,0000,0000,,{\i1}Don't hit me!{\i0}
+Dialogue: 0,0:06:14.58,0:06:19.08,Default,OS,0000,0000,0000,,{\an8}DESTROY
+Dialogue: 0,0:06:14.91,0:06:17.25,Default,NTP,0000,0000,0000,,{\i1}Don't hit us! Don't hit us! Don't hit us!{\i0}
+Dialogue: 0,0:06:17.25,0:06:19.08,Default,NTP,0000,0000,0000,,{\i1}Please don't hit us!{\i0}
+Dialogue: 0,0:06:21.08,0:06:22.54,Default,NTP,0000,0000,0000,,Get on with it.
+Dialogue: 0,0:06:22.54,0:06:23.59,Default,NTP,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:06:35.51,0:06:37.35,Default,NTP,0000,0000,0000,,What an absolute joke.
+Dialogue: 0,0:06:37.72,0:06:40.10,Default,NTP,0000,0000,0000,,You call that training?
+Dialogue: 0,0:06:43.40,0:06:45.48,Default,NTP,0000,0000,0000,,I'll take you on.
+Dialogue: 0,0:06:46.57,0:06:48.24,Default,NTP,0000,0000,0000,,{\an8}Strike me.
+Dialogue: 0,0:06:48.90,0:06:50.65,Default,NTP,0000,0000,0000,,Strike...
+Dialogue: 0,0:06:51.24,0:06:52.36,Default,NTP,0000,0000,0000,,Right!
+Dialogue: 0,0:06:54.37,0:06:55.95,Default,NTP,0000,0000,0000,,{\an8}{\i1}Don't hit me!{\i0}
+Dialogue: 0,0:07:00.50,0:07:02.29,Default,NTP,0000,0000,0000,,You hesitated.
+Dialogue: 0,0:07:04.67,0:07:06.96,Default,NTP,0000,0000,0000,,{\i1}My hands are totally tied!{\i0}
+Dialogue: 0,0:07:09.46,0:07:10.47,Default,NTP,0000,0000,0000,,Here I come!
+Dialogue: 0,0:07:11.43,0:07:12.97,Default,NTP,0000,0000,0000,,{\i1}Cramped space or not...{\i0}
+Dialogue: 0,0:07:13.39,0:07:14.97,Default,NTP,0000,0000,0000,,{\i1}I'm going to strike accurately!{\i0}
+Dialogue: 0,0:07:16.93,0:07:18.14,Default,NTP,0000,0000,0000,,You're slow.
+Dialogue: 0,0:07:19.68,0:07:20.77,Default,NTP,0000,0000,0000,,{\i1}No good!{\i0}
+Dialogue: 0,0:07:20.77,0:07:23.85,Default,NTP,0000,0000,0000,,{\i1}I can't worry about the Demon Slayers\Nwhile taking on Mr. Iguro!{\i0}
+Dialogue: 0,0:07:24.65,0:07:25.73,Default,NTP,0000,0000,0000,,Get up.
+Dialogue: 0,0:07:26.06,0:07:28.48,Default,NTP,0000,0000,0000,,You're going to start all over.
+Dialogue: 0,0:07:29.74,0:07:32.49,Default,NTP,0000,0000,0000,,{\i1}The most terrifying training ever just started!{\i0}
+Dialogue: 0,0:07:33.16,0:07:35.24,Default,NTP,0000,0000,0000,,{\i1}I may be using a bokuto...{\i0}
+Dialogue: 0,0:07:35.24,0:07:36.99,Default,NTP,0000,0000,0000,,{\i1}but they'll be seriously injured if I hit them!{\i0}
+Dialogue: 0,0:07:36.99,0:07:42.04,Default,NTP,0000,0000,0000,,{\i1}I have to run between these poor Demon Slayers\Nwhile dodging Mr. Iguro's attacks!{\i0}
+Dialogue: 0,0:07:36.99,0:07:48.50,Default,NTP,0000,0000,0000,,{\an8}{\i1}Don't hit me! Don't hit me! Don't hit me!{\i0}
+Dialogue: 0,0:07:42.04,0:07:43.79,Default,NTP,0000,0000,0000,,{\i1}This is seriously dangerous!{\i0}
+Dialogue: 0,0:07:43.79,0:07:48.50,Default,NTP,0000,0000,0000,,{\i1}Because this man's sword strikes\Ntwist and turn in an abnormal way!{\i0}
+Dialogue: 0,0:07:50.92,0:07:52.22,Default,NTP,0000,0000,0000,,You're slow.
+Dialogue: 0,0:07:52.80,0:07:57.47,Default,NTP,0000,0000,0000,,{\i1}We're both wielding the same kind of bokuto,\Nso how can it bend like that?{\i0}
+Dialogue: 0,0:07:58.22,0:08:01.56,Default,NTP,0000,0000,0000,,{\i1}Those strikes slither\Ninto the narrowest of spaces!{\i0}
+Dialogue: 0,0:08:02.18,0:08:03.64,Default,NTP,0000,0000,0000,,{\i1}Just like a serpent!{\i0}
+Dialogue: 0,0:08:04.14,0:08:07.19,Default,NTP,0000,0000,0000,,{\i1}On top of that, I just can't unhear...{\i0}
+Dialogue: 0,0:08:07.19,0:08:11.11,Default,NTP,0000,0000,0000,,{\i1}the inner voices of my fellow trainees\Nas I aim for the gaps between them!{\i0}
+Dialogue: 0,0:08:11.11,0:08:14.11,Default,NTP,0000,0000,0000,,{\i1}Please! Please! Please! Please! Please!{\i0}
+Dialogue: 0,0:08:14.57,0:08:16.91,Default,NTP,0000,0000,0000,,{\i1}"Please, just don't hit me!"{\i0}
+Dialogue: 0,0:08:17.32,0:08:20.62,Default,NTP,0000,0000,0000,,{\i1}I can really hear their cries,\Nand it pierces my soul!{\i0}
+Dialogue: 0,0:08:21.91,0:08:23.96,Default,NTP,0000,0000,0000,,Don't hesitate, you piece of trash.
+Dialogue: 0,0:08:24.58,0:08:28.54,Default,NTP,0000,0000,0000,,{\i1}I'd never felt this much tension,\Nand my hands shook like crazy!{\i0}
+Dialogue: 0,0:08:28.84,0:08:33.22,Default,NTP,0000,0000,0000,,{\i1}If I don't swing my sword with\Npinpoint accuracy, things will get ghastly!{\i0}
+Dialogue: 0,0:08:34.59,0:08:36.68,Default,NTP,0000,0000,0000,,Hey! Sorry!
+Dialogue: 0,0:08:44.85,0:08:46.27,Default,NTP,0000,0000,0000,,{\an8}Kamado...
+Dialogue: 0,0:08:46.27,0:08:50.02,Default,NTP,0000,0000,0000,,{\an8}How can you keep going\Nafter training so hard with the Hashira?
+Dialogue: 0,0:08:54.99,0:08:56.70,Default,NTP,0000,0000,0000,,Because I don't want to make trouble...
+Dialogue: 0,0:08:57.82,0:08:59.70,Default,NTP,0000,0000,0000,,for the rest of you!
+Dialogue: 0,0:09:04.08,0:09:06.50,Default,NTP,0000,0000,0000,,How about we join in, too?
+Dialogue: 0,0:09:07.04,0:09:08.67,Default,NTP,0000,0000,0000,,Yeah, why not?
+Dialogue: 0,0:09:15.55,0:09:18.72,Default,NTP,0000,0000,0000,,This is going to make our cuts sting, right?
+Dialogue: 0,0:09:19.97,0:09:21.81,Default,NTP,0000,0000,0000,,That is so going to hurt!
+Dialogue: 0,0:09:22.97,0:09:24.68,Default,NTP,0000,0000,0000,,Let's go, then.
+Dialogue: 0,0:09:24.68,0:09:25.73,Default,NTP,0000,0000,0000,,Come on!
+Dialogue: 0,0:09:25.73,0:09:27.02,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:09:27.02,0:09:28.60,Default,NTP,0000,0000,0000,,All together now.
+Dialogue: 0,0:09:29.06,0:09:30.73,Default,NTP,0000,0000,0000,,Ready, set...
+Dialogue: 0,0:09:35.57,0:09:37.57,Default,NTP,0000,0000,0000,,It stings!
+Dialogue: 0,0:09:38.11,0:09:40.07,Default,OS,0000,0000,0000,,DAY TWO
+Dialogue: 0,0:09:42.66,0:09:44.16,Default,NTP,0000,0000,0000,,You're slow.
+Dialogue: 0,0:09:44.79,0:09:48.29,Default,NTP,0000,0000,0000,,At that speed, this drill is pointless.
+Dialogue: 0,0:09:48.29,0:09:49.42,Default,NTP,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:09:52.54,0:09:55.26,Default,NTP,0000,0000,0000,,{\an8}Now you're even lunging slower.\NHow's that going to help?
+Dialogue: 0,0:09:58.30,0:10:00.76,Default,NTP,0000,0000,0000,,It stings!
+Dialogue: 0,0:10:01.30,0:10:03.51,Default,OS,0000,0000,0000,,DAY THREE
+Dialogue: 0,0:10:04.10,0:10:05.10,Default,NTP,0000,0000,0000,,You're slow.
+Dialogue: 0,0:10:05.89,0:10:06.73,Default,NTP,0000,0000,0000,,You're slow!
+Dialogue: 0,0:10:07.85,0:10:09.48,Default,NTP,0000,0000,0000,,You're too slow!
+Dialogue: 0,0:10:11.02,0:10:12.65,Default,NTP,0000,0000,0000,,{\an8}Dammit!
+Dialogue: 0,0:10:12.65,0:10:15.98,Default,NTP,0000,0000,0000,,{\an8}It sure does sting!
+Dialogue: 0,0:10:17.28,0:10:20.49,Default,OS,0000,0000,0000,,DAY FOUR
+Dialogue: 0,0:10:20.99,0:10:23.87,Default,NTP,0000,0000,0000,,What's going on?\NYou're just going to run, slowpoke?
+Dialogue: 0,0:10:28.87,0:10:32.00,Default,NTP,0000,0000,0000,,{\i1}I gotta focus on battling Mr. Iguro\Nand nothing else!{\i0}
+Dialogue: 0,0:10:32.50,0:10:36.88,Default,NTP,0000,0000,0000,,{\i1}In real combat, if your sword\Ngets caught on a tree or boulder, it's fatal!{\i0}
+Dialogue: 0,0:10:36.88,0:10:39.76,Default,NTP,0000,0000,0000,,{\i1}Avoid the obstacles and swing your sword!{\i0}
+Dialogue: 0,0:10:40.13,0:10:41.59,Default,NTP,0000,0000,0000,,{\i1}It's just like that!{\i0}
+Dialogue: 0,0:10:53.11,0:10:57.44,Default,NTP,0000,0000,0000,,{\i1}I'm starting to be able to strike with more accurate\Nsword skills than I ever have before!{\i0}
+Dialogue: 0,0:11:04.20,0:11:06.28,Default,NTP,0000,0000,0000,,{\i1}I can evade Mr. Iguro's attacks...{\i0}
+Dialogue: 0,0:11:09.04,0:11:11.58,Default,NTP,0000,0000,0000,,{\i1}and unleash my own attacks on him, too!{\i0}
+Dialogue: 0,0:11:17.55,0:11:18.63,Default,NTP,0000,0000,0000,,{\i1}When you land a strike...{\i0}
+Dialogue: 0,0:11:22.18,0:11:25.14,Default,NTP,0000,0000,0000,,{\i1}and slash one of Mr. Iguro's haori sleeves...{\i0}
+Dialogue: 0,0:11:26.22,0:11:28.68,Default,NTP,0000,0000,0000,,{\i1}they say that you're done training.{\i0}
+Dialogue: 0,0:11:30.48,0:11:32.31,Default,NTP,0000,0000,0000,,Thank you very much!
+Dialogue: 0,0:11:32.77,0:11:34.15,Default,NTP,0000,0000,0000,,See you.
+Dialogue: 0,0:11:34.56,0:11:37.19,Default,NTP,0000,0000,0000,,Now go die, you good-for-nothing.
+Dialogue: 0,0:11:37.19,0:11:40.19,Default,NTP,0000,0000,0000,,Don't talk to Kanroji like you're chums!
+Dialogue: 0,0:11:40.65,0:11:44.07,Default,NTP,0000,0000,0000,,It made me sad to know\Nthat he hated me until the end!
+Dialogue: 0,0:11:44.41,0:11:45.53,Default,NTP,0000,0000,0000,,Why?
+Dialogue: 0,0:11:49.16,0:11:50.54,Default,NTP,0000,0000,0000,,Um...
+Dialogue: 0,0:11:50.54,0:11:53.54,Default,NTP,0000,0000,0000,,Was Mr. Shinazugawa's dojo this way?
+Dialogue: 0,0:11:53.54,0:11:56.29,Default,NTP,0000,0000,0000,,Wrong! Turn right at that corner!
+Dialogue: 0,0:11:56.29,0:11:57.54,Default,NTP,0000,0000,0000,,Birdbrain!
+Dialogue: 0,0:11:57.96,0:12:00.05,Default,NTP,0000,0000,0000,,Oh, we turn right there, huh?
+Dialogue: 0,0:12:04.80,0:12:06.01,Default,NTP,0000,0000,0000,,Zenitsu?
+Dialogue: 0,0:12:06.26,0:12:08.56,Default,NTP,0000,0000,0000,,L-L-Let me escape!
+Dialogue: 0,0:12:08.56,0:12:10.81,Default,NTP,0000,0000,0000,,Tanjiro! Tanjiro! I beg of you!
+Dialogue: 0,0:12:10.81,0:12:12.56,Default,NTP,0000,0000,0000,,Escape? From what?
+Dialogue: 0,0:12:12.56,0:12:15.10,Default,NTP,0000,0000,0000,,I can't stay upright anymore!\NI just can't, see?
+Dialogue: 0,0:12:15.10,0:12:17.44,Default,NTP,0000,0000,0000,,I-I-It took me forever to get this far!
+Dialogue: 0,0:12:18.02,0:12:19.90,Default,NTP,0000,0000,0000,,I came crawling along these walls!
+Dialogue: 0,0:12:19.90,0:12:22.03,Default,NTP,0000,0000,0000,,Masking my presence like a lizard!
+Dialogue: 0,0:12:22.03,0:12:25.24,Default,NTP,0000,0000,0000,,It's a matter of life or death!\NI'm going to be killed!
+Dialogue: 0,0:12:25.24,0:12:25.95,Default,NTP,0000,0000,0000,,Hey...
+Dialogue: 0,0:12:25.95,0:12:26.66,Default,NTP,0000,0000,0000,,Ugh!
+Dialogue: 0,0:12:33.12,0:12:34.71,Default,NTP,0000,0000,0000,,Make your choice!
+Dialogue: 0,0:12:34.71,0:12:36.67,Default,NTP,0000,0000,0000,,Either come back to training...
+Dialogue: 0,0:12:36.67,0:12:38.38,Default,NTP,0000,0000,0000,,or be killed by me!
+Dialogue: 0,0:12:38.38,0:12:39.71,Default,NTP,0000,0000,0000,,Nooooo!
+Dialogue: 0,0:12:39.71,0:12:42.30,Default,NTP,0000,0000,0000,,Please spare me!
+Dialogue: 0,0:12:42.30,0:12:43.72,Default,NTP,0000,0000,0000,,Calm down, okay?
+Dialogue: 0,0:12:46.72,0:12:47.55,Default,NTP,0000,0000,0000,,Shut up!
+Dialogue: 0,0:12:49.43,0:12:50.18,Default,OS,0000,0000,0000,,{\an4}KILL
+Dialogue: 0,0:12:49.51,0:12:50.18,Default,NTP,0000,0000,0000,,Humph!
+Dialogue: 0,0:12:50.68,0:12:51.72,Default,NTP,0000,0000,0000,,Carry him.
+Dialogue: 0,0:12:51.72,0:12:53.31,Default,NTP,0000,0000,0000,,Uh, yes, sir!
+Dialogue: 0,0:12:54.64,0:12:56.19,Default,NTP,0000,0000,0000,,{\i1}Sorry, Zenitsu.{\i0}
+Dialogue: 0,0:12:56.52,0:12:58.44,Default,NTP,0000,0000,0000,,{\i1}Let's get through this together.{\i0}
+Dialogue: 0,0:12:59.98,0:13:01.57,Default,NTP,0000,0000,0000,,It's been a long time!
+Dialogue: 0,0:13:01.57,0:13:04.11,Default,NTP,0000,0000,0000,,I'll be training under you starting today!
+Dialogue: 0,0:13:04.11,0:13:05.65,Default,NTP,0000,0000,0000,,I'm looking forward to it!
+Dialogue: 0,0:13:07.86,0:13:09.91,Default,NTP,0000,0000,0000,,Don't get too cocky.
+Dialogue: 0,0:13:11.08,0:13:14.45,Default,NTP,0000,0000,0000,,It's not like I've accepted you, all right?
+Dialogue: 0,0:13:14.71,0:13:16.58,Default,NTP,0000,0000,0000,,That doesn't bother me at all!
+Dialogue: 0,0:13:16.58,0:13:19.33,Default,NTP,0000,0000,0000,,Since I don't accept you, either!
+Dialogue: 0,0:13:19.33,0:13:21.09,Default,NTP,0000,0000,0000,,Because you stabbed Nezuko!
+Dialogue: 0,0:13:29.47,0:13:31.93,Default,NTP,0000,0000,0000,,You've got some nerve.
+Dialogue: 0,0:13:42.86,0:13:44.40,Default,NTP,0000,0000,0000,,Come on, come on, come on, come on!
+Dialogue: 0,0:13:49.78,0:13:51.70,Default,NTP,0000,0000,0000,,{\i1}Mr. Shinazugawa's drills were so harsh...{\i0}
+Dialogue: 0,0:13:51.70,0:13:55.29,Default,NTP,0000,0000,0000,,{\i1}I could understand\Nwhy Zenitsu ended up like that!{\i0}
+Dialogue: 0,0:13:55.62,0:14:00.38,Default,NTP,0000,0000,0000,,{\i1}It was a simple striking drill\Nin which we all assaulted Mr. Shinazugawa...{\i0}
+Dialogue: 0,0:14:00.38,0:14:02.21,Default,OS,0000,0000,0000,,{\an7}DESTROY
+Dialogue: 0,0:14:00.83,0:14:02.21,Default,NTP,0000,0000,0000,,{\i1}but until we spewed vomit...{\i0}
+Dialogue: 0,0:14:03.84,0:14:06.21,Default,NTP,0000,0000,0000,,{\i1}and blacked out, the session would go on.{\i0}
+Dialogue: 0,0:14:06.80,0:14:09.38,Default,NTP,0000,0000,0000,,{\i1}And until then, there were no breaks!{\i0}
+Dialogue: 0,0:14:10.26,0:14:13.14,Default,NTP,0000,0000,0000,,{\i1}Even Mr. Iguro gave us more breaks!{\i0}
+Dialogue: 0,0:14:13.14,0:14:14.26,Default,NTP,0000,0000,0000,,{\i1}Hah.{\i0}
+Dialogue: 0,0:14:15.02,0:14:19.77,Default,NTP,0000,0000,0000,,{\i1}When Zenitsu came to, he berated me\Nas if he were avenging his parents' death.{\i0}
+Dialogue: 0,0:14:19.77,0:14:24.27,Default,NTP,0000,0000,0000,,{\i1}Damn you, you jerk!\NDamn you, damn you, damn you!{\i0}
+Dialogue: 0,0:14:21.73,0:14:23.69,Default,NTP,0000,0000,0000,,{\an8}{\i1}Ow, ow, ow! Sorry, okay?{\i0}
+Dialogue: 0,0:14:24.90,0:14:28.15,Default,NTP,0000,0000,0000,,{\an8}{\i1}Mr. Shinazugawa\Nwas especially harsh on me...{\i0}
+Dialogue: 0,0:14:28.57,0:14:31.62,Default,NTP,0000,0000,0000,,{\i1}and if I let my guard down for even a second,\NI'd be seriously wounded...{\i0}
+Dialogue: 0,0:14:31.62,0:14:33.66,Default,NTP,0000,0000,0000,,{\i1}and find myself right back in treatment!{\i0}
+Dialogue: 0,0:14:35.37,0:14:37.83,Default,NTP,0000,0000,0000,,{\an8}{\i1}I can't be starting off like this!{\i0}
+Dialogue: 0,0:14:39.66,0:14:42.04,Default,NTP,0000,0000,0000,,{\i1}Battered and bruised\Nand covered in my own vomit...{\i0}
+Dialogue: 0,0:14:42.50,0:14:44.46,Default,NTP,0000,0000,0000,,{\i1}It's so soul-crushing!{\i0}
+Dialogue: 0,0:14:44.84,0:14:46.51,Default,NTP,0000,0000,0000,,Hey, wait up, Big Brother!
+Dialogue: 0,0:14:47.01,0:14:48.30,Default,NTP,0000,0000,0000,,{\i1}That's Genya's voice.{\i0}
+Dialogue: 0,0:14:50.68,0:14:52.68,Default,NTP,0000,0000,0000,,There's something I want to tell you...
+Dialogue: 0,0:14:53.76,0:14:56.18,Default,NTP,0000,0000,0000,,{\an8}You need to give it a rest!
+Dialogue: 0,0:14:56.18,0:14:59.06,Default,NTP,0000,0000,0000,,{\an8}I don't have a younger brother!
+Dialogue: 0,0:15:01.65,0:15:03.73,Default,NTP,0000,0000,0000,,If you don't back off...
+Dialogue: 0,0:15:03.73,0:15:05.82,Default,NTP,0000,0000,0000,,I'm going to destroy you!
+Dialogue: 0,0:15:12.41,0:15:15.16,Default,NTP,0000,0000,0000,,{\i1}That's not like our sibling fights.{\i0}
+Dialogue: 0,0:15:15.70,0:15:17.29,Default,NTP,0000,0000,0000,,{\i1}Do you surrender?{\i0}
+Dialogue: 0,0:15:17.29,0:15:20.16,Default,NTP,0000,0000,0000,,{\i1}Cut it out, Big Bro!{\i0}
+Dialogue: 0,0:15:20.83,0:15:24.67,Default,NTP,0000,0000,0000,,Stop talking to me like we're close!
+Dialogue: 0,0:15:27.25,0:15:30.17,Default,NTP,0000,0000,0000,,And since from the looks of you...
+Dialogue: 0,0:15:30.17,0:15:32.47,Default,NTP,0000,0000,0000,,you have zero skills...
+Dialogue: 0,0:15:32.47,0:15:34.64,Default,NTP,0000,0000,0000,,just quit the Demon Slayer Corps.
+Dialogue: 0,0:15:35.05,0:15:39.73,Default,NTP,0000,0000,0000,,If you can't even use breathing techniques,\Ndon't call yourself a swordsman!
+Dialogue: 0,0:15:39.73,0:15:40.93,Default,NTP,0000,0000,0000,,But...
+Dialogue: 0,0:15:43.81,0:15:46.23,Default,NTP,0000,0000,0000,,H-Hold up, Big Brother!
+Dialogue: 0,0:15:46.61,0:15:50.28,Default,NTP,0000,0000,0000,,I've been wanting to apologize to you\Nall this time!
+Dialogue: 0,0:15:50.28,0:15:52.74,Default,NTP,0000,0000,0000,,{\i1}Come on, Genya! Genya, don't give up!{\i0}
+Dialogue: 0,0:15:53.41,0:15:56.03,Default,NTP,0000,0000,0000,,I seriously couldn't care less.
+Dialogue: 0,0:15:56.03,0:15:57.53,Default,NTP,0000,0000,0000,,Now get lost.
+Dialogue: 0,0:16:00.70,0:16:02.00,Default,NTP,0000,0000,0000,,But listen...
+Dialogue: 0,0:16:02.00,0:16:03.29,Default,NTP,0000,0000,0000,,I-I...
+Dialogue: 0,0:16:03.83,0:16:05.79,Default,NTP,0000,0000,0000,,I even ate demons...
+Dialogue: 0,0:16:07.42,0:16:09.80,Default,NTP,0000,0000,0000,,to go on fighting.
+Dialogue: 0,0:16:14.72,0:16:16.05,Default,NTP,0000,0000,0000,,What's that?
+Dialogue: 0,0:16:17.68,0:16:19.47,Default,NTP,0000,0000,0000,,What did you just say?
+Dialogue: 0,0:16:21.56,0:16:23.19,Default,NTP,0000,0000,0000,,Damn you!
+Dialogue: 0,0:16:23.64,0:16:25.69,Default,NTP,0000,0000,0000,,{\an8}Demons?
+Dialogue: 0,0:16:32.49,0:16:34.32,Default,NTP,0000,0000,0000,,{\an8}You ate some?
+Dialogue: 0,0:16:37.07,0:16:37.82,Default,NTP,0000,0000,0000,,He's gone?
+Dialogue: 0,0:16:37.82,0:16:38.58,Default,NTP,0000,0000,0000,,Genya!
+Dialogue: 0,0:16:47.50,0:16:50.50,Default,NTP,0000,0000,0000,,How many more days is this going to last?
+Dialogue: 0,0:16:56.18,0:16:57.76,Default,NTP,0000,0000,0000,,He's back! He's back!
+Dialogue: 0,0:16:57.76,0:16:59.64,Default,NTP,0000,0000,0000,,That cold-blooded man!
+Dialogue: 0,0:16:59.64,0:17:02.14,Default,NTP,0000,0000,0000,,Lie down! Pretend that you've fainted!
+Dialogue: 0,0:17:05.19,0:17:07.48,Default,NTP,0000,0000,0000,,{\i1}Huh? Is that Tanjiro?{\i0}
+Dialogue: 0,0:17:07.85,0:17:10.57,Default,NTP,0000,0000,0000,,{\i1}Whaaat? You're going to get killed, Tanjiro!{\i0}
+Dialogue: 0,0:17:10.57,0:17:13.19,Default,NTP,0000,0000,0000,,{\i1}What are you doing?\NDestroying the building like that?{\i0}
+Dialogue: 0,0:17:13.82,0:17:15.28,Default,NTP,0000,0000,0000,,Please stop now!
+Dialogue: 0,0:17:20.24,0:17:23.70,Default,NTP,0000,0000,0000,,{\i1}What's that twisted, ominous sound?{\i0}
+Dialogue: 0,0:17:28.71,0:17:31.75,Default,NTP,0000,0000,0000,,Whoa! So, the old guy's on a rampage, huh?
+Dialogue: 0,0:17:31.75,0:17:34.55,Default,NTP,0000,0000,0000,,Are we going to get clobbered\Noutside the training ground, too?
+Dialogue: 0,0:17:35.09,0:17:38.18,Default,NTP,0000,0000,0000,,What are you going to do?\NAre you planning to kill Genya?
+Dialogue: 0,0:17:39.14,0:17:41.26,Default,NTP,0000,0000,0000,,Hell no, I'm not going to kill him.
+Dialogue: 0,0:17:41.93,0:17:46.02,Default,NTP,0000,0000,0000,,It would be easy enough to kill him,\Nbut since it's against the rules and all...
+Dialogue: 0,0:17:46.64,0:17:49.19,Default,NTP,0000,0000,0000,,I'm going to ruin him beyond recovery!
+Dialogue: 0,0:17:49.69,0:17:51.15,Default,NTP,0000,0000,0000,,But listen...
+Dialogue: 0,0:17:51.15,0:17:55.03,Default,NTP,0000,0000,0000,,if you quit the Demon Slayer Corps\Nright now, I'll let you go.
+Dialogue: 0,0:17:55.03,0:17:56.61,Default,NTP,0000,0000,0000,,Don't give me that!
+Dialogue: 0,0:17:56.95,0:17:59.53,Default,NTP,0000,0000,0000,,There's no way\Nyou have that kind of authority!
+Dialogue: 0,0:17:59.53,0:18:01.16,Default,NTP,0000,0000,0000,,Don't try to force him to quit!
+Dialogue: 0,0:18:01.58,0:18:04.70,Default,NTP,0000,0000,0000,,You just said yourself that you had\Nno younger brother, right?
+Dialogue: 0,0:18:04.70,0:18:07.46,Default,NTP,0000,0000,0000,,So, no matter what choices\NGenya makes, you can't butt in!
+Dialogue: 0,0:18:07.75,0:18:12.42,Default,NTP,0000,0000,0000,,Whether he has the ability or not, he's made up\Nhis mind to risk his life fighting demons!
+Dialogue: 0,0:18:12.79,0:18:16.76,Default,NTP,0000,0000,0000,,If you're not his big brother,\Nthen I won't let you get in his way, no matter what!
+Dialogue: 0,0:18:17.34,0:18:20.51,Default,NTP,0000,0000,0000,,{\an8}Without Genya, we couldn't have defeated\Nthat Upper Rank!
+Dialogue: 0,0:18:21.39,0:18:25.14,Default,NTP,0000,0000,0000,,No way am I going to let you\Nruin him beyond recovery!
+Dialogue: 0,0:18:26.89,0:18:28.31,Default,NTP,0000,0000,0000,,Is that right?
+Dialogue: 0,0:18:29.98,0:18:33.23,Default,NTP,0000,0000,0000,,Then, I'll ruin you beyond recovery first!
+Dialogue: 0,0:18:37.15,0:18:38.32,Default,NTP,0000,0000,0000,,{\i1}Here he comes!{\i0}
+Dialogue: 0,0:18:38.78,0:18:39.45,Default,NTP,0000,0000,0000,,He's coming!
+Dialogue: 0,0:18:43.20,0:18:45.08,Default,NTP,0000,0000,0000,,Whoa! Tanjiro!
+Dialogue: 0,0:18:46.41,0:18:47.33,Default,NTP,0000,0000,0000,,Damn him!
+Dialogue: 0,0:18:48.50,0:18:49.92,Default,NTP,0000,0000,0000,,He stopped my fist!
+Dialogue: 0,0:18:52.63,0:18:56.13,Default,NTP,0000,0000,0000,,Oh my gosh! He landed a blow!
+Dialogue: 0,0:18:58.30,0:19:01.72,Default,NTP,0000,0000,0000,,Zenitsu! Get Genya out of here!\NI'm counting on you!
+Dialogue: 0,0:19:02.05,0:19:04.14,Default,NTP,0000,0000,0000,,Hey! Y-You dummy!\NMoron!
+Dialogue: 0,0:19:04.14,0:19:05.22,Default,OS,0000,0000,0000,,{\an9}WINK-WINK
+Dialogue: 0,0:19:04.14,0:19:05.72,Default,NTP,0000,0000,0000,,Don't call me\Nby my name, idiot!
+Dialogue: 0,0:19:04.55,0:19:05.72,Default,NTP,0000,0000,0000,,{\an8}Wink-wink!
+Dialogue: 0,0:19:05.72,0:19:07.72,Default,NTP,0000,0000,0000,,There's got to be\Na better way to signal!
+Dialogue: 0,0:19:08.02,0:19:08.89,Default,NTP,0000,0000,0000,,{\an8}Tanjiro!
+Dialogue: 0,0:19:14.23,0:19:16.86,Default,NTP,0000,0000,0000,,{\i1}He only grazed me,\Nbut that kick ripped my ear!{\i0}
+Dialogue: 0,0:19:17.69,0:19:20.70,Default,NTP,0000,0000,0000,,You've got some nerve, you know!
+Dialogue: 0,0:19:21.24,0:19:22.86,Default,NTP,0000,0000,0000,,It seems like you have a death wish.
+Dialogue: 0,0:19:23.24,0:19:25.87,Default,NTP,0000,0000,0000,,And I'll be happy to oblige you!
+Dialogue: 0,0:19:25.87,0:19:27.54,Default,NTP,0000,0000,0000,,Come on, hold up, Big Brother!
+Dialogue: 0,0:19:27.54,0:19:29.58,Default,NTP,0000,0000,0000,,Tanjiro has nothing to do with this!
+Dialogue: 0,0:19:29.58,0:19:30.71,Default,NTP,0000,0000,0000,,We're out of here!
+Dialogue: 0,0:19:31.42,0:19:33.46,Default,NTP,0000,0000,0000,,Who are you? Let go of me!
+Dialogue: 0,0:19:33.46,0:19:36.71,Default,NTP,0000,0000,0000,,Best to scatter people at odds with each other!\NWe're distancing ourselves!
+Dialogue: 0,0:19:37.21,0:19:38.84,Default,NTP,0000,0000,0000,,So, he's your big brother?
+Dialogue: 0,0:19:38.84,0:19:41.63,Default,NTP,0000,0000,0000,,He's a total lunatic! I feel for you!
+Dialogue: 0,0:19:42.38,0:19:44.72,Default,NTP,0000,0000,0000,,{\an8}Don't you dare insult my big brother!
+Dialogue: 0,0:19:44.72,0:19:46.64,Default,NTP,0000,0000,0000,,{\an8}Hey, but I'm on your side!
+Dialogue: 0,0:19:46.64,0:19:48.64,Default,NTP,0000,0000,0000,,{\an8}You can just drop dead!
+Dialogue: 0,0:19:50.93,0:19:54.90,Default,NTP,0000,0000,0000,,{\i1}It was all chaos and turmoil\Nfrom that point on!{\i0}
+Dialogue: 0,0:19:55.69,0:19:58.90,Default,NTP,0000,0000,0000,,{\i1}The brawl lasted until almost dusk!{\i0}
+Dialogue: 0,0:19:59.44,0:20:01.78,Default,NTP,0000,0000,0000,,Idiot! You idiot!
+Dialogue: 0,0:20:01.78,0:20:05.16,Default,NTP,0000,0000,0000,,That's why you're known as "birdbrain"!
+Dialogue: 0,0:20:02.24,0:20:05.16,Default,NTP,0000,0000,0000,,{\an8}{\i1}I received a formal reprimand\Nfrom the higher-ups...{\i0}
+Dialogue: 0,0:20:05.12,0:20:11.12,Default,OS,0000,0000,0000,,{\an5}NO!!
+Dialogue: 0,0:20:05.16,0:20:08.04,Default,NTP,0000,0000,0000,,Caw! Idiot! You idiot!
+Dialogue: 0,0:20:05.16,0:20:08.04,Default,NTP,0000,0000,0000,,{\an8}{\i1}my training under the Wind Hashira\Nwas suspended...{\i0}
+Dialogue: 0,0:20:08.04,0:20:11.12,Default,NTP,0000,0000,0000,,You really are beyond stupid, aren't you?
+Dialogue: 0,0:20:08.04,0:20:11.12,Default,NTP,0000,0000,0000,,{\an8}{\i1}and I was banned from going near him.{\i0}
+Dialogue: 0,0:20:14.08,0:20:15.79,Default,NTP,0000,0000,0000,,{\i1}In the end...{\i0}
+Dialogue: 0,0:20:16.96,0:20:22.01,Default,NTP,0000,0000,0000,,{\i1}I wasn't able to bring\Nthe Shinazugawa brothers together.{\i0}
+Dialogue: 0,0:20:24.51,0:20:28.10,Default,NTP,0000,0000,0000,,I never intended for this\Nto happen, you know.
+Dialogue: 0,0:20:28.43,0:20:33.73,Default,NTP,0000,0000,0000,,My mark isn't any clearer yet,\Nand I'm not seeing the effects of my training.
+Dialogue: 0,0:20:33.73,0:20:35.56,Default,NTP,0000,0000,0000,,No, they're there, all right.
+Dialogue: 0,0:20:35.56,0:20:38.02,Default,NTP,0000,0000,0000,,You were able to take on the Old Wind Guy.
+Dialogue: 0,0:20:38.02,0:20:39.36,Default,NTP,0000,0000,0000,,That's impressive.
+Dialogue: 0,0:20:39.36,0:20:40.69,Default,NTP,0000,0000,0000,,You think so?
+Dialogue: 0,0:20:40.69,0:20:43.65,Default,NTP,0000,0000,0000,,Anyway, how deep in the mountains\Nis the Stone Hashira's house?
+Dialogue: 0,0:20:43.65,0:20:44.99,Default,NTP,0000,0000,0000,,What is he, a fool?
+Dialogue: 0,0:20:44.99,0:20:46.74,Default,NTP,0000,0000,0000,,I think it's just a little farther.
+Dialogue: 0,0:20:47.03,0:20:47.99,Default,NTP,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:47.99,0:20:49.41,Default,NTP,0000,0000,0000,,What's wrong, Zenitsu?
+Dialogue: 0,0:20:49.83,0:20:51.62,Default,NTP,0000,0000,0000,,I can hear something.
+Dialogue: 0,0:20:52.66,0:20:53.66,Default,NTP,0000,0000,0000,,It's this way!
+Dialogue: 0,0:20:57.13,0:20:58.46,Default,NTP,0000,0000,0000,,Hey, it's...
+Dialogue: 0,0:20:58.46,0:20:59.63,Default,NTP,0000,0000,0000,,...a waterfall!
+Dialogue: 0,0:21:00.34,0:21:02.38,Default,NTP,0000,0000,0000,,Whoa!
+Dialogue: 0,0:21:02.38,0:21:03.38,Default,NTP,0000,0000,0000,,There are people there!
+Dialogue: 0,0:21:06.30,0:21:10.51,Default,NTP,0000,0000,0000,,Thus have I heard.\NIn the presence of the Buddha.
+Dialogue: 0,0:21:10.51,0:21:11.77,Default,NTP,0000,0000,0000,,When in Shravasti.
+Dialogue: 0,0:21:11.77,0:21:13.77,Default,NTP,0000,0000,0000,,At Jetavana Vihara.
+Dialogue: 0,0:21:12.14,0:21:14.81,Default,NTP,0000,0000,0000,,{\an8}- Whoaaa!\N- Whoaaa!
+Dialogue: 0,0:21:14.81,0:21:17.35,Default,NTP,0000,0000,0000,,{\an8}If you extinguish your heart and mind...
+Dialogue: 0,0:21:17.35,0:21:18.02,Default,NTP,0000,0000,0000,,{\an8}Huh?
+Dialogue: 0,0:21:18.73,0:21:21.53,Default,NTP,0000,0000,0000,,...even fire is cool.
+Dialogue: 0,0:21:26.15,0:21:27.70,Default,NTP,0000,0000,0000,,Welcome...
+Dialogue: 0,0:21:27.70,0:21:29.74,Default,NTP,0000,0000,0000,,to my training ground.
+Dialogue: 0,0:23:00.46,0:23:00.96,DefaultUpperR,OS,0000,0000,0000,,{\an9}PART 5
+Dialogue: 0,0:23:02.38,0:23:04.84,Default,NTP,0000,0000,0000,,Today, we're going to talk about Mr. Iguro!
+Dialogue: 0,0:23:05.17,0:23:09.22,Default,NTP,0000,0000,0000,,You're still here? You'd better\Nnot be making a pass at Kanroji!
+Dialogue: 0,0:23:09.22,0:23:10.43,Default,NTP,0000,0000,0000,,I'm not, I'm not!
+Dialogue: 0,0:23:10.43,0:23:12.72,Default,NTP,0000,0000,0000,,I'm telling a Taisho-era secret!
+Dialogue: 0,0:23:12.72,0:23:15.47,Default,NTP,0000,0000,0000,,Hah! Then, get started already.
+Dialogue: 0,0:23:15.89,0:23:18.39,Default,NTP,0000,0000,0000,,All right, here's a Taisho-era secret!
+Dialogue: 0,0:23:18.81,0:23:22.48,Default,NTP,0000,0000,0000,,The name of the snake Mr. Iguro\Nis always seen with is Kaburamaru.
+Dialogue: 0,0:23:22.73,0:23:26.48,Default,NTP,0000,0000,0000,,{\an8}And he says his left and right eyes\Nhave been different colors since birth.
+Dialogue: 0,0:23:26.73,0:23:29.24,Default,NTP,0000,0000,0000,,If you're finished, then get out of here.
+Dialogue: 0,0:23:29.24,0:23:31.28,Default,NTP,0000,0000,0000,,And don't go near Kanroji, either.
+Dialogue: 0,0:23:31.28,0:23:32.49,Default,NTP,0000,0000,0000,,Oh, but...
+Dialogue: 0,0:23:32.78,0:23:35.49,Default,NTP,0000,0000,0000,,Are you planning to go near her?
+Dialogue: 0,0:23:35.49,0:23:36.49,Default,NTP,0000,0000,0000,,Whoa!
+Dialogue: 0,0:23:36.49,0:23:39.25,Default,NTP,0000,0000,0000,,Next, Episode 6,\N"The Strongest of the Demon Slayer Corps"!
+Dialogue: 0,0:23:39.25,0:23:40.50,Default,OS,0000,0000,0000,,TO BE CONTINUED
+
