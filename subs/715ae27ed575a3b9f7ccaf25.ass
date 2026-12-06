@@ -1,0 +1,382 @@
+[Script Info]
+; Script downloaded from CR with Bocchi v1.0.2-beta
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0015,0
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0010,1
+Style: PoT-Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: PoT-Internal/Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Title,Arial,32,&H000001CF,&H000000FF,&H000001CF,&H00000000,0,0,0,0,100,100,0,0,1,1,3,8,0010,0010,0110,0
+Style: Preview,Arial,22,&H00FDFCFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0070,0000,0060,0
+Style: Next-Ep-Title,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0000,0045,0075,0
+Style: PoT-Setting,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0075,0
+Style: closed,Arial,26,&H003E275E,&H000000FF,&H00909F8B,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0010,0010,0020,1
+Style: bath,Times New Roman,24,&H00070707,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0100,0010,0060,1
+Style: fuurinka,Times New Roman,24,&H00000004,&H000000FF,&H0023A2D9,&H000346DC,-1,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0020,1
+Style: dakimakura,Arial,22,&H003E5F50,&H000000FF,&H009FB3A7,&H00C2C9CC,-1,0,0,0,100,100,0,0,1,1,2,8,0010,0010,0020,1
+Style: notebook,Arial,26,&H0029231A,&H000000FF,&H00B2A393,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0010,0010,0020,1
+Style: notebook 2,Arial,26,&H0029231A,&H000000FF,&H00DEDDE2,&H00000000,0,0,0,0,100,100,0,0,1,4,0,8,0010,0010,0020,1
+Style: dakimakura2,Arial,17,&H003E5F50,&H000000FF,&H009FB3A7,&H00C2C9CC,-1,0,0,0,100,100,0,0,1,1,2,5,0500,0010,0020,1
+Style: dakimakura3,Arial,17,&H003E5F50,&H000000FF,&H009FB3A7,&H00C2C9CC,-1,0,0,0,100,100,0,0,1,1,2,5,0010,0500,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:39.98,0:01:44.83,PoT-Main,HORIO,0000,0000,0000,,I won't be able to dry the laundry \Nif this storm doesn't pass.
+Dialogue: 0,0:01:45.53,0:01:46.77,PoT-Main,MAN,0000,0000,0000,,This is an announcement.
+Dialogue: 0,0:01:47.67,0:01:52.90,PoT-Main,MAN,0000,0000,0000,,Choremen, please change the sheets \Nand pillowcases on the lodge beds.
+Dialogue: 0,0:01:54.51,0:01:55.83,PoT-Main,HORIO,0000,0000,0000,,Yeah, yeah.
+Dialogue: 0,0:01:55.83,0:02:00.42,PoT-Main,HORIO,0000,0000,0000,,Though, I didn't come here to \Ndo domestic chores, you know.
+Dialogue: 0,0:02:00.85,0:02:04.05,PoT-Main,HORIO,0000,0000,0000,,Huh? Why did I come here, anyway?
+Dialogue: 0,0:02:04.05,0:02:05.95,PoT-Main,HORIO,0000,0000,0000,,Oh, right!
+Dialogue: 0,0:02:06.68,0:02:07.87,PoT-Main,HORIO,0000,0000,0000,,There.
+Dialogue: 0,0:02:08.19,0:02:11.58,PoT-Main,HORIO,0000,0000,0000,,I forgot to give this to Echizen.
+Dialogue: 0,0:02:12.78,0:02:14.30,PoT-Main,HORIO,0000,0000,0000,,There we go.
+Dialogue: 0,0:02:17.90,0:02:19.31,PoT-Main,HORIO,0000,0000,0000,,Oh, whoops.
+Dialogue: 0,0:02:22.47,0:02:24.01,PoT-Main,HORIO,0000,0000,0000,,That was close.
+Dialogue: 0,0:02:31.56,0:02:34.69,PoT-Main,HORIO,0000,0000,0000,,There'd be trouble if anyone saw this.
+Dialogue: 0,0:02:35.90,0:02:41.91,Title,EPTITLE,0000,0000,0000,,Prince of Secrets
+Dialogue: 0,0:02:44.48,0:02:46.95,PoT-Main,DAN,0000,0000,0000,,Now we just have to change the pillowcases.
+Dialogue: 0,0:02:48.44,0:02:50.71,PoT-Main,DAN,0000,0000,0000,,Akutsu-senpai, good work.
+Dialogue: 0,0:02:51.99,0:02:55.17,PoT-Main,AKUTSU,0000,0000,0000,,Taichi, there's no hand \Nsoap in the bathroom.
+Dialogue: 0,0:02:56.08,0:02:59.24,PoT-Main,DAN,0000,0000,0000,,The hand soap is, um...
+Dialogue: 0,0:02:59.95,0:03:02.68,PoT-Main,HORIO,0000,0000,0000,,There's hand soap in the storehouse!
+Dialogue: 0,0:03:02.68,0:03:03.68,PoT-Main,DAN,0000,0000,0000,,Horio-kun.
+Dialogue: 0,0:03:04.98,0:03:06.60,PoT-Main,HORIO,0000,0000,0000,,I'll get more later!
+Dialogue: 0,0:03:06.80,0:03:07.91,PoT-Main,AKUTSU,0000,0000,0000,,Okay.
+Dialogue: 0,0:03:09.44,0:03:10.63,PoT-Main,AKUTSU,0000,0000,0000,,Also,
+Dialogue: 0,0:03:11.87,0:03:14.02,PoT-Main,,0000,0000,0000,,we're out of Mont Blanc...
+Dialogue: 0,0:03:14.40,0:03:14.94,PoT-Main,HORIO,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:15.18,0:03:18.55,PoT-Main,AKUTSU,0000,0000,0000,,The cafeteria's out of Mont Blanc!
+Dialogue: 0,0:03:19.20,0:03:21.36,PoT-Main,HORIO,0000,0000,0000,,Oh, Mont Blanc?
+Dialogue: 0,0:03:21.68,0:03:26.38,PoT-Main,HORIO,0000,0000,0000,,The cake deliveries have \Nbeen delayed by the storm.
+Dialogue: 0,0:03:26.38,0:03:29.04,PoT-Main,HORIO,0000,0000,0000,,They should arrive once the weather clears.
+Dialogue: 0,0:03:31.54,0:03:32.46,PoT-Main,AKUTSU,0000,0000,0000,,Okay.
+Dialogue: 0,0:03:32.86,0:03:34.44,PoT-Main,AKUTSU,0000,0000,0000,,Sorry for the trouble.
+Dialogue: 0,0:03:37.46,0:03:39.25,PoT-Main,INUI,0000,0000,0000,,Horio, do you have a minute?
+Dialogue: 0,0:03:39.25,0:03:41.22,PoT-Main,HORIO,0000,0000,0000,,Inui-senpai, good work.
+Dialogue: 0,0:03:41.59,0:03:44.64,PoT-Main,INUI,0000,0000,0000,,Have the items I requested still not arrived?
+Dialogue: 0,0:03:44.82,0:03:50.26,PoT-Main,HORIO,0000,0000,0000,,You ordered pit viper extract \Nand Panax ginseng, right?
+Dialogue: 0,0:03:50.26,0:03:53.63,PoT-Main,HORIO,0000,0000,0000,,Sorry, but because of the storm...
+Dialogue: 0,0:03:53.63,0:03:55.00,PoT-Main,INUI,0000,0000,0000,,That's fine, then.
+Dialogue: 0,0:03:55.00,0:03:55.85,PoT-Main,DAN,0000,0000,0000,,Thank you.
+Dialogue: 0,0:03:57.03,0:03:58.57,PoT-Main,,0000,0000,0000,,Horio-kun, that's amazing!
+Dialogue: 0,0:04:00.20,0:04:04.07,PoT-Main,SHIITA,0000,0000,0000,,You're the most well-informed \Nguy at this training camp!
+Dialogue: 0,0:04:04.31,0:04:08.52,PoT-Main,HORIO,0000,0000,0000,,Running all over the facility \Nevery day as much as I do
+Dialogue: 0,0:04:08.52,0:04:10.32,PoT-Main,,0000,0000,0000,,keeps you informed.
+Dialogue: 0,0:04:10.32,0:04:12.09,PoT-Main,DAN,0000,0000,0000,,No, you're special.
+Dialogue: 0,0:04:12.09,0:04:13.57,PoT-Main,HORIO,0000,0000,0000,,You think so?
+Dialogue: 0,0:04:13.57,0:04:17.44,PoT-Main,SHIITA,0000,0000,0000,,Huh? Horio-kun, isn't that bag...
+Dialogue: 0,0:04:17.44,0:04:20.75,PoT-Main,HORIO,0000,0000,0000,,That's right. I need to give this to Echizen.
+Dialogue: 0,0:04:21.08,0:04:24.09,PoT-Main,HORIO,0000,0000,0000,,Sorry! I'll help you once I get this to him!
+Dialogue: 0,0:04:29.82,0:04:32.43,PoT-Main,HORIO,0000,0000,0000,,It's Horio! Excuse me...
+Dialogue: 0,0:04:34.04,0:04:35.81,PoT-Main,KINTARO,0000,0000,0000,,Hey, Horio! Come on in.
+Dialogue: 0,0:04:37.10,0:04:39.25,PoT-Main,HORIO,0000,0000,0000,,Kin-chan, where's Echizen?
+Dialogue: 0,0:04:39.25,0:04:40.50,PoT-Main,KINTARO,0000,0000,0000,,Koshimae?
+Dialogue: 0,0:04:40.50,0:04:42.28,PoT-Main,KINTARO,0000,0000,0000,,Probably eating or something.
+Dialogue: 0,0:04:42.76,0:04:46.70,PoT-Main,KINTARO,0000,0000,0000,,Anyway, why's the cafeteria out of takoyaki?
+Dialogue: 0,0:04:46.93,0:04:49.28,PoT-Main,HORIO,0000,0000,0000,,They're out of octopus right now.
+Dialogue: 0,0:04:49.28,0:04:52.55,PoT-Main,HORIO,0000,0000,0000,,They should get more once \Nthe weather improves.
+Dialogue: 0,0:04:56.80,0:04:58.96,PoT-Main,TANISHI,0000,0000,0000,,Why is there no rafute?
+Dialogue: 0,0:04:59.24,0:05:00.83,PoT-Main,TANISHI,0000,0000,0000,,Rafute!
+Dialogue: 0,0:05:00.83,0:05:03.44,PoT-Main,TANISHI,0000,0000,0000,,Give me rafute!
+Dialogue: 0,0:05:03.77,0:05:05.70,PoT-Main,OISHI,0000,0000,0000,,What's the big deal?
+Dialogue: 0,0:05:07.90,0:05:11.54,PoT-Main,OISHI,0000,0000,0000,,They served our hometown \Nspecialties as a special treat before,
+Dialogue: 0,0:05:11.54,0:05:14.31,PoT-Main,OISHI,0000,0000,0000,,but they don't usually keep rafute on hand.
+Dialogue: 0,0:05:14.70,0:05:17.34,PoT-Main,KIRIHARA,0000,0000,0000,,You can eat all the rafute you want \Nonce training camp is over.
+Dialogue: 0,0:05:17.34,0:05:19.44,PoT-Main,KIRIHARA,0000,0000,0000,,Besides, we get all the yakiniku we can eat.
+Dialogue: 0,0:05:19.44,0:05:21.65,PoT-Main,TANISHI,0000,0000,0000,,I don't want yakiniku!
+Dialogue: 0,0:05:21.88,0:05:23.83,PoT-Main,OISHI,0000,0000,0000,,You should try it.
+Dialogue: 0,0:05:23.83,0:05:26.59,PoT-Main,OISHI,0000,0000,0000,,This place uses high quality meat.
+Dialogue: 0,0:05:26.59,0:05:27.85,PoT-Main,OISHI,0000,0000,0000,,Its juices are so...
+Dialogue: 0,0:05:27.85,0:05:29.09,PoT-Main,HORIO,0000,0000,0000,,Excuse me...
+Dialogue: 0,0:05:29.95,0:05:32.90,PoT-Main,OISHI,0000,0000,0000,,Hey, Horio. What's up?
+Dialogue: 0,0:05:32.90,0:05:34.00,PoT-Main,HORIO,0000,0000,0000,,Well...
+Dialogue: 0,0:05:34.21,0:05:38.33,PoT-Main,HORIO,0000,0000,0000,,Actually, they just ran out of yakiniku, too.
+Dialogue: 0,0:05:38.33,0:05:39.63,PoT-Main,BOTH,0000,0000,0000,,What?!
+Dialogue: 0,0:05:39.63,0:05:42.21,PoT-Main,HORIO,0000,0000,0000,,The weather's been bad for a while,
+Dialogue: 0,0:05:42.21,0:05:45.42,PoT-Main,HORIO,0000,0000,0000,,so all the deliveries are late.
+Dialogue: 0,0:05:47.59,0:05:49.94,PoT-Main,HORIO,0000,0000,0000,,B-But don't worry!
+Dialogue: 0,0:05:49.94,0:05:52.35,PoT-Main,HORIO,0000,0000,0000,,We just have to wait until the storm passes!
+Dialogue: 0,0:05:52.68,0:05:54.22,PoT-Main,OISHI,0000,0000,0000,,What did you say?
+Dialogue: 0,0:05:54.40,0:05:55.07,PoT-Main,HORIO,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:55.60,0:05:58.14,PoT-Main,,0000,0000,0000,,I said they're all out of meat for yakiniku...
+Dialogue: 0,0:05:58.52,0:06:00.60,PoT-Main,KIRIHARA,0000,0000,0000,,That's not a very funny joke.
+Dialogue: 0,0:06:00.84,0:06:04.48,PoT-Main,HORIO,0000,0000,0000,,It's not a joke. I'm serious.
+Dialogue: 0,0:06:04.48,0:06:06.78,PoT-Main,KIRIHARA,0000,0000,0000,,Don't mess with me, damn it!
+Dialogue: 0,0:06:06.78,0:06:09.07,PoT-Main,OISHI,0000,0000,0000,,Meat juices!
+Dialogue: 0,0:06:10.71,0:06:11.83,PoT-Main,SANADA,0000,0000,0000,,You're going soft!
+Dialogue: 0,0:06:13.46,0:06:17.41,PoT-Main,SANADA,0000,0000,0000,,Whatever you're going on about, \Nwhether it's rafute or yakiniku,
+Dialogue: 0,0:06:17.85,0:06:20.21,PoT-Main,SANADA,0000,0000,0000,,it's hardly worth losing your heads over.
+Dialogue: 0,0:06:21.23,0:06:22.38,PoT-Main,HORIO,0000,0000,0000,,Sanada-san!
+Dialogue: 0,0:06:23.13,0:06:25.91,PoT-Main,SANADA,0000,0000,0000,,We simply have to wait \Nuntil the storm passes.
+Dialogue: 0,0:06:26.87,0:06:30.79,PoT-Main,SANADA,0000,0000,0000,,Besides, it's not as though \Nwe're out of all meat dishes.
+Dialogue: 0,0:06:32.57,0:06:33.78,PoT-Main,HORIO,0000,0000,0000,,Um...
+Dialogue: 0,0:06:34.55,0:06:35.68,PoT-Main,SANADA,0000,0000,0000,,What is it?
+Dialogue: 0,0:06:35.68,0:06:39.73,PoT-Main,HORIO,0000,0000,0000,,Actually, we're out of all\Nother kinds of meat, too.
+Dialogue: 0,0:06:42.42,0:06:44.04,PoT-Main,HORIO,0000,0000,0000,,S-Sanada-san?
+Dialogue: 0,0:06:46.18,0:06:48.42,PoT-Main,SANADA,0000,0000,0000,,I lost my five senses for a moment.
+Dialogue: 0,0:06:48.81,0:06:50.82,PoT-Main,YUKIMURA,0000,0000,0000,,I didn't do anything.
+Dialogue: 0,0:06:52.41,0:06:55.62,PoT-Main,SANADA,0000,0000,0000,,I'm sorry, but could you say that again?
+Dialogue: 0,0:06:55.62,0:06:58.13,PoT-Main,HORIO,0000,0000,0000,,I said we're out of all other kinds of meat—
+Dialogue: 0,0:06:58.13,0:06:59.75,PoT-Main,SANADA,0000,0000,0000,,Fool!
+Dialogue: 0,0:07:01.82,0:07:05.60,PoT-Main,SANADA,0000,0000,0000,,What am I supposed to eat if not meat?
+Dialogue: 0,0:07:05.60,0:07:07.73,PoT-Main,HORIO,0000,0000,0000,,P-Please calm down!
+Dialogue: 0,0:07:07.73,0:07:09.17,PoT-Main,,0000,0000,0000,,We just have to wait until the storm—
+Dialogue: 0,0:07:09.17,0:07:10.62,PoT-Main,,0000,0000,0000,,I can't wait!
+Dialogue: 0,0:07:10.62,0:07:12.84,PoT-Main,SANADA,0000,0000,0000,,I can't wait a single day!
+Dialogue: 0,0:07:13.12,0:07:14.76,PoT-Main,SANADA,0000,0000,0000,,You're kidding me!
+Dialogue: 0,0:07:14.92,0:07:17.18,PoT-Main,TANISHI,0000,0000,0000,,Rafute!
+Dialogue: 0,0:07:17.40,0:07:19.60,PoT-Main,OISHI,0000,0000,0000,,Meat juices!
+Dialogue: 0,0:07:27.35,0:07:28.18,PoT-Main,SANADA,0000,0000,0000,,Hey.
+Dialogue: 0,0:07:28.72,0:07:29.28,PoT-Main,HORIO,0000,0000,0000,,Yes?
+Dialogue: 0,0:07:30.14,0:07:32.45,PoT-Main,SANADA,0000,0000,0000,,What's in there?
+Dialogue: 0,0:07:35.31,0:07:38.37,PoT-Main,HORIO,0000,0000,0000,,Um, this is something Echizen asked me to...
+Dialogue: 0,0:07:39.13,0:07:41.29,PoT-Main,SANADA,0000,0000,0000,,It's not meat, is it?
+Dialogue: 0,0:07:43.04,0:07:45.00,PoT-Main,TANISHI,0000,0000,0000,,It smells like meat!
+Dialogue: 0,0:07:45.38,0:07:48.47,PoT-Main,HORIO,0000,0000,0000,,Of course not! This isn't meat!
+Dialogue: 0,0:07:48.79,0:07:50.34,PoT-Main,HORIO,0000,0000,0000,,It's just...
+Dialogue: 0,0:07:52.68,0:07:58.10,PoT-Internal/Flashback,HORIO,0000,0000,0000,,If I show them what's inside, \Nthey'll know immediately it's not meat.
+Dialogue: 0,0:07:58.64,0:08:04.06,PoT-Internal/Flashback,HORIO,0000,0000,0000,,But there'll be trouble if I let them see \Nwhat's in the bag now! Major trouble!
+Dialogue: 0,0:08:07.20,0:08:10.39,PoT-Main,SANADA,0000,0000,0000,,So it's true...
+Dialogue: 0,0:08:11.49,0:08:13.07,PoT-Main,KIRIHARA,0000,0000,0000,,Inside that bag is...
+Dialogue: 0,0:08:13.47,0:08:15.49,PoT-Main,OISHI,0000,0000,0000,,Meat juices!
+Dialogue: 0,0:08:16.55,0:08:17.75,PoT-Main,HORIO,0000,0000,0000,,Help!
+Dialogue: 0,0:08:17.75,0:08:20.33,PoT-Main,SANADA,0000,0000,0000,,After him! Don't let him escape!
+Dialogue: 0,0:08:20.33,0:08:21.61,PoT-Main,OISHI,0000,0000,0000,,Meat juices!
+Dialogue: 0,0:08:21.61,0:08:23.16,PoT-Main,TANISHI,0000,0000,0000,,Rafute!
+Dialogue: 0,0:08:32.39,0:08:34.16,PoT-Main,KIRIHARA,0000,0000,0000,,He ran this way!
+Dialogue: 0,0:08:38.53,0:08:39.60,PoT-Main,TANISHI,0000,0000,0000,,Rafute!
+Dialogue: 0,0:08:39.60,0:08:41.48,PoT-Main,OISHI,0000,0000,0000,,Meat juices!
+Dialogue: 0,0:08:43.97,0:08:45.34,PoT-Main,KITE,0000,0000,0000,,They're gone.
+Dialogue: 0,0:08:45.34,0:08:47.94,PoT-Main,HORIO,0000,0000,0000,,Thanks. You saved my hide.
+Dialogue: 0,0:08:51.20,0:08:55.14,PoT-Main,HORIO,0000,0000,0000,,Um, what do you think has gotten into them?
+Dialogue: 0,0:08:55.14,0:08:57.28,PoT-Main,HORIO,0000,0000,0000,,Even Sanada-san and Vice Captain Oishi...
+Dialogue: 0,0:08:57.95,0:09:01.81,PoT-Main,,0000,0000,0000,,This training camp does have almost everything,
+Dialogue: 0,0:09:01.81,0:09:03.92,PoT-Main,KITE,0000,0000,0000,,but it's not perfect.
+Dialogue: 0,0:09:05.65,0:09:08.56,PoT-Main,KITE,0000,0000,0000,,Despite all that the facility offers,
+Dialogue: 0,0:09:08.56,0:09:11.35,PoT-Main,KITE,0000,0000,0000,,it can't meet all needs.
+Dialogue: 0,0:09:11.35,0:09:17.40,PoT-Main,KITE,0000,0000,0000,,Much less if shipments are\Ndelayed by a storm, like now.
+Dialogue: 0,0:09:12.38,0:09:18.30,closed,TEXT,0000,0000,0000,,Road Closed
+Dialogue: 0,0:09:18.75,0:09:22.89,PoT-Main,KITE,0000,0000,0000,,This lodge, surrounded by mountains, \Nis practically inaccessible.
+Dialogue: 0,0:09:22.89,0:09:27.55,PoT-Main,KITE,0000,0000,0000,,The people trapped here will grow so \Ndesperate for the limited food supplies,
+Dialogue: 0,0:09:27.55,0:09:32.15,PoT-Main,KITE,0000,0000,0000,,they'll lose trust in each other and \Neventually be reduced to ugly conflicts...
+Dialogue: 0,0:09:32.33,0:09:34.33,PoT-Main,HORIO,0000,0000,0000,,Surely you're exaggerating.
+Dialogue: 0,0:09:34.33,0:09:37.47,PoT-Main,KITE,0000,0000,0000,,You saw their eyes, didn't you?
+Dialogue: 0,0:09:41.27,0:09:42.87,PoT-Main,KITE,0000,0000,0000,,By the way, Horio-kun,
+Dialogue: 0,0:09:43.49,0:09:45.25,PoT-Main,,0000,0000,0000,,what's in that bag?
+Dialogue: 0,0:09:45.58,0:09:48.67,PoT-Main,HORIO,0000,0000,0000,,Th-There's no meat in here! It's just...
+Dialogue: 0,0:09:50.44,0:09:51.59,PoT-Main,KITE,0000,0000,0000,,Just?
+Dialogue: 0,0:09:52.86,0:09:54.50,PoT-Main,HORI,0000,0000,0000,,Um...
+Dialogue: 0,0:09:56.05,0:09:57.51,PoT-Main,KITE,0000,0000,0000,,Well, no matter.
+Dialogue: 0,0:09:57.88,0:10:01.98,PoT-Main,KITE,0000,0000,0000,,I'm not interested in what \Nyou have in your bag.
+Dialogue: 0,0:10:03.42,0:10:04.68,PoT-Main,HORIO,0000,0000,0000,,Sorry.
+Dialogue: 0,0:10:06.60,0:10:10.52,bath,TEXT,0000,0000,0000,,Large Bath
+Dialogue: 0,0:10:07.58,0:10:10.52,PoT-Main,HORIO,0000,0000,0000,,Hey, maybe Echizen's in the bath.
+Dialogue: 0,0:10:11.00,0:10:13.44,PoT-Main,KITE,0000,0000,0000,,Wait! It's dangerous in there!
+Dialogue: 0,0:10:16.29,0:10:18.86,PoT-Main,AKUTSU,0000,0000,0000,,Damn that Horio,
+Dialogue: 0,0:10:18.86,0:10:21.55,PoT-Main,,0000,0000,0000,,keeping all the Mont Blanc to himself...
+Dialogue: 0,0:10:21.55,0:10:23.28,PoT-Main,AKUTSU,0000,0000,0000,,He'll pay for this once I find him.
+Dialogue: 0,0:10:25.48,0:10:27.66,PoT-Main,HORIO,0000,0000,0000,,H-Huh?
+Dialogue: 0,0:10:28.89,0:10:31.00,PoT-Main,KINTARO,0000,0000,0000,,Horio won't get away with this!
+Dialogue: 0,0:10:31.00,0:10:34.38,PoT-Main,KINTARO,0000,0000,0000,,He's hoarding all my takoyaki octopus!
+Dialogue: 0,0:10:37.29,0:10:38.76,PoT-Main,HORIO,0000,0000,0000,,Why?
+Dialogue: 0,0:10:40.02,0:10:46.68,PoT-Main,INUI,0000,0000,0000,,Horio won't give us the ingredients because \Nhe fears our special juice, Professor.
+Dialogue: 0,0:10:46.99,0:10:48.02,PoT-Main,YANAGI,0000,0000,0000,,The fool.
+Dialogue: 0,0:10:48.60,0:10:53.61,PoT-Main,YANAGI,0000,0000,0000,,He doesn't know we've already developed \Na sample of our new recipe.
+Dialogue: 0,0:10:53.88,0:10:59.30,PoT-Main,YANAGI,0000,0000,0000,,It looks like Horio-kun will have to \Nbe our first test subject, Doctor.
+Dialogue: 0,0:11:01.66,0:11:04.57,PoT-Main,HORIO,0000,0000,0000,,Why is this happening?
+Dialogue: 0,0:11:05.10,0:11:09.87,PoT-Main,KITE,0000,0000,0000,,Human desire is a deeply sinful thing.
+Dialogue: 0,0:11:09.87,0:11:12.00,PoT-Main,HORIO,0000,0000,0000,,Human desire?
+Dialogue: 0,0:11:12.76,0:11:18.44,PoT-Main,KITE,0000,0000,0000,,Those who desire meat believe \Nyou carry meat in your bag.
+Dialogue: 0,0:11:18.44,0:11:21.72,PoT-Main,KITE,0000,0000,0000,,He who hungers for Mont Blanc \Nbelieves it's Mont Blanc.
+Dialogue: 0,0:11:22.25,0:11:26.80,PoT-Main,KITE,0000,0000,0000,,He whose mind is full of thoughts \Nof takoyaki believes it's takoyaki.
+Dialogue: 0,0:11:29.03,0:11:30.06,PoT-Main,KITE,0000,0000,0000,,And...
+Dialogue: 0,0:11:31.41,0:11:33.98,PoT-Main,KAI,0000,0000,0000,,It's gotta be bitter melon.
+Dialogue: 0,0:11:34.39,0:11:41.12,PoT-Main,HIRAKOBA,0000,0000,0000,,Yeah. Eishiroh was secretly planning \Nsomething with Seigaku's Horio.
+Dialogue: 0,0:11:41.12,0:11:44.91,PoT-Main,KAI,0000,0000,0000,,And I felt so much better with all the \Nbitter melon gone from the lodge...
+Dialogue: 0,0:11:45.27,0:11:51.83,PoT-Main,HIRAKOBA,0000,0000,0000,,Knowing him, he probably sneaked in \Nsome bitter melon to torment us again.
+Dialogue: 0,0:11:53.73,0:11:55.80,PoT-Main,KITE,0000,0000,0000,,I'll force feed you bitter melon.
+Dialogue: 0,0:11:57.14,0:11:58.79,PoT-Main,HIRAKOBA,0000,0000,0000,,He won't get away with it!
+Dialogue: 0,0:11:58.79,0:12:00.01,PoT-Main,KAI,0000,0000,0000,,Yeah!
+Dialogue: 0,0:12:04.46,0:12:05.72,PoT-Main,HORIO,0000,0000,0000,,Where are we?
+Dialogue: 0,0:12:11.51,0:12:13.27,PoT-Main,HORIO,0000,0000,0000,,It can't be....
+Dialogue: 0,0:12:13.27,0:12:16.48,PoT-Main,HORIO,0000,0000,0000,,There's a room in this lodge \Nthat I didn't know about?
+Dialogue: 0,0:12:17.01,0:12:20.90,PoT-Main,KITE,0000,0000,0000,,It looks like some spare workout machines.
+Dialogue: 0,0:12:21.56,0:12:26.32,PoT-Main,HORIO,0000,0000,0000,,But for spares, they look really worn.
+Dialogue: 0,0:12:28.82,0:12:32.16,PoT-Main,HORIO,0000,0000,0000,,The weight on this one is unbelievable!
+Dialogue: 0,0:12:32.65,0:12:36.02,PoT-Main,HORIO,0000,0000,0000,,Who the heck is using these to train?
+Dialogue: 0,0:12:36.02,0:12:38.88,PoT-Main,MAN,0000,0000,0000,,We've fallen rather far behind schedule.
+Dialogue: 0,0:12:39.81,0:12:42.97,PoT-Main,MAN,0000,0000,0000,,Well, with this storm, we couldn't help it.
+Dialogue: 0,0:12:42.97,0:12:45.26,PoT-Main,MAN,0000,0000,0000,,It seems to have settled down at the airport.
+Dialogue: 0,0:12:45.72,0:12:47.63,PoT-Main,MAN,0000,0000,0000,,They'll probably arrive by tomorrow morning.
+Dialogue: 0,0:12:48.68,0:12:52.29,PoT-Main,KITE,0000,0000,0000,,Looks like the food should arrive tomorrow.
+Dialogue: 0,0:12:54.86,0:12:56.10,PoT-Internal/Flashback,HORIO,0000,0000,0000,,No...
+Dialogue: 0,0:12:57.00,0:12:59.97,PoT-Internal/Flashback,HORIO,0000,0000,0000,,None of the food deliveries are by air.
+Dialogue: 0,0:12:59.97,0:13:02.52,PoT-Internal/Flashback,HORIO,0000,0000,0000,,They weren't talking about food.
+Dialogue: 0,0:13:02.52,0:13:04.50,PoT-Internal/Flashback,HORIO,0000,0000,0000,,Then what...
+Dialogue: 0,0:13:07.15,0:13:09.25,PoT-Main,KITE,0000,0000,0000,,Things have finally calmed down.
+Dialogue: 0,0:13:09.25,0:13:10.70,PoT-Main,HORIO,0000,0000,0000,,K-Kite-san?
+Dialogue: 0,0:13:11.53,0:13:13.14,PoT-Main,KITE,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:13:13.14,0:13:15.29,PoT-Main,KITE,0000,0000,0000,,No one else will bother us.
+Dialogue: 0,0:13:15.90,0:13:19.04,PoT-Main,HORIO,0000,0000,0000,,What? Kite-san, are you...
+Dialogue: 0,0:13:29.23,0:13:31.60,PoT-Main,HORIO,0000,0000,0000,,Wh-What are you doing, Kite-san?
+Dialogue: 0,0:13:33.91,0:13:36.14,PoT-Main,KITE,0000,0000,0000,,You're quite nimble, aren't you?
+Dialogue: 0,0:13:36.86,0:13:39.96,PoT-Main,HORIO,0000,0000,0000,,Kite-san, don't tell me you're also...
+Dialogue: 0,0:13:39.96,0:13:42.57,PoT-Main,KITE,0000,0000,0000,,I know, Horio-kun...
+Dialogue: 0,0:13:42.73,0:13:45.57,PoT-Main,HORIO,0000,0000,0000,,that you have bitter melon in your bag.
+Dialogue: 0,0:13:45.91,0:13:47.23,PoT-Main,,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:13:47.23,0:13:49.12,PoT-Main,HORIO,0000,0000,0000,,It's not bitter melon!
+Dialogue: 0,0:13:49.12,0:13:50.37,PoT-Main,KITE,0000,0000,0000,,Now...
+Dialogue: 0,0:13:50.37,0:13:53.03,PoT-Main,KITE,0000,0000,0000,,Hand over that bitter melon!
+Dialogue: 0,0:13:54.44,0:13:56.00,PoT-Main,KITE,0000,0000,0000,,You won't escape!
+Dialogue: 0,0:13:57.12,0:13:59.32,PoT-Main,DAN,0000,0000,0000,,Horio-kun's late.
+Dialogue: 0,0:13:59.32,0:14:02.38,PoT-Main,SHIITA,0000,0000,0000,,Maybe he still hasn't found Echizen-kun.
+Dialogue: 0,0:14:05.62,0:14:06.78,PoT-Main,SHIITA,0000,0000,0000,,Horio-kun?
+Dialogue: 0,0:14:08.28,0:14:10.14,PoT-Main,HIRAKOBA,0000,0000,0000,,That's as far as you go, Eishiroh!
+Dialogue: 0,0:14:10.14,0:14:12.35,PoT-Main,KAI,0000,0000,0000,,We won't let you have this bitter melon!
+Dialogue: 0,0:14:12.63,0:14:14.00,PoT-Main,KITE,0000,0000,0000,,I see...
+Dialogue: 0,0:14:14.77,0:14:18.85,PoT-Main,KITE,0000,0000,0000,,Some people struggle without \Nthe object of their desire.
+Dialogue: 0,0:14:18.85,0:14:22.27,PoT-Main,KITE,0000,0000,0000,,But others are glad to be without it.
+Dialogue: 0,0:14:24.04,0:14:27.19,PoT-Main,KITE,0000,0000,0000,,Move. Otherwise...
+Dialogue: 0,0:14:27.48,0:14:28.99,PoT-Main,KITE,0000,0000,0000,,I'll force feed you bitter melon!
+Dialogue: 0,0:14:29.60,0:14:31.16,PoT-Main,HIRAKOBA,0000,0000,0000,,Hide!
+Dialogue: 0,0:14:35.85,0:14:37.37,PoT-Main,KAI,0000,0000,0000,,Viking Horn!
+Dialogue: 0,0:14:38.26,0:14:41.58,PoT-Main,KITE,0000,0000,0000,,Stop throwing pillows, Kai-kun.
+Dialogue: 0,0:14:41.58,0:14:44.29,PoT-Main,KITE,0000,0000,0000,,You're acting like a child.
+Dialogue: 0,0:14:46.91,0:14:48.17,PoT-Main,AKUTSU,0000,0000,0000,,Was it you?
+Dialogue: 0,0:14:49.08,0:14:52.14,PoT-Main,AKUTSU,0000,0000,0000,,Did you steal my Mont Blanc?
+Dialogue: 0,0:15:01.51,0:15:04.56,PoT-Main,AKUTSU,0000,0000,0000,,Where is my Mont Blanc?!
+Dialogue: 0,0:15:04.75,0:15:07.48,PoT-Main,AKUTSU,0000,0000,0000,,My Mont Blanc!
+Dialogue: 0,0:15:08.27,0:15:11.64,PoT-Main,SHIITA,0000,0000,0000,,Akutsu-senpai is even wilder than usual.
+Dialogue: 0,0:15:11.64,0:15:13.99,PoT-Main,,0000,0000,0000,,What on earth happened?
+Dialogue: 0,0:15:13.99,0:15:16.91,PoT-Main,HORIO,0000,0000,0000,,I have no idea.
+Dialogue: 0,0:15:18.58,0:15:22.00,PoT-Main,KINTARO,0000,0000,0000,,The takoyaki octopus is mine!
+Dialogue: 0,0:15:28.67,0:15:29.90,PoT-Main,KIRIHARA,0000,0000,0000,,Hey.
+Dialogue: 0,0:15:30.76,0:15:33.68,PoT-Main,KIRIHARA,0000,0000,0000,,Who are you calling an octopus?!
+Dialogue: 0,0:15:34.66,0:15:36.66,PoT-Main,SANADA,0000,0000,0000,,Listen up, people!
+Dialogue: 0,0:15:37.86,0:15:40.36,PoT-Main,SANADA,0000,0000,0000,,This is our new battle!
+Dialogue: 0,0:15:40.71,0:15:45.10,PoT-Main,SANADA,0000,0000,0000,,We'll beat every last man \Nwho would steal our meat
+Dialogue: 0,0:15:45.10,0:15:47.02,PoT-Main,,0000,0000,0000,,and eat our fill!
+Dialogue: 0,0:15:47.79,0:15:48.89,PoT-Main,SANADA,0000,0000,0000,,Got it?
+Dialogue: 0,0:15:48.89,0:15:50.94,PoT-Main,SANADA,0000,0000,0000,,Get every last one!
+Dialogue: 0,0:15:51.69,0:15:54.36,PoT-Main,OISHI,0000,0000,0000,,I won't leave a single drop of meat juice behind!
+Dialogue: 0,0:15:54.53,0:15:57.78,PoT-Main,TANISHI,0000,0000,0000,,The rafute is mine!
+Dialogue: 0,0:15:58.05,0:16:01.20,PoT-Main,SANADA,0000,0000,0000,,We will eat meat!
+Dialogue: 0,0:16:01.20,0:16:02.62,PoT-Main,OISHI,0000,0000,0000,,Meat juices!
+Dialogue: 0,0:16:02.62,0:16:04.04,PoT-Main,TANISHI,0000,0000,0000,,Rafute!
+Dialogue: 0,0:16:09.80,0:16:11.76,PoT-Main,KINTARO,0000,0000,0000,,I'm getting excited!
+Dialogue: 0,0:16:12.42,0:16:14.84,PoT-Main,HORIO,0000,0000,0000,,We should run while we can!
+Dialogue: 0,0:16:25.09,0:16:29.34,PoT-Main,ATOBE,0000,0000,0000,,I wondered why the chateaubriand \Nsteak I ordered still hadn't arrived.
+Dialogue: 0,0:16:29.34,0:16:31.99,PoT-Main,,0000,0000,0000,,I never would've imagined \Nsomeone had stolen it.
+Dialogue: 0,0:16:32.72,0:16:35.54,PoT-Main,ATOBE,0000,0000,0000,,Kabaji, handle the weaklings.
+Dialogue: 0,0:16:37.75,0:16:42.44,PoT-Main,NIOU,0000,0000,0000,,Kabaji, show no mercy to those \Nwho stole my yakiniku...
+Dialogue: 0,0:16:42.83,0:16:43.91,PoT-Main,,0000,0000,0000,,Puri.
+Dialogue: 0,0:16:43.91,0:16:44.83,PoT-Main,KABAJI,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:16:45.33,0:16:46.31,PoT-Main,ATOBE,0000,0000,0000,,What?
+Dialogue: 0,0:16:52.72,0:16:56.01,PoT-Main,HORIO,0000,0000,0000,,He's controlling him even \Nthough he's unconscious?
+Dialogue: 0,0:16:56.42,0:16:58.99,PoT-Main,HORIO,0000,0000,0000,,...is probably what Captain \NTezuka would say here!
+Dialogue: 0,0:16:59.94,0:17:02.22,PoT-Main,GIN,0000,0000,0000,,Hadokyu 12!
+Dialogue: 0,0:17:04.39,0:17:06.34,PoT-Main,KAWAMURA,0000,0000,0000,,Burning!
+Dialogue: 0,0:17:09.87,0:17:12.78,PoT-Main,YUKIMURA,0000,0000,0000,,All of you are moving horribly.
+Dialogue: 0,0:17:15.06,0:17:17.78,PoT-Main,SANADA,0000,0000,0000,,Ham and sausage are not enough!
+Dialogue: 0,0:17:18.72,0:17:19.71,PoT-Main,SANADA,0000,0000,0000,,We can't...
+Dialogue: 0,0:17:19.91,0:17:22.87,PoT-Main,SANADA,0000,0000,0000,,We can't allow ourselves to lose here!
+Dialogue: 0,0:17:22.83,0:17:26.12,fuurinka,TEXT,0000,0000,0000,,{\fad(1107,1)}Fu Rin Ka
+Dialogue: 0,0:17:24.33,0:17:26.12,fuurinka,TEXT,0000,0000,0000,,{\fad(1109,1)}In Zan Rai
+Dialogue: 0,0:17:26.47,0:17:29.36,PoT-Main,HORIO,0000,0000,0000,,It's his Fu Rin Ka In Zan Rai!
+Dialogue: 0,0:17:29.36,0:17:30.66,PoT-Main,HORIO,0000,0000,0000,,No, wait!
+Dialogue: 0,0:17:30.66,0:17:33.80,PoT-Main,HORIO,0000,0000,0000,,It's Fu Rin Ka In Zan Rai... Niku {\i1}(Meat){\i0}!
+Dialogue: 0,0:17:32.55,0:17:35.09,fuurinka,TEXT,0000,0000,0000,,{\fad(1,308)}Fu Rin Ka In Zan Rai
+Dialogue: 0,0:17:32.55,0:17:35.09,fuurinka,TEXT,0000,0000,0000,,{\fad(1,308)}Niku
+Dialogue: 0,0:17:53.21,0:17:55.72,PoT-Main,KAI,0000,0000,0000,,Hey, there's a drink here.
+Dialogue: 0,0:18:04.22,0:18:06.00,PoT-Main,HORIO,0000,0000,0000,,Wh-What's going on?
+Dialogue: 0,0:18:06.74,0:18:09.50,PoT-Main,INUI,0000,0000,0000,,I'd like you guys to drink it, too.
+Dialogue: 0,0:18:10.75,0:18:13.09,PoT-Main,INUI,0000,0000,0000,,Our new health drink.
+Dialogue: 0,0:18:13.46,0:18:14.42,PoT-Main,INUI,0000,0000,0000,,We call it...
+Dialogue: 0,0:18:14.42,0:18:16.34,dakimakura,TEXT,0000,0000,0000,,Da{\c&H5D3556&}ki{\c&H894854&}ma{\c&H81694B&}kura\N{\i1}{\c&H3E5F50&}(Bo{\c&H5D3556&}dy {\c&H894854&}Pil{\c&H81694B&}low)
+Dialogue: 0,0:18:14.42,0:18:16.34,dakimakura2,TEXT,0000,0000,0000,,Snake\N{\c&H5D3556&}Demon\N{\c&H894854&}Evil\N{\c&H81694B&}Devouring
+Dialogue: 0,0:18:14.90,0:18:16.34,PoT-Main,INUI,0000,0000,0000,,"Dakimakura."
+Dialogue: 0,0:18:17.28,0:18:19.91,PoT-Main,YANAGI,0000,0000,0000,,Once you surrender to its flavor,
+Dialogue: 0,0:18:19.91,0:18:21.76,PoT-Main,,0000,0000,0000,,you're off to dream land.
+Dialogue: 0,0:18:22.67,0:18:25.43,PoT-Main,HORIO,0000,0000,0000,,I-Inui-senpai and Yanagi-san...
+Dialogue: 0,0:18:25.89,0:18:26.85,PoT-Main,INUI,0000,0000,0000,,There's also...
+Dialogue: 0,0:18:26.85,0:18:28.27,dakimakura,TEXT,0000,0000,0000,,{\c&HBDAC75&}Hi{\c&HCD80B9&}za{\c&HBD358B&}ma{\c&HB06A4F&}kura \N{\c&HBDAC75&}(L{\c&HCD80B9&}ap {\c&HBD358B&}Pil{\c&HB06A4F&}low)
+Dialogue: 0,0:18:26.85,0:18:28.27,dakimakura3,TEXT,0000,0000,0000,,{\c&HBDAC75&}Hidden\N{\c&HCD80B9&}(Yak)sha\N{\c&HBD358B&}Evil\N{\c&HB06A4F&}Devouring
+Dialogue: 0,0:18:27.15,0:18:28.27,PoT-Main,,0000,0000,0000,,"Hizamakura" and...
+Dialogue: 0,0:18:28.27,0:18:30.19,dakimakura,TEXT,0000,0000,0000,,{\c&HD0AECC&}U{\c&H58A4B6&}de{\c&HAC66C0&}ma{\c&H763B81&}kura \N{\c&HD0AECC&}(A{\c&H58A4B6&}rm {\c&HAC66C0&}Pil{\c&H763B81&}low)
+Dialogue: 0,0:18:28.27,0:18:30.19,dakimakura2,TEXT,0000,0000,0000,,{\c&HD0AECC&}Festering\N{\c&H58A4B6&}Lees\N{\c&HAC66C0&}Evil\N{\c&H763B81&}Devouring
+Dialogue: 0,0:18:28.90,0:18:30.19,PoT-Main,,0000,0000,0000,,"Udemakura."
+Dialogue: 0,0:18:30.83,0:18:31.90,PoT-Main,INUI,0000,0000,0000,,Which would you like?
+Dialogue: 0,0:18:31.90,0:18:35.41,PoT-Main,HORIO,0000,0000,0000,,Uh... We'll pass for now.
+Dialogue: 0,0:18:35.41,0:18:37.38,PoT-Main,INUI,0000,0000,0000,,Don't be that way.
+Dialogue: 0,0:18:38.23,0:18:39.15,PoT-Main,INUI,0000,0000,0000,,Come!
+Dialogue: 0,0:18:41.77,0:18:43.49,PoT-Main,KINTARO,0000,0000,0000,,Here I come!
+Dialogue: 0,0:18:45.11,0:18:49.83,PoT-Main,KINTARO,0000,0000,0000,,Transcendent Ultra Great \NDelicious Mountain Storm!
+Dialogue: 0,0:19:06.14,0:19:07.52,PoT-Main,HORIO,0000,0000,0000,,Echizen!
+Dialogue: 0,0:19:11.95,0:19:13.77,PoT-Main,HORIO,0000,0000,0000,,I finally found you.
+Dialogue: 0,0:19:14.36,0:19:17.15,PoT-Main,HORIO,0000,0000,0000,,Where were you last night?
+Dialogue: 0,0:19:17.46,0:19:18.78,PoT-Main,RYOMA,0000,0000,0000,,Last night?
+Dialogue: 0,0:19:19.52,0:19:20.66,PoT-Main,RYOMA,0000,0000,0000,,Yesterday,
+Dialogue: 0,0:19:21.23,0:19:22.84,PoT-Main,RYOMA,0000,0000,0000,,after training,
+Dialogue: 0,0:19:22.84,0:19:24.87,PoT-Main,,0000,0000,0000,,I had dinner in the cafeteria,
+Dialogue: 0,0:19:25.30,0:19:26.63,PoT-Main,,0000,0000,0000,,had a bath,
+Dialogue: 0,0:19:27.17,0:19:28.41,PoT-Main,,0000,0000,0000,,and went to bed.
+Dialogue: 0,0:19:29.72,0:19:31.62,PoT-Main,,0000,0000,0000,,What the heck?
+Dialogue: 0,0:19:31.99,0:19:34.20,PoT-Main,HORIO,0000,0000,0000,,Because of this stuff you asked for,
+Dialogue: 0,0:19:34.20,0:19:36.36,PoT-Main,,0000,0000,0000,,I had a terrible night!
+Dialogue: 0,0:19:40.77,0:19:42.18,PoT-Main,RYOMA,0000,0000,0000,,Hey, it's Ponta.
+Dialogue: 0,0:19:42.62,0:19:43.70,PoT-Main,RYOMA,0000,0000,0000,,Thanks.
+Dialogue: 0,0:19:44.36,0:19:49.22,PoT-Main,RYOMA,0000,0000,0000,,They didn't have any in America, \Nand I was dying to drink some.
+Dialogue: 0,0:19:50.53,0:19:51.10,PoT-Main,RYOMA,0000,0000,0000,,What's this?
+Dialogue: 0,0:19:51.43,0:19:53.52,notebook,TEXT,0000,0000,0000,,Horio Notebook
+Dialogue: 0,0:19:52.36,0:19:53.52,PoT-Main,RYOMA,0000,0000,0000,,"Horio Notebook"?
+Dialogue: 0,0:19:54.09,0:19:56.17,PoT-Main,HORIO,0000,0000,0000,,Don't! Don't look!
+Dialogue: 0,0:19:56.17,0:19:57.20,PoT-Main,RYOMA,0000,0000,0000,,Huh...
+Dialogue: 0,0:19:57.71,0:19:59.10,PoT-Main,RYOMA,0000,0000,0000,,You've done your research.
+Dialogue: 0,0:20:00.42,0:20:02.08,PoT-Main,HORIO,0000,0000,0000,,Just give it back!
+Dialogue: 0,0:20:02.08,0:20:03.89,PoT-Main,RYOMA,0000,0000,0000,,It's nothing to hide.
+Dialogue: 0,0:20:04.82,0:20:05.48,PoT-Main,RYOMA,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:06.04,0:20:06.82,PoT-Main,RYOMA,0000,0000,0000,,What's this?
+Dialogue: 0,0:20:08.18,0:20:15.54,PoT-Main,RYOMA,0000,0000,0000,,"Rikkai's Sanada-san always... \Nhis... before he takes a bath."
+Dialogue: 0,0:20:15.54,0:20:20.71,PoT-Main,RYOMA,0000,0000,0000,,"Atobe-san loves to... \Nwith... after he eats."
+Dialogue: 0,0:20:22.39,0:20:24.88,PoT-Main,RYOMA,0000,0000,0000,,You really did your research.
+Dialogue: 0,0:20:25.19,0:20:28.46,PoT-Main,HORIO,0000,0000,0000,,Please! Don't tell the guys!
+Dialogue: 0,0:20:28.46,0:20:30.27,PoT-Main,MAN,0000,0000,0000,,Good morning.
+Dialogue: 0,0:20:31.02,0:20:33.80,PoT-Main,MAN,0000,0000,0000,,It's time to wake up.
+Dialogue: 0,0:20:33.80,0:20:37.90,PoT-Main,MAN,0000,0000,0000,,Get ready immediately and \Nbegin your morning training.
+Dialogue: 0,0:20:39.14,0:20:40.90,PoT-Main,KINTARO,0000,0000,0000,,Takoyaki!
+Dialogue: 0,0:20:43.18,0:20:45.66,PoT-Main,YANAGI,0000,0000,0000,,Pitiful, Sadaharu.
+Dialogue: 0,0:20:48.88,0:20:51.66,PoT-Main,HORIO,0000,0000,0000,,It's morning already.
+Dialogue: 0,0:20:51.92,0:20:53.68,PoT-Main,RYOMA,0000,0000,0000,,Hey, what's this?
+Dialogue: 0,0:20:54.52,0:20:57.54,PoT-Main,HORIO,0000,0000,0000,,That's some mysterious information I acquired.
+Dialogue: 0,0:20:57.54,0:20:59.13,notebook 2,TEXT,0000,0000,0000,,Found unknown names on list!
+Dialogue: 0,0:20:59.13,0:21:02.05,notebook 2,TEXT,0000,0000,0000,,Coaches are planning a new event.
+Dialogue: 0,0:21:02.05,0:21:03.17,notebook 2,TEXT,0000,0000,0000,,Plans to choose the top 20 soon?
+Dialogue: 0,0:21:02.74,0:21:04.97,PoT-Main,HORIO,0000,0000,0000,,I have no idea what it's about.
+Dialogue: 0,0:21:03.97,0:21:04.97,notebook 2,TEXT,0000,0000,0000,,Discovery!
+Dialogue: 0,0:21:03.97,0:21:04.97,notebook 2,TEXT,0000,0000,0000,,20 unused empty rooms.
+Dialogue: 0,0:21:08.28,0:21:09.51,PoT-Main,RYOMA,0000,0000,0000,,I see.
+Dialogue: 0,0:21:09.93,0:21:11.43,PoT-Main,,0000,0000,0000,,So that's how it is.
+Dialogue: 0,0:21:11.92,0:21:14.07,PoT-Main,HORIO,0000,0000,0000,,Huh? What is it, Echizen?
+Dialogue: 0,0:21:14.07,0:21:15.88,PoT-Main,HORIO,0000,0000,0000,,What did you figure out?
+Dialogue: 0,0:21:20.13,0:21:24.15,PoT-Main,RYOMA,0000,0000,0000,,That there are even stronger guys here.
+Dialogue: 0,0:21:27.19,0:21:28.47,PoT-Main,HORIO,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:21:32.44,0:21:33.67,PoT-Main,RYOMA,0000,0000,0000,,Huh...
+Dialogue: 0,0:21:35.39,0:21:36.86,PoT-Main,RYOMA,0000,0000,0000,,Sounds interesting.
+

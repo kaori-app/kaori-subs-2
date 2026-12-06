@@ -1,0 +1,108 @@
+[Script Info]
+Title: English (US)
+Original Script: gonzo  [http://www.crunchyroll.com/user/gonzo]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+Style: DefaultLow,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.02,0:01:00.08,Default,,0000,0000,0000,,COPIHAN EP 1 "Tsugayama Yuzuki"
+Dialogue: 0,0:01:00.08,0:02:00.14,Default,,0000,0000,0000,,[op]
+Dialogue: 0,0:00:00.02,0:01:00.08,Default,MALE ANNOUNCER,0000,0000,0000,,[ed]
+Dialogue: 0,0:01:00.08,0:01:05.05,Default,SIGN,0000,0000,0000,,May 21st 2034\N9:14 AM
+Dialogue: 0,0:01:18.31,0:01:19.99,Default,YUZUKI,0000,0000,0000,,Ma'am, good morning.
+Dialogue: 0,0:01:19.99,0:01:21.73,Default,LADY,0000,0000,0000,,Oh, Yuzuki-chan.
+Dialogue: 0,0:01:21.73,0:01:23.62,Default,LADY,0000,0000,0000,,But it's a Sunday. Are you \Nhelping out a team again?
+Dialogue: 0,0:01:23.62,0:01:24.91,Default,YUZUKI,0000,0000,0000,,Yup.
+Dialogue: 0,0:01:25.21,0:01:27.54,Default,LADY,0000,0000,0000,,Then have this. Good luck.
+Dialogue: 0,0:01:28.60,0:01:30.21,Default,YUZUKI,0000,0000,0000,,Thanks, ma'am.
+Dialogue: 0,0:01:30.21,0:01:33.67,Default,YUZUKI,0000,0000,0000,,I'd better show them what I can do.
+Dialogue: 0,0:01:33.67,0:01:37.73,Default,YUZUKI,0000,0000,0000,,After all, I never lose, \Nnot even against boys.
+Dialogue: 0,0:01:44.72,0:01:46.51,Default,BOY A,0000,0000,0000,,Tsugayama, we can see your panties!
+Dialogue: 0,0:01:46.51,0:01:48.27,Default,BOY B,0000,0000,0000,,Nice blue panties!
+Dialogue: 0,0:01:48.27,0:01:50.27,Default,YUZUKI,0000,0000,0000,,You pervs!
+Dialogue: 0,0:01:56.88,0:01:58.95,Default,YUZUKI,0000,0000,0000,,Justice always prevails!
+Dialogue: 0,0:02:10.00,0:02:12.21,Default,PLAYER A,0000,0000,0000,,Tsugayama, we've been waiting for you.
+Dialogue: 0,0:02:12.62,0:02:14.31,Default,YUZUKI,0000,0000,0000,,You can count on me.
+Dialogue: 0,0:02:14.82,0:02:17.92,OS,SIGN,0000,0000,0000,,{\pos(164,170)\frz352.548}Sakeshihire
+Dialogue: 0,0:02:14.82,0:02:17.92,Default,SIGN,0000,0000,0000,,{\frz352.548\pos(146,301)}Kumashite
+Dialogue: 0,0:02:14.96,0:02:16.44,Default,REF,0000,0000,0000,,Both teams, bow!
+Dialogue: 0,0:02:16.44,0:02:17.92,Default,ALL,0000,0000,0000,,Let's have a good game!
+Dialogue: 0,0:02:18.58,0:02:20.98,Default,STUDENT A,0000,0000,0000,,Hey, they've got a girl on their team.
+Dialogue: 0,0:02:20.98,0:02:23.83,Default,STUDENT B,0000,0000,0000,,Seriously? Maybe she's just \Nthere to make up the numbers.
+Dialogue: 0,0:02:27.06,0:02:28.77,Default,SAYA,0000,0000,0000,,It's time to play ball.
+Dialogue: 0,0:02:28.77,0:02:31.32,Default,SAYA,0000,0000,0000,,It's Kumashite High School \Nversus Sakeshihire High School.
+Dialogue: 0,0:02:31.32,0:02:34.73,Default,SAYA,0000,0000,0000,,Commentary will be provided by Kumashite \NHigh School's afternoon angel, Mihashira Saya...
+Dialogue: 0,0:02:34.73,0:02:36.53,Default,SAYU,0000,0000,0000,,And Sayu.
+Dialogue: 0,0:02:36.53,0:02:41.49,Default,SAYA,0000,0000,0000,,Sayu-san, wouldn't you agree the focus \Nof today's game is undoubtedly the
+Dialogue: 0,0:02:41.49,0:02:44.37,Default,,0000,0000,0000,,first-year brought in to \Nhelp, Tsugayama Yuzuki-san?
+Dialogue: 0,0:02:44.37,0:02:45.61,Default,SAYU,0000,0000,0000,,You're right.
+Dialogue: 0,0:02:45.61,0:02:47.55,Default,,0000,0000,0000,,By the way, Tsugayama-san is our classmate.
+Dialogue: 0,0:02:47.55,0:02:53.13,Default,SAYU,0000,0000,0000,,She's the younger sister of \Nthird-year Asagi-oneesama.
+Dialogue: 0,0:02:55.55,0:02:59.92,Default,SAYU,0000,0000,0000,,#1, pitcher Tsubota-kun.... kun... kun...
+Dialogue: 0,0:03:00.32,0:03:02.59,Default,YUZUKI,0000,0000,0000,,Bring it on.
+Dialogue: 0,0:03:03.13,0:03:06.86,Default,SAYA,0000,0000,0000,,Pitcher Ouchi-kun has thrown the first pitch.
+Dialogue: 0,0:03:06.86,0:03:07.80,Default,SAYA,0000,0000,0000,,It's off the handle.
+Dialogue: 0,0:03:07.80,0:03:09.39,Default,SAYA,0000,0000,0000,,It's a short grounder.
+Dialogue: 0,0:03:09.39,0:03:12.05,Default,SAYU,0000,0000,0000,,Tsugayama-san calmly scoops \Nit up, and he's out.
+Dialogue: 0,0:03:12.05,0:03:14.13,Default,THIRD,0000,0000,0000,,Tsugayama, nice catch.
+Dialogue: 0,0:03:14.13,0:03:15.82,Default,YUZUKI,0000,0000,0000,,Piece of cake.
+Dialogue: 0,0:03:17.10,0:03:19.87,Default,KUWAHARA,0000,0000,0000,,Hey, Yuzuki's playing.
+Dialogue: 0,0:03:19.87,0:03:22.46,Default,KUWAHARA,0000,0000,0000,,Follow your future to a brilliant dream!
+Dialogue: 0,0:03:22.46,0:03:23.30,Default,KUWAHARA,0000,0000,0000,,No, wait.
+Dialogue: 0,0:03:23.30,0:03:25.73,Default,KUWAHARA,0000,0000,0000,,Follow your dreams to a brilliant future?
+Dialogue: 0,0:03:25.73,0:03:27.20,Default,KUWAHARA,0000,0000,0000,,Which is it?
+Dialogue: 0,0:03:27.20,0:03:31.41,Default,SAYA,0000,0000,0000,,Sakeshihire finishes the top \Nof the first without any runs.
+Dialogue: 0,0:03:27.22,0:03:31.40,OS,SIGN,0000,0000,0000,,{\frz352.548\pos(161,167)}Sakeshihire
+Dialogue: 0,0:03:27.22,0:03:31.40,OS,SIGN,0000,0000,0000,,{\pos(143,285)\frz352.846}Kumashite
+Dialogue: 0,0:03:31.41,0:03:35.25,Default,SAYA,0000,0000,0000,,Kumashite is up at bat next.
+Dialogue: 0,0:03:36.44,0:03:41.46,Default,SAYU,0000,0000,0000,,#1, shortstop Tsugayama-san... san... san...
+Dialogue: 0,0:03:42.17,0:03:45.25,Default,SAYU,0000,0000,0000,,It's Kumashite's nuclear \Nwarhead, Tsugayama-san.
+Dialogue: 0,0:03:45.97,0:03:47.81,Default,SAYA,0000,0000,0000,,It's a big windup,
+Dialogue: 0,0:03:48.44,0:03:49.64,Default,,0000,0000,0000,,and here's the pitch.
+Dialogue: 0,0:03:49.64,0:03:50.67,Default,SAYA,0000,0000,0000,,What's this?
+Dialogue: 0,0:03:50.67,0:03:53.02,Default,SAYA,0000,0000,0000,,She's hit the first pitch, \Nand it's a big one.
+Dialogue: 0,0:03:53.02,0:03:55.90,Default,SAYA,0000,0000,0000,,It's huge! It's outta here!
+Dialogue: 0,0:03:55.90,0:03:57.30,Default,SAYA,0000,0000,0000,,Home run!
+Dialogue: 0,0:03:57.30,0:04:00.88,Default,SAYU,0000,0000,0000,,Tsugayama-san has hit a home \Nrun as the first batter.
+Dialogue: 0,0:04:00.88,0:04:01.90,Default,YUZUKI,0000,0000,0000,,All right!
+Dialogue: 0,0:04:01.90,0:04:04.51,Default,YUZUKI,0000,0000,0000,,Sorry I'm just here to make up the numbers.
+Dialogue: 0,0:04:04.51,0:04:05.41,Default,YUZUKI,0000,0000,0000,,Bleh.
+Dialogue: 0,0:04:09.48,0:04:11.29,Default,SAYA,0000,0000,0000,,Tsugayama-san crosses home plate.
+Dialogue: 0,0:04:11.29,0:04:13.88,Default,SAYA,0000,0000,0000,,Kumashite scores the first run.
+Dialogue: 0,0:04:15.55,0:04:18.54,Default,SAYA,0000,0000,0000,,Tsugayama-san continued to \Nplay a huge role in the game.
+Dialogue: 0,0:04:18.54,0:04:23.17,Default,SAYA,0000,0000,0000,,As we moved into the ninth, she was \N5 for 5 with 2 homers and 4 RBIs.
+Dialogue: 0,0:04:23.39,0:04:27.93,Default,SAYU,0000,0000,0000,,Furthermore, she saved her team from \Ntrouble with some fine plays in the field.
+Dialogue: 0,0:04:27.93,0:04:30.60,Default,YUZUKI,0000,0000,0000,,Why won't you show my accomplishments?
+Dialogue: 0,0:04:30.60,0:04:33.89,Default,SAYU,0000,0000,0000,,But at the top of the ninth, \NSakeshihire made a huge comeback.
+Dialogue: 0,0:04:34.28,0:04:38.27,Default,BOTH,0000,0000,0000,,And now they're tied 6-6.
+Dialogue: 0,0:04:38.27,0:04:41.65,Default,YUZUKI,0000,0000,0000,,Don't people normally show a digest?
+Dialogue: 0,0:04:41.65,0:04:46.03,Default,KUWAHARA,0000,0000,0000,,Now, now. There simply wasn't \Nenough time for that.
+Dialogue: 0,0:04:46.03,0:04:48.26,Default,SAYA,0000,0000,0000,,It's the bottom of the ninth. \NTwo outs, two runners on base.
+Dialogue: 0,0:04:48.26,0:04:49.65,Default,SAYA,0000,0000,0000,,Tsugayama-san is at bat.
+Dialogue: 0,0:04:49.65,0:04:51.93,Default,,0000,0000,0000,,Will it be a walk-off victory for Kumashite?
+Dialogue: 0,0:04:51.93,0:04:55.38,Default,SAYU,0000,0000,0000,,We're terribly sorry, but starting at 1:50,
+Dialogue: 0,0:04:55.38,0:04:57.85,Default,,0000,0000,0000,,Kumashite General TV will begin broadcasting.
+Dialogue: 0,0:04:57.85,0:05:00.95,Default,SAYA,0000,0000,0000,,They're one run from a comeback, and \NTsugayama-san is in great form today.
+Dialogue: 0,0:05:00.95,0:05:02.20,Default,SAYA,0000,0000,0000,,The count is 3-2.
+Dialogue: 0,0:05:02.20,0:05:03.67,Default,SAYA,0000,0000,0000,,The pitch has been thrown. She hit—
+Dialogue: 0,0:05:04.34,0:05:07.91,Default,MALE ANNOUNCER,0000,0000,0000,,The time is 1:50. And now for the news.
+Dialogue: 0,0:05:08.40,0:05:09.09,Default,MALE ANNOUNCER,0000,0000,0000,,Early this morning...

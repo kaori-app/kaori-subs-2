@@ -1,0 +1,248 @@
+[Script Info]
+; Script downloaded from CR with Bocchi v1.0.2-beta
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0015,0
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: PoT-Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: PoT-Internal/Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Title,Arial,32,&H000001CF,&H000000FF,&H000001CF,&H00000000,0,0,0,0,100,100,0,0,1,1,3,8,0010,0010,0110,0
+Style: Preview,Arial,22,&H00FDFCFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0070,0000,0060,0
+Style: Next-Ep-Title,Arial,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0000,0045,0075,0
+Style: Rikkai_02:11,Times New Roman,12,&H00545554,&H000000FF,&H00E6EAE6,&H00000000,0,0,0,0,100,100,0,1,1,3,0,1,0092,0010,0115,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:29.98,0:01:31.92,PoT-Internal/Flashback,COACH,0000,0000,0000,,Guys, meet your new friends.
+Dialogue: 0,0:01:32.67,0:01:34.96,PoT-Internal/Flashback,COACH,0000,0000,0000,,This is Yukimura-kun and Sanada-kun.
+Dialogue: 0,0:01:34.96,0:01:37.26,PoT-Internal/Flashback,COACH,0000,0000,0000,,They just joined the tennis club.
+Dialogue: 0,0:01:37.26,0:01:38.78,PoT-Internal/Flashback,COACH,0000,0000,0000,,Be nice to them.
+Dialogue: 0,0:02:11.46,0:02:13.38,Rikkai_02:11,TEXT,0000,0000,0000,,Rikkai University Middle School
+Dialogue: 0,0:02:16.62,0:02:17.60,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,I've decided.
+Dialogue: 0,0:02:18.22,0:02:20.72,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Sanada, let's attend this school.
+Dialogue: 0,0:02:21.86,0:02:25.47,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Then we'll become champions together.
+Dialogue: 0,0:02:28.18,0:02:28.97,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Yeah.
+Dialogue: 0,0:02:37.23,0:02:43.24,Title,EPTITLE,0000,0000,0000,,Child of God VS Emperor
+Dialogue: 0,0:02:44.46,0:02:46.03,PoT-Main,MAN,0000,0000,0000,,Everyone paired up?
+Dialogue: 0,0:02:47.79,0:02:51.92,PoT-Main,MAN,0000,0000,0000,,All right, you'll now play singles matches.
+Dialogue: 0,0:02:51.92,0:02:54.12,PoT-Main,OISHI,0000,0000,0000,,What? Singles?
+Dialogue: 0,0:02:54.12,0:02:55.79,PoT-Main,KIKUMARU,0000,0000,0000,,Not doubles?
+Dialogue: 0,0:02:56.68,0:02:59.42,PoT-Main,MAN,0000,0000,0000,,The loser will have to drop out.
+Dialogue: 0,0:03:00.21,0:03:03.89,PoT-Main,MAN,0000,0000,0000,,Yes, you'll play against the \Npartner you just paired up with.
+Dialogue: 0,0:03:11.88,0:03:13.90,PoT-Main,SHIITA,0000,0000,0000,,I-I never imagined
+Dialogue: 0,0:03:13.90,0:03:20.48,PoT-Main,SHIITA,0000,0000,0000,,we'd get to see Captain Yukimura \Nand Vice Captain Sanada play!
+Dialogue: 0,0:03:20.48,0:03:26.70,PoT-Main,HORIO,0000,0000,0000,,I never imagined we'd see the Fuji \Nbrothers play each other, either!
+Dialogue: 0,0:03:28.22,0:03:31.58,PoT-Main,FUJI,0000,0000,0000,,I'm glad I get to play you, Yuta.
+Dialogue: 0,0:03:32.70,0:03:35.04,PoT-Main,YUTA,0000,0000,0000,,I'm going to take this seriously, Bro.
+Dialogue: 0,0:03:39.93,0:03:42.76,PoT-Main,MAN,0000,0000,0000,,Seiichi Yukimura, the "Child of God,"
+Dialogue: 0,0:03:42.76,0:03:45.72,PoT-Main,MAN,0000,0000,0000,,who made a miraculous recovery from illness.
+Dialogue: 0,0:03:46.14,0:03:51.88,PoT-Main,MAN,0000,0000,0000,,And Genichiroh Sanada, \Nthe "Emperor," who crushes
+Dialogue: 0,0:03:51.88,0:03:53.95,PoT-Main,MAN,0000,0000,0000,,all his opponents fair and square.
+Dialogue: 0,0:03:56.13,0:04:00.24,PoT-Main,MAN,0000,0000,0000,,It's truly a battle of Rikkai's greatest.
+Dialogue: 0,0:04:02.43,0:04:05.16,PoT-Main,SANADA,0000,0000,0000,,I won't hold back, Yukimura.
+Dialogue: 0,0:04:05.48,0:04:08.45,PoT-Main,YUKIMURA,0000,0000,0000,,You've never held back, Sanada.
+Dialogue: 0,0:04:13.72,0:04:16.38,PoT-Main,OISHI,0000,0000,0000,,I can't believe they're making \Nbrothers fight each other.
+Dialogue: 0,0:04:16.72,0:04:18.46,PoT-Main,KIKUMARU,0000,0000,0000,,I'm worried.
+Dialogue: 0,0:04:18.46,0:04:21.82,PoT-Main,KIKUMARU,0000,0000,0000,,I hope they don't have another falling-out.
+Dialogue: 0,0:04:25.94,0:04:29.26,PoT-Main,YANAGI,0000,0000,0000,,It's Seiichi's first game since his recovery.
+Dialogue: 0,0:04:29.86,0:04:35.03,PoT-Main,JACKAL,0000,0000,0000,,Sanada's never beaten Yukimura before.
+Dialogue: 0,0:04:35.97,0:04:39.79,PoT-Main,YAGYU,0000,0000,0000,,But while Yukimura-kun was gone,
+Dialogue: 0,0:04:39.79,0:04:43.32,PoT-Main,YAGYU,0000,0000,0000,,Sanada-kun fought on the \Nfront line as vice captain.
+Dialogue: 0,0:04:43.87,0:04:47.28,PoT-Main,KIRIHARA,0000,0000,0000,,Vice Captain Sanada's \Nstrength is immeasurable.
+Dialogue: 0,0:04:48.53,0:04:52.20,PoT-Main,NIO,0000,0000,0000,,This match could go either way.
+Dialogue: 0,0:05:09.38,0:05:10.55,PoT-Main,OISHI,0000,0000,0000,,It's starting!
+Dialogue: 0,0:05:10.55,0:05:13.22,PoT-Main,KIRIHARA,0000,0000,0000,,This match is gonna be insane!
+Dialogue: 0,0:05:19.65,0:05:21.07,PoT-Main,BUNTA,0000,0000,0000,,That stance...
+Dialogue: 0,0:05:23.57,0:05:26.11,PoT-Main,SANADA,0000,0000,0000,,Swift like the wind.
+Dialogue: 0,0:05:27.06,0:05:29.24,PoT-Main,YANAGI,0000,0000,0000,,That's Genichiroh's ultimate technique.
+Dialogue: 0,0:05:29.47,0:05:30.66,PoT-Main,YAGYU,0000,0000,0000,,Fu Rin Ka Zan.
+Dialogue: 0,0:05:31.15,0:05:32.53,PoT-Main,JACKAL,0000,0000,0000,,Already?
+Dialogue: 0,0:05:35.12,0:05:36.34,PoT-Main,KIRIHARA,0000,0000,0000,,He returned it!
+Dialogue: 0,0:05:36.34,0:05:40.54,PoT-Main,JACKAL,0000,0000,0000,,That's typical Yukimura. He's \Ncalmly keeping track of the ball.
+Dialogue: 0,0:05:43.29,0:05:46.26,PoT-Main,SANADA,0000,0000,0000,,Quiet like the forest.
+Dialogue: 0,0:05:56.00,0:05:58.94,PoT-Main,SANADA,0000,0000,0000,,Fierce like the flames!
+Dialogue: 0,0:06:10.62,0:06:13.52,PoT-Main,SANADA,0000,0000,0000,,Immovable like the mountain!
+Dialogue: 0,0:06:27.42,0:06:29.16,PoT-Main,JACKAL,0000,0000,0000,,Sanada's amazing...
+Dialogue: 0,0:06:30.19,0:06:36.22,PoT-Main,JACKAL,0000,0000,0000,,His power and speed have increased \Ntremendously since the nationals.
+Dialogue: 0,0:06:36.58,0:06:43.15,PoT-Main,YAGYU,0000,0000,0000,,It looks like Yukimura-kun wasn't \Nexpecting this level of growth, either.
+Dialogue: 0,0:06:50.17,0:06:53.74,PoT-Main,YUKIMURA,0000,0000,0000,,It's like you're not even the \Nsame person you used to be.
+Dialogue: 0,0:06:54.95,0:07:00.02,PoT-Main,SANADA,0000,0000,0000,,For this battle with you, \NI will put everything I have...
+Dialogue: 0,0:07:02.07,0:07:03.08,PoT-Main,SANADA,0000,0000,0000,,on the line!
+Dialogue: 0,0:07:17.56,0:07:20.50,PoT-Internal/Flashback,YUTA,0000,0000,0000,,Today I will surpass my brother!
+Dialogue: 0,0:07:25.26,0:07:26.59,PoT-Main,OISHI,0000,0000,0000,,Th-That's...
+Dialogue: 0,0:07:26.59,0:07:28.48,PoT-Main,KIKUMARU,0000,0000,0000,,The Twist Spin Shot?
+Dialogue: 0,0:07:29.10,0:07:33.78,PoT-Main,INUI,0000,0000,0000,,I thought he stopped using that move \Nbecause of the strain it put on his wrist...
+Dialogue: 0,0:07:34.73,0:07:35.70,PoT-Internal/Flashback,FUJI,0000,0000,0000,,Yuta!
+Dialogue: 0,0:07:36.83,0:07:38.62,PoT-Main,YUTA,0000,0000,0000,,Twist Spin Shot!
+Dialogue: 0,0:07:46.59,0:07:47.62,PoT-Main,OISHI,0000,0000,0000,,What?
+Dialogue: 0,0:07:47.62,0:07:49.51,PoT-Main,KIKUMARU,0000,0000,0000,,Another Twist Spin Shot?
+Dialogue: 0,0:07:50.36,0:07:52.93,PoT-Internal/Flashback,YUTA,0000,0000,0000,,That's it. Return them all you want.
+Dialogue: 0,0:07:53.74,0:07:55.78,PoT-Internal/Flashback,YUTA,0000,0000,0000,,This is my answer.
+Dialogue: 0,0:07:58.41,0:08:00.77,PoT-Main,YUTA,0000,0000,0000,,The Double Twist Spin!
+Dialogue: 0,0:08:05.44,0:08:07.37,PoT-Main,REF,0000,0000,0000,,One-zero: Yuta Fuji!
+Dialogue: 0,0:08:09.77,0:08:13.53,PoT-Main,OISHI,0000,0000,0000,,Two Twist Spin Shots in a row...
+Dialogue: 0,0:08:13.91,0:08:16.46,PoT-Main,KIKUMARU,0000,0000,0000,,Is his wrist okay?
+Dialogue: 0,0:08:16.46,0:08:18.22,PoT-Main,MIZUKI,0000,0000,0000,,He's fine.
+Dialogue: 0,0:08:20.41,0:08:24.37,PoT-Main,MIZUKI,0000,0000,0000,,I told him to use both hands.
+Dialogue: 0,0:08:24.98,0:08:29.10,PoT-Main,MIZUKI,0000,0000,0000,,That allows him to use the \NTwist Spin Shot many times
+Dialogue: 0,0:08:29.10,0:08:32.86,PoT-Main,,0000,0000,0000,,without putting strain on his wrists.
+Dialogue: 0,0:08:50.52,0:08:51.81,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Yukimura,
+Dialogue: 0,0:08:51.81,0:08:55.97,PoT-Internal/Flashback,,0000,0000,0000,,you are my comrade who \Nshared the pressure of
+Dialogue: 0,0:08:55.97,0:08:57.34,PoT-Internal/Flashback,,0000,0000,0000,,a second national championship.
+Dialogue: 0,0:08:57.90,0:09:01.29,PoT-Internal/Flashback,SANADA,0000,0000,0000,,That's exactly why I won't hold back.
+Dialogue: 0,0:09:07.60,0:09:08.57,PoT-Main,JACKAL,0000,0000,0000,,It's coming!
+Dialogue: 0,0:09:08.57,0:09:10.64,PoT-Main,YAGYU,0000,0000,0000,,Sanada-kun's ultimate technique,
+Dialogue: 0,0:09:10.64,0:09:13.18,PoT-Main,YAGYU,0000,0000,0000,,the "Rai" of "Fu Rin Ka In Zan Rai!"
+Dialogue: 0,0:09:15.70,0:09:18.18,PoT-Main,SANADA,0000,0000,0000,,Move like lightning!
+Dialogue: 0,0:09:38.57,0:09:41.22,PoT-Main,JACKAL,0000,0000,0000,,Such incredible power...
+Dialogue: 0,0:09:43.15,0:09:45.15,PoT-Main,YANAGI,0000,0000,0000,,Seiichi's strings...
+Dialogue: 0,0:09:49.70,0:09:52.74,PoT-Main,BUNTA,0000,0000,0000,,Sanada's trying too hard today.
+Dialogue: 0,0:09:55.40,0:09:57.03,PoT-Main,YUKIMURA,0000,0000,0000,,Ref, time out.
+Dialogue: 0,0:09:58.59,0:10:02.64,PoT-Internal/Flashback,SANADA,0000,0000,0000,,I will beat you in a head-to-head battle!
+Dialogue: 0,0:10:06.50,0:10:10.18,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Your straightforwardness has \Nalways been your strength.
+Dialogue: 0,0:10:10.82,0:10:15.44,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,But it can also be fatal.
+Dialogue: 0,0:10:20.55,0:10:24.12,PoT-Main,SHIITA,0000,0000,0000,,There's no telling which \Nway this match will go.
+Dialogue: 0,0:10:25.69,0:10:29.58,PoT-Main,HORIO,0000,0000,0000,,That match seems pretty \Ntumultuous, as well.
+Dialogue: 0,0:10:31.39,0:10:33.46,PoT-Main,REF,0000,0000,0000,,Two-zero: Yuta Fuji!
+Dialogue: 0,0:10:35.49,0:10:36.88,PoT-Main,YUTA,0000,0000,0000,,What's wrong, Bro?
+Dialogue: 0,0:10:37.51,0:10:39.55,PoT-Main,YUTA,0000,0000,0000,,Once you lose, you're out!
+Dialogue: 0,0:10:42.66,0:10:45.62,PoT-Main,YUTA,0000,0000,0000,,Your composure has to break eventually.
+Dialogue: 0,0:10:51.33,0:10:54.82,PoT-Internal/Flashback,YUTA,0000,0000,0000,,I've waited so long for this day...
+Dialogue: 0,0:10:56.19,0:10:58.27,PoT-Internal/Flashback,YUTA,0000,0000,0000,,The day I surpass Shusuke!
+Dialogue: 0,0:10:59.26,0:11:01.66,PoT-Main,YUTA,0000,0000,0000,,Double Twist Spin!
+Dialogue: 0,0:11:04.86,0:11:06.46,PoT-Main,OISHI,0000,0000,0000,,Fuji stepped forward!
+Dialogue: 0,0:11:06.46,0:11:08.37,PoT-Main,INUI,0000,0000,0000,,He's attacking with a volley.
+Dialogue: 0,0:11:09.58,0:11:11.21,PoT-Internal/Flashback,FUJI,0000,0000,0000,,You've grown, Yuta.
+Dialogue: 0,0:11:11.86,0:11:12.87,PoT-Internal/Flashback,,0000,0000,0000,,I'm glad.
+Dialogue: 0,0:11:13.81,0:11:14.58,PoT-Internal/Flashback,FUJI,0000,0000,0000,,But...
+Dialogue: 0,0:11:16.35,0:11:18.46,PoT-Internal/Flashback,FUJI,0000,0000,0000,,You still can't beat me.
+Dialogue: 0,0:11:21.58,0:11:22.68,PoT-Main,KIKUMARU,0000,0000,0000,,That's...
+Dialogue: 0,0:11:22.94,0:11:27.06,PoT-Main,OISHI,0000,0000,0000,,He used both sides of the racket \Nto put a double spin on the ball...
+Dialogue: 0,0:11:28.26,0:11:30.25,PoT-Main,FUJI,0000,0000,0000,,Hekatonkheir the Gatekeeper.
+Dialogue: 0,0:11:31.67,0:11:34.90,PoT-Main,FUJI,0000,0000,0000,,Your return won't make it over the net.
+Dialogue: 0,0:11:35.65,0:11:36.82,PoT-Main,YUTA,0000,0000,0000,,Impossible!
+Dialogue: 0,0:11:51.40,0:11:55.31,PoT-Main,MIZUKI,0000,0000,0000,,The elder brother's finally ready to get serious.
+Dialogue: 0,0:11:56.90,0:11:59.84,PoT-Main,SANADA,0000,0000,0000,,Fierce like the flames!
+Dialogue: 0,0:12:00.83,0:12:02.07,PoT-Main,YUKIMURA,0000,0000,0000,,I've already seen through that.
+Dialogue: 0,0:12:04.60,0:12:06.31,PoT-Main,YUKIMURA,0000,0000,0000,,What's wrong, Sanada?
+Dialogue: 0,0:12:06.31,0:12:09.56,PoT-Main,YUKIMURA,0000,0000,0000,,Is this the best your Fu Rin Ka Zan can do?
+Dialogue: 0,0:12:11.35,0:12:12.48,PoT-Main,SANADA,0000,0000,0000,,Impudent!
+Dialogue: 0,0:12:12.95,0:12:15.40,PoT-Main,SANADA,0000,0000,0000,,Move like lightning!
+Dialogue: 0,0:12:17.94,0:12:19.48,PoT-Main,YUKIMURA,0000,0000,0000,,That one's a hassle...
+Dialogue: 0,0:12:19.48,0:12:22.86,PoT-Main,YUKIMURA,0000,0000,0000,,But it's hardly a threat.
+Dialogue: 0,0:12:26.66,0:12:29.99,PoT-Main,SANADA,0000,0000,0000,,I see your skills haven't decayed.
+Dialogue: 0,0:12:32.59,0:12:36.06,PoT-Main,BUNTA,0000,0000,0000,,Sanada's movements are becoming inefficient.
+Dialogue: 0,0:12:36.06,0:12:40.08,PoT-Main,JACKAL,0000,0000,0000,,And it's not like him to sweat so much.
+Dialogue: 0,0:12:41.22,0:12:44.76,PoT-Main,YANAGI,0000,0000,0000,,No matter where or how he \Nhits it, the ball is returned.
+Dialogue: 0,0:12:46.10,0:12:50.49,PoT-Main,YANAGI,0000,0000,0000,,His mind is being pervaded \Nunawares by negative memories.
+Dialogue: 0,0:12:51.02,0:12:55.54,PoT-Main,YANAGI,0000,0000,0000,,Eventually he'll get the yips and \Nbecome unable to move at all.
+Dialogue: 0,0:12:57.74,0:13:03.14,PoT-Main,YANAGI,0000,0000,0000,,That's the reigning champion Rikkai's \NCaptain Seiichi Yukimura's style.
+Dialogue: 0,0:13:05.62,0:13:07.03,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Not yet...
+Dialogue: 0,0:13:07.39,0:13:09.02,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Weak, Yukimura!
+Dialogue: 0,0:13:09.02,0:13:10.50,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Give me everything you have!
+Dialogue: 0,0:13:18.96,0:13:19.92,PoT-Main,REF,0000,0000,0000,,Out!
+Dialogue: 0,0:13:21.79,0:13:24.63,PoT-Internal/Flashback,SANADA,0000,0000,0000,,I didn't feel myself hitting the ball...
+Dialogue: 0,0:13:32.83,0:13:34.18,PoT-Main,JACKAL,0000,0000,0000,,Another out of bounds.
+Dialogue: 0,0:13:34.45,0:13:38.14,PoT-Main,BUNTA,0000,0000,0000,,Sanada's lost his sense of touch.
+Dialogue: 0,0:13:42.07,0:13:43.01,PoT-Internal/Flashback,SANADA,0000,0000,0000,,That's right.
+Dialogue: 0,0:13:43.73,0:13:45.56,PoT-Internal/Flashback,SANADA,0000,0000,0000,,This is how you play.
+Dialogue: 0,0:13:48.50,0:13:53.42,PoT-Internal/Flashback,SANADA,0000,0000,0000,,But this isn't enough to break my spirit!
+Dialogue: 0,0:14:11.73,0:14:13.54,PoT-Internal/Flashback,SANADA,0000,0000,0000,,I can't see anything!
+Dialogue: 0,0:14:15.14,0:14:17.34,PoT-Internal/Flashback,SANADA,0000,0000,0000,,I can't hear anything!
+Dialogue: 0,0:14:18.98,0:14:20.45,PoT-Main,YUKIMURA,0000,0000,0000,,You can't win.
+Dialogue: 0,0:14:32.38,0:14:34.38,PoT-Main,YUKIMURA,0000,0000,0000,,You can't beat me.
+Dialogue: 0,0:14:54.04,0:14:55.72,PoT-Main,SANADA,0000,0000,0000,,You can't beat...
+Dialogue: 0,0:14:56.74,0:14:57.52,PoT-Main,SANADA,0000,0000,0000,,You can't...
+Dialogue: 0,0:15:06.60,0:15:08.74,PoT-Internal/Flashback,SANADA,0000,0000,0000,,We can finally become champions together.
+Dialogue: 0,0:15:09.30,0:15:12.94,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,I hope we can stay undefeated \Nfor all three years.
+Dialogue: 0,0:15:20.69,0:15:24.31,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Sanada, I am truly grateful to you.
+Dialogue: 0,0:15:31.66,0:15:34.43,PoT-Internal/Flashback,SANADA,0000,0000,0000,,We'll await your return undefeated.
+Dialogue: 0,0:15:35.51,0:15:37.10,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Promise you'll come back.
+Dialogue: 0,0:15:38.18,0:15:38.99,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,I will.
+Dialogue: 0,0:15:47.17,0:15:51.07,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,It's thanks to you that I \Ncould return to the court.
+Dialogue: 0,0:15:53.10,0:15:54.40,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,And that's why...
+Dialogue: 0,0:16:01.51,0:16:02.62,PoT-Main,BUNTA,0000,0000,0000,,Watch out!
+Dialogue: 0,0:16:13.97,0:16:16.89,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Is this... the end?
+Dialogue: 0,0:16:18.92,0:16:20.26,PoT-Main,YUKIMURA,0000,0000,0000,,I told you.
+Dialogue: 0,0:16:20.26,0:16:22.39,PoT-Main,YUKIMURA,0000,0000,0000,,You can't beat me.
+Dialogue: 0,0:16:24.43,0:16:25.81,PoT-Internal/Flashback,SANADA,0000,0000,0000,,Yukimura!
+Dialogue: 0,0:16:39.67,0:16:40.90,PoT-Main,YUKIMURA,0000,0000,0000,,Accept it.
+Dialogue: 0,0:16:42.05,0:16:45.66,PoT-Main,YUKIMURA,0000,0000,0000,,You can never close the gap between us.
+Dialogue: 0,0:16:47.45,0:16:49.97,PoT-Main,SANADA,0000,0000,0000,,No! You...
+Dialogue: 0,0:16:50.57,0:16:54.22,PoT-Main,SANADA,0000,0000,0000,,None of you are Yukimura!
+Dialogue: 0,0:16:55.75,0:16:59.98,PoT-Main,SANADA,0000,0000,0000,,You're visions of Yukimura \Ncreated by my weak heart!
+Dialogue: 0,0:17:01.46,0:17:03.34,PoT-Main,SANADA,0000,0000,0000,,I will not lose!
+Dialogue: 0,0:17:03.34,0:17:06.21,PoT-Main,SANADA,0000,0000,0000,,I will not fall here!
+Dialogue: 0,0:17:18.28,0:17:19.29,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Sanada...
+Dialogue: 0,0:17:20.99,0:17:23.26,PoT-Main,KIRIHARA,0000,0000,0000,,I can't bear to watch this.
+Dialogue: 0,0:17:23.26,0:17:25.87,PoT-Main,KIRIHARA,0000,0000,0000,,He can't win doing that.
+Dialogue: 0,0:17:26.28,0:17:26.94,PoT-Main,YANAGI,0000,0000,0000,,No...
+Dialogue: 0,0:17:27.86,0:17:32.52,PoT-Main,YANAGI,0000,0000,0000,,Genichiroh is trying to overcome the \Nsituation through sheer willpower.
+Dialogue: 0,0:17:36.40,0:17:40.82,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,While I was gone, you established \Nrules for certain victory
+Dialogue: 0,0:17:41.96,0:17:46.07,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,and gave the team everything you had \Nto secure Rikkai's third championship.
+Dialogue: 0,0:17:52.18,0:17:54.28,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,You put the club first
+Dialogue: 0,0:17:55.01,0:17:57.31,PoT-Internal/Flashback,,0000,0000,0000,,and insisted on winning...
+Dialogue: 0,0:18:02.16,0:18:03.21,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Sanada...
+Dialogue: 0,0:18:16.04,0:18:19.20,PoT-Main,JACKAL,0000,0000,0000,,D-Did you see the ball?
+Dialogue: 0,0:18:19.61,0:18:20.59,PoT-Main,BUNTA,0000,0000,0000,,No...
+Dialogue: 0,0:18:25.02,0:18:27.70,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,What is that?
+Dialogue: 0,0:18:45.94,0:18:47.09,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,An illusion?
+Dialogue: 0,0:18:51.70,0:18:52.59,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,No...
+Dialogue: 0,0:18:54.77,0:18:57.11,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,I wanted to enjoy tennis.
+Dialogue: 0,0:18:57.99,0:18:58.85,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,But...
+Dialogue: 0,0:19:01.02,0:19:03.46,PoT-Main,,0000,0000,0000,,I guess I can't afford to do that.
+Dialogue: 0,0:19:06.68,0:19:08.31,PoT-Main,FUJI,0000,0000,0000,,Phoenix Return!
+Dialogue: 0,0:19:09.10,0:19:10.14,PoT-Main,FUJI,0000,0000,0000,,White Dragon!
+Dialogue: 0,0:19:12.34,0:19:14.15,PoT-Main,FUJI,0000,0000,0000,,Qilin Drop!
+Dialogue: 0,0:19:15.64,0:19:18.02,PoT-Main,KIKUMARU,0000,0000,0000,,One special technique after another...
+Dialogue: 0,0:19:18.02,0:19:20.94,PoT-Main,KIKUMARU,0000,0000,0000,,It's like a visual encyclopedia of Fuji.
+Dialogue: 0,0:19:22.10,0:19:25.70,PoT-Main,OISHI,0000,0000,0000,,He doesn't need to pressure \NYuta-kun this much.
+Dialogue: 0,0:19:25.70,0:19:26.62,PoT-Main,TEZUKA,0000,0000,0000,,No...
+Dialogue: 0,0:19:27.98,0:19:30.98,PoT-Main,TEZUKA,0000,0000,0000,,He's putting everything he has on display.
+Dialogue: 0,0:19:31.68,0:19:35.42,PoT-Main,TEZUKA,0000,0000,0000,,That must be how Fuji expresses affection.
+Dialogue: 0,0:19:42.53,0:19:44.93,PoT-Main,KIRIHARA,0000,0000,0000,,I can hardly follow the ball...
+Dialogue: 0,0:20:02.71,0:20:04.83,PoT-Main,REF,0000,0000,0000,,Game and match, Yukimura!
+Dialogue: 0,0:20:04.83,0:20:06.09,PoT-Main,REF,0000,0000,0000,,Seven-three!
+Dialogue: 0,0:20:12.69,0:20:14.63,PoT-Main,REF,0000,0000,0000,,Game and match, Shusuke Fuji!
+Dialogue: 0,0:20:14.63,0:20:15.84,PoT-Main,REF,0000,0000,0000,,Seven-two!
+Dialogue: 0,0:20:18.46,0:20:19.96,PoT-Main,HORIO,0000,0000,0000,,It's over...
+Dialogue: 0,0:20:19.96,0:20:21.97,PoT-Main,SHIITA,0000,0000,0000,,It's over.
+Dialogue: 0,0:20:24.78,0:20:26.98,PoT-Main,YUTA,0000,0000,0000,,You really are good, Bro.
+Dialogue: 0,0:20:27.96,0:20:29.26,PoT-Main,FUJI,0000,0000,0000,,Thanks.
+Dialogue: 0,0:20:29.63,0:20:33.73,PoT-Main,YUTA,0000,0000,0000,,But someday I'll surpass you.
+Dialogue: 0,0:20:34.11,0:20:36.95,PoT-Main,FUJI,0000,0000,0000,,I know. I look forward to it.
+Dialogue: 0,0:20:54.41,0:20:58.16,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,I felt more than a touch of fear.
+Dialogue: 0,0:20:59.86,0:21:05.15,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,If Sanada's awakening had come \Na little sooner, maybe...
+Dialogue: 0,0:21:12.14,0:21:13.16,PoT-Main,YUKIMURA,0000,0000,0000,,Sanada.
+Dialogue: 0,0:21:17.78,0:21:22.22,PoT-Internal/Flashback,SANADA,0000,0000,0000,,I still don't deserve to shake his hand.
+Dialogue: 0,0:21:24.74,0:21:25.91,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,This is how it should be.
+Dialogue: 0,0:21:28.14,0:21:30.84,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,From now on, work for yourself...
+Dialogue: 0,0:21:32.74,0:21:33.74,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Sanada!
+Dialogue: 0,0:23:11.26,0:23:14.80,Preview,TEXT,0000,0000,0000,,{\fad(1,473)}Next Time
+Dialogue: 0,0:23:12.27,0:23:16.75,PoT-Main,MAN,0000,0000,0000,,Kenya, I haven't played \Nyou since last summer.
+Dialogue: 0,0:23:17.30,0:23:19.79,PoT-Main,MAN,0000,0000,0000,,You've avoided playing me, haven't you?
+Dialogue: 0,0:23:19.79,0:23:21.39,PoT-Main,MAN,0000,0000,0000,,I know.
+Dialogue: 0,0:23:22.22,0:23:25.23,PoT-Main,MAN,0000,0000,0000,,It still bothers you, doesn't it?
+Dialogue: 0,0:23:25.23,0:23:29.15,PoT-Main,MAN,0000,0000,0000,,Your match against Rikkai \Nat the nationals last year.
+Dialogue: 0,0:23:29.15,0:23:31.49,PoT-Main,MAN,0000,0000,0000,,The rest of us are moving forward,
+Dialogue: 0,0:23:31.49,0:23:34.09,PoT-Main,MAN,0000,0000,0000,,but you're still standing still.
+Dialogue: 0,0:23:34.60,0:23:38.93,PoT-Main,MAN,0000,0000,0000,,{\a6}The next episode of New Prince of \NTennis is "Carrying On the Legend."
+Dialogue: 0,0:23:36.91,0:23:41.29,Next-Ep-Title,TEXT,0000,0000,0000,,Carrying On the Legend
+Dialogue: 0,0:23:38.93,0:23:40.64,PoT-Main,MAN,0000,0000,0000,,{\a6}Face forward already!
+

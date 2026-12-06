@@ -1,0 +1,366 @@
+[Script Info]
+; Script downloaded from CR with Bocchi v1.0.2-beta
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0015,0
+Style: PoT-Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: PoT-Internal/Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Title,Arial,32,&H000001CF,&H000000FF,&H000001CF,&H00000000,0,0,0,0,100,100,0,0,1,1,3,8,0010,0010,0110,0
+Style: Preview,Arial,22,&H00FDFCFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0070,0000,0060,0
+Style: Next-Ep-Title,Arial,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0000,0045,0075,0
+Style: PoT-Setting,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0025,0070,0
+Style: matchups_06:38,Arial,16,&H00111928,&H000000FF,&H00B1D6F0,&H00000000,0,0,0,0,100,100,0,0,1,4,0,7,0095,0010,0020,1
+Style: scoreboard_08:05,Arial,20,&H0007DDFA,&H000000FF,&H000A68DE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,4,0030,0010,0010,1
+Style: restaurant_13:57,Times New Roman,24,&H00595DD1,&H000000FF,&H007BF7FA,&H003E44C3,-1,0,0,0,100,100,0,0,1,3,0,8,0010,0050,0060,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:32.82,0:01:34.45,PoT-Main,REF,0000,0000,0000,,Game and match, Kikumaru!
+Dialogue: 0,0:01:34.45,0:01:35.34,PoT-Main,REF,0000,0000,0000,,Eight-six!
+Dialogue: 0,0:01:39.23,0:01:40.74,PoT-Main,REF,0000,0000,0000,,Game and match, Tezuka!
+Dialogue: 0,0:01:40.74,0:01:41.76,PoT-Main,REF,0000,0000,0000,,Seven-zero!
+Dialogue: 0,0:01:44.62,0:01:46.30,PoT-Main,REF,0000,0000,0000,,Game and match, Atobe!
+Dialogue: 0,0:01:46.30,0:01:48.52,PoT-Main,REF,0000,0000,0000,,47-45!
+Dialogue: 0,0:01:51.64,0:01:53.34,PoT-Main,REF,0000,0000,0000,,Game and match, Yukimura!
+Dialogue: 0,0:01:53.34,0:01:54.45,PoT-Main,REF,0000,0000,0000,,Seven-three!
+Dialogue: 0,0:01:56.90,0:02:00.20,PoT-Main,HORIO,0000,0000,0000,,They keep knocking out their own teammates!
+Dialogue: 0,0:02:00.20,0:02:02.54,PoT-Main,HORIO,0000,0000,0000,,I can't watch!
+Dialogue: 0,0:02:03.08,0:02:04.64,PoT-Main,DAN,0000,0000,0000,,Whoa, whoa, whoa!
+Dialogue: 0,0:02:04.64,0:02:07.06,PoT-Main,DAN,0000,0000,0000,,Another incredible game's starting over there!
+Dialogue: 0,0:02:07.06,0:02:08.25,PoT-Main,HORIO,0000,0000,0000,,What?!
+Dialogue: 0,0:02:11.46,0:02:14.10,PoT-Main,SHIITA,0000,0000,0000,,Kuranosuke Shiraishi-san and his Bible tennis.
+Dialogue: 0,0:02:14.72,0:02:17.52,PoT-Main,SHIITA,0000,0000,0000,,Kenya Oshitari-san and his speed tennis.
+Dialogue: 0,0:02:17.52,0:02:21.01,PoT-Main,SHIITA,0000,0000,0000,,They're both driving forces \Nbehind Shitenhoji's team.
+Dialogue: 0,0:02:24.61,0:02:28.38,PoT-Main,SHIRAISHI,0000,0000,0000,,I thought we'd get to play \Ndoubles together again.
+Dialogue: 0,0:02:28.89,0:02:30.86,PoT-Main,KENYA,0000,0000,0000,,But now it's a real battle.
+Dialogue: 0,0:02:31.82,0:02:33.23,PoT-Main,SHIRAISHI,0000,0000,0000,,Speaking of battles,
+Dialogue: 0,0:02:33.23,0:02:36.32,PoT-Main,SHIRAISHI,0000,0000,0000,,I haven't played you since last summer.
+Dialogue: 0,0:02:40.24,0:02:46.20,Title,EPTITLE,0000,0000,0000,,Carrying On the Legend
+Dialogue: 0,0:02:54.14,0:02:55.88,PoT-Main,REF,0000,0000,0000,,One-zero: Shiraishi!
+Dialogue: 0,0:02:58.06,0:02:59.72,PoT-Main,REF,0000,0000,0000,,Two-zero: Shiraishi!
+Dialogue: 0,0:03:02.19,0:03:04.76,PoT-Main,SHIITA,0000,0000,0000,,It's no wonder they call it Bible tennis.
+Dialogue: 0,0:03:04.76,0:03:08.85,PoT-Main,SHIITA,0000,0000,0000,,Shiraishi-san's tennis is truly orthodox.
+Dialogue: 0,0:03:09.16,0:03:12.40,PoT-Main,DAN,0000,0000,0000,,It's not flashy, but it's strong.
+Dialogue: 0,0:03:12.40,0:03:16.45,PoT-Main,HORIO,0000,0000,0000,,Strong enough to beat the prodigy \NFuji-senpai at the nationals...
+Dialogue: 0,0:03:24.81,0:03:25.57,PoT-Main,KENYA,0000,0000,0000,,A cross!
+Dialogue: 0,0:03:26.43,0:03:27.99,PoT-Main,REF,0000,0000,0000,,Three-zero: Shiraishi!
+Dialogue: 0,0:03:30.33,0:03:31.65,PoT-Main,KENYA,0000,0000,0000,,You were a step ahead.
+Dialogue: 0,0:03:33.65,0:03:36.85,PoT-Main,KENYA,0000,0000,0000,,I see you still play textbook tennis.
+Dialogue: 0,0:03:45.68,0:03:48.70,PoT-Main,ISHIDA,0000,0000,0000,,They haven't played each other in a while.
+Dialogue: 0,0:03:48.70,0:03:51.65,PoT-Main,CHITOSE,0000,0000,0000,,Come to think of it, \Never since I entered Shitenhoji,
+Dialogue: 0,0:03:51.65,0:03:55.56,PoT-Main,CHITOSE,0000,0000,0000,,I haven't once seen them play \Na match during practice.
+Dialogue: 0,0:03:56.14,0:04:00.16,PoT-Main,ISHIDA,0000,0000,0000,,Kenya's avoided playing Shiraishi.
+Dialogue: 0,0:04:00.16,0:04:01.42,PoT-Main,CHITOSE,0000,0000,0000,,Avoided?
+Dialogue: 0,0:04:02.50,0:04:05.32,PoT-Main,KOHARU,0000,0000,0000,,Since last year's nationals...
+Dialogue: 0,0:04:11.14,0:04:12.79,PoT-Main,REF,0000,0000,0000,,One-three: Oshitari!
+Dialogue: 0,0:04:15.43,0:04:18.25,PoT-Main,SHIRAISHI,0000,0000,0000,,Your shots are pretty basic.
+Dialogue: 0,0:04:18.62,0:04:21.35,PoT-Main,KENYA,0000,0000,0000,,With my speed and your Bible tennis,
+Dialogue: 0,0:04:21.35,0:04:23.30,PoT-Main,,0000,0000,0000,,I'm unstoppable.
+Dialogue: 0,0:04:23.30,0:04:25.50,PoT-Main,SHIRAISHI,0000,0000,0000,,You call that speed tennis?
+Dialogue: 0,0:04:26.00,0:04:29.26,PoT-Main,SHIRAISHI,0000,0000,0000,,That's barely faster than the speed limit.
+Dialogue: 0,0:04:29.26,0:04:30.68,PoT-Main,KENYA,0000,0000,0000,,What?
+Dialogue: 0,0:04:30.99,0:04:33.60,PoT-Main,SHIRAISHI,0000,0000,0000,,That's not how you play, Kenya.
+Dialogue: 0,0:04:38.50,0:04:43.02,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,Kenya, what are you thinking?
+Dialogue: 0,0:04:43.40,0:04:47.32,PoT-Setting,TEXT,0000,0000,0000,,One Year Ago, Summer
+Dialogue: 0,0:04:54.36,0:04:56.97,PoT-Main,OSAMU,0000,0000,0000,,Hey, you've got matches tomorrow.
+Dialogue: 0,0:04:56.97,0:04:58.54,PoT-Main,OSAMU,0000,0000,0000,,Don't wear yourselves out.
+Dialogue: 0,0:04:58.92,0:05:02.46,PoT-Main,HITOJI,0000,0000,0000,,They're hyped up since \Nthey made the top four.
+Dialogue: 0,0:05:02.46,0:05:06.54,PoT-Main,KOHARU,0000,0000,0000,,After all, tomorrow they're playing Rikkai,
+Dialogue: 0,0:05:06.54,0:05:08.22,PoT-Main,,0000,0000,0000,,last year's national champions.
+Dialogue: 0,0:05:08.94,0:05:11.68,PoT-Main,ZAIZEN,0000,0000,0000,,What's the lineup for tomorrow?
+Dialogue: 0,0:05:12.78,0:05:17.35,PoT-Main,KOHARU,0000,0000,0000,,As usual, Shiraishi-kun will play singles 1.
+Dialogue: 0,0:05:21.13,0:05:24.28,PoT-Main,KOISHIKAWA,0000,0000,0000,,Shiraishi's rock solid.
+Dialogue: 0,0:05:24.58,0:05:28.21,PoT-Main,ZAIZEN,0000,0000,0000,,So as usual, singles 2 and 3 will be...
+Dialogue: 0,0:05:28.21,0:05:32.87,PoT-Main,KOHARU,0000,0000,0000,,Considering their strength, \Nit should be Kenya-kun...
+Dialogue: 0,0:05:34.79,0:05:37.21,PoT-Main,ISHIDA,0000,0000,0000,,Hadokyu 28!
+Dialogue: 0,0:05:44.07,0:05:46.16,PoT-Main,KOHARU,0000,0000,0000,,Or Haratetsu-senpai.
+Dialogue: 0,0:05:47.09,0:05:49.34,PoT-Main,KENYA,0000,0000,0000,,Shiraishi, we'd better win!
+Dialogue: 0,0:05:50.68,0:05:52.39,PoT-Main,SHIRAISHI,0000,0000,0000,,You better believe it!
+Dialogue: 0,0:05:54.34,0:05:55.35,PoT-Main,HARA,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:05:55.67,0:05:58.76,PoT-Main,OSAMU,0000,0000,0000,,Hey, Haratetsu. Good timing.
+Dialogue: 0,0:05:58.76,0:06:00.20,PoT-Main,HARA,0000,0000,0000,,Did something happen?
+Dialogue: 0,0:06:00.20,0:06:04.48,PoT-Main,OSAMU,0000,0000,0000,,Well, Shiraishi's not sure what \Nto do about tomorrow's lineup.
+Dialogue: 0,0:06:04.78,0:06:07.63,PoT-Main,HARA,0000,0000,0000,,What? This late in the game?
+Dialogue: 0,0:06:08.30,0:06:09.45,PoT-Main,SHIRAISHI,0000,0000,0000,,Sorry...
+Dialogue: 0,0:06:09.96,0:06:13.87,PoT-Main,OSAMU,0000,0000,0000,,You're the former captain. \NWhat do you think?
+Dialogue: 0,0:06:14.12,0:06:17.32,PoT-Main,HARA,0000,0000,0000,,I was only captain for three months.
+Dialogue: 0,0:06:17.92,0:06:19.67,PoT-Main,OSAMU,0000,0000,0000,,Don't be like that.
+Dialogue: 0,0:06:20.12,0:06:23.36,PoT-Main,OSAMU,0000,0000,0000,,We have our doubles lineup, \Nbut we're stuck on singles.
+Dialogue: 0,0:06:23.88,0:06:26.80,PoT-Main,HARA,0000,0000,0000,,Singles 1 is obviously Shiraishi.
+Dialogue: 0,0:06:27.58,0:06:28.22,PoT-Main,SHIRAISHI,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:06:28.50,0:06:33.40,PoT-Main,OSAMU,0000,0000,0000,,We've got that, but the question is singles 3.
+Dialogue: 0,0:06:34.24,0:06:38.10,PoT-Main,OSAMU,0000,0000,0000,,If we lose the two doubles \Nmatches, we're screwed.
+Dialogue: 0,0:06:38.10,0:06:53.49,matchups_06:38,,0000,0000,0000,,S1 Kuranosuke Shiraishi\NS2\NS3\ND1 Kenjiroh Koishikawa\N{\c&HAFD4EE&}■■ {\c&H111928&}Hikaru Zaizen\ND2 Koharu Konjiki\N{\c&HAFD4EE&}■■ {\c&H111928&}Yuji Hitouji
+Dialogue: 0,0:06:38.78,0:06:41.60,PoT-Main,OSAMU,0000,0000,0000,,But if we win them, so will our team.
+Dialogue: 0,0:06:42.18,0:06:44.10,PoT-Main,HARA,0000,0000,0000,,If we win one and lose one,
+Dialogue: 0,0:06:44.10,0:06:47.32,PoT-Main,,0000,0000,0000,,the results of singles 3 will affect team morale.
+Dialogue: 0,0:06:47.32,0:06:50.59,PoT-Main,HARA,0000,0000,0000,,Either way, it's a crucial position.
+Dialogue: 0,0:06:50.59,0:06:54.12,PoT-Main,OSAMU,0000,0000,0000,,Yep. That's why Shiraishi can't decide.
+Dialogue: 0,0:06:56.49,0:06:58.08,PoT-Main,HARA,0000,0000,0000,,Kenya will play 3.
+Dialogue: 0,0:06:58.40,0:06:59.00,PoT-Main,SHIRAISHI,0000,0000,0000,,What?
+Dialogue: 0,0:06:59.30,0:07:04.92,PoT-Main,OSAMU,0000,0000,0000,,I heard Rikkai's putting \NJusaburoh Mori in singles 3.
+Dialogue: 0,0:07:04.92,0:07:06.18,PoT-Main,HARA,0000,0000,0000,,Really?
+Dialogue: 0,0:07:06.18,0:07:08.52,PoT-Main,SHIRAISHI,0000,0000,0000,,B-But Haratetsu-senpai...
+Dialogue: 0,0:07:08.52,0:07:09.17,PoT-Main,HARA,0000,0000,0000,,What?
+Dialogue: 0,0:07:09.56,0:07:13.09,PoT-Main,SHIRAISHI,0000,0000,0000,,This is your last tournament.
+Dialogue: 0,0:07:13.54,0:07:16.43,PoT-Main,HARA,0000,0000,0000,,If Kenya wins, there's no problem.
+Dialogue: 0,0:07:19.82,0:07:21.88,PoT-Main,OSAMU,0000,0000,0000,,You're sure, Haratetsu?
+Dialogue: 0,0:07:22.30,0:07:26.51,PoT-Main,HARA,0000,0000,0000,,Whether Shitenhoji can win \Nwith this lineup or not
+Dialogue: 0,0:07:27.04,0:07:28.56,PoT-Main,HARA,0000,0000,0000,,is all that matters.
+Dialogue: 0,0:07:30.44,0:07:32.52,PoT-Main,HARA,0000,0000,0000,,If you can't make that decision,
+Dialogue: 0,0:07:32.52,0:07:35.07,PoT-Main,,0000,0000,0000,,you're not fit to be captain, Shiraishi.
+Dialogue: 0,0:07:45.40,0:07:46.84,PoT-Main,SHIRAISHI,0000,0000,0000,,Rikkai, the champions...
+Dialogue: 0,0:07:47.90,0:07:51.76,PoT-Main,KENYA,0000,0000,0000,,They all look a bit peculiar.
+Dialogue: 0,0:07:52.24,0:07:55.18,PoT-Main,KOHARU,0000,0000,0000,,He looks wonderful!
+Dialogue: 0,0:07:55.88,0:07:57.78,PoT-Main,HITOJI,0000,0000,0000,,You're cheating on me? I'll slap you!
+Dialogue: 0,0:07:59.13,0:08:01.06,PoT-Main,KENYA,0000,0000,0000,,Let's make it to the finals!
+Dialogue: 0,0:08:01.50,0:08:02.43,PoT-Main,SHIRAISHI,0000,0000,0000,,Yeah!
+Dialogue: 0,0:08:05.35,0:08:08.27,scoreboard_08:05,TEXT,0000,0000,0000,,Rikkai University Middle School\N\NShitenhoji Middle School
+Dialogue: 0,0:08:09.16,0:08:10.96,PoT-Main,REF,0000,0000,0000,,Game and match, Rikkai!
+Dialogue: 0,0:08:13.54,0:08:15.11,PoT-Main,SHIRAISHI,0000,0000,0000,,A shutout...
+Dialogue: 0,0:08:15.54,0:08:19.28,PoT-Main,HITOJI,0000,0000,0000,,I can't believe Koishikawa and Zaizen \Ncouldn't score a single point...
+Dialogue: 0,0:08:20.27,0:08:23.28,PoT-Main,HITOJI,0000,0000,0000,,Rikkai is full of monsters.
+Dialogue: 0,0:08:28.19,0:08:29.14,PoT-Main,KOISHIKAWA,0000,0000,0000,,Sorry...
+Dialogue: 0,0:08:29.76,0:08:32.34,PoT-Main,ZAIZEN,0000,0000,0000,,That match was pathetic.
+Dialogue: 0,0:08:32.34,0:08:35.32,PoT-Main,ZAIZEN,0000,0000,0000,,I'm furious with myself.
+Dialogue: 0,0:08:35.32,0:08:37.74,PoT-Main,KOISHIKAWA,0000,0000,0000,,It's not your fault, Zaizen.
+Dialogue: 0,0:08:38.12,0:08:40.16,PoT-Main,KOISHIKAWA,0000,0000,0000,,I failed to support you.
+Dialogue: 0,0:08:40.16,0:08:41.52,PoT-Main,SHIRAISHI,0000,0000,0000,,Come on, guys!
+Dialogue: 0,0:08:41.72,0:08:43.84,PoT-Main,SHIRAISHI,0000,0000,0000,,Don't look so depressed!
+Dialogue: 0,0:08:43.84,0:08:45.39,PoT-Main,SHIRAISHI,0000,0000,0000,,We're just getting started!
+Dialogue: 0,0:08:46.71,0:08:51.86,PoT-Main,ZAIZEN,0000,0000,0000,,But if we lose singles 3 now, \Nwe'll lose the whole thing...
+Dialogue: 0,0:08:51.86,0:08:53.98,PoT-Main,SHIRAISHI,0000,0000,0000,,You idiot! Don't jinx us!
+Dialogue: 0,0:08:53.98,0:08:55.85,PoT-Main,SHIRAISHI,0000,0000,0000,,We just have to win the next match!
+Dialogue: 0,0:08:55.85,0:08:56.84,PoT-Main,SHIRAISHI,0000,0000,0000,,Right, Kenya?
+Dialogue: 0,0:08:56.84,0:08:58.18,PoT-Main,SHIRAISHI,0000,0000,0000,,Go show them who's...
+Dialogue: 0,0:09:04.30,0:09:05.32,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya...
+Dialogue: 0,0:09:07.10,0:09:09.84,PoT-Main,ANNOUNCE,0000,0000,0000,,Next up is the singles 3 match.
+Dialogue: 0,0:09:13.46,0:09:18.18,PoT-Main,OSAMU,0000,0000,0000,,I see they did bring out Jusaburoh \NMori for singles 3, Haratetsu.
+Dialogue: 0,0:09:18.60,0:09:20.14,PoT-Main,HARA,0000,0000,0000,,Of course they did.
+Dialogue: 0,0:09:24.16,0:09:27.52,PoT-Main,KOHARU,0000,0000,0000,,Kenya-kun, you can do it!
+Dialogue: 0,0:09:30.77,0:09:31.95,PoT-Main,KOHARU,0000,0000,0000,,Why?
+Dialogue: 0,0:09:31.95,0:09:34.86,PoT-Main,KOHARU,0000,0000,0000,,Why won't you say, \N"What am I, a firefighter?"
+Dialogue: 0,0:09:34.86,0:09:35.90,PoT-Main,KOHARU,0000,0000,0000,,You're so mean!
+Dialogue: 0,0:09:37.98,0:09:41.76,PoT-Main,KOHARU,0000,0000,0000,,Oh, but that glare made my heart skip a beat!
+Dialogue: 0,0:09:41.76,0:09:43.04,PoT-Main,HITOJI,0000,0000,0000,,You're cheating on me, Koharu?
+Dialogue: 0,0:09:43.04,0:09:44.24,PoT-Main,HITOJI,0000,0000,0000,,I'll slap you!
+Dialogue: 0,0:09:45.34,0:09:48.42,PoT-Main,KENYA,0000,0000,0000,,Shiraishi, you'd better warm up.
+Dialogue: 0,0:09:49.34,0:09:50.91,PoT-Main,KENYA,0000,0000,0000,,Your turn will come.
+Dialogue: 0,0:09:52.68,0:09:54.34,PoT-Main,SHIRAISHI,0000,0000,0000,,Yeah. I'm counting on you.
+Dialogue: 0,0:09:57.32,0:10:00.20,PoT-Main,OSAMU,0000,0000,0000,,What do you think of Kenya, Haratetsu?
+Dialogue: 0,0:10:00.61,0:10:01.82,PoT-Main,HARA,0000,0000,0000,,He's no good.
+Dialogue: 0,0:10:01.82,0:10:03.12,PoT-Main,OSAMU,0000,0000,0000,,No good?
+Dialogue: 0,0:10:03.12,0:10:06.59,PoT-Main,HARA,0000,0000,0000,,He didn't respond to Koharu's basic joke.
+Dialogue: 0,0:10:06.59,0:10:08.47,PoT-Main,HARA,0000,0000,0000,,He's a failure as a comedian.
+Dialogue: 0,0:10:08.47,0:10:09.81,PoT-Main,OSAMU,0000,0000,0000,,That's the problem?
+Dialogue: 0,0:10:16.70,0:10:20.11,PoT-Main,HARA,0000,0000,0000,,He's at wit's end.
+Dialogue: 0,0:10:22.52,0:10:23.65,PoT-Main,HARA,0000,0000,0000,,And so is he.
+Dialogue: 0,0:10:31.62,0:10:32.56,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,Kenya...
+Dialogue: 0,0:10:39.88,0:10:42.68,PoT-Main,REF,0000,0000,0000,,Game, Rikkai Mori! One game to love!
+Dialogue: 0,0:10:43.76,0:10:46.60,PoT-Main,REF,0000,0000,0000,,Game, Rikkai Mori! Two games to love!
+Dialogue: 0,0:10:47.67,0:10:50.52,PoT-Main,REF,0000,0000,0000,,Game, Rikkai Mori! Three games to love!
+Dialogue: 0,0:10:52.03,0:10:53.44,PoT-Main,KENYA,0000,0000,0000,,Impossible...
+Dialogue: 0,0:10:54.11,0:10:56.40,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya can't score a single point.
+Dialogue: 0,0:10:56.40,0:10:59.26,PoT-Main,ZAIZEN,0000,0000,0000,,His speed tennis isn't working?
+Dialogue: 0,0:10:59.64,0:11:01.06,PoT-Main,HARA,0000,0000,0000,,That's not true.
+Dialogue: 0,0:11:01.06,0:11:01.82,PoT-Main,ZAIZEN,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:02.11,0:11:06.74,PoT-Main,HARA,0000,0000,0000,,Kenya was pressuring Mori \Nwith his speed, just a little.
+Dialogue: 0,0:11:06.74,0:11:09.66,PoT-Main,SHIRAISHI,0000,0000,0000,,Y-Yeah! He'll catch up!
+Dialogue: 0,0:11:10.34,0:11:15.34,PoT-Main,HARA,0000,0000,0000,,The question is whether or \Nnot Kenya's noticed that.
+Dialogue: 0,0:11:22.18,0:11:23.14,PoT-Internal/Flashback,KENYA,0000,0000,0000,,Why?
+Dialogue: 0,0:11:24.14,0:11:27.43,PoT-Internal/Flashback,KENYA,0000,0000,0000,,Why isn't my speed tennis working?
+Dialogue: 0,0:11:32.01,0:11:33.90,PoT-Internal/Flashback,KENYA,0000,0000,0000,,I can't let the tournament end with me.
+Dialogue: 0,0:11:34.70,0:11:38.32,PoT-Internal/Flashback,KENYA,0000,0000,0000,,To prevent that, my usual style of play is...
+Dialogue: 0,0:11:41.51,0:11:43.16,PoT-Main,KENYA,0000,0000,0000,,Not enough!
+Dialogue: 0,0:11:47.54,0:11:48.95,PoT-Main,REF,0000,0000,0000,,Love-fifteen!
+Dialogue: 0,0:11:53.14,0:11:54.64,PoT-Main,KOHARU,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:11:54.64,0:11:56.79,PoT-Main,HITOJI,0000,0000,0000,,Normally he'd be able to get that.
+Dialogue: 0,0:11:57.94,0:11:59.21,PoT-Main,REF,0000,0000,0000,,Love-thirty!
+Dialogue: 0,0:11:59.74,0:12:03.06,PoT-Main,ZAIZEN,0000,0000,0000,,He's starting to move like Captain Shiraishi.
+Dialogue: 0,0:12:03.67,0:12:04.73,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya...
+Dialogue: 0,0:12:07.46,0:12:09.56,PoT-Main,HARA,0000,0000,0000,,He's taking half-measures.
+Dialogue: 0,0:12:12.32,0:12:13.64,PoT-Main,REF,0000,0000,0000,,Love-forty!
+Dialogue: 0,0:12:14.88,0:12:16.09,PoT-Internal/Flashback,KENYA,0000,0000,0000,,Why...
+Dialogue: 0,0:12:16.35,0:12:17.56,PoT-Internal/Flashback,KENYA,0000,0000,0000,,Why?
+Dialogue: 0,0:12:18.61,0:12:20.55,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya, don't panic!
+Dialogue: 0,0:12:20.55,0:12:22.32,PoT-Main,SHIRAISHI,0000,0000,0000,,Play your style!
+Dialogue: 0,0:12:24.81,0:12:28.07,PoT-Internal/Flashback,KENYA,0000,0000,0000,,I'm losing because that's not working!
+Dialogue: 0,0:12:31.39,0:12:33.46,PoT-Internal/Flashback,KENYA,0000,0000,0000,,He'll hit a drop to the front next!
+Dialogue: 0,0:12:37.39,0:12:38.20,PoT-Main,KENYA,0000,0000,0000,,No!
+Dialogue: 0,0:12:41.19,0:12:42.46,PoT-Main,REF,0000,0000,0000,,Game, Rikkai Mori!
+Dialogue: 0,0:12:42.90,0:12:44.38,PoT-Main,REF,0000,0000,0000,,Four games to love!
+Dialogue: 0,0:12:44.95,0:12:45.96,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya!
+Dialogue: 0,0:12:46.36,0:12:48.64,PoT-Main,SHIRAISHI,0000,0000,0000,,Play your speed tennis!
+Dialogue: 0,0:12:49.08,0:12:51.31,PoT-Main,SHIRAISHI,0000,0000,0000,,You can catch up!
+Dialogue: 0,0:12:54.78,0:12:57.07,PoT-Internal/Flashback,KENYA,0000,0000,0000,,Both speed and basics aren't working.
+Dialogue: 0,0:12:58.26,0:12:59.15,PoT-Internal/Flashback,KENYA,0000,0000,0000,,What...
+Dialogue: 0,0:13:00.10,0:13:01.60,PoT-Internal/Flashback,KENYA,0000,0000,0000,,What should I do?
+Dialogue: 0,0:13:05.86,0:13:09.41,PoT-Internal/Flashback,KENYA,0000,0000,0000,,I need to let Shiraishi play!
+Dialogue: 0,0:13:14.45,0:13:16.04,PoT-Main,REF,0000,0000,0000,,Game, Rikkai Mori!
+Dialogue: 0,0:13:16.04,0:13:17.58,PoT-Main,REF,0000,0000,0000,,Five games to love!
+Dialogue: 0,0:13:22.18,0:13:24.34,PoT-Main,KENYA,0000,0000,0000,,Damn it all!
+Dialogue: 0,0:13:24.77,0:13:26.76,PoT-Main,SHIRAISHI,0000,0000,0000,,Yes! He's gonna get that one!
+Dialogue: 0,0:13:34.22,0:13:36.18,PoT-Main,REF,0000,0000,0000,,Game and match, Rikkai Mori!
+Dialogue: 0,0:13:36.18,0:13:37.79,PoT-Main,REF,0000,0000,0000,,Six games to love!
+Dialogue: 0,0:13:40.10,0:13:45.24,PoT-Main,HARA,0000,0000,0000,,His speed tennis cooled down \Nonce he cut the engine.
+Dialogue: 0,0:13:57.50,0:14:04.44,restaurant_13:57,,0000,0000,0000,,Meat Garden
+Dialogue: 0,0:13:58.47,0:14:03.82,PoT-Main,OSAMU,0000,0000,0000,,Time to celebrate our loss \Nat the national semifinals!
+Dialogue: 0,0:14:07.92,0:14:10.10,PoT-Main,KOHARU,0000,0000,0000,,Yu-kun, more to the right!
+Dialogue: 0,0:14:10.10,0:14:12.56,PoT-Main,KOHARU,0000,0000,0000,,Hey! Where are you "beep!"-ing me?
+Dialogue: 0,0:14:12.56,0:14:13.68,PoT-Main,HITOJI,0000,0000,0000,,Here we go!
+Dialogue: 0,0:14:13.97,0:14:19.23,PoT-Main,OSAMU,0000,0000,0000,,I was going to treat you guys to all the \Nyakiniku you could eat if we won.
+Dialogue: 0,0:14:19.23,0:14:22.36,PoT-Main,OSAMU,0000,0000,0000,,Unfortunately, I can't give you this golden—
+Dialogue: 0,0:14:22.88,0:14:25.46,PoT-Main,HARA,0000,0000,0000,,We were so close to getting this golden kokeshi.
+Dialogue: 0,0:14:25.46,0:14:27.64,PoT-Main,HARA,0000,0000,0000,,Wait, this isn't real gold!
+Dialogue: 0,0:14:27.64,0:14:30.58,PoT-Main,OSAMU,0000,0000,0000,,Haratetsu, you've got gold dust on your face.
+Dialogue: 0,0:14:30.58,0:14:31.66,PoT-Main,HARA,0000,0000,0000,,Why?
+Dialogue: 0,0:14:32.81,0:14:34.58,PoT-Main,KINTARO,0000,0000,0000,,Watermelon!
+Dialogue: 0,0:14:38.41,0:14:40.39,PoT-Main,KINTARO,0000,0000,0000,,It's not summer without it.
+Dialogue: 0,0:14:41.44,0:14:44.46,PoT-Main,KINTARO,0000,0000,0000,,Too bad about the match, but don't cry.
+Dialogue: 0,0:14:45.20,0:14:46.88,PoT-Main,SHIRAISHI,0000,0000,0000,,No one's crying.
+Dialogue: 0,0:14:47.52,0:14:48.80,PoT-Main,KINTARO,0000,0000,0000,,What about him?
+Dialogue: 0,0:14:58.75,0:15:00.44,PoT-Main,SHIRAISHI,0000,0000,0000,,Eat some of this treat.
+Dialogue: 0,0:15:00.44,0:15:03.40,PoT-Main,SHIRAISHI,0000,0000,0000,,Hey, I rhymed.
+Dialogue: 0,0:15:08.03,0:15:11.48,PoT-Main,SHIRAISHI,0000,0000,0000,,We'll win next year.
+Dialogue: 0,0:15:13.10,0:15:17.33,PoT-Main,SHIRAISHI,0000,0000,0000,,Don't look so meek. It's weird.
+Dialogue: 0,0:15:18.83,0:15:22.04,PoT-Main,KENYA,0000,0000,0000,,If I'd won so Haratetsu-senpai could play...
+Dialogue: 0,0:15:23.00,0:15:25.32,PoT-Main,KENYA,0000,0000,0000,,Then he could've passed the baton to you,
+Dialogue: 0,0:15:25.32,0:15:27.25,PoT-Main,KENYA,0000,0000,0000,,and we might have made it to finals.
+Dialogue: 0,0:15:27.60,0:15:29.82,PoT-Main,SHIRAISHI,0000,0000,0000,,"If" won't change anything.
+Dialogue: 0,0:15:29.82,0:15:31.22,PoT-Main,KENYA,0000,0000,0000,,Once you lose, it's over!
+Dialogue: 0,0:15:33.26,0:15:35.86,PoT-Main,KENYA,0000,0000,0000,,Once you lose, it's over.
+Dialogue: 0,0:15:36.55,0:15:37.40,PoT-Main,KENYA,0000,0000,0000,,Shiraishi,
+Dialogue: 0,0:15:38.33,0:15:44.98,PoT-Main,,0000,0000,0000,,you play your basic tennis so \Nyou can win, even if it's boring.
+Dialogue: 0,0:15:45.54,0:15:50.92,PoT-Main,KENYA,0000,0000,0000,,If I'd let a man like you, who sacrifices \Nhis own desire to win, play...
+Dialogue: 0,0:15:51.80,0:15:53.70,PoT-Main,KENYA,0000,0000,0000,,I needed to let you play!
+Dialogue: 0,0:15:56.16,0:15:59.14,PoT-Main,SHIRAISHI,0000,0000,0000,,There's no guarantee I would've won.
+Dialogue: 0,0:15:59.14,0:16:01.12,PoT-Main,KENYA,0000,0000,0000,,How can you be so calm?
+Dialogue: 0,0:16:01.52,0:16:04.04,PoT-Main,KENYA,0000,0000,0000,,I'd feel better if you'd just chew me out!
+Dialogue: 0,0:16:04.90,0:16:05.93,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya...
+Dialogue: 0,0:16:06.49,0:16:07.46,PoT-Main,HIRA,0000,0000,0000,,Kapow!
+Dialogue: 0,0:16:09.55,0:16:10.66,PoT-Main,KENYA,0000,0000,0000,,Gross!
+Dialogue: 0,0:16:10.66,0:16:12.30,PoT-Main,HIRA,0000,0000,0000,,Who're you calling gross?
+Dialogue: 0,0:16:12.70,0:16:15.32,PoT-Main,HIRA,0000,0000,0000,,They're seeds from the Hitman's mouth.
+Dialogue: 0,0:16:15.32,0:16:17.17,PoT-Main,HIRA,0000,0000,0000,,Show some gratitude and die.
+Dialogue: 0,0:16:17.17,0:16:18.72,PoT-Main,SHIRAISHI,0000,0000,0000,,Hirazen-senpai...
+Dialogue: 0,0:16:19.41,0:16:24.30,PoT-Main,HIRA,0000,0000,0000,,You're not eating any of the watermelon \Nyour former captain brought you?
+Dialogue: 0,0:16:24.30,0:16:25.90,PoT-Main,SHIRAISHI,0000,0000,0000,,Uh, I...
+Dialogue: 0,0:16:26.17,0:16:27.26,PoT-Main,HIRA,0000,0000,0000,,You got diarrhea?
+Dialogue: 0,0:16:27.26,0:16:28.68,PoT-Main,HIRA,0000,0000,0000,,Need me to change your diaper?
+Dialogue: 0,0:16:28.68,0:16:29.74,PoT-Main,SHIRAISHI,0000,0000,0000,,Why?
+Dialogue: 0,0:16:29.74,0:16:30.82,PoT-Main,KENYA,0000,0000,0000,,No!
+Dialogue: 0,0:16:31.80,0:16:33.92,PoT-Main,HIRA,0000,0000,0000,,Kenya, you look upset.
+Dialogue: 0,0:16:35.34,0:16:36.64,PoT-Main,KENYA,0000,0000,0000,,Of course I am.
+Dialogue: 0,0:16:37.00,0:16:40.83,PoT-Main,HIRA,0000,0000,0000,,But Haratetsu's the most upset of all.
+Dialogue: 0,0:16:42.23,0:16:47.90,PoT-Main,HIRA,0000,0000,0000,,Haratetsu lost in singles to \NRikkai's Mori as a first year.
+Dialogue: 0,0:16:47.90,0:16:48.54,PoT-Main,SHIRAISHI,0000,0000,0000,,What?
+Dialogue: 0,0:16:49.20,0:16:50.17,PoT-Main,,0000,0000,0000,,He did?
+Dialogue: 0,0:16:51.94,0:16:55.52,PoT-Main,HIRA,0000,0000,0000,,When he heard you'd be playing \NRikkai at the nationals this year,
+Dialogue: 0,0:16:55.52,0:16:59.32,PoT-Main,HIRA,0000,0000,0000,,and that Mori would be playing singles 3,
+Dialogue: 0,0:16:59.32,0:17:00.92,PoT-Main,HIRA,0000,0000,0000,,he probably wanted to play.
+Dialogue: 0,0:17:03.20,0:17:07.26,PoT-Main,HIRA,0000,0000,0000,,He could've forced his \Nway into the position,
+Dialogue: 0,0:17:07.26,0:17:08.65,PoT-Main,HIRA,0000,0000,0000,,but he didn't.
+Dialogue: 0,0:17:09.18,0:17:10.40,PoT-Main,HIRA,0000,0000,0000,,You know why?
+Dialogue: 0,0:17:12.24,0:17:17.36,PoT-Main,HIRA,0000,0000,0000,,Because Haratetsu wanted \Nto leave you an assignment.
+Dialogue: 0,0:17:18.86,0:17:21.83,PoT-Main,SHIRAISHI,0000,0000,0000,,An assignment from Haratetsu-senpai...
+Dialogue: 0,0:17:31.28,0:17:35.48,PoT-Internal/Flashback,KENYA,0000,0000,0000,,I haven't played you since \Nlast year's nationals.
+Dialogue: 0,0:17:35.88,0:17:38.26,PoT-Internal/Flashback,KENYA,0000,0000,0000,,No, I couldn't...
+Dialogue: 0,0:17:40.30,0:17:41.82,PoT-Main,REF,0000,0000,0000,,Five-one: Shiraishi!
+Dialogue: 0,0:17:43.10,0:17:44.59,PoT-Internal/Flashback,KENYA,0000,0000,0000,,I don't understand it myself.
+Dialogue: 0,0:17:45.25,0:17:48.88,PoT-Internal/Flashback,KENYA,0000,0000,0000,,But I must have felt indebted to you.
+Dialogue: 0,0:17:49.92,0:17:50.98,PoT-Main,REF,0000,0000,0000,,Change court!
+Dialogue: 0,0:17:53.50,0:17:55.58,PoT-Internal/Flashback,KENYA,0000,0000,0000,,I don't care if I lose.
+Dialogue: 0,0:17:57.56,0:17:59.74,PoT-Internal/Flashback,KENYA,0000,0000,0000,,If that allows Shiraishi to advance,
+Dialogue: 0,0:18:00.24,0:18:03.95,PoT-Internal/Flashback,,0000,0000,0000,,then I'll have paid my debt.
+Dialogue: 0,0:18:04.99,0:18:06.02,PoT-Main,SHIRAISHI,0000,0000,0000,,Stupid.
+Dialogue: 0,0:18:07.05,0:18:08.73,PoT-Main,SHIRAISHI,0000,0000,0000,,This is stupid, Kenya.
+Dialogue: 0,0:18:10.02,0:18:13.34,PoT-Main,SHIRAISHI,0000,0000,0000,,You're having really stupid \Nthoughts, aren't you?
+Dialogue: 0,0:18:14.90,0:18:19.28,PoT-Main,SHIRAISHI,0000,0000,0000,,Are you trying to pay your debt \Nfrom last year's nationals?
+Dialogue: 0,0:18:21.16,0:18:22.38,PoT-Main,SHIRAISHI,0000,0000,0000,,Idiot.
+Dialogue: 0,0:18:22.89,0:18:24.44,PoT-Main,,0000,0000,0000,,You're still not over it?
+Dialogue: 0,0:18:25.39,0:18:28.13,PoT-Main,SHIRAISHI,0000,0000,0000,,You call yourself Naniwa's Speed Star,
+Dialogue: 0,0:18:28.13,0:18:30.35,PoT-Main,SHIRAISHI,0000,0000,0000,,but you take forever to \Nget back on your feet.
+Dialogue: 0,0:18:30.77,0:18:32.14,PoT-Main,KENYA,0000,0000,0000,,What did you say?
+Dialogue: 0,0:18:32.14,0:18:34.63,PoT-Main,SHIRAISHI,0000,0000,0000,,Maybe you lost last year
+Dialogue: 0,0:18:34.63,0:18:36.59,PoT-Main,,0000,0000,0000,,because you're so pathetically weak.
+Dialogue: 0,0:18:36.59,0:18:37.69,PoT-Main,KENYA,0000,0000,0000,,Shiraishi!
+Dialogue: 0,0:18:39.30,0:18:41.38,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,I'm sorry, Kenya.
+Dialogue: 0,0:18:42.21,0:18:46.07,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,I was actually really frustrated last year.
+Dialogue: 0,0:18:46.86,0:18:51.46,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,But I couldn't disgrace \Nmyself as the captain.
+Dialogue: 0,0:18:52.50,0:18:56.63,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,I was so busy showing off to \Nthe others that I didn't notice.
+Dialogue: 0,0:18:57.86,0:19:01.34,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,I should've told you.
+Dialogue: 0,0:19:02.84,0:19:05.74,PoT-Main,SHIRAISHI,0000,0000,0000,,I didn't get to play because of you!
+Dialogue: 0,0:19:05.74,0:19:06.64,PoT-Main,SHIRAISHI,0000,0000,0000,,You moron!
+Dialogue: 0,0:19:07.32,0:19:08.56,PoT-Main,,0000,0000,0000,,It was incredibly frustrating!
+Dialogue: 0,0:19:08.82,0:19:09.52,PoT-Main,KENYA,0000,0000,0000,,Wha—
+Dialogue: 0,0:19:10.06,0:19:15.20,PoT-Main,SHIRAISHI,0000,0000,0000,,Are you just using your debt as an\Nexcuse for your inability to beat me?
+Dialogue: 0,0:19:15.20,0:19:18.57,PoT-Main,SHIRAISHI,0000,0000,0000,,If that's the case, just forfeit!
+Dialogue: 0,0:19:22.34,0:19:23.54,PoT-Internal/Flashback,KENYA,0000,0000,0000,,Shiraishi...
+Dialogue: 0,0:19:27.64,0:19:29.83,PoT-Main,KENYA,0000,0000,0000,,You think I can't beat you?
+Dialogue: 0,0:19:30.75,0:19:31.75,PoT-Main,SHIRAISHI,0000,0000,0000,,Am I wrong?
+Dialogue: 0,0:19:33.90,0:19:38.42,PoT-Main,KENYA,0000,0000,0000,,I won't lose to a coward who \Ntook a year to speak his mind!
+Dialogue: 0,0:19:41.90,0:19:43.30,PoT-Main,SHIRAISHI,0000,0000,0000,,What did you say?
+Dialogue: 0,0:19:43.30,0:19:46.26,PoT-Main,KENYA,0000,0000,0000,,That's why we couldn't win this year, either!
+Dialogue: 0,0:19:47.45,0:19:49.10,PoT-Main,SHIRAISHI,0000,0000,0000,,Same goes for you!
+Dialogue: 0,0:19:49.88,0:19:53.93,PoT-Main,KENYA,0000,0000,0000,,I switched with Chitose, \Nso I didn't play Seigaku!
+Dialogue: 0,0:19:56.26,0:19:58.11,PoT-Main,REF,0000,0000,0000,,Five-two: Oshitari!
+Dialogue: 0,0:19:59.18,0:20:00.78,PoT-Main,REF,0000,0000,0000,,Six-two: Shiraishi!
+Dialogue: 0,0:20:01.86,0:20:03.45,PoT-Main,REF,0000,0000,0000,,Six-three: Oshitari!
+Dialogue: 0,0:20:04.20,0:20:06.62,PoT-Main,ISHIDA,0000,0000,0000,,Kenya's getting into it.
+Dialogue: 0,0:20:07.03,0:20:09.05,PoT-Main,KOHARU,0000,0000,0000,,Kurarin's keeping up.
+Dialogue: 0,0:20:09.45,0:20:12.37,PoT-Main,CHITOSE,0000,0000,0000,,They both look great.
+Dialogue: 0,0:20:13.67,0:20:17.29,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya! Have you found the answer \Nto Haratetsu-senpai's assignment?
+Dialogue: 0,0:20:18.37,0:20:19.15,PoT-Main,KENYA,0000,0000,0000,,Yeah!
+Dialogue: 0,0:20:19.46,0:20:20.21,PoT-Main,KENYA,0000,0000,0000,,How about you?
+Dialogue: 0,0:20:20.52,0:20:22.13,PoT-Main,SHIRAISHI,0000,0000,0000,,I found mine long ago!
+Dialogue: 0,0:20:22.42,0:20:24.55,PoT-Main,KENYA,0000,0000,0000,,Let's say it together, then!
+Dialogue: 0,0:20:24.81,0:20:26.39,PoT-Main,BOTH,0000,0000,0000,,The winner takes all!
+Dialogue: 0,0:20:29.27,0:20:33.46,PoT-Internal/Flashback,KENYA,0000,0000,0000,,That's right. Haratetsu-senpai \Nbet not on himself,
+Dialogue: 0,0:20:33.46,0:20:36.30,PoT-Internal/Flashback,KENYA,0000,0000,0000,,but on my chance of beating Mori.
+Dialogue: 0,0:20:36.96,0:20:39.09,PoT-Internal/Flashback,KENYA,0000,0000,0000,,That's how determined he was to win.
+Dialogue: 0,0:20:41.17,0:20:43.90,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,He didn't just want to win.
+Dialogue: 0,0:20:43.90,0:20:47.46,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,When you lose, you use that \Nfrustration to make yourself stronger.
+Dialogue: 0,0:20:48.01,0:20:49.76,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,You must become stronger.
+Dialogue: 0,0:20:50.45,0:20:53.86,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,Kenya, I am stronger now.
+Dialogue: 0,0:21:00.08,0:21:01.77,PoT-Main,REF,0000,0000,0000,,Game and match, Shiraishi!
+Dialogue: 0,0:21:01.77,0:21:02.96,PoT-Main,REF,0000,0000,0000,,Seven-three!
+Dialogue: 0,0:21:05.60,0:21:07.04,PoT-Main,SHIRAISHI,0000,0000,0000,,Ecstasy!
+Dialogue: 0,0:21:09.26,0:21:10.86,PoT-Main,SHIRAISHI,0000,0000,0000,,Sorry, Kenya,
+Dialogue: 0,0:21:10.86,0:21:12.40,PoT-Main,,0000,0000,0000,,but the winner takes all.
+Dialogue: 0,0:21:12.40,0:21:17.40,PoT-Main,KENYA,0000,0000,0000,,Your Bible tennis was a step above \NNaniwa's Speed Star, that's all.
+Dialogue: 0,0:21:17.76,0:21:19.26,PoT-Main,KENYA,0000,0000,0000,,It's really frustrating.
+Dialogue: 0,0:21:20.00,0:21:21.11,PoT-Main,SHIRAISHI,0000,0000,0000,,Kenya...
+Dialogue: 0,0:21:22.51,0:21:25.99,PoT-Main,KENYA,0000,0000,0000,,Now I'll become stronger.
+Dialogue: 0,0:21:29.85,0:21:30.95,PoT-Main,SHIRAISHI,0000,0000,0000,,Yeah.
+Dialogue: 0,0:21:31.42,0:21:33.80,PoT-Main,KENYA,0000,0000,0000,,You've gotta reach the top, Shiraishi.
+Dialogue: 0,0:21:34.22,0:21:35.37,PoT-Main,KENYA,0000,0000,0000,,For all of us.
+Dialogue: 0,0:21:36.56,0:21:37.79,PoT-Main,SHIRAISHI,0000,0000,0000,,Leave it to me.
+Dialogue: 0,0:23:11.30,0:23:14.76,Preview,TEXT,0000,0000,0000,,{\fad(1,473)}Next Time
+Dialogue: 0,0:23:12.52,0:23:16.14,PoT-Main,KIKUMARU,0000,0000,0000,,Grr! I'll show them!
+Dialogue: 0,0:23:16.14,0:23:17.76,PoT-Main,MAN,0000,0000,0000,,What's wrong, Eiji?
+Dialogue: 0,0:23:17.76,0:23:20.10,PoT-Main,KIKUMARU,0000,0000,0000,,While I was worrying about \Nmy match against Oishi,
+Dialogue: 0,0:23:20.10,0:23:22.90,PoT-Main,KIKUMARU,0000,0000,0000,,Atobe told me I shouldn't \Nhave won if I'd regret it!
+Dialogue: 0,0:23:23.17,0:23:26.56,PoT-Main,KIKUMARU,0000,0000,0000,,And Mizuki called Oishi an egg!
+Dialogue: 0,0:23:26.56,0:23:28.16,PoT-Main,MAN,0000,0000,0000,,That's unfortunate...
+Dialogue: 0,0:23:28.16,0:23:30.38,PoT-Main,KIKUMARU,0000,0000,0000,,So I'm gonna play them both!
+Dialogue: 0,0:23:30.38,0:23:33.94,PoT-Main,KIKUMARU,0000,0000,0000,,Too bad for them! They'll \Nhave to try again next week!
+Dialogue: 0,0:23:33.94,0:23:37.77,PoT-Main,KIKUMARU,0000,0000,0000,,{\a6}The next episode of New Prince of Tennis \Nis "What It Means to Be a Winner."
+Dialogue: 0,0:23:36.41,0:23:41.33,Next-Ep-Title,TEXT,0000,0000,0000,,What It Means to Be a Winner
+Dialogue: 0,0:23:37.77,0:23:40.62,PoT-Main,MAN,0000,0000,0000,,{\a6}Really? I can't miss this.
+

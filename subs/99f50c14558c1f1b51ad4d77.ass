@@ -1,0 +1,321 @@
+[Script Info]
+; Script downloaded from CR with Bocchi v1.0.2-beta
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0015,0
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: PoT-Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: PoT-Internal/Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Title,Arial,32,&H000001CF,&H000000FF,&H000001CF,&H00000000,0,0,0,0,100,100,0,0,1,1,3,8,0010,0010,0110,0
+Style: Preview,Arial,22,&H00FDFCFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0070,0000,0060,0
+Style: Next-Ep-Title,Arial,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0000,0045,0075,0
+Style: ticket_07:50,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0010,0010,0020,1
+Style: Hotspring_09:05,Times New Roman,24,&H00473E2B,&H000000FF,&H00EDDEC5,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0010,0010,0020,1
+Style: phone_10:15,Trebuchet MS,14,&H009E9D99,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,21,1,2,0,9,0010,0250,0180,1
+Style: phone_10:18,Trebuchet MS,16,&H00898A88,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,-9,1,2,0,3,0010,0250,0140,1
+Style: invitation_19:09,Times New Roman,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0010,0010,0020,1
+Style: Rikkai_02:11,Times New Roman,12,&H00545554,&H000000FF,&H00E6EAE6,&H00000000,0,0,0,0,100,100,0,1,1,3,0,1,0092,0010,0115,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:54.82,0:01:57.86,PoT-Main,MICHAEL,0000,0000,0000,,This morning, we've prepared\Nbeef bourguignon
+Dialogue: 0,0:01:57.86,0:02:01.32,PoT-Main,,0000,0000,0000,,and a salad of vegetables\Npicked early this morning.
+Dialogue: 0,0:02:01.67,0:02:06.54,PoT-Main,MICHAEL,0000,0000,0000,,Your parents will be returning from \NParis the day after tomorrow.
+Dialogue: 0,0:02:07.19,0:02:08.34,PoT-Main,ATOBE,0000,0000,0000,,I see.
+Dialogue: 0,0:02:10.86,0:02:13.89,PoT-Main,MICHAEL,0000,0000,0000,,Keigo-sama, I have bad news.
+Dialogue: 0,0:02:13.89,0:02:19.13,PoT-Main,MICHAEL,0000,0000,0000,,I've verified via satellite positioning that\Ntraffic is backed up due to an accident.
+Dialogue: 0,0:02:19.69,0:02:22.89,PoT-Main,MICHAEL,0000,0000,0000,,You will be late for school.
+Dialogue: 0,0:02:22.89,0:02:24.82,PoT-Main,MICHAEL,0000,0000,0000,,What shall we do?
+Dialogue: 0,0:02:29.44,0:02:30.53,PoT-Main,ATOBE,0000,0000,0000,,Fly.
+Dialogue: 0,0:02:57.18,0:02:58.34,PoT-Main,ATOBE,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:59.70,0:03:01.54,PoT-Main,ATOBE,0000,0000,0000,,There's no one here.
+Dialogue: 0,0:03:03.94,0:03:05.35,PoT-Main,ATOBE,0000,0000,0000,,I see.
+Dialogue: 0,0:03:06.05,0:03:07.72,PoT-Main,ATOBE,0000,0000,0000,,It's Sunday!
+Dialogue: 0,0:03:08.18,0:03:11.45,PoT-Main,ATOBE,0000,0000,0000,,It's Sunday!
+Dialogue: 0,0:03:12.65,0:03:18.69,Title,EPTITLE,0000,0000,0000,,Night Before the Invitation
+Dialogue: 0,0:03:53.73,0:03:55.06,PoT-Main,ALL,0000,0000,0000,,Yo!
+Dialogue: 0,0:03:56.68,0:03:57.94,PoT-Main,RYOMA,0000,0000,0000,,Yo.
+Dialogue: 0,0:04:07.27,0:04:07.99,PoT-Main,LISA,0000,0000,0000,,Ken!
+Dialogue: 0,0:04:08.41,0:04:09.68,PoT-Main,KEN,0000,0000,0000,,Damn it!
+Dialogue: 0,0:04:10.84,0:04:14.08,PoT-Main,ROY,0000,0000,0000,,Play me next, Ryoma!
+Dialogue: 0,0:04:14.08,0:04:15.78,PoT-Main,DANIEL,0000,0000,0000,,I'm after him!
+Dialogue: 0,0:04:15.78,0:04:16.83,PoT-Main,RYOMA,0000,0000,0000,,Okay.
+Dialogue: 0,0:04:18.81,0:04:19.25,PoT-Main,RYOMA,0000,0000,0000,,Here.
+Dialogue: 0,0:04:20.06,0:04:21.60,PoT-Main,ALL,0000,0000,0000,,Thanks!
+Dialogue: 0,0:04:25.56,0:04:27.30,PoT-Main,LISA,0000,0000,0000,,Ken, you don't want a drink?
+Dialogue: 0,0:04:27.72,0:04:28.68,PoT-Main,KEN,0000,0000,0000,,I'm good!
+Dialogue: 0,0:04:31.60,0:04:34.69,PoT-Main,RICK,0000,0000,0000,,Anyway, you're really good, Ryoma.
+Dialogue: 0,0:04:35.22,0:04:38.99,PoT-Main,LISA,0000,0000,0000,,Remember when he beat those \Nhigh schoolers the other day?
+Dialogue: 0,0:04:38.99,0:04:40.61,PoT-Main,DANIEL,0000,0000,0000,,That was awesome!
+Dialogue: 0,0:04:41.86,0:04:45.11,PoT-Main,ROY,0000,0000,0000,,They couldn't even touch the ball.
+Dialogue: 0,0:04:46.00,0:04:50.03,PoT-Main,DANIEL,0000,0000,0000,,They're always pushing people \Naround and hogging the court.
+Dialogue: 0,0:04:50.98,0:04:52.75,PoT-Main,DANIEL,0000,0000,0000,,It felt great to watch.
+Dialogue: 0,0:04:53.90,0:04:55.97,PoT-Main,RICK,0000,0000,0000,,They were just here earlier.
+Dialogue: 0,0:04:56.58,0:04:57.37,PoT-Main,RYOMA,0000,0000,0000,,Again?
+Dialogue: 0,0:04:57.80,0:05:00.43,PoT-Main,ROY,0000,0000,0000,,They want to play us the day after tomorrow.
+Dialogue: 0,0:05:00.43,0:05:03.30,PoT-Main,ROY,0000,0000,0000,,If we lose, they won't let \Nus use this court again.
+Dialogue: 0,0:05:03.58,0:05:04.72,PoT-Main,RYOMA,0000,0000,0000,,Huh.
+Dialogue: 0,0:05:04.72,0:05:07.35,PoT-Main,LISA,0000,0000,0000,,Ryoma, you'll come, right?
+Dialogue: 0,0:05:07.35,0:05:08.16,PoT-Main,RYOMA,0000,0000,0000,,Sure.
+Dialogue: 0,0:05:08.16,0:05:09.94,PoT-Main,ALL,0000,0000,0000,,All right!
+Dialogue: 0,0:05:09.94,0:05:10.93,PoT-Main,KEN,0000,0000,0000,,You can't!
+Dialogue: 0,0:05:13.89,0:05:15.10,PoT-Main,ROY,0000,0000,0000,,Ken...
+Dialogue: 0,0:05:15.68,0:05:16.60,PoT-Main,LISA,0000,0000,0000,,Why not?
+Dialogue: 0,0:05:16.60,0:05:19.58,PoT-Main,LISA,0000,0000,0000,,With Ryoma on our side, \Nwe'll send them packing!
+Dialogue: 0,0:05:19.58,0:05:21.02,PoT-Main,DANIEL,0000,0000,0000,,Yeah, it'll be easy!
+Dialogue: 0,0:05:21.36,0:05:23.98,PoT-Main,KEN,0000,0000,0000,,But it won't be our victory!
+Dialogue: 0,0:05:25.88,0:05:28.31,PoT-Main,KEN,0000,0000,0000,,It'll just be Ryoma protecting us.
+Dialogue: 0,0:05:29.40,0:05:31.77,PoT-Main,KEN,0000,0000,0000,,Ryoma, don't come.
+Dialogue: 0,0:05:34.30,0:05:40.13,PoT-Main,ROY,0000,0000,0000,,Maybe he's still upset that he was \Nno match for those high schoolers.
+Dialogue: 0,0:05:41.26,0:05:43.42,PoT-Main,LISA,0000,0000,0000,,He worked really hard.
+Dialogue: 0,0:05:44.08,0:05:47.53,PoT-Main,DAANIEL,0000,0000,0000,,And he loves tennis more than any of us.
+Dialogue: 0,0:05:54.98,0:05:56.65,PoT-Main,SANADA,0000,0000,0000,,Ninety-three...
+Dialogue: 0,0:05:58.58,0:06:00.33,PoT-Main,SANADA,0000,0000,0000,,Ninety-four...
+Dialogue: 0,0:06:01.92,0:06:03.52,PoT-Main,SANADA,0000,0000,0000,,Ninety...
+Dialogue: 0,0:06:04.10,0:06:05.02,PoT-Main,SANADA,0000,0000,0000,,Damn it!
+Dialogue: 0,0:06:05.02,0:06:06.94,PoT-Main,SANADA,0000,0000,0000,,Genichiroh Sanada, you're going soft!
+Dialogue: 0,0:06:07.87,0:06:09.09,PoT-Main,SANADA,0000,0000,0000,,I am careless.
+Dialogue: 0,0:06:09.51,0:06:12.04,PoT-Main,SANADA,0000,0000,0000,,My mental fortitude is lacking.
+Dialogue: 0,0:06:12.04,0:06:13.87,PoT-Main,SANADA,0000,0000,0000,,How unskilled I am!
+Dialogue: 0,0:06:14.42,0:06:17.36,PoT-Main,SANADA,0000,0000,0000,,I won't give up until I've moved a hundred!
+Dialogue: 0,0:06:17.97,0:06:20.93,PoT-Main,SASUKE,0000,0000,0000,,What are you all worked up about \Nthis early in the morning?
+Dialogue: 0,0:06:21.81,0:06:23.66,PoT-Main,SASUKE,0000,0000,0000,,It's annoying, Uncle.
+Dialogue: 0,0:06:24.15,0:06:26.04,PoT-Main,SANADA,0000,0000,0000,,Good morning, Sasuke-kun.
+Dialogue: 0,0:06:26.04,0:06:27.56,PoT-Main,SANADA,0000,0000,0000,,Who are you calling Uncle?
+Dialogue: 0,0:06:27.56,0:06:29.72,PoT-Main,SASUKE,0000,0000,0000,,I'm your nephew. That makes you my uncle.
+Dialogue: 0,0:06:30.14,0:06:32.20,PoT-Main,SANADA,0000,0000,0000,,Can't you call me something else?
+Dialogue: 0,0:06:32.20,0:06:33.38,PoT-Main,SANADA,0000,0000,0000,,Like "Bro."
+Dialogue: 0,0:06:33.38,0:06:35.24,PoT-Main,SASUKE,0000,0000,0000,,I'll call you something else, then.
+Dialogue: 0,0:06:36.14,0:06:37.56,PoT-Main,SASUKE,0000,0000,0000,,Genichiroh.
+Dialogue: 0,0:06:37.95,0:06:42.48,PoT-Main,SANADA,0000,0000,0000,,You dare address your elder\Nwithout an honorific?!
+Dialogue: 0,0:06:42.48,0:06:44.98,PoT-Main,SASUKE,0000,0000,0000,,Uncle! Uncle!
+Dialogue: 0,0:06:44.98,0:06:47.37,PoT-Main,SANADA,0000,0000,0000,,Hold it, you brat!
+Dialogue: 0,0:06:47.37,0:06:48.93,PoT-Main,SASUKE,0000,0000,0000,,Uncle!
+Dialogue: 0,0:06:48.93,0:06:51.41,PoT-Main,MAN,0000,0000,0000,,Katsu!
+Dialogue: 0,0:06:52.58,0:06:56.94,PoT-Main,SANADA,0000,0000,0000,,I'm sorry for interrupting your \Ngame of shogi, Grandfather.
+Dialogue: 0,0:06:58.73,0:07:04.33,PoT-Main,MAN,0000,0000,0000,,Today I'm playing an old \Nfriend from my police days.
+Dialogue: 0,0:07:04.62,0:07:08.07,PoT-Main,SANADA,0000,0000,0000,,Ah, the one you always \Ncall your sworn enemy...
+Dialogue: 0,0:07:08.07,0:07:11.76,PoT-Main,MAN,0000,0000,0000,,My record is 99 wins and 99 losses.
+Dialogue: 0,0:07:12.45,0:07:15.60,PoT-Main,MAN,0000,0000,0000,,It's a death match to see who'll \Nreach a hundred wins first.
+Dialogue: 0,0:07:15.60,0:07:18.18,PoT-Main,MAN,0000,0000,0000,,I was up all night coming up with strategies.
+Dialogue: 0,0:07:18.71,0:07:20.42,PoT-Main,SANADA,0000,0000,0000,,That's fantastic.
+Dialogue: 0,0:07:20.42,0:07:24.86,PoT-Main,SANADA,0000,0000,0000,,Having a rival helps you improve yourself.
+Dialogue: 0,0:07:24.86,0:07:26.61,PoT-Main,MAN,0000,0000,0000,,That's true.
+Dialogue: 0,0:07:27.76,0:07:32.70,PoT-Main,SANADA,0000,0000,0000,,My rival must be training right now.
+Dialogue: 0,0:07:34.41,0:07:36.45,PoT-Main,MAN,0000,0000,0000,,Ah, an e-mail.
+Dialogue: 0,0:07:37.42,0:07:39.02,PoT-Main,MAN,0000,0000,0000,,"Genemon.
+Dialogue: 0,0:07:39.02,0:07:43.43,PoT-Main,MAN,0000,0000,0000,,I'm going fishing with my grandson \Ntoday, so our game is postponed.
+Dialogue: 0,0:07:43.43,0:07:45.46,PoT-Main,MAN,0000,0000,0000,,Kunikazu Tezuka."
+Dialogue: 0,0:07:45.68,0:07:48.38,PoT-Main,BOTH,0000,0000,0000,,Tezuka!
+Dialogue: 0,0:07:50.80,0:07:53.22,ticket_07:50,TEXT,0000,0000,0000,,Lottery Wheel Ticket
+Dialogue: 0,0:07:52.13,0:07:53.22,PoT-Main,KENYA,0000,0000,0000,,Three...
+Dialogue: 0,0:07:53.75,0:07:55.61,PoT-Main,OSHITARI,0000,0000,0000,,What was with that old woman?
+Dialogue: 0,0:07:55.61,0:07:57.41,PoT-Main,KENYA,0000,0000,0000,,We were only 50 yen short.
+Dialogue: 0,0:07:57.41,0:07:59.30,PoT-Main,KENYA,0000,0000,0000,,She could've given us a fourth.
+Dialogue: 0,0:07:59.30,0:08:02.17,PoT-Main,,0000,0000,0000,,What a mean old woman.
+Dialogue: 0,0:08:02.64,0:08:08.07,ticket_07:50,TEXT,0000,0000,0000,,{\fs24\c&H0D007F&}Lottery
+Dialogue: 0,0:08:03.07,0:08:08.07,PoT-Main,OSHITARI,0000,0000,0000,,The grand prize is a three-day, two-night \Ntrip for two to a Hokkaido hot spring.
+Dialogue: 0,0:08:08.42,0:08:09.94,PoT-Main,OSHITARI,0000,0000,0000,,How romantic...
+Dialogue: 0,0:08:09.94,0:08:12.49,PoT-Main,KENYA,0000,0000,0000,,All right! It's as good as mine!
+Dialogue: 0,0:08:15.26,0:08:18.30,PoT-Main,ATTENDANT,0000,0000,0000,,Um, could you turn it more slowly, please?
+Dialogue: 0,0:08:18.30,0:08:21.33,PoT-Main,KENYA,0000,0000,0000,,No speed, no life!
+Dialogue: 0,0:08:22.01,0:08:24.75,PoT-Main,ATTENDANT,0000,0000,0000,,Too bad. You win a pack of tissues.
+Dialogue: 0,0:08:25.71,0:08:28.32,PoT-Main,OSHITARI,0000,0000,0000,,You've got no luck.
+Dialogue: 0,0:08:28.32,0:08:30.17,PoT-Main,OSHITARI,0000,0000,0000,,Let me have a try.
+Dialogue: 0,0:08:32.14,0:08:34.00,PoT-Main,ATTENDANT,0000,0000,0000,,And a pack of tissues for you.
+Dialogue: 0,0:08:34.48,0:08:36.93,PoT-Main,KENYA,0000,0000,0000,,All right, last try!
+Dialogue: 0,0:08:42.07,0:08:46.15,PoT-Main,KENYA,0000,0000,0000,,Yushi, this is a job for Naniwa's Speed Star.
+Dialogue: 0,0:08:46.15,0:08:50.40,PoT-Main,OSHITARI,0000,0000,0000,,Who spent one yen more when \Nwe were shopping, Kenya?
+Dialogue: 0,0:08:51.06,0:08:52.38,PoT-Main,KENYA,0000,0000,0000,,Fine...
+Dialogue: 0,0:08:59.86,0:09:02.04,PoT-Main,KENYA,0000,0000,0000,,Go, Yushi! Close your mind!
+Dialogue: 0,0:09:02.94,0:09:07.50,PoT-Main,OSHITARI,0000,0000,0000,,If I don't get it this time, \NI'll never get anywhere!
+Dialogue: 0,0:09:05.46,0:09:08.38,Hotspring_09:05,TEXT,0000,0000,0000,,Hokkaido Hot Spring
+Dialogue: 0,0:09:24.02,0:09:25.39,PoT-Main,OSHITARI,0000,0000,0000,,Let's go, Kenya.
+Dialogue: 0,0:09:25.39,0:09:27.76,PoT-Main,OSHITARI,0000,0000,0000,,We'll have to do some more shopping here.
+Dialogue: 0,0:09:27.76,0:09:30.99,PoT-Main,KENYA,0000,0000,0000,,All right! We'll buy to win!
+Dialogue: 0,0:09:40.49,0:09:42.42,PoT-Main,KUNIKAZU,0000,0000,0000,,Not bad, Kunimitsu.
+Dialogue: 0,0:09:42.42,0:09:44.16,PoT-Main,TEZUKA,0000,0000,0000,,No, I still have much to learn.
+Dialogue: 0,0:09:44.69,0:09:47.04,PoT-Main,TEZUKA,0000,0000,0000,,But you impress me, Grandfather.
+Dialogue: 0,0:09:47.30,0:09:50.07,PoT-Main,KUNIKAZU,0000,0000,0000,,Shall we switch to lures?
+Dialogue: 0,0:09:50.07,0:09:51.30,PoT-Main,TEZUKA,0000,0000,0000,,Good idea.
+Dialogue: 0,0:09:57.26,0:09:59.82,PoT-Internal/Flashback,OISHI,0000,0000,0000,,Tezuka, I got you a birthday present.
+Dialogue: 0,0:09:59.82,0:10:01.34,PoT-Internal/Flashback,OISHI,0000,0000,0000,,I hope you can use it.
+Dialogue: 0,0:10:02.98,0:10:07.43,PoT-Internal/Flashback,TEZUKA,0000,0000,0000,,Does Oishi really think I can \Ncatch anything with this?
+Dialogue: 0,0:10:10.40,0:10:12.04,PoT-Main,TEZUKA,0000,0000,0000,,We both got e-mails at the same time?
+Dialogue: 0,0:10:13.22,0:10:15.02,PoT-Main,KUNIKAZU,0000,0000,0000,,How unusual...
+Dialogue: 0,0:10:15.82,0:10:18.24,phone_10:15,TEXT,0000,0000,0000,,T-Tezuka-----!!\NGenichiroh Sanada
+Dialogue: 0,0:10:18.24,0:10:20.66,phone_10:18,TEXT,0000,0000,0000,,Tezuka------!\NGenemon Sanada
+Dialogue: 0,0:10:20.97,0:10:23.29,PoT-Main,KUNIKAZU,0000,0000,0000,,Oh, it's just spam.
+Dialogue: 0,0:10:23.29,0:10:24.66,PoT-Main,TEZUKA,0000,0000,0000,,Same here.
+Dialogue: 0,0:10:31.60,0:10:34.29,PoT-Main,RYOMA,0000,0000,0000,,So this is where you practice?
+Dialogue: 0,0:10:35.69,0:10:36.75,PoT-Main,KEN,0000,0000,0000,,Ryoma?
+Dialogue: 0,0:10:37.26,0:10:39.63,PoT-Main,RYOMA,0000,0000,0000,,Hitting against a wall \Nwon't make you stronger.
+Dialogue: 0,0:10:49.17,0:10:52.10,PoT-Main,RYOMA,0000,0000,0000,,Your reactions to the ball are quick.
+Dialogue: 0,0:10:52.10,0:10:53.42,PoT-Main,RYOMA,0000,0000,0000,,So are your feet.
+Dialogue: 0,0:11:03.45,0:11:04.91,PoT-Main,RYOMA,0000,0000,0000,,You just need power.
+Dialogue: 0,0:11:05.34,0:11:06.30,PoT-Main,KEN,0000,0000,0000,,Power...
+Dialogue: 0,0:11:16.77,0:11:18.30,PoT-Internal/Flashback,KEN,0000,0000,0000,,If one hand's not enough...
+Dialogue: 0,0:11:19.93,0:11:21.90,PoT-Main,KEN,0000,0000,0000,,How about both?
+Dialogue: 0,0:11:34.17,0:11:35.04,PoT-Main,KEN,0000,0000,0000,,I...
+Dialogue: 0,0:11:35.96,0:11:37.27,PoT-Main,KEN,0000,0000,0000,,I returned it.
+Dialogue: 0,0:11:38.58,0:11:40.19,PoT-Main,RYOMA,0000,0000,0000,,Let's keep going.
+Dialogue: 0,0:11:53.98,0:11:56.29,PoT-Main,RYOMA,0000,0000,0000,,Do your best the day after tomorrow.
+Dialogue: 0,0:12:07.44,0:12:08.70,PoT-Main,KIKUMARU,0000,0000,0000,,All right!
+Dialogue: 0,0:12:08.70,0:12:11.02,PoT-Main,KIKUMARU,0000,0000,0000,,I'm gonna go for it today!
+Dialogue: 0,0:12:11.77,0:12:13.06,PoT-Main,KIKUMARU,0000,0000,0000,,There!
+Dialogue: 0,0:12:13.06,0:12:14.73,PoT-Main,KIKUMARU,0000,0000,0000,,There, there!
+Dialogue: 0,0:12:15.06,0:12:18.19,PoT-Main,KIKUMARU,0000,0000,0000,,That was a nice receive!
+Dialogue: 0,0:12:18.19,0:12:18.96,PoT-Main,KIKUMARU,0000,0000,0000,,There!
+Dialogue: 0,0:12:18.96,0:12:20.15,PoT-Main,KIKUMARU,0000,0000,0000,,There, there!
+Dialogue: 0,0:12:20.59,0:12:21.63,PoT-Main,OISHI,0000,0000,0000,,Eiji...
+Dialogue: 0,0:12:22.34,0:12:26.08,PoT-Internal/Flashback,OISHI,0000,0000,0000,,Are we really the Golden Pair?
+Dialogue: 0,0:12:29.10,0:12:31.13,PoT-Internal/Flashback,OISHI,0000,0000,0000,,I think he could do it by himself...
+Dialogue: 0,0:12:34.28,0:12:35.26,PoT-Main,TEZUKA,0000,0000,0000,,Oishi...
+Dialogue: 0,0:12:36.78,0:12:39.17,PoT-Main,TEZUKA,0000,0000,0000,,Sorry about the short notice.
+Dialogue: 0,0:12:39.17,0:12:42.59,PoT-Main,TEZUKA,0000,0000,0000,,Mrs. Ryuzaki said she had \Nsomething important to tell us.
+Dialogue: 0,0:12:43.35,0:12:44.31,PoT-Main,TEZUKA,0000,0000,0000,,Shall we go?
+Dialogue: 0,0:12:44.31,0:12:45.56,PoT-Main,OISHI,0000,0000,0000,,O-Okay.
+Dialogue: 0,0:12:52.58,0:12:53.69,PoT-Main,TEZUKA,0000,0000,0000,,Oishi.
+Dialogue: 0,0:12:53.69,0:12:55.49,PoT-Main,OISHI,0000,0000,0000,,R-Right, sorry...
+Dialogue: 0,0:13:00.15,0:13:01.22,PoT-Main,OISHI,0000,0000,0000,,That's...
+Dialogue: 0,0:13:03.38,0:13:04.69,PoT-Main,OISHI,0000,0000,0000,,Tezuka!
+Dialogue: 0,0:13:12.30,0:13:15.46,PoT-Main,KENYA,0000,0000,0000,,Kura's been going home early lately.
+Dialogue: 0,0:13:16.06,0:13:18.38,PoT-Main,KOHARU,0000,0000,0000,,Maybe he's got a girlfriend.
+Dialogue: 0,0:13:19.54,0:13:21.61,PoT-Main,KENYA,0000,0000,0000,,A girlfriend, huh?
+Dialogue: 0,0:13:23.32,0:13:26.22,PoT-Main,SHIRAISHI,0000,0000,0000,,You're so cute.
+Dialogue: 0,0:13:27.07,0:13:29.91,PoT-Main,SHIRAISHI,0000,0000,0000,,Do you remember how we met?
+Dialogue: 0,0:13:29.91,0:13:32.22,PoT-Main,SHIRAISHI,0000,0000,0000,,It was a hot day.
+Dialogue: 0,0:13:32.22,0:13:36.23,PoT-Main,SHIRAISHI,0000,0000,0000,,You grabbed my finger and wouldn't let go.
+Dialogue: 0,0:13:36.23,0:13:38.70,PoT-Main,SHIRAISHI,0000,0000,0000,,Right, Gabriel?
+Dialogue: 0,0:13:40.26,0:13:42.90,PoT-Main,SHIRAISHI,0000,0000,0000,,We'll be friends forever.
+Dialogue: 0,0:13:44.78,0:13:45.82,PoT-Main,TOMO,0000,0000,0000,,Hey, Ku-chan.
+Dialogue: 0,0:13:46.06,0:13:49.24,PoT-Main,TOMO,0000,0000,0000,,Did you know rhinoceros beetles \Ndon't live through winter?
+Dialogue: 0,0:13:58.96,0:13:59.97,PoT-Main,TOMO,0000,0000,0000,,Hey, Ku-chan!
+Dialogue: 0,0:13:59.97,0:14:02.77,PoT-Main,TOMO,0000,0000,0000,,Turn the temperature down! It's too hot!
+Dialogue: 0,0:14:02.77,0:14:05.61,PoT-Main,SHIRAISHI,0000,0000,0000,,Don't leave me, Gabriel!
+Dialogue: 0,0:14:08.29,0:14:09.97,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Make tennis more fun...
+Dialogue: 0,0:14:10.58,0:14:12.80,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,"The Pinnacle of Perfection," huh?
+Dialogue: 0,0:14:13.55,0:14:18.03,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,Perhaps I should say funny things to \Nmake the others laugh sometimes.
+Dialogue: 0,0:14:18.68,0:14:20.81,PoT-Internal/Flashback,YUKIMURA,0000,0000,0000,,I will not hesitate anymore.
+Dialogue: 0,0:14:21.66,0:14:24.40,PoT-Main,YUKIMURA,0000,0000,0000,,Rikkai's third championship \Nhas no sense of taste!
+Dialogue: 0,0:14:25.55,0:14:27.86,PoT-Main,YUKIMURA,0000,0000,0000,,Its five senses have been taken away!
+Dialogue: 0,0:14:28.68,0:14:30.74,PoT-Main,YUKIMURA,0000,0000,0000,,J-Just kidding...
+Dialogue: 0,0:14:31.62,0:14:36.04,Rikkai_02:11,TEXT,0000,0000,0000,,Rikkai University Middle School
+Dialogue: 0,0:14:32.42,0:14:36.04,PoT-Main,YUKIMURA,0000,0000,0000,,It seems we can't become stronger \Nunless we learn to enjoy tennis.
+Dialogue: 0,0:14:36.76,0:14:41.46,PoT-Main,YUKIMURA,0000,0000,0000,,Therefore, Rikkai will remember to\Nincorporate laughter into our tennis,
+Dialogue: 0,0:14:42.04,0:14:43.96,PoT-Main,YUKIMURA,0000,0000,0000,,and we will enjoy it.
+Dialogue: 0,0:14:51.09,0:14:53.82,PoT-Main,YUKIMURA,0000,0000,0000,,...is what I thought, but never mind.
+Dialogue: 0,0:14:59.79,0:15:00.98,PoT-Main,FOREIGNER,0000,0000,0000,,Where's Jack?
+Dialogue: 0,0:15:01.34,0:15:03.54,PoT-Main,FOREIGNER,0000,0000,0000,,At the tennis court downtown.
+Dialogue: 0,0:15:03.54,0:15:06.20,PoT-Main,FOREIGNER,0000,0000,0000,,Said he was gonna destroy some cheeky brats.
+Dialogue: 0,0:15:07.23,0:15:08.69,PoT-Main,FOREIGNER,0000,0000,0000,,Poor kids.
+Dialogue: 0,0:15:08.69,0:15:12.32,PoT-Main,FOREIGNER,0000,0000,0000,,He'll annihilate them with his rough play.
+Dialogue: 0,0:15:12.90,0:15:14.60,PoT-Main,MAN,0000,0000,0000,,Thanks for waiti—
+Dialogue: 0,0:15:25.84,0:15:26.59,PoT-Main,LISA,0000,0000,0000,,Ken!
+Dialogue: 0,0:15:30.01,0:15:31.45,PoT-Main,NICO,0000,0000,0000,,Hey, kid!
+Dialogue: 0,0:15:31.45,0:15:34.43,PoT-Main,NICO,0000,0000,0000,,Where's that drive you had the other day, huh?
+Dialogue: 0,0:15:34.43,0:15:37.76,PoT-Main,JACK,0000,0000,0000,,Bring that amazing Japanese kid.
+Dialogue: 0,0:15:37.76,0:15:41.34,PoT-Main,JACK,0000,0000,0000,,I've been looking forward to beating him.
+Dialogue: 0,0:15:42.36,0:15:43.86,PoT-Main,KEN,0000,0000,0000,,Ryoma's not coming.
+Dialogue: 0,0:15:43.86,0:15:44.94,PoT-Main,JACK,0000,0000,0000,,What?
+Dialogue: 0,0:15:45.66,0:15:48.31,PoT-Main,NICO,0000,0000,0000,,Just give up and get out of here!
+Dialogue: 0,0:15:48.31,0:15:50.18,PoT-Main,NICO,0000,0000,0000,,And don't use this court again!
+Dialogue: 0,0:15:51.00,0:15:53.36,PoT-Main,KEN,0000,0000,0000,,This court belongs to everyone.
+Dialogue: 0,0:15:54.24,0:15:56.78,PoT-Main,KEN,0000,0000,0000,,I won't let you have your way!
+Dialogue: 0,0:16:01.43,0:16:04.30,PoT-Main,NICO,0000,0000,0000,,You should do as grown-ups say, kid.
+Dialogue: 0,0:16:04.88,0:16:06.19,PoT-Main,KEN,0000,0000,0000,,I won't!
+Dialogue: 0,0:16:07.49,0:16:09.05,PoT-Main,JACK,0000,0000,0000,,How valiant.
+Dialogue: 0,0:16:10.40,0:16:14.22,PoT-Main,JACK,0000,0000,0000,,I'll show you what the terror of real tennis is.
+Dialogue: 0,0:16:16.87,0:16:18.01,PoT-Main,DANIEL,0000,0000,0000,,Watch out!
+Dialogue: 0,0:16:28.98,0:16:32.18,PoT-Main,RYOMA,0000,0000,0000,,You know the terror of real tennis?
+Dialogue: 0,0:16:33.91,0:16:36.07,PoT-Main,RYOMA,0000,0000,0000,,Will you show me?
+Dialogue: 0,0:16:36.07,0:16:36.99,PoT-Main,LISA,0000,0000,0000,,Ryoma!
+Dialogue: 0,0:16:37.87,0:16:38.98,PoT-Main,KEN,0000,0000,0000,,Ryoma...
+Dialogue: 0,0:16:39.99,0:16:42.45,PoT-Main,NICO,0000,0000,0000,,Bro, it's him! That's the guy!
+Dialogue: 0,0:16:42.45,0:16:45.65,PoT-Main,JACK,0000,0000,0000,,Yeah? Looks like he's not too bad.
+Dialogue: 0,0:16:47.37,0:16:49.25,PoT-Main,JACK,0000,0000,0000,,I'll take good care of you!
+Dialogue: 0,0:16:57.02,0:16:59.55,PoT-Main,JACK,0000,0000,0000,,Damn brat!
+Dialogue: 0,0:17:01.06,0:17:02.02,PoT-Main,RYOMA,0000,0000,0000,,Ken!
+Dialogue: 0,0:17:16.02,0:17:17.20,PoT-Main,ALL,0000,0000,0000,,All right!
+Dialogue: 0,0:17:17.20,0:17:18.91,PoT-Main,ALL,0000,0000,0000,,Way to go!
+Dialogue: 0,0:17:30.34,0:17:31.13,PoT-Main,RYOMA,0000,0000,0000,,Hey.
+Dialogue: 0,0:17:32.62,0:17:34.55,PoT-Main,RYOMA,0000,0000,0000,,Is this real tennis?
+Dialogue: 0,0:17:35.01,0:17:37.41,PoT-Main,JACK,0000,0000,0000,,Y-You beat me...
+Dialogue: 0,0:17:39.18,0:17:40.97,PoT-Main,RYOMA,0000,0000,0000,,You still have a long way to go.
+Dialogue: 0,0:17:43.25,0:17:45.05,PoT-Main,LISA,0000,0000,0000,,I knew you'd come.
+Dialogue: 0,0:17:45.05,0:17:46.44,PoT-Main,DANIEL,0000,0000,0000,,You're late, Ryoma.
+Dialogue: 0,0:17:46.44,0:17:49.29,PoT-Main,DANIEL,0000,0000,0000,,You really had us on edge.
+Dialogue: 0,0:17:50.92,0:17:51.90,PoT-Main,KEN,0000,0000,0000,,Why?
+Dialogue: 0,0:17:52.63,0:17:54.32,PoT-Main,KEN,0000,0000,0000,,Why did you come?
+Dialogue: 0,0:17:58.70,0:18:00.16,PoT-Main,RYOMA,0000,0000,0000,,Why?
+Dialogue: 0,0:18:00.90,0:18:02.08,PoT-Main,RYOMA,0000,0000,0000,,Because we're friends.
+Dialogue: 0,0:18:11.18,0:18:12.42,PoT-Main,KEN,0000,0000,0000,,Thanks...
+Dialogue: 0,0:18:22.16,0:18:24.01,PoT-Main,JACK,0000,0000,0000,,That brat...
+Dialogue: 0,0:18:26.02,0:18:26.85,PoT-Main,KEN,0000,0000,0000,,Ryoma!
+Dialogue: 0,0:18:52.38,0:18:54.43,PoT-Main,FRIEND,0000,0000,0000,,Hey, Ryoma!
+Dialogue: 0,0:18:55.16,0:18:56.65,PoT-Main,FRIEND,0000,0000,0000,,There you are!
+Dialogue: 0,0:18:58.45,0:19:01.22,PoT-Main,FRIEND,0000,0000,0000,,I've got a letter for you, from Japan.
+Dialogue: 0,0:19:01.81,0:19:03.02,PoT-Main,FRIEND,0000,0000,0000,,Looks like it's urgent.
+Dialogue: 0,0:19:03.66,0:19:04.64,PoT-Main,RYOMA,0000,0000,0000,,From Japan?
+Dialogue: 0,0:19:09.48,0:19:10.48,invitation_19:09,TEXT,0000,0000,0000,,Invitation
+Dialogue: 0,0:19:10.48,0:19:11.48,invitation_19:09,TEXT,0000,0000,0000,,Return Immediately
+Dialogue: 0,0:19:12.93,0:19:14.86,PoT-Main,RYOMA,0000,0000,0000,,The U-17...
+Dialogue: 0,0:19:29.34,0:19:30.46,PoT-Main,KEN,0000,0000,0000,,Ryoma!
+Dialogue: 0,0:19:30.46,0:19:31.42,PoT-Main,RYOMA,0000,0000,0000,,Thanks.
+Dialogue: 0,0:19:32.20,0:19:34.28,PoT-Main,DANIEL,0000,0000,0000,,Ryoma, thanks for everything!
+Dialogue: 0,0:19:34.28,0:19:36.54,PoT-Main,LISA,0000,0000,0000,,Come back to America soon!
+Dialogue: 0,0:19:34.58,0:19:36.54,PoT-Main,ALL,0000,0000,0000,,Thanks!
+Dialogue: 0,0:19:36.54,0:19:40.88,PoT-Main,ALL,0000,0000,0000,,I'll get stronger, so I can beat you!
+Dialogue: 0,0:19:36.85,0:19:38.39,PoT-Main,,0000,0000,0000,,See you later!
+Dialogue: 0,0:19:39.57,0:19:40.88,PoT-Main,ALL,0000,0000,0000,,Bye!
+Dialogue: 0,0:19:45.06,0:19:47.58,PoT-Main,KEN,0000,0000,0000,,Work hard, samurai.
+Dialogue: 0,0:19:59.78,0:20:00.63,PoT-Main,RYOMA,0000,0000,0000,,Oh, crap.
+Dialogue: 0,0:20:35.17,0:20:39.40,PoT-Main,KITE,0000,0000,0000,,The U-17 training camp?
+Dialogue: 0,0:20:39.63,0:20:41.98,PoT-Main,SAOTOME,0000,0000,0000,,Yes, you boys were chosen, as well.
+Dialogue: 0,0:20:41.98,0:20:43.61,PoT-Main,SAOTOME,0000,0000,0000,,You must leave immediately.
+Dialogue: 0,0:20:43.61,0:20:45.74,PoT-Main,HIRA,0000,0000,0000,,What? Right now?
+Dialogue: 0,0:20:45.74,0:20:49.13,PoT-Main,KITE,0000,0000,0000,,But we just got back from England...
+Dialogue: 0,0:20:49.13,0:20:51.11,PoT-Main,SAOTOME,0000,0000,0000,,There's no time.
+Dialogue: 0,0:20:51.11,0:20:52.46,PoT-Main,SAOTOME,0000,0000,0000,,We can't afford your transportation,
+Dialogue: 0,0:20:52.46,0:20:54.03,PoT-Main,,0000,0000,0000,,so you'll have to get there yourselves.
+Dialogue: 0,0:20:54.03,0:20:54.75,PoT-Main,SAOTOME,0000,0000,0000,,Got it?
+Dialogue: 0,0:21:00.50,0:21:03.01,PoT-Main,KITE,0000,0000,0000,,That was a short visit home.
+Dialogue: 0,0:21:03.01,0:21:05.95,PoT-Main,HIRA,0000,0000,0000,,One day, I'll give that baldy a beating.
+Dialogue: 0,0:21:06.72,0:21:08.26,PoT-Main,TANISHI,0000,0000,0000,,Don't bother.
+Dialogue: 0,0:21:08.26,0:21:11.62,PoT-Main,HIRA,0000,0000,0000,,Eishiroh, what's the meaning of life?
+Dialogue: 0,0:21:11.62,0:21:13.98,PoT-Main,KITE,0000,0000,0000,,Shut up, Hirakoba-kun.
+Dialogue: 0,0:21:13.98,0:21:17.56,PoT-Main,KITE,0000,0000,0000,,Keep complaining and I'll force-feed you goya.
+Dialogue: 0,0:22:50.78,0:22:52.12,PoT-Main,ALL,0000,0000,0000,,What?!
+Dialogue: 0,0:22:52.12,0:22:54.26,PoT-Main,KACHIRO,0000,0000,0000,,What are you doing, Ryoma-kun?
+Dialogue: 0,0:22:54.26,0:22:58.88,PoT-Main,KATSUO,0000,0000,0000,,The captain and vice captain left \Nwith Mrs. Ryuzaki this morning!
+Dialogue: 0,0:22:58.88,0:22:59.70,PoT-Main,RYOMA,0000,0000,0000,,Crap!
+Dialogue: 0,0:23:03.25,0:23:05.14,PoT-Main,RYOMA,0000,0000,0000,,I need a favor...
+Dialogue: 0,0:23:05.14,0:23:06.38,PoT-Main,HORIO,0000,0000,0000,,A favor?
+Dialogue: 0,0:23:11.26,0:23:14.76,Preview,TEXT,0000,0000,0000,,{\fad(1,473)}Next Time
+Dialogue: 0,0:23:12.29,0:23:15.19,PoT-Main,YUKIMURA,0000,0000,0000,,How long has it been since we \Nlast played a serious game?
+Dialogue: 0,0:23:15.19,0:23:17.03,PoT-Main,SANADA,0000,0000,0000,,I won't hold back, Yukimura.
+Dialogue: 0,0:23:17.03,0:23:18.91,PoT-Main,YUKIMURA,0000,0000,0000,,You've never held back.
+Dialogue: 0,0:23:18.91,0:23:21.77,PoT-Main,SANADA,0000,0000,0000,,I will beat you in a head-to-head battle!
+Dialogue: 0,0:23:22.72,0:23:27.02,PoT-Main,YUKIMURA,0000,0000,0000,,Sanada, your straightforwardness \Nhas always been your strength.
+Dialogue: 0,0:23:27.40,0:23:30.81,PoT-Main,YUKIMURA,0000,0000,0000,,But it can also be fatal.
+Dialogue: 0,0:23:31.24,0:23:35.36,PoT-Main,YUKIMURA,0000,0000,0000,,{\a6}The next episode of New Prince of \NTennis is "Child of God VS Emperor."
+Dialogue: 0,0:23:33.74,0:23:41.29,Next-Ep-Title,YUKIMURA,0000,0000,0000,,Child of God VS Emperor
+Dialogue: 0,0:23:35.36,0:23:37.94,PoT-Main,SANADA,0000,0000,0000,,{\a6}Wh-What? I can't see!
+Dialogue: 0,0:23:37.94,0:23:40.31,PoT-Main,SANADA,0000,0000,0000,,{\a6}And I can't move!
+

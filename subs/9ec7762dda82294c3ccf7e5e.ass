@@ -1,0 +1,338 @@
+[Script Info]
+; Script downloaded from CR with Bocchi v1.0.2-beta
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0015,0
+Style: PoT-Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: PoT-Internal/Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Title,Arial,32,&H000001CF,&H000000FF,&H000001CF,&H00000000,0,0,0,0,100,100,0,0,1,1,3,8,0010,0010,0100,0
+Style: Preview,Arial,22,&H00FDFCFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0070,0000,0060,0
+Style: Next-Ep-Title,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0000,0045,0075,0
+Style: PoT-Setting,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0075,0
+Style: tennisclub,Times New Roman,20,&H00FDFEFF,&H000000FF,&H00261D73,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:33.22,0:01:38.51,PoT-Main,REF,0000,0000,0000,,The Court 3 versus Court 5 team \Nshuffle matches will now begin!
+Dialogue: 0,0:01:41.72,0:01:47.77,Title,EPTITLE,0000,0000,0000,,Angel and Bible
+Dialogue: 0,0:01:50.11,0:01:51.07,PoT-Main,REF,0000,0000,0000,,Forty-love!
+Dialogue: 0,0:01:52.60,0:01:53.87,PoT-Main,REF,0000,0000,0000,,Game, Nakagauchi!
+Dialogue: 0,0:01:53.87,0:01:55.20,PoT-Main,REF,0000,0000,0000,,One game to love!
+Dialogue: 0,0:02:01.01,0:02:04.10,PoT-Main,SHIRAISHI,0000,0000,0000,,That's almost 300 shots to just the corners.
+Dialogue: 0,0:02:04.85,0:02:06.50,PoT-Main,SHIRAISHI,0000,0000,0000,,He's like a machine.
+Dialogue: 0,0:02:07.95,0:02:10.05,PoT-Main,CHITOSE,0000,0000,0000,,He's just like a robot.
+Dialogue: 0,0:02:19.62,0:02:23.51,PoT-Main,NAKAGAUCHI,0000,0000,0000,,You tire quickly because \Nyou don't run enough.
+Dialogue: 0,0:02:24.01,0:02:26.24,PoT-Main,ATOBE,0000,0000,0000,,It's clear he's far superior in power,
+Dialogue: 0,0:02:26.24,0:02:28.48,PoT-Main,,0000,0000,0000,,as well as technique and speed.
+Dialogue: 0,0:02:44.56,0:02:45.90,PoT-Main,REF,0000,0000,0000,,Game, Nakagauchi!
+Dialogue: 0,0:02:45.90,0:02:47.31,PoT-Main,REF,0000,0000,0000,,Four games to love!
+Dialogue: 0,0:02:48.84,0:02:54.29,PoT-Main,NAKAGAUCHI,0000,0000,0000,,You can hit all the Hopping Balls you want, \Nbut they'll always fly out of bounds.
+Dialogue: 0,0:02:57.71,0:02:59.26,PoT-Main,KIRIHARA,0000,0000,0000,,What are you doing?!
+Dialogue: 0,0:02:59.50,0:03:01.43,PoT-Main,KIRIHARA,0000,0000,0000,,Surely you didn't stay in Japan's
+Dialogue: 0,0:03:01.43,0:03:04.68,PoT-Main,KIRIHARA,0000,0000,0000,,junior selection camp to play \Npathetic matches like this!
+Dialogue: 0,0:03:06.21,0:03:08.92,PoT-Main,ATOBE,0000,0000,0000,,Tone it down, Akaya Kirihara.
+Dialogue: 0,0:03:09.31,0:03:11.88,PoT-Main,ATOBE,0000,0000,0000,,He's trying to do something.
+Dialogue: 0,0:03:18.64,0:03:21.28,PoT-Main,KRAUSER,0000,0000,0000,,Your gravepost has completed...
+Dialogue: 0,0:03:21.40,0:03:22.20,PoT-Main,NAKAGAUCHI,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:22.98,0:03:24.48,PoT-Main,KIRIHARA,0000,0000,0000,,What did he say?
+Dialogue: 0,0:03:24.48,0:03:26.08,PoT-Main,ATOBE,0000,0000,0000,,It's complete.
+Dialogue: 0,0:03:26.90,0:03:27.58,PoT-Main,KIRIHARA,0000,0000,0000,,What is?
+Dialogue: 0,0:03:28.58,0:03:30.29,PoT-Main,ATOBE,0000,0000,0000,,His gravepost.
+Dialogue: 0,0:03:34.42,0:03:35.46,PoT-Internal/Flashback,,0000,0000,0000,,Pitiful.
+Dialogue: 0,0:03:35.90,0:03:38.34,PoT-Internal/Flashback,NAKAGAUCHI,0000,0000,0000,,He's still using his Hopping Ball?
+Dialogue: 0,0:03:38.72,0:03:40.32,PoT-Internal/Flashback,NAKAGAUCHI,0000,0000,0000,,If I dodge it, it will go out of...
+Dialogue: 0,0:03:41.86,0:03:42.55,PoT-Internal/Flashback,NAKAGAUCHI,0000,0000,0000,,Wha—
+Dialogue: 0,0:03:43.68,0:03:45.47,PoT-Internal/Flashback,NAKAGAUCHI,0000,0000,0000,,I can't dodge it!
+Dialogue: 0,0:03:47.43,0:03:49.39,PoT-Main,KRAUSE,0000,0000,0000,,Bear the cross and suffer.
+Dialogue: 0,0:03:53.88,0:03:56.23,PoT-Main,KIRIHARA,0000,0000,0000,,H-He made a comeback!
+Dialogue: 0,0:03:56.80,0:03:58.65,PoT-Main,KIRIHARA,0000,0000,0000,,You did it, Uza-Uza!
+Dialogue: 0,0:04:04.99,0:04:07.00,PoT-Main,NAKAGAUCHI,0000,0000,0000,,That hurt.
+Dialogue: 0,0:04:07.41,0:04:10.41,PoT-Main,NAKAGAUCHI,0000,0000,0000,,How are you gonna pay up-and-up for that?
+Dialogue: 0,0:04:12.63,0:04:15.33,PoT-Main,NAKAGAUCHI,0000,0000,0000,,Tennis doesn't have walk-off home runs.
+Dialogue: 0,0:04:20.17,0:04:23.55,PoT-Main,IRIE,0000,0000,0000,,A normal opponent would've \Nbeen knocked out by that.
+Dialogue: 0,0:04:24.40,0:04:26.97,PoT-Main,IRIE,0000,0000,0000,,He just had the wrong opponent this time.
+Dialogue: 0,0:04:28.17,0:04:29.53,PoT-Main,KIRIHARA,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:04:29.53,0:04:31.89,PoT-Main,KIRIHARA,0000,0000,0000,,That hurt him pretty badly!
+Dialogue: 0,0:04:32.14,0:04:34.48,PoT-Main,KIRIHARA,0000,0000,0000,,You've got this, Uza-Uza!
+Dialogue: 0,0:04:40.41,0:04:42.00,PoT-Main,KIRIHARA,0000,0000,0000,,Uza-Uza!
+Dialogue: 0,0:04:44.26,0:04:47.18,PoT-Main,SHIRAISHI,0000,0000,0000,,Court 3 is tough.
+Dialogue: 0,0:04:47.90,0:04:49.12,PoT-Main,KIRIHARA,0000,0000,0000,,It doesn't matter.
+Dialogue: 0,0:04:49.58,0:04:52.04,PoT-Main,KIRIHARA,0000,0000,0000,,I will avenge him.
+Dialogue: 0,0:04:52.79,0:04:54.80,PoT-Main,ANNOUNCE,0000,0000,0000,,Court 5 doubles 2:
+Dialogue: 0,0:04:54.80,0:04:57.46,PoT-Main,ANNOUNCE,0000,0000,0000,,The pair of Kuranosuke Shiraishi \Nand Akaya Kirihara.
+Dialogue: 0,0:04:58.24,0:05:00.42,PoT-Main,ANNOUNCE,0000,0000,0000,,Court 3 doubles 2:
+Dialogue: 0,0:05:00.42,0:05:03.38,PoT-Main,ANNOUNCE,0000,0000,0000,,The pair of Chikahiko Matsudaira \Nand Shinobu Miyako.
+Dialogue: 0,0:05:11.76,0:05:15.11,PoT-Main,MATSU,0000,0000,0000,,So you're the "Seaweed Head"\NI've heard so much about.
+Dialogue: 0,0:05:15.11,0:05:17.41,PoT-Main,MATSU,0000,0000,0000,,You're pretty cute.
+Dialogue: 0,0:05:17.41,0:05:18.81,PoT-Main,MATSU,0000,0000,0000,,I'm glad we got to meet.
+Dialogue: 0,0:05:20.34,0:05:21.52,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun,
+Dialogue: 0,0:05:21.52,0:05:22.36,PoT-Main,,0000,0000,0000,,let's go.
+Dialogue: 0,0:05:27.56,0:05:28.50,PoT-Main,REF,0000,0000,0000,,One set match.
+Dialogue: 0,0:05:28.50,0:05:31.14,PoT-Main,REF,0000,0000,0000,,Shiraishi-Kirihara to serve.
+Dialogue: 0,0:05:35.10,0:05:36.20,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,Nice serve.
+Dialogue: 0,0:05:36.58,0:05:39.17,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,But it's still only from a middle schooler!
+Dialogue: 0,0:05:45.28,0:05:46.59,PoT-Main,REF,0000,0000,0000,,Love-fifteen!
+Dialogue: 0,0:05:49.75,0:05:51.51,PoT-Main,SHIRAISHI,0000,0000,0000,,Such incredible power...
+Dialogue: 0,0:05:56.45,0:05:57.89,PoT-Main,SHIRAISHI,0000,0000,0000,,I'll make the next one!
+Dialogue: 0,0:06:01.44,0:06:02.61,PoT-Main,REF,0000,0000,0000,,Love-thirty!
+Dialogue: 0,0:06:05.35,0:06:06.94,PoT-Main,SHIRAISHI,0000,0000,0000,,Don't worry about it, Kirihara-kun.
+Dialogue: 0,0:06:07.24,0:06:08.32,PoT-Main,MATSU,0000,0000,0000,,That's right!
+Dialogue: 0,0:06:08.32,0:06:11.12,PoT-Main,MATSU,0000,0000,0000,,Don't worry, Seaweed Head!
+Dialogue: 0,0:06:14.33,0:06:17.48,PoT-Main,IRIE,0000,0000,0000,,Matsu's speed and the young master's power...
+Dialogue: 0,0:06:19.14,0:06:23.38,PoT-Main,IRIE,0000,0000,0000,,Unfortunately, I don't think \Nyou guys can beat them.
+Dialogue: 0,0:06:33.18,0:06:34.47,PoT-Main,REF,0000,0000,0000,,Love-forty!
+Dialogue: 0,0:06:37.16,0:06:39.01,PoT-Main,REF,0000,0000,0000,,Game, Matsudaira-Miyako!
+Dialogue: 0,0:06:39.01,0:06:40.14,PoT-Main,REF,0000,0000,0000,,One game to love!
+Dialogue: 0,0:06:40.77,0:06:42.56,PoT-Main,ATOBE,0000,0000,0000,,They broke serve already.
+Dialogue: 0,0:06:43.19,0:06:47.14,PoT-Main,MATSU,0000,0000,0000,,Aww, you're not as good as\NI'd heard, Seaweed Head.
+Dialogue: 0,0:06:47.14,0:06:48.99,PoT-Main,KIRIHARA,0000,0000,0000,,That's enough!
+Dialogue: 0,0:06:48.99,0:06:50.65,PoT-Main,MATSU,0000,0000,0000,,Forgive me.
+Dialogue: 0,0:06:50.93,0:06:55.30,PoT-Main,MATSU,0000,0000,0000,,If you don't like Seaweed \NHead, how about Curly?
+Dialogue: 0,0:06:56.78,0:06:57.40,PoT-Main,KIRIHARA,0000,0000,0000,,Why, you...
+Dialogue: 0,0:06:57.40,0:06:58.42,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun!
+Dialogue: 0,0:07:08.94,0:07:10.57,PoT-Main,REF,0000,0000,0000,,Game, Matsudaira-Miyako!
+Dialogue: 0,0:07:10.57,0:07:11.92,PoT-Main,REF,0000,0000,0000,,Two games to love!
+Dialogue: 0,0:07:13.48,0:07:15.27,PoT-Main,REF,0000,0000,0000,,Game, Matsudaira-Miyako!
+Dialogue: 0,0:07:15.27,0:07:16.76,PoT-Main,REF,0000,0000,0000,,Three games to love!
+Dialogue: 0,0:07:17.01,0:07:18.78,PoT-Main,STUDENT A,0000,0000,0000,,Hey, what's wrong?
+Dialogue: 0,0:07:18.78,0:07:21.69,PoT-Main,STUDENT B,0000,0000,0000,,Keep this up and you'll \Nonly embarrass yourselves!
+Dialogue: 0,0:07:22.03,0:07:26.12,PoT-Main,STDUENT C,0000,0000,0000,,Maybe you should just get on \Nyour knees and beg for mercy!
+Dialogue: 0,0:07:28.78,0:07:29.61,PoT-Main,KIRIHARA,0000,0000,0000,,Damn it!
+Dialogue: 0,0:07:31.26,0:07:36.62,PoT-Main,MATSU,0000,0000,0000,,Hey, Young Master, won't you \Nlet me play with Curly, too?
+Dialogue: 0,0:07:36.62,0:07:38.70,PoT-Main,MIYAKO,0000,0000,0000,,Oh, yeah. Sorry.
+Dialogue: 0,0:07:41.84,0:07:43.25,PoT-Main,KIRIHARA,0000,0000,0000,,I'll crush you...
+Dialogue: 0,0:07:48.26,0:07:49.32,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun!
+Dialogue: 0,0:07:50.04,0:07:52.24,PoT-Main,SHIRAISHI,0000,0000,0000,,Don't let them provoke you.
+Dialogue: 0,0:07:52.24,0:07:54.26,PoT-Main,SHIRAISHI,0000,0000,0000,,The match only just started.
+Dialogue: 0,0:07:54.26,0:07:55.39,PoT-Main,SHIRAISHI,0000,0000,0000,,There's no need to panic.
+Dialogue: 0,0:07:56.50,0:07:59.03,PoT-Main,KIRIHARA,0000,0000,0000,,I-I know that!
+Dialogue: 0,0:07:59.03,0:08:00.68,PoT-Main,KIRIHARA,0000,0000,0000,,Painfully well!
+Dialogue: 0,0:08:05.74,0:08:09.46,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,We made a huge mistake.
+Dialogue: 0,0:08:09.46,0:08:10.28,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:10.70,0:08:14.88,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,We believed Akaya's Devil Mode was \Nnecessary to win... to make him stronger.
+Dialogue: 0,0:08:15.30,0:08:20.69,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,That we needed it to secure Rikkai's \Nthird consecutive championship.
+Dialogue: 0,0:08:22.01,0:08:23.75,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,But on the other hand...
+Dialogue: 0,0:08:24.51,0:08:25.79,PoT-Internal/Flashback,,0000,0000,0000,,If he's not careful,
+Dialogue: 0,0:08:25.79,0:08:28.17,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,it could also threaten his life.
+Dialogue: 0,0:08:29.44,0:08:30.42,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,His life?
+Dialogue: 0,0:08:31.24,0:08:32.56,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,So, Shiraishi,
+Dialogue: 0,0:08:33.30,0:08:34.84,PoT-Internal/Flashback,,0000,0000,0000,,I need you to do something.
+Dialogue: 0,0:08:36.64,0:08:38.72,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,Don't let Akaya enter his Devil Mode.
+Dialogue: 0,0:08:38.95,0:08:39.60,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,What?
+Dialogue: 0,0:08:40.07,0:08:42.88,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,I should be the one to do it,
+Dialogue: 0,0:08:42.88,0:08:45.64,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,but I'm leaving the camp today.
+Dialogue: 0,0:08:47.50,0:08:50.53,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,As the man who controlled Kintaro Toyama,
+Dialogue: 0,0:08:50.53,0:08:52.12,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,you're the only one I can ask.
+Dialogue: 0,0:08:53.20,0:08:56.37,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,Will you save Akaya?
+Dialogue: 0,0:08:56.37,0:08:56.91,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,But...
+Dialogue: 0,0:08:57.02,0:08:58.87,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,I can't do that.
+Dialogue: 0,0:09:00.49,0:09:02.79,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,Please. I'm begging you.
+Dialogue: 0,0:09:13.93,0:09:17.84,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,I can't turn down a plea from Yanagi-kun.
+Dialogue: 0,0:09:20.82,0:09:22.93,PoT-Main,ATOBE,0000,0000,0000,,What is that stance?
+Dialogue: 0,0:09:27.89,0:09:31.27,PoT-Main,MATSU,0000,0000,0000,,I don't know how to take it easy.
+Dialogue: 0,0:09:33.50,0:09:34.69,PoT-Main,MATSU,0000,0000,0000,,Flower!
+Dialogue: 0,0:09:39.72,0:09:40.62,PoT-Main,REF,0000,0000,0000,,Fifteen-love!
+Dialogue: 0,0:09:41.72,0:09:43.28,PoT-Internal/Flashback,,0000,0000,0000,,What was that?
+Dialogue: 0,0:09:43.64,0:09:45.60,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,It curved like a Twist.
+Dialogue: 0,0:09:47.57,0:09:49.96,PoT-Internal/Flashback,KIRIHARA,0000,0000,0000,,And it was fast.
+Dialogue: 0,0:09:51.18,0:09:52.96,PoT-Main,MATSU,0000,0000,0000,,Forgive me.
+Dialogue: 0,0:09:54.92,0:09:56.21,PoT-Main,MATSU,0000,0000,0000,,Flower!
+Dialogue: 0,0:09:57.10,0:09:58.21,PoT-Main,REF,0000,0000,0000,,Thirty-love!
+Dialogue: 0,0:10:00.18,0:10:03.06,PoT-Main,FUJI,0000,0000,0000,,Not even Shiraishi can react in time...
+Dialogue: 0,0:10:03.37,0:10:04.92,PoT-Main,MATSU,0000,0000,0000,,Flower!
+Dialogue: 0,0:10:04.92,0:10:05.97,PoT-Main,REF,0000,0000,0000,,Forty-love!
+Dialogue: 0,0:10:06.21,0:10:07.80,PoT-Main,MATSU,0000,0000,0000,,Flower!
+Dialogue: 0,0:10:08.27,0:10:09.77,PoT-Main,REF,0000,0000,0000,,Game, Matsudaira-Miyako!
+Dialogue: 0,0:10:10.14,0:10:11.67,PoT-Main,REF,0000,0000,0000,,Four games to love!
+Dialogue: 0,0:10:12.58,0:10:13.69,PoT-Main,KIRIHARA,0000,0000,0000,,Shiraishi-san!
+Dialogue: 0,0:10:15.50,0:10:19.19,PoT-Main,MATSU,0000,0000,0000,,Come to think of it... Hey, Curly!
+Dialogue: 0,0:10:19.19,0:10:22.01,PoT-Main,MATSU,0000,0000,0000,,Why are you here?
+Dialogue: 0,0:10:22.01,0:10:25.12,PoT-Main,MATSU,0000,0000,0000,,That slit-eyed middle schooler \Ndestroyed you.
+Dialogue: 0,0:10:28.21,0:10:30.12,PoT-Internal/Flashback,KIRIHARA,0000,0000,0000,,I'll paint you red!
+Dialogue: 0,0:10:31.44,0:10:33.04,PoT-Internal/Flashback,REF,0000,0000,0000,,Four-zero: Yanagi.
+Dialogue: 0,0:10:34.32,0:10:35.45,PoT-Internal/Flashback,KIRIHARA,0000,0000,0000,,W-Wh—
+Dialogue: 0,0:10:35.82,0:10:37.51,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,"Why"?
+Dialogue: 0,0:10:39.54,0:10:41.39,PoT-Internal/Flashback,,0000,0000,0000,,That's what you'll ask.
+Dialogue: 0,0:10:42.22,0:10:43.47,PoT-Internal/Flashback,REF,0000,0000,0000,,Five-zero: Yanagi.
+Dialogue: 0,0:10:44.43,0:10:46.35,PoT-Internal/Flashback,REF,0000,0000,0000,,Six-zero: Yanagi.
+Dialogue: 0,0:10:49.16,0:10:52.73,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,Referee, I, Renji Yanagi, \Nforfeit the match.
+Dialogue: 0,0:10:53.54,0:10:56.11,PoT-Main,MATSU,0000,0000,0000,,He forfeited the match to \Nhis dear underclassman.
+Dialogue: 0,0:10:56.11,0:10:57.90,PoT-Main,MATSU,0000,0000,0000,,I could cry.
+Dialogue: 0,0:10:58.54,0:11:00.32,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun, don't listen to him!
+Dialogue: 0,0:11:00.77,0:11:06.14,PoT-Main,MIYAKO,0000,0000,0000,,Slit-eyes or Curly... \NIt doesn't matter which one stays.
+Dialogue: 0,0:11:06.14,0:11:09.25,PoT-Main,MATSU,0000,0000,0000,,Now, Young Master, don't say that.
+Dialogue: 0,0:11:09.42,0:11:11.16,PoT-Main,KIRIHARA,0000,0000,0000,,What did you say?
+Dialogue: 0,0:11:11.65,0:11:14.17,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun, no! Calm down!
+Dialogue: 0,0:11:14.74,0:11:17.55,PoT-Main,KIRIHARA,0000,0000,0000,,Take that bullshit back!
+Dialogue: 0,0:11:18.14,0:11:19.53,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun!
+Dialogue: 0,0:11:19.53,0:11:21.47,PoT-Main,SHIRAISHI,0000,0000,0000,,Don't you know why Yanagi-kun...
+Dialogue: 0,0:11:25.11,0:11:26.93,PoT-Main,KIRIHARA,0000,0000,0000,,Shut up!
+Dialogue: 0,0:11:49.64,0:11:51.20,PoT-Main,ATOBE,0000,0000,0000,,Devil Akaya.
+Dialogue: 0,0:11:56.80,0:11:59.05,PoT-Main,SHIRAISHI,0000,0000,0000,,Matsudaira-san's right.
+Dialogue: 0,0:11:59.56,0:12:03.73,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun, why did you come here?
+Dialogue: 0,0:12:03.73,0:12:06.34,PoT-Main,SHIRAISHI,0000,0000,0000,,Did you come to fight? I don't think so!
+Dialogue: 0,0:12:06.34,0:12:08.47,PoT-Main,SHIRAISHI,0000,0000,0000,,You came here to play tennis!
+Dialogue: 0,0:12:09.24,0:12:12.08,PoT-Main,SHIRAISHI,0000,0000,0000,,Cool your head and remember!
+Dialogue: 0,0:12:14.79,0:12:16.57,PoT-Internal/Flashback,KIRIHARA,0000,0000,0000,,Don't be ridiculous!
+Dialogue: 0,0:12:16.57,0:12:18.44,PoT-Internal/Flashback,KIRIHARA,0000,0000,0000,,I'm just getting started!
+Dialogue: 0,0:12:18.44,0:12:20.40,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,That's right. \NYou're just getting started.
+Dialogue: 0,0:12:22.46,0:12:26.07,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,You will be the one \Nto remain at this camp.
+Dialogue: 0,0:12:32.96,0:12:36.11,PoT-Internal/Flashback,YANAGI,0000,0000,0000,,Climb even higher.
+Dialogue: 0,0:12:42.28,0:12:44.09,PoT-Internal/Flashback,KIRIHARA,0000,0000,0000,,I'll do it.
+Dialogue: 0,0:12:45.30,0:12:47.93,PoT-Main,SHIRAISHI,0000,0000,0000,,Aren't you trying to take your tennis higher?
+Dialogue: 0,0:12:59.96,0:13:02.61,PoT-Main,KIRIHARA,0000,0000,0000,,S-Sorry...
+Dialogue: 0,0:13:06.02,0:13:08.95,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,I kept our promise, Yanagi-kun.
+Dialogue: 0,0:13:09.64,0:13:14.87,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,But I can't keep my promise \Nto Osamu-chan.
+Dialogue: 0,0:13:15.06,0:13:16.04,PoT-Main,ATOBE,0000,0000,0000,,What?
+Dialogue: 0,0:13:17.34,0:13:18.40,PoT-Main,FUJI,0000,0000,0000,,That's...
+Dialogue: 0,0:13:22.00,0:13:24.55,PoT-Main,KIRIHARA,0000,0000,0000,,Shiraishi-san, your arm...
+Dialogue: 0,0:13:29.64,0:13:33.81,tennisclub,,0000,0000,0000,,{\fad(856,603)}Tennis Club
+Dialogue: 0,0:13:31.50,0:13:33.56,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,What is this? It's heavy!
+Dialogue: 0,0:13:34.70,0:13:35.85,PoT-Internal/Flashback,OSAMU,0000,0000,0000,,It's pure gold.
+Dialogue: 0,0:13:36.17,0:13:40.02,PoT-Internal/Flashback,OSAMU,0000,0000,0000,,Hey, I know, Shiraishi. \NWear that until you graduate.
+Dialogue: 0,0:13:40.28,0:13:41.07,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,What?
+Dialogue: 0,0:13:41.07,0:13:42.94,PoT-Internal/Flashback,OSAMU,0000,0000,0000,,It's my entire fortune.
+Dialogue: 0,0:13:43.24,0:13:46.54,PoT-Internal/Flashback,OSAMU,0000,0000,0000,,Make sure no one finds it.
+Dialogue: 0,0:13:46.54,0:13:48.30,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,Wait, Osamu-chan!
+Dialogue: 0,0:13:53.36,0:13:55.25,PoT-Main,SHIRAISHI,0000,0000,0000,,Everyone calls it seaweed,
+Dialogue: 0,0:13:55.58,0:13:58.16,PoT-Main,SHIRAISHI,0000,0000,0000,,but I think your hair's awesome.
+Dialogue: 0,0:13:58.36,0:13:59.32,PoT-Main,KIRIHARA,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:59.32,0:14:01.59,PoT-Main,SHIRAISHI,0000,0000,0000,,You're a good-looking guy, Kirihara-kun.
+Dialogue: 0,0:14:02.80,0:14:06.01,PoT-Main,SHIRAISHI,0000,0000,0000,,Give me your salon's information later.
+Dialogue: 0,0:14:11.38,0:14:12.85,PoT-Main,ATOBE,0000,0000,0000,,Pure gold?
+Dialogue: 0,0:14:13.43,0:14:14.83,PoT-Main,ATOBE,0000,0000,0000,,Talk about lousy taste.
+Dialogue: 0,0:14:15.20,0:14:18.15,PoT-Main,TEZUKA,0000,0000,0000,,But it looks like that's not all it was.
+Dialogue: 0,0:14:19.39,0:14:21.94,PoT-Main,SHIRAISHI,0000,0000,0000,,Let's fight back, Kirihara-kun!
+Dialogue: 0,0:14:22.29,0:14:23.36,PoT-Main,KIRIHARA,0000,0000,0000,,Yeah!
+Dialogue: 0,0:14:32.06,0:14:33.33,PoT-Main,REF,0000,0000,0000,,Fifteen-love!
+Dialogue: 0,0:14:34.24,0:14:36.66,PoT-Main,SHIRAISHI,0000,0000,0000,,Ahh... Ecstasy!
+Dialogue: 0,0:14:38.44,0:14:41.50,PoT-Internal/Flashback,MATSU,0000,0000,0000,,He's way faster than before!
+Dialogue: 0,0:14:41.50,0:14:45.13,PoT-Internal/Flashback,MATSU,0000,0000,0000,,But I'm exceptionally fast, too!
+Dialogue: 0,0:14:48.00,0:14:48.84,PoT-Main,REF,0000,0000,0000,,Thirty-love!
+Dialogue: 0,0:14:50.01,0:14:51.26,PoT-Main,REF,0000,0000,0000,,Forty-love!
+Dialogue: 0,0:14:52.34,0:14:54.12,PoT-Main,REF,0000,0000,0000,,Game, Shiraishi-Kirihara!
+Dialogue: 0,0:14:54.12,0:14:55.68,PoT-Main,REF,0000,0000,0000,,One game to four!
+Dialogue: 0,0:14:56.01,0:14:58.92,PoT-Main,CHITOSE,0000,0000,0000,,Nice! They finally took a game off them!
+Dialogue: 0,0:14:58.92,0:15:00.10,PoT-Main,REF,0000,0000,0000,,Change court!
+Dialogue: 0,0:15:00.92,0:15:02.26,PoT-Main,FUJI,0000,0000,0000,,Hey, Shiraishi.
+Dialogue: 0,0:15:03.56,0:15:05.82,PoT-Main,FUJI,0000,0000,0000,,Were you wearing that weight \Nwhen you played me?
+Dialogue: 0,0:15:06.70,0:15:08.23,PoT-Main,FUJI,0000,0000,0000,,That hurts.
+Dialogue: 0,0:15:08.58,0:15:10.36,PoT-Main,SHIRAISHI,0000,0000,0000,,Sorry, Fuji-kun.
+Dialogue: 0,0:15:10.36,0:15:13.14,PoT-Main,SHIRAISHI,0000,0000,0000,,But I was at the end of my rope then.
+Dialogue: 0,0:15:13.14,0:15:15.12,PoT-Main,SHIRAISHI,0000,0000,0000,,I forgot to take it off.
+Dialogue: 0,0:15:26.08,0:15:27.92,PoT-Main,REF,0000,0000,0000,,Game, Shiraishi-Kirihara!
+Dialogue: 0,0:15:27.92,0:15:29.42,PoT-Main,REF,0000,0000,0000,,Two games to four!
+Dialogue: 0,0:15:29.78,0:15:31.18,PoT-Main,SHIRAISHI,0000,0000,0000,,Nice smash!
+Dialogue: 0,0:15:31.18,0:15:32.88,PoT-Main,SHIRAISHI,0000,0000,0000,,That's the way, Kirihara-kun!
+Dialogue: 0,0:15:41.03,0:15:42.82,PoT-Main,REF,0000,0000,0000,,Game, Shiraishi-Kirihara!
+Dialogue: 0,0:15:42.82,0:15:44.35,PoT-Main,REF,0000,0000,0000,,Three games to four!
+Dialogue: 0,0:15:44.98,0:15:46.11,PoT-Main,SHIRAISHI,0000,0000,0000,,Nice follow-up!
+Dialogue: 0,0:15:46.62,0:15:49.79,PoT-Main,SHIRAISHI,0000,0000,0000,,You're playing better and better.
+Dialogue: 0,0:15:49.79,0:15:52.03,PoT-Main,SHIRAISHI,0000,0000,0000,,We'll definitely win now.
+Dialogue: 0,0:15:54.45,0:15:55.87,PoT-Main,MATSU,0000,0000,0000,,Flower!
+Dialogue: 0,0:16:03.59,0:16:06.96,PoT-Main,TEZUKA,0000,0000,0000,,Shiraishi's movements keep getting better.
+Dialogue: 0,0:16:07.26,0:16:08.87,PoT-Main,CHITOSE,0000,0000,0000,,Of course.
+Dialogue: 0,0:16:08.88,0:16:13.78,PoT-Main,CHITOSE,0000,0000,0000,,Pure gold weighs almost three \Ntimes as much as lead or iron.
+Dialogue: 0,0:16:13.78,0:16:17.09,PoT-Main,CHITOSE,0000,0000,0000,,He's gotta feel a lot lighter with that off.
+Dialogue: 0,0:16:18.10,0:16:20.17,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,It's so light.
+Dialogue: 0,0:16:20.17,0:16:22.85,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,It's like my arm isn't even there.
+Dialogue: 0,0:16:23.28,0:16:27.03,PoT-Main,ATOBE,0000,0000,0000,,Anyway, look at that.
+Dialogue: 0,0:16:31.24,0:16:33.36,PoT-Main,ATOBE,0000,0000,0000,,His face looks damn great now.
+Dialogue: 0,0:16:34.23,0:16:35.96,PoT-Main,REF,0000,0000,0000,,Game, Shiraishi-Kirihara!
+Dialogue: 0,0:16:35.96,0:16:37.24,PoT-Main,REF,0000,0000,0000,,Four games all!
+Dialogue: 0,0:16:38.32,0:16:41.75,PoT-Main,BOTH,0000,0000,0000,,Ahh... Ecstasy.
+Dialogue: 0,0:16:42.13,0:16:45.42,PoT-Main,MATSU,0000,0000,0000,,Th-They're returning my Flowers?
+Dialogue: 0,0:16:45.42,0:16:47.13,PoT-Main,MATSU,0000,0000,0000,,What are those two?
+Dialogue: 0,0:16:47.40,0:16:48.39,PoT-Main,MIYAKO,0000,0000,0000,,Relax.
+Dialogue: 0,0:16:48.39,0:16:50.41,PoT-Main,MATSU,0000,0000,0000,,How can you be so calm, Young Master?
+Dialogue: 0,0:16:50.41,0:16:52.10,PoT-Main,MATSU,0000,0000,0000,,They've tied us!
+Dialogue: 0,0:16:52.10,0:16:54.14,PoT-Main,MATSU,0000,0000,0000,,How can I relax?!
+Dialogue: 0,0:16:56.93,0:16:57.94,PoT-Main,MIYAKO,0000,0000,0000,,Quiet.
+Dialogue: 0,0:17:00.52,0:17:03.83,PoT-Main,IRIE,0000,0000,0000,,The young master's starting up now.
+Dialogue: 0,0:17:11.84,0:17:13.52,PoT-Main,SHIRAISHI,0000,0000,0000,,Mind if I serve?
+Dialogue: 0,0:17:13.52,0:17:15.52,PoT-Main,MIYAKO,0000,0000,0000,,Sure. Sorry.
+Dialogue: 0,0:17:17.67,0:17:22.66,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,I didn't expect Shiraishi's swing speed to \Nincrease so much with the weight removed.
+Dialogue: 0,0:17:22.66,0:17:24.77,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,That was a miscalculation on my part.
+Dialogue: 0,0:17:25.30,0:17:29.42,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,But his lower body can't keep up \Nwith the speed of that arm.
+Dialogue: 0,0:17:29.63,0:17:33.95,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,That's why his shots are \Ntending towards the left.
+Dialogue: 0,0:17:33.95,0:17:37.02,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,This doubles team's weakness...
+Dialogue: 0,0:17:37.02,0:17:37.84,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,is you!
+Dialogue: 0,0:17:40.71,0:17:41.70,PoT-Main,REF,0000,0000,0000,,Love-fifteen!
+Dialogue: 0,0:17:41.70,0:17:42.72,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun!
+Dialogue: 0,0:17:43.07,0:17:43.94,PoT-Main,MIYAKO,0000,0000,0000,,Matsu...
+Dialogue: 0,0:17:46.11,0:17:49.77,PoT-Main,CHITOSE,0000,0000,0000,,He returned Shiraishi's serve \Nwith perfect accuracy...
+Dialogue: 0,0:17:51.44,0:17:53.04,PoT-Main,MIYAKO,0000,0000,0000,,Do you understand now?
+Dialogue: 0,0:17:53.04,0:17:54.19,PoT-Main,MATSU,0000,0000,0000,,Y-Yes.
+Dialogue: 0,0:17:54.46,0:17:55.96,PoT-Main,MIYAKO,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:17:55.96,0:17:57.40,PoT-Main,,0000,0000,0000,,You can do it.
+Dialogue: 0,0:18:01.46,0:18:03.36,PoT-Main,SHIRAISHI,0000,0000,0000,,Are you okay, Kirihara-kun?
+Dialogue: 0,0:18:03.66,0:18:06.20,PoT-Main,KIRIHARA,0000,0000,0000,,Yeah. It's nothing.
+Dialogue: 0,0:18:07.83,0:18:09.71,PoT-Internal/Flashback,SHIRAISHI,0000,0000,0000,,Now I'm angry.
+Dialogue: 0,0:18:13.08,0:18:15.71,PoT-Internal/Flashback,MATSU,0000,0000,0000,,Like the young master said, to the left side!
+Dialogue: 0,0:18:18.21,0:18:19.43,PoT-Main,REF,0000,0000,0000,,Love-thirty!
+Dialogue: 0,0:18:20.34,0:18:21.42,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun!
+Dialogue: 0,0:18:22.21,0:18:24.68,PoT-Main,TEZUKA,0000,0000,0000,,They know exactly where the ball's going.
+Dialogue: 0,0:18:24.99,0:18:27.77,PoT-Main,ATOBE,0000,0000,0000,,Yeah. Now they'll go in for the kill.
+Dialogue: 0,0:18:28.86,0:18:31.04,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,Akaya Kirihara is fragile.
+Dialogue: 0,0:18:33.19,0:18:38.89,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,Making him enter Devil Mode will \Ndestroy your team from the inside.
+Dialogue: 0,0:18:42.56,0:18:43.70,PoT-Main,SHIRAISHI,0000,0000,0000,,Stop!
+Dialogue: 0,0:18:45.07,0:18:46.22,PoT-Main,REF,0000,0000,0000,,Love-forty!
+Dialogue: 0,0:18:57.94,0:19:00.44,PoT-Internal/Flashback,MIYAKO,0000,0000,0000,,Yes. That's it.
+Dialogue: 0,0:19:01.93,0:19:03.05,PoT-Main,CHITOSE,0000,0000,0000,,Devil Mode!
+Dialogue: 0,0:19:03.52,0:19:06.97,PoT-Main,FUJI,0000,0000,0000,,And Shiraishi was controlling it so well, too.
+Dialogue: 0,0:19:25.56,0:19:27.08,PoT-Main,ATOBE,0000,0000,0000,,Looks like it's over.
+Dialogue: 0,0:19:29.72,0:19:31.50,PoT-Main,KIRIHARA,0000,0000,0000,,Don't get ahead of yourself.
+Dialogue: 0,0:19:32.88,0:19:34.92,PoT-Main,KIRIHARA,0000,0000,0000,,I'll crush you.
+Dialogue: 0,0:19:35.89,0:19:37.84,PoT-Main,MIYAKO,0000,0000,0000,,I-Impossible!
+Dialogue: 0,0:19:41.48,0:19:44.51,PoT-Main,MIYAKO,0000,0000,0000,,He's in Devil Mode, but he's calm?
+Dialogue: 0,0:19:45.08,0:19:47.30,PoT-Main,SHIRAISHI,0000,0000,0000,,You're the best, Kirihara-kun!
+Dialogue: 0,0:19:47.30,0:19:50.42,PoT-Main,SHIRAISHI,0000,0000,0000,,We're unstoppable now!
+Dialogue: 0,0:20:01.05,0:20:02.48,PoT-Main,FUJI,0000,0000,0000,,It's ironic.
+Dialogue: 0,0:20:03.22,0:20:06.82,PoT-Main,FUJI,0000,0000,0000,,He tried to make Kirihara enter \NDevil Mode so he'd self-destruct.
+Dialogue: 0,0:20:07.46,0:20:10.37,PoT-Main,FUJI,0000,0000,0000,,But instead, it's taken him to greater heights.
+Dialogue: 0,0:20:11.79,0:20:14.54,PoT-Main,ATOBE,0000,0000,0000,,That's not a devil anymore.
+Dialogue: 0,0:20:16.96,0:20:18.46,PoT-Main,KRAUSER,0000,0000,0000,,Angel...
+Dialogue: 0,0:20:26.26,0:20:27.14,PoT-Main,MATSU,0000,0000,0000,,Young Master!
+Dialogue: 0,0:20:32.92,0:20:35.72,PoT-Main,SHIRAISHI,0000,0000,0000,,Your play is inefficient, guys.
+Dialogue: 0,0:20:37.54,0:20:40.36,PoT-Main,REF,0000,0000,0000,,Game and match, team Shiraishi-Kirihara!
+Dialogue: 0,0:20:40.36,0:20:41.96,PoT-Main,REF,0000,0000,0000,,Six games to four!
+Dialogue: 0,0:20:44.51,0:20:45.73,PoT-Main,KIRIHARA,0000,0000,0000,,All right!
+Dialogue: 0,0:20:45.73,0:20:47.95,PoT-Main,KIRIHARA,0000,0000,0000,,We beat Court 3!
+Dialogue: 0,0:20:48.33,0:20:51.06,PoT-Main,IRIE,0000,0000,0000,,Well, this was unexpected.
+Dialogue: 0,0:22:52.42,0:22:53.62,PoT-Main,KIRIHARA,0000,0000,0000,,Shiraishi-san!
+Dialogue: 0,0:22:54.40,0:22:56.04,PoT-Main,SHIRAISHI,0000,0000,0000,,What's up, Kirihara-kun?
+Dialogue: 0,0:22:57.04,0:22:57.86,PoT-Main,KIRIHARA,0000,0000,0000,,Here.
+Dialogue: 0,0:22:58.52,0:23:00.51,PoT-Main,,0000,0000,0000,,This is the salon I go to.
+Dialogue: 0,0:23:06.40,0:23:11.30,tennisclub,SHIRAISHI,0000,0000,0000,,Hair Salon Angel
+Dialogue: 0,0:23:08.18,0:23:10.76,PoT-Main,SHIRAISHI,0000,0000,0000,,Hair Salon Angel, huh?
+Dialogue: 0,0:23:11.30,0:23:14.72,Preview,TEXT,0000,0000,0000,,{\fad(1,473)}Next Time
+Dialogue: 0,0:23:13.93,0:23:15.71,PoT-Main,YANAGI,0000,0000,0000,,What are you screaming about, Akaya?
+Dialogue: 0,0:23:15.71,0:23:16.16,PoT-Main,,0000,0000,0000,,Whoa!
+Dialogue: 0,0:23:16.16,0:23:18.97,PoT-Main,KIRIHARA,0000,0000,0000,,Yanagi-senpai, watch out!
+Dialogue: 0,0:23:18.97,0:23:21.44,PoT-Main,KIRIHARA,0000,0000,0000,,There's a pillow fight to the death going on!
+Dialogue: 0,0:23:21.67,0:23:22.68,PoT-Main,YANAGI,0000,0000,0000,,Pillow fight?
+Dialogue: 0,0:23:22.68,0:23:25.29,PoT-Main,KIRIHARA,0000,0000,0000,,The training camp lodge is short on supplies,
+Dialogue: 0,0:23:25.29,0:23:27.68,PoT-Main,KIRIHARA,0000,0000,0000,,and something's weird about \Nthis bag I'm holding on to!
+Dialogue: 0,0:23:27.68,0:23:29.74,PoT-Main,KIRIHARA,0000,0000,0000,,That's what everyone's fighting over!
+Dialogue: 0,0:23:29.74,0:23:32.05,PoT-Main,YANAGI,0000,0000,0000,,Oh, so that's what this is about?
+Dialogue: 0,0:23:32.05,0:23:34.04,PoT-Main,YANAGI,0000,0000,0000,,I should get some interesting data from this.
+Dialogue: 0,0:23:34.92,0:23:38.54,PoT-Main,YANAGI,0000,0000,0000,,{\a6}The next episode of New Prince \Nof Tennis is "The Secret Prince."
+Dialogue: 0,0:23:35.53,0:23:41.29,Next-Ep-Title,TEXT,0000,0000,0000,,Prince of Secrets
+Dialogue: 0,0:23:38.54,0:23:41.10,PoT-Main,KIRIHARA,0000,0000,0000,,{\a6}That meat is mine!
+

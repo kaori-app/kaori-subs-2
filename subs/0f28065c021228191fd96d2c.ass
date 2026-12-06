@@ -1,0 +1,278 @@
+[Script Info]
+; Script downloaded from CR with Bocchi v1.0.2-beta
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0015,0
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: PoT-Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: PoT-Internal/Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Title,Arial,32,&H000001CF,&H000000FF,&H000001CF,&H00000000,0,0,0,0,100,100,0,0,1,1,3,8,0010,0010,0110,0
+Style: Preview,Arial,22,&H00FDFCFE,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0070,0000,0060,0
+Style: Next-Ep-Title,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0000,0045,0090,0
+Style: PoT-Setting,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0075,0
+Style: matchup_04:42,Arial,20,&H008F7D69,&H000000FF,&H00F8E6D2,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:45.91,0:01:47.58,PoT-Main,OTORI,0000,0000,0000,,Shuffle matches...
+Dialogue: 0,0:01:49.18,0:01:51.37,PoT-Internal/Flashback,MAN,0000,0000,0000,,Okay, listen up!
+Dialogue: 0,0:01:51.37,0:01:53.85,PoT-Internal/Flashback,MAN,0000,0000,0000,,First, every morning before practice,
+Dialogue: 0,0:01:53.85,0:01:57.45,PoT-Internal/Flashback,,0000,0000,0000,,check the board for your \Nshuffle match opponents.
+Dialogue: 0,0:01:57.45,0:02:01.98,PoT-Internal/Flashback,MAN,0000,0000,0000,,Second, if you beat an opponent \Nfrom a lower ranked court,
+Dialogue: 0,0:02:01.98,0:02:03.53,PoT-Internal/Flashback,,0000,0000,0000,,you'll remain on your court.
+Dialogue: 0,0:02:04.22,0:02:08.95,PoT-Internal/Flashback,MAN,0000,0000,0000,,Third, if you beat an opponent \Nfrom a higher ranked court,
+Dialogue: 0,0:02:08.95,0:02:11.80,PoT-Internal/Flashback,,0000,0000,0000,,you'll swap courts with him.
+Dialogue: 0,0:02:11.80,0:02:14.75,PoT-Internal/Flashback,MAN,0000,0000,0000,,Fourth, to remain in a high ranked court,
+Dialogue: 0,0:02:14.75,0:02:17.50,PoT-Internal/Flashback,MAN,0000,0000,0000,,you must keep winning shuffle matches.
+Dialogue: 0,0:02:17.50,0:02:21.14,PoT-Internal/Flashback,MAN,0000,0000,0000,,These are the four commandments \Nof the shuffle matches.
+Dialogue: 0,0:02:21.59,0:02:26.06,PoT-Internal/Flashback,MAN,0000,0000,0000,,Only the strong rise, and the weak fall!
+Dialogue: 0,0:02:26.54,0:02:28.87,PoT-Internal/Flashback,MAN,0000,0000,0000,,You won't have time to dilly-dally around!
+Dialogue: 0,0:02:28.87,0:02:29.74,PoT-Internal/Flashback,ALL,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:02:33.19,0:02:35.98,PoT-Main,OTORI,0000,0000,0000,,So we're not playing today...
+Dialogue: 0,0:02:36.33,0:02:39.14,PoT-Main,MARUI,0000,0000,0000,,Well, there's no need to rush into it.
+Dialogue: 0,0:02:39.78,0:02:41.86,PoT-Main,MARUI,0000,0000,0000,,Just try following Senpai's example.
+Dialogue: 0,0:02:43.20,0:02:45.74,PoT-Main,JIRO,0000,0000,0000,,I can't do that, Atobe...
+Dialogue: 0,0:02:48.35,0:02:50.17,PoT-Main,AMANE,0000,0000,0000,,Why, why, is he my senpai?
+Dialogue: 0,0:02:51.32,0:02:53.06,PoT-Main,MARUI,0000,0000,0000,,I'm not touching that one.
+Dialogue: 0,0:03:16.55,0:03:18.48,PoT-Internal/Flashback,OTORI,0000,0000,0000,,I want to play soon.
+Dialogue: 0,0:03:19.09,0:03:22.95,PoT-Internal/Flashback,OTORI,0000,0000,0000,,I need to pay Shishido-san \Nback for letting me stay here.
+Dialogue: 0,0:03:24.87,0:03:30.87,Title,EPTITLE,0000,0000,0000,,Bonds Between Men
+Dialogue: 0,0:03:40.01,0:03:42.76,PoT-Main,MAN,0000,0000,0000,,Would you learn your lesson already?
+Dialogue: 0,0:03:44.66,0:03:48.81,PoT-Main,MAN,0000,0000,0000,,So how did the middle \Nschoolers do today, Kurobe?
+Dialogue: 0,0:03:49.49,0:03:54.42,PoT-Main,MAN,0000,0000,0000,,Every middle schooler who played a \Nshuffle match beat the high schoolers.
+Dialogue: 0,0:03:54.42,0:03:57.08,PoT-Main,MAN,0000,0000,0000,,They've all advanced to higher courts.
+Dialogue: 0,0:03:57.97,0:04:00.32,PoT-Main,MAN,0000,0000,0000,,They perform excellently, as always.
+Dialogue: 0,0:04:00.90,0:04:06.04,PoT-Main,MAN,0000,0000,0000,,Tomorrow I'll choose from \NCourt 11's Tezuka and Atobe,
+Dialogue: 0,0:04:06.04,0:04:10.33,PoT-Main,MAN,0000,0000,0000,,Court 12's Akutagawa, \NOtori, Amane, and Marui,
+Dialogue: 0,0:04:10.78,0:04:16.33,PoT-Main,MAN,0000,0000,0000,,and Court 13's Mizuki, Minami, and Chitose,\Nall members who haven't played yet.
+Dialogue: 0,0:04:17.02,0:04:19.21,PoT-Main,MAN,0000,0000,0000,,Sounds good to me.
+Dialogue: 0,0:04:28.99,0:04:30.82,PoT-Main,MARUI,0000,0000,0000,,Hey, how's it look?
+Dialogue: 0,0:04:33.19,0:04:35.26,PoT-Main,OTORI,0000,0000,0000,,Good morning, Marui-san.
+Dialogue: 0,0:04:35.26,0:04:36.46,PoT-Main,MARUI,0000,0000,0000,,Good morning.
+Dialogue: 0,0:04:36.46,0:04:41.30,PoT-Main,MARUI,0000,0000,0000,,I'm playing a guy from Court 7, and \NAmane's playing a guy from Court 8.
+Dialogue: 0,0:04:41.30,0:04:42.30,PoT-Main,OTORI,0000,0000,0000,,I'm playing...
+Dialogue: 0,0:04:42.99,0:04:48.95,matchup_04:42,TEXT,0000,0000,0000,,Chotaro Otori vs Kazuki Enjoji\N(Court 12)       (Court 6)
+Dialogue: 0,0:04:43.39,0:04:44.90,PoT-Main,,0000,0000,0000,,Court 6.
+Dialogue: 0,0:04:46.30,0:04:48.34,PoT-Main,AKUTAGAWA,0000,0000,0000,,Kazuki Enjoji...
+Dialogue: 0,0:04:49.32,0:04:52.62,PoT-Main,AKUTAGAWA,0000,0000,0000,,I have no idea who that is.
+Dialogue: 0,0:04:53.25,0:04:56.45,PoT-Main,MARUI,0000,0000,0000,,I can't believe you're playing \Nsomeone from Court 6 already.
+Dialogue: 0,0:04:56.91,0:04:59.25,PoT-Main,MARUI,0000,0000,0000,,What are the coaches thinking?
+Dialogue: 0,0:04:59.75,0:05:03.92,PoT-Main,OTORI,0000,0000,0000,,I'll beat anyone they throw at me.
+Dialogue: 0,0:05:07.38,0:05:10.40,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,Isn't that grip a little small for you?
+Dialogue: 0,0:05:11.66,0:05:13.30,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,Take this grip tape.
+Dialogue: 0,0:05:14.13,0:05:15.72,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,Go with confidence.
+Dialogue: 0,0:05:15.72,0:05:17.52,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,You defeated me.
+Dialogue: 0,0:05:19.51,0:05:23.38,PoT-Main,OTORI,0000,0000,0000,,I swear on this grip tape \NShishido-san gave me.
+Dialogue: 0,0:05:25.48,0:05:28.66,PoT-Main,OTORI,0000,0000,0000,,I've been saving it for this moment.
+Dialogue: 0,0:05:29.41,0:05:32.50,PoT-Main,AKUTAGAWA,0000,0000,0000,,I'm the only one who \Nstill doesn't get to play!
+Dialogue: 0,0:05:32.50,0:05:34.08,PoT-Main,AKUTAGAWA,0000,0000,0000,,Well, whatever...
+Dialogue: 0,0:05:35.22,0:05:37.25,PoT-Main,AMANE,0000,0000,0000,,Kazuki Enjoji...
+Dialogue: 0,0:05:39.92,0:05:41.59,PoT-Main,AMANE,0000,0000,0000,,You're konfident that you can klobber Kazuki?
+Dialogue: 0,0:05:43.63,0:05:45.08,PoT-Main,AMANE,0000,0000,0000,,Anyway, good luck.
+Dialogue: 0,0:05:49.08,0:05:52.36,PoT-Main,ANNOUNCE,0000,0000,0000,,Today's shuffle matches will now begin.
+Dialogue: 0,0:05:58.98,0:06:01.19,PoT-Main,OSHITARI,0000,0000,0000,,That's Kazuki Enjoji...
+Dialogue: 0,0:06:02.11,0:06:04.90,PoT-Main,OSHITARI,0000,0000,0000,,He's built like a professional wrestler.
+Dialogue: 0,0:06:06.92,0:06:08.53,PoT-Main,OTORI,0000,0000,0000,,Let's have a good game.
+Dialogue: 0,0:06:15.38,0:06:16.32,PoT-Main,REF,0000,0000,0000,,One set match!
+Dialogue: 0,0:06:16.32,0:06:18.22,PoT-Main,REF,0000,0000,0000,,Otori to serve!
+Dialogue: 0,0:06:22.54,0:06:24.67,PoT-Main,OTORI,0000,0000,0000,,One shot with all my soul!
+Dialogue: 0,0:06:27.09,0:06:28.37,PoT-Main,REF,0000,0000,0000,,Fifteen-love!
+Dialogue: 0,0:06:31.87,0:06:35.26,PoT-Main,OSHITARI,0000,0000,0000,,That's Otori's Neo Scud Serve.
+Dialogue: 0,0:06:39.58,0:06:40.73,PoT-Main,REF,0000,0000,0000,,Thirty-love!
+Dialogue: 0,0:06:42.10,0:06:43.18,PoT-Main,REF,0000,0000,0000,,Forty-love!
+Dialogue: 0,0:06:48.60,0:06:49.86,PoT-Main,REF,0000,0000,0000,,Game, Otori!
+Dialogue: 0,0:06:49.86,0:06:51.22,PoT-Main,REF,0000,0000,0000,,One game to love!
+Dialogue: 0,0:06:53.87,0:06:55.33,PoT-Main,OSHITARI,0000,0000,0000,,What's with him?
+Dialogue: 0,0:06:55.82,0:06:57.70,PoT-Main,OSHITARI,0000,0000,0000,,Is he even trying?
+Dialogue: 0,0:07:07.94,0:07:09.30,PoT-Main,REF,0000,0000,0000,,Game, Enjoji!
+Dialogue: 0,0:07:09.30,0:07:10.59,PoT-Main,REF,0000,0000,0000,,One game all!
+Dialogue: 0,0:07:12.50,0:07:15.51,PoT-Main,OTORI,0000,0000,0000,,No wonder he's on Court 6. He's good.
+Dialogue: 0,0:07:15.51,0:07:16.43,PoT-Main,OTORI,0000,0000,0000,,But...
+Dialogue: 0,0:07:18.78,0:07:19.92,PoT-Main,REF,0000,0000,0000,,Game, Otori!
+Dialogue: 0,0:07:19.92,0:07:21.52,PoT-Main,REF,0000,0000,0000,,Two games to one!
+Dialogue: 0,0:07:22.19,0:07:23.46,PoT-Main,REF,0000,0000,0000,,Game, Enjoji!
+Dialogue: 0,0:07:23.46,0:07:24.94,PoT-Main,REF,0000,0000,0000,,Two games all!
+Dialogue: 0,0:07:25.46,0:07:28.36,PoT-Main,OSHITARI,0000,0000,0000,,It's two games all, huh?
+Dialogue: 0,0:07:29.35,0:07:32.86,PoT-Main,ATOBE,0000,0000,0000,,Whoever breaks serve first will win.
+Dialogue: 0,0:07:34.07,0:07:36.90,PoT-Main,OSHITARI,0000,0000,0000,,Otori's sure to win, then.
+Dialogue: 0,0:07:37.47,0:07:41.77,PoT-Main,OSHITARI,0000,0000,0000,,His opponent is powerless \Nagainst his Neo Scud Serve.
+Dialogue: 0,0:07:42.41,0:07:43.62,PoT-Main,ATOBE,0000,0000,0000,,No...
+Dialogue: 0,0:07:44.07,0:07:46.06,PoT-Main,ATOBE,0000,0000,0000,,I wouldn't be so sure.
+Dialogue: 0,0:07:52.80,0:07:54.30,PoT-Main,REF,0000,0000,0000,,Fifteen-love!
+Dialogue: 0,0:07:57.31,0:07:58.72,PoT-Main,ENJOJI,0000,0000,0000,,I've seen through it.
+Dialogue: 0,0:08:03.06,0:08:05.35,PoT-Main,OTORI,0000,0000,0000,,One shot with all my soul!
+Dialogue: 0,0:08:06.58,0:08:08.27,PoT-Main,ENJOJI,0000,0000,0000,,Begin counter attack!
+Dialogue: 0,0:08:19.87,0:08:21.20,PoT-Main,OSHITARI,0000,0000,0000,,What?
+Dialogue: 0,0:08:21.65,0:08:23.89,PoT-Main,,0000,0000,0000,,He returned the Neo Scud Serve?
+Dialogue: 0,0:08:26.08,0:08:27.29,PoT-Main,ENJOJI,0000,0000,0000,,I call it...
+Dialogue: 0,0:08:28.76,0:08:30.71,PoT-Main,,0000,0000,0000,,the Patriot Shot!
+Dialogue: 0,0:08:32.46,0:08:33.74,PoT-Main,OTORI,0000,0000,0000,,No way...
+Dialogue: 0,0:08:39.90,0:08:41.79,PoT-Main,STUDENT A,0000,0000,0000,,He won't make it from that far...
+Dialogue: 0,0:08:46.53,0:08:48.27,PoT-Main,REF,0000,0000,0000,,Game and match, Amane!
+Dialogue: 0,0:08:48.27,0:08:50.23,PoT-Main,REF,0000,0000,0000,,Six games to four!
+Dialogue: 0,0:08:50.71,0:08:53.19,PoT-Main,STUDENT A,0000,0000,0000,,S-Seriously?
+Dialogue: 0,0:08:53.58,0:08:57.01,PoT-Main,AMANE,0000,0000,0000,,It's because my racket's so long. \NTennis is my racket, you know.
+Dialogue: 0,0:08:58.76,0:09:02.20,PoT-Main,AMANE,0000,0000,0000,,Time to go courting Court 8.
+Dialogue: 0,0:09:10.99,0:09:12.72,PoT-Main,REF,0000,0000,0000,,Game and match, Marui!
+Dialogue: 0,0:09:12.72,0:09:14.54,PoT-Main,REF,0000,0000,0000,,Six games to two!
+Dialogue: 0,0:09:15.47,0:09:18.02,PoT-Main,MARUI,0000,0000,0000,,Well? Am I a genius, or what?
+Dialogue: 0,0:09:18.02,0:09:20.68,PoT-Main,AKUTAGAWA,0000,0000,0000,,There it is! Marui-kun's Tightrope Walking!
+Dialogue: 0,0:09:20.68,0:09:22.98,PoT-Main,AKUTAGAWA,0000,0000,0000,,You're amazing!
+Dialogue: 0,0:09:22.98,0:09:25.65,PoT-Main,AKUTAGAWA,0000,0000,0000,,Now you get to move up to Court 7!
+Dialogue: 0,0:09:28.72,0:09:30.73,PoT-Main,OTORI,0000,0000,0000,,One shot with all my soul!
+Dialogue: 0,0:09:31.90,0:09:33.15,PoT-Main,ENJOJI,0000,0000,0000,,Counter attack!
+Dialogue: 0,0:09:33.15,0:09:35.57,PoT-Main,ENJOJI,0000,0000,0000,,Patriot!
+Dialogue: 0,0:09:47.70,0:09:50.02,PoT-Main,AKUTAGAWA,0000,0000,0000,,Wait, wait, wait!
+Dialogue: 0,0:09:50.02,0:09:52.02,PoT-Main,AKUTAGAWA,0000,0000,0000,,Atobe, what's going on here?
+Dialogue: 0,0:09:52.02,0:09:54.88,PoT-Main,ATOBE,0000,0000,0000,,Exactly what it looks like.
+Dialogue: 0,0:09:55.78,0:09:59.78,PoT-Main,ATOBE,0000,0000,0000,,Otori barely has any strength \Nleft in his right hand.
+Dialogue: 0,0:10:00.95,0:10:02.47,PoT-Main,ATOBE,0000,0000,0000,,At this point...
+Dialogue: 0,0:10:06.14,0:10:07.93,PoT-Main,ATOBE,0000,0000,0000,,He'll be going in for the kill.
+Dialogue: 0,0:10:09.06,0:10:11.48,PoT-Main,ENJOJI,0000,0000,0000,,Counter attack complete!
+Dialogue: 0,0:10:15.78,0:10:17.52,PoT-Main,REF,0000,0000,0000,,Game and match, Enjoji!
+Dialogue: 0,0:10:17.52,0:10:19.27,PoT-Main,REF,0000,0000,0000,,Six games to two!
+Dialogue: 0,0:10:21.70,0:10:23.14,PoT-Main,ENJOJI,0000,0000,0000,,Pointless.
+Dialogue: 0,0:10:23.14,0:10:28.21,PoT-Main,ENJOJI,0000,0000,0000,,Your skills aren't good enough for Court 6.
+Dialogue: 0,0:10:52.18,0:10:53.70,PoT-Internal/Flashback,OTORI,0000,0000,0000,,That was close.
+Dialogue: 0,0:10:53.70,0:10:55.82,PoT-Internal/Flashback,OTORI,0000,0000,0000,,When you returned all my Scud Serves,
+Dialogue: 0,0:10:55.82,0:10:57.33,PoT-Internal/Flashback,OTORI,0000,0000,0000,,I thought I was done for.
+Dialogue: 0,0:10:57.33,0:10:59.34,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,Don't get ahead of yourself, Chotaro.
+Dialogue: 0,0:10:59.34,0:11:02.50,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,There's plenty of guys who'll do that here.
+Dialogue: 0,0:11:05.57,0:11:11.70,PoT-Internal/Flashback,OTORI,0000,0000,0000,,I knew that, but I still didn't prepare \Nanything besides my Neo Scud Serve...
+Dialogue: 0,0:11:13.75,0:11:16.78,PoT-Internal/Flashback,OTORI,0000,0000,0000,,I'm sorry, Shishido-san!
+Dialogue: 0,0:11:29.27,0:11:32.06,PoT-Main,MAN 1,0000,0000,0000,,Playing a machine's not the same, is it?
+Dialogue: 0,0:11:32.06,0:11:35.73,PoT-Main,MAN 2,0000,0000,0000,,We're willing to play you, if you want.
+Dialogue: 0,0:11:37.62,0:11:41.11,PoT-Main,MAN 2,0000,0000,0000,,We still owe you, right?
+Dialogue: 0,0:11:42.13,0:11:43.03,PoT-Main,OTORI,0000,0000,0000,,But...
+Dialogue: 0,0:11:43.42,0:11:46.18,PoT-Main,MAN 1,0000,0000,0000,,What? Are we not good enough?
+Dialogue: 0,0:11:46.18,0:11:48.41,PoT-Main,OTORI,0000,0000,0000,,No, that's not what I meant...
+Dialogue: 0,0:11:49.00,0:11:51.98,PoT-Main,OTORI,0000,0000,0000,,Thank you for playing with me.
+Dialogue: 0,0:11:51.98,0:11:53.31,PoT-Main,MAN 1,0000,0000,0000,,Leave it to us!
+Dialogue: 0,0:11:53.31,0:11:55.56,PoT-Main,MAN 1,0000,0000,0000,,Now bring it on!
+Dialogue: 0,0:11:56.84,0:11:59.13,PoT-Main,OTORI,0000,0000,0000,,One shot with all my soul!
+Dialogue: 0,0:12:29.00,0:12:31.66,PoT-Main,OTORI,0000,0000,0000,,Um, are you okay?
+Dialogue: 0,0:12:34.74,0:12:39.05,PoT-Main,MAN 1,0000,0000,0000,,W-We'll let you off here for today...
+Dialogue: 0,0:12:40.34,0:12:43.62,PoT-Main,MAN 1,0000,0000,0000,,D-Don't forget that feeling!
+Dialogue: 0,0:12:45.52,0:12:47.10,PoT-Main,OTORI,0000,0000,0000,,Thank you.
+Dialogue: 0,0:12:55.32,0:12:56.85,PoT-Main,MAN 2,0000,0000,0000,,Hey, Hirari.
+Dialogue: 0,0:12:56.85,0:12:59.72,PoT-Main,MAN 2,0000,0000,0000,,I'm not sure who was training who there.
+Dialogue: 0,0:12:59.72,0:13:01.12,PoT-Main,MAN 1,0000,0000,0000,,I know!
+Dialogue: 0,0:13:01.67,0:13:06.24,PoT-Main,MAN 1,0000,0000,0000,,But I guess Otori-kun took losing \Nhis shuffle match pretty hard.
+Dialogue: 0,0:13:06.72,0:13:07.78,PoT-Main,MAN 2,0000,0000,0000,,Yeah.
+Dialogue: 0,0:13:08.52,0:13:14.26,PoT-Main,MAN 2,0000,0000,0000,,How serious do you have to be to \Npractice during your free time?
+Dialogue: 0,0:13:14.26,0:13:17.79,PoT-Main,MAN 1,0000,0000,0000,,Actually, Tenjin, aren't things \Nlooking bad for us now?
+Dialogue: 0,0:13:36.31,0:13:40.73,matchup_04:42,TEXT,0000,0000,0000,,Chotaro Otori vs Kazuki Enjoji\N(Court 12)       (Court 6)
+Dialogue: 0,0:13:42.42,0:13:43.71,PoT-Main,AKUTAGAWA,0000,0000,0000,,Marui-kun!
+Dialogue: 0,0:13:45.26,0:13:47.32,PoT-Main,AKUTAGAWA,0000,0000,0000,,Are you playing today?
+Dialogue: 0,0:13:47.32,0:13:49.69,PoT-Main,MARUI,0000,0000,0000,,Nope, no match for me.
+Dialogue: 0,0:13:51.24,0:13:53.58,PoT-Main,MARUI,0000,0000,0000,,Where's Otori? He's not with you?
+Dialogue: 0,0:13:54.83,0:13:59.72,PoT-Main,AKUTAGAWA,0000,0000,0000,,He forfeited his game to practice indoors.
+Dialogue: 0,0:13:59.72,0:14:02.00,PoT-Main,AKUTAGAWA,0000,0000,0000,,Said he'd lose even if he played.
+Dialogue: 0,0:14:04.46,0:14:05.82,PoT-Main,MARUI,0000,0000,0000,,I see.
+Dialogue: 0,0:14:12.79,0:14:13.94,PoT-Main,OTORI,0000,0000,0000,,Marui-san?
+Dialogue: 0,0:14:14.74,0:14:17.18,PoT-Main,MARUI,0000,0000,0000,,Too scared to play your match?
+Dialogue: 0,0:14:18.80,0:14:20.46,PoT-Main,OTORI,0000,0000,0000,,That's not...
+Dialogue: 0,0:14:20.46,0:14:24.82,PoT-Main,MARUI,0000,0000,0000,,Listen. Every day, I want you \Nto squeeze and release
+Dialogue: 0,0:14:24.82,0:14:29.50,PoT-Main,MARUI,0000,0000,0000,,your racket's grip a few hundred...\NNo, a few thousand times.
+Dialogue: 0,0:14:29.50,0:14:30.11,PoT-Main,OTORI,0000,0000,0000,,What?
+Dialogue: 0,0:14:30.94,0:14:33.66,PoT-Main,MARUI,0000,0000,0000,,If you improve your grip strength that way,
+Dialogue: 0,0:14:33.66,0:14:36.19,PoT-Main,MARUI,0000,0000,0000,,your racket won't be smacked \Nout of your hand again.
+Dialogue: 0,0:14:37.71,0:14:38.90,PoT-Main,MARUI,0000,0000,0000,,Later.
+Dialogue: 0,0:14:44.91,0:14:46.14,PoT-Main,OTORI,0000,0000,0000,,My grip strength...
+Dialogue: 0,0:14:49.58,0:14:52.46,PoT-Main,MAN 2,0000,0000,0000,,Well, let's get to training!
+Dialogue: 0,0:14:54.07,0:14:55.13,PoT-Main,MAN 1,0000,0000,0000,,Hey, look...
+Dialogue: 0,0:14:59.50,0:15:04.06,PoT-Main,OTORI,0000,0000,0000,,212, 213, 214...
+Dialogue: 0,0:15:52.77,0:15:53.76,PoT-Main,OSHITARI,0000,0000,0000,,You dropped this.
+Dialogue: 0,0:15:53.76,0:15:55.55,PoT-Main,OTORI,0000,0000,0000,,Oh... Thanks.
+Dialogue: 0,0:16:06.55,0:16:10.80,PoT-Main,OTORI,0000,0000,0000,,1,277... 1,278...
+Dialogue: 0,0:16:11.26,0:16:18.47,PoT-Main,OTORI,0000,0000,0000,,1,279... 1,280... 1,281...
+Dialogue: 0,0:16:20.92,0:16:22.50,PoT-Main,REF,0000,0000,0000,,Game and match, Akutagawa!
+Dialogue: 0,0:16:22.50,0:16:24.26,PoT-Main,REF,0000,0000,0000,,Six games to love!
+Dialogue: 0,0:16:25.25,0:16:28.15,PoT-Main,MAN,0000,0000,0000,,Jiroh Akutagawa advances to Court 5!
+Dialogue: 0,0:16:29.07,0:16:30.57,PoT-Main,AKUTAGAWA,0000,0000,0000,,Yes!
+Dialogue: 0,0:16:31.80,0:16:34.99,PoT-Main,MAN,0000,0000,0000,,The middle schoolers are unstoppable.
+Dialogue: 0,0:16:34.99,0:16:38.69,PoT-Main,MAN,0000,0000,0000,,They keep beating the high \Nschoolers and moving up.
+Dialogue: 0,0:16:38.69,0:16:43.50,PoT-Main,MAN,0000,0000,0000,,Yes. Only one high schooler \Nremains on Court 6.
+Dialogue: 0,0:16:46.30,0:16:48.12,PoT-Main,MAN,0000,0000,0000,,Kazuki Enjoji.
+Dialogue: 0,0:16:49.42,0:16:52.94,PoT-Main,MAN,0000,0000,0000,,Who will he play tomorrow?
+Dialogue: 0,0:16:52.94,0:16:54.98,PoT-Main,MAN,0000,0000,0000,,Who else?
+Dialogue: 0,0:17:00.49,0:17:02.19,PoT-Main,MAN,0000,0000,0000,,Chotaro Otori.
+Dialogue: 0,0:17:03.33,0:17:05.63,PoT-Main,MAN,0000,0000,0000,,After losing to Enjoji once before,
+Dialogue: 0,0:17:05.63,0:17:07.70,PoT-Main,MAN,0000,0000,0000,,didn't he give up?
+Dialogue: 0,0:17:08.31,0:17:10.01,PoT-Main,MAN,0000,0000,0000,,As his mental coach,
+Dialogue: 0,0:17:10.01,0:17:13.03,PoT-Main,MAN,0000,0000,0000,,I hate to see him run from his enemies.
+Dialogue: 0,0:17:13.38,0:17:15.57,PoT-Main,MAN,0000,0000,0000,,Overcoming the walls standing in the way
+Dialogue: 0,0:17:15.57,0:17:18.16,PoT-Main,MAN,0000,0000,0000,,is what makes this training camp meaningful.
+Dialogue: 0,0:17:18.68,0:17:19.62,PoT-Main,MAN,0000,0000,0000,,Right?
+Dialogue: 0,0:17:21.25,0:17:22.43,PoT-Main,MAN,0000,0000,0000,,Indeed...
+Dialogue: 0,0:17:27.93,0:17:29.88,PoT-Main,MARUI,0000,0000,0000,,Are you playing today?
+Dialogue: 0,0:17:30.10,0:17:30.81,PoT-Main,OTORI,0000,0000,0000,,Yes.
+Dialogue: 0,0:17:31.42,0:17:34.00,PoT-Main,OTORI,0000,0000,0000,,Thank you for the advice.
+Dialogue: 0,0:17:34.00,0:17:35.80,PoT-Main,OTORI,0000,0000,0000,,I'm much more confident now.
+Dialogue: 0,0:17:36.98,0:17:38.25,PoT-Main,MARUI,0000,0000,0000,,Show me.
+Dialogue: 0,0:17:43.72,0:17:46.89,PoT-Main,MARUI,0000,0000,0000,,Shishido would rather see you use this
+Dialogue: 0,0:17:46.89,0:17:52.07,PoT-Main,MARUI,0000,0000,0000,,until it's ragged than keep it carefully\Ntucked away until your match.
+Dialogue: 0,0:18:18.58,0:18:19.59,PoT-Main,MARUI,0000,0000,0000,,Here.
+Dialogue: 0,0:18:19.85,0:18:20.97,PoT-Main,MARUI,0000,0000,0000,,Use this.
+Dialogue: 0,0:18:20.97,0:18:21.58,PoT-Main,OTORI,0000,0000,0000,,What?
+Dialogue: 0,0:18:22.99,0:18:24.01,PoT-Main,,0000,0000,0000,,But...
+Dialogue: 0,0:18:24.78,0:18:26.43,PoT-Main,MARUI,0000,0000,0000,,Jackal forgot it.
+Dialogue: 0,0:18:32.15,0:18:33.66,PoT-Main,OTORI,0000,0000,0000,,Thank you.
+Dialogue: 0,0:18:41.74,0:18:44.56,PoT-Main,ENJOJI,0000,0000,0000,,So you didn't run away this time.
+Dialogue: 0,0:18:44.56,0:18:47.58,PoT-Main,ENJOJI,0000,0000,0000,,But no matter how many times we play, \Nthe outcome won't change.
+Dialogue: 0,0:18:47.86,0:18:51.00,PoT-Main,OTORI,0000,0000,0000,,I don't think we'll know that until we try.
+Dialogue: 0,0:18:57.80,0:18:58.68,PoT-Main,REF,0000,0000,0000,,One set match!
+Dialogue: 0,0:18:58.68,0:19:00.51,PoT-Main,REF,0000,0000,0000,,Otori to serve!
+Dialogue: 0,0:19:01.47,0:19:03.85,PoT-Main,OTORI,0000,0000,0000,,One shot with all my soul!
+Dialogue: 0,0:19:05.93,0:19:09.55,PoT-Main,ENJOJI,0000,0000,0000,,I told you, I've already \Nseen through your serve!
+Dialogue: 0,0:19:10.00,0:19:11.73,PoT-Main,ENJOJI,0000,0000,0000,,Begin counter attack!
+Dialogue: 0,0:19:14.15,0:19:16.57,PoT-Internal/Flashback,OTORI,0000,0000,0000,,Shishido-san, I'm going to do this!
+Dialogue: 0,0:19:33.50,0:19:34.92,PoT-Main,REF,0000,0000,0000,,Fifteen-love!
+Dialogue: 0,0:19:35.24,0:19:37.59,PoT-Main,ENJOJI,0000,0000,0000,,What? He returned it?
+Dialogue: 0,0:19:37.59,0:19:39.36,PoT-Main,AKUTAGAWA,0000,0000,0000,,Amazing!
+Dialogue: 0,0:19:39.36,0:19:42.26,PoT-Main,OSHITARI,0000,0000,0000,,He returned the Patriot.
+Dialogue: 0,0:20:11.50,0:20:15.79,PoT-Main,AKUTAGAWA,0000,0000,0000,,Both of them are barely able to stay upright.
+Dialogue: 0,0:20:16.40,0:20:19.71,PoT-Main,OSHITARI,0000,0000,0000,,It'll come down to who falls first.
+Dialogue: 0,0:20:21.05,0:20:23.51,PoT-Internal/Flashback,ATOBE,0000,0000,0000,,Rise, Otori.
+Dialogue: 0,0:20:25.82,0:20:26.97,PoT-Main,OTORI,0000,0000,0000,,One shot...
+Dialogue: 0,0:20:27.49,0:20:29.03,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,Go with confidence.
+Dialogue: 0,0:20:29.03,0:20:30.77,PoT-Internal/Flashback,SHISHIDO,0000,0000,0000,,You defeated me.
+Dialogue: 0,0:20:31.10,0:20:32.18,PoT-Main,OTORI,0000,0000,0000,,...with all my soul!
+Dialogue: 0,0:20:32.47,0:20:34.44,PoT-Main,ENJOJI,0000,0000,0000,,Don't underestimate me!
+Dialogue: 0,0:20:45.08,0:20:47.28,PoT-Main,ENJOJI,0000,0000,0000,,Damn you...
+Dialogue: 0,0:20:48.21,0:20:49.66,PoT-Main,ENJOJI,0000,0000,0000,,Don't mess...
+Dialogue: 0,0:20:52.04,0:20:56.25,PoT-Main,ENJOJI,0000,0000,0000,,with... me...
+Dialogue: 0,0:20:59.29,0:21:00.17,PoT-Main,MAN,0000,0000,0000,,That's enough!
+Dialogue: 0,0:21:02.64,0:21:06.51,PoT-Main,MAN,0000,0000,0000,,Chotaro Otori advances to Court 6!
+Dialogue: 0,0:21:06.70,0:21:07.29,PoT-Main,OSHITARI,0000,0000,0000,,Yes!
+Dialogue: 0,0:21:07.29,0:21:10.93,PoT-Main,AKUTAGAWA,0000,0000,0000,,Yeah! All right!
+Dialogue: 0,0:21:12.14,0:21:15.10,PoT-Main,ATOBE,0000,0000,0000,,I heard you helped Otori.
+Dialogue: 0,0:21:15.44,0:21:16.71,PoT-Main,MARUI,0000,0000,0000,,Not really.
+Dialogue: 0,0:21:28.62,0:21:32.24,PoT-Internal/Flashback,OTORI,0000,0000,0000,,Shishido-san, I did it!
+Dialogue: 0,0:23:11.26,0:23:14.85,Preview,TEXT,0000,0000,0000,,{\fad(1,473)}Next Time
+Dialogue: 0,0:23:12.37,0:23:13.59,PoT-Main,SHIRAISHI,0000,0000,0000,,Stop, Kirihara-kun.
+Dialogue: 0,0:23:14.02,0:23:18.10,PoT-Main,SHIRAISHI,0000,0000,0000,,Did you forget what Yanagi-kun told \Nyou about climbing even higher?
+Dialogue: 0,0:23:18.34,0:23:19.63,PoT-Main,SHIRAISHI,0000,0000,0000,,You mustn't enter Devil Mode!
+Dialogue: 0,0:23:19.63,0:23:23.10,PoT-Main,MAN,0000,0000,0000,,What? Quit your yapping already!
+Dialogue: 0,0:23:23.38,0:23:27.48,PoT-Main,MAN,0000,0000,0000,,I'll paint all of you red!
+Dialogue: 0,0:23:29.37,0:23:30.28,PoT-Main,SHIRAISHI,0000,0000,0000,,Kirihara-kun!
+Dialogue: 0,0:23:31.61,0:23:35.41,PoT-Main,SHIRAISHI,0000,0000,0000,,{\a6}The next episode of New Prince \Nof Tennis is "Angel and Bible."
+Dialogue: 0,0:23:34.32,0:23:41.29,Next-Ep-Title,TEXT,0000,0000,0000,,Angel and Bible
+Dialogue: 0,0:23:35.89,0:23:40.18,PoT-Main,SHIRAISHI,0000,0000,0000,,{\a6}Sorry, but I don't think \NI can keep our promise.
+
