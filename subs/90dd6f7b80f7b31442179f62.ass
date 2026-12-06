@@ -1,0 +1,487 @@
+[Script Info]
+; This is a Sub Station Alpha v4 script.
+; For Sub Station Alpha info and downloads,
+Title: Stratos 4 ADVANCE
+Original Script: SS&Eclipse
+Original Translation: Kunio-kun
+Original Editing: Dei
+Original Timing: Dei
+ScriptType: v4.00+
+Collisions: Normal
+PlayResY: 480
+PlayDepth: 0
+Wav: 0, 162188,F:\Stratos 4 ADVANCE\S4A-2-pcm.wav
+LastWav: 1
+Timer: 100.0000
+Last Style Storage: Stratos4Advance
+PlayResX: 640
+WrapStyle: 0
+Audio File: ?video
+Video File: S4A2-TSraw-xvid-nobframes-anamorphic-vfr.avi
+Video Aspect Ratio: 2
+Video Zoom: 8
+Video Position: 2952
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Lud,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00647A82,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Tac,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00575A91,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Chr,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00ACAD98,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Chi,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H003A6587,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Bet,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H007F7BD0,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Ann,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H0070B5B5,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Kei,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H000D0D92,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Kaz,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00505D4E,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Ray,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00979E9D,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Hak,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00444354,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Doc,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00445455,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Tsu,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H0055482E,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Jun,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H008DA296,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Miy,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H003BA1AA,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Mik,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00958B22,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Sor,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H001C4879,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Ran,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00047CBB,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Sak,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H002A2E30,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Sor,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H000D0D92,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Aya,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H002756AC,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Kar,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00A2595F,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Shi,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00224989,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Rin,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00ABABAB,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Say,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00875E6F,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Kir,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H0034398A,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Nin,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H003E3E3E,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Tei,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00774352,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Sho,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H009551C3,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Group,Hit the Road,24,&H00FFFFFF,&H00FFC8C8,&H006C959E,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Guard,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00667681,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Movie,Hit the Road,22,&H00FFFFFF,&H0000FFFF,&H00415740,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,8,10,10,10,0
+Style: S4A-Tou,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H008495A9,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Rei,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00226D9D,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Mir,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00999493,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-PA,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-Sashi,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H009694A3,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-O,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H00442625,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+Style: S4A-News,Hit the Road,24,&H00FFFFFF,&H0000FFFF,&H003E3C6C,&H00000000,0,0,0,0,100,146,0,0,1,2.3,0,2,10,10,10,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.26,0:00:17.17,S4A-Mik,,0000,0000,0000,,Big baths really are nice.
+Dialogue: 0,0:00:18.05,0:00:21.35,S4A-Shi,,0000,0000,0000,,Although we weren't supposed to come back.
+Dialogue: 0,0:00:21.78,0:00:28.23,S4A-Mik,,0000,0000,0000,,Well, it's not like we'll never get another chance,\Nso let's say it's good we became official pilots.
+Dialogue: 0,0:00:28.72,0:00:31.95,S4A-Shi,,0000,0000,0000,,To keep our position, we'd better sharpen up.
+Dialogue: 0,0:00:31.95,0:00:33.31,S4A-Shi,,0000,0000,0000,,Right, Ayamo?
+Dialogue: 0,0:00:33.88,0:00:35.26,S4A-Aya,,0000,0000,0000,,Y-Yeah...
+Dialogue: 0,0:00:35.26,0:00:36.11,S4A-Shi,,0000,0000,0000,,Ayamo?
+Dialogue: 0,0:00:38.32,0:00:42.28,S4A-Mik,,0000,0000,0000,,Karin, you don't usually stay in the bath this long; are you all right?
+Dialogue: 0,0:00:48.65,0:00:51.59,S4A-Mik,,0000,0000,0000,,Y-You can't get out with them there, can you?
+Dialogue: 0,0:00:52.03,0:00:55.85,S4A-Mik,,0000,0000,0000,,Hey, Teitoku, Shougun, quit it already!
+Dialogue: 0,0:00:55.85,0:00:58.58,S4A-Mik,,0000,0000,0000,,Why do you always do that?
+Dialogue: 0,0:00:58.58,0:01:01.32,S4A-Rin,,0000,0000,0000,,Geez, they haven't changed at all.
+Dialogue: 0,0:01:02.57,0:01:05.28,S4A-Ran,,0000,0000,0000,,If they did, then you'd be lonely, wouldn't you?
+Dialogue: 0,0:01:05.62,0:01:08.71,S4A-Rin,,0000,0000,0000,,Ran, don't talk to me like I'm an old geezer.
+Dialogue: 0,0:02:55.56,0:02:58.87,S4A-Mik,,0000,0000,0000,,It feels weird when I take a good look at it.
+Dialogue: 0,0:02:59.18,0:03:01.60,S4A-Shi,,0000,0000,0000,,We were lucky to get it.
+Dialogue: 0,0:03:01.60,0:03:03.34,S4A-Aya,,0000,0000,0000,,Mikaze, Shizuha!
+Dialogue: 0,0:03:03.63,0:03:05.53,S4A-Aya,,0000,0000,0000,,How long are you gonna take?
+Dialogue: 0,0:03:05.53,0:03:08.06,S4A-Aya,,0000,0000,0000,,Are you planning to report in late even after becoming official pilots?
+Dialogue: 0,0:03:08.70,0:03:09.35,S4A-Mik,,0000,0000,0000,,Crap.
+Dialogue: 0,0:03:09.35,0:03:12.75,S4A-Shi,,0000,0000,0000,,It's because you started that conversation.
+Dialogue: 0,0:03:14.22,0:03:15.38,S4A-Mik,,0000,0000,0000,,Hurry up!
+Dialogue: 0,0:03:15.38,0:03:17.53,S4A-Shi,,0000,0000,0000,,You're not the one to say that!
+Dialogue: 0,0:03:25.68,0:03:27.86,S4A-Sak,,0000,0000,0000,,Gone... It's all gone.
+Dialogue: 0,0:03:28.25,0:03:30.63,S4A-Sak,,0000,0000,0000,,I've lost everything.
+Dialogue: 0,0:03:31.78,0:03:33.97,S4A-Nin,,0000,0000,0000,,So this is what we get before our first flight?
+Dialogue: 0,0:03:33.97,0:03:36.42,S4A-Mir,,0000,0000,0000,,I'm so unmotivated.
+Dialogue: 0,0:03:36.42,0:03:39.26,S4A-Kir,,0000,0000,0000,,Speaking of which, Instructor Iwasaki is late.
+Dialogue: 0,0:03:39.26,0:03:41.30,S4A-Kir,,0000,0000,0000,,We're way behind schedule.
+Dialogue: 0,0:03:41.87,0:03:45.39,S4A-Nin,,0000,0000,0000,,Calm down a little.\NGetting worked up won't get you anywhere.
+Dialogue: 0,0:03:45.80,0:03:48.23,S4A-Kir,,0000,0000,0000,,How can you be so calm?
+Dialogue: 0,0:03:48.23,0:03:53.41,S4A-Kir,,0000,0000,0000,,I want to get on, get up,\Nand go "zoom" and "bang bang bang".
+Dialogue: 0,0:03:53.41,0:03:57.64,S4A-Mir,,0000,0000,0000,,"Zoom" and "bang bang bang" you say, but it's not training for dogfighting.
+Dialogue: 0,0:03:57.64,0:04:03.66,S4A-Kir,,0000,0000,0000,,But see, if my skills are recognized,\NInstructor Iwasaki may give me recommendations.
+Dialogue: 0,0:04:04.72,0:04:08.32,S4A-Nin,,0000,0000,0000,,Don't worry, no one's going to pay any attention to a kid like you.
+Dialogue: 0,0:04:08.81,0:04:10.72,S4A-Kir,,0000,0000,0000,,Hey, what's that supposed to mean?
+Dialogue: 0,0:04:10.72,0:04:14.15,S4A-Nin,,0000,0000,0000,,Even if there were people looking at you,\Nthey'd only be some four-eyed perverts.
+Dialogue: 0,0:04:14.33,0:04:15.15,S4A-Kir,,0000,0000,0000,,Mana!
+Dialogue: 0,0:04:15.15,0:04:16.60,S4A-Mik,,0000,0000,0000,,Sorry, we're late.
+Dialogue: 0,0:04:17.16,0:04:18.84,S4A-Mik,,0000,0000,0000,,Did we make you wait?
+Dialogue: 0,0:04:19.53,0:04:20.86,S4A-Mir,,0000,0000,0000,,"Wait"...
+Dialogue: 0,0:04:20.86,0:04:22.43,S4A-Kir,,0000,0000,0000,,Wh-Where's the instructor?
+Dialogue: 0,0:04:25.32,0:04:27.58,S4A-Group,,0000,0000,0000,,Yes, right here.
+Dialogue: 0,0:04:27.58,0:04:28.09,S4A-Kar,,0000,0000,0000,,Here.
+Dialogue: 0,0:04:29.11,0:04:31.72,S4A-Mir,,0000,0000,0000,,I knew we were out of luck.
+Dialogue: 0,0:04:33.40,0:04:35.94,S4A-Tou,,0000,0000,0000,,Clear to taxi.  Runway 17.
+Dialogue: 0,0:04:36.13,0:04:38.62,S4A-Shi,,0000,0000,0000,,Clear to taxi.  Trainer 02.
+Dialogue: 0,0:04:38.62,0:04:41.44,S4A-Kar,,0000,0000,0000,,Clear to taxi.  Trainer 03.
+Dialogue: 0,0:04:41.81,0:04:43.76,S4A-Hak,,0000,0000,0000,,Honjou-san and company are instructing, are they?
+Dialogue: 0,0:04:44.40,0:04:46.55,S4A-Hak,,0000,0000,0000,,Time sure flies.
+Dialogue: 0,0:04:46.55,0:04:49.15,S4A-Say,,0000,0000,0000,,They're not instructors; they're pre-instructors.
+Dialogue: 0,0:04:50.07,0:04:50.87,S4A-Hak,,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:04:51.87,0:04:53.81,S4A-Kaz,,0000,0000,0000,,Learn by teaching.
+Dialogue: 0,0:04:54.06,0:04:59.46,S4A-Kaz,,0000,0000,0000,,By being in the teaching position,\Nthey'll start to see things from a different point of view.
+Dialogue: 0,0:05:02.52,0:05:05.33,S4A-Kir,,0000,0000,0000,,And I thought I'd be able to fly with Instructor Iwasaki.
+Dialogue: 0,0:05:04.88,0:05:06.17,S4A-Mik,,0000,0000,0000,,You said something up there?
+Dialogue: 0,0:05:06.17,0:05:08.62,S4A-Kir,,0000,0000,0000,,Ah, no, nothing.
+Dialogue: 0,0:05:08.62,0:05:09.82,S4A-Mik,,0000,0000,0000,,Then let's get going.
+Dialogue: 0,0:05:09.82,0:05:10.47,S4A-Kir,,0000,0000,0000,,Roger.
+Dialogue: 0,0:05:18.18,0:05:23.11,S4A-Aya,,0000,0000,0000,,All right rookies, if you don't fly well,\Nyou'll be getting a bunch of pink cards.
+Dialogue: 0,0:05:25.23,0:05:28.30,S4A-Aya,,0000,0000,0000,,This is great; being an instructor feels so good!
+Dialogue: 0,0:05:29.10,0:05:30.32,S4A-Nin,,0000,0000,0000,,This can't be worse for us...
+Dialogue: 0,0:05:30.83,0:05:33.29,S4A-Kei,,0000,0000,0000,,"Learn by teaching", eh?
+Dialogue: 0,0:05:33.29,0:05:34.83,S4A-Say,,0000,0000,0000,,They don't understand it at all.
+Dialogue: 0,0:05:35.13,0:05:38.45,S4A-Mik,,0000,0000,0000,,Let's see... Shall we start with the basics?
+Dialogue: 0,0:05:38.45,0:05:40.62,S4A-Mik,,0000,0000,0000,,First, level turn 180 degrees.
+Dialogue: 0,0:05:41.02,0:05:41.63,S4A-Kir,,0000,0000,0000,,Roger.
+Dialogue: 0,0:05:43.71,0:05:45.41,S4A-Mik,,0000,0000,0000,,Hey, you're sliding to the side.
+Dialogue: 0,0:05:45.62,0:05:48.23,S4A-Mik,,0000,0000,0000,,You're not anchored enough,\Nand you're relying on the rudder too much.
+Dialogue: 0,0:05:49.17,0:05:54.45,S4A-Mik,,0000,0000,0000,,Not like that.  You've got to give a good twist, raise the nose hard, and go "bang".
+Dialogue: 0,0:05:54.45,0:05:56.22,S4A-Kir,,0000,0000,0000,,What "bang"?
+Dialogue: 0,0:05:56.60,0:05:58.03,S4A-Mik,,0000,0000,0000,,Anyway, do it again.
+Dialogue: 0,0:05:58.48,0:05:59.32,S4A-Kir,,0000,0000,0000,,Roger.
+Dialogue: 0,0:06:03.02,0:06:09.58,S4A-Shi,,0000,0000,0000,,When making a turn at 340 knots in 2G conditions, the bank angle should be 60 degrees and{\fscx200}-
+Dialogue: 0,0:06:13.06,0:06:14.58,S4A-Mir,,0000,0000,0000,,How is this?
+Dialogue: 0,0:06:14.93,0:06:17.32,S4A-Shi,,0000,0000,0000,,P-Pretty good.
+Dialogue: 0,0:06:17.32,0:06:19.77,S4A-Shi,,0000,0000,0000,,How many hours of flight time do you have?
+Dialogue: 0,0:06:20.40,0:06:21.55,S4A-Mir,,0000,0000,0000,,I'm Tachibana.
+Dialogue: 0,0:06:21.55,0:06:22.30,S4A-Shi,,0000,0000,0000,,Eh?
+Dialogue: 0,0:06:22.30,0:06:29.84,S4A-Mir,,0000,0000,0000,,Tachibana Mirei is my name.  I have been flying since grade school, so I have about 1,650 hours of flight time.
+Dialogue: 0,0:06:30.21,0:06:32.76,S4A-Shi,,0000,0000,0000,,H-How wonderful.
+Dialogue: 0,0:06:32.92,0:06:34.76,S4A-Shi,,0000,0000,0000,,Then let's move on to the next step, shall we?
+Dialogue: 0,0:06:38.51,0:06:43.06,S4A-Kar,,0000,0000,0000,,Move at 180 knots and throttle up to 85%.
+Dialogue: 0,0:06:43.06,0:06:49.38,S4A-Kar,,0000,0000,0000,,Hold the aileron down to the left at 5cm for 0.7 seconds; place a counter to the right at 3cm for 0.2 seconds.
+Dialogue: 0,0:06:49.38,0:06:54.86,S4A-Kar,,0000,0000,0000,,Stop the roll and pull the elevator down 2cm and turn;\Nit will complete in 4.3 seconds.
+Dialogue: 0,0:06:55.18,0:06:58.46,S4A-Nin,,0000,0000,0000,,I-I'm sorry; can you say that again?
+Dialogue: 0,0:06:58.83,0:07:00.95,S4A-Say,,0000,0000,0000,,What are they doing?
+Dialogue: 0,0:07:01.22,0:07:04.05,S4A-Say,,0000,0000,0000,,If they ever have any near-misses, we'll never let them do this again.
+Dialogue: 0,0:07:08.25,0:07:10.80,S4A-Mik,,0000,0000,0000,,Don't you get it?
+Dialogue: 0,0:07:10.80,0:07:14.70,S4A-Mik,,0000,0000,0000,,When it comes hard on you and goes "bang!",\Nyou've got to push it hard.
+Dialogue: 0,0:07:14.70,0:07:17.73,S4A-Kir,,0000,0000,0000,,Don't you see that I don't get that?
+Dialogue: 0,0:07:17.73,0:07:20.65,S4A-Tou,,0000,0000,0000,,Trainer-01, traffic at 4 o'clock.
+Dialogue: 0,0:07:21.58,0:07:23.18,S4A-Mik,,0000,0000,0000,,Traffic?  What could it be?
+Dialogue: 0,0:07:23.81,0:07:24.89,S4A-Mik,,0000,0000,0000,,I have control.
+Dialogue: 0,0:07:25.68,0:07:28.31,S4A-Kir,,0000,0000,0000,,Y-You have contro{\fscx200}-{\r} WAAHHH!!!
+Dialogue: 0,0:07:35.73,0:07:36.97,S4A-Mik,,0000,0000,0000,,I won't let you go.
+Dialogue: 0,0:07:43.37,0:07:44.50,S4A-Mik,,0000,0000,0000,,What's that?
+Dialogue: 0,0:07:46.47,0:07:47.31,S4A-Mik,,0000,0000,0000,,They outran me.
+Dialogue: 0,0:07:48.23,0:07:49.79,S4A-Mik,,0000,0000,0000,,I couldn't catch up at all.
+Dialogue: 0,0:07:51.08,0:07:54.05,S4A-Kir,,0000,0000,0000,,And she's completely forgotten about my training.
+Dialogue: 0,0:08:11.96,0:08:13.97,S4A-Kei,,0000,0000,0000,,So they modelled it after the MiG-31, eh?
+Dialogue: 0,0:08:13.97,0:08:16.00,S4A-Kaz,,0000,0000,0000,,They're earlier than scheduled.
+Dialogue: 0,0:08:16.52,0:08:18.28,S4A-Say,,0000,0000,0000,,Is that the new model?
+Dialogue: 0,0:08:27.68,0:08:29.02,S4A-Aya,,0000,0000,0000,,What's that?
+Dialogue: 0,0:08:29.02,0:08:32.59,S4A-Sak,,0000,0000,0000,,An accident?  Don't tell me it's an emergency landing in this day and age.
+Dialogue: 0,0:08:39.57,0:08:42.17,S4A-Aya,,0000,0000,0000,,That's a Trident Missile right?
+Dialogue: 0,0:08:42.72,0:08:45.27,S4A-Sak,,0000,0000,0000,,Could it possibly be a new model?
+Dialogue: 0,0:08:45.66,0:08:46.83,S4A-Miy,,0000,0000,0000,,Sako-san.
+Dialogue: 0,0:08:47.86,0:08:49.33,S4A-Miy,,0000,0000,0000,,It's been a while.
+Dialogue: 0,0:08:49.62,0:08:51.68,S4A-Sak,,0000,0000,0000,,I-Is that you, Miyazawa?
+Dialogue: 0,0:08:51.82,0:08:54.37,S4A-Aya,,0000,0000,0000,,Hey, why are you in that?
+Dialogue: 0,0:08:54.37,0:08:55.32,S4A-Sor,,0000,0000,0000,,Hello.
+Dialogue: 0,0:08:55.88,0:08:58.72,S4A-Sor,,0000,0000,0000,,Why do you look so surprised?
+Dialogue: 0,0:08:58.72,0:09:00.32,S4A-Sor,,0000,0000,0000,,Didn't you know we were coming?
+Dialogue: 0,0:09:02.35,0:09:03.16,S4A-Aya,,0000,0000,0000,,Ah, Sako-san.
+Dialogue: 0,0:09:03.47,0:09:05.92,S4A-Sak,,0000,0000,0000,,Could this be the rumored new model?
+Dialogue: 0,0:09:06.31,0:09:09.54,S4A-Sak,,0000,0000,0000,,What's its velocity?  How far can it fly?\NWhat sort of payload can it carry?
+Dialogue: 0,0:09:10.66,0:09:13.75,S4A-Sor,,0000,0000,0000,,It'd be quicker to ask the person who designed this.
+Dialogue: 0,0:09:22.75,0:09:24.01,S4A-Sak,,0000,0000,0000,,Who's that guy?
+Dialogue: 0,0:09:28.13,0:09:31.72,S4A-Lud,,0000,0000,0000,,I see, so this is Shimojijima.
+Dialogue: 0,0:09:38.58,0:09:41.53,Default,,0000,0000,0000,,Information on the approaching comet has been updated.
+Dialogue: 0,0:09:42.02,0:09:44.41,Default,,0000,0000,0000,,94% chance of falling to Earth.
+Dialogue: 0,0:09:44.41,0:09:47.77,Default,,0000,0000,0000,,Expected time is the 16th, at 0638.
+Dialogue: 0,0:09:48.49,0:09:51.30,S4A-Tac,,0000,0000,0000,,That puts it in our territory.
+Dialogue: 0,0:09:52.30,0:09:57.88,S4A-Tac,,0000,0000,0000,,Contact Headquarters.  The Eighth Orbital Station will take care of Comet Clara.
+Dialogue: 0,0:09:59.05,0:10:02.72,Default,,0000,0000,0000,,But this station is still in test operation.
+Dialogue: 0,0:10:02.72,0:10:05.22,Default,,0000,0000,0000,,Most of the crew's not aboard yet.
+Dialogue: 0,0:10:05.66,0:10:11.58,S4A-Tac,,0000,0000,0000,,It doesn't matter; even without human aid,\Nunmanned craft will suffice.
+Dialogue: 0,0:10:15.42,0:10:23.16,S4A-Sak,,0000,0000,0000,,And so to the new models that came to Shimojijima earlier than anywhere else...
+Dialogue: 0,0:10:23.17,0:10:24.57,S4A-Sak,,0000,0000,0000,,Cheers!
+Dialogue: 0,0:10:24.57,0:10:26.43,S4A-Group,,0000,0000,0000,,Cheers!
+Dialogue: 0,0:10:26.70,0:10:29.02,S4A-Shi,,0000,0000,0000,,Sako-san looks very happy now.
+Dialogue: 0,0:10:29.36,0:10:30.25,S4A-Kar,,0000,0000,0000,,Itadakimasu.
+Dialogue: 0,0:10:30.67,0:10:33.68,S4A-Kir,,0000,0000,0000,,Really, is partying all he cares about?
+Dialogue: 0,0:10:33.68,0:10:36.58,S4A-Nin,,0000,0000,0000,,And every time that happens, we're the waitresses.
+Dialogue: 0,0:10:36.58,0:10:39.51,S4A-Mir,,0000,0000,0000,,What are you two doing?  Hurry and take them.
+Dialogue: 0,0:10:39.07,0:10:40.62,S4A-Miy,,0000,0000,0000,,Have you girls gotten used to Shimojijima, yet?
+Dialogue: 0,0:10:41.84,0:10:44.65,S4A-Sor,,0000,0000,0000,,It seems like we switched out with you.
+Dialogue: 0,0:10:45.07,0:10:46.75,S4A-Miy,,0000,0000,0000,,Well, any of you have boyfriends yet?
+Dialogue: 0,0:10:46.75,0:10:49.88,S4A-Miy,,0000,0000,0000,,Oh, there aren't any good guys here anymore, are there?
+Dialogue: 0,0:10:51.87,0:10:54.38,S4A-Nin,,0000,0000,0000,,Oh no, I've got to start working.
+Dialogue: 0,0:10:54.38,0:10:56.41,S4A-Miy,,0000,0000,0000,,They've blushed; how cute.
+Dialogue: 0,0:10:56.41,0:10:59.26,S4A-Mik,,0000,0000,0000,,Hey, don't hit on them like that.
+Dialogue: 0,0:10:59.26,0:11:02.01,S4A-Aya,,0000,0000,0000,,They are {\i1}our{\i0\fscx50} {\r} students.
+Dialogue: 0,0:11:02.01,0:11:04.97,S4A-Miy,,0000,0000,0000,,You guys watch the words that come out your mouth.
+Dialogue: 0,0:11:04.97,0:11:08.21,S4A-Miy,,0000,0000,0000,,We are official pilots.
+Dialogue: 0,0:11:09.18,0:11:10.62,S4A-Mik,,0000,0000,0000,,Too bad.
+Dialogue: 0,0:11:11.03,0:11:14.43,S4A-Aya,,0000,0000,0000,,See?  If you guys don't watch your words...
+Dialogue: 0,0:11:14.43,0:11:16.20,S4A-Mik,,0000,0000,0000,,...We'll put you on the black list.
+Dialogue: 0,0:11:17.46,0:11:21.21,S4A-Miy,,0000,0000,0000,,Fine, step outside.  Let's settle this.
+Dialogue: 0,0:11:21.46,0:11:22.86,S4A-Sor,,0000,0000,0000,,Are you a kid?
+Dialogue: 0,0:11:30.85,0:11:31.97,S4A-Ray,,0000,0000,0000,,Why, thank you.
+Dialogue: 0,0:11:31.97,0:11:35.57,S4A-Rin,,0000,0000,0000,,Those people up top sure have become generous.
+Dialogue: 0,0:11:35.57,0:11:37.86,S4A-Rin,,0000,0000,0000,,I wonder what's going on.
+Dialogue: 0,0:11:38.48,0:11:43.48,S4A-Ray,,0000,0000,0000,,They could be trying to distract\Nour attention by giving us some new toys.
+Dialogue: 0,0:11:45.47,0:11:49.16,S4A-Rin,,0000,0000,0000,,Then even moreso, we cannot let our guard down.
+Dialogue: 0,0:11:52.08,0:11:53.37,S4A-Sak,,0000,0000,0000,,Shut up!
+Dialogue: 0,0:11:54.33,0:11:56.08,S4A-Kaz,,0000,0000,0000,,You want some?
+Dialogue: 0,0:11:56.08,0:11:56.79,S4A-Ran,,0000,0000,0000,,No, you can't.
+Dialogue: 0,0:11:57.93,0:12:01.35,S4A-Ran,,0000,0000,0000,,Everyone's been so nice that she's become fatter.
+Dialogue: 0,0:12:02.02,0:12:06.16,S4A-Ran,,0000,0000,0000,,So don't give snacks for a while, will you?
+Dialogue: 0,0:12:06.91,0:12:09.43,S4A-Kaz,,0000,0000,0000,,If you say so, I guess I'll have to listen.
+Dialogue: 0,0:12:08.77,0:12:10.22,S4A-Say,,0000,0000,0000,,Stop right there.
+Dialogue: 0,0:12:10.53,0:12:12.72,S4A-Say,,0000,0000,0000,,Kazuma's on primary standby tomorrow.
+Dialogue: 0,0:12:13.10,0:12:16.66,S4A-Say,,0000,0000,0000,,So you can't have too much alcohol, right?
+Dialogue: 0,0:12:16.66,0:12:17.81,S4A-Kaz,,0000,0000,0000,,That's right.
+Dialogue: 0,0:12:18.00,0:12:20.62,S4A-Say,,0000,0000,0000,,So hold it, hold it.
+Dialogue: 0,0:12:20.73,0:12:22.52,S4A-Kaz,,0000,0000,0000,,R-Ran-chan.
+Dialogue: 0,0:12:22.52,0:12:24.12,S4A-Kei,,0000,0000,0000,,Then I'll take some instead.
+Dialogue: 0,0:12:24.12,0:12:25.27,S4A-Ran,,0000,0000,0000,,Sure.
+Dialogue: 0,0:12:25.27,0:12:26.70,S4A-Kaz,,0000,0000,0000,,You're the same as me, Kei.
+Dialogue: 0,0:12:26.70,0:12:28.41,S4A-Kei,,0000,0000,0000,,Eh, I am?
+Dialogue: 0,0:12:28.67,0:12:31.41,S4A-Shi,,0000,0000,0000,,It's gotten even more complicated.
+Dialogue: 0,0:12:31.41,0:12:32.62,S4A-Sak,,0000,0000,0000,,Like hell!
+Dialogue: 0,0:12:32.62,0:12:38.63,S4A-Sak,,0000,0000,0000,,As long as I'm alive, I don't plan on letting anything in that's not fully checked out!
+Dialogue: 0,0:12:39.63,0:12:41.52,S4A-Mik,,0000,0000,0000,,Then we can't go up in them for a while?
+Dialogue: 0,0:12:41.52,0:12:44.00,S4A-Aya,,0000,0000,0000,,I thought we'd be able to fly in that right away.
+Dialogue: 0,0:12:44.00,0:12:45.20,S4A-Lud,,0000,0000,0000,,It'll be fine.
+Dialogue: 0,0:12:47.48,0:12:49.55,S4A-Sak,,0000,0000,0000,,What did you just say, German?
+Dialogue: 0,0:12:50.41,0:12:51.95,S4A-Miy,,0000,0000,0000,,Sako-san, you shouldn't...
+Dialogue: 0,0:12:52.47,0:12:56.56,S4A-Sor,,0000,0000,0000,,He's Ludwig Mitter Hiber-san; he's our boss right now.
+Dialogue: 0,0:12:57.13,0:12:59.60,S4A-Lud,,0000,0000,0000,,If it's hard to say, Lud is fine.
+Dialogue: 0,0:13:00.07,0:13:06.07,S4A-Sak,,0000,0000,0000,,Lud or Bud or whatever,\Ndon't talk like you know stuff in front of me!
+Dialogue: 0,0:13:06.07,0:13:07.78,S4A-Miy,,0000,0000,0000,,Oh please...
+Dialogue: 0,0:13:07.78,0:13:09.11,S4A-Sor,,0000,0000,0000,,We'll lose our positions.
+Dialogue: 0,0:13:10.00,0:13:15.30,S4A-Lud,,0000,0000,0000,,I'm telling this to you because you are {\i1}the{\i0\fscx50} {\r} one who revived Stratos 0.
+Dialogue: 0,0:13:15.30,0:13:18.29,S4A-Sak,,0000,0000,0000,,What?  What are you talking about?
+Dialogue: 0,0:13:18.59,0:13:20.37,S4A-Group,,0000,0000,0000,,No, stop!
+Dialogue: 0,0:13:19.82,0:13:20.67,S4A-Sak,,0000,0000,0000,,Drink.
+Dialogue: 0,0:13:20.67,0:13:21.77,S4A-Lud,,0000,0000,0000,,I'll take some.
+Dialogue: 0,0:13:23.58,0:13:24.98,S4A-Miy,,0000,0000,0000,,What the hell?
+Dialogue: 0,0:13:24.98,0:13:26.09,S4A-Sor,,0000,0000,0000,,I don't care anymore.
+Dialogue: 0,0:13:28.42,0:13:31.93,S4A-Sak,,0000,0000,0000,,Come on, drink it up; you know what I'm talking about.
+Dialogue: 0,0:13:31.93,0:13:33.55,S4A-Lud,,0000,0000,0000,,Oh, I'm honored.
+Dialogue: 0,0:13:33.78,0:13:36.52,S4A-Mik,,0000,0000,0000,,They really are like one another.
+Dialogue: 0,0:13:36.52,0:13:40.81,S4A-Aya,,0000,0000,0000,,C-Can we take in the new models like this?
+Dialogue: 0,0:13:50.06,0:13:51.07,S4A-Chi,,0000,0000,0000,,What?!
+Dialogue: 0,0:13:51.33,0:13:57.41,S4A-Tac,,0000,0000,0000,,{\fscx98}As I said, since we do not have any backups on the station,\Nthere is no chance for you two to engage.
+Dialogue: 0,0:13:57.41,0:13:58.08,S4A-Chi,,0000,0000,0000,,But{\fscx200}-
+Dialogue: 0,0:13:58.72,0:14:02.08,S4A-Tac,,0000,0000,0000,,You two can't, but SX 1 can.
+Dialogue: 0,0:14:02.36,0:14:03.02,S4A-Ann,,0000,0000,0000,,Still{\fscx200}-
+Dialogue: 0,0:14:03.02,0:14:06.00,S4A-Chi,,0000,0000,0000,,This is not a test flight.
+Dialogue: 0,0:14:06.00,0:14:08.59,S4A-Ann,,0000,0000,0000,,If we miss, it's the ground that will suffer.
+Dialogue: 0,0:14:08.80,0:14:12.37,S4A-Tac,,0000,0000,0000,,That's why I'm telling you guys to monitor it.
+Dialogue: 0,0:14:12.37,0:14:15.59,S4A-Tac,,0000,0000,0000,,Of course, I'm sure all you have to do is sit and watch.
+Dialogue: 0,0:14:17.22,0:14:18.39,S4A-Tac,,0000,0000,0000,,I'm counting on you.
+Dialogue: 0,0:14:18.39,0:14:25.12,S4A-Tac,,0000,0000,0000,,Oh right, on the list of new members, there were two of your friends.
+Dialogue: 0,0:14:25.12,0:14:28.28,S4A-Tac,,0000,0000,0000,,I'm sure they're out of practice, so take good care of them.
+Dialogue: 0,0:14:36.30,0:14:39.74,S4A-Mik,,0000,0000,0000,,Geez, what is this program?  It doesn't respond at all.
+Dialogue: 0,0:14:40.10,0:14:43.75,S4A-Miy,,0000,0000,0000,,I told you in the beginning, this thing isn't made to turn.
+Dialogue: 0,0:14:43.75,0:14:45.62,S4A-Aya,,0000,0000,0000,,Can you call that a plane?
+Dialogue: 0,0:14:45.62,0:14:47.73,S4A-Miy,,0000,0000,0000,,If it flies, anything's a plane.
+Dialogue: 0,0:14:47.73,0:14:51.67,S4A-Shi,,0000,0000,0000,,So the emphasis is on velocity,\Nand maneuverability is at the bottom of the list.
+Dialogue: 0,0:14:51.67,0:14:53.92,S4A-Mik,,0000,0000,0000,,Then you can't do any air combat maneuvers.
+Dialogue: 0,0:14:54.25,0:14:57.92,S4A-Miy,,0000,0000,0000,,Idiot, you don't need air combat maneuvers to shoot meteors down.
+Dialogue: 0,0:14:57.92,0:15:00.32,S4A-Aya,,0000,0000,0000,,There are always ifs.
+Dialogue: 0,0:15:00.32,0:15:03.35,S4A-Miy,,0000,0000,0000,,When that happens,\Nyou idiots won't be the ones on the mission.
+Dialogue: 0,0:15:03.35,0:15:04.31,S4A-Aya,,0000,0000,0000,,What did you say?!
+Dialogue: 0,0:15:04.82,0:15:08.64,S4A-Miy,,0000,0000,0000,,If you have a problem, tell the higher-ups.\NOr do you not want the plane?
+Dialogue: 0,0:15:08.64,0:15:10.22,S4A-Aya,,0000,0000,0000,,I never said that!
+Dialogue: 0,0:15:10.22,0:15:12.46,S4A-Miy,,0000,0000,0000,,Then just do as you're told.
+Dialogue: 0,0:15:12.46,0:15:14.47,S4A-Aya,,0000,0000,0000,,What's with the bossy attitude?!
+Dialogue: 0,0:15:13.86,0:15:14.98,S4A-Kar,,0000,0000,0000,,Karin is hungry.
+Dialogue: 0,0:15:14.47,0:15:17.60,S4A-Miy,,0000,0000,0000,,What's with your attitude when I'm lecturing you?
+Dialogue: 0,0:15:15.38,0:15:18.78,S4A-Mik,,0000,0000,0000,,This is no different from when we were still candidates.
+Dialogue: 0,0:15:19.73,0:15:24.29,S4A-Sor,,0000,0000,0000,,So by upping the stability,\Nthe resulting G-forces were decreased,
+Dialogue: 0,0:15:24.29,0:15:27.37,S4A-Sor,,0000,0000,0000,,and therefore we removed the extra supports and lightened the machine.
+Dialogue: 0,0:15:27.37,0:15:30.14,S4A-Sor,,0000,0000,0000,,As a result, the maximum velocity increased.
+Dialogue: 0,0:15:30.14,0:15:32.96,S4A-Sak,,0000,0000,0000,,I see, so that's the logic behind this machine.
+Dialogue: 0,0:15:33.45,0:15:35.38,S4A-Sak,,0000,0000,0000,,So how does it feel to actually fly it?
+Dialogue: 0,0:15:35.38,0:15:37.42,S4A-Sor,,0000,0000,0000,,Well, let's see...
+Dialogue: 0,0:15:37.42,0:15:40.00,S4A-Kir,,0000,0000,0000,,So, what about our training?
+Dialogue: 0,0:15:40.00,0:15:42.55,S4A-Nin,,0000,0000,0000,,They've forgotten.  They've definitely forgotten.
+Dialogue: 0,0:15:42.98,0:15:43.97,S4A-Mir,,0000,0000,0000,,We're so{\fscx200}-
+Dialogue: 0,0:15:46.43,0:15:49.26,S4A-Lud,,0000,0000,0000,,Are those the flight records for the pilots?
+Dialogue: 0,0:15:50.35,0:15:51.56,S4A-Say,,0000,0000,0000,,Lud-san.
+Dialogue: 0,0:15:52.55,0:15:55.07,S4A-Lud,,0000,0000,0000,,Your serious face is charming, too, Miss Sayaka.
+Dialogue: 0,0:15:55.58,0:15:58.97,S4A-Say,,0000,0000,0000,,I'm sorry, but this is not for the public.
+Dialogue: 0,0:15:58.97,0:15:59.86,S4A-Say,,0000,0000,0000,,Would you excuse{\fscx200}-
+Dialogue: 0,0:16:02.30,0:16:06.37,S4A-Lud,,0000,0000,0000,,If you're tied to the regulations,\Nyou can't establish connections.
+Dialogue: 0,0:16:07.21,0:16:10.29,S4A-Lud,,0000,0000,0000,,What's important is for both sides to approach and make contact.
+Dialogue: 0,0:16:11.02,0:16:12.82,S4A-Say,,0000,0000,0000,,Regulations are regulations.
+Dialogue: 0,0:16:12.82,0:16:15.80,S4A-Say,,0000,0000,0000,,Disobeying them signifies disorder.
+Dialogue: 0,0:16:16.08,0:16:19.42,S4A-Lud,,0000,0000,0000,,Then how about only between us?
+Dialogue: 0,0:16:19.42,0:16:21.05,S4A-Kei,,0000,0000,0000,,Mind if I join?
+Dialogue: 0,0:16:22.11,0:16:25.17,S4A-Lud,,0000,0000,0000,,Wh-Why hello, Mr. Fujitani, right?
+Dialogue: 0,0:16:25.17,0:16:28.41,S4A-Kei,,0000,0000,0000,,If you want such a deep relationship, I'll be your partner.
+Dialogue: 0,0:16:28.41,0:16:31.28,S4A-Lud,,0000,0000,0000,,Oh no thank you, there are other places I'd like to go see, so...
+Dialogue: 0,0:16:31.65,0:16:33.68,S4A-Lud,,0000,0000,0000,,Well then, Miss Sayaka, see you again.
+Dialogue: 0,0:16:34.67,0:16:37.88,S4A-Kei,,0000,0000,0000,,I've got to call him out to behind the gym one of these days.
+Dialogue: 0,0:16:38.73,0:16:41.48,S4A-Kei,,0000,0000,0000,,Sayaka-chan, how about we take a look at it together?
+Dialogue: 0,0:16:41.97,0:16:44.27,S4A-Say,,0000,0000,0000,,If you want to, go ahead in your own seat.
+Dialogue: 0,0:16:45.10,0:16:46.16,S4A-Kei,,0000,0000,0000,,You're right.
+Dialogue: 0,0:16:50.63,0:16:53.96,S4A-Ann,,0000,0000,0000,,CBN-1, CBN-2, stand by.
+Dialogue: 0,0:16:54.16,0:16:55.57,S4A-Chi,,0000,0000,0000,,Condition all green.
+Dialogue: 0,0:16:55.57,0:16:57.67,S4A-Chi,,0000,0000,0000,,Auto security check: clear.
+Dialogue: 0,0:16:58.31,0:17:00.21,S4A-Chi,,0000,0000,0000,,Starting engine, output stable.
+Dialogue: 0,0:17:00.68,0:17:03.00,S4A-Ann,,0000,0000,0000,,Countdown starting at 5 seconds.
+Dialogue: 0,0:17:03.00,0:17:04.10,S4A-Ann,,0000,0000,0000,,4...
+Dialogue: 0,0:17:04.10,0:17:05.32,S4A-Ann,,0000,0000,0000,,3...
+Dialogue: 0,0:17:05.32,0:17:06.57,S4A-Ann,,0000,0000,0000,,2...
+Dialogue: 0,0:17:06.57,0:17:06.97,S4A-Ann,,0000,0000,0000,,1...
+Dialogue: 0,0:17:16.82,0:17:20.19,S4A-Chi,,0000,0000,0000,,CBN-1, CBN-2, on programmed course.
+Dialogue: 0,0:17:21.53,0:17:23.72,S4A-Ann,,0000,0000,0000,,We're doing nothing other than what an operator does.
+Dialogue: 0,0:17:30.15,0:17:35.33,S4A-Group,,0000,0000,0000,,One, two... One, two... One, two...\NOne, two... One, two... One, two...
+Dialogue: 0,0:17:35.66,0:17:38.68,S4A-Miy,,0000,0000,0000,,I can't see {\i1}this{\i0\fscx50} {\r} over there.
+Dialogue: 0,0:17:38.68,0:17:39.50,S4A-Sor,,0000,0000,0000,,Hey!
+Dialogue: 0,0:17:39.50,0:17:42.82,S4A-Miy,,0000,0000,0000,,What, I'm having a good time right now,\Nso don't disturb me.
+Dialogue: 0,0:17:42.82,0:17:47.42,S4A-Sor,,0000,0000,0000,,Is it time to be doing that?\NWhat happened to their model conversion?
+Dialogue: 0,0:17:47.42,0:17:48.73,S4A-Miy,,0000,0000,0000,,I took care of it,
+Dialogue: 0,0:17:48.73,0:17:51.10,S4A-Miy,,0000,0000,0000,,but they'll take time.
+Dialogue: 0,0:17:51.10,0:17:52.26,S4A-Sor,,0000,0000,0000,,And that data is?
+Dialogue: 0,0:17:52.26,0:17:52.91,S4A-Miy,,0000,0000,0000,,Ah!
+Dialogue: 0,0:17:52.91,0:17:54.18,S4A-Sor,,0000,0000,0000,,There you forgot it.
+Dialogue: 0,0:17:54.18,0:17:54.85,S4A-Sor,,0000,0000,0000,,Hurry up and come.
+Dialogue: 0,0:17:54.67,0:17:57.46,S4A-Miy,,0000,0000,0000,,Ow. Owowow.  Wait, it really hurts.
+Dialogue: 0,0:17:58.31,0:18:00.93,S4A-Sor,,0000,0000,0000,,You really are sloppy.
+Dialogue: 0,0:18:02.72,0:18:04.28,S4A-Mik,,0000,0000,0000,,So if we go like this{\fscx200}-
+Dialogue: 0,0:18:04.28,0:18:08.82,S4A-Aya,,0000,0000,0000,,I understand your feelings, but it's not made that way.
+Dialogue: 0,0:18:08.82,0:18:12.17,S4A-Mik,,0000,0000,0000,,But we'll be the ones piloting it after all.
+Dialogue: 0,0:18:12.17,0:18:15.01,S4A-Shi,,0000,0000,0000,,What are you going to do if it breaks apart in the air by forcing it?
+Dialogue: 0,0:18:15.01,0:18:17.50,S4A-Mik,,0000,0000,0000,,So we'll remember that limit with our bodies.
+Dialogue: 0,0:18:17.77,0:18:19.63,S4A-Mik,,0000,0000,0000,,Right?  Let's try it again.
+Dialogue: 0,0:18:20.46,0:18:21.58,S4A-Sor,,0000,0000,0000,,They're...
+Dialogue: 0,0:18:25.83,0:18:32.66,S4A-Say,,0000,0000,0000,,As of 1000, Cosmic Emergency Management Agency Shimojijima Interception Base will be on alert standby.
+Dialogue: 0,0:18:34.11,0:18:39.58,S4A-Ray,,0000,0000,0000,,I've heard they're having a test intercept with the unmanned craft.
+Dialogue: 0,0:18:39.58,0:18:41.52,S4A-Say,,0000,0000,0000,,Yes, I'm aware.
+Dialogue: 0,0:18:41.52,0:18:48.32,S4A-Say,,0000,0000,0000,,So we have the veterans, Iwasaki-Fujitani and Yamauchi-Fujisawa pairs, on stand by.
+Dialogue: 0,0:18:48.32,0:18:49.33,S4A-Ray,,0000,0000,0000,,I see.
+Dialogue: 0,0:19:05.58,0:19:09.26,S4A-Ann,,0000,0000,0000,,CBN-1, CBN-2, maintaining intercept course.
+Dialogue: 0,0:19:09.26,0:19:13.14,S4A-Chi,,0000,0000,0000,,So it's already learned from its "going off-course" mistake.
+Dialogue: 0,0:19:17.36,0:19:19.78,S4A-Ann,,0000,0000,0000,,Time until missile launch: 5 seconds.
+Dialogue: 0,0:19:19.78,0:19:20.87,S4A-Ann,,0000,0000,0000,,4...
+Dialogue: 0,0:19:20.87,0:19:21.92,S4A-Ann,,0000,0000,0000,,3...
+Dialogue: 0,0:19:21.92,0:19:22.92,S4A-Ann,,0000,0000,0000,,2...
+Dialogue: 0,0:19:22.92,0:19:23.68,S4A-Ann,,0000,0000,0000,,1...
+Dialogue: 0,0:19:32.56,0:19:37.20,S4A-Ann,,0000,0000,0000,,{\fscx98}Missiles hit, however they missed the center of the target.
+Dialogue: 0,0:19:37.66,0:19:41.21,S4A-Ann,,0000,0000,0000,,Two fragments above standard size will impact the ground.
+Dialogue: 0,0:19:41.55,0:19:45.26,S4A-Tac,,0000,0000,0000,,It's within the 75% goal we set out for.
+Dialogue: 0,0:19:46.02,0:19:48.97,S4A-Tac,,0000,0000,0000,,Good job, our operation is over.
+Dialogue: 0,0:19:49.36,0:19:50.37,S4A-Chi,,0000,0000,0000,,What?
+Dialogue: 0,0:19:50.37,0:19:53.58,S4A-Tac,,0000,0000,0000,,Well, there's nothing more we can do.
+Dialogue: 0,0:19:53.85,0:19:56.02,S4A-Tac,,0000,0000,0000,,Organize the data and hand it to me please.
+Dialogue: 0,0:19:56.02,0:19:56.68,S4A-Tac,,0000,0000,0000,,That is all.
+Dialogue: 0,0:19:59.20,0:20:01.73,S4A-Chi,,0000,0000,0000,,If we had gone out...
+Dialogue: 0,0:20:02.02,0:20:04.10,S4A-Tou,,0000,0000,0000,,Estimated point of Earth contact has been updated.
+Dialogue: 0,0:20:04.55,0:20:06.07,S4A-Tou,,0000,0000,0000,,One to the Indian Ocean.
+Dialogue: 0,0:20:06.07,0:20:08.78,S4A-Tou,,0000,0000,0000,,The other will fall to the north of Okinawa's main island.
+Dialogue: 0,0:20:09.20,0:20:12.50,S4A-Tou,,0000,0000,0000,,It will enter our intercept area in twenty-three minutes.
+Dialogue: 0,0:20:12.50,0:20:15.66,S4A-Say,,0000,0000,0000,,Sashiba-11, Sashiba-22, scramble!
+Dialogue: 0,0:20:15.66,0:20:17.26,S4A-Mik,,0000,0000,0000,,Sashiba-11, roger.
+Dialogue: 0,0:20:17.26,0:20:18.86,S4A-Aya,,0000,0000,0000,,Sashiba-22, roger.
+Dialogue: 0,0:20:21.59,0:20:24.74,S4A-Shi,,0000,0000,0000,,Instructor Kisaragi must be angry.
+Dialogue: 0,0:20:24.74,0:20:28.38,S4A-Mik,,0000,0000,0000,,Don't worry, as long as we're in, it's ours.
+Dialogue: 0,0:20:28.38,0:20:32.28,S4A-Aya,,0000,0000,0000,,Well, I'd like to feel good at least when I'm flying.
+Dialogue: 0,0:20:32.61,0:20:33.34,S4A-Kar,,0000,0000,0000,,Ayamo?
+Dialogue: 0,0:20:33.61,0:20:36.99,S4A-Sak,,0000,0000,0000,,You guys, if you miss, I won't give you the credits.
+Dialogue: 0,0:20:36.99,0:20:40.06,S4A-Sor,,0000,0000,0000,,Sako-san, they're already official pilots.
+Dialogue: 0,0:20:40.41,0:20:42.83,S4A-Say,,0000,0000,0000,,Hey, what's going on?!
+Dialogue: 0,0:20:42.83,0:20:45.72,S4A-Kei,,0000,0000,0000,,Wh-What are you going to do?\NSayaka-chan's completely pissed.
+Dialogue: 0,0:20:45.72,0:20:50.48,S4A-Kaz,,0000,0000,0000,,It can't be helped, since the morning glory's in there.
+Dialogue: 0,0:20:50.61,0:20:51.74,Default,,0000,0000,0000,,"Morning glory..." {Screentime}
+Dialogue: 0,0:20:51.99,0:20:53.99,Default,,0000,0000,0000,,"But I like this place{\fnArial\fscx200}~{\r\bord1.5\3c&H8B4294\c&HFFFEFE&\fsp-4}<3{\r} "{Screentime}
+Dialogue: 0,0:20:53.99,0:20:57.05,S4A-Say,,0000,0000,0000,,Look at all of them...
+Dialogue: 0,0:20:57.05,0:20:57.91,S4A-Say,,0000,0000,0000,,Commander!
+Dialogue: 0,0:20:59.40,0:21:02.20,S4A-Ray,,0000,0000,0000,,W-Well... I guess it can't be helped.
+Dialogue: 0,0:21:02.20,0:21:03.78,S4A-Say,,0000,0000,0000,,B-But...
+Dialogue: 0,0:21:03.78,0:21:07.63,S4A-Lud,,0000,0000,0000,,Wow, as rumored, what a generous base.
+Dialogue: 0,0:21:08.20,0:21:12.51,S4A-Lud,,0000,0000,0000,,It's wonderful how it doesn't become disordered even when regulations are disobeyed.
+Dialogue: 0,0:21:15.45,0:21:18.82,S4A-Say,,0000,0000,0000,,Listen you girls, if you mess up, I won't forgive you!
+Dialogue: 0,0:21:21.03,0:21:21.68,S4A-Mik,,0000,0000,0000,,Blast off!
+Dialogue: 0,0:21:32.06,0:21:34.88,S4A-Sak,,0000,0000,0000,,There they go off like hounds.
+Dialogue: 0,0:21:36.00,0:21:38.36,S4A-Kaz,,0000,0000,0000,,Well, everything comes from experience.
+Dialogue: 0,0:21:38.36,0:21:39.23,S4A-Sak,,0000,0000,0000,,You're right.
+Dialogue: 0,0:21:39.23,0:21:41.05,S4A-Miy,,0000,0000,0000,,Damn, this isn't fun.
+Dialogue: 0,0:21:41.56,0:21:44.21,S4A-Kei,,0000,0000,0000,,By the way, don't you guys have to gather data?
+Dialogue: 0,0:21:44.73,0:21:45.83,S4A-Sor,,0000,0000,0000,,Sh-Shoot, I forgot.
+Dialogue: 0,0:21:46.23,0:21:50.10,S4A-Mik,,0000,0000,0000,,Wow, it's definitely 1.5 times faster than the old one.
+Dialogue: 0,0:21:50.10,0:21:53.51,S4A-Shi,,0000,0000,0000,,The output is far superior to the PS-R2.
+Dialogue: 0,0:21:55.23,0:21:57.51,S4A-Kar,,0000,0000,0000,,Adjusting course, 265.
+Dialogue: 0,0:21:57.90,0:21:59.55,S4A-Aya,,0000,0000,0000,,Adjusting, 265.
+Dialogue: 0,0:22:02.30,0:22:03.82,S4A-Aya,,0000,0000,0000,,What was that?
+Dialogue: 0,0:22:03.82,0:22:06.05,S4A-Miy,,0000,0000,0000,,I told you to avoid sudden maneuvers.
+Dialogue: 0,0:22:08.16,0:22:13.02,S4A-Miy,,0000,0000,0000,,Don't rely on the machine;\Ncontrol it as if you're controlling it with your body.
+Dialogue: 0,0:22:13.96,0:22:15.53,S4A-Aya,,0000,0000,0000,,"With your own body"?
+Dialogue: 0,0:22:16.23,0:22:18.03,S4A-Kar,,0000,0000,0000,,Ayamo, are you all right?
+Dialogue: 0,0:22:18.37,0:22:21.53,S4A-Aya,,0000,0000,0000,,No problem, so it's basically the same as a bicycle.
+Dialogue: 0,0:22:25.37,0:22:29.17,S4A-Sor,,0000,0000,0000,,Good job, just let the plane go where it wants to go.
+Dialogue: 0,0:22:29.17,0:22:31.52,S4A-Miy,,0000,0000,0000,,Pretty good for you.
+Dialogue: 0,0:22:31.52,0:22:32.34,S4A-Aya,,0000,0000,0000,,Shut up.
+Dialogue: 0,0:22:32.34,0:22:34.16,S4A-Miy,,0000,0000,0000,,Hey, cut the chatter.
+Dialogue: 0,0:22:34.16,0:22:35.26,S4A-Aya,,0000,0000,0000,,Back at you!
+Dialogue: 0,0:22:37.81,0:22:39.46,S4A-Mik,,0000,0000,0000,,What power.
+Dialogue: 0,0:22:39.96,0:22:42.11,S4A-Mik,,0000,0000,0000,,It feels like I'm going right out into space.
+Dialogue: 0,0:22:45.37,0:22:46.76,S4A-Aya,,0000,0000,0000,,Target in sight.
+Dialogue: 0,0:22:47.83,0:22:50.07,S4A-Shi,,0000,0000,0000,,Missile launch in 5 seconds.
+Dialogue: 0,0:22:50.07,0:22:51.07,S4A-Shi,,0000,0000,0000,,4...
+Dialogue: 0,0:22:51.07,0:22:52.17,S4A-Shi,,0000,0000,0000,,3...
+Dialogue: 0,0:22:52.17,0:22:53.28,S4A-Shi,,0000,0000,0000,,2...
+Dialogue: 0,0:22:53.28,0:22:53.98,S4A-Shi,,0000,0000,0000,,1...
+Dialogue: 0,0:22:55.42,0:22:56.13,S4A-Mik,,0000,0000,0000,,Fox one!
+Dialogue: 0,0:23:06.95,0:23:09.02,S4A-Tou,,0000,0000,0000,,Confirmed the destruction of the target.
+Dialogue: 0,0:23:09.02,0:23:11.13,S4A-Tou,,0000,0000,0000,,The fragments are less than estimated standard sizes.
+Dialogue: 0,0:23:12.78,0:23:17.17,S4A-Say,,0000,0000,0000,,Really, why do I have to worry this much all the time?
+Dialogue: 0,0:23:23.11,0:23:25.59,S4A-Miy,,0000,0000,0000,,Really, what a troublesome bunch.
+Dialogue: 0,0:23:25.59,0:23:27.14,S4A-Sor,,0000,0000,0000,,Who do you think you are?
+Dialogue: 0,0:23:30.78,0:23:34.02,S4A-Kaz,,0000,0000,0000,,I know; we'll give them a big welcome back.
+Dialogue: 0,0:23:34.02,0:23:37.26,S4A-Kei,,0000,0000,0000,,And so, is everyone ready?
+Dialogue: 0,0:23:37.26,0:23:38.23,S4A-Group,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:23:42.11,0:23:43.80,S4A-Aya,,0000,0000,0000,,Looks like we succeeded.
+Dialogue: 0,0:23:43.80,0:23:46.43,S4A-Kar,,0000,0000,0000,,Karin was a little worried.
+Dialogue: 0,0:23:46.43,0:23:47.75,S4A-Mik,,0000,0000,0000,,I love it!
+Dialogue: 0,0:23:48.18,0:23:49.76,S4A-Mik,,0000,0000,0000,,This one's mine from now on.
+Dialogue: 0,0:23:49.76,0:23:51.58,S4A-Shi,,0000,0000,0000,,It's not your personal plane.
+Dialogue: 0,0:23:51.58,0:23:54.12,S4A-Mik,,0000,0000,0000,,I can't hear you!
+Dialogue: 0,0:24:05.47,0:24:07.90,S4A-Sak,,0000,0000,0000,,Drawing damn crap like this!
+Dialogue: 0,0:24:07.90,0:24:09.25,S4A-Sor,,0000,0000,0000,,It's signed, too.
+Dialogue: 0,0:24:09.25,0:24:10.77,S4A-Miy,,0000,0000,0000,,Maybe I'll do it, too, next time.
+Dialogue: 0,0:24:10.77,0:24:13.22,S4A-Sak,,0000,0000,0000,,Don't give me that crap!  Go get that idiot right now!
+Dialogue: 0,0:24:12.92,0:24:14.08,S4A-Sor,,0000,0000,0000,,Yes, yes.
+Dialogue: 0,0:24:13.73,0:24:15.92,S4A-Sak,,0000,0000,0000,,Don't "yes, yes" me, one yes is enough.  Now go get them!
+Dialogue: 0,0:24:14.41,0:24:16.32,S4A-Sor,,0000,0000,0000,,And they're not pilot-candidates anymore.
+Dialogue: 0,0:24:16.10,0:24:17.27,S4A-Sak,,0000,0000,0000,,Are you listening to what I'm saying?!
+Dialogue: 0,0:24:19.18,0:24:20.52,S4A-Mik,,0000,0000,0000,,It's beautiful.
+Dialogue: 0,0:24:21.28,0:24:23.78,S4A-Mik,,0000,0000,0000,,I guess this year's a good year for fireflies.
+Dialogue: 0,0:24:24.10,0:24:27.17,S4A-Shi,,0000,0000,0000,,It might have been a good thing that we came back here, after all.
+Dialogue: 0,0:24:27.17,0:24:28.51,S4A-Shi,,0000,0000,0000,,Right, Ayamo?
+Dialogue: 0,0:24:28.92,0:24:30.51,S4A-Aya,,0000,0000,0000,,Eh?  Ah, yeah.
+Dialogue: 0,0:24:30.51,0:24:32.54,S4A-Kei,,0000,0000,0000,,Ah, so this is where you all were.
+Dialogue: 0,0:24:32.98,0:24:36.04,S4A-Kei,,0000,0000,0000,,We gave you guys the first flight in the new model.
+Dialogue: 0,0:24:36.63,0:24:38.79,S4A-Kaz,,0000,0000,0000,,So make sure to hand in a report on it.
+Dialogue: 0,0:24:39.02,0:24:40.83,S4A-Group,,0000,0000,0000,,Y-Yes sir.
+Dialogue: 0,0:24:40.83,0:24:43.30,S4A-Mik,,0000,0000,0000,,Thank you very much for today.
+Dialogue: 0,0:24:43.54,0:24:47.57,S4A-Kei,,0000,0000,0000,,Well, the mission did go well, so let's party somewhere.
+Dialogue: 0,0:24:48.25,0:24:49.43,S4A-Mik,,0000,0000,0000,,Really?
+Dialogue: 0,0:24:49.43,0:24:50.54,S4A-Shi,,0000,0000,0000,,All right!
+Dialogue: 0,0:24:50.54,0:24:51.47,S4A-Kar,,0000,0000,0000,,Time to eat!
+Dialogue: 0,0:24:51.47,0:24:53.08,S4A-Kei,,0000,0000,0000,,Hey, it's on you guys.
+Dialogue: 0,0:24:53.08,0:24:59.01,S4A-Mik,,0000,0000,0000,,Oh please, taking money from young girls,\Nyou won't do that, will you?
+Dialogue: 0,0:24:56.11,0:24:57.30,S4A-Kei,,0000,0000,0000,,We'll take it.
+Dialogue: 0,0:24:58.82,0:25:00.22,S4A-Shi,,0000,0000,0000,,You wouldn't, would you?
+Dialogue: 0,0:25:00.58,0:25:01.80,S4A-Kei,,0000,0000,0000,,Oh, we would.
+Dialogue: 0,0:25:04.22,0:25:06.50,S4A-Lud,,0000,0000,0000,,As rumored, what an amusing base.
+Dialogue: 0,0:26:50.16,0:26:52.86,S4A-Mik,,0000,0000,0000,,Chris-san and Betty-san suddenly visit our base,
+Dialogue: 0,0:26:52.86,0:26:54.83,S4A-Mik,,0000,0000,0000,,but they seem different from before.
+Dialogue: 0,0:26:54.83,0:26:56.66,S4A-Mik,,0000,0000,0000,,And so is Ayamo.
+Dialogue: 0,0:26:56.66,0:26:59.55,S4A-Mik,,0000,0000,0000,,Next time, Stratos 4 Advance, episode 3.
+Dialogue: 0,0:26:59.55,0:27:00.97,S4A-Mik,,0000,0000,0000,,Angle of Attack.
+Dialogue: 0,0:27:00.97,0:27:02.00,S4A-Mik,,0000,0000,0000,,Look forward to it.
+Comment: 0,0:00:47.00,0:00:49.00,*Default,,0000,0000,0000,,Kouchin
+
+
+Comment: 0,0:05:05.00,0:05:07.00,*Default,,0000,0000,0000,,Number 1 Warehouse
+Comment: 0,0:06:32.00,0:06:34.00,*Default,,0000,0000,0000,,(Reserved) for today  (red)
+
+Comment: 0,0:11:50.00,0:11:52.00,*Default,,0000,0000,0000,,Faculty Room
+Comment: 0,0:11:53.00,0:11:55.00,*Default,,0000,0000,0000,,Top to bottom:  Honjyou Mikaze     Nakamura Ayamo    Doi Shizuha     Kikuhara Karin    Miyazawa Tsubasa.
+Comment: 0,0:18:59.00,0:19:01.00,*Default,,0000,0000,0000,,Yeah~!
+Comment: 0,0:19:02.00,0:19:04.00,*Default,,0000,0000,0000,,Honjyou Mikaze
