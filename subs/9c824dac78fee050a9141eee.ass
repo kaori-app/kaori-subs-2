@@ -1,0 +1,86 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_0_1_Mr__Osomatsu_the,Times New Roman,28,&H00111128,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0060,1
+Style: sign_0_2_Prologue_Theater,Times New Roman,60,&H00111128,&H000000FF,&H00ECF1F7,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0067,0067,0020,1
+Style: sign_120_4_First_Matsu,Impact,16,&H00EBEEED,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0283,0283,0100,1
+Style: sign_120_5_On_the_Movie,Times New Roman,48,&H00080D59,&H000000FF,&H00ECF1F7,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0074,1
+Style: sign_1408_32_Shochiku,Times New Roman,30,&H0060A711,&H000000FF,&H00CDFDF7,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0252,0252,0000,1
+Style: sign_2904_63_To_be_continued,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,0,2,3,0435,0040,0075,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:05.00,sign_0_1_Mr__Osomatsu_the,Sign,0000,0000,0000,,Mr. Osomatsu the Movie
+Dialogue: 0,0:00:00.02,0:00:05.00,sign_0_2_Prologue_Theater,Sign,0000,0000,0000,,Prologue Theater
+Dialogue: 0,0:00:01.13,0:00:05.00,Main,All,0000,0000,0000,,{\an8}Mr. Osomatsu the Movie Prologue Theater!
+Dialogue: 0,0:00:05.00,0:00:10.00,sign_120_4_First_Matsu,Sign,0000,0000,0000,,Third Matsu
+Dialogue: 0,0:00:05.00,0:00:10.00,sign_120_5_On_the_Movie,Sign,0000,0000,0000,,{\c&H002412&}Limited-Edition Merch
+Dialogue: 0,0:00:05.69,0:00:07.49,Main,Ichi,0000,0000,0000,,The third Matsu:
+Dialogue: 0,0:00:08.43,0:00:09.99,Main,Jyu,0000,0000,0000,,"Limited-Edition Merch."
+Dialogue: 0,0:00:13.43,0:00:14.49,Main,Ichi,0000,0000,0000,,Jyushimatsu.
+Dialogue: 0,0:00:14.49,0:00:15.09,Main,Jyu,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:15.09,0:00:16.77,Main,Ichi,0000,0000,0000,,What the heck are you doing?
+Dialogue: 0,0:00:16.77,0:00:18.53,Main,Jyu,0000,0000,0000,,I'm making limited-edition merch.
+Dialogue: 0,0:00:18.53,0:00:19.92,Main,Ichi,0000,0000,0000,,Limited-edition merch?
+Dialogue: 0,0:00:19.92,0:00:20.39,Main,Jyu,0000,0000,0000,,Yeah!
+Dialogue: 0,0:00:20.39,0:00:22.28,Main,Jyu,0000,0000,0000,,You know, whenever you \Ngo to the movie theater,
+Dialogue: 0,0:00:22.28,0:00:25.60,Main,Jyu,0000,0000,0000,,they sell all kinds of limited-edition merch.
+Dialogue: 0,0:00:25.60,0:00:27.75,Main,Jyu,0000,0000,0000,,I'm making some for us!
+Dialogue: 0,0:00:27.75,0:00:29.67,Main,Ichi,0000,0000,0000,,Oh. What'd you make?
+Dialogue: 0,0:00:29.67,0:00:30.96,Main,Jyu,0000,0000,0000,,Well...
+Dialogue: 0,0:00:31.49,0:00:34.74,Main,Jyu,0000,0000,0000,,Here's some limited-edition popcorn, \Nand a limited-edition beverage.
+Dialogue: 0,0:00:34.74,0:00:36.55,Main,Ichi,0000,0000,0000,,Hey, not bad.
+Dialogue: 0,0:00:36.55,0:00:39.74,Main,Ichi,0000,0000,0000,,This stuff's more decent than \NI expected, considering you made it.
+Dialogue: 0,0:00:39.74,0:00:42.43,Main,Jyu,0000,0000,0000,,I know, right? I'm being proper \Nsince it's for a movie.
+Dialogue: 0,0:00:42.43,0:00:44.99,Main,Ichi,0000,0000,0000,,Yeah, I guess you are being \Nproper since it's for a movie.
+Dialogue: 0,0:00:45.92,0:00:48.13,Main,Ichi,0000,0000,0000,,So, what flavors are they?
+Dialogue: 0,0:00:48.13,0:00:51.30,Main,Jyu,0000,0000,0000,,This one is NEET-flavored, \Nand this one is virgin-flavored.
+Dialogue: 0,0:00:51.30,0:00:52.10,Main,Ichi,0000,0000,0000,,I don't want them.
+Dialogue: 0,0:00:52.10,0:00:52.76,Main,Jyu,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:52.76,0:00:53.69,Main,Ichi,0000,0000,0000,,I don't want them.
+Dialogue: 0,0:00:53.69,0:00:54.51,Main,Jyu,0000,0000,0000,,You don't?
+Dialogue: 0,0:00:54.51,0:00:55.78,Main,Ichi,0000,0000,0000,,No one would buy them.
+Dialogue: 0,0:00:55.78,0:00:58.04,Main,Jyu,0000,0000,0000,,But they're super cheap! \NThey're only 20 yen each.
+Dialogue: 0,0:00:58.04,0:01:00.07,Main,Ichi,0000,0000,0000,,Even at 20 yen, they're not going to sell.
+Dialogue: 0,0:01:00.07,0:01:01.70,Main,Jyu,0000,0000,0000,,They won't, huh?
+Dialogue: 0,0:01:01.70,0:01:02.92,Main,Jyu,0000,0000,0000,,Well, forget those, then!
+Dialogue: 0,0:01:02.92,0:01:04.56,Main,Jyu,0000,0000,0000,,Oh, then how about this?
+Dialogue: 0,0:01:04.92,0:01:07.31,Main,Jyu,0000,0000,0000,,An extra-large poster \Nof you, Ichimatsu-niisan!
+Dialogue: 0,0:01:07.31,0:01:09.14,Main,Ichi,0000,0000,0000,,Wait, wait, wait, wait, wait...
+Dialogue: 0,0:01:09.14,0:01:10.36,Main,Jyu,0000,0000,0000,,This should work!
+Dialogue: 0,0:01:10.36,0:01:13.40,Main,Ichi,0000,0000,0000,,No, no. No one wants that. \NThat's the last thing anyone wants.
+Dialogue: 0,0:01:13.40,0:01:13.93,Main,Jyu,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:13.93,0:01:17.16,Main,Ichi,0000,0000,0000,,No. Who said you could make that, anyway?
+Dialogue: 0,0:01:17.16,0:01:19.25,Main,Jyu,0000,0000,0000,,Why not? Come on, let's sell them!
+Dialogue: 0,0:01:19.25,0:01:23.31,Main,Ichi,0000,0000,0000,,I can't. I can't deal with being \Non a poster. Put it away.
+Dialogue: 0,0:01:23.31,0:01:25.41,Main,Jyu,0000,0000,0000,,Aw... Then how about this?
+Dialogue: 0,0:01:25.41,0:01:26.16,Main,Ichi,0000,0000,0000,,Hm?
+Dialogue: 0,0:01:26.92,0:01:28.39,Main,Jyu,0000,0000,0000,,Conceptual beer!
+Dialogue: 0,0:01:28.83,0:01:30.43,Main,Ichi,0000,0000,0000,,What the heck is conceptual beer?
+Dialogue: 0,0:01:30.43,0:01:33.07,Main,Jyu,0000,0000,0000,,Well, you know, there'll probably be \Nsome people who have no money.
+Dialogue: 0,0:01:33.07,0:01:36.73,Main,Jyu,0000,0000,0000,,So we'll sell them this conceptual \Nbeer to cheer them up.
+Dialogue: 0,0:01:36.73,0:01:38.01,Main,Ichi,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:01:38.01,0:01:39.97,Main,Jyu,0000,0000,0000,,Also, some conceptual french fries!
+Dialogue: 0,0:01:40.37,0:01:41.85,Main,Jyu,0000,0000,0000,,A conceptual snack!
+Dialogue: 0,0:01:42.26,0:01:43.79,Main,Jyu,0000,0000,0000,,Conceptual ice cream!
+Dialogue: 0,0:01:43.79,0:01:44.47,Main,Ichi,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:45.64,0:01:49.31,Main,Jyu,0000,0000,0000,,That way, the audience won't have \Nto spend any money to have fun!
+Dialogue: 0,0:01:49.31,0:01:51.15,Main,Jyu,0000,0000,0000,,Hooray! Yay!
+Dialogue: 0,0:01:51.15,0:01:53.37,Main,Jyu,0000,0000,0000,,{\an8}Hooray, hooray!
+Dialogue: 0,0:01:51.15,0:01:54.23,Main,Ichi,0000,0000,0000,,There's definitely something \Nwrong with you, Jyushimatsu.
+Dialogue: 0,0:01:54.23,0:01:57.27,sign_2904_63_To_be_continued,Sign,0000,0000,0000,,{\c&H8CFDF2&}To {\c&H95F9F2&}be {\c&HA0EFE5&}c{\c&HBEE9EE&}ont{\c&HE3D9E4&}in{\c&HF7CBDE&}ued
+

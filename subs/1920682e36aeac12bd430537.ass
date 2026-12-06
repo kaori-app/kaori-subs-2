@@ -1,0 +1,42 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000040,&H00000040,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title,Trebuchet MS,24,&H00B49BD1,&H000000FF,&H00000000,&H00C09672,-1,0,0,0,100,100,0,0,1,2,3,8,0010,0010,0020,1
+Style: Ep_Title,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00F5AA83,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0010,0010,0260,1
+Style: Preview,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H003B3B3B,&H00C09672,-1,0,0,0,100,100,0,0,1,2,0,7,0045,0497,0060,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.54,0:00:05.00,Show_Title,Girls,0000,0000,0000,,{\fad(481,1)}The IDOLM@STER\N{\c&HFFFFFF&}Cinderella Girls Theater
+Dialogue: 0,0:00:02.07,0:00:04.49,Main,Girls,0000,0000,0000,,{\i1}Cinderella Girls Theater{\i0}! Osu!
+Dialogue: 0,0:00:05.00,0:00:07.50,Ep_Title,Title,0000,0000,0000,,{\3c&HA76FED&}Choose With My Gut!
+Dialogue: 0,0:00:07.87,0:00:11.01,Main,NY,0000,0000,0000,,Hm... Oh!
+Dialogue: 0,0:00:11.01,0:00:12.63,Main,NY,0000,0000,0000,,Mr. Producer...
+Dialogue: 0,0:00:13.25,0:00:16.89,Main,NY,0000,0000,0000,,Yeah, I'm at a loss trying \Nto pick an accessory.
+Dialogue: 0,0:00:16.89,0:00:19.41,Main,NY,0000,0000,0000,,Hm? It looks good on me?
+Dialogue: 0,0:00:19.89,0:00:22.83,Main,NY,0000,0000,0000,,Th-Thank you very much! Osu!
+Dialogue: 0,0:00:22.83,0:00:26.23,Main,NY,0000,0000,0000,,I mean, it's not just for \Nme! It's for everyone!
+Dialogue: 0,0:00:26.23,0:00:29.49,Main,NY,0000,0000,0000,,I couldn't find a donut \Npattern for Noriko-chan...
+Dialogue: 0,0:00:30.55,0:00:31.32,Main,NY,0000,0000,0000,,What?
+Dialogue: 0,0:00:31.53,0:00:34.47,Main,NY,0000,0000,0000,,Don't think too hard and go with my gut...
+Dialogue: 0,0:00:34.47,0:00:37.84,Main,NY,0000,0000,0000,,That's a strength of mine...
+Dialogue: 0,0:00:37.84,0:00:39.16,Main,NY,0000,0000,0000,,You're right!
+Dialogue: 0,0:00:39.16,0:00:42.01,Main,NY,0000,0000,0000,,I was thinking too hard \Nthat I forgot to be myself.
+Dialogue: 0,0:00:42.01,0:00:43.47,Main,NY,0000,0000,0000,,Thank you so much!
+Dialogue: 0,0:00:49.18,0:00:51.96,Main,NY,0000,0000,0000,,Hi-yah!
+Dialogue: 0,0:00:54.59,0:00:57.12,Main,NY,0000,0000,0000,,I choose you!
+Dialogue: 0,0:00:56.93,0:01:00.01,Italics,N/Text,0000,0000,0000,,{\fad(355,1)\pos(77.333,239.333)\an1\c&H000000&\3c&HFFFFFF&\b1\frz10.86}Yuka, that's not\Nwhat I meant!
+Dialogue: 0,0:00:57.12,0:00:59.62,Italics,N/Text,0000,0000,0000,,Yuka, that's not what I meant...
+

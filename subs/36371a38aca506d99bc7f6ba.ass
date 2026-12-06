@@ -1,0 +1,90 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_0_1_Mr__Osomatsu_the,Times New Roman,28,&H00111128,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0060,1
+Style: sign_0_2_Prologue_Theater,Times New Roman,60,&H00111128,&H000000FF,&H00ECF1F7,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0067,0067,0020,1
+Style: sign_120_4_First_Matsu,Impact,16,&H00EBEEED,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0283,0283,0100,1
+Style: sign_120_5_On_the_Movie,Times New Roman,48,&H00080D59,&H000000FF,&H00ECF1F7,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0074,1
+Style: sign_1408_32_Shochiku,Times New Roman,30,&H0060A711,&H000000FF,&H00CDFDF7,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0252,0252,0000,1
+Style: sign_2904_63_To_be_continued,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,0,2,3,0435,0040,0075,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:05.00,sign_0_1_Mr__Osomatsu_the,Sign,0000,0000,0000,,Mr. Osomatsu the Movie
+Dialogue: 0,0:00:00.02,0:00:05.00,sign_0_2_Prologue_Theater,Sign,0000,0000,0000,,Prologue Theater
+Dialogue: 0,0:00:01.07,0:00:05.00,Main,All,0000,0000,0000,,{\an8}Mr. Osomatsu the Movie Prologue Theater!
+Dialogue: 0,0:00:05.00,0:00:10.00,sign_120_4_First_Matsu,Sign,0000,0000,0000,,First Matsu
+Dialogue: 0,0:00:05.00,0:00:10.00,sign_120_5_On_the_Movie,Sign,0000,0000,0000,,On the Movie
+Dialogue: 0,0:00:05.96,0:00:07.50,Main,Todo,0000,0000,0000,,The first Matsu:
+Dialogue: 0,0:00:07.50,0:00:09.28,Main,Oso,0000,0000,0000,,"On the Movie."
+Dialogue: 0,0:00:10.00,0:00:11.87,Main,Oso,0000,0000,0000,,Crap...
+Dialogue: 0,0:00:11.87,0:00:13.17,Main,Oso,0000,0000,0000,,This isn't good!
+Dialogue: 0,0:00:13.17,0:00:15.09,Main,Todo,0000,0000,0000,,What's the matter, Osomatsu-niisan?
+Dialogue: 0,0:00:15.09,0:00:16.84,Main,Oso,0000,0000,0000,,Totty, this is really bad!
+Dialogue: 0,0:00:16.84,0:00:17.48,Main,Todo,0000,0000,0000,,What is?
+Dialogue: 0,0:00:17.48,0:00:20.71,Main,Oso,0000,0000,0000,,We're in a movie! \N{\i1}We{\i0} are going to be in a movie!
+Dialogue: 0,0:00:20.71,0:00:23.18,Main,Oso,0000,0000,0000,,This is bad! Who the hell's \Ngonna go see that?
+Dialogue: 0,0:00:23.18,0:00:25.44,Main,Oso,0000,0000,0000,,We're nothing but NEETs and virgins!
+Dialogue: 0,0:00:25.44,0:00:26.79,Main,Todo,0000,0000,0000,,Oh, that.
+Dialogue: 0,0:00:26.79,0:00:29.75,Main,Todo,0000,0000,0000,,But yeah, we're not cut \Nout to be in a movie.
+Dialogue: 0,0:00:29.75,0:00:30.70,Main,Oso,0000,0000,0000,,We really aren't.
+Dialogue: 0,0:00:30.70,0:00:33.44,Main,Todo,0000,0000,0000,,I mean, most anime movies take\Na running start and then go...
+Dialogue: 0,0:00:35.32,0:00:36.78,Main,Todo,0000,0000,0000,,Kaboom!
+Dialogue: 0,0:00:36.78,0:00:38.92,Main,Todo,0000,0000,0000,,They're usually that kind of anime.
+Dialogue: 0,0:00:38.92,0:00:40.52,Main,Oso,0000,0000,0000,,What the hell kind of anime is that?
+Dialogue: 0,0:00:40.52,0:00:42.51,Main,Oso,0000,0000,0000,,I mean, you're not wrong, though.
+Dialogue: 0,0:00:42.51,0:00:45.90,Main,Todo,0000,0000,0000,,Who could sit there and watch \Nus for 90 or 100 minutes?
+Dialogue: 0,0:00:45.90,0:00:46.79,Main,Oso,0000,0000,0000,,No one.
+Dialogue: 0,0:00:47.12,0:00:51.03,Main,Oso,0000,0000,0000,,I really wish the production committee \Nwould've put more thought into this.
+Dialogue: 0,0:00:51.03,0:00:53.18,Main,Todo,0000,0000,0000,,Is the production committee \Njust a bunch of idiots?
+Dialogue: 0,0:00:53.18,0:00:55.00,Main,Oso,0000,0000,0000,,What? You didn't know?
+Dialogue: 0,0:00:55.00,0:00:56.80,Main,Oso,0000,0000,0000,,The production committee \Nis nothing but fools.
+Dialogue: 0,0:00:56.80,0:00:57.84,Main,Todo,0000,0000,0000,,Really?
+Dialogue: 0,0:00:57.84,0:00:58.72,Main,Oso,0000,0000,0000,,Yeah.
+Dialogue: 0,0:00:58.72,0:01:02.06,sign_1408_32_Shochiku,Sign,0000,0000,0000,,Shochiku
+Dialogue: 0,0:00:59.17,0:01:01.85,Main,Oso,0000,0000,0000,,Do you know why Shochiku's \Ndistributing our movie?
+Dialogue: 0,0:01:01.85,0:01:04.28,Main,Oso,0000,0000,0000,,Because our name and theirs \Nboth have "matsu" in them.
+Dialogue: 0,0:01:02.06,0:01:08.98,sign_1408_32_Shochiku,Sign,0000,0000,0000,,{\fnArial\t(64,522,1 \bord1.5\3c&HFFFFFF&\shad2\c&H0500DE&)}Matsu
+Dialogue: 0,0:01:04.28,0:01:06.11,Main,Oso,0000,0000,0000,,Talk about a half-ass reason, right?
+Dialogue: 0,0:01:06.11,0:01:08.98,Main,Oso,0000,0000,0000,,The jokes were falling flat \Nbefore the movie even began.
+Dialogue: 0,0:01:08.98,0:01:11.26,Main,Oso,0000,0000,0000,,Seriously, what are we \Ngoing to do about this?
+Dialogue: 0,0:01:11.26,0:01:12.45,Main,Todo,0000,0000,0000,,What are we going to do?
+Dialogue: 0,0:01:12.45,0:01:14.34,Main,Todo,0000,0000,0000,,Why don't we end the movie \Nin, like, two minutes?
+Dialogue: 0,0:01:14.34,0:01:15.49,Main,Oso,0000,0000,0000,,In just two minutes?
+Dialogue: 0,0:01:15.49,0:01:18.55,Main,Todo,0000,0000,0000,,Yeah, it'll take a running start, and then \Nwe'll roll credits at two minutes.
+Dialogue: 0,0:01:18.55,0:01:19.54,Main,Oso,0000,0000,0000,,Nice!
+Dialogue: 0,0:01:19.54,0:01:22.55,Main,Oso,0000,0000,0000,,But what if the audience gets \Npissed and starts a riot?
+Dialogue: 0,0:01:22.55,0:01:25.54,Main,Todo,0000,0000,0000,,A riot? Don't worry about that!
+Dialogue: 0,0:01:25.54,0:01:28.60,Main,Todo,0000,0000,0000,,I mean, we sextuplets have a Mr. Fix-it.
+Dialogue: 0,0:01:28.60,0:01:30.23,Main,Todo,0000,0000,0000,,You know, Choromatsu-niisan.
+Dialogue: 0,0:01:30.23,0:01:33.59,Main,Todo,0000,0000,0000,,He said he had a secret plan.
+Dialogue: 0,0:01:33.59,0:01:36.36,Main,Oso,0000,0000,0000,,For real? Man, I guess he really is amazing.
+Dialogue: 0,0:01:36.36,0:01:38.98,Main,Todo,0000,0000,0000,,Right? Isn't our third oldest awesome?
+Dialogue: 0,0:01:38.98,0:01:41.52,Main,Oso,0000,0000,0000,,He's so reliable! He's the most responsible!
+Dialogue: 0,0:01:41.52,0:01:43.16,Main,Todo,0000,0000,0000,,Let's have him tell us his secret plan.
+Dialogue: 0,0:01:43.16,0:01:44.60,Main,Todo,0000,0000,0000,,He'll be here any minute.
+Dialogue: 0,0:01:44.60,0:01:45.45,Main,Oso,0000,0000,0000,,Okay.
+Dialogue: 0,0:01:45.45,0:01:46.47,Main,Choro,0000,0000,0000,,Hey, guys!
+Dialogue: 0,0:01:46.47,0:01:47.36,Main,,0000,0000,0000,,Speak of the devil.
+Dialogue: 0,0:01:47.36,0:01:49.85,Main,Oso,0000,0000,0000,,Woot! Here comes our Mr. Fix-it! \NWe've been waiting for you!
+Dialogue: 0,0:01:51.88,0:01:54.11,Main,Choro,0000,0000,0000,,Now we won't have to worry \Nabout the movie at all!
+Dialogue: 0,0:01:54.53,0:01:55.43,Main,Choro,0000,0000,0000,,Ta-da!
+Dialogue: 0,0:01:55.43,0:01:58.36,Main,Choro,0000,0000,0000,,New Choromatsu-niisan on the movie!
+Dialogue: 0,0:01:58.36,0:02:00.43,Main,Oso,0000,0000,0000,,There it is! I forgot what a dork he was!
+Dialogue: 0,0:02:00.43,0:02:02.95,Main,Todo,0000,0000,0000,,And our movie is screwed!
+Dialogue: 0,0:02:01.14,0:02:04.12,sign_2904_63_To_be_continued,Sign,0000,0000,0000,,{\c&HF0A4F0&}To {\c&HE2C4DB&}be {\c&HDEF2CF&}c{\c&HB0FFB0&}ont{\c&H92C9D2&}in{\c&H7567E6&}ued
+

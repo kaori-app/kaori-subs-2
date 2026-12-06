@@ -1,0 +1,568 @@
+[Script Info]
+; Edited by ToonsHub
+Title: Bilibili Subtitle
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,96,96,32,1
+Style: Default-top,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,8,96,96,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:05:09.17,0:05:10.42,Default-top,,0,0,0,,Life = ?
+Dialogue: 0,0:05:12.22,0:05:12.63,Default-top,,0,0,0,,Flower.
+Dialogue: 0,0:05:12.63,0:05:13.05,Default-top,,0,0,0,,Water.
+Dialogue: 0,0:05:13.05,0:05:13.72,Default-top,,0,0,0,,People.
+Dialogue: 0,0:05:15.05,0:05:15.30,Default-top,,0,0,0,,This is nice.
+Dialogue: 0,0:05:17.80,0:05:18.09,Default-top,,0,0,0,,It feels like this moment
+Dialogue: 0,0:05:21.51,0:05:23.34,Default-top,,0,0,0,,is shining.
+Dialogue: 0,0:22:56.42,0:22:58.51,Default-top,,0,0,0,,Someday, I'll die too.
+Dialogue: 0,0:23:06.01,0:23:06.92,Default-top,,0,0,0,,But not now.
+Dialogue: 0,0:23:06.92,0:23:08.97,Default-top,,0,0,0,,I guess it'll be a long time from now.
+Dialogue: 0,0:24:27.80,0:24:29.80,Default-top,,0,0,0,,I want to leave here.
+Dialogue: 0,0:24:29.80,0:24:32.09,Default-top,,0,0,0,,Go somewhere far away.
+Dialogue: 0,0:25:14.67,0:25:18.22,Default-top,,0,0,0,,Where should I go?
+Dialogue: 0,0:26:25.51,0:26:26.84,Default-top,,0,0,0,,Someday, I'll die too.
+Dialogue: 0,0:26:26.84,0:26:29.76,Default-top,,0,0,0,,But it feels like I haven't done anything yet.
+Dialogue: 0,0:43:06.17,0:43:08.72,Default-top,,0,0,0,,This is nice.
+Dialogue: 0,0:43:08.72,0:43:10.42,Default-top,,0,0,0,,It feels like
+Dialogue: 0,0:43:10.42,0:43:13.67,Default-top,,0,0,0,,this moment is shining.
+Dialogue: 0,0:00:23.47,0:00:24.88,Default,,0,0,0,,The elevator's almost at the top.
+Dialogue: 0,0:00:25.47,0:00:27.42,Default,,0,0,0,,Guan Chao will be back in reality soon.
+Dialogue: 0,0:00:30.63,0:00:31.67,Default,,0,0,0,,[Sigh]
+Dialogue: 0,0:00:31.67,0:00:33.88,Default,,0,0,0,,Looks like I'm the only one left working.
+Dialogue: 0,0:00:34.67,0:00:35.38,Default,,0,0,0,,Oh,
+Dialogue: 0,0:00:35.38,0:00:36.38,Default,,0,0,0,,Boss.
+Dialogue: 0,0:00:36.55,0:00:38.30,Default,,0,0,0,,Where did Ran Deng's halo go?
+Dialogue: 0,0:00:39.47,0:00:41.17,Default,,0,0,0,,You actually remembered that?
+Dialogue: 0,0:00:41.55,0:00:42.55,Default,,0,0,0,,Color me impressed.
+Dialogue: 0,0:00:42.84,0:00:43.63,Default,,0,0,0,,Of course I did.
+Dialogue: 0,0:00:43.63,0:00:44.76,Default,,0,0,0,,It's important!
+Dialogue: 0,0:00:47.17,0:00:48.17,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:00:48.63,0:00:49.63,Default,,0,0,0,,It's important.
+Dialogue: 0,0:01:03.67,0:01:04.67,Default,,0,0,0,,Don't move.
+Dialogue: 0,0:01:06.67,0:01:08.38,Default,,0,0,0,,This Arc Gun isn't very powerful,
+Dialogue: 0,0:01:09.09,0:01:10.67,Default,,0,0,0,,but it's enough to knock me out.
+Dialogue: 0,0:01:11.55,0:01:12.59,Default,,0,0,0,,You're not going to shoot?
+Dialogue: 0,0:01:12.88,0:01:14.17,Default,,0,0,0,,I didn't want it to come to this.
+Dialogue: 0,0:01:14.63,0:01:15.63,Default,,0,0,0,,Put down the Burning Stone.
+Dialogue: 0,0:01:15.92,0:01:17.17,Default,,0,0,0,,You're still hung up on that
+Dialogue: 0,0:01:17.17,0:01:18.47,Default,,0,0,0,,so-called end of the world?
+Dialogue: 0,0:01:18.72,0:01:19.63,Default,,0,0,0,,You don't believe me?
+Dialogue: 0,0:01:19.63,0:01:21.17,Default,,0,0,0,,Of course I do.
+Dialogue: 0,0:01:21.47,0:01:22.72,Default,,0,0,0,,You're always right.
+Dialogue: 0,0:01:23.05,0:01:25.72,Default,,0,0,0,,But instead of spending our time saving the world,
+Dialogue: 0,0:01:25.72,0:01:26.72,Default,,0,0,0,,we could...
+Dialogue: 0,0:01:27.09,0:01:29.01,Default,,0,0,0,,do something that actually matters.
+Dialogue: 0,0:01:29.34,0:01:30.34,Default,,0,0,0,,Like what?
+Dialogue: 0,0:01:31.67,0:01:33.76,Default,,0,0,0,,Explore someplace beyond this world.
+Dialogue: 0,0:01:34.51,0:01:35.80,Default,,0,0,0,,Somewhere unknown.
+Dialogue: 0,0:01:37.51,0:01:38.76,Default,,0,0,0,,Then what happens 30 years from now,
+Dialogue: 0,0:01:39.17,0:01:40.92,Default,,0,0,0,,when the end of the world comes?
+Dialogue: 0,0:01:42.09,0:01:43.09,Default,,0,0,0,,By then,
+Dialogue: 0,0:01:43.22,0:01:44.92,Default,,0,0,0,,we'll be long gone from here.
+Dialogue: 0,0:01:45.88,0:01:47.01,Default,,0,0,0,,What about everyone else?
+Dialogue: 0,0:01:48.84,0:01:49.84,Default,,0,0,0,,[Sigh]
+Dialogue: 0,0:01:50.01,0:01:51.01,Default,,0,0,0,,You...
+Dialogue: 0,0:01:51.67,0:01:53.17,Default,,0,0,0,,Look at Earth from space.
+Dialogue: 0,0:01:53.59,0:01:55.63,Default,,0,0,0,,Everything is just tiny specks.
+Dialogue: 0,0:01:56.13,0:01:57.63,Default,,0,0,0,,And those tiny specks...
+Dialogue: 0,0:01:57.88,0:01:59.97,Default,,0,0,0,,What difference does it make if they exist or not?
+Dialogue: 0,0:02:00.59,0:02:01.59,Default,,0,0,0,,Besides,
+Dialogue: 0,0:02:01.92,0:02:04.17,Default,,0,0,0,,even if you really prevent the end of the world,
+Dialogue: 0,0:02:04.30,0:02:05.92,Default,,0,0,0,,no one will believe you.
+Dialogue: 0,0:02:08.30,0:02:09.34,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:02:09.59,0:02:11.55,Default,,0,0,0,,You saved me from boredom, once.
+Dialogue: 0,0:02:11.88,0:02:12.97,Default,,0,0,0,,Huh?
+Dialogue: 0,0:02:12.97,0:02:14.67,Default,,0,0,0,,What are you talking abou—?
+Dialogue: 0,0:02:20.92,0:02:22.88,Default,,0,0,0,,But if I could start over,
+Dialogue: 0,0:02:23.47,0:02:25.55,Default,,0,0,0,,I'd never create the Burning Stone again.
+Dialogue: 0,0:02:27.30,0:02:28.51,Default,,0,0,0,,If this shot...
+Dialogue: 0,0:02:29.38,0:02:31.88,Default,,0,0,0,,could send time back to before it all happened,
+Dialogue: 0,0:02:32.51,0:02:33.67,Default,,0,0,0,,that would be nice.
+Dialogue: 0,0:02:35.05,0:02:36.05,Default,,0,0,0,,Long
+Dialogue: 0,0:02:37.26,0:02:38.47,Default,,0,0,0,,long ago,
+Dialogue: 0,0:02:39.42,0:02:40.84,Default,,0,0,0,,I developed
+Dialogue: 0,0:02:40.84,0:02:43.22,Default,,0,0,0,,an infinite energy source that burns forever.
+Dialogue: 0,0:02:45.30,0:02:46.47,Default,,0,0,0,,The Burning Stone.
+Dialogue: 0,0:02:50.59,0:02:51.76,Default,,0,0,0,,A lot happened
+Dialogue: 0,0:02:51.76,0:02:53.30,Default,,0,0,0,,after that.
+Dialogue: 0,0:02:54.09,0:02:55.09,Default,,0,0,0,,But...
+Dialogue: 0,0:02:55.72,0:02:56.97,Default,,0,0,0,,what I want to tell you
+Dialogue: 0,0:02:57.84,0:02:59.38,Default,,0,0,0,,is the story before all that.
+Dialogue: 0,0:03:02.55,0:03:04.05,Default,,0,0,0,,For a while,
+Dialogue: 0,0:03:04.05,0:03:05.47,Default,,0,0,0,,I couldn't get excited about anything.
+Dialogue: 0,0:03:08.17,0:03:09.05,Default,,0,0,0,,- Hey! - Huh...
+Dialogue: 0,0:03:09.05,0:03:10.13,Default,,0,0,0,,Let's have a race!
+Dialogue: 0,0:03:10.13,0:03:11.13,Default,,0,0,0,,Huh?
+Dialogue: 0,0:03:11.92,0:03:13.38,Default,,0,0,0,,Whoever makes the Arc Gun first
+Dialogue: 0,0:03:13.88,0:03:15.17,Default,,0,0,0,,buys the other a drink.
+Dialogue: 0,0:03:17.59,0:03:18.59,Default,,0,0,0,,My friend said
+Dialogue: 0,0:03:19.22,0:03:20.51,Default,,0,0,0,,time is precious.
+Dialogue: 0,0:03:20.88,0:03:21.97,Default,,0,0,0,,We should make use of it.
+Dialogue: 0,0:03:26.80,0:03:28.51,Default,,0,0,0,,We kept competing to invent things.
+Dialogue: 0,0:03:35.38,0:03:36.38,Default,,0,0,0,,In the end,
+Dialogue: 0,0:03:36.76,0:03:37.92,Default,,0,0,0,,I invented this
+Dialogue: 0,0:03:38.67,0:03:40.34,Default,,0,0,0,, one-of-a-kind energy source,
+Dialogue: 0,0:03:41.34,0:03:42.38,Default,,0,0,0,,the Burning Stone.
+Dialogue: 0,0:03:52.30,0:03:53.30,Default,,0,0,0,,And then...
+Dialogue: 0,0:03:53.51,0:03:54.59,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:03:55.55,0:03:58.38,Default,,0,0,0,,I also made the End-of-the-World Calculator.
+Dialogue: 0,0:03:59.97,0:04:00.97,Default,,0,0,0,,It predicted
+Dialogue: 0,0:04:01.30,0:04:04.26,Default,,0,0,0,,the end of the world would come in 10,950 days.
+Dialogue: 0,0:04:09.13,0:04:10.13,Default,,0,0,0,,So I decided
+Dialogue: 0,0:04:10.97,0:04:13.38,Default,,0,0,0,,to find the cause of the end of the world.
+Dialogue: 0,0:04:16.76,0:04:18.26,Default,,0,0,0,,It took years.
+Dialogue: 0,0:04:19.72,0:04:20.72,Default,,0,0,0,,And finally,
+Dialogue: 0,0:04:21.97,0:04:24.47,Default,,0,0,0,,I found it was because a little fish jumped out of its tank.
+Dialogue: 0,0:04:28.22,0:04:29.42,Default,,0,0,0,,I fixed it.
+Dialogue: 0,0:04:31.80,0:04:33.51,Default,,0,0,0,,Now what should I do?
+Dialogue: 0,0:04:40.22,0:04:41.22,Default,,0,0,0,,So...
+Dialogue: 0,0:04:42.01,0:04:44.05,Default,,0,0,0,,I spent years making you, too.
+Dialogue: 0,0:04:46.01,0:04:47.01,Default,,0,0,0,,Yi.
+Dialogue: 0,0:04:52.22,0:04:53.22,Default,,0,0,0,,I
+Dialogue: 0,0:04:53.88,0:04:55.09,Default,,0,0,0,,don't have much time left.
+Dialogue: 0,0:04:57.38,0:04:58.38,Default,,0,0,0,,You
+Dialogue: 0,0:04:58.80,0:05:00.63,Default,,0,0,0,,are my last invention.
+Dialogue: 0,0:05:04.42,0:05:05.42,Default,,0,0,0,,What do you think
+Dialogue: 0,0:05:08.26,0:05:10.01,Default,,0,0,0,,the point of living is?
+Dialogue: 0,0:05:27.97,0:05:29.30,Default,,0,0,0,,The meaning of life
+Dialogue: 0,0:05:29.72,0:05:31.63,Default,,0,0,0,,lies in things that shine.
+Dialogue: 0,0:05:32.67,0:05:34.01,Default,,0,0,0,,In response to your question,
+Dialogue: 0,0:05:35.05,0:05:37.67,Default,,0,0,0,,this is the result of my data analysis.
+Dialogue: 0,0:05:44.17,0:05:45.38,Default,,0,0,0,,I see.
+Dialogue: 0,0:05:47.72,0:05:48.72,Default,,0,0,0,,I think
+Dialogue: 0,0:05:49.42,0:05:50.67,Default,,0,0,0,,I'll take a break.
+Dialogue: 0,0:05:55.01,0:05:57.59,Default,,0,0,0,,Go find those things that shine.
+Dialogue: 0,0:05:58.76,0:05:59.76,Default,,0,0,0,,Yi.
+Dialogue: 0,0:07:59.09,0:08:00.22,Default,,0,0,0,,Well, aren't you something?
+Dialogue: 0,0:08:02.34,0:08:03.13,Default,,0,0,0,,Leader!
+Dialogue: 0,0:08:03.13,0:08:03.63,Default,,0,0,0,,The hollows...
+Dialogue: 0,0:08:03.63,0:08:05.55,Default,,0,0,0,,The hollows have stopped forming!
+Dialogue: 0,0:08:08.38,0:08:09.38,Default,,0,0,0,,Ow...
+Dialogue: 0,0:08:11.88,0:08:13.42,Default,,0,0,0,,This is reality?
+Dialogue: 0,0:08:14.30,0:08:16.47,Default,,0,0,0,,There's a familiar scent here.
+Dialogue: 0,0:08:17.67,0:08:19.17,Default,,0,0,0,,The Burning Stone.
+Dialogue: 0,0:08:20.34,0:08:21.34,Default,,0,0,0,,Is that you?
+Dialogue: 0,0:08:26.59,0:08:27.59,Default,,0,0,0,,Or...
+Dialogue: 0,0:08:27.59,0:08:29.55,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:30.72,0:08:31.72,Default,,0,0,0,,Hm?
+Dialogue: 0,0:08:33.47,0:08:34.76,Default,,0,0,0,,Aah...
+Dialogue: 0,0:08:43.51,0:08:45.34,Default,,0,0,0,,That's K7's logo.
+Dialogue: 0,0:08:50.51,0:08:51.88,Default,,0,0,0,,The Burning Stone...
+Dialogue: 0,0:08:52.01,0:08:53.51,Default,,0,0,0,,is hidden inside a fragile robot
+Dialogue: 0,0:08:53.51,0:08:54.88,Default,,0,0,0,,living an ordinary life?
+Dialogue: 0,0:09:05.30,0:09:06.09,Default,,0,0,0,,Are you...
+Dialogue: 0,0:09:06.09,0:09:07.09,Default,,0,0,0,,a robot?
+Dialogue: 0,0:09:08.67,0:09:09.67,Default,,0,0,0,,Yes.
+Dialogue: 0,0:09:10.05,0:09:11.38,Default,,0,0,0,,K7 made me.
+Dialogue: 0,0:09:14.22,0:09:15.26,Default,,0,0,0,,So...
+Dialogue: 0,0:09:15.26,0:09:16.17,Default,,0,0,0,,the Burning Stone—
+Dialogue: 0,0:09:16.17,0:09:17.67,Default,,0,0,0,,The Burning Stone is my power source.
+Dialogue: 0,0:09:20.09,0:09:21.09,Default,,0,0,0,,Why?!
+Dialogue: 0,0:09:21.22,0:09:22.22,Default,,0,0,0,,Where's K7?
+Dialogue: 0,0:09:23.42,0:09:24.42,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:09:27.01,0:09:28.38,Default,,0,0,0,,Not long after making me,
+Dialogue: 0,0:09:30.22,0:09:31.72,Default,,0,0,0,,K7 left.
+Dialogue: 0,0:09:33.84,0:09:36.13,Default,,0,0,0,,Before leaving, K7 gave me one final task.
+Dialogue: 0,0:09:38.59,0:09:41.30,Default,,0,0,0,,"Go find those things that shine."
+Dialogue: 0,0:09:43.42,0:09:44.42,Default,,0,0,0,,So...
+Dialogue: 0,0:09:45.30,0:09:47.30,Default,,0,0,0,,I searched for a very, very long time.
+Dialogue: 0,0:09:54.76,0:09:56.26,Default,,0,0,0,,But none of them felt right.
+Dialogue: 0,0:09:57.47,0:09:58.47,Default,,0,0,0,,Until...
+Dialogue: 0,0:09:59.59,0:10:01.55,Default,,0,0,0,,Remember when we crashed into each other
+Dialogue: 0,0:10:01.55,0:10:02.51,Default,,0,0,0,,by the river?
+Dialogue: 0,0:10:05.63,0:10:07.42,Default,,0,0,0,,The accident caused an electrical blast
+Dialogue: 0,0:10:07.42,0:10:08.42,Default,,0,0,0,,in my main processor.
+Dialogue: 0,0:10:10.67,0:10:13.01,Default,,0,0,0,,Not even the star R136a1
+Dialogue: 0,0:10:13.01,0:10:14.34,Default,,0,0,0,,burns brighter than that.
+Dialogue: 0,0:10:17.80,0:10:18.80,Default,,0,0,0,,But...
+Dialogue: 0,0:10:19.80,0:10:21.72,Default,,0,0,0,,in the end, nothing changed.
+Dialogue: 0,0:10:23.80,0:10:24.80,Default,,0,0,0,,So
+Dialogue: 0,0:10:25.55,0:10:26.88,Default,,0,0,0,,for the first time, I doubted
+Dialogue: 0,0:10:28.30,0:10:29.92,Default,,0,0,0,,whether the answer I was seeking
+Dialogue: 0,0:10:30.13,0:10:31.55,Default,,0,0,0,,even existed.
+Dialogue: 0,0:10:33.17,0:10:34.72,Default,,0,0,0,,Life equals...
+Dialogue: 0,0:10:36.47,0:10:38.72,Default,,0,0,0,,describing one concept with another.
+Dialogue: 0,0:10:39.72,0:10:40.72,Default,,0,0,0,,Can that really
+Dialogue: 0,0:10:40.92,0:10:42.13,Default,,0,0,0,,count as an answer?
+Dialogue: 0,0:10:43.59,0:10:44.59,Default,,0,0,0,,I think
+Dialogue: 0,0:10:45.42,0:10:48.09,Default,,0,0,0,,K7 left me a word game.
+Dialogue: 0,0:10:49.88,0:10:52.92,Default,,0,0,0,,Maybe K7 didn't want me, over all that time,
+Dialogue: 0,0:10:53.97,0:10:55.34,Default,,0,0,0,,to have nothing to do.
+Dialogue: 0,0:11:00.26,0:11:01.47,Default,,0,0,0,,Nothing to do...
+Dialogue: 0,0:11:02.76,0:11:04.72,Default,,0,0,0,,That really is a terrifying state.
+Dialogue: 0,0:11:20.92,0:11:21.92,Default,,0,0,0,,It's dead.
+Dialogue: 0,0:11:24.22,0:11:26.09,Default,,0,0,0,,For the first time, I wanted to do something.
+Dialogue: 0,0:11:27.63,0:11:28.63,Default,,0,0,0,,Maybe...
+Dialogue: 0,0:11:28.63,0:11:30.26,Default,,0,0,0,,I could keep it?
+Dialogue: 0,0:11:47.55,0:11:48.55,Default,,0,0,0,,Now,
+Dialogue: 0,0:11:49.22,0:11:51.63,Default,,0,0,0,,it can stay in this painting forever.
+Dialogue: 0,0:11:56.47,0:11:58.34,Default,,0,0,0,,What should I do next?
+Dialogue: 0,0:12:04.01,0:12:05.01,Default,,0,0,0,,Maybe...
+Dialogue: 0,0:12:05.88,0:12:06.97,Default,,0,0,0,,I could...
+Dialogue: 0,0:12:10.22,0:12:11.55,Default,,0,0,0,,As a robot,
+Dialogue: 0,0:12:12.34,0:12:15.01,Default,,0,0,0,,I'll live until the end of the world comes, won't I?
+Dialogue: 0,0:12:16.26,0:12:17.26,Default,,0,0,0,,Oh.
+Dialogue: 0,0:12:17.26,0:12:18.55,Default,,0,0,0,,1 year left.
+Dialogue: 0,0:12:20.55,0:12:23.63,Default,,0,0,0,,I thought my life would last forever.
+Dialogue: 0,0:12:24.76,0:12:27.05,Default,,0,0,0,,But there are still so many things I want to do.
+Dialogue: 0,0:12:31.84,0:12:32.84,Default,,0,0,0,,Get them!
+Dialogue: 0,0:12:36.67,0:12:37.67,Default,,0,0,0,,Guan Chao.
+Dialogue: 0,0:12:38.34,0:12:39.97,Default,,0,0,0,,Before the end of the world,
+Dialogue: 0,0:12:41.26,0:12:42.92,Default,,0,0,0,,what do you want to do most?
+Dialogue: 0,0:12:48.59,0:12:49.88,Default,,0,0,0,,They're way too fast!
+Dialogue: 0,0:13:15.09,0:13:17.34,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:13:18.30,0:13:19.09,Default,,0,0,0,,Oh no.
+Dialogue: 0,0:13:19.09,0:13:20.09,Default,,0,0,0,,We lost them!
+Dialogue: 0,0:13:29.47,0:13:30.47,Default,,0,0,0,,All right.
+Dialogue: 0,0:13:30.84,0:13:31.84,Default,,0,0,0,,Come in.
+Dialogue: 0,0:13:32.13,0:13:32.84,Default,,0,0,0,,Hm?
+Dialogue: 0,0:13:32.84,0:13:33.84,Default,,0,0,0,,Okay...
+Dialogue: 0,0:13:55.76,0:13:57.76,Default,,0,0,0,,The Burning Stone can power it for a while.
+Dialogue: 0,0:14:00.22,0:14:01.22,Default,,0,0,0,,This
+Dialogue: 0,0:14:01.63,0:14:03.59,Default,,0,0,0,,is the End-of-the-World Calculator.
+Dialogue: 0,0:14:04.84,0:14:05.84,Default,,0,0,0,,It predicts
+Dialogue: 0,0:14:06.22,0:14:07.88,Default,,0,0,0,,the end of the world will come
+Dialogue: 0,0:14:07.88,0:14:09.47,Default,,0,0,0,,in 6 minutes and 17 seconds.
+Dialogue: 0,0:14:11.34,0:14:12.97,Default,,0,0,0,,6 minutes...
+Dialogue: 0,0:14:13.42,0:14:15.05,Default,,0,0,0,,You've got that gun, right?
+Dialogue: 0,0:14:15.92,0:14:17.13,Default,,0,0,0,,According to my analysis,
+Dialogue: 0,0:14:17.55,0:14:19.17,Default,,0,0,0,,if I give you the Burning Stone
+Dialogue: 0,0:14:19.63,0:14:20.76,Default,,0,0,0,,and you activate the gun,
+Dialogue: 0,0:14:21.34,0:14:23.84,Default,,0,0,0,,we can prevent the end of the world.
+Dialogue: 0,0:14:27.42,0:14:28.84,Default,,0,0,0,,But doesn't that mean
+Dialogue: 0,0:14:28.84,0:14:29.97,Default,,0,0,0,,you'll die?
+Dialogue: 0,0:14:30.26,0:14:31.26,Default,,0,0,0,,Yes.
+Dialogue: 0,0:14:33.30,0:14:35.51,Default,,0,0,0,,And you still buy drinks every day
+Dialogue: 0,0:14:36.13,0:14:37.38,Default,,0,0,0,,and... go fishing?
+Dialogue: 0,0:14:37.84,0:14:38.84,Default,,0,0,0,,Yes.
+Dialogue: 0,0:14:40.63,0:14:42.76,Default,,0,0,0,,Was that another result of your data analysis?
+Dialogue: 0,0:14:44.13,0:14:45.13,Default,,0,0,0,,No.
+Dialogue: 0,0:14:45.34,0:14:46.80,Default,,0,0,0,,I go fishing because I want to.
+Dialogue: 0,0:14:49.84,0:14:51.13,Default,,0,0,0,,No.
+Dialogue: 0,0:14:51.13,0:14:52.51,Default,,0,0,0,,You could spend that time
+Dialogue: 0,0:14:52.84,0:14:54.51,Default,,0,0,0,,looking for another way,
+Dialogue: 0,0:14:54.51,0:14:55.38,Default,,0,0,0,,so it wouldn't at least...
+Dialogue: 0,0:14:55.38,0:14:56.63,Default,,0,0,0,,Wouldn't what?
+Dialogue: 0,0:14:56.76,0:14:57.88,Default,,0,0,0,,[Sigh]
+Dialogue: 0,0:14:57.88,0:14:59.09,Default,,0,0,0,,Forget it.
+Dialogue: 0,0:14:59.09,0:15:00.09,Default,,0,0,0,,You wouldn't understand.
+Dialogue: 0,0:15:06.80,0:15:07.92,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:15:08.17,0:15:10.09,Default,,0,0,0,,- I didn't mean— - Why wouldn't I understand?
+Dialogue: 0,0:15:11.22,0:15:12.76,Default,,0,0,0,,Because I'm a robot?
+Dialogue: 0,0:15:14.97,0:15:16.30,Default,,0,0,0,,Actually, I think
+Dialogue: 0,0:15:17.55,0:15:19.05,Default,,0,0,0,,humans are hard to understand, too.
+Dialogue: 0,0:15:20.80,0:15:22.42,Default,,0,0,0,,K7 used to always say
+Dialogue: 0,0:15:23.09,0:15:24.76,Default,,0,0,0,,we should use the Time Gun to go back to
+Dialogue: 0,0:15:24.76,0:15:26.30,Default,,0,0,0,,before the Burning Stone was invented.
+Dialogue: 0,0:15:28.05,0:15:29.05,Default,,0,0,0,,But in the end,
+Dialogue: 0,0:15:29.97,0:15:31.80,Default,,0,0,0,,the Burning Stone became my power source.
+Dialogue: 0,0:15:49.38,0:15:50.63,Default,,0,0,0,,If only back then,
+Dialogue: 0,0:15:52.17,0:15:55.05,Default,,0,0,0,,I'd said more to K7.
+Dialogue: 0,0:17:03.22,0:17:04.22,Default,,0,0,0,,Hm.
+Dialogue: 0,0:17:06.17,0:17:07.17,Default,,0,0,0,,I lost.
+Dialogue: 0,0:17:08.30,0:17:09.34,Default,,0,0,0,,You win.
+Dialogue: 0,0:17:10.30,0:17:11.30,Default,,0,0,0,,Why'd you stop?
+Dialogue: 0,0:17:15.42,0:17:17.42,Default,,0,0,0,,Because K7 said you're
+Dialogue: 0,0:17:19.30,0:17:20.63,Default,,0,0,0,,the most important friend.
+Dialogue: 0,0:17:23.92,0:17:24.92,Default,,0,0,0,,K7...
+Dialogue: 0,0:17:25.26,0:17:26.26,Default,,0,0,0,,What else did K7 say?
+Dialogue: 0,0:17:27.05,0:17:29.88,Default,,0,0,0,,"Go find the things that shine."
+Dialogue: 0,0:17:32.13,0:17:33.13,Default,,0,0,0,,[Sigh]
+Dialogue: 0,0:17:34.26,0:17:35.47,Default,,0,0,0,,Interesting.
+Dialogue: 0,0:17:36.13,0:17:38.05,Default,,0,0,0,,A genius's creation, all right.
+Dialogue: 0,0:17:39.88,0:17:40.88,Default,,0,0,0,,What a shame.
+Dialogue: 0,0:17:41.55,0:17:42.47,Default,,0,0,0,,K7
+Dialogue: 0,0:17:42.72,0:17:45.01,Default,,0,0,0,,could've made something far greater.
+Dialogue: 0,0:17:45.92,0:17:48.34,Default,,0,0,0,,Why make something greater?
+Dialogue: 0,0:17:49.84,0:17:50.84,Default,,0,0,0,,Because...
+Dialogue: 0,0:17:52.26,0:17:54.47,Default,,0,0,0,,so your life won't be meaningless.
+Dialogue: 0,0:17:56.26,0:17:57.92,Default,,0,0,0,,What's meaningless?
+Dialogue: 0,0:17:59.26,0:18:00.26,Default,,0,0,0,,Well...
+Dialogue: 0,0:18:02.13,0:18:04.59,Default,,0,0,0,,I can never explain it to the likes of you.
+Dialogue: 0,0:18:05.34,0:18:06.34,Default,,0,0,0,,I give up.
+Dialogue: 0,0:18:08.84,0:18:09.76,Default,,0,0,0,,Guan Chao.
+Dialogue: 0,0:18:09.76,0:18:10.67,Default,,0,0,0,,Let's move.
+Dialogue: 0,0:18:11.01,0:18:12.34,Default,,0,0,0,,What are you two up to now?
+Dialogue: 0,0:18:13.59,0:18:15.84,Default,,0,0,0,,Let's prevent the end of the world.
+Dialogue: 0,0:18:17.22,0:18:18.17,Default,,0,0,0,,Kid.
+Dialogue: 0,0:18:18.38,0:18:19.38,Default,,0,0,0,,Uh?
+Dialogue: 0,0:18:20.76,0:18:22.59,Default,,0,0,0,,Are those hollows nothingness,
+Dialogue: 0,0:18:22.76,0:18:23.76,Default,,0,0,0,,or regret?
+Dialogue: 0,0:18:24.72,0:18:25.92,Default,,0,0,0,,Whatever they are,
+Dialogue: 0,0:18:26.47,0:18:27.97,Default,,0,0,0,,tomorrow will still come.
+Dialogue: 0,0:18:28.67,0:18:29.76,Default,,0,0,0,,The future
+Dialogue: 0,0:18:29.76,0:18:30.76,Default,,0,0,0,,is still a long way off.
+Dialogue: 0,0:18:37.42,0:18:38.47,Default,,0,0,0,,I don't care
+Dialogue: 0,0:18:38.47,0:18:40.59,Default,,0,0,0,,how it happens,
+Dialogue: 0,0:18:41.30,0:18:43.26,Default,,0,0,0,,as long as I get what I want.
+Dialogue: 0,0:19:08.59,0:19:09.88,Default,,0,0,0,,Time is precious.
+Dialogue: 0,0:19:11.05,0:19:12.05,Default,,0,0,0,,Goodbye.
+Dialogue: 0,0:19:34.47,0:19:35.51,Default,,0,0,0,,K7.
+Dialogue: 0,0:19:36.01,0:19:37.84,Default,,0,0,0,,Thanks to your masterpiece,
+Dialogue: 0,0:19:38.42,0:19:40.09,Default,,0,0,0,,I'll explore the real unknown
+Dialogue: 0,0:19:40.72,0:19:42.22,Default,,0,0,0,,with my own eyes.
+Dialogue: 0,0:19:45.05,0:19:45.92,Default,,0,0,0,,That...
+Dialogue: 0,0:19:45.92,0:19:46.92,Default,,0,0,0,,Is that—?!
+Dialogue: 0,0:19:48.22,0:19:49.67,Default,,0,0,0,,Leader did it!
+Dialogue: 0,0:19:50.05,0:19:51.22,Default,,0,0,0,,Absurd Justice!
+Dialogue: 0,0:19:51.42,0:19:52.55,Default,,0,0,0,,Absurd Justice!
+Dialogue: 0,0:19:52.84,0:19:53.92,Default,,0,0,0,,Absurd Justice!
+Dialogue: 0,0:20:34.80,0:20:35.88,Default,,0,0,0,,You're still the same.
+Dialogue: 0,0:20:36.22,0:20:37.26,Default,,0,0,0,,You can't do anything right.
+Dialogue: 0,0:20:38.92,0:20:40.76,Default,,0,0,0,,You couldn't prevent the end of the world.
+Dialogue: 0,0:20:41.72,0:20:42.92,Default,,0,0,0,,You couldn't do a thing
+Dialogue: 0,0:20:43.05,0:20:44.05,Default,,0,0,0,,about Yi's death.
+Dialogue: 0,0:20:45.22,0:20:47.05,Default,,0,0,0,,And you still couldn't get the Burning Stone.
+Dialogue: 0,0:20:49.92,0:20:50.76,Default,,0,0,0,,But,
+Dialogue: 0,0:20:50.88,0:20:51.88,Default,,0,0,0,,Guan Chao,
+Dialogue: 0,0:20:53.97,0:20:55.38,Default,,0,0,0,,you still have time.
+Dialogue: 0,0:20:56.42,0:20:57.34,Default,,0,0,0,,I
+Dialogue: 0,0:20:57.34,0:20:59.01,Default,,0,0,0,,was born for this.
+Dialogue: 0,0:20:59.67,0:21:01.55,Default,,0,0,0,,The Time Gun...
+Dialogue: 0,0:21:10.55,0:21:11.97,Default,,0,0,0,,With my current power,
+Dialogue: 0,0:21:12.42,0:21:14.80,Default,,0,0,0,,I can only stop time in this area temporarily.
+Dialogue: 0,0:21:16.67,0:21:18.13,Default,,0,0,0,,But as long as you're here,
+Dialogue: 0,0:21:19.26,0:21:20.67,Default,,0,0,0,,we still have a way.
+Dialogue: 0,0:21:24.13,0:21:25.13,Default,,0,0,0,,You...
+Dialogue: 0,0:21:26.09,0:21:27.47,Default,,0,0,0,,What exactly are you?
+Dialogue: 0,0:21:31.30,0:21:33.76,Default,,0,0,0,,K7 never managed to create me.
+Dialogue: 0,0:21:36.42,0:21:38.01,Default,,0,0,0,,You created me.
+Dialogue: 0,0:21:46.72,0:21:47.72,Default,,0,0,0,,I
+Dialogue: 0,0:21:47.84,0:21:49.92,Default,,0,0,0,,am your final BUG Being.
+Dialogue: 0,0:21:53.22,0:21:54.22,Default,,0,0,0,,This...
+Dialogue: 0,0:21:55.55,0:21:57.13,Default,,0,0,0,,isn't reality yet?
+Dialogue: 0,0:22:06.92,0:22:08.22,Default,,0,0,0,,Why is the halo...
+Dialogue: 0,0:22:09.26,0:22:10.47,Default,,0,0,0,,here?
+Dialogue: 0,0:22:13.97,0:22:15.67,Default,,0,0,0,,When did it start?
+Dialogue: 0,0:22:17.97,0:22:19.42,Default,,0,0,0,,Which part was real?
+Dialogue: 0,0:22:20.92,0:22:22.80,Default,,0,0,0,,Where did reality begin?
+Dialogue: 0,0:22:24.59,0:22:25.63,Default,,0,0,0,,When will...
+Dialogue: 0,0:22:26.26,0:22:27.80,Default,,0,0,0,,this nightmare end?
+Dialogue: 0,0:22:28.67,0:22:29.92,Default,,0,0,0,,It ended
+Dialogue: 0,0:22:29.92,0:22:30.97,Default,,0,0,0,,a long time ago.
+Dialogue: 0,0:22:32.34,0:22:33.72,Default,,0,0,0,,You're still here
+Dialogue: 0,0:22:34.17,0:22:35.22,Default,,0,0,0,,because
+Dialogue: 0,0:22:35.22,0:22:36.63,Default,,0,0,0,,I've overwritten reality.
+Dialogue: 0,0:22:38.30,0:22:39.80,Default,,0,0,0,,Just as Fang Tang said,
+Dialogue: 0,0:22:40.72,0:22:41.92,Default,,0,0,0,,you're already dead,
+Dialogue: 0,0:22:42.30,0:22:43.30,Default,,0,0,0,,Guan Chao.
+Dialogue: 0,0:26:35.67,0:26:37.84,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:26:38.88,0:26:39.88,Default,,0,0,0,,Trust me.
+Dialogue: 0,0:26:40.55,0:26:41.88,Default,,0,0,0,,Let me use your halo
+Dialogue: 0,0:26:41.88,0:26:43.26,Default,,0,0,0,,as my power source.
+Dialogue: 0,0:26:44.42,0:26:45.80,Default,,0,0,0,,You're a BUG Being.
+Dialogue: 0,0:26:47.63,0:26:49.13,Default,,0,0,0,,Is this a memory layer?
+Dialogue: 0,0:26:49.76,0:26:50.97,Default,,0,0,0,,This is all a delusion.
+Dialogue: 0,0:26:51.92,0:26:53.01,Default,,0,0,0,,I have to defeat you.
+Dialogue: 0,0:26:53.17,0:26:54.26,Default,,0,0,0,,[cough]
+Dialogue: 0,0:26:54.26,0:26:56.01,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:26:56.47,0:26:57.76,Default,,0,0,0,,There's no shame in delusion.
+Dialogue: 0,0:26:58.63,0:27:00.67,Default,,0,0,0,,Everyone wants to control their own fate.
+Dialogue: 0,0:27:01.72,0:27:03.88,Default,,0,0,0,,Even if it means denying and distorting reality.
+Dialogue: 0,0:27:05.05,0:27:07.51,Default,,0,0,0,,- Especially before death. - [coughing]
+Dialogue: 0,0:27:09.30,0:27:10.30,Default,,0,0,0,,Guan Chao,
+Dialogue: 0,0:27:10.88,0:27:13.63,Default,,0,0,0,,stop wasting your life on concepts
+Dialogue: 0,0:27:13.63,0:27:15.01,Default,,0,0,0,,like right or wrong.
+Dialogue: 0,0:27:17.80,0:27:20.38,Default,,0,0,0,,Go create the ending you want.
+Dialogue: 0,0:27:44.34,0:27:45.34,Default,,0,0,0,,This is...
+Dialogue: 0,0:27:48.42,0:27:49.01,Default,,0,0,0,,This
+Dialogue: 0,0:27:49.01,0:27:50.13,Default,,0,0,0,,is time.
+Dialogue: 0,0:27:52.38,0:27:54.22,Default,,0,0,0,,People are born upon it,
+Dialogue: 0,0:27:54.22,0:27:55.22,Default,,0,0,0,,then sink,
+Dialogue: 0,0:27:55.51,0:27:57.34,Default,,0,0,0,,until they're completely submerged.
+Dialogue: 0,0:28:00.55,0:28:01.55,Default,,0,0,0,,The other side
+Dialogue: 0,0:28:01.84,0:28:03.63,Default,,0,0,0,,is time that hasn't passed yet.
+Dialogue: 0,0:28:09.92,0:28:10.92,Default,,0,0,0,,Pao Pao.
+Dialogue: 0,0:28:11.51,0:28:12.51,Default,,0,0,0,,Qin Wang.
+Dialogue: 0,0:28:12.76,0:28:13.80,Default,,0,0,0,,Heng.
+Dialogue: 0,0:28:15.76,0:28:16.76,Default,,0,0,0,,Yi.
+Dialogue: 0,0:28:25.51,0:28:27.01,Default,,0,0,0,,Once you're fully submerged,
+Dialogue: 0,0:28:27.42,0:28:28.63,Default,,0,0,0,,you'll die.
+Dialogue: 0,0:28:30.26,0:28:31.51,Default,,0,0,0,,But it's all right.
+Dialogue: 0,0:28:33.01,0:28:34.80,Default,,0,0,0,,You're important to me—you're my creator.
+Dialogue: 0,0:28:35.42,0:28:36.92,Default,,0,0,0,,I'll take you higher.
+Dialogue: 0,0:28:37.47,0:28:38.47,Default,,0,0,0,,Don't let go.
+Dialogue: 0,0:28:42.34,0:28:43.34,Default,,0,0,0,,Higher.
+Dialogue: 0,0:28:46.59,0:28:47.59,Default,,0,0,0,,Higher.
+Dialogue: 0,0:28:49.59,0:28:50.59,Default,,0,0,0,,Higher.
+Dialogue: 0,0:29:15.51,0:29:17.26,Default,,0,0,0,,Everyone wants to hold on to time,
+Dialogue: 0,0:29:17.97,0:29:20.09,Default,,0,0,0,,but time can't be held.
+Dialogue: 0,0:29:23.17,0:29:25.59,Default,,0,0,0,,See those black dots constantly changing?
+Dialogue: 0,0:29:27.34,0:29:28.30,Default,,0,0,0,,Being submerged
+Dialogue: 0,0:29:28.30,0:29:29.72,Default,,0,0,0,,is only a matter of time.
+Dialogue: 0,0:29:32.34,0:29:33.34,Default,,0,0,0,,And yet,
+Dialogue: 0,0:29:33.59,0:29:34.97,Default,,0,0,0,,as long as I exist,
+Dialogue: 0,0:29:35.92,0:29:38.26,Default,,0,0,0,,time will stand still for you.
+Dialogue: 0,0:29:39.05,0:29:40.34,Default,,0,0,0,,You won't die.
+Dialogue: 0,0:29:41.22,0:29:42.80,Default,,0,0,0,,And the future won't come.
+Dialogue: 0,0:29:44.67,0:29:45.72,Default,,0,0,0,,Just pull the trigger,
+Dialogue: 0,0:29:46.55,0:29:49.47,Default,,0,0,0,,and I can take you to any moment in your life.
+Dialogue: 0,0:29:53.38,0:29:55.76,Default,,0,0,0,,Back to your childhood home.
+Dialogue: 0,0:29:56.76,0:29:58.26,Default,,0,0,0,,The hospital where you were born.
+Dialogue: 0,0:29:59.26,0:30:00.92,Default,,0,0,0,,Your high school classroom.
+Dialogue: 0,0:30:01.92,0:30:03.67,Default,,0,0,0,,The street you walked home from grade school.
+Dialogue: 0,0:30:04.51,0:30:06.09,Default,,0,0,0,,The stairs where you skinned your knee.
+Dialogue: 0,0:30:06.92,0:30:08.72,Default,,0,0,0,,The roof of that bus you all liked to hang out on.
+Dialogue: 0,0:30:11.88,0:30:13.47,Default,,0,0,0,,Just pull the trigger,
+Dialogue: 0,0:30:15.09,0:30:17.09,Default,,0,0,0,,and I can return to any moment.
+Dialogue: 0,0:30:17.67,0:30:18.84,Default,,0,0,0,,Any moment.
+Dialogue: 0,0:30:20.17,0:30:21.17,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:30:21.84,0:30:22.84,Default,,0,0,0,,Here,
+Dialogue: 0,0:30:23.38,0:30:25.01,Default,,0,0,0,,the distance between you and time
+Dialogue: 0,0:30:25.01,0:30:26.42,Default,,0,0,0,,is perfectly safe.
+Dialogue: 0,0:30:53.42,0:30:54.42,Default,,0,0,0,,But...
+Dialogue: 0,0:30:55.22,0:30:56.26,Default,,0,0,0,,from that far away,
+Dialogue: 0,0:30:57.05,0:30:58.72,Default,,0,0,0,,you couldn't touch the little flowers.
+Dialogue: 0,0:31:01.13,0:31:02.26,Default,,0,0,0,,Their texture.
+Dialogue: 0,0:31:02.55,0:31:03.51,Default,,0,0,0,,Their scent.
+Dialogue: 0,0:31:03.72,0:31:04.72,Default,,0,0,0,,Their warmth.
+Dialogue: 0,0:31:04.92,0:31:06.01,Default,,0,0,0,,Their hardness.
+Dialogue: 0,0:31:06.01,0:31:07.30,Default,,0,0,0,,Their dampness.
+Dialogue: 0,0:31:14.05,0:31:15.38,Default,,0,0,0,,You've been here so long,
+Dialogue: 0,0:31:16.38,0:31:18.34,Default,,0,0,0,,but you've never touched
+Dialogue: 0,0:31:18.34,0:31:19.55,Default,,0,0,0,,your own world, have you?
+Dialogue: 0,0:31:20.38,0:31:21.55,Default,,0,0,0,,Have you ever wondered
+Dialogue: 0,0:31:22.67,0:31:24.05,Default,,0,0,0,,what it would feel like
+Dialogue: 0,0:31:24.05,0:31:25.30,Default,,0,0,0,,to touch it?
+Dialogue: 0,0:31:30.55,0:31:31.55,Default,,0,0,0,,I...
+Dialogue: 0,0:31:34.67,0:31:35.67,Default,,0,0,0,,I remembered
+Dialogue: 0,0:31:36.38,0:31:38.17,Default,,0,0,0,,something that has nothing to do with this.
+Dialogue: 0,0:31:40.22,0:31:41.67,Default,,0,0,0,,Back when I was in school,
+Dialogue: 0,0:31:43.01,0:31:44.92,Default,,0,0,0,,I used to wait for people by the side of the street.
+Dialogue: 0,0:31:47.55,0:31:48.72,Default,,0,0,0,,When I got bored,
+Dialogue: 0,0:31:50.22,0:31:51.63,Default,,0,0,0,,I'd start running my fingers over
+Dialogue: 0,0:31:51.63,0:31:52.88,Default,,0,0,0,,the leaves on the bushes nearby.
+Dialogue: 0,0:31:54.92,0:31:56.34,Default,,0,0,0,,I don't know why,
+Dialogue: 0,0:31:56.63,0:31:57.92,Default,,0,0,0,,but after all these years,
+Dialogue: 0,0:32:00.13,0:32:01.59,Default,,0,0,0,,I still
+Dialogue: 0,0:32:02.34,0:32:04.55,Default,,0,0,0,,remember the rough texture
+Dialogue: 0,0:32:05.47,0:32:07.55,Default,,0,0,0,,of the leaves on those bushes.
+Dialogue: 0,0:32:08.72,0:32:10.84,Default,,0,0,0,,The smell of that afternoon.
+Dialogue: 0,0:32:11.97,0:32:12.97,Default,,0,0,0,,Its warmth.
+Dialogue: 0,0:32:14.59,0:32:15.59,Default,,0,0,0,,Like...
+Dialogue: 0,0:32:15.84,0:32:18.09,Default,,0,0,0,,time never passed at all.
+Dialogue: 0,0:32:20.47,0:32:22.26,Default,,0,0,0,,And the feel of that leaf
+Dialogue: 0,0:32:23.51,0:32:25.76,Default,,0,0,0,,exists only in that moment forever.
+Dialogue: 0,0:32:27.47,0:32:29.63,Default,,0,0,0,,I know I can never go back.
+Dialogue: 0,0:32:31.97,0:32:33.42,Default,,0,0,0,,Even if I could,
+Dialogue: 0,0:32:34.97,0:32:36.01,Default,,0,0,0,,it wouldn't be
+Dialogue: 0,0:32:36.01,0:32:37.51,Default,,0,0,0,,the same feeling anymore.
+Dialogue: 0,0:32:40.92,0:32:42.88,Default,,0,0,0,,Looks like you've made your choice.
+Dialogue: 0,0:32:54.26,0:32:55.26,Default,,0,0,0,,Goodbye.
+Dialogue: 0,0:32:57.51,0:32:58.51,Default,,0,0,0,,Goodbye,
+Dialogue: 0,0:32:59.38,0:33:00.38,Default,,0,0,0,,Guan Chao.
+Dialogue: 0,0:33:09.51,0:33:10.55,Default,,0,0,0,,Time Gun.
+Dialogue: 0,0:33:11.42,0:33:13.09,Default,,0,0,0,,Finally, send me back there.
+Dialogue: 0,0:33:14.38,0:33:15.55,Default,,0,0,0,,To the moment
+Dialogue: 0,0:33:16.05,0:33:17.72,Default,,0,0,0,,I've wanted to return to all along.
+Dialogue: 0,0:33:18.88,0:33:20.47,Default,,0,0,0,,Even if I'm the only one there,
+Dialogue: 0,0:33:21.47,0:33:22.47,Default,,0,0,0,,that's okay.
+Dialogue: 0,0:34:06.09,0:34:07.47,Default,,0,0,0,,Countless times, I've imagined
+Dialogue: 0,0:34:08.51,0:34:09.84,Default,,0,0,0,,going back to this moment.
+Dialogue: 0,0:34:10.97,0:34:12.42,Default,,0,0,0,,Starting from here,
+Dialogue: 0,0:34:13.01,0:34:14.30,Default,,0,0,0,,changing everything.
+Dialogue: 0,0:34:16.09,0:34:17.30,Default,,0,0,0,,I always think about
+Dialogue: 0,0:34:18.05,0:34:19.22,Default,,0,0,0,,what you said that day.
+Dialogue: 0,0:34:21.26,0:34:22.26,Default,,0,0,0,,"Boring?
+Dialogue: 0,0:34:24.59,0:34:25.97,Default,,0,0,0,,All of this
+Dialogue: 0,0:34:25.97,0:34:27.26,Default,,0,0,0,,matters so much."
+Dialogue: 0,0:34:37.22,0:34:38.22,Default,,0,0,0,,But...
+Dialogue: 0,0:34:39.05,0:34:40.26,Default,,0,0,0,,it's been too long.
+Dialogue: 0,0:34:41.38,0:34:42.63,Default,,0,0,0,,So long that I'm not sure
+Dialogue: 0,0:34:42.84,0:34:43.92,Default,,0,0,0,,what exactly
+Dialogue: 0,0:34:44.38,0:34:45.38,Default,,0,0,0,,you said.
+Dialogue: 0,0:34:56.59,0:34:59.34,Default,,0,0,0,,You believe in something as fragile as memory.
+Dialogue: 0,0:35:01.72,0:35:02.72,Default,,0,0,0,,They
+Dialogue: 0,0:35:03.42,0:35:05.30,Default,,0,0,0,,will all be destroyed by time.
+Dialogue: 0,0:36:05.55,0:36:06.55,Default,,0,0,0,,"Is this
+Dialogue: 0,0:36:07.55,0:36:08.59,Default,,0,0,0,,a miracle?"
+Dialogue: 0,0:36:09.17,0:36:10.22,Default,,0,0,0,,"Or maybe
+Dialogue: 0,0:36:10.51,0:36:12.17,Default,,0,0,0,,this is the only ending.
+Dialogue: 0,0:36:12.38,0:36:13.42,Default,,0,0,0,,Who knows?
+Dialogue: 0,0:36:14.13,0:36:16.84,Default,,0,0,0,,An 'unexplainable miracle'."
+Dialogue: 0,0:36:18.26,0:36:20.30,Default,,0,0,0,,Ah, it's finally over.
+Dialogue: 0,0:36:20.47,0:36:21.76,Default,,0,0,0,,That took forever.
+Dialogue: 0,0:36:23.26,0:36:24.26,Default,,0,0,0,,Feels great.
+Dialogue: 0,0:36:24.59,0:36:26.97,Default,,0,0,0,,Work's been killing me lately.
+Dialogue: 0,0:36:27.09,0:36:28.42,Default,,0,0,0,,Finally, I can read some comics.
+Dialogue: 0,0:36:28.92,0:36:30.22,Default,,0,0,0,,This place is way more comfortable.
+Dialogue: 0,0:36:34.38,0:36:35.26,Default,,0,0,0,,Hm?
+Dialogue: 0,0:36:35.76,0:36:36.92,Default,,0,0,0,,Looks like someone's coming.
+Dialogue: 0,0:36:41.13,0:36:42.17,Default,,0,0,0,,Well, great.
+Dialogue: 0,0:36:42.84,0:36:44.80,Default,,0,0,0,,Ran Deng's halo has become an energy source.
+Dialogue: 0,0:36:45.42,0:36:47.72,Default,,0,0,0,,It's now part of established reality.
+Dialogue: 0,0:36:48.22,0:36:50.01,Default,,0,0,0,,It can't be brought back to the Bureau.
+Dialogue: 0,0:36:51.97,0:36:53.92,Default,,0,0,0,,Your hands-off attitude
+Dialogue: 0,0:36:54.30,0:36:56.22,Default,,0,0,0,,is why this became such a mess.
+Dialogue: 0,0:36:57.97,0:36:59.22,Default,,0,0,0,,There were a few complications,
+Dialogue: 0,0:37:00.17,0:37:01.30,Default,,0,0,0,,but we did
+Dialogue: 0,0:37:01.30,0:37:02.67,Default,,0,0,0,,everything we had to do.
+Dialogue: 0,0:37:03.72,0:37:05.05,Default,,0,0,0,,Guan Chao's BUG Beings
+Dialogue: 0,0:37:05.05,0:37:06.42,Default,,0,0,0,,have all been collected.
+Dialogue: 0,0:37:06.97,0:37:08.34,Default,,0,0,0,,The Time Gun's affected field
+Dialogue: 0,0:37:08.92,0:37:10.30,Default,,0,0,0,,has been fully restored too.
+Dialogue: 0,0:37:11.42,0:37:12.47,Default,,0,0,0,,[Sigh]
+Dialogue: 0,0:37:12.80,0:37:14.63,Default,,0,0,0,,I'm the one cleaning up after you.
+Dialogue: 0,0:37:15.80,0:37:16.51,Default,,0,0,0,,Ah.
+Dialogue: 0,0:37:16.51,0:37:17.17,Default,,0,0,0,,Here he comes.
+Dialogue: 0,0:37:17.17,0:37:18.17,Default,,0,0,0,,Gotta go.
+Dialogue: 0,0:37:21.55,0:37:22.67,Default,,0,0,0,,Another person
+Dialogue: 0,0:37:23.13,0:37:24.92,Default,,0,0,0,,is about to be forgotten by people in reality.
+Dialogue: 0,0:37:28.38,0:37:30.30,Default,,0,0,0,,That's the fate of collector.
+Dialogue: 0,0:37:32.01,0:37:33.01,Default,,0,0,0,,But
+Dialogue: 0,0:37:33.76,0:37:35.17,Default,,0,0,0,,he's one of the lucky ones.
+Dialogue: 0,0:37:38.34,0:37:39.26,Default,,0,0,0,,Oh!
+Dialogue: 0,0:37:39.63,0:37:42.30,Default,,0,0,0,,[Coughing]
+Dialogue: 0,0:37:42.30,0:37:43.34,Default,,0,0,0,,So dusty!
+Dialogue: 0,0:37:43.55,0:37:45.09,Default,,0,0,0,,How long has nobody been here?
+Dialogue: 0,0:37:45.09,0:37:46.51,Default,,0,0,0,,There's a bed in here?
+Dialogue: 0,0:37:47.09,0:37:48.09,Default,,0,0,0,,Could someone
+Dialogue: 0,0:37:48.09,0:37:49.47,Default,,0,0,0,,really have lived here?
+Dialogue: 0,0:37:51.09,0:37:52.09,Default,,0,0,0,,What's that...
+Dialogue: 0,0:37:53.38,0:37:54.67,Default,,0,0,0,,a painting of?
+Dialogue: 0,0:40:02.59,0:40:04.47,Default,,0,0,0,,Someone still doesn't want to forget you.
+Dialogue: 0,0:40:05.55,0:40:07.17,Default,,0,0,0,,A humanoid memory object.
+Dialogue: 0,0:40:09.84,0:40:11.72,Default,,0,0,0,,Welcome to the Memory Administration Bureau.
+Dialogue: 0,0:40:12.55,0:40:13.55,Default,,0,0,0,,You are now
+Dialogue: 0,0:40:13.97,0:40:15.55,Default,,0,0,0,,a full-fledged collector,
+Dialogue: 0,0:40:16.38,0:40:17.38,Default,,0,0,0,,Guan Chao.
+Dialogue: 0,0:40:35.88,0:40:37.38,Default,,0,0,0,,Everyone says
+Dialogue: 0,0:40:37.80,0:40:40.05,Default,,0,0,0,,they don't remember anyone named Guan Chao.
+Dialogue: 0,0:40:44.76,0:40:46.76,Default,,0,0,0,,Maybe that end of the world
+Dialogue: 0,0:40:48.26,0:40:50.59,Default,,0,0,0,,was Guan Chao's end of the world.
+Dialogue: 0,0:40:54.22,0:40:55.22,Default,,0,0,0,,I think
+Dialogue: 0,0:40:56.26,0:40:58.05,Default,,0,0,0,,we won't see each other again.
+Dialogue: 0,0:40:59.92,0:41:00.97,Default,,0,0,0,,But
+Dialogue: 0,0:41:02.05,0:41:03.05,Default,,0,0,0,,I've decided
+Dialogue: 0,0:41:04.09,0:41:05.42,Default,,0,0,0,,to always remember you.
+Dialogue: 0,0:42:27.59,0:42:28.55,Default,,0,0,0,,Hello?
+Dialogue: 0,0:42:28.55,0:42:29.97,Default,,0,0,0,,Don't call again.
+Dialogue: 0,0:42:30.97,0:42:32.72,Default,,0,0,0,,The old Vindicator is gone.
+Dialogue: 0,0:42:33.17,0:42:34.17,Default,,0,0,0,,Now,
+Dialogue: 0,0:42:34.17,0:42:36.38,Default,,0,0,0,,I'm the Vindicator of the Great Absurdity!
+Dialogue: 0,0:42:38.26,0:42:39.72,Default,,0,0,0,,Maximum speed exceeded!
+Dialogue: 0,0:42:40.55,0:42:41.76,Default,,0,0,0,,Speed has reached five times light speed!
+Dialogue: 0,0:42:41.76,0:42:42.63,Default,,0,0,0,,Breaking past the Hubble volume!
+Dialogue: 0,0:42:42.63,0:42:43.63,Default,,0,0,0,,Redshift effect disappearing!
+Dialogue: 0,0:42:43.63,0:42:44.88,Default,,0,0,0,,Leaving the observable universe!
+Dialogue: 0,0:42:44.88,0:42:46.17,Default,,0,0,0,,Background radiation nearly gone!
+Dialogue: 0,0:42:46.17,0:42:47.13,Default,,0,0,0,,Space ahead
+Dialogue: 0,0:42:47.13,0:42:48.47,Default,,0,0,0,,is turning into endless darkness!
+Dialogue: 0,0:42:48.67,0:42:49.47,Default,,0,0,0,,Godspeed,
+Dialogue: 0,0:42:49.47,0:42:50.47,Default,,0,0,0,,Leader.
+Dialogue: 0,0:43:27.42,0:43:28.42,Default,,0,0,0,,Have I arrived?
+Dialogue: 0,0:43:31.76,0:43:32.92,Default,,0,0,0,,It's been so long
+Dialogue: 0,0:43:32.92,0:43:34.13,Default,,0,0,0,,since I had a dream.
+Dialogue: 0,0:43:51.17,0:43:52.30,Default,,0,0,0,,This is
+Dialogue: 0,0:43:53.09,0:43:54.34,Default,,0,0,0,,the edge of the universe.
+Dialogue: 0,0:43:58.47,0:43:59.47,Default,,0,0,0,,What's that?
+Dialogue: 0,0:44:01.30,0:44:02.30,Default,,0,0,0,,A row of windows?
+

@@ -1,0 +1,104 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_0_1_Mr__Osomatsu_the,Times New Roman,28,&H00111128,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0010,0010,0060,1
+Style: sign_0_2_Prologue_Theater,Times New Roman,60,&H00111128,&H000000FF,&H00ECF1F7,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0067,0067,0020,1
+Style: sign_120_4_First_Matsu,Impact,16,&H00EBEEED,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0283,0283,0100,1
+Style: sign_120_5_On_the_Movie,Times New Roman,48,&H00080D59,&H000000FF,&H00ECF1F7,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0074,1
+Style: sign_1408_32_Shochiku,Times New Roman,30,&H0060A711,&H000000FF,&H00CDFDF7,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,5,0252,0252,0000,1
+Style: sign_2904_63_To_be_continued,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,0,2,3,0435,0040,0075,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:05.00,sign_0_1_Mr__Osomatsu_the,Sign,0000,0000,0000,,Mr. Osomatsu the Movie
+Dialogue: 0,0:00:00.02,0:00:05.00,sign_0_2_Prologue_Theater,Sign,0000,0000,0000,,Prologue Theater
+Dialogue: 0,0:00:01.08,0:00:05.00,Default,All,0000,0000,0000,,{\an8}Mr. Osomatsu the Movie Prologue Theater!
+Dialogue: 0,0:00:05.00,0:00:10.00,sign_120_4_First_Matsu,Sign,0000,0000,0000,,Sixth Matsu
+Dialogue: 0,0:00:05.00,0:00:10.00,sign_120_5_On_the_Movie,Sign,0000,0000,0000,,{\c&H3E0084&}Thank You
+Dialogue: 0,0:00:06.35,0:00:07.82,Default,Kara,0000,0000,0000,,The sixth Matsu:
+Dialogue: 0,0:00:07.82,0:00:09.20,Default,Ichi,0000,0000,0000,,"Thank You."
+Dialogue: 0,0:00:10.00,0:00:11.87,Default,Kara,0000,0000,0000,,Man, Ichimatsu...
+Dialogue: 0,0:00:11.87,0:00:12.75,Default,Ichi,0000,0000,0000,,What?
+Dialogue: 0,0:00:12.75,0:00:18.32,Default,Kara,0000,0000,0000,,Did you know it's been six weeks \Nsince our movie opened in theaters?
+Dialogue: 0,0:00:18.32,0:00:20.01,Default,Ichi,0000,0000,0000,,What? Six weeks?
+Dialogue: 0,0:00:20.01,0:00:22.17,Default,Ichi,0000,0000,0000,,It's been in theaters that long?
+Dialogue: 0,0:00:22.17,0:00:27.02,Default,Kara,0000,0000,0000,,Yeah, and there are still fans showing \Nup to see it. We should be grateful.
+Dialogue: 0,0:00:27.02,0:00:29.12,Default,Kara,0000,0000,0000,,Thank you, Karamatsu girls!
+Dialogue: 0,0:00:30.92,0:00:32.72,Default,Kara,0000,0000,0000,,Okay, Ichimatsu, now you say something.
+Dialogue: 0,0:00:32.72,0:00:33.53,Default,Ichi,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:33.53,0:00:36.80,Default,Kara,0000,0000,0000,,You need to give everyone \Na word of thanks, too!
+Dialogue: 0,0:00:36.80,0:00:37.85,Default,Ichi,0000,0000,0000,,What?
+Dialogue: 0,0:00:37.85,0:00:40.80,Default,Kara,0000,0000,0000,,You've never said anything like that, have you?
+Dialogue: 0,0:00:40.80,0:00:43.20,Default,Kara,0000,0000,0000,,Today's the perfect opportunity. Don't waste it.
+Dialogue: 0,0:00:43.96,0:00:45.24,Default,Ichi,0000,0000,0000,,Okay.
+Dialogue: 0,0:00:46.56,0:00:49.44,Default,Ichi,0000,0000,0000,,Uh... To everyone in the audience...
+Dialogue: 0,0:00:50.29,0:00:52.82,Default,Ichi,0000,0000,0000,,How clueless are all of you to \Nkeep seeing this crappy movie
+Dialogue: 0,0:00:52.82,0:00:54.48,Default,Ichi,0000,0000,0000,,over and over for six weeks?
+Dialogue: 0,0:00:54.48,0:00:55.61,Default,Kara,0000,0000,0000,,Huh? What?!
+Dialogue: 0,0:00:55.61,0:00:56.17,Default,Ichi,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:56.17,0:00:57.25,Default,Kara,0000,0000,0000,,What?!
+Dialogue: 0,0:00:57.25,0:00:57.85,Default,Ichi,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:57.85,0:00:59.31,Default,Kara,0000,0000,0000,,Where'd that come from?!
+Dialogue: 0,0:00:59.31,0:01:02.63,Default,Kara,0000,0000,0000,,Why'd you just diss the audience?! \NThat doesn't even make any sense!
+Dialogue: 0,0:01:02.63,0:01:04.48,Default,Ichi,0000,0000,0000,,Huh? Did I just say something?
+Dialogue: 0,0:01:04.48,0:01:07.91,Default,Kara,0000,0000,0000,,You did! And it was the exact opposite \Nof what I asked you to say!
+Dialogue: 0,0:01:07.91,0:01:10.30,Default,Ichi,0000,0000,0000,,Seriously? My bad. \NI must've said it subconsciously.
+Dialogue: 0,0:01:10.30,0:01:11.61,Default,Kara,0000,0000,0000,,Subconsciously?!
+Dialogue: 0,0:01:11.61,0:01:13.57,Default,Kara,0000,0000,0000,,Don't subconsciously diss the audience!
+Dialogue: 0,0:01:13.57,0:01:14.83,Default,Kara,0000,0000,0000,,Be more careful in the future!
+Dialogue: 0,0:01:14.83,0:01:16.49,Default,Ichi,0000,0000,0000,,Okay, I will.
+Dialogue: 0,0:01:16.49,0:01:18.63,Default,Kara,0000,0000,0000,,I mean, think about it.
+Dialogue: 0,0:01:18.63,0:01:23.51,Default,Kara,0000,0000,0000,,I know we're stars, but this is a movie! \NAnd it's in its sixth week!
+Dialogue: 0,0:01:23.51,0:01:24.78,Default,Kara,0000,0000,0000,,We should be super grateful!
+Dialogue: 0,0:01:24.78,0:01:25.65,Default,Ichi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:01:25.65,0:01:29.38,Default,Kara,0000,0000,0000,,Right? Okay, now tell everyone \Nhow you really feel!
+Dialogue: 0,0:01:29.38,0:01:31.80,Default,Kara,0000,0000,0000,,Thank you, Karamatsu girls!
+Dialogue: 0,0:01:34.12,0:01:36.44,Default,Kara,0000,0000,0000,,Okay, now it's your turn, Ichimatsu!
+Dialogue: 0,0:01:38.89,0:01:42.01,Default,Ichi,0000,0000,0000,,Not that I care, but I bet these \NKaramatsu girls don't have boyfriends.
+Dialogue: 0,0:01:42.01,0:01:43.11,Default,Kara,0000,0000,0000,,Huh?!
+Dialogue: 0,0:01:43.11,0:01:44.16,Default,Ichi,0000,0000,0000,,Your taste sucks.
+Dialogue: 0,0:01:44.16,0:01:44.88,Default,Kara,0000,0000,0000,,What?!
+Dialogue: 0,0:01:44.88,0:01:46.31,Default,Kara,0000,0000,0000,,W-W-W-W-W-Wait!
+Dialogue: 0,0:01:46.31,0:01:48.22,Default,Ichi,0000,0000,0000,,They're, like, the worst group of people.
+Dialogue: 0,0:01:48.22,0:01:49.63,Default,Kara,0000,0000,0000,,Hey, hey, hey, hey, hey!
+Dialogue: 0,0:01:49.63,0:01:50.27,Default,Ichi,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:50.27,0:01:52.02,Default,Kara,0000,0000,0000,,Again, stop dissing the audience!
+Dialogue: 0,0:01:52.02,0:01:54.92,Default,Ichi,0000,0000,0000,,Sorry, my bad. \NI must've said it subconsciously.
+Dialogue: 0,0:01:54.92,0:01:59.31,Default,Kara,0000,0000,0000,,Are you sure you don't just think you'll \Nget away with it if you say that?
+Dialogue: 0,0:01:59.31,0:02:00.46,Default,Ichi,0000,0000,0000,,I do.
+Dialogue: 0,0:02:00.46,0:02:02.89,Default,Kara,0000,0000,0000,,Well, don't! Don't diss the audience!
+Dialogue: 0,0:02:02.89,0:02:05.13,Default,Kara,0000,0000,0000,,Listen up! This is your last chance!
+Dialogue: 0,0:02:05.13,0:02:08.26,Default,Kara,0000,0000,0000,,Say thank you to the audience!
+Dialogue: 0,0:02:08.26,0:02:09.12,Default,Ichi,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:09.12,0:02:10.68,Default,Kara,0000,0000,0000,,Yes, thank you.
+Dialogue: 0,0:02:10.68,0:02:11.70,Default,Ichi,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:11.70,0:02:12.91,Default,Kara,0000,0000,0000,,See? You can say it.
+Dialogue: 0,0:02:12.91,0:02:13.51,Default,Ichi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:02:13.51,0:02:14.52,Default,Kara,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:14.52,0:02:15.36,Default,Ichi,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:15.36,0:02:16.67,Default,Kara,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:16.67,0:02:17.57,Default,Ichi,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:17.57,0:02:18.45,Default,Kara,0000,0000,0000,,Okay, you've got this.
+Dialogue: 0,0:02:18.45,0:02:19.13,Default,Ichi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:02:19.76,0:02:20.90,Default,Kara,0000,0000,0000,,Okay, go.
+Dialogue: 0,0:02:20.90,0:02:24.11,Default,Ichi,0000,0000,0000,,Uh... To everyone who \Ncame to see our movie...
+Dialogue: 0,0:02:25.39,0:02:27.68,Default,Ichi,0000,0000,0000,,You dumbasses!
+Dialogue: 0,0:02:27.68,0:02:29.24,Default,Kara,0000,0000,0000,,Hey!
+Dialogue: 0,0:02:29.24,0:02:32.48,Default,Kara,0000,0000,0000,,Ugh, why do you have to be like that?!
+Dialogue: 0,0:02:32.48,0:02:34.72,Default,Ichi,0000,0000,0000,,Why do I have to be like this?
+Dialogue: 0,0:02:33.21,0:02:36.27,sign_2904_63_To_be_continued,Sign,0000,0000,0000,,{\fs30\c&HFC9C8F&\fad(463,1)}End
+

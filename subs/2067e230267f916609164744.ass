@@ -1,0 +1,38 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000040,&H00000040,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title,Trebuchet MS,24,&H00B49BD1,&H000000FF,&H00000000,&H00C09672,-1,0,0,0,100,100,0,0,1,2,3,8,0010,0010,0020,1
+Style: Ep_Title,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00F5AA83,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0010,0010,0260,1
+Style: Preview,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H003B3B3B,&H00C09672,-1,0,0,0,100,100,0,0,1,2,0,7,0045,0497,0060,1
+Style: sign_1163_13_Haru,Trebuchet MS,24,&H00000000,&H000000FF,&H00F5F6F6,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,0357,0228,0084,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.54,0:00:05.00,Show_Title,Girls,0000,0000,0000,,{\fad(481,1)}The IDOLM@STER\N{\c&HFFFFFF&}Cinderella Girls Theater
+Dialogue: 0,0:00:02.40,0:00:04.48,Main,Girls,0000,0000,0000,,{\i1}Cinderella Girls Theater{\i0}!
+Dialogue: 0,0:00:05.00,0:00:07.50,Ep_Title,Title,0000,0000,0000,,Putting Everything Into This One Kick!
+Dialogue: 0,0:00:10.60,0:00:13.44,Main,Haru,0000,0000,0000,,Let's do a PK match, Producer!
+Dialogue: 0,0:00:15.26,0:00:19.62,Main,Haru,0000,0000,0000,,All right, then let's bet \Nsomething! If I win...
+Dialogue: 0,0:00:20.87,0:00:22.89,Main,Haru,0000,0000,0000,,I want to kick a soccer ball during my concert!
+Dialogue: 0,0:00:22.89,0:00:25.27,Main,Haru,0000,0000,0000,,I'm going to kick a signed \Nball into the crowd!
+Dialogue: 0,0:00:26.86,0:00:30.41,Main,Haru,0000,0000,0000,,Hm? If I lose? Okay, then...
+Dialogue: 0,0:00:31.81,0:00:34.28,Main,Girls,0000,0000,0000,,Welcome to the sexy world!
+Dialogue: 0,0:00:34.28,0:00:38.78,Main,Haru,0000,0000,0000,,I'll do the sexy cute \Nthing you want us to do!
+Dialogue: 0,0:00:42.40,0:00:44.05,Italics,N,0000,0000,0000,,Negotiation successful.
+Dialogue: 0,0:00:45.93,0:00:47.14,Italics,N,0000,0000,0000,,And then...
+Dialogue: 0,0:00:48.50,0:00:55.51,sign_1163_13_Haru,Text,0000,0000,0000,,Haru
+Dialogue: 0,0:00:49.33,0:00:55.03,Main,Haru,0000,0000,0000,,Jeez, how much strength did you \Nuse to kick it all the way up here?
+Dialogue: 0,0:00:56.04,0:00:58.02,Italics,Haru,0000,0000,0000,,What amazing power.
+
