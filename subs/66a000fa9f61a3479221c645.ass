@@ -1,0 +1,1357 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: untitled
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Arial,65.0,&H0000F6FF,&H00FFFCFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0.0,2,10,10,90,1
+Style: Sign,Arial,60.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0.0,8,10,10,60,1
+Style: Song,Arial,65.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.0,0.0,8,10,10,60,1
+Style: Title,Arial,75.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,0.0,2,10,10,10,1
+Style: Narrator,Arial,65.0,&H0000F6FF,&H00FFFCFF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.5,0.0,2,10,10,90,1
+Style: Titre,Arial,60.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,0.0,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:49.27,0:00:55.49,Narrator,,0,0,0,,Decisive defeat left the entire city\Nof Tokyo burned to the ground.
+Dialogue: 0,0:00:55.95,0:00:58.45,Narrator,,0,0,0,,In that devastation, however,
+Dialogue: 0,0:00:58.45,0:01:03.79,Narrator,,0,0,0,,followers of the Flame Emperor Shennong opened\Na roadside market in the city and taught commerce.
+Dialogue: 0,0:01:03.79,0:01:09.13,Narrator,,0,0,0,,It was, in other words, a place where the peddlers\Nknown as "tekiya" truly demonstrated their abilities.
+Dialogue: 0,0:01:10.29,0:01:14.21,Narrator,,0,0,0,,Roads were filled with merchants whose homes\Nwere burnt to the ground and the unemployed,
+Dialogue: 0,0:01:14.21,0:01:19.01,Narrator,,0,0,0,,alongside street vendors from the victorious nations breaking\Ninto the stall market, and an inundation of postwar hoodlums.
+Dialogue: 0,0:01:19.01,0:01:24.35,Narrator,,0,0,0,,Quarrels, brawls, and violence\Nbecame an everyday occurrence,
+Dialogue: 0,0:01:24.35,0:01:29.69,Narrator,,0,0,0,,The people gathered there became what\Nthey were always supposed to be nomads.
+Dialogue: 0,0:01:29.69,0:01:32.65,Narrator,,0,0,0,,Fluid wanderers without possessions,
+Dialogue: 0,0:01:32.65,0:01:36.99,Narrator,,0,0,0,,they were covered in blood and sweat, their\Nvoices hoarse from day-to-day trade.
+Dialogue: 0,0:01:38.07,0:01:45.37,Narrator,,0,0,0,,That chaos also brought the rise of\NThe Legend of the Tachigui Masters.
+Dialogue: 0,0:01:49.83,0:01:54.49,Title,,0,0,0,,{\pos(957,105)}Tachigui: The Amazing Lives of the Fast Food Grifters
+Dialogue: 0,0:01:54.59,0:02:02.55,Sign,,0,0,0,,Bar Ballade
+Dialogue: 0,0:02:05.52,0:02:08.35,Song,,0,0,0,,♪ Putting my high heels to good use ♪
+Dialogue: 0,0:02:08.35,0:02:11.27,Song,,0,0,0,,♪ With some swing dancing ♪
+Dialogue: 0,0:02:11.27,0:02:14.48,Song,,0,0,0,,♪ I'm in a melancholic mood, ♪
+Dialogue: 0,0:02:14.48,0:02:16.94,Song,,0,0,0,,♪ So I decided to go out ♪
+Dialogue: 0,0:02:16.94,0:02:20.11,Song,,0,0,0,,♪ So old bag, old bag, fly away ♪
+Dialogue: 0,0:02:17.86,0:02:19.86,Main,,0,0,0,,Hey! What are you doing?
+Dialogue: 0,0:02:20.11,0:02:22.78,Song,,0,0,0,,♪ Old man, old man, throw it away ♪
+Dialogue: 0,0:02:22.78,0:02:25.33,Song,,0,0,0,,♪ Forget your pride, forget your pudge, ♪
+Dialogue: 0,0:02:25.33,0:02:28.33,Song,,0,0,0,,♪ And dream of paradise ♪
+Dialogue: 0,0:02:28.33,0:02:31.58,Song,,0,0,0,,♪ It's 19, it's 20, come on, come on, ♪
+Dialogue: 0,0:02:31.58,0:02:33.84,Song,,0,0,0,,♪ Sing and dance ♪
+Dialogue: 0,0:02:34.38,0:02:37.30,Song,,0,0,0,,♪ Delusion, love and hate, unfriendly? ♪
+Dialogue: 0,0:02:35.25,0:02:43.22,Sign,,0,0,0,,Tokumitsu Restaurant
+Dialogue: 0,0:02:37.30,0:02:40.05,Song,,0,0,0,,♪ Images, recollections, high-rises, modifications! ♪
+Dialogue: 0,0:02:40.05,0:02:42.84,Song,,0,0,0,,♪ Pancreas, formal wear, running around for work? ♪
+Dialogue: 0,0:02:42.84,0:02:45.64,Song,,0,0,0,,♪ Extreme, name, calisthenics ♪
+Dialogue: 0,0:02:45.64,0:02:46.97,Song,,0,0,0,,♪ Broadcast, baking soda, labor unrest ♪
+Dialogue: 0,0:02:46.97,0:02:48.14,Song,,0,0,0,,♪ Sky burial, hue, mimosa ♪
+Dialogue: 0,0:02:48.14,0:02:50.81,Song,,0,0,0,,♪ Seems good, seems hard, unparalleled nation ♪
+Dialogue: 0,0:02:50.81,0:02:52.48,Song,,0,0,0,,♪ A bright red Chevrolet ♪
+Dialogue: 0,0:02:52.48,0:02:56.53,Song,,0,0,0,,♪ Give us a rev and let us in ♪
+Dialogue: 0,0:02:56.53,0:02:59.24,Song,,0,0,0,,♪ Puff your chest and do up your tie ♪
+Dialogue: 0,0:02:59.24,0:03:02.20,Song,,0,0,0,,♪ With your nihilistic laugh ♪
+Dialogue: 0,0:03:02.20,0:03:04.95,Song,,0,0,0,,♪ We're in a hard-boiled mood, ♪
+Dialogue: 0,0:03:04.95,0:03:07.62,Song,,0,0,0,,♪ Let's get outta here ♪
+Dialogue: 0,0:03:07.62,0:03:10.71,Song,,0,0,0,,♪ Tachikawa, Okinawa, Yokosuka, ♪
+Dialogue: 0,0:03:10.71,0:03:13.54,Song,,0,0,0,,♪ A drive through this transient world ♪
+Dialogue: 0,0:03:13.54,0:03:16.00,Song,,0,0,0,,♪ The wind blows off our shoulders ♪
+Dialogue: 0,0:03:16.00,0:03:19.21,Song,,0,0,0,,♪ Our headlights guide the way ♪
+Dialogue: 0,0:03:19.21,0:03:21.88,Song,,0,0,0,,♪ You'll be surprised how popular you are ♪
+Dialogue: 0,0:03:21.88,0:03:24.72,Song,,0,0,0,,♪ Get out there tonight ♪
+Dialogue: 0,0:03:24.72,0:03:27.60,Song,,0,0,0,,♪ So old bag, old bag, fly away ♪
+Dialogue: 0,0:03:27.60,0:03:30.43,Song,,0,0,0,,♪ Old man, old man, throw it away ♪
+Dialogue: 0,0:03:30.43,0:03:33.27,Song,,0,0,0,,♪ Forget about the circle of life, ♪
+Dialogue: 0,0:03:33.27,0:03:36.15,Song,,0,0,0,,♪ Every last rumor from the Metro tramway ♪
+Dialogue: 0,0:03:36.15,0:03:39.40,Song,,0,0,0,,♪ The youngins' might have the age, but they've got nothing on you ♪
+Dialogue: 0,0:03:39.40,0:03:41.65,Song,,0,0,0,,♪ Let's get out there and make some noise ♪
+Dialogue: 0,0:03:41.65,0:03:44.49,Song,,0,0,0,,♪ So old bag, old bag, fly away ♪
+Dialogue: 0,0:03:44.49,0:03:47.28,Song,,0,0,0,,♪ Old man, old man, throw it away ♪
+Dialogue: 0,0:03:47.28,0:03:50.20,Song,,0,0,0,,♪ So old bag, old bag, fly away ♪
+Dialogue: 0,0:03:50.20,0:03:53.04,Song,,0,0,0,,♪ Old man, old man, throw it away ♪
+Dialogue: 0,0:03:53.04,0:03:56.25,Song,,0,0,0,,♪ I'm floating, I like it, gimme, gimme ♪
+Dialogue: 0,0:03:56.25,0:03:58.55,Song,,0,0,0,,♪ The delusional boogie-woogie ♪
+Dialogue: 0,0:04:02.72,0:04:04.80,Main,,0,0,0,,I'll have Moongaze Soba.
+Dialogue: 0,0:04:15.94,0:04:17.27,Main,,0,0,0,,Excuse me,
+Dialogue: 0,0:04:17.27,0:04:19.36,Main,,0,0,0,,would you mind putting the egg on first?
+Dialogue: 0,0:04:22.78,0:04:25.11,Main,,0,0,0,,Could you please pour over the top?
+Dialogue: 0,0:04:32.29,0:04:34.37,Main,,0,0,0,,Now isn't this a sight?
+Dialogue: 0,0:04:34.75,0:04:36.25,Main,,0,0,0,,How lame.
+Dialogue: 0,0:04:36.25,0:04:37.75,Main,,0,0,0,,It's only soba.
+Dialogue: 0,0:04:53.68,0:04:58.94,Narrator,,0,0,0,,Kiichi Inukai, the leading investigator in the world of Tachigui.
+Dialogue: 0,0:04:58.94,0:05:04.82,Narrator,,0,0,0,,In his case studies of "Moongaze Ginji" in his\Nbook "Genealogy on the Discontinuous Line",
+Dialogue: 0,0:05:04.82,0:05:07.95,Narrator,,0,0,0,,he proposes that the very essence of the\Ncharacter Moongaze Ginji is aptly expressed
+Dialogue: 0,0:05:07.95,0:05:12.49,Narrator,,0,0,0,,in what can be seen as the crux\Nof the matter, the "sermon".
+Dialogue: 0,0:05:12.49,0:05:14.87,Narrator,,0,0,0,,He suggests his unique perspective on the matter.
+Dialogue: 0,0:05:14.87,0:05:17.54,Narrator,,0,0,0,,So then, what is a "sermon"?
+Dialogue: 0,0:05:17.54,0:05:20.50,Narrator,,0,0,0,,Sermon
+Dialogue: 0,0:05:21.21,0:05:26.80,Narrator,,0,0,0,,This is the valuable accomplishment\Nof heretical folklorist Kiichi Inukai,
+Dialogue: 0,0:05:26.80,0:05:31.72,Narrator,,0,0,0,,through his vigorous, perhaps even reckless, fieldwork.
+Dialogue: 0,0:05:31.72,0:05:36.64,Narrator,,0,0,0,,It was also the technology used as the\Nbasis of their so-called schemes.
+Dialogue: 0,0:05:37.44,0:05:38.56,Main,,0,0,0,,How lame.
+Dialogue: 0,0:05:39.35,0:05:41.36,Main,,0,0,0,,It's only soba.
+Dialogue: 0,0:05:42.19,0:05:44.19,Narrator,,0,0,0,,“It's only soba,"
+Dialogue: 0,0:05:44.19,0:05:48.20,Narrator,,0,0,0,,coming from the person who cooked it, of all people.
+Dialogue: 0,0:05:48.66,0:05:51.20,Narrator,,0,0,0,,From a situation that could\Nalmost be described as desperate,
+Dialogue: 0,0:05:51.20,0:05:54.74,Narrator,,0,0,0,,how will Ginji carry out his scheme?
+Dialogue: 0,0:05:56.79,0:06:01.25,Narrator,,0,0,0,,Closing time isn't unique to soba restaurants,\Nit happens in just about all of them.
+Dialogue: 0,0:06:01.25,0:06:05.34,Narrator,,0,0,0,,That special moment when signs get\Nbrought in the shop, the curtains close,
+Dialogue: 0,0:06:05.34,0:06:08.59,Narrator,,0,0,0,,and workers clean the inside of\Nthe store and prepare for the next day.
+Dialogue: 0,0:06:08.59,0:06:11.43,Narrator,,0,0,0,,A nodal point, so to speak.
+Dialogue: 0,0:06:11.43,0:06:14.97,Narrator,,0,0,0,,The transition point marking the move from time\Nspent in conversing with customers to a monologue.
+Dialogue: 0,0:06:14.97,0:06:19.64,Narrator,,0,0,0,,Nights of introspective solitude that\Nevery person experiences in their lives,
+Dialogue: 0,0:06:20.19,0:06:23.02,Narrator,,0,0,0,,it's a time that crosses the boundary\Ninto "proper time."
+Dialogue: 0,0:06:23.73,0:06:25.57,Narrator,,0,0,0,,Customers who visit during this in-between period,
+Dialogue: 0,0:06:25.57,0:06:30.66,Narrator,,0,0,0,,the "marebito" as they're known in folklore,\Nare also likely to leave a deep impression.
+Dialogue: 0,0:06:31.20,0:06:35.83,Narrator,,0,0,0,,Ginji's approach also taps into\Nthe same psychological sensitivity.
+Dialogue: 0,0:06:35.83,0:06:40.79,Narrator,,0,0,0,,First, he breaks down the barrier that is the\Nshopkeeper's sham of a businessman persona.
+Dialogue: 0,0:06:40.79,0:06:48.84,Narrator,,0,0,0,,Besides, his performance makes his\Nexistence appear bigger than it already is.
+Dialogue: 0,0:06:49.38,0:06:51.68,Narrator,,0,0,0,,Kamamushou is a shame on a soba restaurant.
+Dialogue: 0,0:06:51.68,0:06:55.47,Narrator,,0,0,0,,How will he deal with serving the final bowl?
+Dialogue: 0,0:06:55.47,0:07:00.31,Narrator,,0,0,0,,Closing time represents a shop's business\Npolicy, the craftsman's preparedness.
+Dialogue: 0,0:07:00.31,0:07:05.48,Narrator,,0,0,0,,To get a little grandiose, it's even a chance for\Na soba shop's ideology to be called into question.
+Dialogue: 0,0:07:05.48,0:07:11.03,Narrator,,0,0,0,,There was no way that Ginji, who appeared as\Nif aiming for this very moment, didn't know this.
+Dialogue: 0,0:07:11.03,0:07:13.16,Narrator,,0,0,0,,One more thing...
+Dialogue: 0,0:07:13.53,0:07:18.29,Narrator,,0,0,0,,Soba, said to have reached perfection as\Nfood for the masses during the Edo period,
+Dialogue: 0,0:07:18.29,0:07:21.83,Narrator,,0,0,0,,shared a deep connection with temples\Nover the course of its popularization.
+Dialogue: 0,0:07:21.83,0:07:25.42,Narrator,,0,0,0,,A type of cuisine that sucks up\Nmist and eats pine needles,
+Dialogue: 0,0:07:25.42,0:07:27.88,Narrator,,0,0,0,,it honors the state of mind experienced\Nwhile at a mountain temple.
+Dialogue: 0,0:07:27.88,0:07:33.76,Narrator,,0,0,0,,In other words, one's mindset when\Nenvisioning a landscape is key to painting it.
+Dialogue: 0,0:07:33.76,0:07:37.01,Narrator,,0,0,0,,A sermon that was, indeed, a laughing stock at the time,
+Dialogue: 0,0:07:37.01,0:07:42.10,Narrator,,0,0,0,,it would be hard for future generations to believe.
+Dialogue: 0,0:07:42.10,0:07:46.31,Narrator,,0,0,0,,He dared go do this on the black market,\Nthe headquarters of desire and naturalism.
+Dialogue: 0,0:07:46.31,0:07:50.99,Narrator,,0,0,0,,But Ginji did in fact dare to face the challenge.
+Dialogue: 0,0:07:50.99,0:07:54.20,Main,,0,0,0,,In a world full of mixtures and substitutes,
+Dialogue: 0,0:07:54.20,0:07:58.12,Main,,0,0,0,,it's precisely because of those substitutes\Nthat we seek scenery from those "substitutes."
+Dialogue: 0,0:07:58.12,0:08:01.02,Title,,0,0,0,,{\pos(965,430)}Scenery
+Dialogue: 0,0:08:01.12,0:08:05.54,Main,,0,0,0,,How lame! It's only soba!
+Dialogue: 0,0:08:05.54,0:08:08.38,Narrator,,0,0,0,,It was in fact, only soba.
+Dialogue: 0,0:08:08.38,0:08:10.55,Narrator,,0,0,0,,Ginji certainly muttered something along those lines.
+Dialogue: 0,0:08:10.55,0:08:12.76,Narrator,,0,0,0,,And he would have added this as well.
+Dialogue: 0,0:08:12.76,0:08:17.64,Narrator,,0,0,0,,A fact that can almost certainly be\Nreferred to as a confident guess.
+Dialogue: 0,0:08:17.64,0:08:20.56,Narrator,,0,0,0,,"It's just soba, and with a whole lot mixed in.
+Dialogue: 0,0:08:20.56,0:08:23.73,Narrator,,0,0,0,,No, it's a substitute for the mixture itself.
+Dialogue: 0,0:08:23.73,0:08:27.31,Narrator,,0,0,0,,Even so..." Ginji continued.
+Dialogue: 0,0:08:27.31,0:08:30.48,Narrator,,0,0,0,,"A pretty good sight, don't you think?"
+Dialogue: 0,0:08:31.07,0:08:34.86,Narrator,,0,0,0,,Did he brush it aside with an "I suppose you're\Nright" or snort without saying a word?
+Dialogue: 0,0:08:34.86,0:08:38.20,Narrator,,0,0,0,,The shopkeeper's reply was unimportant, at any rate.
+Dialogue: 0,0:08:38.20,0:08:42.91,Narrator,,0,0,0,,What matters is that Ginji tore apart\Nthe magnificent scenery in his bowl.
+Dialogue: 0,0:08:42.91,0:08:47.58,Narrator,,0,0,0,,He devoured everything, down to the last drop of broth.
+Dialogue: 0,0:08:52.59,0:08:54.63,Narrator,,0,0,0,,No matter what kind of scene it may be,
+Dialogue: 0,0:08:54.63,0:08:59.68,Narrator,,0,0,0,,the reason it shines brilliantly is\Nbecause it disappears in an instant.
+Dialogue: 0,0:08:59.68,0:09:04.52,Narrator,,0,0,0,,That moment vividly remains as an enduring\Nimage in the mind of the beholder.
+Dialogue: 0,0:09:05.23,0:09:07.90,Narrator,,0,0,0,,When we reinforce those memories,
+Dialogue: 0,0:09:07.90,0:09:11.98,Narrator,,0,0,0,,it's only through the power of words that we can\Nmake them shine brighter than what they really are.
+Dialogue: 0,0:09:11.98,0:09:15.11,Narrator,,0,0,0,,And occasionally even bring out a brilliance beyond reality.
+Dialogue: 0,0:09:27.33,0:09:31.34,Narrator,,0,0,0,,The soba could be pure, it could be mixed,\Nit still falls in the same valley river water,
+Dialogue: 0,0:09:31.34,0:09:35.51,Narrator,,0,0,0,,the wintry wind fiercely blows over both\Nthe fallen ginkgo leaves and dog feces.
+Dialogue: 0,0:09:35.51,0:09:40.10,Narrator,,0,0,0,,Defy the shifting tides of the world, fight the\Ncurrent with your own might, overcome it,
+Dialogue: 0,0:09:40.10,0:09:45.06,Narrator,,0,0,0,,and the ideal port of the spring sea may welcome\Nyou with the warmth of a loving mother.
+Dialogue: 0,0:09:45.06,0:09:50.48,Narrator,,0,0,0,,Fail, and you've no choice but to once again sink again\Nalongside the country that had once perished.
+Dialogue: 0,0:09:50.48,0:09:53.27,Narrator,,0,0,0,,If a nation becomes strong through\Nthe self-awareness of its people,
+Dialogue: 0,0:09:53.27,0:09:57.11,Narrator,,0,0,0,,then a soba shop can only improve\Nthrough its own self-awareness.
+Dialogue: 0,0:09:57.11,0:10:01.49,Narrator,,0,0,0,,The sword that searches through the darkness,\Nthrough the winds that die down in the east and west,
+Dialogue: 0,0:10:01.49,0:10:04.49,Narrator,,0,0,0,,it asks for someone to scream, give\Nit the encouragement to go south.
+Dialogue: 0,0:10:04.49,0:10:06.83,Narrator,,0,0,0,,It will charge a horse into a fortified stronghold.
+Dialogue: 0,0:10:11.08,0:10:17.34,Narrator,,0,0,0,,Through Ginji's own performance, by keeping\Nthe moment that "scenery" appeared to himself,
+Dialogue: 0,0:10:17.34,0:10:19.88,Narrator,,0,0,0,,As far as that "scenery" is concerned,
+Dialogue: 0,0:10:19.88,0:10:25.60,Narrator,,0,0,0,,he withheld to himself the power of words,\Nwhich could almost be called unlimited.
+Dialogue: 0,0:10:26.93,0:10:31.23,Narrator,,0,0,0,,Ginji's peculiar technique is akin to a\Nsalesman who swindles a customer,
+Dialogue: 0,0:10:31.23,0:10:35.32,Narrator,,0,0,0,,but the method of deception\Nwhere you conceal the story itself
+Dialogue: 0,0:10:35.32,0:10:39.49,Narrator,,0,0,0,,and increase the intensity of\Nthe sermon originated with Ginji.
+Dialogue: 0,0:10:40.20,0:10:47.25,Narrator,,0,0,0,,If you fall into his scheme, you'll find that what he's\Nsaying is simple. A clear, sound argument.
+Dialogue: 0,0:10:47.25,0:10:51.71,Narrator,,0,0,0,,Suffice it to say, it's an irrefutable sermon.
+Dialogue: 0,0:10:55.67,0:10:59.97,Narrator,,0,0,0,,If a conclusion that seems valid from\Nall points of view is discredited,
+Dialogue: 0,0:10:59.97,0:11:05.97,Narrator,,0,0,0,,whether or not it's valid, it will cross\Nthe horizon and carry its own value.
+Dialogue: 0,0:11:05.97,0:11:11.73,Narrator,,0,0,0,,In fact, values are further reinforced\Nby their distinctiveness.
+Dialogue: 0,0:11:12.48,0:11:17.11,Narrator,,0,0,0,,The essence of Moongaze Ginji:\Nvalue that differs from profit.
+Dialogue: 0,0:11:17.11,0:11:21.15,Narrator,,0,0,0,,Inukai called it "enlightenment."
+Dialogue: 0,0:11:21.15,0:11:24.12,Narrator,,0,0,0,,Enlightenment
+Dialogue: 0,0:11:24.99,0:11:29.62,Narrator,,0,0,0,,The distinction between the naturalists\Nsquirming on the black market and Ginji
+Dialogue: 0,0:11:29.62,0:11:34.46,Narrator,,0,0,0,,was that he didn't seek profit through to the end.
+Dialogue: 0,0:11:34.46,0:11:41.59,Narrator,,0,0,0,,I dare say it can only be described as absolute\Nenlightenment in its postwar form.
+Dialogue: 0,0:11:42.55,0:11:46.35,Narrator,,0,0,0,,Ginji's realization of "a scene possible with substitutes"...
+Dialogue: 0,0:11:46.35,0:11:52.44,Narrator,,0,0,0,,There's a never-ending interest in the\Nexperiences he passed through during the war
+Dialogue: 0,0:11:52.44,0:11:54.73,Narrator,,0,0,0,,that served as the basis for his "scene."
+Dialogue: 0,0:11:54.73,0:11:59.32,Narrator,,0,0,0,,However, as Inukai himself recalls,
+Dialogue: 0,0:11:59.32,0:12:03.53,Narrator,,0,0,0,,it is now lost to the darkness of history\Nand there is no longer any way to know.
+Dialogue: 0,0:12:04.11,0:12:09.95,Narrator,,0,0,0,,All we know is the intense passion\Nthat Ginji had for the "scene."
+Dialogue: 0,0:12:10.54,0:12:14.50,Narrator,,0,0,0,,Those who know him all say the same thing.
+Dialogue: 0,0:12:14.50,0:12:20.51,Sign,,0,0,0,,{\pos(967,350)}For as much as he's talking to me,\NI don't know who he is
+Dialogue: 0,0:12:21.51,0:12:28.93,Narrator,,0,0,0,,Inukai's depiction of Ginji would likely greatly betray\Nthe "hero of evil" impression that is commonly known.
+Dialogue: 0,0:12:29.85,0:12:35.40,Narrator,,0,0,0,,That same kind of embellishment and dramatization was\Nalso applied to the existence of the Tachigui Masters,
+Dialogue: 0,0:12:35.40,0:12:40.28,Narrator,,0,0,0,,and it's therefore also true that their existence\Nhas been passed down through the generations.
+Dialogue: 0,0:12:42.07,0:12:44.99,Narrator,,0,0,0,,Each person who recites their story\Nspeaks differently of Ginji's appearance.
+Dialogue: 0,0:12:44.99,0:12:51.45,Narrator,,0,0,0,,Some say he's a tall, lean old man who\Nwears a jet black double cloak.
+Dialogue: 0,0:12:51.45,0:13:00.00,Sign,,0,0,0,,Moongaze Ginji
+Dialogue: 0,0:12:51.87,0:12:56.25,Narrator,,0,0,0,,And then there are those who say he's an upright\Nman who deeply lowers the brim of a military cap,
+Dialogue: 0,0:12:56.25,0:13:00.00,Narrator,,0,0,0,,eyes unseen, dressed in a military police cloak.
+Dialogue: 0,0:13:00.42,0:13:05.51,Narrator,,0,0,0,,Some identified him as a worldly\Nman who worships Shennong.
+Dialogue: 0,0:13:05.51,0:13:10.39,Narrator,,0,0,0,,Others say he's from a line of hermits, achieving\Nenlightenment through a westward journey.
+Dialogue: 0,0:13:10.39,0:13:15.77,Sign,,0,0,0,,{\pos(1566,10)}Serialized manga:\NThe Manchurian Dawn,\Nby Nitei Tsushioya
+Dialogue: 0,0:13:10.39,0:13:15.77,Sign,,0,0,0,,{\pos(337,402)}Sign: Reunited with\Nyoung Mamorou\Nonce again
+Dialogue: 0,0:13:10.72,0:13:12.97,Narrator,,0,0,0,,And then there are those who\Ntriumphantly exclaim that he's a spy
+Dialogue: 0,0:13:12.97,0:13:15.18,Narrator,,0,0,0,,from the old South Manchuria Railway's\Ninvestigation department.
+Dialogue: 0,0:13:15.77,0:13:19.94,Narrator,,0,0,0,,However, not only are details\Nof Ginji's birth unknown,
+Dialogue: 0,0:13:19.94,0:13:23.65,Narrator,,0,0,0,,but even his whereabouts before\Nand during the war is unknown.
+Dialogue: 0,0:13:23.65,0:13:29.57,Narrator,,0,0,0,,There was no data that accurately conveyed\Nhis movements in the postwar period.
+Dialogue: 0,0:13:30.16,0:13:45.17,Sign,,0,0,0,,{\pos(969,82)}Soba               Udon
+Dialogue: 0,0:13:30.16,0:13:45.17,Sign,,0,0,0,,{\pos(1505,996)}From "The Red Spectacles"
+Dialogue: 0,0:13:30.83,0:13:32.54,Narrator,,0,0,0,,According to Inukai,
+Dialogue: 0,0:13:32.54,0:13:36.37,Narrator,,0,0,0,,“If I dare state what I believe Ginji to be,
+Dialogue: 0,0:13:36.37,0:13:44.38,Narrator,,0,0,0,,the only certain thing about him is that he is not\Nincluded in the population count of the country whatsoever."
+Dialogue: 0,0:13:49.89,0:13:55.06,Narrator,,0,0,0,,Finally, let me briefly touch on the theory\Nthat Moongaze Ginji was armed.
+Dialogue: 0,0:13:55.06,0:13:57.56,Narrator,,0,0,0,,In conflicts involving the street vendor union,
+Dialogue: 0,0:13:57.56,0:14:02.77,Narrator,,0,0,0,,and amidst brawls with the postwar hoodlums\Nthat occasionally involved the GHQ,
+Dialogue: 0,0:14:02.77,0:14:06.94,Narrator,,0,0,0,,there exists a theory that the individual who gained\Nfame for his bravery, known as "Silver Mozel",
+Dialogue: 0,0:14:06.94,0:14:10.07,Narrator,,0,0,0,,is in fact the same person as Ginji.
+Dialogue: 0,0:14:10.62,0:14:17.04,Narrator,,0,0,0,,The "Mauser Automatic Pistol," also known as the Mauser\NMilitary C96, which this person is believed to have owned,
+Dialogue: 0,0:14:17.46,0:14:22.92,Narrator,,0,0,0,,has become a compelling piece of evidence for the so-called\N"Moongaze Ginji, the Manchurian Bandit" theory.
+Dialogue: 0,0:14:23.29,0:14:27.26,Narrator,,0,0,0,,However, considering the circumstances at the time,\Nwhen civilian armament was not uncommon,
+Dialogue: 0,0:14:27.26,0:14:30.01,Narrator,,0,0,0,,it's difficult to say that it's a convincing piece of evidence,
+Dialogue: 0,0:14:30.01,0:14:35.39,Narrator,,0,0,0,,and indeed, the number of people who support\Nthis theory remains small even to this day.
+Dialogue: 0,0:14:37.27,0:14:43.48,Narrator,,0,0,0,,In any case, the postwar concept of "Scenery Through\NSubstitutes", which Inukai called "enlightenment",
+Dialogue: 0,0:14:43.48,0:14:51.24,Narrator,,0,0,0,,would later leave a small trace in the practice of Tachigui\NMasters in the world of fast food and junk food,
+Dialogue: 0,0:14:51.24,0:14:56.95,Narrator,,0,0,0,,but the black market itself, where he made his mark,\Ndisappeared along with the country's economic revitalization.
+Dialogue: 0,0:14:57.54,0:15:04.09,Narrator,,0,0,0,,And eventually, a "scenery" drastically different\Nfrom what Ginji envisioned will come to the fore.
+Dialogue: 0,0:15:04.38,0:15:09.80,Narrator,,0,0,0,,His enlightenment took form in a more aggressive\Npractice known as "information dissemination,"
+Dialogue: 0,0:15:09.80,0:15:12.76,Narrator,,0,0,0,,embodied by a figure poised for propaganda.
+Dialogue: 0,0:15:12.76,0:15:16.93,Narrator,,0,0,0,,It would be passed on to a beautiful female Tachigui Master.
+Dialogue: 0,0:15:33.36,0:15:35.07,Narrator,,0,0,0,,The 1960s.
+Dialogue: 0,0:15:35.07,0:15:40.33,Narrator,,0,0,0,,Due to the postwar economic recovery accelerated\Nby the so-called "Korean Special Procurement,"
+Dialogue: 0,0:15:40.33,0:15:42.71,Narrator,,0,0,0,,the black market disappeared.
+Dialogue: 0,0:15:42.71,0:15:48.05,Narrator,,0,0,0,,What was the state of society like during the times\Nwhere Moongaze Ginji became a mythical figure?
+Dialogue: 0,0:15:49.59,0:15:54.72,Narrator,,0,0,0,,In February 1954, NHK and Nippon Television\Nbroadcasted a match over three days,
+Dialogue: 0,0:15:54.72,0:15:58.81,Narrator,,0,0,0,,between the Sharp Brothers and\Nthe team of Rikidozan and Kimura,
+Dialogue: 0,0:15:58.81,0:16:02.31,Narrator,,0,0,0,,marking the beginning of the\Ngolden age of professional wrestling.
+Dialogue: 0,0:16:02.48,0:16:05.86,Narrator,,0,0,0,,The following year, 1958, on December 23rd,
+Dialogue: 0,0:16:05.86,0:16:10.69,Narrator,,0,0,0,,there was a ceremony commemorating\Nthe completion of the 333 meter tall Tokyo Tower.
+Dialogue: 0,0:16:11.19,0:16:15.32,Narrator,,0,0,0,,The following November 4th saw the first\Nrecorded case of suicide by jumping from the tower.
+Dialogue: 0,0:16:15.32,0:16:20.29,Narrator,,0,0,0,,Rumors that the tower was tilting\Ncirculated immediately after its completion,
+Dialogue: 0,0:16:20.29,0:16:24.25,Main,,0,0,0,,but the Metropolitan Architecture Bureau determined\Nthese to be false based on mechanical measurements.
+Dialogue: 0,0:16:24.25,0:16:31.21,Sign,,0,0,0,,A miniature atomic heat ray gun was unable to be obtained,\Nso a Markalite F.A.H.P. is being used as a substitute.
+Dialogue: 0,0:16:25.04,0:16:29.88,Narrator,,0,0,0,,Incidentally, it was a few years later\Nthat Mothra hung his cocoon up.
+Dialogue: 0,0:16:31.42,0:16:34.88,Narrator,,0,0,0,,An unprecedented hula hoop craze swept\Nthrough the streets,
+Dialogue: 0,0:16:34.88,0:16:39.35,Narrator,,0,0,0,,leading to a succession of boys with ruptured\Nstomachs and girls suffering from ovarian rupture.
+Dialogue: 0,0:16:40.35,0:16:47.90,Narrator,,0,0,0,,On November 13th, 1958, a burglar known as "Satan's Claw"\Nwas arrested on the spot for breaking and entering,
+Dialogue: 0,0:16:42.52,0:16:48.48,Sign,,0,0,0,,Phantom Thief "Satan's Claw"\NVillain from TV appears
+Dialogue: 0,0:16:47.90,0:16:52.44,Narrator,,0,0,0,,and there was the "Deluxe Meke-Meke Gang"\Nthe following year, on June 24th, 1959.
+Dialogue: 0,0:16:48.48,0:16:52.44,Sign,,0,0,0,,Deluxe Meke-Meke Gang Apprehended Gang\Nmade profit of roughly 60 million yen
+Dialogue: 0,0:16:52.44,0:16:56.99,Sign,,0,0,0,,Phantom Thieves Caught Putting\Non their masks in the market...
+Dialogue: 0,0:16:52.78,0:16:56.61,Narrator,,0,0,0,,And later that year on September 5th,\Nthe "Phantom Thieves" were arrested.
+Dialogue: 0,0:16:56.99,0:17:03.58,Sign,,0,0,0,,{\pos(478,46)}Seven People Gone for Vacation\NBusy Parliament Members Trip
+Dialogue: 0,0:16:56.99,0:17:03.58,Sign,,0,0,0,,{\pos(1533,46)}Mihoro Sirloin Yamato\NCans Exposed Actually\NContained Whale
+Dialogue: 0,0:16:56.99,0:17:01.24,Narrator,,0,0,0,,This year saw Mihoro Sirloin Yamato\Nexposed for producing fake beef cans,
+Dialogue: 0,0:17:01.24,0:17:03.58,Narrator,,0,0,0,,and many other counterfeit foods were also exposed.
+Dialogue: 0,0:17:03.58,0:17:07.54,Narrator,,0,0,0,,And as if to cap it all off, on May 22nd, 1963,
+Dialogue: 0,0:17:07.54,0:17:10.00,Narrator,,0,0,0,,a cleaning vehicle slipped on the city tram rails
+Dialogue: 0,0:17:10.00,0:17:14.22,Narrator,,0,0,0,,and crashed into a soba restaurant named "Issa-an"\Non Meiji-Dori in Shibuya, causing serious damage.
+Dialogue: 0,0:17:15.01,0:17:19.14,Narrator,,0,0,0,,Peaking with the turmoil over the Japan-U.S.\NMutual Security Treaty in 1960,
+Dialogue: 0,0:17:19.14,0:17:23.39,Narrator,,0,0,0,,often referred to as "The '60 Anpo Protests."
+Dialogue: 0,0:17:23.39,0:17:27.56,Narrator,,0,0,0,,The social climate was indeed in a state of great turmoil.
+Dialogue: 0,0:17:29.65,0:17:33.15,Sign,,0,0,0,,Nagatacho Station
+Dialogue: 0,0:17:36.99,0:17:38.11,Main,,0,0,0,,Welcome.
+Dialogue: 0,0:17:44.29,0:17:47.04,Main,,0,0,0,,Ketsune, with soba.
+Dialogue: 0,0:17:47.83,0:17:48.96,Main,,0,0,0,,Here you go.
+Dialogue: 0,0:17:50.54,0:17:52.42,Main,,0,0,0,,I'd love a croquette, too.
+Dialogue: 0,0:17:53.84,0:17:56.80,Narrator,,0,0,0,,The Fox always appears in the early afternoon,
+Dialogue: 0,0:17:57.34,0:18:01.55,Narrator,,0,0,0,,She appear alongside the signpost time,\Nthe most critical time for soba restaurants,
+Dialogue: 0,0:18:01.55,0:18:04.72,Main,,0,0,0,,"Abura-age" - Twice-fried tofu, added\Nas a topping to make Kitsune Udon.
+Dialogue: 0,0:18:01.55,0:18:04.72,Narrator,,0,0,0,,and as if by routine, she always requests Abura-age.
+Dialogue: 0,0:18:06.31,0:18:09.69,Narrator,,0,0,0,,While it is speculated that foxes typically\Ntransform into beautiful women,
+Dialogue: 0,0:18:09.69,0:18:12.06,Narrator,,0,0,0,,this woman is a breathtaking beauty\Nin the truest sense of the word.
+Dialogue: 0,0:18:12.94,0:18:17.11,Narrator,,0,0,0,,This fox is named "Foxy Croquette Ogin."
+Dialogue: 0,0:18:18.24,0:18:20.07,Main,,0,0,0,,The hell are you?
+Dialogue: 0,0:18:20.07,0:18:21.74,Main,,0,0,0,,Who are you talking to?
+Dialogue: 0,0:18:22.16,0:18:24.08,Main,,0,0,0,,You, with your croquettes in your Ketsune soba.
+Dialogue: 0,0:18:24.08,0:18:29.12,Main,,0,0,0,,You downed two bowls as easy as countin'\N1-2-3, with no intention of paying.
+Dialogue: 0,0:18:29.12,0:18:31.63,Main,,0,0,0,,Yer' like one of those Furuneko, a cretin\Nwith no hair on your stomach
+Dialogue: 0,0:18:31.63,0:18:33.29,Main,,0,0,0,,who spends thousands of years in the sea and mountains.
+Dialogue: 0,0:18:42.47,0:18:44.97,Narrator,,0,0,0,,She deflects the master's barrage of questions,
+Dialogue: 0,0:18:44.97,0:18:48.68,Narrator,,0,0,0,,licked the chopsticks she just used to eat her soba,
+Dialogue: 0,0:18:48.68,0:18:52.69,Narrator,,0,0,0,,and places them back in her hair,\Nwith a wonderful smile on her crimson lips.
+Dialogue: 0,0:18:52.69,0:18:54.57,Narrator,,0,0,0,,There is a saying that women appear\Nmore beautiful during the cherry blossoms,
+Dialogue: 0,0:18:54.57,0:18:56.61,Narrator,,0,0,0,,or when viewed in dim light,\Nor from afar, or under an umbrella,
+Dialogue: 0,0:18:56.61,0:18:59.32,Narrator,,0,0,0,,so even an unrefined woman\Ncan sometimes appear beautiful.
+Dialogue: 0,0:18:59.32,0:19:02.87,Narrator,,0,0,0,,But this woman's beauty was undeniably the real deal.
+Dialogue: 0,0:19:02.87,0:19:07.08,Narrator,,0,0,0,,"What a beaut" he thought, his heart throbbing.
+Dialogue: 0,0:19:07.08,0:19:11.96,Narrator,,0,0,0,,He wanted to punish her, he was so prepared\Nto, but she never let her guard down.
+Dialogue: 0,0:19:13.13,0:19:15.88,Narrator,,0,0,0,,Ogin betrayed her birthplace,\Nleaving a malicious gift behind.
+Dialogue: 0,0:19:15.88,0:19:20.17,Narrator,,0,0,0,,With no place to rest her soul, she knows that in the\Nend, she'll be part of the city's waste, unwanted.
+Dialogue: 0,0:19:20.17,0:19:22.51,Narrator,,0,0,0,,Unlike women in the real world,
+Dialogue: 0,0:19:22.51,0:19:24.64,Narrator,,0,0,0,,Tachigui women only have life when they're young.
+Dialogue: 0,0:19:24.64,0:19:27.85,Narrator,,0,0,0,,"Let's cut the chit chat here, we'll meet\Nagain should our paths ever cross.
+Dialogue: 0,0:19:27.85,0:19:28.93,Narrator,,0,0,0,,Ta-ta for now."
+Dialogue: 0,0:19:28.93,0:19:31.39,Narrator,,0,0,0,,She retreats, gradually stepping back,
+Dialogue: 0,0:19:31.39,0:19:35.06,Narrator,,0,0,0,,And after seven steps, turns on her\Nheel and turns her back on the master.
+Dialogue: 0,0:19:35.06,0:19:40.57,Narrator,,0,0,0,,Ogin leaves under the setting sun,\Nher hair fluttering in the city wind.
+Dialogue: 0,0:19:38.61,0:19:51.54,Sign,,0,0,0,,Nagatacho
+Dialogue: 0,0:19:40.57,0:19:45.37,Narrator,,0,0,0,,"She sure was in a mood,"\Nthe master muttered unconsciously.
+Dialogue: 0,0:19:45.37,0:19:50.62,Narrator,,0,0,0,,He could see Ogin and the parliament\Nbuilding far away, spread all across the road.
+Dialogue: 0,0:19:53.00,0:19:59.30,Narrator,,0,0,0,,Anecdotes that led Inukai Kiichi to declare,\N"They've been retold over and over again."
+Dialogue: 0,0:19:59.30,0:20:06.51,Narrator,,0,0,0,,They're too numerous to count, from readings\Nand lectures to theater companies and anime.
+Dialogue: 0,0:20:06.51,0:20:16.48,Sign,,0,0,0,,The Evil Spirit of the Fox Lady
+Dialogue: 0,0:20:07.18,0:20:12.73,Narrator,,0,0,0,,Typically, in narratives about criminals,\Nrebels, and so-called outsiders,
+Dialogue: 0,0:20:12.73,0:20:18.15,Narrator,,0,0,0,,it's common for descriptions of their\Nappearance to display a subjective bias.
+Dialogue: 0,0:20:18.15,0:20:23.65,Narrator,,0,0,0,,Yet the personality of a character like "Foxy Croquette\NOgin", with her exceptional presence,
+Dialogue: 0,0:20:23.65,0:20:30.45,Narrator,,0,0,0,,can be easily inferred from the extreme frequency with\Nwhich she appears in descriptions and discourse.
+Dialogue: 0,0:20:26.45,0:20:36.42,Sign,,0,0,0,,Foxy Croquette Ogin
+Dialogue: 0,0:20:31.20,0:20:36.25,Narrator,,0,0,0,,Also historically, it is plausible to speculate\Nthat many beautiful people existed
+Dialogue: 0,0:20:36.25,0:20:42.13,Narrator,,0,0,0,,in the lineage of vagabonds who typically\Nengaged and honed various art forms.
+Dialogue: 0,0:20:42.97,0:20:47.18,Narrator,,0,0,0,,The reasoning that "appearance\Nwas also nothing but art itself"
+Dialogue: 0,0:20:47.18,0:20:50.14,Narrator,,0,0,0,,is a problem that resonates with the thesis\Nof "commodification of gender" -
+Dialogue: 0,0:20:50.14,0:20:53.68,Narrator,,0,0,0,,the meaning of women's existence in modern times.
+Dialogue: 0,0:20:53.68,0:20:56.56,Narrator,,0,0,0,,In the discussion between Ogin and the master,
+Dialogue: 0,0:20:56.56,0:21:00.32,Narrator,,0,0,0,,it's the person who made clear use\Nof the "woman's weapon" in folklore.
+Dialogue: 0,0:21:00.32,0:21:04.74,Narrator,,0,0,0,,It was none other than the "Kitsuneken"\Ntheory that Inukai had so sharply criticized.
+Dialogue: 0,0:21:08.53,0:21:11.54,Narrator,,0,0,0,,"Kitsuneken" refers to a game where\Nplayers use both their hands
+Dialogue: 0,0:21:11.54,0:21:14.37,Narrator,,0,0,0,,to play as a fox, village leader, and\Na hunter to determine a winner.
+Dialogue: 0,0:21:14.37,0:21:17.50,Narrator,,0,0,0,,It's also known as "Shoyaken" in some regions.
+Dialogue: 0,0:21:18.25,0:21:21.75,Narrator,,0,0,0,,He proposed a game of persuasion in which\Nthe winner gets a heap of donburi
+Dialogue: 0,0:21:21.75,0:21:24.67,Narrator,,0,0,0,,and the loser must remove a piece of clothing.
+Dialogue: 0,0:21:24.67,0:21:27.80,Narrator,,0,0,0,,Kitsuneken was modified into a parlor game,
+Dialogue: 0,0:21:27.80,0:21:33.72,Narrator,,0,0,0,,which eventually led to the nickname "Fox",\Nwhich served as the main point of his theory.
+Dialogue: 0,0:21:45.90,0:21:47.91,Main,,0,0,0,,C'mere! Look at me!
+Dialogue: 0,0:21:48.20,0:21:50.16,Main,,0,0,0,,You're the prettiest woman I've ever seen!
+Dialogue: 0,0:21:53.58,0:21:55.75,Main,,0,0,0,,Thanks for sneakin' us a peak!
+Dialogue: 0,0:21:56.04,0:22:02.29,Sign,,0,0,0,,{\pos(995,242)}Morals
+Dialogue: 0,0:22:02.29,0:22:08.30,Narrator,,0,0,0,,However, while tellers were more than happy\Nto say such things, it was without a basis.
+Dialogue: 0,0:22:08.30,0:22:13.89,Narrator,,0,0,0,,Inukai dismisses it outright, citing the\Nnon-secluded nature of the soba stand.
+Dialogue: 0,0:22:26.11,0:22:27.99,Sign,,0,0,0,,{\pos(950,347)}Croquette
+Dialogue: 0,0:22:28.36,0:22:32.45,Narrator,,0,0,0,,Take a step forward from the slurping\Nof soba and devouring of croquettes,
+Dialogue: 0,0:22:32.45,0:22:37.00,Narrator,,0,0,0,,throw them into a bowl, soak them in soup,\Nand then eat them.
+Dialogue: 0,0:22:37.62,0:22:43.79,Narrator,,0,0,0,,What's important is who gave meaning\Nto its spontaneous appearance.
+Dialogue: 0,0:22:43.79,0:22:46.84,Narrator,,0,0,0,,That's the only point worth pursuing.
+Dialogue: 0,0:22:48.30,0:22:54.14,Narrator,,0,0,0,,What should be noted here is that the so-called Ketsune\Ncroquette is unique to the standing soba restaurant,
+Dialogue: 0,0:22:54.14,0:23:02.73,Narrator,,0,0,0,,and the fact that this space was a primal, distinctively\Npostwar space, unconnected to Japanese mentality.
+Dialogue: 0,0:23:03.73,0:23:10.36,Narrator,,0,0,0,,Foxy Croquette Ogin made her dignified appearance\Nin the gap between those depictions.
+Dialogue: 0,0:23:11.95,0:23:17.49,Narrator,,0,0,0,,If Moongaze Ginji's efforts were a popular revival\Nof Japanese mentality in a postwar society
+Dialogue: 0,0:23:17.49,0:23:23.33,Narrator,,0,0,0,,and a fundamental question towards the\N"cultural nation" resulting from it,
+Dialogue: 0,0:23:23.33,0:23:28.38,Narrator,,0,0,0,,then what was the new attempt\Nby Foxy Croquette Ogin?
+Dialogue: 0,0:23:30.38,0:23:38.72,Narrator,,0,0,0,,She first ordered Ketsune soba, added a croquette\Nafterwards, and soaked it in soup.
+Dialogue: 0,0:23:39.35,0:23:41.69,Narrator,,0,0,0,,There are two points of note.
+Dialogue: 0,0:23:41.69,0:23:48.86,Narrator,,0,0,0,,Firstly, it's likely that she added ingredients\Nto her Ketsune soba, rather than a plain soba.
+Dialogue: 0,0:23:50.19,0:23:57.79,Narrator,,0,0,0,,The meaning of placing a croquette in her Ketsune soba\Nreveals that Foxy Croquette Ogin is not Ogin of Ketsune soba.
+Dialogue: 0,0:23:57.79,0:24:01.66,Narrator,,0,0,0,,Her raison d'etre was the transient\Nnature of the Tachigui Master Ogin,
+Dialogue: 0,0:24:01.66,0:24:06.84,Narrator,,0,0,0,,whom spans both the traditional mentality and\Nthe preferences and tastes of the new generation.
+Dialogue: 0,0:24:06.84,0:24:10.42,Narrator,,0,0,0,,Or perhaps it was a problem relating to\Nher sphinx-like, mysterious tendencies.
+Dialogue: 0,0:24:12.22,0:24:20.18,Narrator,,0,0,0,,Her signature "I'd love a croquette, too" line needs to be\Ninterpreted symbolically within the context of the era.
+Dialogue: 0,0:24:20.81,0:24:26.90,Narrator,,0,0,0,,There may have been no financial burden associated with\Nslurping a bowl of soba on the side of the road at the time,
+Dialogue: 0,0:24:26.90,0:24:30.44,Narrator,,0,0,0,,but there was no doubt it remained\Nunfulfilling to one's soul.
+Dialogue: 0,0:24:31.28,0:24:37.12,Narrator,,0,0,0,,Even amidst the restoration, there was an\Ninsatiable stomach in the postwar period
+Dialogue: 0,0:24:37.12,0:24:44.92,Narrator,,0,0,0,,that represented concern for a country\Nwith an uncertain future.
+Dialogue: 0,0:24:46.33,0:24:53.59,Sign,,0,0,0,,Takaaki Yoshimoto\NComplete Antalogy Vol.1
+Dialogue: 0,0:24:46.75,0:24:53.59,Narrator,,0,0,0,,It was nothing short of a prearranged\Nloss, as a poet at the time detailed.
+Dialogue: 0,0:24:54.46,0:25:09.36,Titre,,0,0,0,,{\pos(868,326)}That's right, your sense of loss
+Dialogue: 0,0:24:57.46,0:25:09.36,Titre,,0,0,0,,{\pos(768,429)}is something universal.
+Dialogue: 0,0:25:00.06,0:25:09.36,Titre,,0,0,0,,{\pos(972,520)}With your tiny arms, can you embrace not just a woman,
+Dialogue: 0,0:25:03.96,0:25:09.36,Titre,,0,0,0,,{\pos(993,619)}but a landscape drowned in humiliation?
+Dialogue: 0,0:25:08.19,0:25:19.95,Song,,0,0,0,,♪ Gray petals, wet with night dew ♪
+Dialogue: 0,0:25:09.77,0:25:16.07,Narrator,,0,0,0,,What kind of landscape was Foxy Croquette\NOgin trying to embrace with her white arms?
+Dialogue: 0,0:25:16.53,0:25:18.91,Narrator,,0,0,0,,June 15th, 1960.
+Dialogue: 0,0:25:18.91,0:25:22.49,Narrator,,0,0,0,,Ogin was not seen in front of the main\Ngate of the National Parliament.
+Dialogue: 0,0:25:22.49,0:25:35.72,Song,,0,0,0,,♪ I patiently waited for his return ♪
+Dialogue: 0,0:25:22.54,0:25:25.71,Narrator,,0,0,0,,Some say they saw a beautiful\Nwoman breaking chopsticks that she pulled from her hair
+Dialogue: 0,0:25:25.71,0:25:28.71,Narrator,,0,0,0,,while hearing the news of a female student's death,
+Dialogue: 0,0:25:28.71,0:25:33.59,Narrator,,0,0,0,,Others claim they saw a woman who kept downing\Ndonburi, completely indifferent to the turmoil.
+Dialogue: 0,0:25:34.13,0:25:41.26,Narrator,,0,0,0,,The only certain thing is the fact that after that day,\NFoxy Croquette Ogin suddenly disappeared.
+Dialogue: 0,0:25:42.01,0:25:57.32,Song,,0,0,0,,♪ If I reminisce, it's sad, if I think back, it's distant, ♪
+Dialogue: 0,0:25:45.43,0:26:04.53,Titre,,0,0,0,,{\pos(1020,225)}From the gap between our hearts,
+Dialogue: 0,0:25:49.33,0:26:04.53,Titre,,0,0,0,,{\pos(1012,326)}a private railway ticket of rosy hue
+Dialogue: 0,0:25:52.33,0:26:04.53,Titre,,0,0,0,,{\pos(967,419)}appears, crumpled and worn.
+Dialogue: 0,0:25:54.93,0:26:04.53,Titre,,0,0,0,,{\pos(1001,512)}We tell ourselves, or perhaps the girls,
+Dialogue: 0,0:25:58.20,0:26:14.84,Song,,0,0,0,,♪ I want to meet his lonely eyes ♪
+Dialogue: 0,0:25:58.53,0:26:04.53,Titre,,0,0,0,,{\pos(993,608)}that we traveled far into the north
+Dialogue: 0,0:26:01.24,0:26:04.53,Titre,,0,0,0,,{\pos(933,701)}just to show them that.
+Dialogue: 0,0:26:04.75,0:26:28.42,Titre,,0,0,0,,{\pos(1025,314)}We're going to Tohoku, our beloved
+Dialogue: 0,0:26:08.75,0:26:28.42,Titre,,0,0,0,,{\pos(1044,417)}Even entwined with jealousy and envy,
+Dialogue: 0,0:26:12.25,0:26:28.42,Titre,,0,0,0,,{\pos(1044,507)}from our straitened lives, no renowned
+Dialogue: 0,0:26:16.26,0:26:28.42,Titre,,0,0,0,,{\pos(823,602)}love stories are born.
+Dialogue: 0,0:26:19.22,0:26:28.42,Titre,,0,0,0,,{\pos(1492,867)}"Tears Dry Up",\Nby Takaaki Yoshimoto
+Dialogue: 0,0:26:38.28,0:27:11.48,Sign,,0,0,0,,Poison
+Dialogue: 0,0:26:41.74,0:26:44.20,Narrator,,0,0,0,,On March 1st, 1957,
+Dialogue: 0,0:26:44.62,0:26:47.66,Narrator,,0,0,0,,The Meguro Health Center, as part\Nof their stray dog control measures,
+Dialogue: 0,0:26:47.66,0:26:51.58,Narrator,,0,0,0,,scattered "poisonous dumplings"\Ncontaining cyanide and strychnine
+Dialogue: 0,0:26:51.58,0:26:54.67,Narrator,,0,0,0,,on vacant land and roads within\Na designated area, late at night,
+Dialogue: 0,0:26:54.67,0:26:56.67,Narrator,,0,0,0,,and collected them the following morning.
+Dialogue: 0,0:26:57.05,0:27:02.18,Narrator,,0,0,0,,The dumplings were a powerful poison that could\Ninstantly kill not only dogs, but also humans if ingested.
+Dialogue: 0,0:27:02.18,0:27:08.35,Narrator,,0,0,0,,For safety purposes red caution signs were\Nplaced next to the scattered poison dumplings,
+Dialogue: 0,0:27:08.35,0:27:11.48,Narrator,,0,0,0,,and health center staff patrolled throughout the night.
+Dialogue: 0,0:27:12.10,0:28:02.11,Sign,,0,0,0,,A Contemporary History of Dogs
+Dialogue: 0,0:27:13.27,0:27:16.94,Narrator,,0,0,0,,According to lsao lmagawa's book "A Contemporary History of Dogs",
+Dialogue: 0,0:27:16.94,0:27:19.78,Narrator,,0,0,0,,the "Keeping a Dog Regulations" issued\Nin the sixth year of the Meiji era
+Dialogue: 0,0:27:19.78,0:27:25.33,Narrator,,0,0,0,,not only stipulated the obligations of the dog owner,\Nsuch as disposing of pet dogs infected with rabies,
+Dialogue: 0,0:27:25.33,0:27:30.12,Narrator,,0,0,0,,but also proclaimed that any dog that bites\Nand injures a person may be killed by anyone.
+Dialogue: 0,0:27:30.50,0:27:37.13,Narrator,,0,0,0,,The act of killing dogs in the streets was subjected\Nto harsh criticism by resident Westerners,
+Dialogue: 0,0:27:37.13,0:27:43.84,Narrator,,0,0,0,,and the Metropolitan Police Department changed its practices\Nto carry out these operations before sunrise or after sunset.
+Dialogue: 0,0:27:45.10,0:27:46.93,Narrator,,0,0,0,,History repeats itself.
+Dialogue: 0,0:27:47.26,0:27:53.44,Narrator,,0,0,0,,The extermination of dogs, from poisoning with\Ntoxic dumplings to euthanasia with carbon dioxide,
+Dialogue: 0,0:27:53.44,0:27:55.90,Narrator,,0,0,0,,always requires darkness or seclusion,
+Dialogue: 0,0:27:55.90,0:28:00.99,Narrator,,0,0,0,,and people will only come to know\Nthe results through statistical figures.
+Dialogue: 0,0:28:02.70,0:28:08.08,Narrator,,0,0,0,,When tracking the statistics related to the number\Nof dogs kept and the occurrence of rabies,
+Dialogue: 0,0:28:08.08,0:28:12.50,Narrator,,0,0,0,,for some reason, epidemics can be commonly\Nseen during the transitional periods
+Dialogue: 0,0:28:12.50,0:28:15.04,Narrator,,0,0,0,,from the Meiji era to the Taisho era,\Nand from Taisho to Showa.
+Dialogue: 0,0:28:15.04,0:28:22.13,Narrator,,0,0,0,,Contrastingly, during the ten years when the war expanded\Nfrom the Manchurian Incident to the Pacific War,
+Dialogue: 0,0:28:22.13,0:28:27.35,Narrator,,0,0,0,,The number of occurrences showed a figure that\Ncould be described as "hitting the bottom."
+Dialogue: 0,0:28:27.35,0:28:34.10,Narrator,,0,0,0,,Here, it should rather be natural to see a reflection\Nof the societal background of the time.
+Dialogue: 0,0:28:35.94,0:28:40.07,Narrator,,0,0,0,,The suffering of dogs did not end with the defeat in war,
+Dialogue: 0,0:28:40.07,0:28:46.11,Narrator,,0,0,0,,and the number of stray dogs captured in Tokyo\Nincreased again from 1963 to the following year.
+Dialogue: 0,0:28:46.95,0:28:51.83,Narrator,,0,0,0,,1964. The year of the Tokyo Olympics.
+Dialogue: 0,0:29:01.63,0:29:06.39,Narrator,,0,0,0,,Raising a new, yet barren thesis of peace and democracy,
+Dialogue: 0,0:29:06.39,0:29:08.60,Narrator,,0,0,0,,forgetting about the postwar period,
+Dialogue: 0,0:29:08.60,0:29:12.77,Narrator,,0,0,0,,and by doing so, seemingly resetting\Nthe history of the country's defeat.
+Dialogue: 0,0:29:13.48,0:29:17.19,Narrator,,0,0,0,,While harboring a faint doubt\Nabout this cunning way of thinking,
+Dialogue: 0,0:29:17.19,0:29:23.24,Narrator,,0,0,0,,people continued to pile on silent understanding\Nto escape the reality of poverty,
+Dialogue: 0,0:29:23.24,0:29:28.62,Narrator,,0,0,0,,and began to dream of a prosperous life\Nthat started to materialize before their eyes.
+Dialogue: 0,0:29:29.16,0:29:33.66,Narrator,,0,0,0,,The Tokyo Olympics, in a sense,\Nwas supposed to realize the ideal-
+Dialogue: 0,0:29:33.66,0:29:37.62,Narrator,,0,0,0,,A society that is peaceful, democratic, and affluent,
+Dialogue: 0,0:29:37.62,0:29:41.84,Narrator,,0,0,0,,and to declare this to both the domestic\Nand international community.
+Dialogue: 0,0:29:42.38,0:29:46.51,Narrator,,0,0,0,,The success of the Olympics was not an exaggeration\Nto say that not only the prestige of this country,
+Dialogue: 0,0:29:46.51,0:29:50.14,Narrator,,0,0,0,,but also that its future was at stake.
+Dialogue: 0,0:30:14.49,0:30:18.12,Narrator,,0,0,0,,The trend of the times was now difficult to change,
+Dialogue: 0,0:30:18.12,0:30:23.59,Narrator,,0,0,0,,and the systematic and thorough elimination\Nof what was postwar had begun.
+Dialogue: 0,0:30:24.46,0:30:27.84,Narrator,,0,0,0,,Lids were put on the ditches,\Nstalls were cleared out,
+Dialogue: 0,0:30:27.84,0:30:31.60,Narrator,,0,0,0,,public urination was targeted as an outrageous act...
+Dialogue: 0,0:30:32.26,0:30:36.85,Narrator,,0,0,0,,This was nothing less than a replay of\Nthe nightmare of the wartime total war system,
+Dialogue: 0,0:30:36.85,0:30:41.65,Narrator,,0,0,0,,symbolized by slogans like "we won't stop wanting\Nuntil we win" and "one hundred million fireballs."
+Dialogue: 0,0:30:42.81,0:30:48.15,Narrator,,0,0,0,,Olympic faces and catchphrases flowed\Nthrough the streets like an incantation,
+Dialogue: 0,0:30:48.15,0:30:51.87,Narrator,,0,0,0,,and pitiful sacrificial lambs, or rather,\Nstray dogs by the roadside,
+Dialogue: 0,0:30:51.87,0:30:58.12,Narrator,,0,0,0,,were once again hunted down and slaughtered\Nin the name of public health and prevention.
+Dialogue: 0,0:30:59.58,0:31:03.71,Narrator,,0,0,0,,Those without clear affiliation, and therefore\Nunable to fit into the order,
+Dialogue: 0,0:31:03.71,0:31:07.84,Narrator,,0,0,0,,were all seen as postwar elements to be eliminated,
+Dialogue: 0,0:31:08.67,0:31:13.14,Narrator,,0,0,0,,and there was no way anyone would have sympathy
+Dialogue: 0,0:31:13.14,0:31:18.93,Narrator,,0,0,0,,for stray dogs that roam aimlessly and endlessly defecate.
+Dialogue: 0,0:31:21.77,0:31:26.73,Sign,,0,0,0,,Wisdom Tooth
+Dialogue: 0,0:31:31.95,0:31:33.57,Main,,0,0,0,,Delicious...
+Dialogue: 0,0:31:33.57,0:31:35.58,Main,,0,0,0,,This is pretty good.
+Dialogue: 0,0:31:35.58,0:31:37.29,Main,,0,0,0,,It's 60 yen for a bowl.
+Dialogue: 0,0:31:37.29,0:31:39.16,Main,,0,0,0,,You've gotta pay for that upfront.
+Dialogue: 0,0:31:39.16,0:31:41.29,Main,,0,0,0,,You're using leftover soup of the day,\Nbut with these great noodles...
+Dialogue: 0,0:31:41.29,0:31:44.42,Main,,0,0,0,,Whatever it was you went through,\Nyou must have trained somewhere renowned.
+Dialogue: 0,0:31:44.42,0:31:46.04,Main,,0,0,0,,I've been through a lot.
+Dialogue: 0,0:31:46.04,0:31:49.88,Main,,0,0,0,,Nobody in their right mind would boil soba\Nin this place, at this time of the night.
+Dialogue: 0,0:31:49.88,0:31:52.88,Main,,0,0,0,,Not to mention make the damn noodles.
+Dialogue: 0,0:31:52.88,0:31:54.64,Main,,0,0,0,,You from Tokyo, sir?
+Dialogue: 0,0:31:54.64,0:31:56.47,Main,,0,0,0,,Yeah, I am.
+Dialogue: 0,0:31:57.06,0:31:58.39,Main,,0,0,0,,You a runaway?
+Dialogue: 0,0:32:00.31,0:32:01.94,Main,,0,0,0,,Can you tell me your story?
+Dialogue: 0,0:32:03.02,0:32:07.02,Narrator,,0,0,0,,According to Inukai, the "crying" in "Crying Inumaru"
+Dialogue: 0,0:32:07.02,0:32:13.32,Narrator,,0,0,0,,refers to the "Agar" that differs from the commonly referred\Nto "sob story" in terms of its formational background.
+Dialogue: 0,0:32:14.32,0:32:16.83,Narrator,,0,0,0,,One example would be arriving\Nfrom afar, relying on relatives,
+Dialogue: 0,0:32:16.83,0:32:19.66,Narrator,,0,0,0,,not knowing one's destination\Nin the aftermath of a large fire.
+Dialogue: 0,0:32:19.66,0:32:23.50,Narrator,,0,0,0,,It is about telling likely unfortunate stories\Nto fraudulently obtain people’s mercy.
+Dialogue: 0,0:32:24.21,0:32:28.50,Narrator,,0,0,0,,The essence of Inumaru's trickery\Ncan be understood as a concept
+Dialogue: 0,0:32:28.50,0:32:32.01,Narrator,,0,0,0,,similar to this "Agari", which is the\Nlivelihood of these wanderers,
+Dialogue: 0,0:32:32.01,0:32:34.26,Narrator,,0,0,0,,that's the perspective.
+Dialogue: 0,0:32:32.97,0:32:35.93,Title,,0,0,0,,{\pos(959,442)}Sanka
+Dialogue: 0,0:32:36.55,0:32:38.39,Main,,0,0,0,,Stop poking around for details.
+Dialogue: 0,0:32:38.39,0:32:40.77,Main,,0,0,0,,In short, that's my story.
+Dialogue: 0,0:32:40.77,0:32:42.77,Main,,0,0,0,,I'm asking you to tell me more.
+Dialogue: 0,0:32:42.77,0:32:44.85,Main,,0,0,0,,It's that thing in Tokyo I was just mentioning.
+Dialogue: 0,0:32:44.85,0:32:47.27,Main,,0,0,0,,It's a long one, so I'll spare you the details,
+Dialogue: 0,0:32:47.27,0:32:50.86,Main,,0,0,0,,but lives were pitted against\Neach other before I got here.
+Dialogue: 0,0:32:50.86,0:32:53.24,Main,,0,0,0,,Fire erupted, water overflowed,\Nand the wind blew.
+Dialogue: 0,0:32:53.24,0:32:56.74,Main,,0,0,0,,To put it simply, it's trickery built\Nupon the countless risked lives,
+Dialogue: 0,0:32:56.74,0:32:58.74,Main,,0,0,0,,like betting in a game of "Cho-Han."
+Dialogue: 0,0:32:58.74,0:33:01.29,Main,,0,0,0,,I'm not asking for the reasoning,\Nget to the point.
+Dialogue: 0,0:33:01.29,0:33:05.54,Main,,0,0,0,,You're the one who asked, pops!\NThat's the gist of it.
+Dialogue: 0,0:33:07.00,0:33:08.88,Main,,0,0,0,,Tokyo ain't what it used to be.
+Dialogue: 0,0:33:09.42,0:33:12.59,Main,,0,0,0,,It can be hung on a wall or a telephone pole,
+Dialogue: 0,0:33:12.59,0:33:15.13,Main,,0,0,0,,no more eating on the side of the road.
+Dialogue: 0,0:33:15.13,0:33:18.26,Main,,0,0,0,,This town'll turn into a place where you won't\Nbe ashamed to show your face anywhere.
+Dialogue: 0,0:33:18.26,0:33:20.14,Main,,0,0,0,,That's a good thing, ain't it?
+Dialogue: 0,0:33:20.14,0:33:21.77,Main,,0,0,0,,A good thing, huh?
+Dialogue: 0,0:33:21.77,0:33:24.35,Main,,0,0,0,,The Olympics... They're a lot of work, right?
+Dialogue: 0,0:33:24.35,0:33:26.77,Main,,0,0,0,,You've gotta win gold medals.
+Dialogue: 0,0:33:27.15,0:33:31.23,Main,,0,0,0,,So halfwits like me, who're\Njust trying to make a living,
+Dialogue: 0,0:33:31.23,0:33:35.74,Main,,0,0,0,,got no choice but to run away\Nbefore we get pulled in.
+Dialogue: 0,0:33:36.57,0:33:40.70,Main,,0,0,0,,That's enough for that for today,\Nuntil next time.
+Dialogue: 0,0:33:40.70,0:33:42.24,Main,,0,0,0,,- Hold it.\N-Yes?
+Dialogue: 0,0:33:42.24,0:33:44.45,Main,,0,0,0,,You're acting weird. Hold it there.
+Dialogue: 0,0:33:44.45,0:33:47.17,Main,,0,0,0,,I know what to do if you don't.
+Dialogue: 0,0:33:47.17,0:33:48.54,Main,,0,0,0,,Who are you?
+Dialogue: 0,0:33:49.21,0:33:52.05,Narrator,,0,0,0,,He walks a bleak and brutal road.
+Dialogue: 0,0:33:52.05,0:33:55.55,Narrator,,0,0,0,,He never discusses theories of logic.
+Dialogue: 0,0:33:55.55,0:33:58.09,Narrator,,0,0,0,,Good is good, evil is evil.
+Dialogue: 0,0:33:58.09,0:34:02.06,Narrator,,0,0,0,,He never considered anything beyond\Nthe distinction between life and death.
+Dialogue: 0,0:34:02.06,0:34:04.14,Narrator,,0,0,0,,He was a stern master.
+Dialogue: 0,0:34:04.60,0:34:07.60,Narrator,,0,0,0,,He wasn't about to let a dine and dash go unpunished.
+Dialogue: 0,0:34:07.60,0:34:11.61,Main,,0,0,0,,You're dressed all funny. Surely you're\Nnot the only traveler around.
+Dialogue: 0,0:34:11.61,0:34:13.69,Narrator,,0,0,0,,His options were limited.
+Dialogue: 0,0:34:13.69,0:34:15.44,Narrator,,0,0,0,,No one was watching, no one was listening.
+Dialogue: 0,0:34:15.44,0:34:18.61,Narrator,,0,0,0,,Even the wind seemed reluctant to\Nconvey anything— it didn't move.
+Dialogue: 0,0:34:18.61,0:34:21.32,Main,,0,0,0,,Please forgive me if I'm mistaken...
+Dialogue: 0,0:34:21.32,0:34:23.58,Main,,0,0,0,,Are you Mr. Inumaru by chance?
+Dialogue: 0,0:34:23.58,0:34:26.41,Main,,0,0,0,,I'm Inumaru, can I help you with something?
+Dialogue: 0,0:34:26.41,0:34:27.58,Main,,0,0,0,,There is.
+Dialogue: 0,0:34:31.54,0:34:34.59,Main,,0,0,0,,This frog-eating rascal, you leeching navel-slapper.
+Dialogue: 0,0:34:34.80,0:34:36.76,Main,,0,0,0,,You ill-gotten mutt!
+Dialogue: 0,0:34:43.43,0:34:47.02,Main,,0,0,0,,Inumaru, who spited his homeland as he left it,
+Dialogue: 0,0:34:47.02,0:34:49.56,Main,,0,0,0,,is a stray dog with the same worth everywhere he ends up.
+Dialogue: 0,0:34:49.56,0:34:53.11,Main,,0,0,0,,Mooching off his parents' earnings, you've got no\Nidea what cold rice soaked in water tastes like!
+Dialogue: 0,0:34:53.11,0:34:55.73,Main,,0,0,0,,You've never slept on an old tatami mat under a leaky roof!
+Dialogue: 0,0:34:55.73,0:34:58.74,Main,,0,0,0,,You've lived a life of indulgence, bring it on!
+Dialogue: 0,0:35:07.95,0:35:11.75,Narrator,,0,0,0,,These depictions are of course, purely fictional—
+Dialogue: 0,0:35:11.75,0:35:14.75,Narrator,,0,0,0,,illusions meant for nothing more than our entertainment.
+Dialogue: 0,0:35:14.75,0:35:16.50,Narrator,,0,0,0,,But according to Inukai's inspections,
+Dialogue: 0,0:35:16.50,0:35:21.05,Narrator,,0,0,0,,the uniqueness of Inumaru's trickery extracted\Nfrom extensive secondary sources,
+Dialogue: 0,0:35:21.05,0:35:25.60,Narrator,,0,0,0,,the peculiarity of the Tachigui Master known\Nas "Crying Inumaru" is summarized as follows:
+Dialogue: 0,0:35:26.68,0:35:29.98,Narrator,,0,0,0,,What he mainly relies on, the so-called "sob story",
+Dialogue: 0,0:35:29.98,0:35:34.94,Narrator,,0,0,0,,primarily depends on drawing out the\Nunconscious desires of the other party.
+Dialogue: 0,0:35:34.94,0:35:40.49,Narrator,,0,0,0,,It must always be a reflection of the\Ntimes—- a narrative by the losers.
+Dialogue: 0,0:35:40.78,0:35:44.62,Narrator,,0,0,0,,The reason that he "ditched Tokyo" was precisely\Nbecause of "the things" that happened,
+Dialogue: 0,0:35:44.62,0:35:47.33,Narrator,,0,0,0,,which we don't need to pick apart.
+Dialogue: 0,0:35:47.33,0:35:53.00,Narrator,,0,0,0,,His sob story was only possible\Nbecause he had no substance—-
+Dialogue: 0,0:35:53.00,0:35:56.38,Narrator,,0,0,0,,and that's why it often went awry.
+Dialogue: 0,0:35:57.30,0:36:04.51,Narrator,,0,0,0,,It's hard to believe, but it seems perfectly correct to say\Nthat Inumaru's trickery was able to exist as trickery
+Dialogue: 0,0:36:04.51,0:36:07.18,Narrator,,0,0,0,,precisely because it was defeated by these circumstances.
+Dialogue: 0,0:36:08.97,0:36:15.86,Narrator,,0,0,0,,"Inumaru's escape" is an essential motif that\Ncannot be avoided when talking about him,
+Dialogue: 0,0:36:15.86,0:36:21.19,Narrator,,0,0,0,,even though its essence was hardly ever\Ndiscussed until Inukai pointed it out.
+Dialogue: 0,0:36:21.19,0:36:26.37,Narrator,,0,0,0,,The author amusingly depicted it as\Na "bungling fool of a trickster",
+Dialogue: 0,0:36:26.37,0:36:31.87,Narrator,,0,0,0,,and many researchers have simply\Ninterpreted it as mere inexperience.
+Dialogue: 0,0:36:32.50,0:36:37.25,Narrator,,0,0,0,,But then, why was such a "bungling"\Nand "inexperienced" trickster
+Dialogue: 0,0:36:37.25,0:36:41.26,Narrator,,0,0,0,,able to become a Tachigui Master who was\Nrepeatedly talked and written about?
+Dialogue: 0,0:36:42.26,0:36:44.18,Narrator,,0,0,0,,If we start with the conclusion,
+Dialogue: 0,0:36:44.18,0:36:47.55,Narrator,,0,0,0,,Inumaru always played the role of the loser,
+Dialogue: 0,0:36:47.55,0:36:51.93,Narrator,,0,0,0,,and it was precisely because he was a loser\Nthat he could not become a winner.
+Dialogue: 0,0:36:52.52,0:36:58.23,Narrator,,0,0,0,,The irony of this self-realization was nothing\Nbut the essence of Inumaru's trickery.
+Dialogue: 0,0:36:59.07,0:37:04.20,Narrator,,0,0,0,,The defeat of a trickster in his trickery\Ntypically means an absolute defeat,
+Dialogue: 0,0:37:04.20,0:37:07.53,Narrator,,0,0,0,,merely indicating a lack of skill,
+Dialogue: 0,0:37:07.53,0:37:12.75,Narrator,,0,0,0,,but only Inumaru achieved his trickery\Nby being defeated.
+Dialogue: 0,0:37:14.75,0:37:34.10,Sign,,0,0,0,,Folklore researcher bashed over\Nhis misunderstanding of "food"
+Dialogue: 0,0:37:15.08,0:37:24.22,Narrator,,0,0,0,,What this fact indicates is the Tachigui Master should be\Nseen as an existence that realizes itself through its deceit.
+Dialogue: 0,0:37:24.22,0:37:27.59,Narrator,,0,0,0,,This is Inukai's unique perspective,
+Dialogue: 0,0:37:27.59,0:37:33.60,Narrator,,0,0,0,,and it was also the greatest achievement he obtained\Nthrough his individual investigation of "Inumaru's Tears"".
+Dialogue: 0,0:37:34.68,0:37:40.48,Narrator,,0,0,0,,Furthermore, one can find one more peculiar\Ncharacteristic in this unique Tachigui Master.
+Dialogue: 0,0:37:41.07,0:37:44.69,Narrator,,0,0,0,,That is, he never settled on the\NTachigui Master raison d'être.
+Dialogue: 0,0:37:44.69,0:37:50.62,Narrator,,0,0,0,,Namely, the specific items he used in his trickery.
+Dialogue: 0,0:37:50.62,0:37:55.37,Narrator,,0,0,0,,Inumaru's omnivorousness is something that many\Nresearchers have consistently pointed out.
+Dialogue: 0,0:37:55.37,0:38:00.84,Narrator,,0,0,0,,Indeed, he would eat anything and everything that was\Navailable on the spot without making any decisions.
+Dialogue: 0,0:38:02.50,0:38:07.30,Narrator,,0,0,0,,Could this not have been a self-identification with the dogs
+Dialogue: 0,0:38:07.30,0:38:10.30,Narrator,,0,0,0,,that were banished and disposed of without anyone knowing?
+Dialogue: 0,0:38:11.93,0:38:19.98,Narrator,,0,0,0,,Inumaru's tracks also seemed to bypass urban areas,
+Dialogue: 0,0:38:19.98,0:38:23.57,Narrator,,0,0,0,,much like a stray dog cleverly avoids\Nthe territory of a pet dog.
+Dialogue: 0,0:38:24.86,0:38:29.53,Narrator,,0,0,0,,According to Inukai's investigation,\Nrecords regarding Inumaru's appearances
+Dialogue: 0,0:38:29.53,0:38:33.79,Narrator,,0,0,0,,range from the land of Abashiri in\Nthe north to Okinawa in the south,
+Dialogue: 0,0:38:33.79,0:38:37.62,Narrator,,0,0,0,,and the vastness of his range of action\Nhas become direct evidence
+Dialogue: 0,0:38:37.62,0:38:42.67,Narrator,,0,0,0,,for the "Multiple Inumaru Theory" or the "Wolf Pack Theory."
+Dialogue: 0,0:38:44.55,0:38:49.63,Narrator,,0,0,0,,The existence of multiple Inumarus is\Nalso a matter of inferential conviction.
+Dialogue: 0,0:38:50.22,0:38:53.89,Narrator,,0,0,0,,Because, regardless of the era, dogs are pack animals,
+Dialogue: 0,0:38:53.89,0:38:58.18,Narrator,,0,0,0,,who seek self-fulfillment in forming them.
+Dialogue: 0,0:38:59.48,0:39:06.61,Narrator,,0,0,0,,So if Inumaru also belonged to a group\Nof dogs that were toyed with by the times
+Dialogue: 0,0:39:06.61,0:39:10.11,Narrator,,0,0,0,,and retreated from the postwar\Nlandscape as if being chased,
+Dialogue: 0,0:39:10.11,0:39:17.00,Narrator,,0,0,0,,he must not have tried to equate\Nhimself with those solitary pioneers.
+Dialogue: 0,0:39:38.64,0:39:43.40,Narrator,,0,0,0,,The Tokyo Olympics, which swept away the\N"postwar-like" elements from all over Japan
+Dialogue: 0,0:39:43.40,0:39:46.32,Narrator,,0,0,0,,and closed with a finale filled with hope.
+Dialogue: 0,0:39:46.32,0:39:51.99,Narrator,,0,0,0,,And, the few years leading up to the\Nnext national event, the World Expo,
+Dialogue: 0,0:39:51.99,0:39:55.58,Narrator,,0,0,0,,was met with a final objection to its\Nstrategy, the 1970 Anpo Struggle.
+Dialogue: 0,0:39:55.58,0:39:58.04,Narrator,,0,0,0,,So what kind of era had we entered?
+Dialogue: 0,0:39:58.54,0:40:03.75,Narrator,,0,0,0,,It was also a time when a strange\Nintermission play was staged,
+Dialogue: 0,0:40:03.75,0:40:07.25,Narrator,,0,0,0,,with optimism towards prosperity\Nand desperate emotions intertwined.
+Dialogue: 0,0:40:08.13,0:40:11.17,Narrator,,0,0,0,,The omen first appeared in the natural world.
+Dialogue: 0,0:40:11.17,0:40:15.76,Narrator,,0,0,0,,In June of 1965, a large swarm of\Nflies broke out on Yumenoshima.
+Dialogue: 0,0:40:18.56,0:40:24.23,Narrator,,0,0,0,,Due to the visit of The Ventures and the hit\Nof the TV show "Winning Electric Battle",
+Dialogue: 0,0:40:24.23,0:40:27.65,Narrator,,0,0,0,,an electric guitar boom was ignited in that same year.
+Dialogue: 0,0:40:28.32,0:40:33.53,Narrator,,0,0,0,,In October of that year, ten people were taken into\Ncustody for indecent behavior with the opposite sex
+Dialogue: 0,0:40:33.53,0:40:38.66,Narrator,,0,0,0,,at the Monkey Dance Party held at\Nthe Izumisano Civic Hall in Osaka,
+Dialogue: 0,0:40:38.66,0:40:42.96,Narrator,,0,0,0,,and the following month, the first "Electric\NGuitar Ban" was issued in Ashikaga City.
+Dialogue: 0,0:40:42.96,0:40:48.71,Narrator,,0,0,0,,The following year, in 1966, sixteen members of the\N"Boy's Electric Blackmail Group" were arrested.
+Dialogue: 0,0:40:43.75,0:40:48.71,Sign,,0,0,0,,...caught doing acts of indecent behavior\Nat the "Monkey Dance Party"
+Dialogue: 0,0:40:54.05,0:40:58.01,Narrator,,0,0,0,,In July 1969, with the Expo just one year away,
+Dialogue: 0,0:40:58.01,0:41:02.68,Narrator,,0,0,0,,the Apollo moon landing set off\Nan "Apollo Boom" that spread like a fever.
+Dialogue: 0,0:41:03.98,0:41:07.44,Narrator,,0,0,0,,Radio taxi drivers were repeating\N"Roger" over and over,
+Dialogue: 0,0:41:07.44,0:41:12.03,Narrator,,0,0,0,,and drunkards were performing the slow-motion\NApollo dance in downtown areas.
+Dialogue: 0,0:41:12.03,0:41:15.70,Narrator,,0,0,0,,And then 1970 came around.
+Dialogue: 0,0:41:16.57,0:41:23.71,Narrator,,0,0,0,,Radical forces that had called for the "1970 Anpo Final Battle"\Nsuffered a substantial defeat in the previous year's turmoil,
+Dialogue: 0,0:41:23.71,0:41:27.13,Narrator,,0,0,0,,creating what could be called a political\Nvacuum across the archipelago,
+Dialogue: 0,0:41:27.13,0:41:31.17,Narrator,,0,0,0,,which was then swept up in the national\Nfestival that was the Expo.
+Dialogue: 0,0:41:31.80,0:41:36.63,Narrator,,0,0,0,,From a cultural perspective, it would\Nbe fair to say that this national event,
+Dialogue: 0,0:41:36.63,0:41:42.06,Narrator,,0,0,0,,which could be completely dismissed\Nas meaningless, drove people to such a frenzy.
+Dialogue: 0,0:41:42.52,0:41:48.02,Main,,0,0,0,,There's no one who can explain this in the present day,\Nnow that we've been separated by time.
+Dialogue: 0,0:41:48.56,0:41:52.73,Main,,0,0,0,,While being doused with cold water by the oil shock
+Dialogue: 0,0:41:52.73,0:41:55.49,Narrator,,0,0,0,,that occurred in connection\Nwith the Yom Kippur War in 1973,
+Dialogue: 0,0:41:55.49,0:42:00.41,Narrator,,0,0,0,,the era, supported by baseless\Noptimism, would continue
+Dialogue: 0,0:42:00.41,0:42:03.66,Narrator,,0,0,0,,until it was eventually overthrown\Nby the bursting of the bubble.
+Dialogue: 0,0:42:03.66,0:42:10.54,Narrator,,0,0,0,,Notable anecdotes during this period include the\N"Pinky Finger Croquette Incident" in February 1970
+Dialogue: 0,0:42:10.54,0:42:14.46,Narrator,,0,0,0,,and the "Coke Explosion Incident" in 1971,
+Dialogue: 0,0:42:14.88,0:42:18.63,Narrator,,0,0,0,,although, in order to trace the lineage of\Nmajor food contamination incidents,
+Dialogue: 0,0:42:18.63,0:42:24.81,Narrator,,0,0,0,,we must wait for the "Wrist Ramen Incident" and\Nthe "Hamburger Cat Meat Incident" in the 1980s.
+Dialogue: 0,0:42:25.93,0:42:29.94,Narrator,,0,0,0,,With the final act, the hopeless break-out drama\Ncaused by the hijacking of a Japan Airlines flight,
+Dialogue: 0,0:42:29.94,0:42:36.11,Narrator,,0,0,0,,the political season ended, and a strangely relaxed\Natmosphere began to cover the public sentiment.
+Dialogue: 0,0:42:37.45,0:42:53.29,Sign,,0,0,0,,Mach-Ken
+Dialogue: 0,0:42:37.45,0:42:42.91,Narrator,,0,0,0,,As if to dissent from such an era, a writer\Ncommitted suicide by disembowelment,
+Dialogue: 0,0:42:42.91,0:42:47.16,Narrator,,0,0,0,,and one Tachigui Master met a gruesome death.
+Dialogue: 0,0:42:54.30,0:42:56.01,Main,,0,0,0,,Murder!
+Dialogue: 0,0:43:05.22,0:43:10.56,Narrator,,0,0,0,,So what was the so-called "Tachigui Master murder\Ncase" that is often talked about so publically?
+Dialogue: 0,0:43:12.23,0:43:16.44,Narrator,,0,0,0,,The case even made Inukai,\Na Tachigui Master researcher, say,
+Dialogue: 0,0:43:16.44,0:43:18.86,Narrator,,0,0,0,,"It's an unavoidable case for those involved\Nin the study of Tachigui Masters
+Dialogue: 0,0:43:18.86,0:43:23.16,Narrator,,0,0,0,,and a touchstone that should question\Nthe true value of research."
+Dialogue: 0,0:43:23.16,0:43:30.67,Narrator,,0,0,0,,It was also essential in making the existence\Nof Tachigui Masters known to the world,
+Dialogue: 0,0:43:30.67,0:43:34.96,Narrator,,0,0,0,,and was indeed the biggest scandal\Nin the history of Tachigui Masters.
+Dialogue: 0,0:43:36.00,0:43:40.93,Narrator,,0,0,0,,In order to pursue the truth of the case, we almost\Nsolely rely on the only work that delves into it:
+Dialogue: 0,0:43:40.93,0:43:45.85,Narrator,,0,0,0,,Masaki Yamada's "Murder of the Tachigui Master."
+Dialogue: 0,0:43:43.39,0:43:49.31,Sign,,0,0,0,,Masaki Yamada
+Dialogue: 0,0:43:45.85,0:43:52.15,Narrator,,0,0,0,,In doing so, we wish to delve into the reality of the\NTachigui Master performer known as "Chilled Tanuki Masato"
+Dialogue: 0,0:43:54.69,0:44:01.45,Sign,,0,0,0,,Coroner Kaoriko Sakakibara
+Dialogue: 0,0:43:55.90,0:44:00.44,Main,,0,0,0,,At first glance, it was apparent that the cause\Nof death was damage to the head,
+Dialogue: 0,0:44:00.44,0:44:02.66,Main,,0,0,0,,but following protocol, we began with\Nan incision in the chest and abdominal area.
+Dialogue: 0,0:44:03.66,0:44:06.87,Main,,0,0,0,,We conducted inspections of the\Norgans, created tissue samples,
+Dialogue: 0,0:44:06.87,0:44:10.71,Main,,0,0,0,,performed chemical examinations of\Nblood, stomach contents, and urine,
+Dialogue: 0,0:44:10.71,0:44:16.09,Main,,0,0,0,,checked for toxins, and also performed\Na cranial incision to inspect the brain.
+Dialogue: 0,0:44:17.71,0:44:21.05,Title,,0,0,0,,{\pos(976,474)}Fissured Fracture in the Forehead
+Dialogue: 0,0:44:17.71,0:44:23.18,Main,,0,0,0,,Yes, as expected, the cause of death was subdural\Nhemorrhage due to a fissured fracture in the forehead
+Dialogue: 0,0:44:21.05,0:44:25.01,Title,,0,0,0,,{\pos(969,476)}Intracranial Bleeding Associated\Nwith Occipital Depressed Skull Fracture
+Dialogue: 0,0:44:23.18,0:44:26.68,Main,,0,0,0,,and a depressed fracture in the occipital bone.
+Dialogue: 0,0:44:27.47,0:44:29.10,Main,,0,0,0,,The liver was enlarged,
+Dialogue: 0,0:44:29.10,0:44:31.89,Main,,0,0,0,,and ulcers were observed in the stomach and duodenum,
+Dialogue: 0,0:44:31.89,0:44:35.65,Main,,0,0,0,,but these were not significant enough to cause death,
+Dialogue: 0,0:44:35.65,0:44:39.03,Main,,0,0,0,,and the bleeding from the ulcers was minimal.
+Dialogue: 0,0:44:39.53,0:44:42.78,Main,,0,0,0,,Minute pottery fragments were also collected\Nfrom the skin on the forehead,
+Dialogue: 0,0:44:42.78,0:44:45.91,Main,,0,0,0,,which matches the story told by the officer in charge,
+Dialogue: 0,0:44:45.91,0:44:49.70,Main,,0,0,0,,who suggested that the victim was\Nseemingly struck with a soba bowl.
+Dialogue: 0,0:44:50.12,0:44:53.58,Main,,0,0,0,,Undigested noodles were collected from his stomach,
+Dialogue: 0,0:44:53.58,0:44:57.34,Main,,0,0,0,,which was the determining factor\Nin determining the time of death.
+Dialogue: 0,0:44:59.09,0:45:01.59,Main,,0,0,0,,Well, I was an assistant director of a film at the time.
+Dialogue: 0,0:44:59.96,0:45:08.30,Sign,,0,0,0,,lsao Kaneko, self-proclaimed Assistant Director
+Dialogue: 0,0:45:01.59,0:45:03.88,Main,,0,0,0,,Yeah, I'm actually still working on it.
+Dialogue: 0,0:45:03.88,0:45:05.93,Main,,0,0,0,,That's one word for an assistant director.
+Dialogue: 0,0:45:05.93,0:45:08.30,Main,,0,0,0,,There are many different types,\Nfrom chief to second and third.
+Dialogue: 0,0:45:08.30,0:45:11.10,Main,,0,0,0,,I wasn't exactly the chief...
+Dialogue: 0,0:45:11.81,0:45:15.52,Main,,0,0,0,,It's not like baseball... Not that it matters.
+Dialogue: 0,0:45:15.52,0:45:19.86,Main,,0,0,0,,Yes, that day we also had a script reading\Nfor "The Requiem of Losers II."
+Dialogue: 0,0:45:17.90,0:45:19.32,Title,,0,0,0,,{\pos(972,476)}The Requiem of Losers II
+Dialogue: 0,0:45:19.86,0:45:23.61,Main,,0,0,0,,It's a low-budget Yakuza movie,\Nyou probably don't know it.
+Dialogue: 0,0:45:23.61,0:45:28.16,Main,,0,0,0,,I hate Yakuza movies, but before that,\NI thought I'd have a quick drink,
+Dialogue: 0,0:45:28.16,0:45:31.62,Main,,0,0,0,,and head for the shop that\Nhas free raw eggs after 5pm.
+Dialogue: 0,0:45:31.62,0:45:33.66,Main,,0,0,0,,Not that it matters...
+Dialogue: 0,0:45:34.37,0:45:36.67,Main,,0,0,0,,Right, the two of us went in after that.
+Dialogue: 0,0:45:36.67,0:45:38.88,Main,,0,0,0,,It had kind of a strange atmosphere from the start.
+Dialogue: 0,0:45:39.48,0:45:41.05,Title,,0,0,0,,{\pos(972,476)}Soba without shallots
+Dialogue: 0,0:45:39.48,0:45:43.30,Main,,0,0,0,,The killer was having soba without shallots, while\Nthe murdered man ordered chilled Tanuki soba.
+Dialogue: 0,0:45:43.30,0:45:47.55,Main,,0,0,0,,That was around the time when we could\Nstart hearing the signs of winter.
+Dialogue: 0,0:45:48.05,0:45:49.72,Main,,0,0,0,,Somehow, I had a few words with the old man,
+Dialogue: 0,0:45:49.72,0:45:51.85,Main,,0,0,0,,and the man who would commit murder\Nstrongly reprimanded him.
+Dialogue: 0,0:45:51.85,0:45:55.52,Main,,0,0,0,,They eventually both started eating,\Nsprinkling a generous amount of shichimi.
+Dialogue: 0,0:45:52.22,0:45:53.89,Title,,0,0,0,,{\pos(948,476)}Sprinkling a generous amount of shichimi
+Dialogue: 0,0:45:55.52,0:45:59.06,Main,,0,0,0,,And that's when it suddenly happened.\NIt threw me for a loop.
+Dialogue: 0,0:45:59.06,0:46:00.61,Main,,0,0,0,,I heard this incredible sound,
+Dialogue: 0,0:46:00.61,0:46:03.73,Main,,0,0,0,,I was stuck on the wall like a fly.
+Dialogue: 0,0:46:03.73,0:46:07.36,Main,,0,0,0,,The rice bowl breaks, chopsticks flying through the air,\NI couldn't make heads or tails of what was going on.
+Dialogue: 0,0:46:07.36,0:46:09.16,Main,,0,0,0,,I've heard of people being dumbfounded,
+Dialogue: 0,0:46:09.16,0:46:13.41,Main,,0,0,0,,but all I could think to myself was that\NI wouldn't let that be me, and I ran outside.
+Dialogue: 0,0:46:13.41,0:46:15.41,Main,,0,0,0,,After that, it was just like a movie,
+Dialogue: 0,0:46:15.41,0:46:18.67,Main,,0,0,0,,with onlookers keeping their distance\Nand police cars arriving on the scene.
+Dialogue: 0,0:46:19.46,0:46:26.92,Narrator,,0,0,0,,There are, of course, good reasons for the lengthy\Nrecording of the testimony of this talkative witness.
+Dialogue: 0,0:46:27.43,0:46:30.34,Narrator,,0,0,0,,First, there's the "free eggs."
+Dialogue: 0,0:46:30.34,0:46:34.72,Narrator,,0,0,0,,The nature of a Tachigui Master's business\Ndepends on the owner's upbringing.
+Dialogue: 0,0:46:34.72,0:46:40.52,Narrator,,0,0,0,,It is unthinkable that a shopkeeper who\Nprides himself on his education
+Dialogue: 0,0:46:40.52,0:46:42.36,Narrator,,0,0,0,,would offer this kind of pragmatic service.
+Dialogue: 0,0:46:42.90,0:46:47.65,Narrator,,0,0,0,,No, shallots and shichimi can be considered the\Nbasic ingredients of the Tachigui Masters,
+Dialogue: 0,0:46:47.65,0:46:53.28,Narrator,,0,0,0,,a common way for Tachigui Masters to deal\Nwith so-called "hazing", or bad soba.
+Dialogue: 0,0:46:54.62,0:46:59.50,Narrator,,0,0,0,,Incidentally, the author, Mr. Yamada, visited\Nthis restaurant for an on-site inspection,
+Dialogue: 0,0:46:59.50,0:47:03.79,Narrator,,0,0,0,,and his impression at the time\Nwas that it was, frankly, "bad."
+Dialogue: 0,0:47:03.79,0:47:07.26,Narrator,,0,0,0,,The following is the testimony\Nof the owner taken at that time.
+Dialogue: 0,0:47:08.17,0:47:09.72,Main,,0,0,0,,Those two?
+Dialogue: 0,0:47:08.88,0:47:15.77,Sign,,0,0,0,,Tokumitsu Shinada, Mach-ken Owner
+Dialogue: 0,0:47:09.72,0:47:13.14,Main,,0,0,0,,Yeah, the guy who was killed was called\N"Chilled Tanuki Masato" or something.
+Dialogue: 0,0:47:13.14,0:47:15.06,Main,,0,0,0,,Some thug with a jokey nickname.
+Dialogue: 0,0:47:15.06,0:47:18.77,Main,,0,0,0,,Since around last summer, there's been some\Nhalfwit around in this neighborhood.
+Dialogue: 0,0:47:18.77,0:47:22.15,Main,,0,0,0,,Nah, I don't know where he came from.
+Dialogue: 0,0:47:22.15,0:47:25.44,Main,,0,0,0,,Well they're acting like the "Tachigui Masters."
+Dialogue: 0,0:47:25.94,0:47:27.61,Main,,0,0,0,,That Anpo guy?
+Dialogue: 0,0:47:27.61,0:47:32.11,Main,,0,0,0,,Times got tough after the fiasco,\Nhe's been acting just like a thug.
+Dialogue: 0,0:47:32.11,0:47:35.62,Main,,0,0,0,,Picking apart every little thing, being stingy and\Nscrounging for whatever work he could find...
+Dialogue: 0,0:47:35.62,0:47:39.75,Main,,0,0,0,,I don't know what kind of evil that\Nguy was to meet such an end.
+Dialogue: 0,0:47:39.75,0:47:42.83,Main,,0,0,0,,With a nickname like "Chilled Tanuki,"\Nwhich you only hear in the summer,
+Dialogue: 0,0:47:42.83,0:47:45.13,Main,,0,0,0,,it's clear he was nothing but a show-off.
+Dialogue: 0,0:47:45.71,0:47:47.42,Main,,0,0,0,,The man who killed him is...
+Dialogue: 0,0:47:47.42,0:47:50.63,Main,,0,0,0,,I feel like the guy showed his face\Naround here a couple of times...
+Dialogue: 0,0:47:50.63,0:47:52.68,Main,,0,0,0,,As for what they were talking about...
+Dialogue: 0,0:47:52.68,0:47:56.18,Main,,0,0,0,,It's part of the code of this business to\Nnot pry into the affairs of customers.
+Dialogue: 0,0:47:56.56,0:47:59.77,Main,,0,0,0,,I did, however, catch a snippet\Nof their conversation...
+Dialogue: 0,0:47:59.77,0:48:03.40,Main,,0,0,0,,It seemed like that the guy mentioned\Nsomething about "generalization."
+Dialogue: 0,0:48:04.11,0:48:05.19,Main,,0,0,0,,What's that?
+Dialogue: 0,0:48:05.65,0:48:07.44,Main,,0,0,0,,The name of the store?
+Dialogue: 0,0:48:07.44,0:48:11.74,Main,,0,0,0,,Many of our regulars seem to mistake our\Nname, Mach, to mean incredibly fast,
+Dialogue: 0,0:48:11.53,0:48:15.32,Sign,,0,0,0,,Ernst Mach (1838-1916)
+Dialogue: 0,0:48:11.74,0:48:17.08,Main,,0,0,0,,but in reality, the name comes from a famous\Nmathematician and philosopher named Ernst Mach.
+Dialogue: 0,0:48:17.08,0:48:19.58,Main,,0,0,0,,That's right, I came up with it myself.
+Dialogue: 0,0:48:20.41,0:48:26.21,Narrator,,0,0,0,,Regarding everything around Ernst Mach,\Nthere's one thing worth noting.
+Dialogue: 0,0:48:26.21,0:48:30.26,Narrator,,0,0,0,,"I overheard the word 'generalization'."
+Dialogue: 0,0:48:31.22,0:48:53.03,Title,,0,0,0,,{\pos(969,444)}Generalization
+Dialogue: 0,0:48:33.38,0:48:37.10,Narrator,,0,0,0,,This term was generally used within student activism,
+Dialogue: 0,0:48:37.10,0:48:42.02,Narrator,,0,0,0,,as a reference to the debate over the movement's\Npolicy or the venue of the debate.
+Dialogue: 0,0:48:42.02,0:48:47.86,Narrator,,0,0,0,,It was also used by activists from factions known as\Nthe New Left Wing, around the time of the Anpo protests in 1970.
+Dialogue: 0,0:48:47.86,0:48:53.03,Narrator,,0,0,0,,Later, within a minority faction that maintained the advocacy\Nfor armed struggle to the end and became isolated,
+Dialogue: 0,0:48:53.03,0:48:58.49,Narrator,,0,0,0,,it came to be used as a term that directly\Nreferred to the execution of traitors.
+Dialogue: 0,0:49:01.00,0:49:07.46,Sign,,0,0,0,,Mimoto Takashi, Head of Burglary and Murders\Nat the Police Detective Investigator Unit 1
+Dialogue: 0,0:49:01.00,0:49:02.79,Main,,0,0,0,,If you want my personal belief...
+Dialogue: 0,0:49:02.79,0:49:06.08,Main,,0,0,0,,I'm not in a position to make such comments.
+Dialogue: 0,0:49:06.08,0:49:08.21,Main,,0,0,0,,I don't think there's a real need for it.
+Dialogue: 0,0:49:08.21,0:49:10.30,Main,,0,0,0,,Even if the perpetrator is a police officer,
+Dialogue: 0,0:49:10.30,0:49:13.47,Main,,0,0,0,,this matter is essentially a personal\Nconflict outside of official duties.
+Dialogue: 0,0:49:13.47,0:49:16.18,Main,,0,0,0,,I consider it a pure and simple murder case.
+Dialogue: 0,0:49:16.76,0:49:18.35,Main,,0,0,0,,The Tachigui Masters?
+Dialogue: 0,0:49:18.35,0:49:20.93,Main,,0,0,0,,Sure, there may have been talk\Nof them in the testimonials,
+Dialogue: 0,0:49:20.93,0:49:22.81,Main,,0,0,0,,but as to whether they're really\Nrelated to the case...
+Dialogue: 0,0:49:22.81,0:49:27.27,Main,,0,0,0,,You can't tell me a man was beaten\Nto death over a mere bowl of soba.
+Dialogue: 0,0:49:27.27,0:49:30.19,Main,,0,0,0,,Do you really believe that?
+Dialogue: 0,0:49:32.78,0:49:36.53,Narrator,,0,0,0,,From the late 60s to the early 70s,
+Dialogue: 0,0:49:36.53,0:49:45.00,Narrator,,0,0,0,,within the so-called New Left, who openly rebelled against\Nboth the authorities and the established left-wing forces
+Dialogue: 0,0:49:45.00,0:49:49.00,Narrator,,0,0,0,,there existed a thesis that was\Nincomprehensible to outsiders.
+Dialogue: 0,0:49:50.04,0:50:04.14,Title,,0,0,0,,{\pos(963,455)}Self-denial
+Dialogue: 0,0:49:51.59,0:49:56.72,Narrator,,0,0,0,,The apolitical thesis of "self-denial"\Nwas hard to specifically define.
+Dialogue: 0,0:49:56.72,0:50:04.14,Narrator,,0,0,0,,This often resulted in horrific outcomes\Nwhen it set "armed struggle" as its subject.
+Dialogue: 0,0:50:04.77,0:50:08.52,Narrator,,0,0,0,,Not many years after the death of "Chilled Tanuki Masato."
+Dialogue: 0,0:50:08.52,0:50:14.57,Narrator,,0,0,0,,the unprecedented and perhaps the last mass lynching\Nmurder in the history of the Japanese Left,
+Dialogue: 0,0:50:14.57,0:50:17.70,Narrator,,0,0,0,,not only shocked the world,
+Dialogue: 0,0:50:17.70,0:50:23.04,Narrator,,0,0,0,,but also left deep scars on those who barely\Nmanaged to escape from this curse-like thesis
+Dialogue: 0,0:50:23.04,0:50:25.08,Narrator,,0,0,0,,that remain to this day,
+Dialogue: 0,0:50:25.08,0:50:31.46,Narrator,,0,0,0,,forcing them into an endless struggle\Nwith this thesis in their subsequent lives.
+Dialogue: 0,0:50:33.25,0:50:37.84,Sign,,0,0,0,,Sign: Sumida Police Station
+Dialogue: 0,0:50:33.59,0:50:36.55,Narrator,,0,0,0,,"Chilled Tanuki Masato" was also among them.
+Dialogue: 0,0:50:36.55,0:50:40.97,Narrator,,0,0,0,,He was a member of the pack of stray dogs that\Nwere let loose in the city after losing their owner.
+Dialogue: 0,0:50:41.55,0:50:47.69,Narrator,,0,0,0,,It is not certain what motive or circumstances\Nled him to join the group of Tachigui Masters.
+Dialogue: 0,0:50:47.69,0:50:49.52,Narrator,,0,0,0,,According to the "Tachigui Masters Murder,"
+Dialogue: 0,0:50:49.52,0:50:56.36,Narrator,,0,0,0,,it has been revealed that he had in fact been arrested\Nseveral times before his dine-and-dash incidents.
+Dialogue: 0,0:50:57.57,0:51:00.70,Narrator,,0,0,0,,He, described as a "fallen activist"\Nand "an upstart extremist",
+Dialogue: 0,0:51:00.70,0:51:05.20,Narrator,,0,0,0,,characterized himself as a highly specialized\NTachigui Master only available for a limited season.
+Dialogue: 0,0:51:05.20,0:51:10.62,Narrator,,0,0,0,,The fact that he imposed a self-definition\Non himself that can be almost called fatal,
+Dialogue: 0,0:51:10.62,0:51:14.75,Narrator,,0,0,0,,and the thesis of "self-denial" that ended up\Nmaking individuals bear the cross of the times,
+Dialogue: 0,0:51:14.75,0:51:19.88,Narrator,,0,0,0,,it would be impossible to consider these as unrelated.
+Dialogue: 0,0:51:18.17,0:51:25.35,Sign,,0,0,0,,Morals
+Dialogue: 0,0:51:21.05,0:51:25.97,Narrator,,0,0,0,,With what motivation did he visit\Nplaces unsuitable for his operations,
+Dialogue: 0,0:51:25.97,0:51:27.89,Narrator,,0,0,0,,deliberately start a scam,
+Dialogue: 0,0:51:27.89,0:51:31.77,Narrator,,0,0,0,,and as a result, bring about his own end?
+Dialogue: 0,0:51:44.03,0:51:50.50,Narrator,,0,0,0,,The author of "Tachigui Master Murders" strongly suggests\Nthe possibility that he was an informant for public security,
+Dialogue: 0,0:51:50.50,0:51:54.00,Narrator,,0,0,0,,but with his death, that's now an eternal mystery.
+Dialogue: 0,0:51:54.54,0:51:57.55,Narrator,,0,0,0,,Regardless of the actual\Ncircumstances, however,
+Dialogue: 0,0:51:57.55,0:52:04.09,Narrator,,0,0,0,,he alone continued to radically question the existence\Nof the Tachigui Masters in the literal meaning of the term,
+Dialogue: 0,0:52:04.09,0:52:07.18,Narrator,,0,0,0,,and it is certain that he will\Ncontinue to be remembered
+Dialogue: 0,0:52:07.18,0:52:10.81,Narrator,,0,0,0,,as a unique Tachigui Master\Nin the future, solely because of this.
+Dialogue: 0,0:52:13.48,0:52:17.65,Narrator,,0,0,0,,The "Chilled Tanuki" on which\Nhe staked his entire existence,
+Dialogue: 0,0:52:17.65,0:52:20.82,Narrator,,0,0,0,,has now become a standard offering\Nin ordinary soba restaurants.
+Dialogue: 0,0:52:20.82,0:52:22.86,Narrator,,0,0,0,,It's served regardless of the season.
+Dialogue: 0,0:52:23.70,0:52:25.91,Narrator,,0,0,0,,As if symbolized by this fact,
+Dialogue: 0,0:52:25.91,0:52:30.20,Narrator,,0,0,0,,his existence had already assumed the\Nfate of a transitional phenomenon.
+Dialogue: 0,0:52:30.20,0:52:33.42,Narrator,,0,0,0,,His life was like a maneuver in a greater scheme.
+Dialogue: 0,0:52:33.42,0:52:37.04,Narrator,,0,0,0,,And like the snow that danced\Nin the capital on the day he died,
+Dialogue: 0,0:52:37.04,0:52:42.17,Narrator,,0,0,0,,the brilliance of "Chilled Tanuki Masato"\Nas a Tachigui Master was also fleeting.
+Dialogue: 0,0:52:44.47,0:52:50.93,Narrator,,0,0,0,,The illusion of the fresh start that Moongaze\NGinji foresaw in the scenery inside his bowl,
+Dialogue: 0,0:52:50.93,0:52:55.56,Narrator,,0,0,0,,was foreshadowed to end in frustration in the\Nlandscape embraced by Foxy Croquette Ogin.
+Dialogue: 0,0:52:55.56,0:53:00.98,Narrator,,0,0,0,,Through the masochistic scheme of Inumaru,\Nwho praised self-evidence with his own bankruptcy,
+Dialogue: 0,0:53:00.98,0:53:06.95,Narrator,,0,0,0,,it led to the swift conclusion with the self-execution\Ndrama that was "Chilled Tanuki Masato."
+Dialogue: 0,0:53:08.24,0:53:11.58,Narrator,,0,0,0,,The cross of the postwar that the Tachigui\NMasters burdened themselves with,
+Dialogue: 0,0:53:12.33,0:53:16.17,Narrator,,0,0,0,,following the demise of the ideals\Nof peace and democracy,
+Dialogue: 0,0:53:16.17,0:53:21.76,Narrator,,0,0,0,,their lineage will undergo\Na further distortion.
+Dialogue: 0,0:53:27.43,0:53:42.74,Titre,,0,0,0,,{\pos(957,297)}Will you abandon him and take this,
+Dialogue: 0,0:53:30.43,0:53:42.74,Titre,,0,0,0,,{\pos(957,396)}or abandon this and take him?
+Dialogue: 0,0:53:33.43,0:53:42.74,Titre,,0,0,0,,{\pos(957,486)}Going against the rules of the world,
+Dialogue: 0,0:53:36.48,0:53:42.74,Titre,,0,0,0,,{\pos(957,583)}you abandoned both him and this.
+Dialogue: 0,0:53:38.94,0:53:42.74,Titre,,0,0,0,,{\pos(1446,876)}"Anti-prayer Song",\Nby Takaaki Yoshimoto
+Dialogue: 0,0:53:43.24,0:53:44.53,Main,,0,0,0,,Welcome!
+Dialogue: 0,0:53:55.71,0:53:56.50,Main,,0,0,0,,I'll have the regular.
+Dialogue: 0,0:53:58.54,0:54:02.25,Narrator,,0,0,0,,Without using any kind of measuring\Ninstruments in the process,
+Dialogue: 0,0:54:02.25,0:54:08.26,Narrator,,0,0,0,,the proficiency to finish the beef bowl only based\Non intuition was gained through rigorous training.
+Dialogue: 0,0:54:08.26,0:54:15.56,Narrator,,0,0,0,,Yochinoya's franchise system not only manages to trademark\Nbut also dispatches actual workers from the headquarters,
+Dialogue: 0,0:54:15.56,0:54:19.40,Narrator,,0,0,0,,which was evidence of what is called\Nthe FC owner system.
+Dialogue: 0,0:54:20.11,0:54:24.32,Narrator,,0,0,0,,A plain old beef bowl, which can be considered\Na distillation of a fully realized system,
+Dialogue: 0,0:54:24.32,0:54:29.66,Narrator,,0,0,0,,is carried by the hand of Oouchi, a store clerk who became\Na regular employee after her initial training,
+Dialogue: 0,0:54:29.66,0:54:31.58,Narrator,,0,0,0,,and placed on the counter.
+Dialogue: 0,0:54:32.20,0:54:37.21,Narrator,,0,0,0,,At this moment, a nightmare of a day began\Nat Yochinoya's inaugural Shinbashi store.
+Dialogue: 0,0:54:40.50,0:54:45.88,Narrator,,0,0,0,,In the year 1970, the World Expo, an event\Nthat had achieved a massive turnout,
+Dialogue: 0,0:54:45.88,0:54:51.30,Narrator,,0,0,0,,taught domestic entrepreneurs that the food & drink industry,\Nwhich was previously considered a mere "livelihood,"
+Dialogue: 0,0:54:51.30,0:54:56.68,Narrator,,0,0,0,,that the industry had potential to transform into a\Nhuge business known as the restaurant industry.
+Dialogue: 0,0:54:59.81,0:55:03.40,Sign,,0,0,0,,I did it, Pa! Tomorrow, I'm gonna hit a three-base hit!
+Dialogue: 0,0:54:59.81,0:55:04.78,Narrator,,0,0,0,,And in the year 1973, known as the year\Nof the first oil shock,
+Dialogue: 0,0:55:04.78,0:55:08.32,Narrator,,0,0,0,,was also a time when the high economic\Ngrowth began to show signs of decline.
+Dialogue: 0,0:55:06.24,0:55:10.45,Sign,,0,0,0,,I did it, Pa! Tomorrow, I'm gonna hit a three-base hit!
+Dialogue: 0,0:55:08.32,0:55:12.07,Narrator,,0,0,0,,Yochinoya took this recession as rather a tailwind.
+Dialogue: 0,0:55:12.07,0:55:17.33,Narrator,,0,0,0,,And succeeded in increasing the number\Nof stores fifteen fold in just five years.
+Dialogue: 0,0:55:13.08,0:55:17.41,Sign,,0,0,0,,I did it, Pa! Tomorrow, I'm gonna hit a three-base hit!
+Dialogue: 0,0:55:18.21,0:55:24.17,Narrator,,0,0,0,,In 1978, the scale of the restaurant\Nindustry surpassed 12 trillion yen.
+Dialogue: 0,0:55:20.12,0:55:24.42,Sign,,0,0,0,,I did it, Pa! Tomorrow, I'm gonna hit a three-base hit!
+Dialogue: 0,0:55:24.17,0:55:30.01,Narrator,,0,0,0,,Preparations were steadily being made for the coming age\Nwhere much of the population would engage in Tachigui.
+Dialogue: 0,0:55:30.01,0:55:34.35,Narrator,,0,0,0,,At the "Candies Farewell Performance"\Nheld at Korakuen Stadium,
+Dialogue: 0,0:55:34.35,0:55:37.27,Narrator,,0,0,0,,50,000 crowded spectators burst into tears,
+Dialogue: 0,0:55:37.27,0:55:41.81,Narrator,,0,0,0,,118 were caught smoking, six had run away\Nfrom home, and five had skipped school,
+Dialogue: 0,0:55:41.81,0:55:45.40,Narrator,,0,0,0,,making a total of 129 juveniles\Ntaken into custody.
+Dialogue: 0,0:55:45.40,0:55:51.78,Narrator,,0,0,0,,Though the restaurant industry had become a booming\Nindustry with rapid, double-digit growth every year,
+Dialogue: 0,0:55:51.78,0:55:55.66,Narrator,,0,0,0,,the growth of Yochinoya stood out among them.
+Dialogue: 0,0:55:57.04,0:56:04.21,Narrator,,0,0,0,,At the time, Yochinoya was undeniably a frontrunner\Nat the forefront of the burgeoning restaurant industry,
+Dialogue: 0,0:56:05.00,0:56:08.38,Narrator,,0,0,0,,However, as the saying goes,\N"pride comes before a fall."
+Dialogue: 0,0:56:08.38,0:56:15.89,Narrator,,0,0,0,,Just as the Roman Empire perished while crying "I alone\Nwill not be defeated," it came in an unexpected form.
+Dialogue: 0,0:56:15.89,0:56:22.60,Narrator,,0,0,0,,A beast visited the shop,\Nand it was named "Beef Bowl Ushigoro."
+Dialogue: 0,0:56:23.73,0:57:03.23,Sign,,0,0,0,,"The Collapse of Yochinoya"\Nby Ichirou Yoshida
+Dialogue: 0,0:56:24.19,0:56:28.23,Narrator,,0,0,0,,Yochinoya declared bankruptcy in July of 1980.
+Dialogue: 0,0:56:28.90,0:56:31.95,Narrator,,0,0,0,,A book titled "The Collapse of Yochinoya,"\Nwhich chronicled its downfall,
+Dialogue: 0,0:56:31.95,0:56:34.62,Narrator,,0,0,0,,was recorded as an unprecedented bestseller.
+Dialogue: 0,0:56:34.62,0:56:40.50,Narrator,,0,0,0,,However, its description of "attacks on the shop\Nby the master swindler" as the true cause of the bankruptcy,
+Dialogue: 0,0:56:40.50,0:56:45.42,Narrator,,0,0,0,,was fiercely criticized as being a baseless fiction.
+Dialogue: 0,0:56:46.54,0:56:53.68,Narrator,,0,0,0,,Two months later, "The Raid on Yochinoya"\Nwas rushed to publication in response to these criticisms.
+Dialogue: 0,0:56:53.68,0:56:57.72,Narrator,,0,0,0,,It was a laborious work based\Non interviews with those involved,
+Dialogue: 0,0:56:57.72,0:57:03.23,Narrator,,0,0,0,,and it was also one of the few objective\Nrecords concerning Ushigoro.
+Dialogue: 0,0:57:03.77,0:57:10.07,Main,,0,0,0,,There was no sense of guilt typical\Nof dine-and-dashers in the man's behavior.
+Dialogue: 0,0:57:10.78,0:57:13.15,Main,,0,0,0,,His gaze did not follow the staff.
+Dialogue: 0,0:57:13.15,0:57:18.99,Main,,0,0,0,,Rather, his confidence was inflated to the point where\Nit could be described as indifferent, even arrogant.
+Dialogue: 0,0:57:18.99,0:57:23.66,Main,,0,0,0,,He didn't request a "large portion", nor a palette cleanser\Nlike pickled vegetables, or even miso soup.
+Dialogue: 0,0:57:24.41,0:57:26.08,Main,,0,0,0,,"He's a pro."
+Dialogue: 0,0:57:26.63,0:57:30.21,Main,,0,0,0,,The fact that he did not order raw\Neggs was the decisive factor.
+Dialogue: 0,0:57:30.63,0:57:30.96,Title,,0,0,0,,{\pos(955,196)}Technicolor
+Dialogue: 0,0:57:32.06,0:57:34.41,Title,,0,0,0,,{\pos(989,966)}Tales of Ushigoro's Fierce Crimes
+Dialogue: 0,0:57:35.01,0:57:36.43,Main,,0,0,0,,Sorry, but I'm in a rush.
+Dialogue: 0,0:57:36.43,0:57:38.89,Main,,0,0,0,,He mixed the egg, without even taking\Nthe time to pick out ginger.
+Dialogue: 0,0:57:38.89,0:57:41.77,Main,,0,0,0,,There wasn't a moment to spare for the\Nbeef bowl to settle in his stomach.
+Dialogue: 0,0:57:41.77,0:57:42.72,Main,,0,0,0,,That there.
+Dialogue: 0,0:57:43.27,0:57:44.31,Main,,0,0,0,,That where?
+Dialogue: 0,0:57:44.31,0:57:46.23,Main,,0,0,0,,An egg, you mustn't use an egg.
+Dialogue: 0,0:57:46.23,0:57:47.52,Main,,0,0,0,,For what?
+Dialogue: 0,0:57:47.52,0:57:48.94,Main,,0,0,0,,You mustn't mix one in.
+Dialogue: 0,0:57:48.94,0:57:49.82,Main,,0,0,0,,What about ginger?
+Dialogue: 0,0:57:49.82,0:57:51.07,Main,,0,0,0,,Ginger's no good either.
+Dialogue: 0,0:57:51.07,0:57:52.61,Main,,0,0,0,,But eggs are the worst.
+Dialogue: 0,0:57:53.24,0:57:56.20,Narrator,,0,0,0,,It's true that raw eggs go well with beef bowls,
+Dialogue: 0,0:57:56.20,0:58:00.45,Narrator,,0,0,0,,and they moderate the temperature of the\Nhot rice, enabling one to swallow quickly.
+Dialogue: 0,0:58:00.45,0:58:04.33,Narrator,,0,0,0,,But mixing the egg disrupts\Nthe inherent flavor of the beef bowl.
+Dialogue: 0,0:58:04.33,0:58:08.75,Narrator,,0,0,0,,It ruins the distinctive aroma\Nof the hot rice soaked in sauce.
+Dialogue: 0,0:58:09.46,0:58:12.67,Narrator,,0,0,0,,There's no doubt that this man is a pro.
+Dialogue: 0,0:58:13.30,0:58:18.30,Narrator,,0,0,0,,But even so... what on earth\Nis he trying to achieve?
+Dialogue: 0,0:58:30.86,0:58:33.15,Main,,0,0,0,,- The regular. - The regular!\N- The regular...
+Dialogue: 0,0:58:33.65,0:58:35.15,Main,,0,0,0,,We'll have the regular.
+Dialogue: 0,0:58:35.15,0:58:37.11,Title,,0,0,0,,{\pos(963,463)}Recollection of Managers' Meeting
+Dialogue: 0,0:58:37.95,0:58:39.66,Main,,0,0,0,,"Seems like the Bulls are coming."
+Dialogue: 0,0:58:40.20,0:58:44.20,Narrator,,0,0,0,,No one, not Kamiyama at the time,\Nnor anyone else present,
+Dialogue: 0,0:58:44.20,0:58:52.09,Narrator,,0,0,0,,understood what that phrase, uttered by one of his\Nfellow store managers as he was leaving, meant.
+Dialogue: 0,0:58:53.55,0:58:55.55,Narrator,,0,0,0,,He'd heard it from the sales department...
+Dialogue: 0,0:58:55.55,0:58:58.09,Narrator,,0,0,0,,Apparently a bull showed up\Nat one of the stores in Kansai.
+Dialogue: 0,0:58:58.09,0:59:01.05,Narrator,,0,0,0,,It might show up over there, as well.
+Dialogue: 0,0:59:02.01,0:59:04.51,Narrator,,0,0,0,,"The bulls are coming...?"
+Dialogue: 0,0:59:05.06,0:59:10.90,Narrator,,0,0,0,,The Demon Bull King and his Bull Subordinates\Nbeneath him were nothing short of spectacular.
+Dialogue: 0,0:59:10.90,0:59:16.99,Narrator,,0,0,0,,Even with their expert staff,\Nthe amount of orders left no hands idle.
+Dialogue: 0,0:59:16.99,0:59:22.78,Narrator,,0,0,0,,Kamiyama's fatigue, as the person in charge of arranging\Nthe meat in the dishes, increased exponentially.
+Dialogue: 0,0:59:23.20,0:59:28.46,Narrator,,0,0,0,,But just because he was tired, that didn't give\Nhim a reason to cut corners with plating.
+Dialogue: 0,0:59:28.87,0:59:35.17,Narrator,,0,0,0,,After all, "the same taste," "the same quantity,"\N"the same speed," and "the same service"
+Dialogue: 0,0:59:35.17,0:59:40.13,Narrator,,0,0,0,,are essential and sufficient conditions\Nfor single product businesses like Yochinoya.
+Dialogue: 0,0:59:41.84,0:59:45.81,Narrator,,0,0,0,,While paying close attention\Nto the amount of sauce dripping down,
+Dialogue: 0,0:59:45.81,0:59:49.39,Narrator,,0,0,0,,he instructs the part-time worker,\NOmatsu, to wash and cook the rice.
+Dialogue: 0,0:59:50.39,0:59:53.40,Narrator,,0,0,0,,He wanted to pour out the miso\Nsoup that nobody had ordered,
+Dialogue: 0,0:59:53.40,0:59:56.65,Narrator,,0,0,0,,but if he did that, he'd be caught with his pants\Ndown if someone actually ordered it.
+Dialogue: 0,0:59:56.65,0:59:59.61,Narrator,,0,0,0,,He wouldn't be able to handle it,\Ngiven the size of the pot.
+Dialogue: 0,0:59:59.61,1:00:03.37,Narrator,,0,0,0,,And the problems don't stop in the kitchen.
+Dialogue: 0,1:00:03.37,1:00:04.49,Main,,0,0,0,,Shichimi.
+Dialogue: 0,1:00:04.49,1:00:05.53,Main,,0,0,0,,Ginger.
+Dialogue: 0,1:00:05.53,1:00:06.33,Main,,0,0,0,,Tea.
+Dialogue: 0,1:00:06.33,1:00:07.33,Main,,0,0,0,,Water.
+Dialogue: 0,1:00:08.41,1:00:11.16,Narrator,,0,0,0,,It was a sign of the system's collapse.
+Dialogue: 0,1:00:11.96,1:00:14.00,Main,,0,0,0,,The customer's calling, sir.
+Dialogue: 0,1:00:21.22,1:00:25.85,Sign,,0,0,0,,"Daku-mori" - An extra serving of sauce.
+Dialogue: 0,1:00:21.22,1:00:25.85,Narrator,,0,0,0,,In those days, when pandering services\Nlike "Daku-mori" did not exist,
+Dialogue: 0,1:00:25.85,1:00:31.56,Narrator,,0,0,0,,sauce that the rice could not soak up at the bottom\Nof the bowl was considered a shame for the artisan.
+Dialogue: 0,1:00:32.35,1:00:33.90,Narrator,,0,0,0,,It was a challenge.
+Dialogue: 0,1:00:34.56,1:00:41.15,Narrator,,0,0,0,,The Demon Bull King and his underlings were challenging\Nthe system that Yochinoya boasted of,
+Dialogue: 0,1:00:41.15,1:00:43.70,Narrator,,0,0,0,,staking all of their stomachs on it.
+Dialogue: 0,1:00:44.07,1:00:46.99,Main,,0,0,0,,Prepare your stomachs, this means war.
+Dialogue: 0,1:01:23.90,1:01:29.95,Narrator,,0,0,0,,The "war" at Yochinoya's first Shinbashi\Nshop ended just after 5pm.
+Dialogue: 0,1:01:37.29,1:01:40.55,Narrator,,0,0,0,,They had run out of beef bowl ingredients.
+Dialogue: 0,1:01:40.55,1:01:45.97,Narrator,,0,0,0,,While it wasn't possible to put everything into\Nthe stomachs of Ushigoro and his minions,
+Dialogue: 0,1:01:45.97,1:01:52.85,Narrator,,0,0,0,,the time lost in boiling the sliced meat that arrived through\Nemergency delivery determined the outcome of the match.
+Dialogue: 0,1:01:54.68,1:01:57.48,Narrator,,0,0,0,,Even if it was a matter of a minute,\Nmere seconds,
+Dialogue: 0,1:01:57.48,1:02:01.44,Narrator,,0,0,0,,from the moment they could no longer take\Norders, business became impossible,
+Dialogue: 0,1:02:01.44,1:02:03.40,Narrator,,0,0,0,,and they had to close the shop.
+Dialogue: 0,1:02:03.90,1:02:07.45,Narrator,,0,0,0,,Yochinoya's head office took\Nthe situation very seriously,
+Dialogue: 0,1:02:07.45,1:02:12.54,Narrator,,0,0,0,,instructing the distribution center and all stores in the\NTokyo metropolitan area to be on immediate standby.
+Dialogue: 0,1:02:12.54,1:02:20.04,Narrator,,0,0,0,,Ushigoro and his cronies took advantage of this gap,\Nattacking random stores and devouring their stock.
+Dialogue: 0,1:02:21.92,1:02:24.92,Narrator,,0,0,0,,The Tachigui Master "Beef Bowl Ushigoro."
+Dialogue: 0,1:02:24.92,1:02:28.93,Narrator,,0,0,0,,The report had written the pseudonym\N"Demon Bull King."
+Dialogue: 0,1:02:29.80,1:02:34.68,Narrator,,0,0,0,,McNamara, whose market research strategy had\Nexhaustively calculated cost-effectiveness,
+Dialogue: 0,1:02:34.68,1:02:37.89,Narrator,,0,0,0,,declared bankruptcy due to Vietnam's\Nirregular warfare.
+Dialogue: 0,1:02:37.89,1:02:41.40,Main,,0,0,0,,Likewise, Yochinoya's "Just-in-Time"\Ndistribution system
+Dialogue: 0,1:02:41.40,1:02:45.65,Narrator,,0,0,0,,was also powerless in the face of the Demon\NBull King's unpredictable guerrilla tactics.
+Dialogue: 0,1:02:46.19,1:02:50.32,Narrator,,0,0,0,,Long-term vigilance wore down\Nthe foundation of the company,
+Dialogue: 0,1:02:50.32,1:02:54.54,Narrator,,0,0,0,,leading to a rapid deterioration\Nin Yochinoya's management.
+Dialogue: 0,1:02:55.95,1:03:00.08,Main,,0,0,0,,At that time, Yochinoya was grappling\Nwith a significant internal worry.
+Dialogue: 0,1:03:00.08,1:03:07.42,Narrator,,0,0,0,,Livemore Trading Co., a major shareholder of the company,\Nhad been plotting to seize control for some time.
+Dialogue: 0,1:03:07.42,1:03:14.89,Narrator,,0,0,0,,Whispers of "Those Livemore guys are controlling\Nthe Bulls," were rumored among employees.
+Dialogue: 0,1:03:17.35,1:03:26.78,Narrator,,0,0,0,,We, too, must agree that behind Ushigoro existed\Nan employer with some sort of scheme.
+Dialogue: 0,1:03:26.78,1:03:35.79,Narrator,,0,0,0,,However, what then was the essence of Ushigoro's actions,\Nwhich assaulted the restaurant through organized Tachigui?
+Dialogue: 0,1:03:35.79,1:03:42.71,Narrator,,0,0,0,,It was a break from postwar Tachigui,\Nestablished by professionalism.
+Dialogue: 0,1:03:43.75,1:03:50.26,Narrator,,0,0,0,,During the high economic growth, when those still connected\Nto the lineage of vagrants bet their existence on his scheme,
+Dialogue: 0,1:03:50.26,1:03:54.26,Narrator,,0,0,0,,what self-realization could have been possible?
+Dialogue: 0,1:03:55.31,1:03:57.22,Narrator,,0,0,0,,The postwar era is over,
+Dialogue: 0,1:03:57.22,1:04:01.44,Narrator,,0,0,0,,and the food service industry, which blossomed\Nas a result of the World Expo symbolizes this.
+Dialogue: 0,1:04:01.44,1:04:03.94,Narrator,,0,0,0,,This is a challenge to the food service industry,
+Dialogue: 0,1:04:03.94,1:04:07.44,Narrator,,0,0,0,,which flourished on the basis of\Nprofessionalism and stomachs alone.
+Dialogue: 0,1:04:08.28,1:04:14.32,Narrator,,0,0,0,,Consider this. Facing the production management\Nsystem of "Just-in-Time" supply,
+Dialogue: 0,1:04:14.32,1:04:19.83,Narrator,,0,0,0,,with nothing but "gluttony," Ushigoro's existence\Nremained just as it always had.
+Dialogue: 0,1:04:19.83,1:04:24.96,Narrator,,0,0,0,,Could it not have been an antithesis leading\Nto the subsequent era of overconsumption?
+Dialogue: 0,1:04:25.79,1:04:31.88,Narrator,,0,0,0,,And as if to prove this, triggered by\NUshigoro's attack on Yochinoya,
+Dialogue: 0,1:04:31.88,1:04:37.72,Narrator,,0,0,0,,the new Tachigui Masters'\N"Fast Food Conflict" would begin.
+Dialogue: 0,1:04:46.11,1:04:47.77,Main,,0,0,0,,Good morning.
+Dialogue: 0,1:04:47.77,1:04:49.65,Main,,0,0,0,,Welcome to Lotteria.
+Dialogue: 0,1:04:58.37,1:05:00.79,Main,,0,0,0,,Hamburgers, 100 of 'em.
+Dialogue: 0,1:05:00.79,1:05:03.16,Main,,0,0,0,,You'd like 100 hamburgers?
+Dialogue: 0,1:05:03.16,1:05:04.87,Main,,0,0,0,,100 hamburgers.
+Dialogue: 0,1:05:05.38,1:05:08.50,Main,,0,0,0,,100 single hamburgers? Is that to go?
+Dialogue: 0,1:05:08.50,1:05:09.80,Main,,0,0,0,,I'll eat in.
+Dialogue: 0,1:05:12.72,1:05:15.34,Main,,0,0,0,,Hamburger, 96, please!
+Dialogue: 0,1:05:15.34,1:05:16.72,Main,,0,0,0,,What kind of customer is it?
+Dialogue: 0,1:05:17.30,1:05:18.81,Main,,0,0,0,,Did you repeat it back to her?!
+Dialogue: 0,1:05:18.81,1:05:20.89,Main,,0,0,0,,Understood, 96!
+Dialogue: 0,1:05:21.31,1:05:23.44,Narrator,,0,0,0,,If it's a legitimate order,\NI'd even serve it to a dog.
+Dialogue: 0,1:05:23.44,1:05:26.77,Narrator,,0,0,0,,No... make that a bull.
+Dialogue: 0,1:05:27.40,1:05:32.48,Sign,,0,0,0,,Lotteria Hamburgers
+Dialogue: 0,1:05:28.11,1:05:36.32,Narrator,,0,0,0,,There was another food item that played a formidable\Nrole in popularizing beef consumption in our country.
+Dialogue: 0,1:05:36.95,1:05:39.08,Narrator,,0,0,0,,The hamburger.
+Dialogue: 0,1:05:39.78,1:05:46.00,Narrator,,0,0,0,,The "beef bowl" and "hamburger" were\Nundeniably two powerful indices,
+Dialogue: 0,1:05:46.00,1:05:49.46,Narrator,,0,0,0,,bizarrely similar yet differing twins.
+Dialogue: 0,1:05:50.55,1:05:53.80,Narrator,,0,0,0,,If we apply Inukai's logic,
+Dialogue: 0,1:05:54.26,1:06:02.60,Narrator,,0,0,0,,the forms of the Tachigui Masters related to these two\Nfoods would also inevitably show many similarities.
+Dialogue: 0,1:06:04.27,1:06:05.27,Narrator,,0,0,0,,In reality,
+Dialogue: 0,1:06:05.27,1:06:11.73,Narrator,,0,0,0,,Genjuro Murakami's "Hamburger Assault" was the focus\Nof a lawsuit for plagiarizing "The Attack on Yochinoya,"
+Dialogue: 0,1:06:11.73,1:06:19.37,Narrator,,0,0,0,,and its characters also served as evidence for researchers\Nwho argued that they were merely derivative fictions.
+Dialogue: 0,1:06:19.82,1:06:25.71,Narrator,,0,0,0,,The maximum number of buns and meat that can be lined\Nup on the cooking griddle is approximately twenty.
+Dialogue: 0,1:06:25.71,1:06:31.46,Narrator,,0,0,0,,All of them, hastily packaged, disappeared\Ninto the man's stomach in an instant.
+Dialogue: 0,1:06:32.25,1:06:38.34,Narrator,,0,0,0,,Kamiyama was rushing into the production of the\Nnext twenty— a single platoon of hamburgers—
+Dialogue: 0,1:06:38.34,1:06:41.68,Narrator,,0,0,0,,but he seemed unlikely to catch up\Nwith the man's pace.
+Dialogue: 0,1:06:42.76,1:06:44.56,Narrator,,0,0,0,,As lunchtime approached,
+Dialogue: 0,1:06:44.56,1:06:47.56,Narrator,,0,0,0,,one or two more customers\Nstarted to come in,
+Dialogue: 0,1:06:47.56,1:06:50.06,Narrator,,0,0,0,,and their orders began to pile up as well.
+Dialogue: 0,1:06:50.81,1:06:54.44,Narrator,,0,0,0,,Oda and Sakurai, who are supposed\Nto be on the late shift, are yet to show up.
+Dialogue: 0,1:06:54.44,1:07:00.99,Narrator,,0,0,0,,Yet, even if they joined the front lines, the absolute\Narea of the griddle wouldn't change.
+Dialogue: 0,1:07:00.99,1:07:05.12,Narrator,,0,0,0,,As he laid buns on the griddle and flipped the meat,
+Dialogue: 0,1:07:05.12,1:07:09.12,Narrator,,0,0,0,,Kamiyama could only pray for the man's\Nchewing pace to slow down.
+Dialogue: 0,1:07:10.00,1:07:13.00,Narrator,,0,0,0,,The second wave of twenty,\Nthe third wave of twenty...
+Dialogue: 0,1:07:13.00,1:07:19.05,Narrator,,0,0,0,,Every reinforcement sent by Kamiyama was\Ndestroyed one by one in front of the man.
+Dialogue: 0,1:07:20.30,1:07:26.72,Narrator,,0,0,0,,The tactical mistake of gradually deploying forces—\Nsomething that strategists warn against—
+Dialogue: 0,1:07:26.72,1:07:29.64,Narrator,,0,0,0,,was something that Kamiyama\Nwas well aware of,
+Dialogue: 0,1:07:29.64,1:07:35.48,Narrator,,0,0,0,,but given the absolute area of the cooking iron plate,\Nwhich is a device for manufacturing forces,
+Dialogue: 0,1:07:35.48,1:07:37.94,Narrator,,0,0,0,,Kamiyama had no choice,
+Dialogue: 0,1:07:37.94,1:07:45.03,Narrator,,0,0,0,,and even the other front lines that could have been\Neasily dealt with were becoming gridlocked.
+Dialogue: 0,1:07:47.41,1:07:51.25,Narrator,,0,0,0,,Tomoe the Trainee had already fallen\Ninto a state of confusion
+Dialogue: 0,1:07:51.25,1:07:54.79,Narrator,,0,0,0,,and continued to deep-fry\Nan excessive amount of fries.
+Dialogue: 0,1:07:56.84,1:07:59.26,Narrator,,0,0,0,,It was a sign of system collapse.
+Dialogue: 0,1:08:05.26,1:08:08.68,Narrator,,0,0,0,,A scream-like order echoed inside the shop.
+Dialogue: 0,1:08:08.68,1:08:11.56,Narrator,,0,0,0,,Double burger, a hundred, please!
+Dialogue: 0,1:08:19.99,1:08:23.70,Narrator,,0,0,0,,A double burger requires double the usual amount of meat,
+Dialogue: 0,1:08:23.70,1:08:26.62,Narrator,,0,0,0,,that is, two slices of meat between the buns.
+Dialogue: 0,1:08:26.62,1:08:32.92,Narrator,,0,0,0,,In other words, it requires double the griddle space\Nto cook the same number of hamburgers.
+Dialogue: 0,1:08:32.92,1:08:35.17,Narrator,,0,0,0,,If the griddle space is fixed,
+Dialogue: 0,1:08:35.17,1:08:41.30,Narrator,,0,0,0,,it immediately means that the number of burgers\Nproduced per unit of time will drop by half.
+Dialogue: 0,1:08:41.30,1:08:42.88,Narrator,,0,0,0,,Not only that,
+Dialogue: 0,1:08:42.88,1:08:45.18,Narrator,,0,0,0,,adding to this is the external condition of lunchtime,
+Dialogue: 0,1:08:45.18,1:08:48.43,Narrator,,0,0,0,,which is typically chaotic even under normal circumstances.
+Dialogue: 0,1:08:49.35,1:08:53.56,Narrator,,0,0,0,,The motivations of customers visiting\Na fast food restaurant are not uniform,
+Dialogue: 0,1:08:53.56,1:08:59.78,Narrator,,0,0,0,,but when it comes to lunchtime, speed\Nis the absolute, the sole motivation.
+Dialogue: 0,1:09:00.57,1:09:02.78,Narrator,,0,0,0,,In the lunch war of the office district,
+Dialogue: 0,1:09:02.78,1:09:07.74,Narrator,,0,0,0,,a restaurant that can't meet this demand\Nwill not see the return of customers.
+Dialogue: 0,1:09:07.74,1:09:10.91,Narrator,,0,0,0,,Kamiyama has no future as a manager.
+Dialogue: 0,1:09:11.91,1:09:17.04,Narrator,,0,0,0,,Enduring an enormous sense of loss,\NKamiyama shouted in anger.
+Dialogue: 0,1:09:17.04,1:09:21.63,Main,,0,0,0,,Thank you, double burger, one hundred!
+Dialogue: 0,1:09:26.18,1:09:29.26,Main,,0,0,0,,The beef is devouring beef.
+Dialogue: 0,1:09:29.89,1:09:32.10,Main,,0,0,0,,It's a curse of the cow.
+Dialogue: 0,1:09:32.93,1:09:37.31,Narrator,,0,0,0,,The hamburger is always a product\Nthat requires necessary processes
+Dialogue: 0,1:09:37.31,1:09:42.03,Narrator,,0,0,0,,and requires more delicate operations\Nfor order management per unit time.
+Dialogue: 0,1:09:42.03,1:09:45.53,Narrator,,0,0,0,,It was indeed a strategy that cleverly hit that point.
+Dialogue: 0,1:09:46.49,1:09:50.54,Narrator,,0,0,0,,However, his tactics do not end there.
+Dialogue: 0,1:09:51.87,1:09:58.33,Narrator,,0,0,0,,The cause was the silent rage of the customers\Ntowards the stagnation of product supply.
+Dialogue: 0,1:09:59.38,1:10:04.42,Narrator,,0,0,0,,Ignoring the scared voice of Omatsu, which\Nwarned that things were almost riotous,
+Dialogue: 0,1:10:04.42,1:10:08.68,Narrator,,0,0,0,,Kamiyama continued to warm\Nthe buns and cook the meat.
+Dialogue: 0,1:10:10.43,1:10:12.27,Narrator,,0,0,0,,Had he finally been driven mad?
+Dialogue: 0,1:10:12.27,1:10:17.85,Narrator,,0,0,0,,Tomoe shouted that if it's only fries and drinks,\Nshe could serve them right away,
+Dialogue: 0,1:10:17.85,1:10:20.23,Narrator,,0,0,0,,and with that remark as a trigger,
+Dialogue: 0,1:10:20.23,1:10:24.57,Narrator,,0,0,0,,the accumulated resentment of the customers, angered\Nand frustrated about their meals, exploded.
+Dialogue: 0,1:10:35.58,1:10:38.25,Main,,0,0,0,,I'll be back.
+Dialogue: 0,1:10:44.88,1:10:48.34,Narrator,,0,0,0,,I'll omit what happened after in the interest of time,
+Dialogue: 0,1:10:48.34,1:10:52.89,Narrator,,0,0,0,,but what's important is the reality behind\N"Hamburger Tetsu's" tactics.
+Dialogue: 0,1:10:52.89,1:10:58.19,Narrator,,0,0,0,,The intention of presenting without touching\Non this is actually, regretfully so,
+Dialogue: 0,1:10:58.19,1:11:03.15,Narrator,,0,0,0,,to clarify that his self-realization through his tactics\Nis breaking down within the tactics themselves,
+Dialogue: 0,1:11:03.15,1:11:08.45,Narrator,,0,0,0,,or rather, it had no choice\Nbut to eventually break down.
+Dialogue: 0,1:11:08.95,1:11:20.83,Sign,,0,0,0,,The raid on Lotteria
+Dialogue: 0,1:11:09.66,1:11:16.45,Narrator,,0,0,0,,There is absolutely no objective evidence that\Nhe received compensation from rival stores.
+Dialogue: 0,1:11:16.45,1:11:20.37,Narrator,,0,0,0,,So what exactly is the "Philosopher's Hamburger"?
+Dialogue: 0,1:11:21.38,1:11:27.97,Narrator,,0,0,0,,"A Tachigui Master professional is a practitioner\Nwho realizes self in existence itself.
+Dialogue: 0,1:11:27.97,1:11:37.18,Narrator,,0,0,0,,Like the anarchists of Russia who achieved\Nthis with their bombs," says Kichi Inukai.
+Dialogue: 0,1:11:37.18,1:11:40.31,Narrator,,0,0,0,,If we consider Philosopher's tactics as terrorism,
+Dialogue: 0,1:11:40.31,1:11:46.28,Narrator,,0,0,0,,it may be said that the fact process\Nmimicked Inukai's discourse.
+Dialogue: 0,1:11:47.61,1:11:52.16,Narrator,,0,0,0,,The lineage of Tachigui Masters, which began\Nwith Moongaze Ginji after the war,
+Dialogue: 0,1:11:52.16,1:11:56.08,Narrator,,0,0,0,,would turn towards terrorism, with the\Nestablishment of professionalism
+Dialogue: 0,1:11:56.08,1:11:58.58,Narrator,,0,0,0,,demonstrated by Goro Ushiro as its mainspring.
+Dialogue: 0,1:11:59.41,1:12:05.34,Narrator,,0,0,0,,And as if to prove that this was not a\Nsporadic example but a necessity,
+Dialogue: 0,1:12:05.34,1:12:11.18,Narrator,,0,0,0,,the struggle against fast food by Tachigui Masters who broke\Naway from the postwar faction continued to occur frequently.
+Dialogue: 0,1:12:12.26,1:12:15.89,Narrator,,0,0,0,,Tachigui Masters who emerged in the same era—
+Dialogue: 0,1:12:15.89,1:12:20.69,Narrator,,0,0,0,,The critical acts through the feats of\N"Crêpe Mami" and "Takoyaki Megumi"
+Dialogue: 0,1:12:20.69,1:12:25.94,Narrator,,0,0,0,,can be said to have initially embodied the inevitability\Nthat would eventually purify and intensify
+Dialogue: 0,1:12:25.94,1:12:30.57,Narrator,,0,0,0,,into a challenge against not just the\Nproducts, but the added value itself.
+Dialogue: 0,1:12:31.53,1:12:37.37,Narrator,,0,0,0,,We will see the ultimate form of this practice\Nin two heretical Tachigui Masters,
+Dialogue: 0,1:12:37.37,1:12:42.87,Main,,0,0,0,,"Frankfurter Tatsu" and "Medium Hot Sabu."
+Dialogue: 0,1:12:53.09,1:12:58.10,Narrator,,0,0,0,,The autumn of 1977 began with the news that\Na Japan Airlines flight from Paris to Tokyo,
+Dialogue: 0,1:12:58.10,1:13:00.27,Narrator,,0,0,0,,shortly after taking off from Bombay Airport in India,
+Dialogue: 0,1:13:00.27,1:13:05.77,Narrator,,0,0,0,,was hijacked by five members of the Japanese\NRed Army and landed at Dhaka Airport.
+Dialogue: 0,1:13:06.73,1:13:10.36,Narrator,,0,0,0,,Even considering how broke I was,
+Dialogue: 0,1:13:10.90,1:13:13.15,Narrator,,0,0,0,,it was an extremely regrettable situation.
+Dialogue: 0,1:13:13.86,1:13:16.45,Main,,0,0,0,,What's so regrettable, you bum?
+Dialogue: 0,1:13:16.45,1:13:20.04,Main,,0,0,0,,The Japanese government paid six\Nmillion dollars to the hijackers,
+Dialogue: 0,1:13:20.04,1:13:22.66,Main,,0,0,0,,yet you won't pay your rent.
+Dialogue: 0,1:13:23.41,1:13:29.34,Main,,0,0,0,,The next day, I went to Seibuen Amusement Park with\Na woman I'd been seeing for about three months.
+Dialogue: 0,1:13:30.30,1:13:35.26,Main,,0,0,0,,During those three months, we had gone\Nto Seibu Park together many times,
+Dialogue: 0,1:13:35.26,1:13:39.18,Main,,0,0,0,,but when I asked her to lend me some\Nmoney, she told me to back off.
+Dialogue: 0,1:13:40.56,1:13:44.02,Main,,0,0,0,,You were a nice person, but you\Nwere the worst Tachigui Master.
+Dialogue: 0,1:13:44.02,1:13:45.98,Main,,0,0,0,,Don't you think it'd be better if you got a steady job?
+Dialogue: 0,1:13:45.98,1:13:48.48,Main,,0,0,0,,I think you'd be perfect as a movie director.
+Dialogue: 0,1:13:48.48,1:13:49.98,Main,,0,0,0,,Mind your own business.
+Dialogue: 0,1:13:49.98,1:13:53.95,Main,,0,0,0,,You should go back to working at a pickle shop\Nand become a weight for pickling pots.
+Dialogue: 0,1:13:54.70,1:14:00.16,Main,,0,0,0,,What? You might as well be\Nself-sufficient in carbon dioxide.
+Dialogue: 0,1:14:01.24,1:14:05.16,Narrator,,0,0,0,,I thought about going to an amusement\Npark, I had planned to meet a woman.
+Dialogue: 0,1:14:05.16,1:14:07.42,Narrator,,0,0,0,,The admission fee was always paid for by the woman.
+Dialogue: 0,1:14:08.00,1:14:11.67,Narrator,,0,0,0,,Whenever I think about the fact that I can no longer\Ncome to the amusement park whenever I want,
+Dialogue: 0,1:14:11.67,1:14:17.97,Narrator,,0,0,0,,I become a little sad, and go back to thinking\Nabout D*****land like I usually do.
+Dialogue: 0,1:14:18.59,1:14:20.05,Sign,,0,0,0,,I Dream of D*****land\NReito Maruo
+Dialogue: 0,1:14:20.05,1:14:28.65,Narrator,,0,0,0,,"The reason why I can't become a top-rate Tachigui Master\Nis because I spend all year dreaming about D*****land."
+Dialogue: 0,1:14:28.65,1:14:31.40,Narrator,,0,0,0,,This novel, which begins with this famous passage,
+Dialogue: 0,1:14:31.40,1:14:36.70,Narrator,,0,0,0,,raised various controversies, including suspicions of\Nplagiarism from Richard Brautigan's Dreaming of Babylon.
+Dialogue: 0,1:14:36.70,1:14:38.91,Narrator,,0,0,0,,It caused a lot of controversy.
+Dialogue: 0,1:14:39.49,1:14:44.16,Narrator,,0,0,0,,However, when evaluated as a text\Ndetached from literary value,
+Dialogue: 0,1:14:44.16,1:14:48.33,Narrator,,0,0,0,,this work clearly focuses on depicting the\Ninner thoughts of a Tachigui Master,
+Dialogue: 0,1:14:48.33,1:14:51.34,Narrator,,0,0,0,,and can be interpreted as responding\Nto the demands of an era
+Dialogue: 0,1:14:51.34,1:14:54.55,Narrator,,0,0,0,,that was shifting towards a more existential approach.
+Dialogue: 0,1:14:55.46,1:14:57.05,Main,,0,0,0,,What do you want?
+Dialogue: 0,1:14:57.05,1:14:59.18,Main,,0,0,0,,I'm sure I told you this when\NI fed you the other day...
+Dialogue: 0,1:14:59.18,1:15:00.97,Main,,0,0,0,,That was the last time.
+Dialogue: 0,1:15:00.97,1:15:02.72,Main,,0,0,0,,What the hell do you want?
+Dialogue: 0,1:15:03.18,1:15:05.02,Main,,0,0,0,,"Point me in the direction of Takashi mad air a."
+Dialogue: 0,1:15:05.02,1:15:11.73,Main,,0,0,0,,Other than teaching you the basics of how\Nto jump off it, what do you want me to do?
+Dialogue: 0,1:15:11.73,1:15:16.07,Main,,0,0,0,,When will you give up on the stupid idea\Nof becoming a Tachigui Master?
+Dialogue: 0,1:15:16.07,1:15:20.20,Main,,0,0,0,,Get a real job and stop causing\Nme so many headaches. Got it?
+Dialogue: 0,1:15:20.66,1:15:26.04,Main,,0,0,0,,Even as we speak, in India, Hindu extremists\Nare preparing to attack Muslims.
+Dialogue: 0,1:15:26.04,1:15:28.33,Main,,0,0,0,,Surely there's something you can do!
+Dialogue: 0,1:15:29.17,1:15:30.79,Main,,0,0,0,,Until last summer,
+Dialogue: 0,1:15:30.79,1:15:35.46,Main,,0,0,0,,you were a person who would get a frankfurter for only\N120 yen a pop, with plenty of mustard for free.
+Dialogue: 0,1:15:35.46,1:15:38.76,Main,,0,0,0,,But in autumn, you became one of those\Nno-mustard people.
+Dialogue: 0,1:15:38.76,1:15:42.09,Main,,0,0,0,,Now you're a man who would willingly bite\Ninto garbage so worthless dogs won't eat it.
+Dialogue: 0,1:15:43.51,1:15:47.27,Main,,0,0,0,,This man closely resembled the sculptor Fuyuki Shinada.
+Dialogue: 0,1:15:47.98,1:15:53.23,Main,,0,0,0,,To the point where one might think he would complain about\Ncustomers who put too much mustard on their frankfurters.
+Dialogue: 0,1:15:53.23,1:15:55.40,Main,,0,0,0,,He looked just like Fuyuki Shinada.
+Dialogue: 0,1:15:56.40,1:15:58.40,Main,,0,0,0,,"What's wrong with liking mustard?"
+Dialogue: 0,1:15:58.40,1:16:02.95,Main,,0,0,0,,It shouldn't be considered more perverted\Nthan being attracted to a six-year-old girl.
+Dialogue: 0,1:16:04.49,1:16:09.91,Narrator,,0,0,0,,The protagonist, "me," is an urban vagabond with no purpose.
+Dialogue: 0,1:16:09.91,1:16:14.13,Narrator,,0,0,0,,I imagine that the reason why he can't\Nbecome a top-class Tachigui Master
+Dialogue: 0,1:16:14.13,1:16:18.17,Narrator,,0,0,0,,is because he spends all day dreaming\Nabout D*****land.
+Dialogue: 0,1:16:19.80,1:16:23.72,Narrator,,0,0,0,,"I" seem to live using amusement\Nparks as a place to make a living,
+Dialogue: 0,1:16:23.72,1:16:27.01,Narrator,,0,0,0,,So then what is D*****land?
+Dialogue: 0,1:16:28.14,1:16:29.93,Main,,0,0,0,,Oops, I shouldn't have done that.
+Dialogue: 0,1:16:29.93,1:16:33.90,Main,,0,0,0,,As I head towards the Ferris wheel, holding the\Nfrankfurter I swindled from a man in my mouth,
+Dialogue: 0,1:16:33.90,1:16:36.77,Main,,0,0,0,,I started thinking about D*****land.
+Dialogue: 0,1:16:37.69,1:16:40.65,Main,,0,0,0,,Right at that moment when I realized\NI had something I needed to do,
+Dialogue: 0,1:16:40.65,1:16:43.36,Main,,0,0,0,,| shouldn't be thinking about D*****land.
+Dialogue: 0,1:16:44.07,1:16:45.78,Main,,0,0,0,,Once I start, there's no turning back.
+Dialogue: 0,1:16:45.78,1:16:49.79,Main,,0,0,0,,In the end, those who act, win in this world.
+Dialogue: 0,1:16:49.79,1:16:51.71,Main,,0,0,0,,No matter how nonsensical my way of life may be,
+Dialogue: 0,1:16:51.71,1:16:55.13,Main,,0,0,0,,the sweet idea of always being able to obtain\Nthe next frankfurter starts to well in my mind.
+Dialogue: 0,1:16:55.13,1:17:01.38,Main,,0,0,0,,Because of that, I end up losing the solid\Nand firm frankfurter right in front of me.
+Dialogue: 0,1:17:02.68,1:17:05.97,Main,,0,0,0,,While frozen in the middle of the stairs\Nheading towards the Ferris wheel,
+Dialogue: 0,1:17:05.97,1:17:08.01,Main,,0,0,0,,the day passed as I kept thinking\Nabout D*****land.
+Dialogue: 0,1:17:08.01,1:17:10.10,Main,,0,0,0,,If today ended,
+Dialogue: 0,1:17:10.10,1:17:18.40,Main,,0,0,0,,it could potentially mean losing the opportunity to start\Nmy life over from the brink of destruction forever.
+Dialogue: 0,1:17:19.61,1:17:26.78,Main,,0,0,0,,Since 1970, the year when I started thinking\Nabout D*****land, it's always been the same.
+Dialogue: 0,1:17:27.45,1:17:29.08,Main,,0,0,0,,Now, the important thing is,
+Dialogue: 0,1:17:29.08,1:17:33.46,Main,,0,0,0,,to think about how I can\Nobtain tomorrow's frankfurter.
+Dialogue: 0,1:17:33.46,1:17:36.88,Main,,0,0,0,,And if we were to identify the least\Nnecessary thing right now,
+Dialogue: 0,1:17:36.88,1:17:39.13,Main,,0,0,0,,it would be thinking about D*****land.
+Dialogue: 0,1:17:39.92,1:17:45.30,Main,,0,0,0,,I exerted almost superhuman effort to resist\Nthe temptation of thinking about D*****land.
+Dialogue: 0,1:17:46.80,1:17:49.35,Main,,0,0,0,,I narrowly avoided several critical moments.
+Dialogue: 0,1:17:49.35,1:17:52.93,Main,,0,0,0,,Eventually, thoughts about D*****land\Ndetached themselves from me
+Dialogue: 0,1:17:52.93,1:17:56.19,Main,,0,0,0,,and returned to the darkness\Nof my original thinking.
+Dialogue: 0,1:17:59.27,1:18:05.20,Main,,0,0,0,,I finally found myself back in the real world,\Ninside the gondola of the Ferris wheel.
+Dialogue: 0,1:18:05.20,1:18:09.62,Main,,0,0,0,,I gazed vaguely at the man in the opposite\Nseat who was looking down at me.
+Dialogue: 0,1:18:10.53,1:18:12.29,Main,,0,0,0,,You half asleep?
+Dialogue: 0,1:18:12.29,1:18:15.46,Main,,0,0,0,,Would you look at that!\NYou're Frankfurter Tatsu, aren't you?
+Dialogue: 0,1:18:15.46,1:18:17.54,Main,,0,0,0,,I remember the night in Korakuen.
+Dialogue: 0,1:18:17.54,1:18:19.59,Main,,0,0,0,,Drop the lame act.
+Dialogue: 0,1:18:19.59,1:18:21.59,Main,,0,0,0,,Even now, as we sway on this Ferris Wheel,
+Dialogue: 0,1:18:21.59,1:18:27.09,Main,,0,0,0,,in Palestine, incidents of violence by Israeli soldiers\Nagainst residents are still taking place.
+Dialogue: 0,1:18:27.09,1:18:31.72,Main,,0,0,0,,The look on your face makes you seem as\Nif you're hundreds of kilometers away.
+Dialogue: 0,1:18:31.72,1:18:35.60,Main,,0,0,0,,That thing from before,\Nthat hasn't changed a bit.
+Dialogue: 0,1:18:35.60,1:18:39.44,Main,,0,0,0,,Even in Korakuen, as far as I know,\Nyou've always been like that.
+Dialogue: 0,1:18:40.15,1:18:41.23,Main,,0,0,0,,I've changed.
+Dialogue: 0,1:18:41.77,1:18:45.74,Main,,0,0,0,,I tried my best not to think about D*****land.
+Dialogue: 0,1:18:45.74,1:18:50.24,Main,,0,0,0,,I was about to say that, but... I thought\Nit would be useless anyway, so I didn't.
+Dialogue: 0,1:18:51.20,1:18:52.83,Main,,0,0,0,,You've changed.
+Dialogue: 0,1:18:52.83,1:18:54.54,Main,,0,0,0,,Yep, I've changed.
+Dialogue: 0,1:18:54.54,1:18:59.21,Main,,0,0,0,,Humans have to change,\Notherwise moss'll start growing.
+Dialogue: 0,1:18:59.21,1:19:01.67,Main,,0,0,0,,So what have you been up to?
+Dialogue: 0,1:19:01.67,1:19:05.34,Main,,0,0,0,,Last time we met, you said you were\Ngoing to become a film director.
+Dialogue: 0,1:19:05.84,1:19:08.72,Main,,0,0,0,,Things don't always go\Nas planned, you know.
+Dialogue: 0,1:19:08.72,1:19:10.76,Main,,0,0,0,,So what are you doing now?
+Dialogue: 0,1:19:11.43,1:19:12.72,Main,,0,0,0,,I'm a Tachigui Master.
+Dialogue: 0,1:19:13.35,1:19:14.89,Main,,0,0,0,,You're a Tachigui Master?
+Dialogue: 0,1:19:16.23,1:19:19.98,Main,,0,0,0,,The last time I met Tatsu\Nwas six years ago at Korakuen.
+Dialogue: 0,1:19:20.60,1:19:22.98,Main,,0,0,0,,He was a truly amazing Tachigui Master.
+Dialogue: 0,1:19:22.98,1:19:27.53,Main,,0,0,0,,He'd made a name for himself at the time as a rare\NTachigui Master specializing in frankfurters.
+Dialogue: 0,1:19:28.49,1:19:33.49,Main,,0,0,0,,Today at Toshimaen, tomorrow at Hanayashiki,\Nhe traveled across amusement parks nationwide.
+Dialogue: 0,1:19:33.87,1:19:37.71,Main,,0,0,0,,By the time his name became known even at the\Nfrankfurter stalls of traditional temple festivals,
+Dialogue: 0,1:19:37.71,1:19:39.58,Main,,0,0,0,,he suddenly disappeared.
+Dialogue: 0,1:19:40.17,1:19:42.29,Main,,0,0,0,,There were rumors that he went to America.
+Dialogue: 0,1:19:42.29,1:19:48.63,Main,,0,0,0,,There were also rumors that he got caught doing\NTachigui at D*****land and was kicked out.
+Dialogue: 0,1:19:50.26,1:19:52.64,Main,,0,0,0,,You haven't changed at all.
+Dialogue: 0,1:19:52.64,1:19:53.93,Main,,0,0,0,,I have changed.
+Dialogue: 0,1:19:54.43,1:19:58.98,Main,,0,0,0,,I've decided not to think about D*****land anymore.
+Dialogue: 0,1:19:58.98,1:20:04.65,Main,,0,0,0,,I've thought it through, and it's pointless.
+Dialogue: 0,1:20:05.07,1:20:07.57,Main,,0,0,0,,I've been wanting to ask you this for a while,
+Dialogue: 0,1:20:07.57,1:20:10.78,Main,,0,0,0,,But what exactly does D*****land mean to you?
+Dialogue: 0,1:20:11.41,1:20:13.62,Main,,0,0,0,,That's a really difficult question.
+Dialogue: 0,1:20:13.62,1:20:19.00,Main,,0,0,0,,To give you an accurate answer, I feel like I'd\Nneed the energy to write an entire book.
+Dialogue: 0,1:20:19.91,1:20:25.38,Main,,0,0,0,,I don't have the concentration to come up with\Na single line, let alone write a whole book.
+Dialogue: 0,1:20:25.92,1:20:29.55,Main,,0,0,0,,It's impossible to fully understand\Nwomen even in a lifetime,
+Dialogue: 0,1:20:29.55,1:20:33.14,Main,,0,0,0,,but there are countless short works\Nin the world that discuss women.
+Dialogue: 0,1:20:33.14,1:20:36.68,Main,,0,0,0,,I'm asking for something like that.
+Dialogue: 0,1:20:37.26,1:20:40.06,Main,,0,0,0,,I crossed the line that I had\Nhesitated to cross,
+Dialogue: 0,1:20:40.06,1:20:43.15,Main,,0,0,0,,and once again, I began to think\Nabout D*****land.
+Dialogue: 0,1:20:43.94,1:20:47.27,Main,,0,0,0,,There is everything and yet nothing.
+Dialogue: 0,1:20:47.27,1:20:49.99,Main,,0,0,0,,In the artificial castle,\Nthere is a cheerful band.
+Dialogue: 0,1:20:49.99,1:20:53.32,Main,,0,0,0,,Strangers gather with bright expressions.
+Dialogue: 0,1:20:53.32,1:20:59.20,Main,,0,0,0,,It is a dreamland free from the smell\Nof burnt corn and cheap soy sauce.
+Dialogue: 0,1:21:00.79,1:21:06.29,Main,,0,0,0,,What are you trying to portray?\NWhat are you trying to do in that dreamland?
+Dialogue: 0,1:21:11.84,1:21:15.01,Main,,0,0,0,,How long are you gonna keep\Nriding this thing for?
+Dialogue: 0,1:21:16.05,1:21:21.52,Main,,0,0,0,,Before I realized it, there was the disgruntled face\Nof the man who opened the gondola right in front of me.
+Dialogue: 0,1:21:22.14,1:21:25.90,Main,,0,0,0,,"You only paid for one round,"\Nthe man said.
+Dialogue: 0,1:21:26.44,1:21:29.32,Main,,0,0,0,,"If you want to keep riding,\Ngo and buy another ticket."
+Dialogue: 0,1:21:29.32,1:21:31.69,Main,,0,0,0,,I wanted to ride a bit longer,
+Dialogue: 0,1:21:31.69,1:21:35.74,Main,,0,0,0,,so I even lied, saying that I'd dozed\Noff and hadn't seen anything.
+Dialogue: 0,1:21:35.74,1:21:38.53,Main,,0,0,0,,But the man didn't seem willing\Nto let me ride for free.
+Dialogue: 0,1:21:39.37,1:21:45.54,Main,,0,0,0,,"I've heard it a thousand times already,"\Nhe said, with a tired voice.
+Dialogue: 0,1:21:46.04,1:21:51.59,Main,,0,0,0,,"If you don't pay, I can't let you ride my Ferris wheel,\Nno matter what made-up story you tell me.
+Dialogue: 0,1:21:51.59,1:21:54.30,Main,,0,0,0,,If you don't have a ticket, please get off the gondola.
+Dialogue: 0,1:21:54.30,1:22:00.10,Main,,0,0,0,,You need a ticket to ride, so if you don't have\None, please get off my Ferris wheel."
+Dialogue: 0,1:22:01.68,1:22:04.23,Main,,0,0,0,,I didn't have money to buy a ticket,
+Dialogue: 0,1:22:04.23,1:22:09.61,Main,,0,0,0,,but it bothered me the way he kept going\Non about how it was "his Ferris wheel."
+Dialogue: 0,1:22:10.69,1:22:12.90,Main,,0,0,0,,Is the Ferris wheel in front of me yours?
+Dialogue: 0,1:22:12.90,1:22:15.78,Main,,0,0,0,,Are you the owner of this\Ndamn Ferris wheel?
+Dialogue: 0,1:22:15.78,1:22:18.82,Main,,0,0,0,,Are you going to take it home\Nand sleep with it?
+Dialogue: 0,1:22:18.82,1:22:21.41,Main,,0,0,0,,Is this Ferris Wheel your missus?
+Dialogue: 0,1:22:26.42,1:22:31.63,Narrator,,0,0,0,,The "plushie mouse man" who rode with him\Non the Ferris wheel is none other than "me."
+Dialogue: 0,1:22:31.63,1:22:36.09,Narrator,,0,0,0,,It's clear that he's the Tachigui Master\Nknown as "Frankfurter Tatsu."
+Dialogue: 0,1:22:36.84,1:22:42.97,Narrator,,0,0,0,,If we follow the fictional convention that\Ndoppelgangers always tell the truth,
+Dialogue: 0,1:22:42.97,1:22:48.56,Narrator,,0,0,0,,then it can be assumed that Frankfurter Tatsu did not engage\Nin Tachigui at D*****land and face any consequences.
+Dialogue: 0,1:22:48.56,1:22:55.61,Narrator,,0,0,0,,Like many people living in reality, he would have worn\Na stuffed animal disguise to "make sure no moss grows."
+Dialogue: 0,1:22:56.70,1:23:01.12,Narrator,,0,0,0,,However, the factual circumstances were\Nsomewhat dramatic at that moment.
+Dialogue: 0,1:23:01.12,1:23:04.75,Narrator,,0,0,0,,Unfortunately, they were highly prosaic.
+Dialogue: 0,1:23:05.91,1:23:27.85,Sign,,0,0,0,,Indulging in Tachigui in D*****land, a rule-breaking and\Naggressive devourer of frankfurters was walking and eating.
+Dialogue: 0,1:23:06.25,1:23:08.79,Narrator,,0,0,0,,Several years after the novel was published,
+Dialogue: 0,1:23:08.79,1:23:14.05,Narrator,,0,0,0,,an unidentified man with no fixed address suddenly\Nappeared at Tokyo D*****land.
+Dialogue: 0,1:23:14.05,1:23:18.47,Narrator,,0,0,0,,He unexpectedly took out a Frankfurt sausage\Nfrom his pocket and started eating it while walking.
+Dialogue: 0,1:23:18.47,1:23:21.43,Narrator,,0,0,0,,In the end, he engaged in a scuffle\Nwith the staff members who tried to stop him.
+Dialogue: 0,1:23:21.43,1:23:26.85,Narrator,,0,0,0,,An article stating that he was apprehended was published\Nin the local edition of a metropolitan area newspaper.
+Dialogue: 0,1:23:28.64,1:23:36.03,Narrator,,0,0,0,,We've no way to confirm whether the man\Nis the Tachigui Master Frankfurter Tatsu or not.
+Dialogue: 0,1:23:36.03,1:23:41.03,Narrator,,0,0,0,,What is noteworthy is that his act of display\Ndoes not qualify as Tachigui.
+Dialogue: 0,1:23:41.03,1:23:43.41,Narrator,,0,0,0,,It is indeed a "demonstration."
+Dialogue: 0,1:23:43.41,1:23:48.16,Narrator,,0,0,0,,Furthermore, the fact that it occurred\Nafter the publication of the novel.
+Dialogue: 0,1:23:48.96,1:23:54.92,Narrator,,0,0,0,,We cannot help but feel a deep sentiment that goes\Nbeyond the rhetoric of "reality imitating fiction"
+Dialogue: 0,1:23:54.92,1:23:58.22,Narrator,,0,0,0,,when confronted with this fact.
+Dialogue: 0,1:23:59.34,1:24:06.77,Narrator,,0,0,0,,The amusement park, which was once a dual-value space\Nwhere postwar consumerism and postwar Tachigui clashed,
+Dialogue: 0,1:24:06.77,1:24:09.94,Narrator,,0,0,0,,has now mostly become abandoned\Nand deserted.
+Dialogue: 0,1:24:09.94,1:24:11.90,Narrator,,0,0,0,,With the end of the postwar era,
+Dialogue: 0,1:24:11.90,1:24:20.15,Narrator,,0,0,0,,it is inevitable to acknowledge that the resentment\Nthat Tachigui relied upon has been forever lost.
+Dialogue: 0,1:24:23.45,1:24:26.03,Main,,0,0,0,,Hey, Mom. It's me.
+Dialogue: 0,1:24:26.03,1:24:28.37,Narrator,,0,0,0,,Hello? Who's there?
+Dialogue: 0,1:24:28.37,1:24:29.50,Main,,0,0,0,,I told you, it's me.
+Dialogue: 0,1:24:30.29,1:24:32.92,Narrator,,0,0,0,,That couldn't be my son, could it?
+Dialogue: 0,1:24:34.25,1:24:35.34,Main,,0,0,0,,It's me.
+Dialogue: 0,1:24:35.84,1:24:38.30,Narrator,,0,0,0,,You sound like my son.
+Dialogue: 0,1:24:39.34,1:24:41.88,Narrator,,0,0,0,,But if he was still engaging in Tachigui and the like,
+Dialogue: 0,1:24:41.88,1:24:45.05,Narrator,,0,0,0,,there's no way he'd call me, he'd be too ashamed.
+Dialogue: 0,1:24:45.72,1:24:48.97,Narrator,,0,0,0,,Since you still have some self-esteem left...
+Dialogue: 0,1:24:50.02,1:24:53.48,Narrator,,0,0,0,,That means, if this voice is indeed my son,
+Dialogue: 0,1:24:53.48,1:24:56.94,Narrator,,0,0,0,,it would mean that you stopped with that Tachigui\Nnonsense and found employment,
+Dialogue: 0,1:24:56.94,1:25:00.82,Narrator,,0,0,0,,becoming a hardworking individual who\Ncan stand with his head held high.
+Dialogue: 0,1:25:01.36,1:25:03.49,Main,,0,0,0,,I'm sorry, mom.
+Dialogue: 0,1:25:04.24,1:25:07.12,Narrator,,0,0,0,,I know what you're sorry about.
+Dialogue: 0,1:25:07.83,1:25:11.75,Narrator,,0,0,0,,But why are you engaging in Tachigui?
+Dialogue: 0,1:25:12.66,1:25:17.04,Narrator,,0,0,0,,I hate the portrayal of Tachigui Masters\Nyou see in books and movies.
+Dialogue: 0,1:25:17.71,1:25:19.13,Narrator,,0,0,0,,They scare me.
+Dialogue: 0,1:25:19.59,1:25:21.97,Main,,0,0,0,,Those stories aren't true, mom.
+Dialogue: 0,1:25:21.97,1:25:26.39,Narrator,,0,0,0,,Then why do they sell those kinds of stories\Nin bookstores or make movies out of them?
+Dialogue: 0,1:25:27.68,1:25:32.23,Main,,0,0,0,,I can't say that people don't necessarily\Nwant to read stories about Tachigui
+Dialogue: 0,1:25:32.23,1:25:35.15,Main,,0,0,0,,or about the Tachigui Masters who ruin themselves.
+Dialogue: 0,1:25:35.69,1:25:41.07,Narrator,,0,0,0,,"You..." Mother always takes a long\Npause before saying those words.
+Dialogue: 0,1:25:41.94,1:25:44.86,Narrator,,0,0,0,,Why are you engaging in Tachigui?
+Dialogue: 0,1:26:23.11,1:26:26.57,Narrator,,0,0,0,,He resembled an Indian man, so much so\Nthat he could only be seen as Indian.
+Dialogue: 0,1:26:26.57,1:26:29.99,Narrator,,0,0,0,,Yet, he was absolutely not Indian.
+Dialogue: 0,1:26:29.99,1:26:34.71,Narrator,,0,0,0,,To put it bluntly, he could only be described\Nas a man of truly unusual appearance...
+Dialogue: 0,1:26:34.71,1:26:37.33,Narrator,,0,0,0,,An indeterminable Indian.
+Dialogue: 0,1:26:44.92,1:26:56.89,Sign,,0,0,0,,Super Mario Hostage Incident\NVideo Game Generation
+Dialogue: 0,1:26:45.55,1:26:49.85,Main,,0,0,0,,From 1985-1989, a duo calling themselves Super Mario
+Dialogue: 0,1:26:49.85,1:26:53.93,Main,,0,0,0,,began with an incident where they threatened\Nto contaminate MegMilk Snow Dairy Products with poison
+Dialogue: 0,1:26:53.93,1:26:56.89,Main,,0,0,0,,Generation and demanded ten million yen.
+Dialogue: 0,1:26:57.35,1:27:01.31,Main,,0,0,0,,And frequent incidents of Dragon Quest lll\Nrobberies occurred all over the place.
+Dialogue: 0,1:27:03.44,1:27:04.86,Main,,0,0,0,,On the other hand,
+Dialogue: 0,1:27:04.86,1:27:08.86,Main,,0,0,0,,"Doraemon is a dream seen by Nobita, who\Nbecame a vegetable after a traffic accident"",
+Dialogue: 0,1:27:08.86,1:27:13.70,Main,,0,0,0,,and "in the final episode, the Sazae-san family\Ndies in a plane crash over the ocean"
+Dialogue: 0,1:27:13.70,1:27:15.29,Main,,0,0,0,,were among the TV-related rumors,
+Dialogue: 0,1:27:15.29,1:27:18.83,Main,,0,0,0,,and "pulling out a white thread from\Na piercing hole caused blindness"
+Dialogue: 0,1:27:18.83,1:27:22.17,Main,,0,0,0,,were among the new urban legends\Nthat cropped up during that era.
+Dialogue: 0,1:27:24.25,1:27:29.13,Main,,0,0,0,,While engaging in various ideological activities\Nduring the economic revitalization after the war,
+Dialogue: 0,1:27:29.13,1:27:31.97,Main,,0,0,0,,as a result of achieving rapid economic growth,
+Dialogue: 0,1:27:30.80,1:28:07.26,Sign,,0,0,0,,Indian Curry
+Dialogue: 0,1:27:31.97,1:27:35.35,Main,,0,0,0,,the Tachigui Masters, who found their existence threatened,
+Dialogue: 0,1:27:35.35,1:27:39.19,Main,,0,0,0,,reached a point of struggle against a new theme, fast food,
+Dialogue: 0,1:27:39.19,1:27:44.02,Main,,0,0,0,,and ultimately became terrorism\Npersonified and self-destructed.
+Dialogue: 0,1:27:44.02,1:27:55.12,Main,,0,0,0,,This appeared in the form of a counterattack\Nby returnees from distant Asia in postwar Japan.
+Dialogue: 0,1:27:56.66,1:28:03.38,Main,,0,0,0,,A legend that rapidly spread among\Ncurry stand chain owners at the time
+Dialogue: 0,1:28:03.38,1:28:06.67,Main,,0,0,0,,was one of "The Indian Man's Curry Restaurant."
+Dialogue: 0,1:28:07.26,1:28:27.23,Sign,,0,0,0,,Black Seeker of Truth
+Dialogue: 0,1:28:09.30,1:28:15.22,Main,,0,0,0,,The "Black Seeker of Truth" by Bin Konno,\Neven when compared to his extensive bibliography,
+Dialogue: 0,1:28:15.22,1:28:17.93,Main,,0,0,0,,is one of his stand out works.
+Dialogue: 0,1:28:18.48,1:28:22.27,Main,,0,0,0,,In the afterword of the revised\Nand expanded edition of his work,
+Dialogue: 0,1:28:22.27,1:28:26.36,Main,,0,0,0,,he wrote the following about\Nthe establishment of urban legends:
+Dialogue: 0,1:28:27.23,1:28:45.13,Sign,,0,0,0,,Bin Konno
+Dialogue: 0,1:28:27.94,1:28:32.61,Main,,0,0,0,,In urban legends, "novelty"\Nis always relative.
+Dialogue: 0,1:28:32.61,1:28:38.75,Main,,0,0,0,,In modern oral traditions, there is always a bias\Nrelated to the era in which the city itself exists,
+Dialogue: 0,1:28:38.75,1:28:41.46,Main,,0,0,0,,and the series of themes seen\Nin urban legends,
+Dialogue: 0,1:28:41.46,1:28:48.17,Main,,0,0,0,,can be considered a simple index of the desires under\Npeople's understanding that change along with the times.
+Dialogue: 0,1:28:48.92,1:28:54.85,Main,,0,0,0,,For example, in America, "The Vanishing Hitchhiker"\Nor "The Womanizing Porsche,"
+Dialogue: 0,1:28:54.85,1:28:58.97,Main,,0,0,0,,are nothing more than urban legends that express\Nthe social impact of a car-loving society
+Dialogue: 0,1:28:58.97,1:29:01.31,Main,,0,0,0,,in the form of anxieties and desires.
+Dialogue: 0,1:29:02.73,1:29:05.61,Main,,0,0,0,,The "Sewer Alligator" is a fear of the urban system.
+Dialogue: 0,1:29:06.11,1:29:10.11,Main,,0,0,0,,The "Snake in the Imported Blanket" is the\Nguilt consciousness towards foreigners.
+Dialogue: 0,1:29:12.03,1:29:16.87,Main,,0,0,0,,The foreign object in food legends like "Kentucky Fried\NRat" or "Mouse Bones in the Chicken Salad,"
+Dialogue: 0,1:29:16.87,1:29:23.21,Main,,0,0,0,,are representative of a fundamental distrust\Nin the urban food distribution system,
+Dialogue: 0,1:29:23.21,1:29:26.04,Main,,0,0,0,,and a dislike towards rodents, symbolizing\Ntaboo animals in the city.
+Dialogue: 0,1:29:26.04,1:29:31.26,Main,,0,0,0,,It seems possible to trace these legends\Nback to those root feelings.
+Dialogue: 0,1:29:31.97,1:29:35.59,Main,,0,0,0,,In accordance with the oral\Ntradition about Tachigui Masters,
+Dialogue: 0,1:29:35.59,1:29:39.51,Main,,0,0,0,,this can be seen as an expression of distrust\Ntowards the system of fast food itself.
+Dialogue: 0,1:29:39.51,1:29:47.48,Main,,0,0,0,,It could also be an "attempt to compensate for the physical\Nincongruity that cannot be healed by explanation"
+Dialogue: 0,1:29:47.48,1:29:52.11,Main,,0,0,0,,by means of the fabricated body of Tachigui Master.
+Dialogue: 0,1:29:52.11,1:29:58.91,Main,,0,0,0,,However, while legends may alleviate anxieties,\Nthey also give birth to new ones.
+Dialogue: 0,1:30:05.62,1:30:23.60,Sign,,0,0,0,,{\pos(345,703)}Pork
+Dialogue: 0,1:30:05.62,1:30:23.60,Sign,,0,0,0,,{\pos(940,665)}Chicken
+Dialogue: 0,1:30:05.62,1:30:23.60,Sign,,0,0,0,,{\pos(1562,741)}Beef
+Dialogue: 0,1:30:06.00,1:30:09.25,Narrator,,0,0,0,,The master, of course,\Npicked chicken curry mix.
+Dialogue: 0,1:30:09.25,1:30:11.67,Narrator,,0,0,0,,Assuming that he is the curry master,
+Dialogue: 0,1:30:11.67,1:30:15.72,Narrator,,0,0,0,,it would be insane to serve beef curry\Nto a man who appears to be Indian.
+Dialogue: 0,1:30:15.72,1:30:18.22,Narrator,,0,0,0,,Surely he's not Muslim,
+Dialogue: 0,1:30:18.22,1:30:23.02,Narrator,,0,0,0,,but just in case, he must avoid\Nthe risk of serving pork.
+Dialogue: 0,1:30:25.10,1:30:31.36,Narrator,,0,0,0,,The man started eating without so much as glancing at the\Npickled vegetables and Japanese leek placed on the counter.
+Dialogue: 0,1:30:31.90,1:30:37.07,Narrator,,0,0,0,,The man who looked Indian, who could only have been\Nseen as Indian, so indeed must have been Indian,
+Dialogue: 0,1:30:37.07,1:30:42.08,Narrator,,0,0,0,,chewed and progressed to chew more,\Nmixing and chewing again, repeatedly,
+Dialogue: 0,1:30:42.08,1:30:45.83,Narrator,,0,0,0,,until everything on the large plate he consumed\Nwas put away into his stomach.
+Dialogue: 0,1:30:47.54,1:30:49.38,Main,,0,0,0,,Chukala!
+Dialogue: 0,1:30:53.09,1:30:57.38,Main,,0,0,0,,Chukala! Chukala! Chukala! Chukala!
+Dialogue: 0,1:30:57.38,1:31:01.89,Narrator,,0,0,0,,"Chukala!", the man repeated\Nin his strange pronunciation.
+Dialogue: 0,1:31:02.60,1:31:07.98,Narrator,,0,0,0,,In his eyes, opened wide and reflecting a deep\Nshine that could be called Indian melancholy,
+Dialogue: 0,1:31:07.98,1:31:09.73,Narrator,,0,0,0,,he seemed to be asking:
+Dialogue: 0,1:31:10.52,1:31:13.78,Narrator,,0,0,0,,"Is this spice medium?" or rather,\N"is this what you call curry?"
+Dialogue: 0,1:31:13.78,1:31:15.57,Narrator,,0,0,0,,Shinada was perplexed.
+Dialogue: 0,1:31:16.95,1:31:21.45,Narrator,,0,0,0,,To have an Indian guest, someone who\Nhad to be Indian, in a place like this,
+Dialogue: 0,1:31:21.45,1:31:26.08,Narrator,,0,0,0,,there's no reason for being pushed into\Na position to represent Japanese curry.
+Dialogue: 0,1:31:26.08,1:31:30.71,Narrator,,0,0,0,,However, his eyes, reflecting that Indian melancholy,
+Dialogue: 0,1:31:30.71,1:31:35.88,Narrator,,0,0,0,,the eyes that carried thousands of years of curry history,\Ncaptured the store owner and would not let him go.
+Dialogue: 0,1:31:36.92,1:31:39.34,Narrator,,0,0,0,,"Would you like to try our spicy curry?"
+Dialogue: 0,1:31:42.18,1:31:46.85,Narrator,,0,0,0,,While stirring, as if taking revenge on his own fate,
+Dialogue: 0,1:31:46.85,1:31:50.65,Narrator,,0,0,0,,the shop owner uttered "Chukala, Chukala,"\Nlike a spell.
+Dialogue: 0,1:31:51.90,1:31:54.44,Narrator,,0,0,0,,"Romans don't discuss taste and color."
+Dialogue: 0,1:31:54.44,1:31:59.78,Narrator,,0,0,0,,That is to say, they know the futility\Nof arguing about taste and color.
+Dialogue: 0,1:31:59.78,1:32:05.74,Narrator,,0,0,0,,This mysterious Indian, too, was only kneading,\Ncarrying, and chewing with his fingers.
+Dialogue: 0,1:32:05.74,1:32:09.79,Narrator,,0,0,0,,There was nothing to indicate him uttering\Nanything beyond "Chukala."
+Dialogue: 0,1:32:10.83,1:32:13.33,Narrator,,0,0,0,,It's not even clear if he understands Japanese.
+Dialogue: 0,1:32:13.33,1:32:17.67,Narrator,,0,0,0,,No, judging from his behavior since he\Nentered the shop, he certainly doesn't.
+Dialogue: 0,1:32:17.67,1:32:23.22,Narrator,,0,0,0,,The conversation with this man, given that the\Nshop owner can't make good Indian curry,
+Dialogue: 0,1:32:23.22,1:32:27.97,Narrator,,0,0,0,,there could be no communication other than\Nthe practical experience of taste through spices.
+Dialogue: 0,1:32:28.93,1:32:34.19,Narrator,,0,0,0,,Even under miraculous circumstances,\Nsuch as India being as good as it is,
+Dialogue: 0,1:32:34.19,1:32:39.53,Narrator,,0,0,0,,there are 600 languages on the Indian\Nsubcontinent, after all.
+Dialogue: 0,1:32:39.53,1:32:44.87,Narrator,,0,0,0,,If the man does not have the will, there is\Nno way a conversation can take place.
+Dialogue: 0,1:32:46.24,1:32:50.16,Narrator,,0,0,0,,The man didn't say whether or not he\Nwas satisfied with the spice levels,
+Dialogue: 0,1:32:50.16,1:32:53.33,Narrator,,0,0,0,,and continued eating while exuding\Nan Indian melancholy.
+Dialogue: 0,1:32:53.33,1:33:03.22,Narrator,,0,0,0,,All the people in the shop were impressed, standing still in\Nfront of a man who was more Indian than an actual Indian man.
+Dialogue: 0,1:33:04.43,1:33:06.43,Main,,0,0,0,,Chukala!
+Dialogue: 0,1:33:07.89,1:33:13.44,Narrator,,0,0,0,,The scheme of the nationality-unknown Indian,\Nthe Tachigui Master known as "Medium Hot Sabu,"
+Dialogue: 0,1:33:13.44,1:33:19.82,Narrator,,0,0,0,,is essentially weaponizing his physical appearance and\Ndemeanor, which is where his essence becomes evident.
+Dialogue: 0,1:33:20.94,1:33:25.41,Narrator,,0,0,0,,What is the ideological core\Nin the scheme of "Medium Hot Sabu"?
+Dialogue: 0,1:33:26.45,1:33:29.54,Narrator,,0,0,0,,According to "The Labyrinth of the Noren"\Nby Tatara Bannai...
+Dialogue: 0,1:33:29.54,1:33:37.00,Narrator,,0,0,0,,"Medium Hot Sabu", aka Shosaburo Kawamori, was one\Nof the wandering Asians frequently seen from 1975-85,
+Dialogue: 0,1:33:37.00,1:33:41.97,Narrator,,0,0,0,,and after returning to Japan from 1985-95, it is\Nsaid he turned to become a Tachigui Master.
+Dialogue: 0,1:33:43.30,1:33:48.64,Narrator,,0,0,0,,Disregarding of his appearance,\Nhe was indeed Japanese.
+Dialogue: 0,1:33:50.56,1:33:56.35,Narrator,,0,0,0,,While enrolled in a private university, he traveled\Naround Africa, the Middle East, and Asia,
+Dialogue: 0,1:33:56.35,1:34:02.28,Narrator,,0,0,0,,and after having an appendectomy in Tanzania,\Nhe spent several months in a kibbutz in Israel,
+Dialogue: 0,1:34:02.28,1:34:06.95,Narrator,,0,0,0,,then entered India from Pakistan via Afghanistan by land,
+Dialogue: 0,1:34:06.95,1:34:10.95,Narrator,,0,0,0,,and finally arrived in Bali after\Nwandering around Southeast Asia.
+Dialogue: 0,1:34:12.37,1:34:15.62,Narrator,,0,0,0,,It is said that the main reason he decided\Nto return to his home country,
+Dialogue: 0,1:34:15.62,1:34:21.63,Narrator,,0,0,0,,was because he felt his life was in danger\Nfrom the salmonella that he contracted.
+Dialogue: 0,1:34:21.63,1:34:26.63,Narrator,,0,0,0,,However, even after he became a Tachigui Master,\Nhe never revealed his Japanese name,
+Dialogue: 0,1:34:26.63,1:34:31.26,Narrator,,0,0,0,,and took full advantage of the worldly appearance\Nhe had acquired through his wanderings,
+Dialogue: 0,1:34:31.26,1:34:35.85,Narrator,,0,0,0,,and continued to pose as\Nan Indian for his schemes.
+Dialogue: 0,1:34:37.06,1:34:38.27,Narrator,,0,0,0,,By the way,
+Dialogue: 0,1:34:38.27,1:34:43.69,Narrator,,0,0,0,,among the young people who left Japan during\Nthe period of rapid economic growth
+Dialogue: 0,1:34:43.69,1:34:46.07,Narrator,,0,0,0,,to wander around Asia, Africa, and the Middle East,
+Dialogue: 0,1:34:46.07,1:34:49.91,Narrator,,0,0,0,,some of the more eccentric characters among\Nthem started an animation studio.
+Dialogue: 0,1:34:50.99,1:34:55.46,Narrator,,0,0,0,,As for "Medium Hot Sabu," there is no evidence\Nto suggest that the essence of his scam
+Dialogue: 0,1:34:55.46,1:35:02.96,Narrator,,0,0,0,,was resentment towards the drastically changed state of his\Nhome country following the period of rapid economic growth,
+Dialogue: 0,1:35:02.96,1:35:09.51,Narrator,,0,0,0,,But still, one wonders, why "Medium\NHot"? Why pretend to be Indian?
+Dialogue: 0,1:35:11.18,1:35:16.81,Narrator,,0,0,0,,The story of the mysterious Indian appearing\Nlike a ghost in broad daylight
+Dialogue: 0,1:35:16.81,1:35:26.65,Narrator,,0,0,0,,has a powerful impact due to its bizarre circumstances\Nand the peculiar impossibility of communication.
+Dialogue: 0,1:35:27.90,1:35:30.87,Narrator,,0,0,0,,Medium Hot Sabu's "Silent Scam":
+Dialogue: 0,1:35:30.87,1:35:35.45,Narrator,,0,0,0,,a unique scam that uses only an odd\Nappearance and food as weapons.
+Dialogue: 0,1:35:35.45,1:35:38.87,Narrator,,0,0,0,,It's indeed a clever exploitation in that sense.
+Dialogue: 0,1:35:38.87,1:35:41.50,Narrator,,0,0,0,,By intentionally abstaining from conversation,
+Dialogue: 0,1:35:41.50,1:35:47.47,Narrator,,0,0,0,,it was more of a method for maintaining\Nan advantage against the shop owner.
+Dialogue: 0,1:35:48.55,1:35:56.81,Narrator,,0,0,0,,By perfecting his own scam, isolated from the eloquent\Ndiscourse of the preceding Tachigui Masters,
+Dialogue: 0,1:35:56.81,1:36:01.94,Narrator,,0,0,0,,did he not elevate his falsified self into a new urban legend?
+Dialogue: 0,1:36:04.19,1:36:06.78,Narrator,,0,0,0,,"Apparently, an Indian comes into the curry shop."
+Dialogue: 0,1:36:06.78,1:36:10.95,Narrator,,0,0,0,,"The Indian guy who wears a white collar and a turban."
+Dialogue: 0,1:36:10.95,1:36:14.74,Narrator,,0,0,0,,"There's no way the Indian guy would order beef curry."
+Dialogue: 0,1:36:14.74,1:36:17.00,Narrator,,0,0,0,,"What does he order?"
+Dialogue: 0,1:36:17.00,1:36:20.62,Narrator,,0,0,0,,"Medium hot. Not the mild, not the hot."
+Dialogue: 0,1:36:20.62,1:36:24.09,Narrator,,0,0,0,,"He doesn't add pork cutlets, croquettes,\Nor aubergines with egg."
+Dialogue: 0,1:36:24.09,1:36:27.09,Narrator,,0,0,0,,“He doesn't touch pickled vegetables\Nor Japanese leek."
+Dialogue: 0,1:36:27.09,1:36:29.09,Narrator,,0,0,0,,"He doesn't use a spoon."
+Dialogue: 0,1:36:29.09,1:36:31.18,Narrator,,0,0,0,,"He eats with his hands, of course."
+Dialogue: 0,1:36:31.68,1:36:33.59,Narrator,,0,0,0,,"Well, he's Indian, after all."
+Dialogue: 0,1:36:34.14,1:36:37.06,Narrator,,0,0,0,,"When he finishes eating,\Nhe always says the same thing."
+Dialogue: 0,1:36:37.06,1:36:38.64,Narrator,,0,0,0,,"Chukala."
+Dialogue: 0,1:36:39.68,1:36:43.98,Narrator,,0,0,0,,"And then, with a really sad face, he says,
+Dialogue: 0,1:36:44.81,1:36:47.40,Narrator,,0,0,0,,''Even Indians would be surprised."
+Dialogue: 0,1:36:49.15,1:36:51.95,Narrator,,0,0,0,,Like all urban legends,
+Dialogue: 0,1:36:51.95,1:36:58.41,Narrator,,0,0,0,,the oral tradition about the "Indian in the curry\Nshop" also disappears abruptly at some point.
+Dialogue: 0,1:36:59.25,1:37:02.54,Narrator,,0,0,0,,Some say that Sabu wandered Asia again,
+Dialogue: 0,1:37:02.54,1:37:06.75,Narrator,,0,0,0,,contracted hepatitis, and passed away\Nin whatever country he caught it in.
+Dialogue: 0,1:37:06.75,1:37:12.05,Narrator,,0,0,0,,Others say they saw Sabu eating\Non the streets of Calcutta.
+Dialogue: 0,1:37:13.18,1:37:16.43,Narrator,,0,0,0,,Some say "Medium Hot Sabu"\Nmay never have existed at all.
+Dialogue: 0,1:37:16.43,1:37:21.73,Narrator,,0,0,0,,There are even those who seriously claim\Nthat it was the ghost of a real Indian.
+Dialogue: 0,1:37:23.02,1:37:30.90,Narrator,,0,0,0,,What we can say for certain is, just like\Nall of the preceding Tachigui Masters,
+Dialogue: 0,1:37:30.90,1:37:35.28,Narrator,,0,0,0,,he, too, will continue to be talked about\Nat the counter of those small shops.
+Dialogue: 0,1:37:35.28,1:37:37.33,Narrator,,0,0,0,,That's all we can say for certain.
+Dialogue: 0,1:37:39.20,1:37:41.37,Narrator,,0,0,0,,So what is a Tachigui Master?
+Dialogue: 0,1:37:41.37,1:37:47.09,Narrator,,0,0,0,,It was an approach towards something "postwar"\Nby the vagabonds drifting around the fringes of the system,
+Dialogue: 0,1:37:47.09,1:37:50.34,Narrator,,0,0,0,,using their unique consciousness and methods.
+Dialogue: 0,1:37:51.17,1:37:57.18,Main,,0,0,0,,Some enlightened the restoration of "scenery",\Na traditional sentiment in the devastation after the war.
+Dialogue: 0,1:37:57.18,1:38:03.18,Narrator,,0,0,0,,Others had a premonition of the "landscape"\Nof frustration, realizing themselves through failure,
+Dialogue: 0,1:38:03.18,1:38:07.27,Narrator,,0,0,0,,and demonstrated "self-denial"\Nas a way to sum it all up.
+Dialogue: 0,1:38:08.11,1:38:11.73,Narrator,,0,0,0,,Nowadays, through their struggle with fast food,
+Dialogue: 0,1:38:11.73,1:38:16.57,Narrator,,0,0,0,,they themselves as a group had ultimately\Nelevated themselves into urban legends.
+Dialogue: 0,1:38:17.37,1:38:23.41,Narrator,,0,0,0,,People hailed them as heretical heroes who engraved\Ntheir names in food culture with flames,
+Dialogue: 0,1:38:23.41,1:38:26.92,Narrator,,0,0,0,,or lamented them as destroyers of order.
+Dialogue: 0,1:38:26.92,1:38:30.84,Narrator,,0,0,0,,The most extreme attempted to deny it all as fiction.
+Dialogue: 0,1:38:32.13,1:38:34.92,Narrator,,0,0,0,,And yet, they exist.
+Dialogue: 0,1:38:35.38,1:38:37.97,Narrator,,0,0,0,,As time marched from the Showa era to Heisei,
+Dialogue: 0,1:38:37.97,1:38:42.56,Narrator,,0,0,0,,even though the postwar period was forgotten,\Nthey exist beyond the history books.
+Dialogue: 0,1:38:42.56,1:38:46.27,Narrator,,0,0,0,,They continue to wander around the\Noutskirts of the human world.
+Dialogue: 0,1:38:47.35,1:38:52.02,Narrator,,0,0,0,,Like a bird of prey soaring in the solitary sky.
+Dialogue: 0,1:39:01.78,1:39:04.54,Main,,0,0,0,,Hey! What are you doing?
+Dialogue: 0,1:39:07.25,1:39:10.79,Main,,0,0,0,,I am standing on the moon.
+Dialogue: 0,1:39:48.96,1:40:01.26,Song,,0,0,0,,♪ Gray petals, wet with night dew ♪
+Dialogue: 0,1:40:02.64,1:40:15.32,Song,,0,0,0,,♪ I patiently waited for his return ♪
+Dialogue: 0,1:40:18.11,1:40:33.21,Song,,0,0,0,,♪ If I reminisce, it's sad, if I think back, it's distant ♪
+Dialogue: 0,1:40:34.17,1:40:49.89,Song,,0,0,0,,♪ I want to meet his lonely eyes ♪
+Dialogue: 0,1:41:07.70,1:41:20.17,Song,,0,0,0,,♪ Beyond the railroad, a beautiful moon rises ♪
+Dialogue: 0,1:41:21.42,1:41:34.06,Song,,0,0,0,,♪ The sound of dirty footsteps passed me by ♪
+Dialogue: 0,1:41:36.90,1:41:51.95,Song,,0,0,0,,♪ If I fall in love, it's fleeting, if I care, it's painful ♪
+Dialogue: 0,1:41:52.96,1:42:08.80,Song,,0,0,0,,♪ All I want is to fulfill his dreams ♪
+Dialogue: 0,1:42:23.15,1:42:35.54,Song,,0,0,0,,♪ If I die, will he cry? ♪
+Dialogue: 0,1:42:36.79,1:42:49.76,Song,,0,0,0,,♪ Has he found a trace of lily? ♪
+Dialogue: 0,1:42:52.31,1:43:07.41,Song,,0,0,0,,♪ If I reminisce, it's sad, if I think back, it's distant ♪
+Dialogue: 0,1:43:08.03,1:43:24.00,Song,,0,0,0,,♪ He's like gray petals, clumsy and awkward ♪
+Dialogue: 0,1:43:25.21,1:43:36.81,Song,,0,0,0,,♪ Gray petals ♪
+
