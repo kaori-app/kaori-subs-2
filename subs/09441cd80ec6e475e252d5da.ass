@@ -1,0 +1,45 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_1658_15_Missing,Arial,8,&H00283596,&H000000FF,&H00000201,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,0
+Style: sign_4885_26_Ramen_Udon_____S,Trebuchet MS,24,&H00150D02,&H000000FF,&H004F422E,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,7,0030,0030,0020,1
+Style: sign_28975_197_Western_Tokyo,Arial,8,&H003D4510,&H000000FF,&H00A9AFB0,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,0
+Style: sign_12957_88_The_Country_Mous,Verdana,10,&H006CA89E,&H000000FF,&H002A4342,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0030,0030,0020,0
+Style: sign_24397_201_th_Floor,Arial,18,&H00203340,&H000000FF,&H00A9AFB0,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0030,0030,0020,0
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.09,0:00:03.94,sign_Verdana,Sign,0000,0000,0000,,{\an8\bord0\shad0\fs40\c&H762F0E&}Topknot
+Dialogue: 0,0:00:01.59,0:00:03.15,main,Pochita,0000,0000,0000,,Topknot.
+Dialogue: 0,0:00:04.84,0:00:08.82,main,Himeno,0000,0000,0000,,So, is there a reason for the weird hairstyle?
+Dialogue: 0,0:00:09.13,0:00:13.57,main,Aki,0000,0000,0000,,My deal with the Fox means she makes \Nrequests other than skin, sometimes.
+Dialogue: 0,0:00:13.57,0:00:16.59,main,Aki,0000,0000,0000,,And when I give her the topknot, \Nshe seems to enjoy it.
+Dialogue: 0,0:00:18.51,0:00:22.09,main,Himeno,0000,0000,0000,,Sounds good to me! I want one, too!
+Dialogue: 0,0:00:22.09,0:00:23.09,main,Aki,0000,0000,0000,,No.
+Dialogue: 0,0:00:23.09,0:00:24.64,main,Himeno,0000,0000,0000,,Cheapskate.
+Dialogue: 0,0:00:27.20,0:00:29.59,main,Aki,0000,0000,0000,,We have drinks at her place\Nabout once a week.
+Dialogue: 0,0:00:48.38,0:00:50.64,main,Himeno,0000,0000,0000,,That was drunk me that did it!
+Dialogue: 0,0:00:50.64,0:00:53.13,main,Himeno,0000,0000,0000,,So, sober me is asking for lenience.
+Dialogue: 0,0:00:53.13,0:00:55.69,main,Himeno,0000,0000,0000,,Come on, please, Aki?
+Dialogue: 0,0:00:55.69,0:00:57.81,italics,Aki,0000,0000,0000,,I kind of have to forgive her. Because...
+Dialogue: 0,0:00:57.81,0:00:59.15,main,Himeno,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:00:59.15,0:01:01.73,italics,Aki,0000,0000,0000,,she has way too much dirt \Nshe could use against me.
+Dialogue: 0,0:01:02.33,0:01:03.90,main,Himeno,0000,0000,0000,,I'm making it into a family treasure!
+

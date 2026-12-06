@@ -1,0 +1,392 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Title,Impact,32,&HFF000000,&H000000FF,&H00B080E6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0018,0050,0080,1
+Style: Ep_Title,Times New Roman,18,&H00000000,&H000000FF,&H00E8E8E8,&H00DBFAFE,-1,0,0,0,100,100,0,0,1,1,0,3,0018,0035,0045,1
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0010,0010,0018,1
+Style: Sign - Box,Arial,20,&H00505050,&H000000FF,&H00F9F9F9,&H00000000,0,0,0,0,100,100,0,0,3,2,0,2,0010,0010,0018,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.32,0:00:07.46,Italics,KYOUJI {N},0000,0000,0000,,I've lived my life thinking at some \Npoint, somewhere, I'd derail.
+Dialogue: 0,0:00:09.67,0:00:11.51,Sign,SCREENCAP,0000,0000,0000,,{\fad(1,771)\blur2\an8\3c&H90C1CB&\c&H361D87&\pos(486,13.333)}Wellness Charm
+Dialogue: 0,0:00:20.60,0:00:24.06,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs12\b0\bord0\c&H63521B&\fax0.1\frz0.6692\pos(232.305,63.924)}Birth Registration
+Dialogue: 0,0:00:20.60,0:00:24.06,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs11\b0\bord0\c&H414141&\fax0.1\frz3.258\pos(292,182.856)}Narita
+Dialogue: 0,0:00:20.60,0:00:24.06,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs10\b0\bord0\c&H414141&\fax0.1\frz5.187\pos(352.572,179.429)}Kyouji
+Dialogue: 0,0:00:20.60,0:00:24.06,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs7\b0\bord0\c&H7F7452&\fax0.1\frz0.6692\pos(228.572,162.285)}Child's Name
+Dialogue: 0,0:00:21.52,0:00:24.05,Flashback,GRANDFATHER,0000,0000,0000,,You sure it's all right that I hand this in?
+Dialogue: 0,0:00:24.05,0:00:30.38,Flashback,MOM,0000,0000,0000,,Yes, please. I can't go out in the rain \Nwith Kyouji, and Kyouko's here, too.
+Dialogue: 0,0:00:30.38,0:00:33.46,Flashback,GRANDFATHER,0000,0000,0000,,How 'bout I look after 'em and \Nyou go to the municipal office?
+Dialogue: 0,0:00:33.46,0:00:35.45,Flashback,GRANDFATHER,0000,0000,0000,,Hey now, it's yer Grandpa!
+Dialogue: 0,0:00:35.45,0:00:36.71,Flashback,MOM,0000,0000,0000,,Watch that cigarette!
+Dialogue: 0,0:00:36.71,0:00:40.27,Flashback,MOM,0000,0000,0000,,Seriously, what are you thinkin', \Nsmoking around a baby?
+Dialogue: 0,0:00:40.27,0:00:45.38,Flashback,MOM,0000,0000,0000,,But look at these eyebrows! They're so\N much like yours, Dad, it makes me laugh.
+Dialogue: 0,0:00:45.38,0:00:47.50,Flashback,KYOUICHI {Little overlap},0000,0000,0000,,Mom! Can you get me a towel?
+Dialogue: 0,0:00:47.50,0:00:50.46,Flashback,MOM,0000,0000,0000,,Oh, Kyouichi's back.
+Dialogue: 0,0:00:50.46,0:00:53.70,Flashback,MOM,0000,0000,0000,,Kyouji-kun, your brother's home.
+Dialogue: 0,0:00:54.04,0:00:55.18,Flashback,MOM,0000,0000,0000,,You're in the way, Dad.
+Dialogue: 0,0:00:57.13,0:00:59.06,Flashback,GRANDFATHER,0000,0000,0000,,Oh, shoot.
+Dialogue: 0,0:01:04.33,0:01:05.58,Flashback,GRANDFATHER,0000,0000,0000,,Not good.
+Dialogue: 0,0:01:06.44,0:01:10.39,Flashback,GRANDFATHER,0000,0000,0000,,Oh, what should I do? Um...
+Dialogue: 0,0:01:10.40,0:01:12.86,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs18\bord0\c&H2D3034&\fax0.1\fsp1\frz12.81\pos(141.715,133.714)}Kyouji
+Dialogue: 0,0:01:10.40,0:01:12.86,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs18\bord0\c&H2D3034&\fax0.1\fsp1\frz15.19\pos(295.429,288.571)}May 5
+Dialogue: 0,0:01:15.82,0:01:21.28,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs18\bord0\c&H2D3034&\fax0.1\fsp1\frz12.81\pos(141.715,133.714)}Kyouji
+Dialogue: 0,0:01:15.82,0:01:21.28,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs18\bord0\c&H2D3034&\fax0.1\fsp1\frz15.19\pos(295.429,288.571)}May 5
+Dialogue: 0,0:01:23.74,0:01:26.71,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs18\bord0\c&H2D3034&\fax0.1\fsp1\frz12.81\pos(141.715,133.714)}Kyouji
+Dialogue: 0,0:01:23.74,0:01:26.71,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs18\bord0\c&H2D3034&\fax0.1\fsp1\frz15.19\pos(295.429,288.571)}May 5
+Dialogue: 1,0:01:23.74,0:01:26.71,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs16\bord0\c&H000000&\fax0.08\fsp0.5\pos(284.572,269.715)\frz15.54}"Child of madness"
+Dialogue: 0,0:01:27.41,0:01:28.60,Flashback,GRANDFATHER,0000,0000,0000,,There, fixed.
+Dialogue: 0,0:01:28.60,0:01:29.77,Flashback,KYOUKO,0000,0000,0000,,You're screwed.
+Dialogue: 0,0:01:30.42,0:01:38.01,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs16\bord0\c&H000000&\fax0.15\fsp0.5\frz11.39\pos(314.858,28.573)}Kyouji\N"Child of madness"
+Dialogue: 0,0:01:31.14,0:01:33.34,Italics,KYOUJI {N},0000,0000,0000,,Just like that, ten days after I was born,
+Dialogue: 0,0:01:33.34,0:01:36.38,Italics,KYOUJI {N},0000,0000,0000,,my life turned to madness \Njust as the kanji implied.
+Dialogue: 0,0:02:41.32,0:02:47.75,Title,SCREENCAP,0000,0000,0000,,{\fax-0.2\fsp5\blur0.5\2a&HFF&\ko12.4}L{\3c&H76DBD4&\ko12.4}e{\3c&HF7D65B&\ko12.4}t{\3c&HAADF51&\ko12.4}'{\ko12.4}s {\3c&HF7D65B&\ko12.4}G{\3c&H76DBD4&\ko12.4}o {\3c&HB080E6&\ko12.4}K{\3c&H76DBD4&\ko12.4}a{\3c&HF7D65B&\ko12.4}r{\3c&HAADF51&\ko12.4}a{\3c&HF7D65B&\ko12.4}o{\3c&H76DBD4&\ko12.4}k{\3c&HB080E6&\ko12.4}e{\ko12.4}!
+Dialogue: 0,0:03:07.97,0:03:11.98,Sign - Box,SCREENCAP,0000,0000,0000,,{\fad(0,853)\fnTimes New Roman\b1\fs22\c&H000000&\fax-0.2\pos(322.286,121.428)}Year 2000
+Dialogue: 0,0:03:07.97,0:03:11.98,Sign - Box,SCREENCAP,0000,0000,0000,,{\fad(0,853)\fnTimes New Roman\b1\fs22\c&H000000&\fax-0.2\pos(322.286,167.142)}Osaka
+Dialogue: 0,0:03:07.97,0:03:11.98,Sign - Box,SCREENCAP,0000,0000,0000,,{\fad(0,853)\fnTimes New Roman\b1\fs15\fscy110\c&H000000&\fax-0.2\pos(321.143,211.142)}At a certain karaoke place
+Dialogue: 0,0:03:07.97,0:03:11.98,Sign - Box,SCREENCAP,0000,0000,0000,,{\fad(0,853)\fnTimes New Roman\b1\fs22\c&H000000&\fax-0.2\pos(321.143,261.428)}At 3:00 AM
+Dialogue: 0,0:03:12.27,0:03:15.73,Ep_Title,SCREENCAP,0000,0000,0000,,{\fad(480,450)}Episode 4: Crimson
+Dialogue: 0,0:03:14.19,0:03:15.79,Flashback,KYOUJI,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:03:19.49,0:03:21.82,Flashback,MAN 1,0000,0000,0000,,Why the hell are you just bargin' in here?
+Dialogue: 0,0:03:21.82,0:03:24.85,Flashback,MAN 1,0000,0000,0000,,Wait 'til we answer, dumbass.
+Dialogue: 0,0:03:25.38,0:03:26.83,Flashback_Italics,KYOUJI {M},0000,0000,0000,,Dumbass...
+Dialogue: 0,0:03:27.56,0:03:29.13,Flashback,KYOUJI,0000,0000,0000,,My apologies.
+Dialogue: 0,0:03:33.70,0:03:35.23,Flashback,KYOUJI,0000,0000,0000,,If you'll excuse me.
+Dialogue: 0,0:03:39.66,0:03:41.17,Flashback,KYOUJI,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:03:41.17,0:03:44.00,Flashback,FORMER NUMBER FOUR,0000,0000,0000,,It's not worth going in and \Nout of the game these days.
+Dialogue: 0,0:03:44.00,0:03:46.86,Flashback,HIVES,0000,0000,0000,,Oh, man! You reek like booze!
+Dialogue: 0,0:03:46.86,0:03:48.93,Flashback,HIVES,0000,0000,0000,,What happened?! You're drenched.
+Dialogue: 0,0:03:49.16,0:03:51.14,Flashback,FORMER NUMBER FOUR,0000,0000,0000,,What a waste for a handsome guy.
+Dialogue: 0,0:03:51.14,0:03:52.35,Flashback,KYOUJI,0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:03:56.77,0:04:01.36,Sign,SCREENCAP,0000,0000,0000,,{\an8\fnArial Black\fs15\fscy80\pos(143.428,36)\c&H4561A3&\bord2\3c&H2A3450&}Eradicate food \Npoisoning bacteria!!
+Dialogue: 0,0:03:56.77,0:04:01.36,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs9\fnArial Narrow\c&H4E5B69&\bord1.5\3c&HA3A5D1&\pos(494.856,194.285)}Hygiene Management
+Dialogue: 0,0:03:56.77,0:04:01.36,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs9\fnArial Narrow\c&HEEE9E4&\bord1.5\3c&HB0A79E&\pos(607.999,101.714)}Thorough Hand Washing
+Dialogue: 0,0:03:56.77,0:04:01.36,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs9\fnArial Narrow\c&HEEE9E4&\bord1.5\3c&HA88A73&\pos(610.286,143.429)}Manual
+Dialogue: 0,0:03:57.50,0:03:59.79,Italics,KYOUJI {N},0000,0000,0000,,I remember that day real well.
+Dialogue: 0,0:04:01.58,0:04:04.74,Italics,KYOUJI {N},0000,0000,0000,,How Nishimura-san, who always \Nsmoked in the kitchen,
+Dialogue: 0,0:04:04.74,0:04:07.82,Italics,KYOUJI {N},0000,0000,0000,,was in a bad mood because \Nshe ran out of cigs.
+Dialogue: 0,0:04:08.21,0:04:09.97,Italics,KYOUJI {N},0000,0000,0000,,How Minami-san, working the front desk,
+Dialogue: 0,0:04:09.97,0:04:13.14,Italics,KYOUJI {N},0000,0000,0000,,was terrified on her first night shift \N'cause paranormal things kept happening.
+Dialogue: 0,0:04:13.90,0:04:18.83,Italics,KYOUJI {N},0000,0000,0000,,And how the FM radio was playing Porno \NGraffitti. I clearly remember all of it.
+Dialogue: 0,0:04:20.48,0:04:23.10,Flashback,MINAMI (FRONT),0000,0000,0000,,Hey, Narita-kun!
+Dialogue: 0,0:04:23.10,0:04:27.35,Flashback,MINAMI (FRONT),0000,0000,0000,,I keep getting calls from vacant rooms, \Nand it's startin' to freak me out!
+Dialogue: 0,0:04:27.35,0:04:29.41,Flashback,KYOUJI,0000,0000,0000,,Maybe the wires are \Nstarting to deteriorate.
+Dialogue: 0,0:04:29.41,0:04:31.36,Flashback,KYOUJI,0000,0000,0000,,I'll let the manager know.
+Dialogue: 0,0:04:32.44,0:04:34.64,Italics,KYOUJI {N},0000,0000,0000,,Those strange phenomena\Nhappened all the time.
+Dialogue: 0,0:04:34.64,0:04:36.85,Sign,SCREENCAP,0000,0000,0000,,{\fs28\fsp5\yshad3\c&H6AE3E2&\3c&H4F5C52&\4c&H4A5E7C&\move(329,73,329,-5)}Karaoke
+Dialogue: 0,0:04:34.64,0:04:43.40,Sign,SCREENCAP,0000,0000,0000,,{\move(592,304,592,0)\3c&H531CE9&\c&H5F98F5&\fs15}Open at 9 AM \N{\c&HC5B8DA&}Everyday!!
+Dialogue: 0,0:04:35.27,0:04:38.65,Italics,KYOUJI {N},0000,0000,0000,,But whether they were ghosts or some \Nkind of malfunction didn't matter.
+Dialogue: 0,0:04:38.65,0:04:42.47,Italics,KYOUJI {N},0000,0000,0000,,Humans were far more \Nannoying than any of that,
+Dialogue: 0,0:04:42.47,0:04:44.82,Italics,KYOUJI {N},0000,0000,0000,,especially at a karaoke joint late at night.
+Dialogue: 0,0:04:44.82,0:04:47.37,Italics,KYOUJI {N},0000,0000,0000,,It had the power to ruin a person.
+Dialogue: 0,0:04:48.74,0:04:51.21,Flashback,MINAMI (FRONT),0000,0000,0000,,Ugh, not again...
+Dialogue: 0,0:04:52.86,0:04:54.70,Flashback,MINAMI (FRONT),0000,0000,0000,,Yes, this is the front desk?
+Dialogue: 0,0:04:54.70,0:04:57.96,Flashback_Italics,HIVES,0000,0000,0000,,Hey, come quick!
+Dialogue: 0,0:05:00.49,0:05:02.04,Flashback,KYOUJI,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:05:02.57,0:05:03.72,Flashback,KYOUJI,0000,0000,0000,,Is there a problem?
+Dialogue: 0,0:05:03.72,0:05:08.07,Flashback,BOSS,0000,0000,0000,,Hey, this karaage chicken, \Ndoes it have booze in it?
+Dialogue: 0,0:05:08.07,0:05:10.58,Flashback,KYOUJI,0000,0000,0000,,No, I don't think it does—
+Dialogue: 0,0:05:10.58,0:05:14.21,Flashback,HIVES,0000,0000,0000,,Look at this! I've got hives\N all over! Hives, I tell ya!
+Dialogue: 0,0:05:14.21,0:05:18.11,Flashback,HIVES,0000,0000,0000,,I'm allergic to alcohol, and when\N I ate the karaage, this happened!
+Dialogue: 0,0:05:18.11,0:05:18.86,Flashback,KYOUJI,0000,0000,0000,,Oh.
+Dialogue: 0,0:05:19.44,0:05:21.68,Flashback_Italics,KYOUJI {M},0000,0000,0000,,Did the booze from earlier \Nget on the food?
+Dialogue: 0,0:05:22.52,0:05:25.73,Flashback,KYOUJI,0000,0000,0000,,Sorry, I'll bring out a new one right away.
+Dialogue: 0,0:05:25.73,0:05:29.44,Flashback,HIVES,0000,0000,0000,,What's with the pose?! This ain't\N the time for some "namaste" crap!
+Dialogue: 0,0:05:29.44,0:05:31.59,Flashback,HIVES,0000,0000,0000,,I'm tellin' ya to hand over \Ncash for some meds!
+Dialogue: 0,0:05:31.59,0:05:33.35,Flashback,BOSS,0000,0000,0000,,Now, now. Hold yer horses.
+Dialogue: 0,0:05:33.95,0:05:37.66,Flashback,BOSS,0000,0000,0000,,Was it another customer who \Ndumped that booze all over ya?
+Dialogue: 0,0:05:39.15,0:05:42.55,Flashback,KYOUJI,0000,0000,0000,,I think they're in the same \Nbusiness as you guys.
+Dialogue: 0,0:05:44.71,0:05:47.18,Flashback,HIVES,0000,0000,0000,,Hey, 'scuse me!
+Dialogue: 0,0:05:48.36,0:05:49.84,Flashback,HIVES,0000,0000,0000,,What the? It's not opening.
+Dialogue: 0,0:05:49.84,0:05:55.15,Flashback,HIVES,0000,0000,0000,,Hey! My throat's super itchy \N'cause of you guys!
+Dialogue: 0,0:05:55.15,0:05:57.22,Flashback,HIVES,0000,0000,0000,,Gimme some drugs!
+Dialogue: 0,0:05:57.22,0:05:58.36,Flashback,FORMER NUMBER FOUR,0000,0000,0000,,Excuse me a second.
+Dialogue: 0,0:06:10.32,0:06:11.70,Flashback,KYOUJI,0000,0000,0000,,This sucks.
+Dialogue: 0,0:06:11.70,0:06:13.29,Flashback,HIVES,0000,0000,0000,,That's our former number four for ya.
+Dialogue: 0,0:06:13.29,0:06:14.53,Flashback,MAN 2,0000,0000,0000,,Who the hell are you?!
+Dialogue: 0,0:06:14.79,0:06:16.67,Flashback,HIVES,0000,0000,0000,,Look at these hives!
+Dialogue: 0,0:06:16.67,0:06:18.00,Flashback,MAN 2,0000,0000,0000,,What's up with you?!
+Dialogue: 0,0:06:18.00,0:06:19.25,Flashback,FORMER NUMBER FOUR,0000,0000,0000,,You're not hurt, are you?
+Dialogue: 0,0:06:20.06,0:06:23.36,Flashback,BOSS,0000,0000,0000,,Sorry about that, we'll pay for it.
+Dialogue: 0,0:06:22.47,0:06:25.17,Flashback,HIVES {OVERLAP},0000,0000,0000,,{\an8}I have delicate skin, you stupid asshole!
+Dialogue: 0,0:06:25.17,0:06:27.19,Flashback,MAN 2,0000,0000,0000,,Ow, ow! Stop it!
+Dialogue: 0,0:06:32.22,0:06:36.13,Italics,KYOUJI {N},0000,0000,0000,,I found it oddly hilarious that the \Nsound of a human getting beaten
+Dialogue: 0,0:06:36.13,0:06:41.69,Italics,KYOUJI {N},0000,0000,0000,,sounded so much like Nishimura-san \Ncutting up chicken in the kitchen.
+Dialogue: 0,0:06:42.23,0:06:45.07,Italics,KYOUJI {N},0000,0000,0000,,My judgment was so far gone, I didn't \Neven think about calling the police.
+Dialogue: 0,0:06:45.07,0:06:48.78,Italics,KYOUJI {N},0000,0000,0000,,All I could do was just \Nwatch this chaos unfold.
+Dialogue: 0,0:06:49.79,0:06:53.34,Flashback,KYOUJI,0000,0000,0000,,You should settle this with a karaoke\N battle since you're at a karaoke place.
+Dialogue: 0,0:06:54.06,0:06:59.57,Italics,KYOUJI {N},0000,0000,0000,,I kinda remember saying\N some stupid shit like that.
+Dialogue: 0,0:07:01.48,0:07:05.20,Flashback,BOSS,0000,0000,0000,,A karaoke battle, huh? I like that idea.
+Dialogue: 0,0:07:06.77,0:07:10.74,Flashback,BOSS,0000,0000,0000,,C'mon on, ain't that enough \Nalready? We're leavin', let's go.
+Dialogue: 0,0:07:18.42,0:07:19.95,Flashback,MINAMI (FRONT),0000,0000,0000,,Was it a poltergeist?
+Dialogue: 0,0:07:19.95,0:07:21.25,Flashback,KYOUJI,0000,0000,0000,,Not even close.
+Dialogue: 0,0:07:22.39,0:07:26.61,Flashback_Italics,RADIO,0000,0000,0000,,The time is five o'clock, FM Osaka.
+Dialogue: 0,0:07:30.93,0:07:32.48,Flashback,BOSS,0000,0000,0000,,Hey, good work in there.
+Dialogue: 0,0:07:32.48,0:07:34.22,Flashback,KYOUJI,0000,0000,0000,,Oh, hey.
+Dialogue: 0,0:07:35.29,0:07:40.01,Flashback,BOSS,0000,0000,0000,,You've got a buncha different \Nwomen takin' care of you, don'tcha?
+Dialogue: 0,0:07:40.01,0:07:40.70,Flashback,KYOUJI,0000,0000,0000,,Huh?
+Dialogue: 0,0:07:41.04,0:07:43.80,Flashback,BOSS,0000,0000,0000,,You've got branded stuff, then\Nsome mascot character items,
+Dialogue: 0,0:07:43.80,0:07:47.64,Flashback,BOSS,0000,0000,0000,,none of which go together, \Nand it ain't a good look on ya.
+Dialogue: 0,0:07:47.64,0:07:49.94,Flashback,BOSS,0000,0000,0000,,You didn't pick 'em yourself, I bet.
+Dialogue: 0,0:07:49.94,0:07:53.08,Flashback,BOSS,0000,0000,0000,,But you keep your nails real clean.
+Dialogue: 0,0:07:54.93,0:07:57.27,Flashback,KYOUJI,0000,0000,0000,,What's that have to do with anything?
+Dialogue: 0,0:07:57.27,0:07:59.66,Flashback,KYOUJI,0000,0000,0000,,Well, I do have a few sugar mamas,\N if that's what you mean.
+Dialogue: 0,0:07:59.66,0:08:01.89,Flashback,BOSS,0000,0000,0000,,Sugar mamas?
+Dialogue: 0,0:08:02.34,0:08:04.35,Flashback,BOSS,0000,0000,0000,,And you still work anyhow.
+Dialogue: 0,0:08:04.35,0:08:07.20,Flashback,KYOUJI,0000,0000,0000,,Not anymore. I just got fired.
+Dialogue: 0,0:08:07.20,0:08:09.91,Flashback,KYOUJI,0000,0000,0000,,The kitchen lady was super pissed.
+Dialogue: 0,0:08:09.91,0:08:11.12,Flashback,BOSS,0000,0000,0000,,Is that so?
+Dialogue: 0,0:08:11.87,0:08:13.91,Flashback,BOSS,0000,0000,0000,,Which girl's house you goin' to today?
+Dialogue: 0,0:08:13.91,0:08:15.19,Flashback,KYOUJI,0000,0000,0000,,Today...
+Dialogue: 0,0:08:15.19,0:08:17.98,Flashback,BOSS,0000,0000,0000,,Wanna come to my place?
+Dialogue: 0,0:08:19.52,0:08:24.40,Italics,KYOUJI {N},0000,0000,0000,,And at that moment, I thought, \N"Oh, so this is when it's happening."
+Dialogue: 0,0:08:25.80,0:08:31.03,Italics,KYOUJI {N},0000,0000,0000,,I'd lived a normal life, studied hard, \Nwent through the typical rebellious phase,
+Dialogue: 0,0:08:31.03,0:08:33.92,Italics,KYOUJI {N},0000,0000,0000,,and got along with people without trouble.
+Dialogue: 0,0:08:34.72,0:08:37.26,Italics,KYOUJI {N},0000,0000,0000,,But I knew I'd jump the track\N somewhere along the line.
+Dialogue: 0,0:08:39.33,0:08:41.83,Italics,KYOUJI {N},0000,0000,0000,,And what lay beyond that...
+Dialogue: 0,0:08:44.88,0:08:50.48,Default,SATOMI,0000,0000,0000,,Kyouji-san, I'm so sorry for saying \Nthose mean things yesterday.
+Dialogue: 0,0:08:51.13,0:08:55.44,Default,SATOMI,0000,0000,0000,,But... I don't think I can do my best today.
+Dialogue: 0,0:09:14.46,0:09:16.96,Flashback,SATOMI,0000,0000,0000,,You shouldn't have gone with him.
+Dialogue: 0,0:09:16.96,0:09:19.67,Flashback,KYOUJI,0000,0000,0000,,Ya just don't think straight \Nafter an overnight shift, okay?
+Dialogue: 0,0:09:19.67,0:09:25.74,Flashback,KYOUJI,0000,0000,0000,,When they threw booze on me, I was kinda \Nready to accept anything at that point.
+Dialogue: 0,0:09:25.74,0:09:30.32,Flashback,KYOUJI,0000,0000,0000,,But I was thinkin' maybe that's \Nwhy I don't drink— Oh!
+Dialogue: 0,0:09:31.03,0:09:32.65,Flashback,KYOUJI,0000,0000,0000,,Wait, rewind that!
+Dialogue: 0,0:09:34.73,0:09:38.52,Flashback,KYOUJI {flashback},0000,0000,0000,,You should settle this with a karaoke\N battle since you're at a karaoke place.
+Dialogue: 0,0:09:38.52,0:09:42.69,Flashback,BOSS {flashback},0000,0000,0000,,A karaoke battle, huh? I like that idea.
+Dialogue: 0,0:09:43.03,0:09:46.78,Flashback,KYOUJI,0000,0000,0000,,The first person to give him the idea\N of a karaoke contest was me, huh?
+Dialogue: 0,0:09:48.42,0:09:53.05,Flashback,KYOUJI,0000,0000,0000,,But well, I'm learning from you, \NSatomi-kun, so it's easy-peasy.
+Dialogue: 0,0:09:56.54,0:09:58.78,Default,SATOMI,0000,0000,0000,,Easy-peasy, my ass.
+Dialogue: 0,0:09:58.78,0:10:01.90,Default,SATOMI,0000,0000,0000,,You're the one who said you can't \Nwin unless you give it a shot.
+Dialogue: 0,0:10:06.02,0:10:07.30,Default,SATOMI,0000,0000,0000,,The contest...
+Dialogue: 0,0:10:10.02,0:10:11.73,Sign,SCREENCAP,0000,0000,0000,,{\an8\fnTimes NEw Roman\fs22\frx16\fry0\frz351.9\bord0\c&H367083&\pos(187.429,291.999)}Mahjong
+Dialogue: 0,0:10:11.73,0:10:13.69,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs12\pos(101.142,104)\fax-0.1\bord0\c&HB784BB&\frz3.194}Bar Yocchan
+Dialogue: 0,0:10:11.73,0:10:13.69,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs10\fnArial Narrow\fax-0.1\bord0\c&H667783&\frz1.502\pos(248.572,86.286)}Skewer-grilled Nakata
+Dialogue: 0,0:10:12.57,0:10:13.69,Flashback_Italics,Kyouji {flashback},0000,0000,0000,,Oh, there it is.
+Dialogue: 0,0:10:13.69,0:10:17.85,Flashback_Italics,Kyouji {flashback},0000,0000,0000,,It's the Boss's lover's bar we always \Nrent out for our karaoke contests.
+Dialogue: 0,0:10:15.53,0:10:18.99,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs10\fax-0.1\bord0\c&HFBBDF8&\frz5.364\move(212,87,141,87)}Karaoke {\fs20\fnTimes New Roman\fscx80}Sugayuu
+Dialogue: 0,0:10:15.53,0:10:18.99,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs12\fax-0.1\bord0\c&HC2B1CB&\frz4.487\move(212.308,212.308,141.308,212.308)}Mahjong {\fs20\bord2\fnTimes New Roman\3c&HBF95C3&\c&H7B3850&}Sumire
+Dialogue: 0,0:10:15.53,0:10:18.99,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs10\fscx85\fax-0.1\bord0\c&H847868&\frz4.487\move(430.769,56,359.769,56)}Bar {\fs13\bord0.5\fnTimes New Roman\3c&H918B84&\c&HFFF7EB&}Kaikaitei
+Dialogue: 0,0:10:25.41,0:10:28.37,Sign,SCREENCAP,0000,0000,0000,,{\an8\3c&H7545C6&}Bar Katsuko
+Dialogue: 0,0:10:51.07,0:10:52.82,Default,BOSS,0000,0000,0000,,What's with the kid?
+Dialogue: 0,0:10:52.82,0:10:55.51,Default,LONG FACE,0000,0000,0000,,I'm pretty sure that's Narita's...
+Dialogue: 0,0:10:55.51,0:10:56.32,Default,BOSS,0000,0000,0000,,Kyouji's?
+Dialogue: 0,0:11:00.01,0:11:01.65,Default,BOSS,0000,0000,0000,,Kobayashi...
+Dialogue: 0,0:11:02.22,0:11:03.47,Default,BOSS,0000,0000,0000,,four points!
+Dialogue: 0,0:11:03.47,0:11:04.79,Default,YAMAHA,0000,0000,0000,,Thank you very much!
+Dialogue: 0,0:11:04.79,0:11:06.93,Default,BOSS,0000,0000,0000,,It was pretty good.
+Dialogue: 0,0:11:06.93,0:11:08.43,Italics,YAMAHA {M},0000,0000,0000,,Thank you, Yamaha.
+Dialogue: 0,0:11:08.43,0:11:10.93,Default,PINKY FINGER,0000,0000,0000,,Hey! Wait a minute, Boss!
+Dialogue: 0,0:11:10.93,0:11:14.63,Default,PINKY FINGER,0000,0000,0000,,This guy freestyled a whole buncha parts \Nthat ain't in the original song!
+Dialogue: 0,0:11:14.63,0:11:16.25,Default,PINKY FINGER,0000,0000,0000,,Please give him ten extra points!
+Dialogue: 0,0:11:16.25,0:11:18.28,Default,YAMAHA,0000,0000,0000,,What the hell?! Shut it!
+Dialogue: 0,0:11:18.28,0:11:22.12,Default,YAMAHA,0000,0000,0000,,You were singin' "Ooh da da" \Ninstead of "Ooh la la" yerself!
+Dialogue: 0,0:11:22.12,0:11:23.22,Default,YAMAHA,0000,0000,0000,,Ain't that right, Boss?!
+Dialogue: 0,0:11:23.22,0:11:25.68,Default,PINKY FINGER,0000,0000,0000,,Linda herself sang it, "Ooh da \Nda" so it's fine, got it?!
+Dialogue: 0,0:11:26.17,0:11:29.42,Default,YAMAHA,0000,0000,0000,,But the official lyrics say, "Ooh la la!"\N Sing it properly, you dumbshit!
+Dialogue: 0,0:11:31.07,0:11:32.29,Default,SATOMI,0000,0000,0000,,Where's...
+Dialogue: 0,0:11:32.93,0:11:35.69,Default,SATOMI,0000,0000,0000,,Where's Kyouji?!
+Dialogue: 0,0:11:39.96,0:11:41.29,Default,SATOMI,0000,0000,0000,,Where's...
+Dialogue: 0,0:11:42.23,0:11:45.34,Default,BOSS,0000,0000,0000,,I got a call from the hospital earlier...
+Dialogue: 0,0:11:47.61,0:11:51.28,Default,BOSS,0000,0000,0000,,He went to Hell!
+Dialogue: 0,0:11:53.75,0:11:56.41,Default,BOSS,0000,0000,0000,,People die easily.
+Dialogue: 0,0:11:56.41,0:11:58.63,Default,BOSS,0000,0000,0000,,Now, who's next?!
+Dialogue: 0,0:11:58.63,0:12:00.08,Default,BOSS,0000,0000,0000,,Minami! You go!
+Dialogue: 0,0:12:00.08,0:12:00.97,Default,MINAMI (YAKUZA),0000,0000,0000,,Ah, yes, sir!
+Dialogue: 0,0:12:02.87,0:12:04.69,Default,SATOMI,0000,0000,0000,,What is with you people?
+Dialogue: 0,0:12:07.14,0:12:11.43,Default,SATOMI,0000,0000,0000,,Kyouji is... Kyouji's dead.
+Dialogue: 0,0:12:12.55,0:12:15.90,Default,SATOMI,0000,0000,0000,,This isn't the time to be \Nsinging songs all carefree...
+Dialogue: 0,0:12:18.12,0:12:19.89,Default,SATOMI,0000,0000,0000,,Seriously, it pisses me off!
+Dialogue: 0,0:12:21.08,0:12:25.45,Default,SATOMI,0000,0000,0000,,You can all go to Hell right along with him!
+Dialogue: 0,0:12:31.16,0:12:32.85,Default,BOSS,0000,0000,0000,,Hold it right there.
+Dialogue: 0,0:12:34.08,0:12:37.38,Default,BOSS,0000,0000,0000,,You think you can just barge \Nin here without giving yer name,
+Dialogue: 0,0:12:37.38,0:12:39.48,Default,BOSS,0000,0000,0000,,then walk out just like that?
+Dialogue: 0,0:12:42.04,0:12:43.92,Default,BOSS,0000,0000,0000,,You gotta sing one song before you go.
+Dialogue: 0,0:12:45.18,0:12:49.33,Default,BOSS,0000,0000,0000,,Sing a requiem for Kyouji, will ya?
+Dialogue: 0,0:12:54.18,0:12:56.81,Sign,SCREENCAP,0000,0000,0000,,{\fs20\an8\fsp0.6\fax-0.2\bord0.5\shad1.5\c&HCEC1C9&\3c&H5D5866&\4c&H5D5866&\b1\frz10.77\pos(397.416,116.062)}Connections Community Center
+Dialogue: 0,0:12:54.44,0:12:56.82,Default,KIMURA-SENSEI,0000,0000,0000,,Oka-kun still isn't here...
+Dialogue: 0,0:12:56.82,0:12:58.69,Default,KIMURA-SENSEI,0000,0000,0000,,I wonder what happened.
+Dialogue: 0,0:12:58.69,0:13:00.57,Default,WADA,0000,0000,0000,,He's not picking up, either.
+Dialogue: 0,0:13:00.57,0:13:03.94,Default,KIMURA-SENSEI,0000,0000,0000,,Enough waiting! Wada-kun, do you \Nthink you could take over for him?
+Dialogue: 0,0:13:03.94,0:13:06.13,Default,KIMURA-SENSEI,0000,0000,0000,,You've been practicing \Nthe soli part, haven't you?
+Dialogue: 0,0:13:06.13,0:13:08.44,Default,WADA,0000,0000,0000,,Oh, yes. I can do it.
+Dialogue: 0,0:13:08.44,0:13:12.72,Default,KIMURA-SENSEI,0000,0000,0000,,Oh, Oka-kun, honestly. I hope he didn't \Nget into an accident or anything.
+Dialogue: 0,0:13:13.51,0:13:16.06,Default,WADA,0000,0000,0000,,Oka-senpai is a coward.
+Dialogue: 0,0:13:16.06,0:13:16.79,Default,KIMURA-SENSEI,0000,0000,0000,,What?
+Dialogue: 0,0:13:17.27,0:13:21.56,Default,WADA,0000,0000,0000,,He can't sing it well, \Nso he probably ran away.
+Dialogue: 0,0:13:24.85,0:13:28.80,Default,BOSS,0000,0000,0000,,What are you just standin' \Nthere for, kid? Sing.
+Dialogue: 0,0:13:30.37,0:13:32.55,Italics,SATOMI {N},0000,0000,0000,,I can't run away from this.
+Dialogue: 0,0:13:32.90,0:13:34.70,Italics,SATOMI {N},0000,0000,0000,,That's what I thought.
+Dialogue: 0,0:13:36.83,0:13:41.12,Italics,ANNOUNCEMENT,0000,0000,0000,,Next up are the students from \NMorioka Middle School Choir.
+Dialogue: 0,0:13:41.73,0:13:42.94,Italics,ANNOUNCEMENT,0000,0000,0000,,The name of the song is...
+Dialogue: 0,0:13:43.84,0:13:45.17,Default,SATOMI,0000,0000,0000,,"Crimson."
+Dialogue: 0,0:13:45.91,0:13:49.55,Default,BOSS,0000,0000,0000,,"Crimson," huh? Kacchan, put on "Crimson."
+Dialogue: 0,0:13:49.55,0:13:50.73,Default,KATSUKO,0000,0000,0000,,Yes, yes.
+Dialogue: 0,0:13:53.83,0:13:58.08,Sign,SCREENCAP,0000,0000,0000,,{\an8\fnTimes New Roman\c&H6137AE&\3c&HE0DAE6&\pos(324.889,68.667)}Crimson
+Dialogue: 0,0:14:05.49,0:14:12.68,Italics,SATOMI {N},0000,0000,0000,,The long intro to "Crimson" gave me plenty of\N time to reflect on my memories of Kyouji.
+Dialogue: 0,0:14:17.12,0:14:20.58,Italics,SATOMI {N},0000,0000,0000,,How no matter how much food\N I ordered at karaoke, he never got mad.
+Dialogue: 0,0:14:21.59,0:14:24.33,Italics,SATOMI {N},0000,0000,0000,,And, and...
+Dialogue: 0,0:14:25.99,0:14:29.30,Italics,SATOMI {N},0000,0000,0000,,Sorry. I couldn't think of anything else.
+Dialogue: 0,0:14:30.40,0:14:36.20,Italics,SATOMI {N},0000,0000,0000,,But I realized that I didn't hate \NKyouji as much as I thought.
+Dialogue: 0,0:14:33.33,0:14:35.62,Sign,SCREENCAP,0000,0000,0000,,{\an8\fad(1,1185)\fnTimes New Roman\bord2.5\fs17\3c&H363934&\pos(335.111,198)}Prelude: Approx. 42 secs
+Dialogue: 0,0:15:00.36,0:15:03.98,Default,GANG MEMBER (SUNGLASSES),0000,0000,0000,,That hoarseness in that exquisite high note.
+Dialogue: 0,0:15:04.69,0:15:06.60,Default,GANG MEMBER (TEARDROP MOLE),0000,0000,0000,,He's the Reiwa-era Toshi.
+Dialogue: 0,0:15:31.18,0:15:37.31,Sign,SCREENCAP,0000,0000,0000,,{\an2\fnTimes New Roman\bord4\fs28\3c&H473D41&\c&HE8E1E5&\t(\fs16\bord2.5\1a&HD0&\3a&HD0&)\move(342.1,172.9,333,217.2,0,6109)}Interlude: Approx. 23 secs
+Dialogue: 0,0:16:08.34,0:16:11.34,Default,BRO,0000,0000,0000,,Is his throat gonna be all right?
+Dialogue: 0,0:16:19.54,0:16:25.99,Italics,SATOMI {N},0000,0000,0000,,Kyouji never did tell me what song he \Nended up picking to sing for today.
+Dialogue: 0,0:16:25.99,0:16:28.69,Italics,SATOMI {N},0000,0000,0000,,But I bet he would have sung "Crimson."
+Dialogue: 0,0:16:29.89,0:16:34.41,Italics,SATOMI {N},0000,0000,0000,,Even after I banned him from ever singing \N"Crimson," he sang it at karaoke every time.
+Dialogue: 0,0:16:35.07,0:16:40.50,Italics,SATOMI {N},0000,0000,0000,,That's how I ended up memorizing it, too. \NBut I think I sing it way better than him.
+Dialogue: 0,0:16:58.13,0:16:59.88,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,What's wrong, Satomi-kun?
+Dialogue: 0,0:16:59.57,0:17:02.50,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,{\an8}Who else is gonna teach me how to sing?
+Dialogue: 0,0:17:01.76,0:17:03.58,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,Y'sound like a yakuza.
+Dialogue: 0,0:17:02.72,0:17:05.74,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,{\an8}You really wanted to go strawberry \Npicking, didn't you?
+Dialogue: 0,0:17:04.51,0:17:05.75,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,I definitely...
+Dialogue: 0,0:17:05.75,0:17:06.76,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:17:06.74,0:17:09.04,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,{\an8}Nothin' ventured, nothin' gained, y'know.
+Dialogue: 0,0:17:07.95,0:17:09.98,Flashback_Italics,KYOUJI {FLASHBACK},0000,0000,0000,,Do your best tomorrow, yeah?
+Dialogue: 0,0:17:14.80,0:17:21.31,Italics,SATOMI {N},0000,0000,0000,,I sang it with everything I had on Kyouji's \Nbehalf, so he wouldn't get tattooed in Hell.
+Dialogue: 0,0:17:22.20,0:17:24.45,Italics,SATOMI {N},0000,0000,0000,,Please take this as my apology, and forgive me
+Dialogue: 0,0:17:24.45,0:17:27.20,Italics,SATOMI {N},0000,0000,0000,,for the terrible things I said\N yesterday, Kyouji-san.
+Dialogue: 0,0:18:21.47,0:18:24.68,Sign,SCREENCAP,0000,0000,0000,,{\an8\fad(0,432)\fnTimes New Roman\blur0.5\bord2.5\fs17\3c&H000000&\pos(497.231,204.923)\3a&H74&\c&HF1F1F1&}Crimson
+Dialogue: 0,0:18:21.47,0:18:24.68,Sign,SCREENCAP,0000,0000,0000,,{\an8\fad(0,432)\fnTimes New Roman\bord1.5\blur0.8\fs13\3c&H000000&\3a&H98&\c&HF1F1F1&\pos(497.764,335.589)}Lyrics & Composition: YOSHIKI
+Dialogue: 0,0:18:26.68,0:18:30.15,Sign,SCREENCAP,0000,0000,0000,,{\fnArial Black\bord0.5\shad1.5\fscy120\an8\fax0.3\3c&H58188F&\4c&H4A3B6C&\c&HFEFAFB&\frx4\fry334\frz347.9\pos(258.666,58.534)}Bar Katsuko
+Dialogue: 0,0:18:37.66,0:18:39.71,Default,JERSEY,0000,0000,0000,,Oh, the Boss is crying!
+Dialogue: 0,0:18:40.53,0:18:42.77,Default,PUNCH,0000,0000,0000,,That was amazing, man!
+Dialogue: 0,0:18:42.77,0:18:45.13,Default,PINKY FINGER,0000,0000,0000,,Wish Kyouji could've heard it, too!
+Dialogue: 0,0:18:45.38,0:18:48.41,Default,SATOMI,0000,0000,0000,,Thank you so much for listening... Huh?
+Dialogue: 0,0:18:49.47,0:18:51.37,Default,BALD HEAD,0000,0000,0000,,What's with the voice?!
+Dialogue: 0,0:18:51.37,0:18:52.92,Default,FORMER CRAM SCHOOL TEACHER,0000,0000,0000,,You good?
+Dialogue: 0,0:18:53.51,0:18:54.92,Default,FORMER CRAM SCHOOL TEACHER,0000,0000,0000,,Yer all raspy.
+Dialogue: 0,0:18:54.92,0:18:56.68,Default,SATOMI {little overlap},0000,0000,0000,,I think my voice is... chang—
+Dialogue: 0,0:18:56.68,0:18:59.71,Default,YAHAMA,0000,0000,0000,,You must have squeezed out \Nthe last bit of it just now.
+Dialogue: 0,0:18:59.71,0:19:00.88,Default,TERRIFIED OF HELLO KITTY,0000,0000,0000,,Want some tea?
+Dialogue: 0,0:19:00.88,0:19:04.23,Default,GANG MEMBER (SUNGLASSES),0000,0000,0000,,Man, anyway, you really got guts!
+Dialogue: 0,0:19:04.23,0:19:07.17,Default,GANG MEMBER (TEARDROP MOLE),0000,0000,0000,,If ya fail yer entrance exams or \Ncan't find a job, just come join us.
+Dialogue: 0,0:19:07.17,0:19:10.94,Default,TSHIRT,0000,0000,0000,,"Crimson" was always \NNarita-san's song of choice.
+Dialogue: 0,0:19:12.26,0:19:16.05,Default,BRO,0000,0000,0000,,I'm sure Kyouji's happy down in Hell.
+Dialogue: 0,0:19:17.19,0:19:20.88,Default,KYOUJI,0000,0000,0000,,Oh man, Hell was hella hot.
+Dialogue: 0,0:19:24.74,0:19:27.02,Default,KYOUJI,0000,0000,0000,,Satomi-kun, what happened \Nwith your choir festival?
+Dialogue: 0,0:19:28.42,0:19:29.83,Default,SATOMI,0000,0000,0000,,Are you real?
+Dialogue: 0,0:19:37.02,0:19:37.76,Default,SATOMI,0000,0000,0000,,What?!
+Dialogue: 0,0:19:40.97,0:19:46.85,Default,KYOUJI,0000,0000,0000,,Man, you walked in here right \Nwhen I was using the bathroom,
+Dialogue: 0,0:19:46.85,0:19:49.90,Default,KYOUJI,0000,0000,0000,,so I thought I'd give ya \Na little scare, but...
+Dialogue: 0,0:19:54.10,0:19:57.48,Default,SATOMI,0000,0000,0000,,Wait, but that car! They said \Nit was yours, Kyouji-san.
+Dialogue: 0,0:19:57.48,0:19:59.58,Default,SATOMI,0000,0000,0000,,The police said your face was badly injured,
+Dialogue: 0,0:19:59.58,0:20:00.93,Default,SATOMI,0000,0000,0000,,and that you were unconscious.
+Dialogue: 0,0:20:00.93,0:20:04.78,Default,KYOUJI,0000,0000,0000,,Hm? That wasn't me, it was \Nthe junkie from yesterday.
+Dialogue: 0,0:20:05.26,0:20:07.46,Default,KYOUJI,0000,0000,0000,,Dunno if he was holdin' a grudge or what,
+Dialogue: 0,0:20:07.46,0:20:10.11,Default,KYOUJI,0000,0000,0000,,but he suddenly slammed right \Ninto the side of my car.
+Dialogue: 0,0:20:10.38,0:20:12.41,Default,KYOUJI,0000,0000,0000,,He's nuts, so he just does crap like that.
+Dialogue: 0,0:20:12.42,0:20:14.60,Default,KYOUJI,0000,0000,0000,,But I had a feeling \Nhe'd pull some kinda stunt,
+Dialogue: 0,0:20:14.60,0:20:17.84,Default,KYOUJI,0000,0000,0000,,so I managed to come out \Nwith just a few scratches.
+Dialogue: 0,0:20:19.81,0:20:23.50,Default,KYOUJI,0000,0000,0000,,This thing probably protected me, yeah?
+Dialogue: 0,0:20:21.05,0:20:24.26,Sign,SCREENCAP,0000,0000,0000,,{\fad(1,727)\an8\b1\bord0\fs10\c&H33166F&\move(300.5,216.6,250.9,321.667,2600,3193)}Wellness\NCharm
+Dialogue: 0,0:20:26.01,0:20:28.00,Default,KYOUJI,0000,0000,0000,,But he pissed me off,
+Dialogue: 0,0:20:28.00,0:20:31.22,Default,KYOUJI,0000,0000,0000,,so I dragged him outta his car and \Nbeat his face in 'til he passed out.
+Dialogue: 0,0:20:31.66,0:20:36.21,Default,KYOUJI,0000,0000,0000,,I couldn't miss the karaoke contest \Nfor somethin' as stupid as that.
+Dialogue: 0,0:20:36.96,0:20:40.35,Default,KYOUJI,0000,0000,0000,,'Sides, I couldn't just die and\N leave you alone, Satomi-kun.
+Dialogue: 0,0:20:40.35,0:20:41.89,Default,KYOUJI,0000,0000,0000,,Just kiddin'.
+Dialogue: 0,0:20:43.77,0:20:46.95,Default,KYOUJI,0000,0000,0000,,Satomi-kun, are you cryin'?
+Dialogue: 0,0:20:47.77,0:20:49.42,Default,SATOMI,0000,0000,0000,,I'm not crying.
+Dialogue: 0,0:20:49.42,0:20:51.72,Default,KYOUJI,0000,0000,0000,,C'mon, you're bawling!
+Dialogue: 0,0:20:56.65,0:21:00.83,Italics,SATOMI {N},0000,0000,0000,,That was the last time I saw Kyouji.
+Dialogue: 0,0:21:01.72,0:21:06.64,Italics,SATOMI {N},0000,0000,0000,,Three years have passed since then, \Nbut he's never contacted me.
+Dialogue: 0,0:21:07.30,0:21:13.02,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs9\fscx90\fnTimes New Roman\bord0\c&H2B2D2F&\frz18.59\pos(142.4,288)}As soon as reality hit and I heard Kyouji's voice, \Nmy emotions and tears spilled out.\NThis man has made me cry so many times.\NWhenever I cry, Kyouji always laughs. \NI have no idea what's so funny,\Nbut he always laughs.\N\N That was the last time I saw Kyouji.\NThree years have passed since then, but he's\Nnever contacted me.\N\NI wonder where he is and what he's doing now.
+Dialogue: 0,0:21:07.87,0:21:11.98,Default - Top,SATOMI {N},0000,0000,0000,,{\i1}I wonder where Kyouji is \Nand what he's doing now.{\i0}
+Dialogue: 0,0:21:13.02,0:21:20.02,Sign,SCREENCAP,0000,0000,0000,,{\an8\fnComic Sans MS\bord1.5\c&H89A48D&\3c&HAFCAB0&\move(159,14,220.533,14,0,6987)\frz357.6\frx6\fry6}Congrats on graduating!
+Dialogue: 0,0:21:13.43,0:21:16.33,Default,GIRL 1,0000,0000,0000,,Did you read the graduation essay \Nby Oka-kun from class four?
+Dialogue: 0,0:21:16.33,0:21:18.46,Default,GIRL 1,0000,0000,0000,,The one about his time in middle school.
+Dialogue: 0,0:21:18.46,0:21:22.27,Default,GIRL 2,0000,0000,0000,,Oh, the karaoke one? Is it true, you think?
+Dialogue: 0,0:21:22.27,0:21:23.69,Default,GIRL 3,0000,0000,0000,,Huh, which one?
+Dialogue: 0,0:21:24.34,0:21:25.48,Default,FRIEND 1,0000,0000,0000,,Satomi!
+Dialogue: 0,0:21:26.89,0:21:29.69,Default,FRIEND 1,0000,0000,0000,,We're gonna have a farewell \Nparty with our usual group.
+Dialogue: 0,0:21:29.69,0:21:30.78,Default,FRIEND 1,0000,0000,0000,,You're comin' too, right?
+Dialogue: 0,0:21:30.78,0:21:33.38,Default,SATOMI,0000,0000,0000,,Oh yeah, I'll go. Where's it at?
+Dialogue: 0,0:21:33.66,0:21:36.62,Sign,SCREENCAP,0000,0000,0000,,{\frz5.203\fs16\fnArial Black\bord1\fax-0.1\shad1.5\c&H5152CB&\3c&H242484&\4c&H4848B2&\pos(287.555,145.333)}Karaoke Heaven
+Dialogue: 0,0:21:37.00,0:21:40.06,Italics,SATOMI {M},0000,0000,0000,,Man, it's been a while...
+Dialogue: 0,0:21:42.63,0:21:45.26,Italics,SATOMI {M},0000,0000,0000,,I haven't been back here since then.
+Dialogue: 0,0:21:45.73,0:21:51.02,Italics,SATOMI {M},0000,0000,0000,,I wonder if Kyouji is getting good \Npractice on his own, even without me.
+Dialogue: 0,0:21:52.08,0:21:53.79,Default,FRIEND 1,0000,0000,0000,,Did you put in a song, Satomi?
+Dialogue: 0,0:21:54.22,0:21:55.40,Default,FRIEND 1,0000,0000,0000,,Satomi?
+Dialogue: 0,0:21:55.40,0:21:58.97,Default,SATOMI,0000,0000,0000,,Hm? Oh, sorry. I'm good just listening.
+Dialogue: 0,0:21:58.97,0:21:59.98,Default,FRIEND 1,0000,0000,0000,,Yeah?
+Dialogue: 0,0:22:02.36,0:22:03.39,Italics,SATOMI {M},0000,0000,0000,,What's that?
+Dialogue: 0,0:22:04.53,0:22:06.53,Sign,SCREENCAP,0000,0000,0000,,{\an7\fnTimes New Roman\blur1\fs15\3c&HB999B2&\c&H5C4957&\frz179.6\pos(622,58)\clip(412,15,628,24)\t(563,1231,\clip(412,15,629,61))}Kyouji Narita \N{\fs11}Fourth Generation Matsuribayashi Family\NAssistant Lieutenant
+Dialogue: 0,0:22:05.22,0:22:06.93,Italics,SATOMI {M},0000,0000,0000,,There's some trash stuck back here.
+Dialogue: 0,0:22:33.72,0:22:38.38,Italics,AIRPORT ANNOUNCEMENT,0000,0000,0000,,Flight 220 to Tokyo Haneda is scheduled \Nto depart at exactly 12 o'clock.
+Dialogue: 1,0:22:38.38,0:22:42.95,Italics,AIRPORT ANNOUNCEMENT,0000,0000,0000,,We will begin boarding at 11:45.
+Dialogue: 0,0:22:39.98,0:22:41.31,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.2\frz7.423\3c&HCEF0F2&\c&H8798A1&\b0\move(313.067,218.667,283.734,121.067,524,816)}All right, I'll pick some up.
+Dialogue: 0,0:22:39.98,0:22:41.31,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\frz7.423\3c&HFAF8F8&\c&H9B9B9B&\b0\move(243.2,280,213.867,180.8,524,816)}Thanks, I'm counting on you
+Dialogue: 0,0:22:39.98,0:22:41.31,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs9\fax0.15\frz7.423\3c&HFAF8F8&\c&H9B9B9B&\b0\move(266.667,357.333,235.734,254.4,524,816)}Please message me when\N you get to Haneda. Be careful.
+Dialogue: 0,0:22:39.98,0:22:41.88,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\frz7.423\3c&HFAF8F8&\c&H9B9B9B&\b0\move(213.867,182.933,186.134,87.466,524,816)}Oh, could you buy some milk \N\hon your way home?
+Dialogue: 0,0:22:39.98,0:22:43.44,Sign,SCREENCAP,0000,0000,0000,,{\an8\fs11\bord0\fax0.2\frz5.996\pos(225.6,38.933)}Mom
+Dialogue: 0,0:22:40.52,0:22:41.31,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs9\fax0.15\3c&HFAF8F8&\c&H9B9B9B&\b0\frz8.3\move(265,380,249.067,300.801,0,280)}I'll also head out there when\N it's time for the entrance ceremony.
+Dialogue: 0,0:22:40.65,0:22:41.31,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\3c&HC2EDF0&\c&H5E7D8F&\b0\move(305.466,363.333,296.533,342.933,0,146)\frz6.929}I'm getting on the plane in a little bit.\NI'll message you when I get to Haneda.
+Dialogue: 0,0:22:41.31,0:22:41.97,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.2\frz7.423\3c&HCEF0F2&\c&H8798A1&\b0\move(283.734,121.067,266.134,54.934,560,653)}All right, I'll pick some up.
+Dialogue: 0,0:22:41.31,0:22:42.19,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\3c&HC2EDF0&\c&H5E7D8F&\b0\frz6.929\move(296.533,342.933,259.733,235.2,528,862)}I'm getting on the plane in a little bit.\NI'll message you when I get to Haneda.
+Dialogue: 0,0:22:41.31,0:22:43.44,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\frz7.423\3c&HFAF8F8&\c&H9B9B9B&\b0\move(213.867,180.8,181.867,79.467,524,862)}Thanks, I'm counting on you
+Dialogue: 0,0:22:41.31,0:22:43.44,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs9\fax0.15\frz7.423\3c&HFAF8F8&\c&H9B9B9B&\b0\move(235.734,254.4,203.201,148.8,570,850)}Please message me when\N you get to Haneda. Be careful.
+Dialogue: 0,0:22:41.31,0:22:43.44,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs9\fax0.15\3c&HFAF8F8&\c&H9B9B9B&\b0\frz8.3\move(249.067,300.801,217.6,194.668,570,862)}I'll also head out there when\N it's time for the entrance ceremony.
+Dialogue: 0,0:22:41.88,0:22:41.92,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\frz7.423\3c&HFAF8F8&\c&H9B9B9B&\b0\move(181.333,67.2,169.066,18.134,570,612)}Oh, could you buy some milk \N\hon your way home?
+Dialogue: 0,0:22:41.94,0:22:43.44,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\3c&HFAF8F8&\c&H848484&\b0\move(265,368,256.533,325.867,0,232)\frz7.572}Have a nice flight.
+Dialogue: 0,0:22:42.19,0:22:42.63,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\3c&HC2EDF0&\c&H5E7D8F&\b0\frz6.929\pos(259.733,235.2)\clip(m 366 219 l 384 234 401 242 400 242 258 259 248 233)}I'm getting on the plane in a little bit.\NI'll message you when I get to Haneda.
+Dialogue: 0,0:22:42.63,0:22:42.75,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\3c&HC2EDF0&\c&H5E7D8F&\b0\frz6.929\pos(259.733,235.2)\clip(m 348 221 l 365 236 375 245 258 260 252 232)}I'm getting on the plane in a little bit.\NI'll message you when I get to Haneda.
+Dialogue: 0,0:22:42.75,0:22:42.86,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\3c&HC2EDF0&\c&H5E7D8F&\b0\frz6.929\pos(259.733,235.2)\clip(m 341 223 l 359 242 367 248 258 260 252 232)}I'm getting on the plane in a little bit.\NI'll message you when I get to Haneda.
+Dialogue: 0,0:22:42.86,0:22:43.44,Sign,SCREENCAP,0000,0000,0000,,{\an7\fs10\fax0.15\3c&HC2EDF0&\c&H5E7D8F&\b0\frz6.929\pos(259.733,235.2)\clip(m 332 223 l 351 245 357 250 258 260 252 232)}I'm getting on the plane in a little bit.\NI'll message you when I get to Haneda.
+Dialogue: 0,0:22:47.82,0:22:50.11,Sign,SCREENCAP,0000,0000,0000,,{\fad(441,1)\bord0\fnTimes New Roman\c&HB3A9AC&\frz8.61\fs15\pos(248.5,101)\fax0.1}Kyouji Narita
+Dialogue: 0,0:22:47.86,0:22:53.36,Italics,SATOMI {M},0000,0000,0000,,I'll keep this to ward off evil.
+Dialogue: 0,0:22:54.35,0:22:56.68,Default,KYOUJI,0000,0000,0000,,What a crappy lookin' business card.
+Dialogue: 0,0:22:59.10,0:23:01.26,Default,KYOUJI,0000,0000,0000,,Hang on a sec, Satomi-kun.
+Dialogue: 0,0:23:01.64,0:23:04.26,Default,KYOUJI,0000,0000,0000,,Look, I got new ones made.
+Dialogue: 0,0:23:04.26,0:23:06.42,Default,KYOUJI,0000,0000,0000,,The crest is all shiny!
+Dialogue: 0,0:23:06.42,0:23:07.84,Default,KYOUJI,0000,0000,0000,,Pleased to work with ya.
+Dialogue: 0,0:23:09.06,0:23:10.63,Default,KYOUJI,0000,0000,0000,,Hello?
+Dialogue: 0,0:23:11.54,0:23:12.64,Default,KYOUJI,0000,0000,0000,,Ah, some rice.
+Dialogue: 0,0:23:14.59,0:23:16.90,Default,SATOMI,0000,0000,0000,,I thought you'd be dead by now.
+Dialogue: 0,0:23:16.90,0:23:18.87,Default,KYOUJI,0000,0000,0000,,{\i1}That's{\i0} the first thing to \Ncome outta your mouth?
+Dialogue: 0,0:23:18.87,0:23:22.91,Default,SATOMI,0000,0000,0000,,I-I mean, you completely \Nstopped messaging me, so...
+Dialogue: 0,0:23:22.91,0:23:24.73,Default,KYOUJI,0000,0000,0000,,I just figured it'd be a damn shame
+Dialogue: 0,0:23:24.73,0:23:28.29,Default,KYOUJI,0000,0000,0000,,if some old fart messed up your youth \Nany more than he already did.
+Dialogue: 0,0:23:28.70,0:23:32.36,Default,KYOUJI,0000,0000,0000,,But I really did want to see you. A lot.
+Dialogue: 0,0:23:33.69,0:23:36.28,Default,KYOUJI,0000,0000,0000,,Oh yeah, wanna see somethin' funny?
+Dialogue: 0,0:23:36.70,0:23:38.74,Default,KYOUJI,0000,0000,0000,,I ended up becoming the sucky-song king.
+Dialogue: 0,0:23:39.33,0:23:41.75,Default,KYOUJI,0000,0000,0000,,And he tattooed "Satomi" on me.
+Dialogue: 0,0:23:43.33,0:23:45.41,Default,KYOUJI,0000,0000,0000,,Remember how you said,
+Dialogue: 0,0:23:45.41,0:23:49.41,Default,KYOUJI,0000,0000,0000,,if I told the Boss something I hated \Nsomethin' I liked, he'd tattoo that on me?
+Dialogue: 0,0:23:49.41,0:23:53.02,Default,SATOMI,0000,0000,0000,,Y-You like my name?
+Dialogue: 0,0:23:53.02,0:23:54.48,Default,KYOUJI,0000,0000,0000,,Your name...
+Dialogue: 0,0:23:55.78,0:24:00.13,Default,KYOUJI,0000,0000,0000,,Well, I figured if I'm gonna get one anyway,\N I'd rather it be a word than a picture.
+Dialogue: 0,0:24:00.13,0:24:03.22,Default,KYOUJI,0000,0000,0000,,Then again, I don't particularly \Nlike any words.
+Dialogue: 0,0:24:03.51,0:24:07.56,Default,KYOUJI,0000,0000,0000,,But the Boss did improve a bit. \NJust a bit, though.
+Dialogue: 0,0:24:07.88,0:24:11.32,Default - Top,KYOUJI,0000,0000,0000,,Still, this tattoo's pretty cringy, huh?
+Dialogue: 0,0:24:12.27,0:24:14.56,Default - Top,KYOUJI,0000,0000,0000,,You on the flight to \NHaneda too, Satomi-kun?
+Dialogue: 0,0:24:14.56,0:24:16.38,Default - Top,KYOUJI,0000,0000,0000,,I'm headed to Tokyo on business, myself.
+Dialogue: 0,0:24:16.38,0:24:19.53,Default,KYOUJI,0000,0000,0000,,Oh, Satomi-kun, are ya starting \Ncollege this spring?
+Dialogue: 0,0:24:19.53,0:24:21.40,Default,KYOUJI,0000,0000,0000,,Look at you, big boy.
+Dialogue: 0,0:24:24.10,0:24:25.63,Default,KYOUJI,0000,0000,0000,,Satomi-kun.
+Dialogue: 0,0:24:26.02,0:24:27.49,Default,KYOUJI,0000,0000,0000,,Look at me.
+Dialogue: 0,0:24:29.98,0:24:32.41,Default,SATOMI,0000,0000,0000,,I can't look at your face \Nright now, Kyouji-san.
+Dialogue: 0,0:24:32.41,0:24:35.77,Default,KYOUJI,0000,0000,0000,,Oh yeah? You hate me now, do ya?
+Dialogue: 0,0:24:36.13,0:24:38.95,Default,KYOUJI,0000,0000,0000,,I need you to teach me how to sing again.
+Dialogue: 0,0:24:38.95,0:24:42.09,Default,KYOUJI,0000,0000,0000,,If I don't, I might get your face \Ntattooed on me next, Satomi-kun.
+Dialogue: 0,0:24:42.09,0:24:45.23,Default,SATOMI,0000,0000,0000,,If that happens, I'm cutting \Nall ties with you forever.
+Dialogue: 0,0:24:42.10,0:24:45.14,Sign,SCREENCAP,0000,0000,0000,,{\fad(485,522)\fnTimes New Roman\bord1\blur0.7\fs11\an7\b0\3c&H000000&\3a&H80&\pos(273.411,37.176)}Translation: {\fs14}Yukari Murase-Louden\N\N{\fs11}Editing & Typesetting: {\fs14}Elisabeth Crist
+Dialogue: 0,0:24:45.23,0:24:49.86,Default,KYOUJI,0000,0000,0000,,Yeah. So, once we get to Tokyo...
+Dialogue: 0,0:24:45.27,0:24:48.27,Sign,SCREENCAP,0000,0000,0000,,{\fad(485,522)\fnTimes New Roman\bord1\blur0.7\fs11\an7\b0\3c&H000000&\3a&H80&\pos(272.94,26.352)}Subtitle Timing: {\fs14}Edgar Cruz\N\N{\fs11}Quality Check: {\fs14}S. Bilyeu\N\N{\fs11}Translation Check: {\fs14}Michelle Tymon
+Dialogue: 0,0:24:50.30,0:24:51.77,Default,KYOUJI,0000,0000,0000,,Let's go karaoke!
+Dialogue: 0,0:24:52.30,0:24:53.85,Default,SATOMI,0000,0000,0000,,This again?
+

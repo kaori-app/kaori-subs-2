@@ -1,0 +1,87 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_19092_183_Kisu_Tempura,Trebuchet MS,28,&H001C2929,&H000000FF,&H00A9AFB0,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0020,0
+Style: sign_21001_122_Crab_Miso_Fried_,Trebuchet MS,11,&H001C2929,&H000000FF,&H00809EA2,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0020,0
+Style: sign_31717_228_Is_Dad_feeling_a,Trebuchet MS,28,&H001C2929,&H000000FF,&H00A9AFB0,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0020,0
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.39,0:00:04.90,sign_ComicSansMS,Sign,0000,0000,0000,,{\an8\c&H040304&\bord0\shad0\fs40}Chainsaw Days
+Dialogue: 0,0:00:01.83,0:00:03.76,main,Pochita,0000,0000,0000,,Chainsaw Days.
+Dialogue: 0,0:00:04.90,0:00:09.40,sign_Verdana,Sign,0000,0000,0000,,{\an8\c&H07A3E3&\shad0\bord0}Getting to Know Power!
+Dialogue: 0,0:00:06.26,0:00:08.59,main,Pochita,0000,0000,0000,,Getting to Know Power!
+Dialogue: 0,0:00:09.86,0:00:11.41,main,Pochita,0000,0000,0000,,One.
+Dialogue: 0,0:00:11.49,0:00:15.16,sign_Verdana,Sign,0000,0000,0000,,{\pos(343,155)\c&H17121A&\bord0\shad0\fs26\fsp.2}Power is a compulsive liar!
+Dialogue: 0,0:00:11.83,0:00:14.53,main,Pochita,0000,0000,0000,,Power is a compulsive liar!
+Dialogue: 0,0:00:17.50,0:00:19.91,main,Denji,0000,0000,0000,,Think I'mma get the mapo eggplant.
+Dialogue: 0,0:00:19.91,0:00:22.04,main,Power,0000,0000,0000,,I shall have the same!
+Dialogue: 0,0:00:22.04,0:00:25.37,main,Denji,0000,0000,0000,,'Scuse me! Two mapo eggplant meals.
+Dialogue: 0,0:00:25.37,0:00:29.04,main,Power,0000,0000,0000,,I have always loved mapo eggplant, you know.
+Dialogue: 0,0:00:29.50,0:00:33.45,main,Power,0000,0000,0000,,There was no shortage of shops \Nthat sold it, which I frequented.
+Dialogue: 0,0:00:36.03,0:00:40.38,main,Power,0000,0000,0000,,Mapo eggplant has eggplant in it?!
+Dialogue: 0,0:00:42.18,0:00:45.06,main,Power,0000,0000,0000,,I dislike vegetables! I won't eat it!
+Dialogue: 0,0:00:45.35,0:00:47.82,main,Denji,0000,0000,0000,,Dude, you said you liked mapo eggplant.
+Dialogue: 0,0:00:47.82,0:00:50.07,main,Power,0000,0000,0000,,I said no such thing.
+Dialogue: 0,0:00:50.07,0:00:51.95,main,Denji,0000,0000,0000,,Scary...
+Dialogue: 0,0:00:53.44,0:00:54.62,main,Pochita,0000,0000,0000,,Two.
+Dialogue: 0,0:00:54.99,0:00:58.45,sign_Verdana,Sign,0000,0000,0000,,{\pos(335,155)\c&H17121A&\bord0\shad0\fs26\fsp.7\t(102,104,\c&HEAEAEE&)\fad(103,1)\t(104,105,\c&H17121A&)}Power always tries to act big!
+Dialogue: 0,0:00:55.37,0:00:58.02,main,Pochita,0000,0000,0000,,Power always tries to act big!
+Dialogue: 0,0:00:58.45,0:00:59.70,sign_Verdana,Sign,0000,0000,0000,,{\an8\c&H93292A&\3c&HBBCDB4&\bord4\shad0\fs30}Batting Center
+Dialogue: 0,0:01:02.51,0:01:04.71,main,Power,0000,0000,0000,,When it comes to baseball...
+Dialogue: 0,0:01:04.71,0:01:07.36,main,Power,0000,0000,0000,,I am as skilled as a pro!
+Dialogue: 0,0:01:08.65,0:01:09.80,main,Pochita,0000,0000,0000,,Three.
+Dialogue: 0,0:01:10.21,0:01:13.97,sign_Verdana,Sign,0000,0000,0000,,{\pos(335,155)\c&H17121A&\bord0\shad0\fs26\fsp.7\t(102,104,\c&HEAEAEE&)\fad(103,1)\t(104,105,\c&H17121A&)}Power's actually a coward!
+Dialogue: 0,0:01:10.42,0:01:13.43,main,Pochita,0000,0000,0000,,Power's actually a coward!
+Dialogue: 0,0:01:23.03,0:01:26.23,italics,Blonde Beauty,0000,0000,0000,,No... Oh my God....
+Dialogue: 0,0:01:31.09,0:01:32.11,italics,Comedian,0000,0000,0000,,What the fudge?!
+Dialogue: 0,0:01:32.62,0:01:35.39,main,Power,0000,0000,0000,,I do not enjoy television that features ghosts.
+Dialogue: 0,0:01:35.39,0:01:37.35,main,Power,0000,0000,0000,,On account of how they \Nare not scary at all, you see.
+Dialogue: 0,0:01:38.11,0:01:39.24,main,Pochita,0000,0000,0000,,Four.
+Dialogue: 0,0:01:39.83,0:01:45.25,sign_Verdana,Sign,0000,0000,0000,,{\c&H17121A&\bord0\shad0\fs26\fsp.7\t(102,104,\c&HEAEAEE&)\fad(103,1)\t(104,105,\c&H17121A&)\pos(335,113)}Power will use up the points\N on your customer loyalty card!
+Dialogue: 0,0:01:40.26,0:01:45.25,main,Pochita,0000,0000,0000,,Power will use up the points\N on your customer loyalty card!
+Dialogue: 0,0:01:45.25,0:01:49.38,sign_TrebuchetMS,Sign,0000,0000,0000,,{\c&HE1E9E8&\bord0\shad0\pos(161,73)\frz2.02}Tatsuki's
+Dialogue: 0,0:01:45.25,0:01:49.38,sign_Arial,Sign,0000,0000,0000,,{\an9\c&H9D9EA0&\bord0\shad0\fs11\pos(211,151)\frz3.616}Aki Hayakawa
+Dialogue: 0,0:01:45.75,0:01:49.37,main,Aki,0000,0000,0000,,You used the points on my card \Nwithout asking, didn't you?
+Dialogue: 0,0:01:51.59,0:01:53.03,main,Power,0000,0000,0000,,I did no such thing.
+Dialogue: 0,0:01:53.03,0:01:54.03,main,Power,0000,0000,0000,,Die!
+Dialogue: 0,0:01:55.39,0:01:56.51,main,Pochita,0000,0000,0000,,Five.
+Dialogue: 0,0:01:57.01,0:02:00.89,sign_Verdana,Sign,0000,0000,0000,,{\c&H17121A&\bord0\shad0\fs26\fsp6\t(102,104,\c&HEAEAEE&)\fad(103,1)\t(104,105,\c&H17121A&)\pos(335,113)}Power is a misanthropist!
+Dialogue: 0,0:01:57.30,0:02:00.58,main,Pochita,0000,0000,0000,,Power is a misanthropist!
+Dialogue: 0,0:02:01.37,0:02:04.04,main,Power,0000,0000,0000,,Humans should all die!
+Dialogue: 0,0:02:02.23,0:02:04.88,top,Denji,0000,0000,0000,,Dude! How much longer?!
+Dialogue: 0,0:02:04.04,0:02:06.41,main,Power,0000,0000,0000,,Because they lie without so much as hesitating.
+Dialogue: 0,0:02:05.45,0:02:07.40,top,Denji,0000,0000,0000,,How long are you gonna be shitting?!
+Dialogue: 0,0:02:07.73,0:02:09.06,main,Pochita,0000,0000,0000,,Six.
+Dialogue: 0,0:02:09.52,0:02:13.40,sign_Verdana,Sign,0000,0000,0000,,{\c&H17121A&\bord0\shad0\fs26\fsp6\t(102,104,\c&HEAEAEE&)\fad(103,1)\t(104,105,\c&H17121A&)\pos(335,113)}Power will drink your blood without asking!
+Dialogue: 0,0:02:09.82,0:02:13.02,main,Pochita,0000,0000,0000,,Power will drink your blood without asking!
+Dialogue: 0,0:02:14.74,0:02:17.84,main,Denji,0000,0000,0000,,You sucked my blood while \NI was sleeping, didn't you?!
+Dialogue: 0,0:02:18.90,0:02:20.78,main,Power,0000,0000,0000,,I did not.
+Dialogue: 0,0:02:21.12,0:02:22.41,main,Pochita,0000,0000,0000,,Seven.
+Dialogue: 0,0:02:22.95,0:02:26.79,sign_Verdana,Sign,0000,0000,0000,,{\c&H17121A&\bord0\shad0\fs26\fsp6\t(102,104,\c&HEAEAEE&)\fad(103,1)\t(104,105,\c&H17121A&)\pos(335,105)}Power loves killing bugs!
+Dialogue: 0,0:02:23.12,0:02:26.29,main,Pochita,0000,0000,0000,,Power loves killing bugs!
+Dialogue: 0,0:02:30.04,0:02:33.09,main,Power,0000,0000,0000,,Ants! Have at you all!
+Dialogue: 0,0:02:38.02,0:02:39.34,main,Pochita,0000,0000,0000,,Eight.
+Dialogue: 0,0:02:40.47,0:02:56.28,main,Sign,0000,0000,0000,,{\c&HFFFFFF&\bord4\shad0\fs30\fsp6\fad(103,1)\an8\1a&HC8&}Power realizes that she is cute
+Dialogue: 0,0:02:42.33,0:02:47.73,main,Pochita,0000,0000,0000,,Power realizes that she is cute.
+
