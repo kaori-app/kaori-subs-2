@@ -1,0 +1,43 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+Last Style Storage: Default
+Collisions: Normal
+Audio File: 03 raw.mp4
+Video File: 03 raw 2.mkv
+Video Aspect Ratio: 0
+Video Zoom: 8
+Video Position: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: patema Dialogue,Gill Sans MT,28,&H00FFFFFF,&H00000000,&H00000000,&H6470420A,-1,0,0,0,85,100,0,0,1,1,1.5,2,15,15,18,1
+Style: OMG,Perpetua,20,&H00FFFFFF,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:10.07,0:00:12.02,OMG,,0000,0000,0000,,{\fad(450,0)\pos(320,125)\fs20\fnGulim\fscy95\alpha&H25&}Saikou no Cool
+Dialogue: 0,0:00:10.07,0:00:12.02,OMG,,0000,0000,0000,,{\fad(450,0)\pos(320,125)\fs20\fnGulim\fscy95\alpha&HAB&\bord0.5\blur8}Saikou no Cool
+Dialogue: 1,0:00:10.07,0:00:12.02,OMG,,0000,0000,0000,,{\fad(450,0)\pos(320,119)\fs20\fnGulim\fscy95\alpha&HA8&\be3\frx180}Saikou no Cool
+Dialogue: 1,0:00:20.04,0:00:23.53,OMG,,0000,0000,0000,,{\pos(320,118)\fad(1600,0)\fs27\alpha&H18&}Patema Inverted
+Dialogue: 0,0:00:20.04,0:00:23.53,OMG,,0000,0000,0000,,{\pos(320,118)\fad(1800,0)\fs27\alpha&HAB&\bord0.5\blur8}Patema Inverted
+Dialogue: 1,0:00:20.04,0:00:23.53,OMG,,0000,0000,0000,,{\pos(320,295)\fad(1600,0)\fs27\alpha&H18&}Episode 3
+Dialogue: 0,0:00:20.04,0:00:23.53,OMG,,0000,0000,0000,,{\pos(320,295)\fad(1800,0)\fs27\alpha&HAB&\bord0.4\blur8}Episode 3
+Dialogue: 1,0:05:04.73,0:05:09.67,OMG,,0000,0000,0000,,{\pos(320,130)\fad(500,500)\fs27\alpha&H18&}Patema Inverted
+Dialogue: 0,0:05:04.73,0:05:09.67,OMG,,0000,0000,0000,,{\pos(320,130)\fad(600,500)\fs27\alpha&HAB&\bord0.5\blur8}Patema Inverted
+Dialogue: 0,0:05:29.73,0:05:36.10,OMG,,0000,0000,0000,,{\pos(318,212)\fs21\fad(500,2000)}to be continued
+Dialogue: 1,0:05:29.73,0:05:36.10,OMG,,0000,0000,0000,,{\pos(318,212)\fs21\alpha&HB8&\bord0.5\blur8\fad(600,2200)}to be continued
+Dialogue: 0,0:02:04.52,0:02:05.96,patema Dialogue,,0000,0000,0000,,I'm not scared.
+Dialogue: 0,0:02:05.96,0:02:08.63,patema Dialogue,,0000,0000,0000,,As long as I hold on, I'm not gonna fall.
+Dialogue: 0,0:02:49.67,0:02:51.18,patema Dialogue,,0000,0000,0000,,Ah, Uhm...
+Dialogue: 0,0:02:57.02,0:03:00.02,patema Dialogue,,0000,0000,0000,,What... What's up with you...?
+Dialogue: 0,0:03:00.02,0:03:02.02,patema Dialogue,,0000,0000,0000,,H— Help me!!!
+Dialogue: 0,0:04:33.32,0:04:35.07,patema Dialogue,,0000,0000,0000,,D-d-don't let me fall!!
+Dialogue: 0,0:04:35.07,0:04:37.11,patema Dialogue,,0000,0000,0000,,F-fall? Where?
+Dialogue: 0,0:04:37.11,0:04:39.44,patema Dialogue,,0000,0000,0000,,Why are you saying that?!
+Dialogue: 0,0:04:39.44,0:04:40.58,patema Dialogue,,0000,0000,0000,,Huh?!
+Dialogue: 0,0:04:58.48,0:05:01.98,OMG,,0000,0000,0000,,{\fnGill Sans MT\b1\fs14\fscx63\pos(331,366)\fay-0.34\c&H4B52A7&\fax0.10\blur0.4}SAIKOU NO COOL
