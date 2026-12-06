@@ -1,0 +1,258 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Show_Title,Times New Roman,27,&H00DEE8EB,&H000000FF,&H00DFF0FD,&H00000000,-1,0,0,0,110,110,0,0,1,1,0,8,10,10,18,1
+Style: Settings,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,8,10,10,18,1
+Style: Episode_Title,Times New Roman,15,&H00000000,&H000000FF,&H00D6D6D4,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,2,446,22,114,1
+Style: sign_4353_13_Episode_Seven_Fo,Times New Roman,15,&H00000000,&H000000FF,&H00D6D6D4,&H00000000,-1,0,0,0,110,110,0,0,1,1,0,2,411,0,114,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.09,0:00:21.85,Default,YASUKE,0,0,0,,Our dark friends...
+Dialogue: 0,0:00:33.44,0:00:37.70,Default,YAMANBAGIRI,0,0,0,,I forgot you were present \Nfor the Honnoji Incident.
+Dialogue: 0,0:00:38.44,0:00:41.20,Default,YASUKE,0,0,0,,Who are you people?
+Dialogue: 0,0:00:56.52,0:01:01.43,Default,YAMANBAGIRI,0,0,0,,While it has already happened for me, \NI suppose you'll only find out later.
+Dialogue: 0,0:01:02.21,0:01:03.15,Default,YAMANBAGIRI,0,0,0,,Yasuke.
+Dialogue: 0,0:01:03.57,0:01:05.64,Default,YAMANBAGIRI,0,0,0,,You are not meant to die here.
+Dialogue: 0,0:01:05.64,0:01:09.32,Default,YAMANBAGIRI,0,0,0,,Go. Run away from this place and survive.
+Dialogue: 0,0:01:15.60,0:01:17.00,Default,YAMANBAGIRI,0,0,0,,The Honnoji Incident...
+Dialogue: 0,0:01:17.41,0:01:21.00,Default,YAMANBAGIRI,0,0,0,,Some are fated to die here, \Nwhile others must survive.
+Dialogue: 0,0:01:22.73,0:01:26.00,Default,YAMANBAGIRI,0,0,0,,Oda Nobunaga is one who has to die.
+Dialogue: 0,0:01:26.49,0:01:28.89,Default,YAMANBAGIRI,0,0,0,,That's what the history books say.
+Dialogue: 0,0:01:43.39,0:01:46.22,Show_Title,TITLECARD,0,0,0,,{\fad(575,625)}T{\c&HDDE6E6&}o{\c&HDBE4E1&}u{\c&HDAE2DC&}k{\c&HD8E0D7&}e{\c&HD7DED1&}n{\c&HD5DCCC&} {\c&HD4DAC7&}R{\c&HD2D8C2&}a{\c&HD2D8C2&}n{\c&HD4DAC7&}b{\c&HD5DCCC&}u{\c&HD7DED1&} {\c&HD8E0D7&}-{\c&HDAE2DC&}K{\c&HDBE4E1&}a{\c&HDDE6E6&}i{\c&HDEE8EB&}- Kyoden
+Dialogue: 0,0:03:01.55,0:03:05.39,sign_4353_13_Episode_Seven_Fo,EPTITLE,0,0,0,,{\fad(443,436)\pos(515,242)}Episode Seven\NFor Whom the Flower Blooms
+Dialogue: 0,0:03:07.43,0:03:09.48,Default,RANMARU,0,0,0,,You choose to aid Mitsuhide?
+Dialogue: 0,0:03:12.97,0:03:15.42,Default,RANMARU,0,0,0,,Then I deem you...
+Dialogue: 0,0:03:16.05,0:03:18.73,Default,RANMARU,0,0,0,,my enemies!
+Dialogue: 0,0:03:40.77,0:03:42.63,Default,RANMARU,0,0,0,,Why must you stop me?!
+Dialogue: 0,0:03:42.99,0:03:47.39,Default,SOUZA,0,0,0,,We cannot let Akechi Mitsuhide die here,
+Dialogue: 0,0:03:47.39,0:03:52.14,Default,SOUZA,0,0,0,,regardless of what lies in store.
+Dialogue: 0,0:03:53.00,0:03:58.11,Default,SOUZA,0,0,0,,Let us handle this, \Nand go see your cause to fruition.
+Dialogue: 0,0:03:58.67,0:04:02.47,Default,MITSUHIDE,0,0,0,,I know not who you are, but you have my thanks.
+Dialogue: 0,0:04:15.63,0:04:16.42,Default,YAGEN,0,0,0,,What {\i1}is{\i0} he?
+Dialogue: 0,0:04:18.55,0:04:20.34,Default,RANMARU,0,0,0,,Out of my way.
+Dialogue: 0,0:04:23.00,0:04:28.55,Default,MIKAZUKI,0,0,0,,According to history, Mori Ranmaru \Nshould already have been killed in action.
+Dialogue: 0,0:04:28.91,0:04:31.35,Default,YAGEN,0,0,0,,Then this Ranmaru here...
+Dialogue: 0,0:04:31.79,0:04:33.85,Default,RANMARU,0,0,0,,Out of my way.
+Dialogue: 0,0:04:34.72,0:04:37.10,Default,HASEBE,0,0,0,,...cannot be alive.
+Dialogue: 0,0:04:37.64,0:04:40.53,Default,RANMARU,0,0,0,,Begone!
+Dialogue: 0,0:04:47.76,0:04:49.99,Default,YAGEN,0,0,0,,Here they come in droves again.
+Dialogue: 0,0:04:51.39,0:04:53.37,Default,SOUZA,0,0,0,,It doesn't matter how many there are.
+Dialogue: 0,0:04:54.89,0:04:56.87,Default,SOUZA,0,0,0,,We must cut them all down!
+Dialogue: 0,0:05:20.12,0:05:21.07,Default,MIKAZUKI,0,0,0,,Fudou?
+Dialogue: 0,0:05:21.53,0:05:25.07,Default,RANMARU,0,0,0,,I will rend all that stands in my way.
+Dialogue: 0,0:05:34.41,0:05:36.29,Default,RANMARU,0,0,0,,Mitsuhide...
+Dialogue: 0,0:05:36.89,0:05:38.62,Default,FUDOU,0,0,0,,Wait, Ranmaru!
+Dialogue: 0,0:05:38.98,0:05:40.55,Default,MIKAZUKI,0,0,0,,Fudou Yukimitsu.
+Dialogue: 0,0:05:41.72,0:05:43.21,Default,MIKAZUKI,0,0,0,,I see.
+Dialogue: 0,0:05:43.59,0:05:48.48,Default,MIKAZUKI,0,0,0,,I suppose I will have to \Ndeal with you all first.
+Dialogue: 0,0:05:58.94,0:05:59.85,Default,FUDOU,0,0,0,,Not now!
+Dialogue: 0,0:06:01.61,0:06:04.44,Default,FUDOU,0,0,0,,I don't have time to deal with you.
+Dialogue: 0,0:06:04.72,0:06:05.82,Default,FUDOU,0,0,0,,Not right now!
+Dialogue: 0,0:06:08.93,0:06:10.15,Default,FUDOU,0,0,0,,Ranmaru!
+Dialogue: 0,0:06:14.95,0:06:16.04,Default,MITSUHIDE,0,0,0,,Where is he?
+Dialogue: 0,0:06:16.62,0:06:17.75,Default,MITSUHIDE,0,0,0,,Where is he?
+Dialogue: 0,0:06:18.36,0:06:19.50,Default,MITSUHIDE,0,0,0,,Where is he?!
+Dialogue: 0,0:06:20.11,0:06:22.00,Default,MITSUHIDE,0,0,0,,Oda Nobunaga...
+Dialogue: 0,0:06:23.04,0:06:24.87,Default,MITSUHIDE,0,0,0,,Where could he be?
+Dialogue: 0,0:06:46.75,0:06:48.25,Default,RANMARU,0,0,0,,Milord...
+Dialogue: 0,0:06:50.96,0:06:52.16,Default,FUDOU,0,0,0,,Please wait!
+Dialogue: 0,0:07:02.41,0:07:03.71,Default,FUDOU,0,0,0,,Ranmaru...
+Dialogue: 0,0:07:06.42,0:07:09.80,Flashback,RANMARU,0,0,0,,Oh, dear. It appears you \Ncaught me lost in thought.
+Dialogue: 0,0:07:10.08,0:07:10.99,Flashback,RANMARU,0,0,0,,Well...
+Dialogue: 0,0:07:11.74,0:07:14.16,Flashback,RANMARU,0,0,0,,Milord bestowed this sword to me.
+Dialogue: 0,0:07:14.71,0:07:18.22,Flashback,MITSUHIDE,0,0,0,,Is that... Fudou Yukimitsu?
+Dialogue: 0,0:07:18.22,0:07:23.10,Flashback,MITSUHIDE,0,0,0,,That sword is no keepsake. \NCherish it for the rest of your life.
+Dialogue: 0,0:07:23.65,0:07:26.88,Flashback,RANMARU,0,0,0,,"Fudou Yukimitsu, Tsukumogami the tea caddy,
+Dialogue: 0,0:07:27.43,0:07:31.07,Flashback,RANMARU,0,0,0,,and Niwa Nagahide, all three are mine!"
+Dialogue: 0,0:07:32.61,0:07:33.71,Flashback,RANMARU,0,0,0,,Milord...
+Dialogue: 0,0:07:35.85,0:07:36.93,Default,FUDOU,0,0,0,,Ranmaru...
+Dialogue: 0,0:07:38.51,0:07:39.58,Default,FUDOU,0,0,0,,Ranmaru!
+Dialogue: 0,0:07:47.79,0:07:51.34,Default,FUDOU,0,0,0,,I don't want to see you die!
+Dialogue: 0,0:07:51.34,0:07:57.88,Default,FUDOU,0,0,0,,You and I are comrades, \Nboth beloved by Nobunaga!
+Dialogue: 0,0:07:58.72,0:08:01.23,Default,FUDOU,0,0,0,,That's why I'll... I will...
+Dialogue: 0,0:08:01.68,0:08:04.15,Default,RANMARU,0,0,0,,Quiet!
+Dialogue: 0,0:08:08.88,0:08:09.93,Default,FUDOU,0,0,0,,Ranmaru!
+Dialogue: 0,0:08:12.32,0:08:13.90,Default,FUDOU,0,0,0,,You need treatment.
+Dialogue: 0,0:08:14.47,0:08:17.35,Default,RANMARU,0,0,0,,I must go.
+Dialogue: 0,0:08:17.35,0:08:21.41,Default,RANMARU,0,0,0,,I must protect milord... \NI must protect Oda Nobunaga-sama.
+Dialogue: 0,0:08:21.82,0:08:23.91,Default,FUDOU,0,0,0,,You need treatment, now!
+Dialogue: 0,0:08:24.35,0:08:25.96,Default,RANMARU,0,0,0,,Let me go!
+Dialogue: 0,0:08:36.32,0:08:39.76,Default,RANMARU,0,0,0,,Honnoji Temple... is in flames...
+Dialogue: 0,0:08:40.76,0:08:45.44,Default,RANMARU,0,0,0,,This can't be... It can't be happening.
+Dialogue: 0,0:08:45.86,0:08:50.00,Default,RANMARU,0,0,0,,Mitsuhide-sama would never start a rebellion.
+Dialogue: 0,0:08:50.80,0:08:54.07,Default,RANMARU,0,0,0,,Nobunaga-sama cannot die here.
+Dialogue: 0,0:08:55.27,0:08:59.75,Default,RANMARU,0,0,0,,No... this must be a bad dream. It has to be.
+Dialogue: 0,0:09:01.25,0:09:02.64,Flashback,RANMARU,0,0,0,,Mitsuhide-sama.
+Dialogue: 0,0:09:02.64,0:09:08.12,Flashback,MITSUHIDE,0,0,0,,Forgive me. I had to ask,\Nsince you seemed so forlorn.
+Dialogue: 0,0:09:08.50,0:09:14.04,Flashback,MITSUHIDE,0,0,0,,It simply means our lord treasures \NMori Ranmaru above all.
+Dialogue: 0,0:09:14.59,0:09:18.72,Flashback,MITSUHIDE,0,0,0,,Unlike you, I am old and \Nwon't live for much longer.
+Dialogue: 0,0:09:18.72,0:09:21.22,Flashback,MITSUHIDE,0,0,0,,But I hope I can make \Nflowers bloom in the afterlife.
+Dialogue: 0,0:09:21.54,0:09:23.35,Flashback,RANMARU,0,0,0,,Why would you start a rebellion?
+Dialogue: 0,0:09:23.35,0:09:26.31,Flashback,RANMARU,0,0,0,,What cause could this \Nmadness possibly serve?
+Dialogue: 0,0:09:26.31,0:09:28.74,Flashback,MITSUHIDE,0,0,0,,Let me ask you, then.
+Dialogue: 0,0:09:28.74,0:09:32.19,Flashback,MITSUHIDE,0,0,0,,Why do you try to protect him with your life?
+Dialogue: 0,0:09:32.19,0:09:36.25,Flashback,MITSUHIDE,0,0,0,,What has you show such loyalty to him?!
+Dialogue: 0,0:09:37.20,0:09:39.30,Default,RANMARU,0,0,0,,I'm aware.
+Dialogue: 0,0:09:39.30,0:09:42.45,Default,RANMARU,0,0,0,,This is no bad dream. It's reality.
+Dialogue: 0,0:09:42.76,0:09:47.24,Default,RANMARU,0,0,0,,Mitsuhide-sama is rebelling, \Nand milord's life is in danger.
+Dialogue: 0,0:09:47.24,0:09:50.60,Default,RANMARU,0,0,0,,And yet, there is nothing I can do.
+Dialogue: 0,0:09:53.79,0:09:54.84,Default,RANMARU,0,0,0,,Do it.
+Dialogue: 0,0:09:56.21,0:10:01.15,Default,RANMARU,0,0,0,,Kill me. Is that not why you're here?
+Dialogue: 0,0:10:02.31,0:10:05.39,Default,FUDOU,0,0,0,,I could never do that!
+Dialogue: 0,0:10:05.71,0:10:10.27,Default,FUDOU,0,0,0,,I could never kill a man who \Nloved a sword as useless as me!
+Dialogue: 0,0:10:16.82,0:10:19.86,Default,RANMARU,0,0,0,,Then I shall kill you instead.
+Dialogue: 0,0:10:31.88,0:10:33.23,Default,RANMARU,0,0,0,,Die.
+Dialogue: 0,0:10:38.53,0:10:40.47,Default,RANMARU,0,0,0,,You stand in my way again?
+Dialogue: 0,0:10:53.97,0:10:55.95,Default,YAMANBAGIRI,0,0,0,,Are you okay, Fudou Yukimitsu?
+Dialogue: 0,0:10:55.95,0:10:57.22,Default,FUDOU,0,0,0,,Manba-chan.
+Dialogue: 0,0:10:57.57,0:10:59.77,Default,RANMARU,0,0,0,,The numbers advantage, eh?
+Dialogue: 0,0:11:00.05,0:11:03.57,Default,RANMARU,0,0,0,,How unlike the time I fought alongside you.
+Dialogue: 0,0:11:03.99,0:11:08.16,Default,YAGEN,0,0,0,,Yeah. You treated me back then.
+Dialogue: 0,0:11:08.16,0:11:10.96,Default,YAGEN,0,0,0,,I appreciate it, I truly do.
+Dialogue: 0,0:11:10.96,0:11:13.96,Default,HASEBE,0,0,0,,But this ends now.
+Dialogue: 0,0:11:16.68,0:11:18.71,Default,RANMARU,0,0,0,,No, not yet.
+Dialogue: 0,0:11:19.91,0:11:22.52,Default,RANMARU,0,0,0,,I have life in me yet.
+Dialogue: 0,0:11:24.02,0:11:26.47,Default,YAGEN,0,0,0,,Tch. He keeps coming.
+Dialogue: 0,0:11:27.39,0:11:28.22,Default,SOUZA,0,0,0,,Wait one moment!
+Dialogue: 0,0:11:28.72,0:11:31.48,Default,HASEBE,0,0,0,,Yeah, something's off.
+Dialogue: 0,0:11:40.01,0:11:41.11,Default,YAMANBAGIRI,0,0,0,,What's this?
+Dialogue: 0,0:11:43.33,0:11:47.28,Default,MIKAZUKI,0,0,0,,If Tsurumaru Kuninaga were here, \NI believe this is what he would say...
+Dialogue: 0,0:11:47.59,0:11:49.84,Default,MIKAZUKI,0,0,0,,"Now this is a surprise."
+Dialogue: 0,0:11:57.69,0:11:58.92,Default,FUDOU,0,0,0,,Ranmaru?
+Dialogue: 0,0:12:12.48,0:12:13.44,Flashback,RANMARU,0,0,0,,You knaves!
+Dialogue: 0,0:12:15.56,0:12:17.56,Flashback,RANMARU,0,0,0,,Let me go... Unhand me!
+Dialogue: 0,0:12:40.65,0:12:41.83,Flashback,RANMARU,0,0,0,,Milord...
+Dialogue: 0,0:12:49.56,0:12:52.27,Flashback,RANMARU,0,0,0,,No... No...
+Dialogue: 0,0:12:52.27,0:12:54.86,Flashback,RANMARU,0,0,0,,No, no, no, no!
+Dialogue: 0,0:12:54.86,0:12:59.56,Flashback,RANMARU,0,0,0,,Oda Nobunaga cannot go out this way!
+Dialogue: 0,0:13:00.76,0:13:04.07,Flashback,RANMARU,0,0,0,,I must protect milord...
+Dialogue: 0,0:13:04.40,0:13:10.72,Flashback,RANMARU,0,0,0,,I don't care what happens to me \Nas long as I can save him.
+Dialogue: 0,0:13:11.98,0:13:15.11,Flashback,RANMARU,0,0,0,,I shall gladly offer up my own life.
+Dialogue: 0,0:13:15.51,0:13:16.55,Flashback,RANMARU,0,0,0,,So please...
+Dialogue: 0,0:13:20.59,0:13:21.71,Default,HASEBE,0,0,0,,What is this?
+Dialogue: 0,0:13:22.29,0:13:26.01,Default,YAGEN,0,0,0,,Yeesh. They're pulling out all the stops.
+Dialogue: 0,0:13:26.80,0:13:27.61,Default,YAMANBAGIRI,0,0,0,,Watch out!
+Dialogue: 0,0:13:40.43,0:13:41.61,Default,YAMANBAGIRI,0,0,0,,Too shallow?
+Dialogue: 0,0:13:43.96,0:13:44.91,Default,YAMANBAGIRI,0,0,0,,Crap!
+Dialogue: 0,0:13:52.03,0:13:52.95,Default,YAMANBAGIRI,0,0,0,,Thanks.
+Dialogue: 0,0:13:52.95,0:13:56.21,Default,MIKAZUKI,0,0,0,,Now, what do we do about this?
+Dialogue: 0,0:14:27.57,0:14:31.45,Default,HASEBE,0,0,0,,Attack him all at once! \NFudou Yukimitsu, you fight, too!
+Dialogue: 0,0:14:32.16,0:14:34.33,Default,HASEBE,0,0,0,,Hey! Are you listening?!
+Dialogue: 0,0:14:36.83,0:14:39.95,Default,FUDOU,0,0,0,,I decided to defend history as a Sword Warrior.
+Dialogue: 0,0:14:39.95,0:14:44.17,Default,FUDOU,0,0,0,,To do that, I thought I had \Nto come to terms with it...
+Dialogue: 0,0:14:44.65,0:14:48.17,Default,FUDOU,0,0,0,,Come to terms with Ranmaru \Nand Nobunaga's history. But...
+Dialogue: 0,0:14:48.56,0:14:52.84,Default,FUDOU,0,0,0,,Ranmaru's trying to protect Nobunaga, \Nno matter what it takes.
+Dialogue: 0,0:14:53.18,0:14:56.31,Default,FUDOU,0,0,0,,I can't cut him down just \Nbecause that's our mission.
+Dialogue: 0,0:14:57.21,0:15:00.55,Default,FUDOU,0,0,0,,I failed on that fateful day in Honnoji.
+Dialogue: 0,0:15:01.37,0:15:04.48,Default,FUDOU,0,0,0,,Souza, Hasebe, and Yagen, you guys failed, too.
+Dialogue: 0,0:15:04.48,0:15:08.28,Default,FUDOU,0,0,0,,But Ranmaru's trying to do what we couldn't!
+Dialogue: 0,0:15:08.95,0:15:11.11,Default,FUDOU,0,0,0,,He's trying to save Nobunaga!
+Dialogue: 0,0:15:14.99,0:15:18.75,Default,FUDOU,0,0,0,,Stop it! I don't want to fight you!
+Dialogue: 0,0:15:19.14,0:15:21.21,Default,RANMARU,0,0,0,,Shut up!
+Dialogue: 0,0:15:23.80,0:15:29.26,Default,SOUZA,0,0,0,,Mori Ranmaru, you should already be dead.
+Dialogue: 0,0:15:29.76,0:15:34.19,Default,RANMARU,0,0,0,,What are you talking about? I still live...
+Dialogue: 0,0:15:34.19,0:15:37.22,Default,RANMARU,0,0,0,,I am alive and well right here!
+Dialogue: 0,0:15:37.55,0:15:40.92,Default,SOUZA,0,0,0,,That isn't what the history books want!
+Dialogue: 0,0:15:44.77,0:15:47.06,Default,FUDOU,0,0,0,,Screw history!
+Dialogue: 0,0:15:47.06,0:15:50.78,Default,FUDOU,0,0,0,,Do you really think it's more important \Nthan the people you love?!
+Dialogue: 0,0:15:50.78,0:15:55.70,Default,FUDOU,0,0,0,,Is it more important than Ranmaru and \NNobunaga, who treated us with love and care?!
+Dialogue: 0,0:15:56.57,0:16:01.70,Default,FUDOU,0,0,0,,Don't we have a choice that \Nisn't accepting this bullcrap?
+Dialogue: 0,0:16:01.70,0:16:03.98,Default,FUDOU,0,0,0,,That's just too cruel!
+Dialogue: 0,0:16:03.98,0:16:09.07,Default,HASEBE,0,0,0,,Mori Ranmaru is not meant \Nto be alive at this point.
+Dialogue: 0,0:16:09.07,0:16:10.21,Default,HASEBE,0,0,0,,He must die.
+Dialogue: 0,0:16:16.39,0:16:17.77,Default,FUDOU,0,0,0,,Ranmaru.
+Dialogue: 0,0:16:17.77,0:16:22.06,Default,FUDOU,0,0,0,,Let's get this over with \Nand go see Nobunaga, yeah?
+Dialogue: 0,0:16:27.77,0:16:28.61,Default,YAMANBAGIRI,0,0,0,,Fudou!
+Dialogue: 0,0:16:29.44,0:16:32.86,Default,HASEBE,0,0,0,,Not only is he no help, \Nhe's actively working against us!
+Dialogue: 0,0:16:35.87,0:16:39.58,Default,RANMARU,0,0,0,,I must protect milord...
+Dialogue: 0,0:16:39.58,0:16:41.25,Default,YAGEN,0,0,0,,Take this!
+Dialogue: 0,0:16:46.99,0:16:48.13,Default,FUDOU,0,0,0,,No...
+Dialogue: 0,0:16:49.50,0:16:52.00,Default,FUDOU,0,0,0,,Don't!
+Dialogue: 0,0:16:52.00,0:16:53.51,Default,YAMANBAGIRI,0,0,0,,Now, Souza!
+Dialogue: 0,0:16:55.97,0:16:59.71,Default,RANMARU,0,0,0,,Souza? Souza Samonji?
+Dialogue: 0,0:17:00.14,0:17:02.97,Default,RANMARU,0,0,0,,I see. You're milord's sword...
+Dialogue: 0,0:17:09.27,0:17:13.72,Default,RANMARU,0,0,0,,Why? You are his sword...
+Dialogue: 0,0:17:14.75,0:17:16.52,Default,RANMARU,0,0,0,,So why do you stop me?
+Dialogue: 0,0:17:16.99,0:17:23.60,Default,RANMARU,0,0,0,,I simply wish to keep our lord safe...
+Dialogue: 0,0:17:34.29,0:17:35.45,Default,YAGEN,0,0,0,,Souza...
+Dialogue: 0,0:17:42.15,0:17:46.52,Default,RANMARU,0,0,0,,You asked me a question when we last met.
+Dialogue: 0,0:17:47.52,0:17:49.19,Flashback,RANMARU,0,0,0,,I wish you all the best, too.
+Dialogue: 0,0:17:49.60,0:17:51.01,Flashback,HASEBE,0,0,0,,Goodbye, then.
+Dialogue: 0,0:17:54.40,0:17:55.53,Flashback,SOUZA,0,0,0,,Mori Ranmaru.
+Dialogue: 0,0:17:57.30,0:18:01.83,Flashback,SOUZA,0,0,0,,What is Oda Nobunaga to you?
+Dialogue: 0,0:18:02.25,0:18:02.91,Flashback,RANMARU,0,0,0,,Huh?
+Dialogue: 0,0:18:09.83,0:18:12.52,Default,RANMARU,0,0,0,,What is Oda Nobunaga to me?
+Dialogue: 0,0:18:13.35,0:18:16.92,Default,RANMARU,0,0,0,,As one born to a family under his patronage,
+Dialogue: 0,0:18:17.32,0:18:19.96,Default,RANMARU,0,0,0,,he is my lord.
+Dialogue: 0,0:18:20.45,0:18:24.40,Default,RANMARU,0,0,0,,That is why... I must protect him...
+Dialogue: 0,0:18:28.04,0:18:32.21,Default,RANMARU,0,0,0,,But in truth, such formalities \Nnever mattered to me.
+Dialogue: 0,0:18:33.00,0:18:35.99,Default,RANMARU,0,0,0,,My family and my duty were irrelevant.
+Dialogue: 0,0:18:36.59,0:18:41.91,Default,RANMARU,0,0,0,,I simply loved Oda Nobunaga as a person.
+Dialogue: 0,0:18:43.20,0:18:48.67,Default,RANMARU,0,0,0,,That is why... I wished to be his shield.
+Dialogue: 0,0:18:51.11,0:18:54.00,Default,RANMARU,0,0,0,,But I see now that my wish will not come true.
+Dialogue: 0,0:18:54.57,0:18:59.11,Default,RANMARU,0,0,0,,You all have come here with \Na duty to fulfill, have you not?
+Dialogue: 0,0:19:01.03,0:19:05.35,Default,RANMARU,0,0,0,,Then forget me, and do as you must.
+Dialogue: 0,0:19:06.15,0:19:11.02,Default,RANMARU,0,0,0,,As we are all here for a purpose.
+Dialogue: 0,0:19:12.95,0:19:15.84,Flashback,FUDOU,0,0,0,,Yeah, let's meet again for sure.
+Dialogue: 0,0:19:19.27,0:19:20.82,Default,FUDOU,0,0,0,,Ranmaru...
+Dialogue: 0,0:19:27.25,0:19:28.72,Default,MITSUHIDE,0,0,0,,Oda's followers?
+Dialogue: 0,0:19:31.09,0:19:33.13,Default,MITSUHIDE,0,0,0,,Where is Oda Nobunaga?
+Dialogue: 0,0:19:33.13,0:19:38.34,Default,MITSUHIDE,0,0,0,,My army has Honnoji Temple surrounded. \NThere is nowhere to run.
+Dialogue: 0,0:19:39.19,0:19:40.62,Default,ODARETAINER,0,0,0,,I don't know.
+Dialogue: 0,0:19:40.62,0:19:44.84,Default,ODARETAINER,0,0,0,,Even if I did, I would never do you \Nthe pleasure of telling you.
+Dialogue: 0,0:19:50.35,0:19:51.76,Default,MITSUHIDE,0,0,0,,Where is he?
+Dialogue: 0,0:19:51.76,0:19:54.46,Default,MITSUHIDE,0,0,0,,Where are you, Nobunaga?
+Dialogue: 0,0:20:01.03,0:20:02.94,Default,MITSUHIDE,0,0,0,,How bizarre.
+Dialogue: 0,0:20:02.94,0:20:05.24,Default,MITSUHIDE,0,0,0,,Is this camellia?
+Dialogue: 0,0:20:05.81,0:20:12.75,Default,MITSUHIDE,0,0,0,,A flower disdained by warriors, for the way \Nthey fall reminds one of a beheading.
+Dialogue: 0,0:20:13.47,0:20:17.75,Default,MITSUHIDE,0,0,0,,O Camellia... Who do you bloom for?
+Dialogue: 0,0:20:29.84,0:20:31.92,Default,YAMANBAGIRI,0,0,0,,Hold it. Where are you going?
+Dialogue: 0,0:20:31.92,0:20:37.44,Default,FUDOU,0,0,0,,Sorry, Manba-chan. I don't think my \N"useless" label is going anywhere.
+Dialogue: 0,0:20:39.84,0:20:41.44,Default,MIKAZUKI,0,0,0,,I believe I warned you.
+Dialogue: 0,0:20:41.44,0:20:44.67,Default,MIKAZUKI,0,0,0,,If you refuse to defend history,
+Dialogue: 0,0:20:44.67,0:20:47.78,Default,MIKAZUKI,0,0,0,,we'll have to cut you down.
+Dialogue: 0,0:20:48.29,0:20:49.99,Default,MIKAZUKI,0,0,0,,Will you still go?
+Dialogue: 0,0:20:50.49,0:20:52.29,Default,FUDOU,0,0,0,,Yeah, I'm going.
+Dialogue: 0,0:20:52.63,0:20:55.79,Default,HASEBE,0,0,0,,Are you disobeying our master's orders?
+Dialogue: 0,0:20:56.31,0:20:59.79,Default,FUDOU,0,0,0,,Heshikiri... Apologize to our master for me.
+Dialogue: 0,0:21:00.64,0:21:04.19,Default,HASEBE,0,0,0,,If you intend to alter history,
+Dialogue: 0,0:21:04.61,0:21:06.80,Default,HASEBE,0,0,0,,you'll be turning against us, you know that?!
+Dialogue: 0,0:21:10.97,0:21:12.11,Default,YAGEN,0,0,0,,Fudou!
+Dialogue: 0,0:21:12.11,0:21:13.31,Default,YAMANBAGIRI,0,0,0,,That idiot!
+Dialogue: 0,0:21:24.33,0:21:25.82,Default,HASEBE,0,0,0,,Souza Samonji.
+Dialogue: 0,0:21:30.79,0:21:32.37,Default,YAGEN,0,0,0,,We should go, too.
+Dialogue: 0,0:21:36.48,0:21:37.96,Default,HASEBE,0,0,0,,Where are you going?
+Dialogue: 0,0:21:38.48,0:21:40.90,Default,SOUZA,0,0,0,,You were right, Hasebe.
+Dialogue: 0,0:21:40.90,0:21:43.30,Default,SOUZA,0,0,0,,The Demon King continues \Nto haunt us to this day.
+Dialogue: 0,0:21:43.30,0:21:48.11,Default,SOUZA,0,0,0,,His will still shackles me, you, Yagen...
+Dialogue: 0,0:21:48.11,0:21:50.92,Default,SOUZA,0,0,0,,And Fudou.
+Dialogue: 0,0:21:50.92,0:21:53.31,Default,SOUZA,0,0,0,,There is no escape for us.
+Dialogue: 0,0:21:53.31,0:21:56.68,Default,YAGEN,0,0,0,,So let's say there {\i1}is{\i0} no escape. \NWhat can we do?
+Dialogue: 0,0:22:02.37,0:22:05.19,Default,SOUZA,0,0,0,,If we can't escape it,
+Dialogue: 0,0:22:06.25,0:22:08.29,Default,SOUZA,0,0,0,,then we have no choice but to face up to it!
+

@@ -1,0 +1,369 @@
+[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:58.76,0:00:59.80,Main,Anna,0,0,0,,Who is it?
+Dialogue: 0,0:00:59.80,0:01:01.49,Main,Roland,0,0,0,,It's me, Miss Anna.
+Dialogue: 0,0:01:02.52,0:01:04.17,Main,Roland,0,0,0,,I'm sorry to bother you so late.
+Dialogue: 0,0:01:04.85,0:01:07.51,Main,Roland,0,0,0,,I have something important \Nto discuss with you.
+Dialogue: 0,0:01:20.27,0:01:21.32,Main,Anna,0,0,0,,Your Highness?
+Dialogue: 0,0:03:31.60,0:03:33.51,Flashback,Nightingale,0,0,0,,Don't be nervous, Your Highness.
+Dialogue: 0,0:03:33.51,0:03:34.85,Flashback,Nightingale,0,0,0,,I mean you no harm.
+Dialogue: 0,0:03:35.77,0:03:36.44,Flashback,Roland,0,0,0,,Who...
+Dialogue: 0,0:03:37.31,0:03:38.35,Flashback,Roland,0,0,0,,Who are you?
+Dialogue: 0,0:03:40.74,0:03:42.38,Flashback,Roland,0,0,0,,The Sacred Mountain and Magic Eye?
+Dialogue: 0,0:03:44.30,0:03:48.53,Flashback,Nightingale,0,0,0,,I didn't expect you to be such \Na learned man, Your Highness.
+Dialogue: 0,0:03:53.85,0:03:55.22,Flashback,Roland,0,0,0,,You're a witch?
+Dialogue: 0,0:03:56.22,0:03:57.04,Flashback,Nightingale,0,0,0,,Yes.
+Dialogue: 0,0:03:57.59,0:03:59.85,Flashback,Nightingale,0,0,0,,You may call me Nightingale.
+Dialogue: 0,0:03:59.85,0:04:00.98,Flashback,Roland,0,0,0,,Nightingale...
+Dialogue: 0,0:04:01.90,0:04:03.85,Flashback,Roland,0,0,0,,Why have you come here?
+Dialogue: 0,0:04:04.38,0:04:08.85,Flashback,Nightingale,0,0,0,,First, I must thank you, Roland Wimbledon.
+Dialogue: 0,0:04:08.85,0:04:09.90,Flashback,Roland,0,0,0,,Thank me?
+Dialogue: 0,0:04:10.40,0:04:11.35,Flashback,Roland,0,0,0,,For what?
+Dialogue: 0,0:04:11.81,0:04:13.36,Flashback,Nightingale,0,0,0,,For Anna and Nana.
+Dialogue: 0,0:04:14.36,0:04:16.35,Flashback,Roland,0,0,0,,You know about Anna and Nana?
+Dialogue: 0,0:04:16.35,0:04:18.36,Flashback,Nightingale,0,0,0,,I heard a witch had been captured here,
+Dialogue: 0,0:04:18.36,0:04:20.00,Flashback,Nightingale,0,0,0,,so I came to rescue her.
+Dialogue: 0,0:04:20.00,0:04:23.57,Flashback,Nightingale,0,0,0,,To my surprise, you didn't \Nexecute the girl named Anna.
+Dialogue: 0,0:04:23.57,0:04:27.51,Flashback,Nightingale,0,0,0,,I spent the next week observing Nana \Nand learned about her as well.
+Dialogue: 0,0:04:27.51,0:04:30.29,Flashback,Nightingale,0,0,0,,Although I don't know why \Nyou hold no ill will toward witches,
+Dialogue: 0,0:04:30.29,0:04:33.51,Flashback,Nightingale,0,0,0,,I still want to thank you on behalf of \Nthe Witch Cooperation Association.
+Dialogue: 0,0:04:33.51,0:04:37.30,Flashback,Roland,0,0,0,,Are you saying you've been \Nlurking by my side for a whole week?
+Dialogue: 0,0:04:37.30,0:04:39.54,Flashback,Nightingale,0,0,0,,It's so tiring talking like this.
+Dialogue: 0,0:04:39.54,0:04:41.56,Flashback,Nightingale,0,0,0,,Shouldn't you invite a lady to sit down?
+Dialogue: 0,0:04:56.14,0:04:59.02,Flashback,Nightingale,0,0,0,,What, do I look that terrifying?
+Dialogue: 0,0:05:08.30,0:05:09.81,Flashback,Roland,0,0,0,,Will you answer my question now?
+Dialogue: 0,0:05:11.91,0:05:13.81,Flashback,Nightingale,0,0,0,,You're really not afraid of me.
+Dialogue: 0,0:05:15.18,0:05:19.08,Flashback,Nightingale,0,0,0,,I can see the fear of \Nwitches in people's eyes,
+Dialogue: 0,0:05:19.81,0:05:21.35,Flashback,Nightingale,0,0,0,,but in yours,
+Dialogue: 0,0:05:21.93,0:05:23.42,Flashback,Nightingale,0,0,0,,I see only curiosity.
+Dialogue: 0,0:05:24.36,0:05:26.27,Flashback,Nightingale,0,0,0,,I arrived here a week ago
+Dialogue: 0,0:05:26.78,0:05:29.42,Flashback,Nightingale,0,0,0,,and have been lurking \Nby your side ever since.
+Dialogue: 0,0:05:29.42,0:05:31.81,Flashback,Nightingale,0,0,0,,I've seen everything you've done.
+Dialogue: 0,0:05:32.26,0:05:35.81,Flashback,Roland,0,0,0,,So, why have you revealed yourself now?
+Dialogue: 0,0:05:37.60,0:05:39.87,Flashback,Nightingale,0,0,0,,Just now, your head maid came in
+Dialogue: 0,0:05:39.87,0:05:41.81,Flashback,Nightingale,0,0,0,,to pour you a glass of \Nred wine before bed.
+Dialogue: 0,0:05:42.48,0:05:45.71,Flashback,Nightingale,0,0,0,,Then she added a little \Nsomething extra to it.
+Dialogue: 0,0:05:47.23,0:05:47.95,Flashback,Roland,0,0,0,,You...
+Dialogue: 0,0:05:48.70,0:05:49.97,Flashback,Roland,0,0,0,,You mean Tyre?
+Dialogue: 0,0:05:50.74,0:05:52.31,Flashback,Roland,0,0,0,,She poisoned my wine?
+Dialogue: 0,0:05:54.26,0:05:57.31,Flashback,Nightingale,0,0,0,,It seems your harem isn't entirely safe.
+Dialogue: 0,0:06:00.15,0:06:01.81,Flashback,Roland,0,0,0,,I've never touched her.
+Dialogue: 0,0:06:06.34,0:06:08.87,Flashback,Roland,0,0,0,,So, you saved me.
+Dialogue: 0,0:06:09.58,0:06:11.31,Flashback,Roland,0,0,0,,I owe you my thanks.
+Dialogue: 0,0:06:12.37,0:06:13.73,Flashback,Nightingale,0,0,0,,It's nothing.
+Dialogue: 0,0:06:14.84,0:06:16.29,Flashback,Nightingale,0,0,0,,A life for a life.
+Dialogue: 0,0:06:16.29,0:06:17.53,Flashback,Nightingale,0,0,0,,You saved Anna,
+Dialogue: 0,0:06:17.53,0:06:19.31,Flashback,Nightingale,0,0,0,,so I helped you get rid of a traitor.
+Dialogue: 0,0:06:19.62,0:06:22.30,Flashback,Nightingale,0,0,0,,Now we're even.
+Dialogue: 0,0:06:28.16,0:06:30.31,Flashback,Nightingale,0,0,0,,I need to take Anna and \NNana away from here.
+Dialogue: 0,0:06:31.44,0:06:32.78,Flashback,Roland,0,0,0,,You want to take them away?
+Dialogue: 0,0:06:32.78,0:06:33.31,Flashback,Nightingale,0,0,0,,Yes.
+Dialogue: 0,0:06:33.64,0:06:34.84,Flashback,Roland,0,0,0,,Where to?
+Dialogue: 0,0:06:34.84,0:06:36.50,Flashback,Nightingale,0,0,0,,Back to the Witch Cooperation Association.
+Dialogue: 0,0:06:36.50,0:06:38.17,Flashback,Nightingale,0,0,0,,That's where witches truly belong.
+Dialogue: 0,0:06:38.17,0:06:38.98,Flashback,Roland,0,0,0,,Why?
+Dialogue: 0,0:06:40.10,0:06:41.58,Flashback,Nightingale,0,0,0,,Only in the Witch Cooperation Association
+Dialogue: 0,0:06:42.12,0:06:43.99,Flashback,Nightingale,0,0,0,,can witches live without discrimination,
+Dialogue: 0,0:06:43.99,0:06:45.73,Flashback,Nightingale,0,0,0,,without persecution,
+Dialogue: 0,0:06:45.73,0:06:47.53,Flashback,Nightingale,0,0,0,,and without having to hide themselves.
+Dialogue: 0,0:06:47.53,0:06:49.47,Flashback,Roland,0,0,0,,They won't be persecuted here either.
+Dialogue: 0,0:06:49.47,0:06:52.29,Flashback,Roland,0,0,0,,I've given them equal \Ncontracts and high salaries.
+Dialogue: 0,0:06:52.29,0:06:53.89,Flashback,Roland,0,0,0,,You can see that they're doing well here.
+Dialogue: 0,0:06:53.89,0:06:55.85,Flashback,Nightingale,0,0,0,,You've done a lot for the witches,
+Dialogue: 0,0:06:56.50,0:06:58.89,Flashback,Nightingale,0,0,0,,but there's one thing you can't do.
+Dialogue: 0,0:06:59.16,0:07:02.89,Flashback,Nightingale,0,0,0,,You can't lead them... \Nto the Holy Mountain.
+Dialogue: 0,0:07:03.53,0:07:04.31,Flashback,Roland,0,0,0,,The Holy Mountain?
+Dialogue: 0,0:07:04.31,0:07:05.24,Flashback,Nightingale,0,0,0,,Yes.
+Dialogue: 0,0:07:06.01,0:07:09.01,Flashback,Nightingale,0,0,0,,Only there can witches find eternal peace.
+Dialogue: 0,0:07:09.42,0:07:13.01,Flashback,Roland,0,0,0,,My men previously discovered traces \Nof witches in the northern mountains.
+Dialogue: 0,0:07:13.35,0:07:16.40,Flashback,Roland,0,0,0,,Are you trying to find the Holy Mountain \Nin the Impassable Mountain Range?
+Dialogue: 0,0:07:16.40,0:07:17.39,Flashback,Nightingale,0,0,0,,No comment.
+Dialogue: 0,0:07:20.83,0:07:24.36,Flashback,Roland,0,0,0,,In that case, \Nthere's no way I can allow it.
+Dialogue: 0,0:07:24.36,0:07:26.52,Flashback,Roland,0,0,0,,The Months of Demons begin in two months.
+Dialogue: 0,0:07:26.52,0:07:29.91,Flashback,Roland,0,0,0,,The mountains will be full \Nof snow and demonic beasts.
+Dialogue: 0,0:07:29.91,0:07:32.35,Flashback,Roland,0,0,0,,I won't let Anna and Nana\Ntake such a risk.
+Dialogue: 0,0:07:33.33,0:07:34.62,Flashback,Roland,0,0,0,,How about this?
+Dialogue: 0,0:07:34.62,0:07:36.37,Flashback,Roland,0,0,0,,You can find the Holy \NMountain at any time.
+Dialogue: 0,0:07:36.37,0:07:38.76,Flashback,Roland,0,0,0,,Why don't you all come to \NBorder Town for the winter?
+Dialogue: 0,0:07:38.76,0:07:41.55,Flashback,Roland,0,0,0,,You can continue your \Nsearch after the winter.
+Dialogue: 0,0:07:41.55,0:07:43.27,Flashback,Nightingale,0,0,0,,You're suggesting
+Dialogue: 0,0:07:43.69,0:07:46.43,Flashback,Nightingale,0,0,0,,we bring the entire Witch Cooperation\NAssociation to Border Town?
+Dialogue: 0,0:07:47.13,0:07:48.70,Flashback,Nightingale,0,0,0,,How amusing.
+Dialogue: 0,0:07:48.70,0:07:49.97,Flashback,Nightingale,0,0,0,,That's impossible.
+Dialogue: 0,0:07:50.37,0:07:52.50,Flashback,Nightingale,0,0,0,,Your Highness, even if you're \Nnot afraid of witches,
+Dialogue: 0,0:07:52.50,0:07:54.29,Flashback,Nightingale,0,0,0,,there are far too many who are.
+Dialogue: 0,0:07:54.82,0:07:56.12,Flashback,Nightingale,0,0,0,,Once witches are exposed,
+Dialogue: 0,0:07:56.12,0:07:58.36,Flashback,Nightingale,0,0,0,,the Church will come knocking in no time.
+Dialogue: 0,0:07:58.36,0:08:00.18,Flashback,Nightingale,0,0,0,,Why would you take such a huge risk
+Dialogue: 0,0:08:00.18,0:08:01.56,Flashback,Nightingale,0,0,0,,rather than let them leave?
+Dialogue: 0,0:08:01.88,0:08:04.81,Flashback,Roland,0,0,0,,Because... they're very important to me.
+Dialogue: 0,0:08:05.27,0:08:06.48,Flashback,Nightingale,0,0,0,,In that case,
+Dialogue: 0,0:08:07.13,0:08:09.89,Flashback,Nightingale,0,0,0,,you surely don't want Anna's \Nlife to be in danger, right?
+Dialogue: 0,0:08:11.07,0:08:13.18,Flashback,Roland,0,0,0,,Are you saying Anna's life is in danger?
+Dialogue: 0,0:08:13.18,0:08:16.47,Flashback,Nightingale,0,0,0,,Yes. That's why I have to take her away.
+Dialogue: 0,0:08:17.02,0:08:18.85,Flashback,Nightingale,0,0,0,,Anna is about to come of age.
+Dialogue: 0,0:08:18.85,0:08:22.53,Flashback,Nightingale,0,0,0,,The Day of Adulthood is the first \Nmajor ordeal every witch must face.
+Dialogue: 0,0:08:22.53,0:08:25.40,Flashback,Nightingale,0,0,0,,Most witches awaken during \Nthe Months of Demons,
+Dialogue: 0,0:08:25.40,0:08:28.08,Flashback,Nightingale,0,0,0,,which is said to be when \Nthe Gates of Hell open.
+Dialogue: 0,0:08:28.08,0:08:30.66,Flashback,Nightingale,0,0,0,,Coming of age marks a \Nturning point for witches.
+Dialogue: 0,0:08:30.66,0:08:32.86,Flashback,Nightingale,0,0,0,,Girls who have not \Nawakened by the age of 18
+Dialogue: 0,0:08:32.86,0:08:34.65,Flashback,Nightingale,0,0,0,,will most likely never become witches.
+Dialogue: 0,0:08:34.65,0:08:36.46,Flashback,Nightingale,0,0,0,,But for those who awaken before 18,
+Dialogue: 0,0:08:36.46,0:08:38.39,Flashback,Nightingale,0,0,0,,every year on the anniversary \Nof their awakening,
+Dialogue: 0,0:08:38.39,0:08:40.94,Flashback,Nightingale,0,0,0,,they suffer the torment \Nof demonic possession.
+Dialogue: 0,0:08:40.94,0:08:44.17,Flashback,Nightingale,0,0,0,,Every blood vessel and sinew \Naches with unbearable pain.
+Dialogue: 0,0:08:44.76,0:08:47.66,Flashback,Nightingale,0,0,0,,In the end, blood seeps from their skin,
+Dialogue: 0,0:08:47.66,0:08:49.77,Flashback,Nightingale,0,0,0,,and their eyeballs bulge \Nfrom their sockets.
+Dialogue: 0,0:08:49.77,0:08:50.88,Flashback,Nightingale,0,0,0,,If they can endure it,
+Dialogue: 0,0:08:50.88,0:08:53.90,Flashback,Nightingale,0,0,0,,their bodies will slowly recover \Nafter four or five days of rest.
+Dialogue: 0,0:08:53.90,0:08:57.38,Flashback,Nightingale,0,0,0,,But those who can't \Nhold on will die in agony,
+Dialogue: 0,0:08:57.38,0:08:59.32,Flashback,Nightingale,0,0,0,,their deaths horrific to behold.
+Dialogue: 0,0:08:59.95,0:09:03.29,Flashback,Nightingale,0,0,0,,Blood mixed with internal organs \Nbursts from every orifice.
+Dialogue: 0,0:09:03.29,0:09:06.09,Flashback,Nightingale,0,0,0,,Upon contact with air, \Nit turns into black mist.
+Dialogue: 0,0:09:06.09,0:09:09.35,Flashback,Nightingale,0,0,0,,Finally, when everything that \Ncan be expelled is gone,
+Dialogue: 0,0:09:09.35,0:09:12.84,Flashback,Nightingale,0,0,0,,only a layer of charred black \Nskin remains on the ground.
+Dialogue: 0,0:09:13.57,0:09:16.36,Flashback,Nightingale,0,0,0,,Many witches die on the \Nday they come of age.
+Dialogue: 0,0:09:17.48,0:09:21.14,Flashback,Nightingale,0,0,0,,This is the evidence for why we are \Nseen as the incarnation of the Devil.
+Dialogue: 0,0:09:21.64,0:09:24.64,Flashback,Nightingale,0,0,0,,Anna is about to come of age.
+Dialogue: 0,0:09:25.45,0:09:28.07,Flashback,Nightingale,0,0,0,,In the Witch Cooperation Association, \Nwe know how to care for her.
+Dialogue: 0,0:09:28.07,0:09:30.07,Flashback,Nightingale,0,0,0,,Her chances of survival are much higher.
+Dialogue: 0,0:09:30.07,0:09:33.17,Flashback,Nightingale,0,0,0,,And the Holy Mountain will \Nbring us eternal peace.
+Dialogue: 0,0:09:33.98,0:09:37.21,Flashback,Nightingale,0,0,0,,Therefore, I must take Anna and Nana away.
+Dialogue: 0,0:09:37.21,0:09:40.64,Flashback,Nightingale,0,0,0,,Perhaps they are indispensable \Nto Your Highness's grand plans,
+Dialogue: 0,0:09:40.64,0:09:44.28,Flashback,Nightingale,0,0,0,,but I still hope you can \Ngive them a chance to live.
+Dialogue: 0,0:09:49.02,0:09:49.96,Flashback,Roland,0,0,0,,Very well.
+Dialogue: 0,0:09:50.56,0:09:53.81,Flashback,Roland,0,0,0,,In that case, I'll let you take them.
+Dialogue: 0,0:09:53.81,0:09:55.07,Flashback,Roland,0,0,0,,I'll take you to her.
+Dialogue: 0,0:09:56.94,0:09:58.89,Flashback,Nightingale,0,0,0,,Thank you for your understanding.
+Dialogue: 0,0:10:00.70,0:10:02.49,Flashback,Nightingale,0,0,0,,I knew I hadn't misjudged you.
+Dialogue: 0,0:10:47.90,0:10:48.93,Main,Anna,0,0,0,,Who is it?
+Dialogue: 0,0:10:49.20,0:10:51.45,Main,Roland,0,0,0,,It's me, Miss Anna.
+Dialogue: 0,0:10:52.43,0:10:54.38,Main,Roland,0,0,0,,I'm sorry to bother you so late.
+Dialogue: 0,0:10:54.38,0:10:56.96,Main,Roland,0,0,0,,I have something important \Nto discuss with you.
+Dialogue: 0,0:11:04.33,0:11:05.40,Main,Anna,0,0,0,,Your Highness.
+Dialogue: 0,0:11:06.54,0:11:08.37,Main,Anna,0,0,0,,I understand everything you've said.
+Dialogue: 0,0:11:08.37,0:11:11.51,Main,Anna,0,0,0,,Thank you, Nightingale, \Nfor coming to save me.
+Dialogue: 0,0:11:12.22,0:11:14.72,Main,Anna,0,0,0,,But I'm not leaving.
+Dialogue: 0,0:11:17.57,0:11:19.26,Main,Nightingale,0,0,0,,Wh-What did you say?
+Dialogue: 0,0:11:19.26,0:11:21.26,Main,Anna,0,0,0,,I said, I want to stay here.
+Dialogue: 0,0:11:21.67,0:11:25.60,Main,Nightingale,0,0,0,,Anna, you still don't understand how \Nterrible the demonic possession can be.
+Dialogue: 0,0:11:25.60,0:11:27.68,Main,Nightingale,0,0,0,,Your magic is nearing maturity.
+Dialogue: 0,0:11:27.68,0:11:29.39,Main,Nightingale,0,0,0,,Once it's affected by \Nthe Months of Demons...
+Dialogue: 0,0:11:29.39,0:11:30.39,Main,Anna,0,0,0,,I don't care.
+Dialogue: 0,0:11:30.39,0:11:32.37,Main,Anna,0,0,0,,The demonic possession won't kill me.
+Dialogue: 0,0:11:32.37,0:11:33.39,Main,Anna,0,0,0,,I will overcome it.
+Dialogue: 0,0:11:34.03,0:11:35.90,Main,Anna,0,0,0,,I just want to stay by \NHis Highness's side.
+Dialogue: 0,0:11:44.24,0:11:45.39,Main,Nightingale,0,0,0,,Fine.
+Dialogue: 0,0:11:45.69,0:11:48.31,Main,Nightingale,0,0,0,,In that case, I'll stay here for now, too.
+Dialogue: 0,0:11:48.31,0:11:49.15,Main,Roland,0,0,0,,Uh...
+Dialogue: 0,0:11:49.15,0:11:50.22,Main,Nightingale,0,0,0,,What?
+Dialogue: 0,0:11:50.22,0:11:51.15,Main,Nightingale,0,0,0,,Didn't you want to bring
+Dialogue: 0,0:11:51.15,0:11:53.41,Main,Nightingale,0,0,0,,the entire Witch Cooperation\NAssociation to Border Town?
+Dialogue: 0,0:11:54.90,0:11:56.12,Main,Nightingale,0,0,0,,I have experience.
+Dialogue: 0,0:11:56.12,0:11:59.12,Main,Nightingale,0,0,0,,On the Day of Adulthood, \NI can at least be of some help.
+Dialogue: 0,0:11:59.74,0:12:02.34,Main,Nightingale,0,0,0,,And if you don't make it through,
+Dialogue: 0,0:12:02.34,0:12:04.31,Main,Nightingale,0,0,0,,I also have experience \Nhandling the aftermath.
+Dialogue: 0,0:12:04.31,0:12:06.89,Main,Anna,0,0,0,,I will definitely make it through.
+Dialogue: 0,0:12:11.11,0:12:13.94,Main,Nightingale,0,0,0,,I'll be in your care for a while, then.
+Dialogue: 0,0:12:28.53,0:12:30.41,Main,Roland,0,0,0,,Well, I'll be going now.
+Dialogue: 0,0:12:30.41,0:12:31.57,Main,Roland,0,0,0,,Get some rest.
+Dialogue: 0,0:12:36.57,0:12:38.39,Main,Anna,0,0,0,,Yes, Your Highness.
+Dialogue: 0,0:13:16.27,0:13:17.63,Main,Carter,0,0,0,,Good morning, Your Highness.
+Dialogue: 0,0:13:18.54,0:13:20.89,Main,Roland,0,0,0,,Good morning, Carter.
+Dialogue: 0,0:13:21.36,0:13:22.64,Main,Roland,0,0,0,,Did something happen?
+Dialogue: 0,0:13:22.64,0:13:25.03,Main,Carter,0,0,0,,Your head maid, Tyre, died last night.
+Dialogue: 0,0:13:25.03,0:13:27.17,Main,Roland,0,0,0,,Huh? What happened?
+Dialogue: 0,0:13:27.17,0:13:30.51,Main,Carter,0,0,0,,This morning, the guards found \Nshe had fallen from her room's balcony.
+Dialogue: 0,0:13:30.51,0:13:32.97,Main,Carter,0,0,0,,There were no signs of a struggle, \Nand no outsiders had entered,
+Dialogue: 0,0:13:32.97,0:13:36.62,Main,Carter,0,0,0,,so... it was likely an accident.
+Dialogue: 0,0:13:36.62,0:13:38.18,Main,Roland,0,0,0,,Oh. Well...
+Dialogue: 0,0:13:39.89,0:13:40.93,Main,Roland,0,0,0,,Give her a proper burial.
+Dialogue: 0,0:13:40.93,0:13:42.18,Main,Carter,0,0,0,,Yes, Your Highness.
+Dialogue: 0,0:13:42.18,0:13:45.05,Main,Roland,0,0,0,,Go ahead. I'll head to the \Nregular meeting after breakfast.
+Dialogue: 0,0:13:45.05,0:13:46.46,Main,Roland,0,0,0,,Wait for me in the office.
+Dialogue: 0,0:13:46.46,0:13:47.61,Main,Carter,0,0,0,,Yes, Your Highness.
+Dialogue: 0,0:13:52.00,0:13:53.56,Main,Nightingale,0,0,0,,Good morning, Your Highness.
+Dialogue: 0,0:14:07.85,0:14:09.10,Main,Roland,0,0,0,,You did it.
+Dialogue: 0,0:14:09.10,0:14:11.48,Main,Nightingale,0,0,0,,Since I'll be imposing for \Na few days, Your Highness,
+Dialogue: 0,0:14:11.48,0:14:13.42,Main,Nightingale,0,0,0,,it's only natural that \NI help relieve your worries.
+Dialogue: 0,0:14:13.42,0:14:15.18,Main,Roland,0,0,0,,Do you know who sent her?
+Dialogue: 0,0:14:18.01,0:14:20.56,Main,Nightingale,0,0,0,,Actually, I didn't kill her.
+Dialogue: 0,0:14:20.56,0:14:22.07,Main,Nightingale,0,0,0,,She had poison hidden in her tooth.
+Dialogue: 0,0:14:22.07,0:14:23.75,Main,Nightingale,0,0,0,,The moment she saw me, she killed herself.
+Dialogue: 0,0:14:23.75,0:14:25.51,Main,Nightingale,0,0,0,,I had no choice but to make \Nit look like an accident.
+Dialogue: 0,0:14:25.51,0:14:29.43,Main,Roland,0,0,0,,It seems someone kidnapped her sister \Nas a hostage and sent her to kill me.
+Dialogue: 0,0:14:30.46,0:14:32.51,Main,Roland,0,0,0,,Probably one of my siblings.
+Dialogue: 0,0:14:35.51,0:14:38.77,Main,Nightingale,0,0,0,,Family relations among the nobility \Nhave always been like this.
+Dialogue: 0,0:14:40.02,0:14:42.14,Main,Nightingale,0,0,0,,Anyway, you should go to your meeting now.
+Dialogue: 0,0:14:42.14,0:14:43.48,Main,Nightingale,0,0,0,,Don't keep them waiting.
+Dialogue: 0,0:14:45.27,0:14:48.08,Main,Roland,0,0,0,,But I haven't had...
+Dialogue: 0,0:15:01.15,0:15:03.35,Main,Barov,0,0,0,,Your Highness, are you all right?
+Dialogue: 0,0:15:03.35,0:15:06.10,Main,Barov,0,0,0,,Have you been feeling \Ntired these past few days?
+Dialogue: 0,0:15:06.10,0:15:07.80,Main,Roland,0,0,0,,Ah, it's nothing.
+Dialogue: 0,0:15:07.80,0:15:09.04,Main,Roland,0,0,0,,Just a bit hungry.
+Dialogue: 0,0:15:09.04,0:15:11.18,Main,Carter,0,0,0,,Hungry? But Your Highness, you just—
+Dialogue: 0,0:15:11.18,0:15:13.81,Main,Roland,0,0,0,,I'm fine. All right, \Nlet's begin the meeting.
+Dialogue: 0,0:15:13.81,0:15:14.85,Main,Barov,0,0,0,,Very well, Your Highness.
+Dialogue: 0,0:15:15.56,0:15:17.90,Main,Barov,0,0,0,,Regarding this ore trade with Willow Town,
+Dialogue: 0,0:15:17.90,0:15:20.29,Main,Barov,0,0,0,,since we sold it at 50% \Nof the market price,
+Dialogue: 0,0:15:20.29,0:15:22.29,Main,Barov,0,0,0,,we only made a profit of 200 gold royals.
+Dialogue: 0,0:15:22.29,0:15:25.44,Main,Barov,0,0,0,,After deducting expenses for food \Nand the city wall construction,
+Dialogue: 0,0:15:25.44,0:15:27.10,Main,Barov,0,0,0,,we have 90 left.
+Dialogue: 0,0:15:27.10,0:15:30.26,Main,Barov,0,0,0,,Although it's still tight, we should \Nbe able to get through the winter.
+Dialogue: 0,0:15:30.26,0:15:33.16,Main,Barov,0,0,0,,However, given your announcement \Nyesterday about forming a militia,
+Dialogue: 0,0:15:33.16,0:15:36.72,Main,Barov,0,0,0,,that expense will have to come \Nout of your personal treasury.
+Dialogue: 0,0:15:36.72,0:15:39.93,Main,Roland,0,0,0,,Understood. Carter, how goes \Nthe militia recruitment?
+Dialogue: 0,0:15:39.93,0:15:42.68,Main,Carter,0,0,0,,There are many applicants.
+Dialogue: 0,0:15:42.68,0:15:45.50,Main,Carter,0,0,0,,The planned squad of \N100 men is almost full.
+Dialogue: 0,0:15:45.50,0:15:49.20,Main,Carter,0,0,0,,However, the training and command \Nof this unit are highly problematic.
+Dialogue: 0,0:15:49.20,0:15:52.58,Main,Carter,0,0,0,,We can't expect a bunch of workers and \Nfarmers to fend off demonic beasts.
+Dialogue: 0,0:15:52.58,0:15:54.22,Main,Carter,0,0,0,,They don't even know how to hold a sword.
+Dialogue: 0,0:15:54.22,0:15:55.54,Main,Roland,0,0,0,,What is your suggestion?
+Dialogue: 0,0:15:55.54,0:15:56.91,Main,Carter,0,0,0,,We need knights.
+Dialogue: 0,0:15:56.91,0:15:59.70,Main,Carter,0,0,0,,I know Your Highness may not \Ncare for the local nobles,
+Dialogue: 0,0:15:59.70,0:16:04.12,Main,Carter,0,0,0,,but I still believe we should seek the \Nsupport of Baron Boris and the knights.
+Dialogue: 0,0:16:04.12,0:16:06.67,Main,Carter,0,0,0,,Please allow me to go \Nmeet with Baron Boris.
+Dialogue: 0,0:16:06.67,0:16:08.66,Main,Carter,0,0,0,,This concerns the safety of Border Town.
+Dialogue: 0,0:16:08.66,0:16:11.74,Main,Carter,0,0,0,,I believe we have a chance \Nto rally them to fight.
+Dialogue: 0,0:16:14.53,0:16:15.90,Main,Roland,0,0,0,,I understand, Carter.
+Dialogue: 0,0:16:16.54,0:16:18.54,Main,Roland,0,0,0,,Go and arrange a meeting with Baron Boris.
+Dialogue: 0,0:16:18.54,0:16:20.76,Main,Roland,0,0,0,,Tell him I will visit tomorrow morning.
+Dialogue: 0,0:16:21.19,0:16:22.36,Main,Carter,0,0,0,,Yes, Your Highness!
+Dialogue: 0,0:16:23.20,0:16:24.26,Main,Carter,0,0,0,,Thank you for understanding.
+Dialogue: 0,0:16:35.15,0:16:39.60,Main,Barov,0,0,0,,Your Highness, do you think \NBaron Boris will help us?
+Dialogue: 0,0:16:40.22,0:16:41.65,Main,Roland,0,0,0,,There's a 90% chance he won't.
+Dialogue: 0,0:16:41.65,0:16:43.60,Main,Roland,0,0,0,,Carter is a loyal knight.
+Dialogue: 0,0:16:44.12,0:16:46.88,Main,Roland,0,0,0,,I agreed to go to appease him.
+Dialogue: 0,0:16:47.60,0:16:50.71,Main,Barov,0,0,0,,Carter may be too naive \Nwhen it comes to politics,
+Dialogue: 0,0:16:50.71,0:16:53.60,Main,Barov,0,0,0,,but militarily, he's right.
+Dialogue: 0,0:16:53.98,0:16:57.11,Main,Barov,0,0,0,,Your Highness, your queen \Nhas already been captured,
+Dialogue: 0,0:16:57.11,0:16:58.93,Main,Barov,0,0,0,,the knight is surrounded,
+Dialogue: 0,0:16:58.93,0:17:01.00,Main,Barov,0,0,0,,and the bishop cannot hold the line alone.
+Dialogue: 0,0:17:01.00,0:17:03.83,Main,Barov,0,0,0,,If the last remaining pawns get captured,
+Dialogue: 0,0:17:03.83,0:17:06.34,Main,Barov,0,0,0,,what do you have left to win with?
+Dialogue: 0,0:17:07.86,0:17:10.85,Main,Roland,0,0,0,,You're too focused on the decoys, Barov.
+Dialogue: 0,0:17:11.59,0:17:13.66,Main,Roland,0,0,0,,What will truly help me achieve victory
+Dialogue: 0,0:17:15.08,0:17:20.47,Main,Roland,0,0,0,,are these people who push forward \Nwith all their strength to the very end.
+Dialogue: 0,0:17:20.47,0:17:24.40,Main,Barov,0,0,0,,But even if you have the \Npeople's support now,
+Dialogue: 0,0:17:24.40,0:17:28.35,Main,Barov,0,0,0,,they have no combat experience \Nand they're unarmed.
+Dialogue: 0,0:17:29.51,0:17:31.63,Main,Roland,0,0,0,,They will receive thorough training.
+Dialogue: 0,0:17:32.21,0:17:33.06,Main,Roland,0,0,0,,And also,
+Dialogue: 0,0:17:34.22,0:17:36.88,Main,Roland,0,0,0,,they won't be fighting unarmed.
+Dialogue: 0,0:17:40.32,0:17:42.79,Main,Roland,0,0,0,,Okay, now, like this.
+Dialogue: 0,0:17:42.79,0:17:44.74,Main,Roland,0,0,0,,See the gap in the middle \Nof the iron pipe?
+Dialogue: 0,0:17:44.74,0:17:45.54,Main,Anna,0,0,0,,Yes.
+Dialogue: 0,0:17:45.54,0:17:48.16,Main,Roland,0,0,0,,Now concentrate the flame as much \Nas possible on a single point,
+Dialogue: 0,0:17:48.16,0:17:49.77,Main,Roland,0,0,0,,the thinner the better.
+Dialogue: 0,0:17:49.77,0:17:52.81,Main,Roland,0,0,0,,Slowly burn along this gap.
+Dialogue: 0,0:17:53.45,0:17:54.12,Main,Anna,0,0,0,,Okay.
+Dialogue: 0,0:18:00.81,0:18:02.78,Main,Roland,0,0,0,,Draw it in a little more.
+Dialogue: 0,0:18:02.78,0:18:05.31,Main,Roland,0,0,0,,Concentrate all the heat \Nonto your fingertip.
+Dialogue: 0,0:18:06.52,0:18:08.74,Main,Roland,0,0,0,,Concentrate, concentrate a bit more.
+Dialogue: 0,0:18:09.50,0:18:10.69,Main,Roland,0,0,0,,That's right, just like that.
+Dialogue: 0,0:18:11.51,0:18:12.22,Main,Roland,0,0,0,,Slowly...
+Dialogue: 0,0:18:14.68,0:18:16.06,Main,Roland,0,0,0,,Follow the gap.
+Dialogue: 0,0:18:16.06,0:18:17.68,Main,Roland,0,0,0,,Yes, burn through.
+Dialogue: 0,0:18:18.14,0:18:20.79,Main,Roland,0,0,0,,A little slower. Steady, steady.
+Dialogue: 0,0:18:23.42,0:18:24.68,Main,Roland,0,0,0,,You did it!
+Dialogue: 0,0:18:30.87,0:18:31.72,Main,Roland,0,0,0,,Anna.
+Dialogue: 0,0:18:32.43,0:18:33.26,Main,Anna,0,0,0,,Your Highness.
+Dialogue: 0,0:18:37.10,0:18:38.54,Main,Roland,0,0,0,,Look, Anna.
+Dialogue: 0,0:18:39.42,0:18:41.26,Main,Roland,0,0,0,,This is what we've \Nachieved this afternoon,
+Dialogue: 0,0:18:42.06,0:18:42.88,Main,Roland,0,0,0,,all thanks to you.
+Dialogue: 0,0:18:42.88,0:18:45.51,Main,Anna,0,0,0,,Your Highness, what is this exactly?
+Dialogue: 0,0:18:46.94,0:18:48.51,Main,Roland,0,0,0,,You'll find out soon.
+Dialogue: 0,0:18:49.23,0:18:53.11,Main,Roland,0,0,0,,This thing... will open \Nthe door to a new era.
+Dialogue: 0,0:19:04.77,0:19:07.01,Main,Nightingale,0,0,0,,Good evening, Your Highness.
+Dialogue: 0,0:19:07.58,0:19:09.72,Main,Roland,0,0,0,,Why are you acting like a stalker?
+Dialogue: 0,0:19:11.01,0:19:13.04,Main,Nightingale,0,0,0,,You're just too intriguing.
+Dialogue: 0,0:19:13.04,0:19:14.86,Main,Nightingale,0,0,0,,Besides, since I'm staying,
+Dialogue: 0,0:19:14.86,0:19:16.89,Main,Nightingale,0,0,0,,I need to protect you and Anna.
+Dialogue: 0,0:19:16.89,0:19:18.68,Main,Nightingale,0,0,0,,What if there's another assassin?
+Dialogue: 0,0:19:19.63,0:19:20.97,Main,Roland,0,0,0,,So I'm supposed to thank you?
+Dialogue: 0,0:19:21.79,0:19:22.96,Main,Nightingale,0,0,0,,You're welcome.
+Dialogue: 0,0:19:22.96,0:19:25.47,Main,Nightingale,0,0,0,,Besides, I've already received my reward.
+Dialogue: 0,0:19:26.76,0:19:29.60,Main,Roland,0,0,0,,This is what you had \NAnna make today, right?
+Dialogue: 0,0:19:30.28,0:19:31.84,Main,Roland,0,0,0,,You took that from my office.
+Dialogue: 0,0:19:33.38,0:19:36.04,Main,Nightingale,0,0,0,,I just thought it might be useful.
+Dialogue: 0,0:19:36.04,0:19:38.68,Main,Nightingale,0,0,0,,There are other fire users in the \NWitch Cooperation Association.
+Dialogue: 0,0:19:39.50,0:19:40.80,Main,Roland,0,0,0,,Go ahead and keep it.
+Dialogue: 0,0:19:40.80,0:19:42.39,Main,Roland,0,0,0,,I can draw another one.
+Dialogue: 0,0:19:42.39,0:19:44.14,Main,Nightingale,0,0,0,,You treat Anna really well,
+Dialogue: 0,0:19:44.46,0:19:45.79,Main,Nightingale,0,0,0,,and she trusts you a lot.
+Dialogue: 0,0:19:47.14,0:19:49.10,Main,Nightingale,0,0,0,,I've long forgotten
+Dialogue: 0,0:19:49.55,0:19:51.80,Main,Nightingale,0,0,0,,what it feels like to \Ntrust and be trusted.
+Dialogue: 0,0:20:03.10,0:20:05.66,Main,Carter,0,0,0,,Baron Boris's house is on the \Nwesternmost part of town.
+Dialogue: 0,0:20:05.66,0:20:07.64,Main,Carter,0,0,0,,You'll recognize it the moment you see it.
+Dialogue: 0,0:20:07.64,0:20:11.38,Main,Carter,0,0,0,,In Border Town, his house \Nis practically a mansion.
+Dialogue: 0,0:20:11.38,0:20:12.06,Main,Roland,0,0,0,,I see.
+Dialogue: 0,0:20:12.67,0:20:14.76,Main,Carter,0,0,0,,They say he hired an \Narchitect from Graycastle
+Dialogue: 0,0:20:14.76,0:20:17.34,Main,Carter,0,0,0,,and used the finest timber and stone.
+Dialogue: 0,0:20:17.34,0:20:19.51,Main,Carter,0,0,0,,It wouldn't look out of \Nplace even in Graycastle.
+Dialogue: 0,0:20:20.35,0:20:24.63,Main,Carter,0,0,0,,He brags to everyone that his \Nhouse is worth 150 gold royals.
+Dialogue: 0,0:20:26.02,0:20:28.01,Main,Roland,0,0,0,,Well, I'll have to see it for myself.
+Dialogue: 0,0:20:48.64,0:20:53.49,Main,Boris,0,0,0,,Your Highness, your courage and resolve \Nto hold Border Town are truly admirable.
+Dialogue: 0,0:20:53.49,0:20:57.09,Main,Boris,0,0,0,,It is our honor that you thought \Nof us in your time of need.
+Dialogue: 0,0:20:57.09,0:21:00.42,Main,Boris,0,0,0,,May I ask what exactly \NYour Highness needs us to do?
+Dialogue: 0,0:21:00.91,0:21:02.65,Main,Roland,0,0,0,,The militia currently lacks instructors,
+Dialogue: 0,0:21:02.65,0:21:05.57,Main,Roland,0,0,0,,essential weapons, \Nand experienced fighters.
+Dialogue: 0,0:21:05.57,0:21:08.03,Main,Roland,0,0,0,,I hope you will answer my call
+Dialogue: 0,0:21:08.03,0:21:10.97,Main,Roland,0,0,0,,and lead your knights to help \Ndefend Border Town together.
+Dialogue: 0,0:21:11.34,0:21:13.41,Main,Boris,0,0,0,,I see.
+Dialogue: 0,0:21:13.41,0:21:16.63,Main,Boris,0,0,0,,Since Your Highness personally \Ncame to ask us for help,
+Dialogue: 0,0:21:16.63,0:21:18.97,Main,Boris,0,0,0,,it is only right that we do our duty.
+Dialogue: 0,0:21:18.97,0:21:22.19,Main,Boris,0,0,0,,However, it's truly unfortunate.
+Dialogue: 0,0:21:25.86,0:21:31.10,Main,Boris,0,0,0,,My knights have just returned \Nfrom a hunt and are exhausted.
+Dialogue: 0,0:21:31.10,0:21:34.37,Main,Boris,0,0,0,,Besides, fighting demonic \Nbeasts is extremely dangerous.
+Dialogue: 0,0:21:34.37,0:21:36.84,Main,Boris,0,0,0,,I cannot send them to their deaths.
+Dialogue: 0,0:21:37.43,0:21:41.45,Main,Boris,0,0,0,,I assume raising a militia \Nalso requires funds.
+Dialogue: 0,0:21:41.45,0:21:44.55,Main,Boris,0,0,0,,So to show our support,
+Dialogue: 0,0:21:44.55,0:21:47.22,Main,Boris,0,0,0,,we've discussed and decided to
+Dialogue: 0,0:21:47.22,0:21:50.93,Main,Boris,0,0,0,,jointly contribute some \Nfunds toward your efforts.
+Dialogue: 0,0:21:50.93,0:21:53.57,Main,Boris,0,0,0,,As a token of our goodwill,
+Dialogue: 0,0:21:53.57,0:21:56.51,Main,Boris,0,0,0,,please accept this offer, Your Highness.
+Dialogue: 0,0:21:53.57,0:21:56.51,Italics - Top,Carter,0,0,0,,One... One gold royal?
+Dialogue: 0,0:21:56.91,0:21:58.06,Main,Carter,0,0,0,,You—
+Dialogue: 0,0:21:58.06,0:21:59.02,Main,Roland,0,0,0,,Carter.
+Dialogue: 0,0:22:01.47,0:22:03.66,Main,Roland,0,0,0,,I accept your kind offer.
+Dialogue: 0,0:22:03.66,0:22:04.51,Main,Carter,0,0,0,,Your Highness!
+Dialogue: 0,0:22:04.51,0:22:07.51,Main,Carter,0,0,0,,Well then, we'll take our leave for today.
+Dialogue: 0,0:22:08.24,0:22:10.03,Main,Boris,0,0,0,,My leg isn't what it used to be,
+Dialogue: 0,0:22:10.03,0:22:11.68,Main,Boris,0,0,0,,so forgive me for not seeing you out.
+Dialogue: 0,0:22:21.84,0:22:24.17,Main,Carter,0,0,0,,Your Highness, I'm sorry.
+Dialogue: 0,0:22:24.17,0:22:26.05,Main,Carter,0,0,0,,I've brought shame upon you.
+Dialogue: 0,0:22:26.80,0:22:29.34,Main,Carter,0,0,0,,I knew they probably wouldn't help,
+Dialogue: 0,0:22:29.34,0:22:31.69,Main,Carter,0,0,0,,but I never imagined they'd stoop so low.
+Dialogue: 0,0:22:31.69,0:22:34.95,Main,Carter,0,0,0,,This is an insult to \Nthe loyalty of knights.
+Dialogue: 0,0:22:35.95,0:22:39.33,Main,Roland,0,0,0,,Don't worry about it, Carter.\NI expected as much.
+Dialogue: 0,0:22:39.33,0:22:42.62,Main,Roland,0,0,0,,At least this one gold royal will \Ncover a month's wages for Mr. Karl.
+Dialogue: 0,0:22:42.62,0:22:44.62,Main,Roland,0,0,0,,And it also makes it clear that
+Dialogue: 0,0:22:44.62,0:22:46.61,Main,Roland,0,0,0,,if we want to establish ourselves here,
+Dialogue: 0,0:22:46.61,0:22:48.53,Main,Roland,0,0,0,,we cannot rely on the nobles.
+Dialogue: 0,0:22:49.47,0:22:53.14,Main,Carter,0,0,0,,B-But without the nobles and knights,
+Dialogue: 0,0:22:53.14,0:22:55.18,Main,Carter,0,0,0,,how can we train that ragtag militia?
+Dialogue: 0,0:23:02.11,0:23:03.63,Main,Roland,0,0,0,,I have my ways.
+Dialogue: 0,0:23:05.14,0:23:08.44,Main - Top,CREDITS,0,0,0,,Translator: Henry Lin\NTimer: Henry Lin\NEditor: Zachary Carlysle\N QC: William Haggard
+

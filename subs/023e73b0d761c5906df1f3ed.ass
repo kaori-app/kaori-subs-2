@@ -1,0 +1,363 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Show_Title,Times New Roman,27,&H00DEE8EB,&H000000FF,&H00DFF0FD,&H00000000,-1,0,0,0,110,110,0,0,1,1,0,8,10,10,18,1
+Style: Settings,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,8,10,10,18,1
+Style: Episode_Title,Times New Roman,15,&H00000000,&H000000FF,&H00D6D6D4,&H00000000,-1,0,0,0,110,110,0,0,1,1,0,2,446,22,114,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:03.41,Settings,SIGN,0,0,0,,{\blur1}Azuchi Castle, Tensho 8 (1580)
+Dialogue: 0,0:00:06.20,0:00:08.47,Default,MITSUHIDE,0,0,0,,What's the matter, Ranmaru-dono?
+Dialogue: 0,0:00:10.46,0:00:12.18,Default,RANMARU,0,0,0,,Mitsuhide-sama.
+Dialogue: 0,0:00:12.18,0:00:18.05,Default,MITSUHIDE,0,0,0,,Forgive me. I had to ask,\Nsince you seemed so forlorn.
+Dialogue: 0,0:00:18.05,0:00:21.93,Default,RANMARU,0,0,0,,Oh, dear. It appears you \Ncaught me lost in thought.
+Dialogue: 0,0:00:21.93,0:00:24.87,Default,MITSUHIDE,0,0,0,,Is there something worrying you?
+Dialogue: 0,0:00:25.47,0:00:26.74,Default,RANMARU,0,0,0,,Well...
+Dialogue: 0,0:00:26.74,0:00:27.56,Default,MITSUHIDE,0,0,0,,Hmm?
+Dialogue: 0,0:00:27.98,0:00:32.52,Default,RANMARU,0,0,0,,Milord bestowed this sword to me.
+Dialogue: 0,0:00:33.24,0:00:36.70,Default,MITSUHIDE,0,0,0,,Is that... Fudou Yukimitsu?
+Dialogue: 0,0:00:46.13,0:00:47.50,Default,RANMARU,0,0,0,,What's the matter?
+Dialogue: 0,0:00:50.40,0:00:52.84,Default,MITSUHIDE,0,0,0,,"Fudou Yukimitsu, Tsukumogami the tea caddy,
+Dialogue: 0,0:00:53.52,0:00:56.43,Default,MITSUHIDE,0,0,0,,and Niwa Nagahide, all three are mine!"
+Dialogue: 0,0:00:57.93,0:01:00.88,Default,MITSUHIDE,0,0,0,,When our lord is drinking in a jolly mood,
+Dialogue: 0,0:01:00.88,0:01:02.43,Default,MITSUHIDE,0,0,0,,he often smacks his knees
+Dialogue: 0,0:01:02.43,0:01:04.39,Default,MITSUHIDE,0,0,0,,and recites that poem out loud.
+Dialogue: 0,0:01:04.39,0:01:08.36,Default,MITSUHIDE,0,0,0,,That sword is a treasure equal to any land.
+Dialogue: 0,0:01:08.90,0:01:13.19,Default,TOSHIMITSU,0,0,0,,But why would our lord give it to Ranmaru-dono?
+Dialogue: 0,0:01:13.19,0:01:16.07,Default,YUKIMASA,0,0,0,,It is far too valuable for a mere boy to wield.
+Dialogue: 0,0:01:16.68,0:01:22.03,Default,MITSUHIDE,0,0,0,,It simply means our lord treasures \NMori Ranmaru above all.
+Dialogue: 0,0:01:24.48,0:01:25.45,Default,MITSUHIDE,0,0,0,,What's wrong?
+Dialogue: 0,0:01:25.82,0:01:27.24,Default,MITSUHIDE,0,0,0,,Are you displeased?
+Dialogue: 0,0:01:27.67,0:01:31.42,Default,RANMARU,0,0,0,,It just feels almost like milord \Nis giving me a keepsake.
+Dialogue: 0,0:01:31.84,0:01:34.30,Default,RANMARU,0,0,0,,I'm getting a bad feeling in my stomach.
+Dialogue: 0,0:01:35.19,0:01:39.30,Default,MITSUHIDE,0,0,0,,What are you saying? \NOur lord is alive and well.
+Dialogue: 0,0:01:39.30,0:01:44.22,Default,MITSUHIDE,0,0,0,,That sword is no keepsake. \NCherish it for the rest of your life.
+Dialogue: 0,0:01:44.68,0:01:48.47,Default,MITSUHIDE,0,0,0,,Now, we have matters to attend to. Farewell.
+Dialogue: 0,0:01:55.92,0:01:58.28,Default,RANMARU,0,0,0,,"Fudou Yukimitsu, Tsukumogami the tea caddy,
+Dialogue: 0,0:01:59.01,0:02:02.17,Default,RANMARU,0,0,0,,and Niwa Nagahide, all three are mine!"
+Dialogue: 0,0:02:22.43,0:02:25.26,Show_Title,TITLECARD,0,0,0,,{\fad(575,625)}T{\c&HDDE6E6&}o{\c&HDBE4E1&}u{\c&HDAE2DC&}k{\c&HD8E0D7&}e{\c&HD7DED1&}n{\c&HD5DCCC&} {\c&HD4DAC7&}R{\c&HD2D8C2&}a{\c&HD2D8C2&}n{\c&HD4DAC7&}b{\c&HD5DCCC&}u{\c&HD7DED1&} {\c&HD8E0D7&}-{\c&HDAE2DC&}K{\c&HDBE4E1&}a{\c&HDDE6E6&}i{\c&HDEE8EB&}- Kyoden
+Dialogue: 0,0:03:40.01,0:03:43.01,Settings,SIGN,0,0,0,,{\blur1}Honnoji Temple, June 20th, Tensho 10 (1582)
+Dialogue: 0,0:03:43.09,0:03:46.93,Episode_Title,EPTITLE,0,0,0,,{\fad(403,434)\pos(505.333,238.889)}Episode Five\NReunions and Conflicts
+Dialogue: 0,0:03:50.55,0:03:54.52,Default,YAMANBAGIRI,0,0,0,,Nobunaga's holding a tea party \Nthe day before the Honnoji Incident,
+Dialogue: 0,0:03:55.29,0:03:58.27,Default,YAMANBAGIRI,0,0,0,,not knowing that he is fated to die tomorrow.
+Dialogue: 0,0:03:58.62,0:04:00.04,Default,YAMANBAGIRI,0,0,0,,How carefree.
+Dialogue: 0,0:04:00.78,0:04:04.11,Default,MIKAZUKI,0,0,0,,Nobunaga was a famed collector of the arts.
+Dialogue: 0,0:04:04.47,0:04:09.20,Default,MIKAZUKI,0,0,0,,There are stories that say he was lured \Nto Honnoji using a famous tea instrument.
+Dialogue: 0,0:04:09.66,0:04:12.85,Default,MIKAZUKI,0,0,0,,These are but theories, though.
+Dialogue: 0,0:04:13.47,0:04:15.76,Default,YAMANBAGIRI,0,0,0,,This tea party lines up with historical fact.
+Dialogue: 0,0:04:15.76,0:04:19.60,Default,YAMANBAGIRI,0,0,0,,We haven't confirmed any \NTime Retrograde Army interference.
+Dialogue: 0,0:04:19.60,0:04:22.84,Default,MIKAZUKI,0,0,0,,Perhaps they are targeting \NAkechi Mitsuhide, then.
+Dialogue: 0,0:04:23.60,0:04:25.47,Default,YAMANBAGIRI,0,0,0,,It's too early to say.
+Dialogue: 0,0:04:25.84,0:04:29.04,Default,YAMANBAGIRI,0,0,0,,I hope Hasebe and the others \Ncan give us more information.
+Dialogue: 0,0:04:29.89,0:04:32.39,Settings,SIGN,0,0,0,,{\blur1}Tanba-Kameyama Castle
+Dialogue: 0,0:04:33.49,0:04:37.40,Default,YAGEN,0,0,0,,Looks like the Akechi troops \Nare gathered in Kameyama Castle.
+Dialogue: 0,0:04:37.85,0:04:40.81,Default,YAGEN,0,0,0,,They seem ready to fight at any moment.
+Dialogue: 0,0:04:41.23,0:04:43.36,Default,HASEBE,0,0,0,,Most of the men here
+Dialogue: 0,0:04:43.36,0:04:47.07,Default,HASEBE,0,0,0,,believe they're headed to provide \Nbackup at Bitchu-Takamatsu Castle.
+Dialogue: 0,0:04:47.45,0:04:52.16,Default,HASEBE,0,0,0,,They don't have the faintest idea that \Nthey're about to go kill Oda Nobunaga.
+Dialogue: 0,0:04:52.51,0:04:56.09,Default,YAGEN,0,0,0,,That's how secretive the \Nwhole operation was, I guess.
+Dialogue: 0,0:04:56.87,0:04:59.46,Default,HASEBE,0,0,0,,No signs of the Time Retrograde Army \Ntargeting this place.
+Dialogue: 0,0:04:59.97,0:05:03.03,Default,YAGEN,0,0,0,,In that case, we should regroup \Nwith Yamanbagiri and the others.
+Dialogue: 0,0:05:04.44,0:05:07.76,Default,FUDOU,0,0,0,,Are we really gonna find any enemies \Nby searching around here?
+Dialogue: 0,0:05:08.11,0:05:11.56,Default,SOUZA,0,0,0,,We aren't only on the lookout \Nfor the Time Retrograde Army.
+Dialogue: 0,0:05:11.56,0:05:16.00,Default,SOUZA,0,0,0,,Signs of altered history can show \Nup in various shapes and sizes.
+Dialogue: 0,0:05:16.00,0:05:16.85,Default,FUDOU,0,0,0,,Listen...
+Dialogue: 0,0:05:16.85,0:05:21.69,Default,FUDOU,0,0,0,,I think I probably passed through Kyoto \Nhere back when I was a sword.
+Dialogue: 0,0:05:22.24,0:05:24.44,Default,FUDOU,0,0,0,,With Nobunaga and Ranmaru, I mean.
+Dialogue: 0,0:05:25.31,0:05:27.41,Default,FUDOU,0,0,0,,What is this feeling?
+Dialogue: 0,0:05:27.97,0:05:30.39,Default,SOUZA,0,0,0,,Is it nostalgia?
+Dialogue: 0,0:05:30.39,0:05:31.83,Default,FUDOU,0,0,0,,Yes, that's it!
+Dialogue: 0,0:05:32.39,0:05:34.70,Default,FUDOU,0,0,0,,I'm filled with nostalgia right now.
+Dialogue: 0,0:05:36.81,0:05:38.44,Default,FUDOU,0,0,0,,Are you feeling nostalgic, too?
+Dialogue: 0,0:05:38.99,0:05:39.76,Default,SOUZA,0,0,0,,Huh?
+Dialogue: 0,0:05:39.76,0:05:44.25,Default,FUDOU,0,0,0,,I'm sure you spent time in \Nthe Kyoto of this era, too.
+Dialogue: 0,0:05:44.95,0:05:47.13,Default,SOUZA,0,0,0,,So what if I did?
+Dialogue: 0,0:05:47.88,0:05:51.35,Default,FUDOU,0,0,0,,It's just... nostalgia is a strange feeling.
+Dialogue: 0,0:05:52.09,0:05:55.68,Default,FUDOU,0,0,0,,It comes with both joy and \Nsorrow at the same time.
+Dialogue: 0,0:05:57.19,0:05:58.44,Default,FUDOU,0,0,0,,Say, Souza.
+Dialogue: 0,0:05:59.07,0:06:00.63,Default,FUDOU,0,0,0,,Could we go meet him?
+Dialogue: 0,0:06:01.56,0:06:03.52,Default,SOUZA,0,0,0,,Meet whom?
+Dialogue: 0,0:06:03.85,0:06:05.24,Default,FUDOU,0,0,0,,Nobunaga.
+Dialogue: 0,0:06:05.82,0:06:07.66,Default,FUDOU,0,0,0,,All I want is to get a good look at his face...
+Dialogue: 0,0:06:07.66,0:06:08.74,Default,SOUZA,0,0,0,,You mustn't.
+Dialogue: 0,0:06:08.74,0:06:11.53,Default,FUDOU,0,0,0,,Please! All I need is one moment!
+Dialogue: 0,0:06:11.53,0:06:13.36,Default,SOUZA,0,0,0,,We're on a mission right now.
+Dialogue: 0,0:06:13.36,0:06:16.36,Default,SOUZA,0,0,0,,Mixing work and private matters \Nis simply unacceptable.
+Dialogue: 0,0:06:17.07,0:06:18.62,Default,TOWNSFOLK1,0,0,0,,What's going on?
+Dialogue: 0,0:06:18.62,0:06:19.89,Default,TOWNSFOLK2,0,0,0,,A fight's broken out!
+Dialogue: 0,0:06:24.09,0:06:26.32,Main - Top,TOWNSFOLK3,0,0,0,,Damn it... How dare you?!
+Dialogue: 0,0:06:25.05,0:06:28.84,Default,SOUZA,0,0,0,,Just focus on our mission right... now...
+Dialogue: 0,0:06:33.45,0:06:35.13,Default,SOUZA,0,0,0,,Fudou Yukimitsu...
+Dialogue: 0,0:06:38.48,0:06:39.73,Default,HASEBE,0,0,0,,They're late.
+Dialogue: 0,0:06:39.73,0:06:42.82,Default,HASEBE,0,0,0,,It's long past the appointed time.
+Dialogue: 0,0:06:42.82,0:06:44.73,Default,YAMANBAGIRI,0,0,0,,I understand a slight delay, \Nbut this is strange.
+Dialogue: 0,0:06:44.73,0:06:48.57,Default,YAGEN,0,0,0,,Do you think they encountered \Nthe enemy during their search?
+Dialogue: 0,0:06:48.82,0:06:53.87,Default,MIKAZUKI,0,0,0,,Don't worry. Souza Samonji \Nwon't go down that easily.
+Dialogue: 0,0:06:54.15,0:06:56.22,Default,HASEBE,0,0,0,,At this point, an enemy \Nencounter might be better.
+Dialogue: 0,0:06:56.22,0:07:00.16,Default,HASEBE,0,0,0,,I just hope Fudou Yukimitsu \Nisn't causing trouble again.
+Dialogue: 0,0:07:00.59,0:07:01.96,Default,YAMANBAGIRI,0,0,0,,Change of plans.
+Dialogue: 0,0:07:02.38,0:07:07.09,Default,YAMANBAGIRI,0,0,0,,We are now going to search for \NSouza Samonji and Fudou Yukimitsu.
+Dialogue: 0,0:07:09.11,0:07:09.97,Default,FUDOU,0,0,0,,Huh?
+Dialogue: 0,0:07:10.30,0:07:11.95,Default,FUDOU,0,0,0,,Where the heck is Honnoji Temple?
+Dialogue: 0,0:07:12.43,0:07:13.76,Default,SOUZA,0,0,0,,Fudou Yukimitsu!
+Dialogue: 0,0:07:14.56,0:07:15.47,Default,FUDOU,0,0,0,,Souza!
+Dialogue: 0,0:07:16.63,0:07:20.39,Default,SOUZA,0,0,0,,Letting me catch you proves that \Nyou still have a long way to go.
+Dialogue: 0,0:07:20.39,0:07:21.75,Default,FUDOU,0,0,0,,Perfect timing.
+Dialogue: 0,0:07:21.75,0:07:24.02,Default,FUDOU,0,0,0,,I don't know the way to Honnoji Temple.
+Dialogue: 0,0:07:24.02,0:07:25.61,Default,FUDOU,0,0,0,,Could you come with—
+Dialogue: 0,0:07:25.61,0:07:27.20,Default,SOUZA,0,0,0,,Enough is enough!
+Dialogue: 0,0:07:28.02,0:07:32.57,Default,SOUZA,0,0,0,,Even if you meet Oda Nobunaga, \Nyou will not be allowed to alter history.
+Dialogue: 0,0:07:33.27,0:07:36.12,Default,FUDOU,0,0,0,,I wasn't planning on it.
+Dialogue: 0,0:07:36.12,0:07:38.58,Default,SOUZA,0,0,0,,Then why do you want to see him?
+Dialogue: 0,0:07:39.01,0:07:42.25,Default,FUDOU,0,0,0,,Again, like I said... you know...
+Dialogue: 0,0:07:42.60,0:07:44.11,Default,SOUZA,0,0,0,,Fudou Yukimitsu.
+Dialogue: 0,0:07:44.11,0:07:47.59,Default,SOUZA,0,0,0,,We are here to defend history.
+Dialogue: 0,0:07:47.95,0:07:48.96,Default,SOUZA,0,0,0,,And that's...
+Dialogue: 0,0:07:49.39,0:07:52.84,Default,SOUZA,0,0,0,,a history where Oda Nobunaga \Nis killed at Honnoji.
+Dialogue: 0,0:07:55.72,0:07:57.51,Default,FUDOU,0,0,0,,You're lucky, Souza.
+Dialogue: 0,0:07:57.97,0:07:58.79,Default,SOUZA,0,0,0,,Huh?
+Dialogue: 0,0:07:59.62,0:08:01.83,Default,FUDOU,0,0,0,,I was bestowed to Ranmaru,
+Dialogue: 0,0:08:01.83,0:08:04.23,Default,FUDOU,0,0,0,,but you got to stay by Nobunaga's \Nside until the very end.
+Dialogue: 0,0:08:04.68,0:08:06.60,Default,FUDOU,0,0,0,,He even branded you,
+Dialogue: 0,0:08:06.60,0:08:09.40,Default,FUDOU,0,0,0,,which goes to show how much \Nhe loved you, right?
+Dialogue: 0,0:08:09.76,0:08:12.74,Default,FUDOU,0,0,0,,He gave you so much love, \Nand you were with him the entire time...
+Dialogue: 0,0:08:13.65,0:08:15.78,Default,FUDOU,0,0,0,,So why couldn't you help Nobunaga?
+Dialogue: 0,0:08:17.78,0:08:19.99,Default,FUDOU,0,0,0,,Why couldn't you keep him safe?!
+Dialogue: 0,0:08:21.24,0:08:22.04,Default,SOUZA,0,0,0,,I...
+Dialogue: 0,0:08:22.88,0:08:29.34,Default,SOUZA,0,0,0,,I don't remember if I saw \Nany battle in Honnoji that day.
+Dialogue: 0,0:08:29.76,0:08:30.45,Default,FUDOU,0,0,0,,Huh?
+Dialogue: 0,0:08:31.31,0:08:32.91,Default,SOUZA,0,0,0,,Swords are objects.
+Dialogue: 0,0:08:32.91,0:08:37.18,Default,SOUZA,0,0,0,,And objects only serve their purpose \Nwhen they are put to use.
+Dialogue: 0,0:08:37.67,0:08:39.00,Default,SOUZA,0,0,0,,But I...
+Dialogue: 0,0:08:39.48,0:08:42.25,Default,SOUZA,0,0,0,,I was forever a caged bird.
+Dialogue: 0,0:08:43.63,0:08:44.81,Default,FUDOU,0,0,0,,Souza...
+Dialogue: 0,0:08:46.04,0:08:47.21,Default,SOUZA,0,0,0,,What's the matter?
+Dialogue: 0,0:08:49.76,0:08:50.73,Default,SOUZA,0,0,0,,What is it?
+Dialogue: 0,0:08:51.52,0:08:54.07,Default,FUDOU,0,0,0,,Souza Samonji was a beautiful sword.
+Dialogue: 0,0:08:54.96,0:08:55.83,Default,SOUZA,0,0,0,,Huh?
+Dialogue: 0,0:08:56.30,0:08:57.61,Default,FUDOU,0,0,0,,Maybe Nobunaga...
+Dialogue: 0,0:08:58.12,0:09:02.63,Default,FUDOU,0,0,0,,Maybe he didn't use you because he didn't \Nwant to stain your beauty with blood.
+Dialogue: 0,0:09:05.08,0:09:08.33,Default,FUDOU,0,0,0,,Meanwhile, I'm just a useless sword.
+Dialogue: 0,0:09:08.88,0:09:14.16,Default,FUDOU,0,0,0,,And it makes me feel even more useless \Nwhen I see amazing swords like you.
+Dialogue: 0,0:09:14.79,0:09:16.17,Default,FUDOU,0,0,0,,That's why I...
+Dialogue: 0,0:09:16.17,0:09:19.55,Default,FUDOU,0,0,0,,Wh-What was that for? I don't think \NI said anything to make you that mad!
+Dialogue: 0,0:09:19.55,0:09:21.39,Default,SOUZA,0,0,0,,That isn't why.
+Dialogue: 0,0:09:23.66,0:09:24.34,Default,FUDOU,0,0,0,,What's that?
+Dialogue: 0,0:09:24.34,0:09:26.10,Default,SOUZA,0,0,0,,The Time Retrograde Army!
+Dialogue: 0,0:09:32.82,0:09:34.40,Default,SOUZA,0,0,0,,Fudou Yukimitsu!
+Dialogue: 0,0:09:40.07,0:09:42.08,Default,HASEBE,0,0,0,,So you really did encounter the enemy.
+Dialogue: 0,0:09:42.08,0:09:43.74,Default,FUDOU,0,0,0,,I didn't ask for your help!
+Dialogue: 0,0:09:44.04,0:09:46.58,Default,HASEBE,0,0,0,,Don't get the wrong idea. \NI'm not doing this for you.
+Dialogue: 0,0:09:46.88,0:09:49.46,Default,HASEBE,0,0,0,,I'm merely following Master's orders \Nand taking out our enemy.
+Dialogue: 0,0:09:50.35,0:09:51.79,Default,YAGEN,0,0,0,,Really gets the blood boiling.
+Dialogue: 0,0:10:01.23,0:10:02.55,Default,FUDOU,0,0,0,,Not so fast!
+Dialogue: 0,0:10:02.55,0:10:04.43,Default,HASEBE,0,0,0,,Don't chase them!
+Dialogue: 0,0:10:04.81,0:10:05.93,Default,HASEBE,0,0,0,,Damn it.
+Dialogue: 0,0:10:06.45,0:10:08.63,Default,HASEBE,0,0,0,,Souza and I will handle this.
+Dialogue: 0,0:10:08.63,0:10:10.60,Default,HASEBE,0,0,0,,Yagen, you go after Fudou Yukimitsu.
+Dialogue: 0,0:10:10.60,0:10:12.61,Default,YAGEN,0,0,0,,Okay, I've got you!
+Dialogue: 0,0:10:16.44,0:10:17.65,Default,FUDOU,0,0,0,,Hold it!
+Dialogue: 0,0:10:18.04,0:10:18.90,Default,FUDOU,0,0,0,,There you are!
+Dialogue: 0,0:10:32.01,0:10:33.17,Default,FUDOU,0,0,0,,Crap!
+Dialogue: 0,0:10:40.31,0:10:41.27,Default,FUDOU,0,0,0,,Yagen!
+Dialogue: 0,0:10:43.32,0:10:44.89,Default,YAGEN,0,0,0,,I'm not done yet!
+Dialogue: 0,0:10:54.19,0:10:55.69,Default,YAGEN,0,0,0,,There's no end to them.
+Dialogue: 0,0:10:58.94,0:10:59.95,Default,RANMARU,0,0,0,,Halt!
+Dialogue: 0,0:10:59.95,0:11:01.95,Default,RANMARU,0,0,0,,It is the height of cowardice \Nto gang up on someone!
+Dialogue: 0,0:11:02.31,0:11:05.33,Default,RANMARU,0,0,0,,I, Mori Ranmaru, shall put an end to this!
+Dialogue: 0,0:11:05.89,0:11:07.01,Default,FUDOU,0,0,0,,Ranmaru?!
+Dialogue: 0,0:11:15.60,0:11:17.30,Default,YAGEN,0,0,0,,Why here? Why now?
+Dialogue: 0,0:11:17.83,0:11:19.30,Default,YAGEN,0,0,0,,Why Mori Ranmaru?
+Dialogue: 0,0:11:21.60,0:11:24.42,Default,RANMARU,0,0,0,,What's wrong? I'll take you on.
+Dialogue: 0,0:11:24.42,0:11:25.30,Default,RANMARU,0,0,0,,Come at me!
+Dialogue: 0,0:11:27.76,0:11:28.93,Default,FUDOU,0,0,0,,What the...
+Dialogue: 0,0:11:34.28,0:11:35.92,Default,HASEBE,0,0,0,,That is weird.
+Dialogue: 0,0:11:35.92,0:11:38.48,Default,HASEBE,0,0,0,,They just retreated without \Nfulfilling their objective.
+Dialogue: 0,0:11:38.88,0:11:41.27,Default,SOUZA,0,0,0,,That said, I'm glad you're all right.
+Dialogue: 0,0:11:41.27,0:11:42.61,Default,YAGEN,0,0,0,,Yeah, somehow.
+Dialogue: 0,0:11:45.63,0:11:46.88,Default,RANMARU,0,0,0,,Are you unhurt?
+Dialogue: 0,0:11:52.35,0:11:55.13,Default,RANMARU,0,0,0,,Who were those strange-looking fellows?
+Dialogue: 0,0:11:56.31,0:12:01.30,Default,RANMARU,0,0,0,,That said, you all are dressed \Nquite peculiarly yourselves.
+Dialogue: 0,0:12:02.25,0:12:03.49,Default,FUDOU,0,0,0,,Ranmaru!
+Dialogue: 0,0:12:08.22,0:12:09.89,Default,RANMARU,0,0,0,,What is it?
+Dialogue: 0,0:12:10.25,0:12:11.97,Default,FUDOU,0,0,0,,It's been too long!
+Dialogue: 0,0:12:11.97,0:12:12.74,Default,RANMARU,0,0,0,,Huh?
+Dialogue: 0,0:12:12.74,0:12:14.23,Default,FUDOU,0,0,0,,It's me, can't you tell?
+Dialogue: 0,0:12:14.83,0:12:18.15,Default,FUDOU,0,0,0,,Nobunaga handed me over to you! I'm Fudou—
+Dialogue: 0,0:12:18.15,0:12:19.25,Default,YAGEN,0,0,0,,That's enough.
+Dialogue: 0,0:12:22.88,0:12:25.16,Default,YAGEN,0,0,0,,I apologize for my friend's behavior.
+Dialogue: 0,0:12:25.51,0:12:27.59,Default,HASEBE,0,0,0,,We'll take our leave now.
+Dialogue: 0,0:12:27.59,0:12:29.16,Default,SOUZA,0,0,0,,Thank you.
+Dialogue: 0,0:12:29.46,0:12:32.80,Main - Top,FUDOU,0,0,0,,Hey, wait! What are you doing?!
+Dialogue: 0,0:12:29.75,0:12:31.99,Default,HASEBE,0,0,0,,All right, off we go. Stop struggling.
+Dialogue: 0,0:12:32.80,0:12:35.17,Main - Top,FUDOU,0,0,0,,Lemme go! Let me go!
+Dialogue: 0,0:12:34.04,0:12:35.17,Default,RANMARU,0,0,0,,One moment, please!
+Dialogue: 0,0:12:38.17,0:12:39.67,Default,RANMARU,0,0,0,,You there.
+Dialogue: 0,0:12:40.03,0:12:42.28,Default,RANMARU,0,0,0,,You appear to be wounded.
+Dialogue: 0,0:12:42.99,0:12:44.58,Default,YAGEN,0,0,0,,Oh, this?
+Dialogue: 0,0:12:44.58,0:12:47.43,Default,YAGEN,0,0,0,,It's fine. This doesn't count as an injury.
+Dialogue: 0,0:12:47.43,0:12:50.68,Default,RANMARU,0,0,0,,No, you mustn't make light of a sword cut.
+Dialogue: 0,0:12:50.68,0:12:54.66,Default,RANMARU,0,0,0,,Should it worsen, \Nit may even put your life at risk.
+Dialogue: 0,0:12:54.66,0:12:57.19,Default,YAGEN,0,0,0,,Again, it's not that big a deal.
+Dialogue: 0,0:12:57.51,0:12:58.50,Default,RANMARU,0,0,0,,It is.
+Dialogue: 0,0:12:58.50,0:13:02.03,Default,RANMARU,0,0,0,,I am not so cruel as to \Nabandon a wounded fellow.
+Dialogue: 0,0:13:02.03,0:13:03.88,Default,YAGEN,0,0,0,,No, but...
+Dialogue: 0,0:13:04.31,0:13:07.57,Default,RANMARU,0,0,0,,I have a room in Honnoji Temple, \Nwhere we are stationed.
+Dialogue: 0,0:13:08.16,0:13:09.91,Default,RANMARU,0,0,0,,I shall tend to you there.
+Dialogue: 0,0:13:17.12,0:13:18.11,Default,YAMANBAGIRI,0,0,0,,Find them?
+Dialogue: 0,0:13:19.10,0:13:24.34,Default,MIKAZUKI,0,0,0,,No, there's no sign of them, \Nso I was enjoying the sights of Kyoto.
+Dialogue: 0,0:13:24.95,0:13:28.04,Default,YAMANBAGIRI,0,0,0,,Souza's better than this.
+Dialogue: 0,0:13:28.04,0:13:31.35,Default,YAMANBAGIRI,0,0,0,,Fudou Yukimitsu must've \Ndone something stupid.
+Dialogue: 0,0:13:31.66,0:13:34.80,Default,MIKAZUKI,0,0,0,,That was accounted for \Nwhen this squad was chosen.
+Dialogue: 0,0:13:35.79,0:13:38.34,Default,MIKAZUKI,0,0,0,,Unless they reconcile\N with Fudou Yukimitsu,
+Dialogue: 0,0:13:38.34,0:13:44.23,Default,MIKAZUKI,0,0,0,,the Oda swords cannot fight to defend \Nhistory alongside him in our Citadel.
+Dialogue: 0,0:13:44.52,0:13:47.20,Default,MIKAZUKI,0,0,0,,That must be the conclusion \Nour master has reached.
+Dialogue: 0,0:13:47.59,0:13:49.57,Default,YAMANBAGIRI,0,0,0,,Talk about ripping the bandages off.
+Dialogue: 0,0:13:54.15,0:13:55.45,Default,MIKAZUKI,0,0,0,,Who is that?
+Dialogue: 0,0:13:56.40,0:13:58.16,Default,YAMANBAGIRI,0,0,0,,One of Oda Nobunaga's retainers...
+Dialogue: 0,0:13:58.72,0:13:59.73,Default,YAMANBAGIRI,0,0,0,,Yasuke.
+Dialogue: 0,0:14:00.58,0:14:02.29,Default,MIKAZUKI,0,0,0,,Ah, so that's him.
+Dialogue: 0,0:14:03.36,0:14:07.38,Default,YAMANBAGIRI,0,0,0,,On the mission during which my entire \Nsquad was nearly wiped out...
+Dialogue: 0,0:14:07.76,0:14:12.76,Default,YAMANBAGIRI,0,0,0,,The one who conspired with the \NTime Retrograde Army to alter history
+Dialogue: 0,0:14:12.76,0:14:14.19,Default,YAMANBAGIRI,0,0,0,,was Yasuke.
+Dialogue: 0,0:14:15.00,0:14:18.27,Default,YAMANBAGIRI,0,0,0,,His goal was to avenge the Honnoji Incident.
+Dialogue: 0,0:14:18.58,0:14:24.52,Default,MIKAZUKI,0,0,0,,I believe he went missing after the incident \Nand was later found serving the Kuroda.
+Dialogue: 0,0:14:25.11,0:14:29.53,Default,MIKAZUKI,0,0,0,,So, in this time period, \Nhe's blissfully unaware.
+Dialogue: 0,0:14:33.07,0:14:35.70,Default,YASUKE,0,0,0,,Do you need me for something?
+Dialogue: 0,0:14:36.07,0:14:40.54,Default,YASUKE,0,0,0,,You have been staring at me \Nwith murder in your eyes.
+Dialogue: 0,0:14:42.17,0:14:46.25,Default,MIKAZUKI,0,0,0,,Oh, he simply has a scary look \Non his face all the time.
+Dialogue: 0,0:14:46.55,0:14:48.76,Default,MIKAZUKI,0,0,0,,He's often misunderstood.
+Dialogue: 0,0:14:49.23,0:14:52.13,Default,MIKAZUKI,0,0,0,,We apologize if he caused you displeasure.
+Dialogue: 0,0:14:55.95,0:14:56.95,Default,YAMANBAGIRI,0,0,0,,Thanks.
+Dialogue: 0,0:14:57.52,0:15:02.02,Default,MIKAZUKI,0,0,0,,No, I believe you would've stopped \Nyourself had I not stepped in.
+Dialogue: 0,0:15:02.48,0:15:08.02,Default,MIKAZUKI,0,0,0,,After all, Yasuke is a part \Nof the Honnoji Incident.
+Dialogue: 0,0:15:08.02,0:15:11.81,Default,MIKAZUKI,0,0,0,,If you killed him here, \Nyou would alter history.
+Dialogue: 0,0:15:14.64,0:15:18.91,Default,MIKAZUKI,0,0,0,,All that aside, we must \Nfind Souza and Fudou at once.
+Dialogue: 0,0:15:18.91,0:15:21.21,Default,YAMANBAGIRI,0,0,0,,Hasebe and the others may \Nhave found them already.
+Dialogue: 0,0:15:21.66,0:15:23.76,Default,YAMANBAGIRI,0,0,0,,Let's return to the meetup point.
+Dialogue: 0,0:15:28.67,0:15:30.93,Default,RANMARU,0,0,0,,That should take care of it for the time being.
+Dialogue: 0,0:15:31.91,0:15:33.73,Default,YAGEN,0,0,0,,I appreciate the first aid.
+Dialogue: 0,0:15:34.46,0:15:37.99,Default,YAGEN,0,0,0,,I'll have to undergo repairs \Neither way, though.
+Dialogue: 0,0:15:37.99,0:15:38.86,Default,RANMARU,0,0,0,,What?
+Dialogue: 0,0:15:38.86,0:15:40.39,Default,YAGEN,0,0,0,,Nothing, never mind.
+Dialogue: 0,0:15:40.39,0:15:43.10,Default,YAGEN,0,0,0,,Thanks, uh...
+Dialogue: 0,0:15:45.01,0:15:48.52,Default,RANMARU,0,0,0,,I'm Mori Ranmaru, retainer to the Oda.
+Dialogue: 0,0:15:49.03,0:15:52.87,Default,RANMARU,0,0,0,,I was in town to buy some things for milord
+Dialogue: 0,0:15:52.87,0:15:58.11,Default,RANMARU,0,0,0,,when I saw you being attacked by those \Nstrange-looking fellows and joined the fray.
+Dialogue: 0,0:15:58.95,0:16:02.96,Default,HASEBE,0,0,0,,We appreciate you helping out \Ntotal strangers like us.
+Dialogue: 0,0:16:02.96,0:16:05.71,Default,SOUZA,0,0,0,,But why would you go so far for us?
+Dialogue: 0,0:16:05.71,0:16:09.81,Default,RANMARU,0,0,0,,As I said, it wouldn't be right \Nto abandon the wounded.
+Dialogue: 0,0:16:10.56,0:16:15.51,Default,YAGEN,0,0,0,,Did you not stop to consider \Nthat we may be your enemies?
+Dialogue: 0,0:16:16.01,0:16:19.55,Default,RANMARU,0,0,0,,I don't quite understand it myself,
+Dialogue: 0,0:16:19.97,0:16:23.08,Default,RANMARU,0,0,0,,but I could not think of you as strangers.
+Dialogue: 0,0:16:23.08,0:16:23.69,Default,FUDOU,0,0,0,,Huh?
+Dialogue: 0,0:16:25.98,0:16:29.64,Default,RANMARU,0,0,0,,It's true. I felt as though it wasn't \Nmy first time meeting you.
+Dialogue: 0,0:16:29.64,0:16:33.03,Default,RANMARU,0,0,0,,I felt a strange sense of familiarity with you.
+Dialogue: 0,0:16:33.59,0:16:36.65,Default,RANMARU,0,0,0,,Perhaps I simply did not want to \Nsay goodbye in that manner.
+Dialogue: 0,0:16:37.36,0:16:39.49,Default,SOUZA,0,0,0,,Familiarity, you say?
+Dialogue: 0,0:16:40.03,0:16:44.22,Default,RANMARU,0,0,0,,Yes. I've had that feeling before.
+Dialogue: 0,0:16:44.22,0:16:45.50,Default,RANMARU,0,0,0,,It was...
+Dialogue: 0,0:16:48.02,0:16:50.41,Default,RANMARU,0,0,0,,Right. It was with Mitsuhide-sama.
+Dialogue: 0,0:16:52.76,0:16:56.89,Default,RANMARU,0,0,0,,Akechi Hyuga-no-Kami Mitsuhide-sama. \NYou're the same as him.
+Dialogue: 0,0:16:56.89,0:16:59.05,Default,HASEBE,0,0,0,,In what way?
+Dialogue: 0,0:16:59.05,0:17:01.56,Default,RANMARU,0,0,0,,Hmm... What, indeed?
+Dialogue: 0,0:17:02.01,0:17:05.81,Default,RANMARU,0,0,0,,Maybe your undying love for milord.
+Dialogue: 0,0:17:06.18,0:17:07.06,Default,HASEBE,0,0,0,,Wha—
+Dialogue: 0,0:17:07.06,0:17:12.82,Default,RANMARU,0,0,0,,Do you happen to serve a retainer of the Oda?
+Dialogue: 0,0:17:13.27,0:17:15.03,Default,YAGEN,0,0,0,,No, uh, well...
+Dialogue: 0,0:17:15.03,0:17:19.03,Default,YAGEN,0,0,0,,We're simply traveling martial artists. \NWe have nothing to do with the Oda clan.
+Dialogue: 0,0:17:19.03,0:17:25.29,Default,HASEBE,0,0,0,,We just happened to stop by Kyoto \Nin passing. Nothing more, nothing less.
+Dialogue: 0,0:17:25.29,0:17:28.29,Default,RANMARU,0,0,0,,Is that so? My apologies for presuming.
+Dialogue: 0,0:17:28.55,0:17:30.17,Default,YAGEN,0,0,0,,Don't worry about it.
+Dialogue: 0,0:17:30.79,0:17:32.50,Default,FUDOU,0,0,0,,Listen, Ranmaru. I...
+Dialogue: 0,0:17:32.50,0:17:36.76,Default,HASEBE,0,0,0,,Well, the wound has been treated. \NNo reason for us to stay any longer.
+Dialogue: 0,0:17:36.76,0:17:39.26,Default,YAGEN,0,0,0,,Yeah, we should get going.
+Dialogue: 0,0:17:39.55,0:17:42.26,Default,FUDOU,0,0,0,,But we got to meet Ranmaru!
+Dialogue: 0,0:17:43.17,0:17:46.48,Default,HASEBE,0,0,0,,You should thank him, too.
+Dialogue: 0,0:17:50.15,0:17:52.93,Default,FUDOU,0,0,0,,Thanks, Ranmaru. Be well.
+Dialogue: 0,0:17:53.74,0:17:56.43,Default,RANMARU,0,0,0,,Of course. I wish you all the best, too.
+Dialogue: 0,0:17:56.43,0:17:57.91,Default,HASEBE,0,0,0,,Goodbye, then.
+Dialogue: 0,0:18:01.28,0:18:02.37,Default,SOUZA,0,0,0,,Mori Ranmaru.
+Dialogue: 0,0:18:04.84,0:18:09.33,Default,SOUZA,0,0,0,,What is Oda Nobunaga to you?
+Dialogue: 0,0:18:09.62,0:18:10.36,Default,RANMARU,0,0,0,,Huh?
+Dialogue: 0,0:18:11.62,0:18:12.78,Default,YAGEN,0,0,0,,Hey, Souza...
+Dialogue: 0,0:18:12.78,0:18:13.59,Default,HASEBE,0,0,0,,Let's go.
+Dialogue: 0,0:18:18.13,0:18:19.07,Default,RANMARU,0,0,0,,Wait.
+Dialogue: 0,0:18:20.37,0:18:23.64,Default,RANMARU,0,0,0,,I feel as though we will meet again.
+Dialogue: 0,0:18:25.68,0:18:28.69,Default,FUDOU,0,0,0,,Yeah, let's meet again for sure.
+Dialogue: 0,0:18:32.40,0:18:35.40,Default,RANMARU,0,0,0,,"What is Oda Nobunaga," huh?
+Dialogue: 0,0:18:40.14,0:18:43.99,Default,YAGEN,0,0,0,,Never expected to run into \NMori Ranmaru, of all people.
+Dialogue: 0,0:18:44.51,0:18:48.00,Default,HASEBE,0,0,0,,I hope our interaction doesn't \Naffect history in any way.
+Dialogue: 0,0:18:48.76,0:18:53.50,Default,SOUZA,0,0,0,,I'm sorry. It's all because we \Nthoughtlessly engaged the enemy.
+Dialogue: 0,0:18:53.50,0:18:55.84,Default,FUDOU,0,0,0,,No, it's not Souza's fault.
+Dialogue: 0,0:18:56.15,0:18:58.89,Default,FUDOU,0,0,0,,It's all because I ran off on my own.
+Dialogue: 0,0:19:01.64,0:19:04.57,Default,YAGEN,0,0,0,,Well, what's done is done.
+Dialogue: 0,0:19:04.57,0:19:06.89,Default,YAGEN,0,0,0,,But man, it bothers me.
+Dialogue: 0,0:19:06.89,0:19:08.54,Default,SOUZA,0,0,0,,What does?
+Dialogue: 0,0:19:08.54,0:19:09.98,Default,YAGEN,0,0,0,,The Time Retrograde Army's actions.
+Dialogue: 0,0:19:09.98,0:19:14.58,Default,YAGEN,0,0,0,,Once Ranmaru joined the fight, \Nthey retreated without doing anything.
+Dialogue: 0,0:19:14.90,0:19:16.91,Default,YAGEN,0,0,0,,Something about that feels off to me.
+Dialogue: 0,0:19:17.75,0:19:21.14,Default,HASEBE,0,0,0,,Mori Ranmaru is a vital player \Nin the Honnoji Incident.
+Dialogue: 0,0:19:21.14,0:19:23.42,Default,HASEBE,0,0,0,,If they didn't plan on approaching him,
+Dialogue: 0,0:19:23.42,0:19:26.64,Default,HASEBE,0,0,0,,that must mean their target \Nis on Akechi's side, not Oda's.
+Dialogue: 0,0:19:26.99,0:19:30.23,Default,YAGEN,0,0,0,,That, or they're planning something else.
+Dialogue: 0,0:19:33.27,0:19:35.00,Default,MIKAZUKI,0,0,0,,Good. You're all safe.
+Dialogue: 0,0:19:35.96,0:19:38.81,Default,FUDOU,0,0,0,,Hey... Sorry, Manba-chan.
+Dialogue: 0,0:19:38.81,0:19:41.93,Default,FUDOU,0,0,0,,I acted alone and put everyone in danger.
+Dialogue: 0,0:19:43.30,0:19:46.27,Default,FUDOU,0,0,0,,I really am a useless sword.
+Dialogue: 0,0:19:48.39,0:19:51.84,Default,YAMANBAGIRI,0,0,0,,You and I are alike.
+Dialogue: 0,0:20:06.95,0:20:08.91,Flashback,YAMANBAGIRI,0,0,0,,What are you expecting from a mere copy?
+Dialogue: 0,0:20:13.68,0:20:15.64,Default,YAMANBAGIRI,0,0,0,,I'm Yamanbagiri Kunihiro.
+Dialogue: 0,0:20:16.28,0:20:19.92,Default,YAMANBAGIRI,0,0,0,,The sword made at the order of \NNagao Akinaga, the lord of Ashikaga Castle.
+Dialogue: 0,0:20:20.95,0:20:23.03,Default,YAMANBAGIRI,0,0,0,,As a copy of Yamanbagiri.
+Dialogue: 0,0:20:23.87,0:20:26.89,Default,YAMANBAGIRI,0,0,0,,I'm not a fake, though.
+Dialogue: 0,0:20:27.39,0:20:31.79,Default,YAMANBAGIRI,0,0,0,,I am the best masterpiece of Kunihiro, \Nand I'm proud to say it.
+Dialogue: 0,0:20:32.92,0:20:39.47,Default,YAMANBAGIRI,0,0,0,,But I kept calling myself a mere copy, \Nmaybe in a bid to escape my responsibilities.
+Dialogue: 0,0:20:40.65,0:20:43.04,Default,YAMANBAGIRI,0,0,0,,I will do my job as the Attendant Sword.
+Dialogue: 0,0:20:44.20,0:20:45.09,Default,YAMANBAGIRI,0,0,0,,So...
+Dialogue: 0,0:20:46.24,0:20:48.65,Default,YAMANBAGIRI,0,0,0,,You try to get rid of your \N"useless" label, too.
+Dialogue: 0,0:20:50.07,0:20:51.36,Default,FUDOU,0,0,0,,Manba-chan...
+Dialogue: 0,0:20:52.16,0:20:53.76,Default,YAMANBAGIRI,0,0,0,,Let's go.
+Dialogue: 0,0:20:56.84,0:21:00.80,Default,HASEBE,0,0,0,,We must figure out what is about \Nto happen in this time period.
+Dialogue: 0,0:21:01.19,0:21:04.13,Default,YAGEN,0,0,0,,Once this night is past, \Nthe Honnoji Incident will commence.
+Dialogue: 0,0:21:04.40,0:21:07.67,Default,YAGEN,0,0,0,,No matter what the enemy does, \Nwe have to defend that history.
+Dialogue: 0,0:21:09.48,0:21:12.14,Default,YAMANBAGIRI,0,0,0,,At the break of dawn tomorrow,
+Dialogue: 0,0:21:12.14,0:21:15.83,Default,YAMANBAGIRI,0,0,0,,Akechi Mitsuhide's army will \Nlay siege to Honnoji Temple.
+Dialogue: 0,0:21:16.51,0:21:18.64,Default,YAMANBAGIRI,0,0,0,,Mori Ranmaru will be defeated,
+Dialogue: 0,0:21:19.19,0:21:21.73,Default,YAMANBAGIRI,0,0,0,,and Oda Nobunaga will be driven to suicide.
+Dialogue: 0,0:21:22.83,0:21:26.12,Default,RANMARU,0,0,0,,"Fudou Yukimitsu, Tsukumogami the tea caddy..."
+Dialogue: 0,0:21:26.94,0:21:28.00,Default,RANMARU,0,0,0,,Milord.
+Dialogue: 0,0:21:31.66,0:21:35.33,Default,MIKAZUKI,0,0,0,,Yes. An act of rebellion so great that \Nit went down in the history books
+Dialogue: 0,0:21:35.88,0:21:37.48,Default,MIKAZUKI,0,0,0,,as the Honnoji Incident.
+Dialogue: 0,0:21:38.29,0:21:40.80,Default,MIKAZUKI,0,0,0,,We must ensure that it happens as recorded.
+Dialogue: 0,0:21:45.28,0:21:46.38,Default,RANMARU,0,0,0,,Who's there?!
+Dialogue: 0,0:21:47.32,0:21:48.97,Default,RANMARU,0,0,0,,You're the ones from before...
+Dialogue: 0,0:21:49.47,0:21:50.97,Default,RANMARU,0,0,0,,You knaves!
+Dialogue: 0,0:21:56.73,0:21:57.98,Default,RANMARU,0,0,0,,What are you doing?
+Dialogue: 0,0:21:57.98,0:22:00.48,Default,RANMARU,0,0,0,,Let me go... Unhand me!
+

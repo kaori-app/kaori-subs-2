@@ -1,0 +1,376 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Show_Title,Times New Roman,27,&H00DEE8EB,&H000000FF,&H00DFF0FD,&H00000000,-1,0,0,0,110,110,0,0,1,1,0,8,10,10,18,1
+Style: Settings,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,8,10,10,18,1
+Style: Episode_Title,Times New Roman,15,&H00000000,&H000000FF,&H00D6D6D4,&H00000000,-1,0,0,0,110,110,0,0,1,1,0,2,446,22,114,1
+Style: sign_3982_27_Team_One_Yamanba,Times New Roman,22,&H0034535E,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0,0,18,1
+Style: sign_4649_44_Team_Three_Kasen,Times New Roman,22,&H0034535E,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0,0,267,1
+Style: sign_5050_54_Team_Four_Mutsun,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0,0,18,1
+Style: sign_4649_44_Team_Three_Kasen - Copy,Times New Roman,22,&H0034535E,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.33,0:00:03.81,Default,NAMAZUO,0,0,0,,A combat training exercise with four teams?
+Dialogue: 0,0:00:04.63,0:00:06.66,Default,TONBOKIRI,0,0,0,,Why four teams?
+Dialogue: 0,0:00:06.66,0:00:08.17,Default,OTEGINE,0,0,0,,What does that mean?
+Dialogue: 0,0:00:08.79,0:00:13.10,Default,MAEDA,0,0,0,,Um, is this going to be different \Nfrom our usual sparring sessions?
+Dialogue: 0,0:00:13.10,0:00:13.79,Default,YAMANBAGIRI,0,0,0,,Yeah.
+Dialogue: 0,0:00:14.38,0:00:18.03,Default,YAMANBAGIRI,0,0,0,,Our usual sparring sessions are one-on-one,
+Dialogue: 0,0:00:18.03,0:00:22.93,Default,YAMANBAGIRI,0,0,0,,but this four-team session will be \Nheld under real battle conditions.
+Dialogue: 0,0:00:22.93,0:00:25.52,Default,HACHISUKA,0,0,0,,Real battle conditions?
+Dialogue: 0,0:00:25.52,0:00:27.56,Default,MUTSUNOKAMI,0,0,0,,Hey, that sounds fun.
+Dialogue: 0,0:00:27.87,0:00:31.34,Default,YAMANBAGIRI,0,0,0,,You'll be split into four teams of six
+Dialogue: 0,0:00:31.34,0:00:33.74,Default,YAMANBAGIRI,0,0,0,,and fight one another all at the same time.
+Dialogue: 0,0:00:34.00,0:00:36.68,Default,KASHU,0,0,0,,Do you have Master's permission for this?
+Dialogue: 0,0:00:36.68,0:00:38.91,Default,YAMANBAGIRI,0,0,0,,Yeah. We got approval.
+Dialogue: 0,0:00:39.41,0:00:41.92,Default,HASEBE,0,0,0,,If you wanted to run a combat exercise,
+Dialogue: 0,0:00:41.92,0:00:45.03,Default,HASEBE,0,0,0,,you could've easily asked another \NCitadel to have a mock battle with us.
+Dialogue: 0,0:00:48.49,0:00:50.04,Default,YAMANBAGIRI,0,0,0,,That wouldn't serve our purpose.
+Dialogue: 0,0:00:50.36,0:00:54.05,Default,YAMANBAGIRI,0,0,0,,By competing in battle, \Nyou'll get to know your teammates,
+Dialogue: 0,0:00:54.05,0:00:56.84,Default,YAMANBAGIRI,0,0,0,,get to know yourself, improve one another,
+Dialogue: 0,0:00:57.11,0:00:58.57,Default,YAMANBAGIRI,0,0,0,,and strengthen your bonds.
+Dialogue: 0,0:00:59.00,0:01:00.68,Default,YAMANBAGIRI,0,0,0,,That's what this exercise aims to do.
+Dialogue: 0,0:01:00.68,0:01:03.52,Default,YAGEN,0,0,0,,That makes sense. Okay, understood.
+Dialogue: 0,0:01:03.95,0:01:05.77,Default,YAGEN,0,0,0,,Now, what are the teams?
+Dialogue: 0,0:01:05.77,0:01:09.23,Default,YAMANBAGIRI,0,0,0,,I will now announce the team lineups.
+Dialogue: 0,0:01:09.87,0:01:13.32,Default,TSURUMARU,0,0,0,,This is where the big surprises start.
+Dialogue: 0,0:01:26.37,0:01:29.20,Show_Title,TITLECARD,0,0,0,,{\fad(575,625)}T{\c&HDDE6E6&}o{\c&HDBE4E1&}u{\c&HDAE2DC&}k{\c&HD8E0D7&}e{\c&HD7DED1&}n{\c&HD5DCCC&} {\c&HD4DAC7&}R{\c&HD2D8C2&}a{\c&HD2D8C2&}n{\c&HD4DAC7&}b{\c&HD5DCCC&}u{\c&HD7DED1&} {\c&HD8E0D7&}-{\c&HDAE2DC&}K{\c&HDBE4E1&}a{\c&HDDE6E6&}i{\c&HDEE8EB&}-
+Dialogue: 0,0:02:44.97,0:02:46.08,Default,YAMANBAGIRI,0,0,0,,Team One...
+Dialogue: 0,0:02:46.08,0:02:48.08,sign_3982_27_Team_One_Yamanba,SIGN,0,0,0,,{\fs18\pos(356.8,282.8)\c&H19313A&\blur0.4}Team One\NYamanbagiri Kunihiro, Tsurumaru Kuninaga, Yagen Toushirou,\NSouza Samonji, Fudou Yukimitsu, Heshikiri Hasebe
+Dialogue: 0,0:02:46.67,0:02:48.08,Main - Top,YAMANBAGIRI,0,0,0,,Yamanbagiri Kunihiro,
+Dialogue: 0,0:02:48.56,0:02:50.08,Default,YAMANBAGIRI,0,0,0,,Tsurumaru Kuninaga,
+Dialogue: 0,0:02:48.66,0:02:52.58,Episode_Title,EPTITLE,0,0,0,,{\fad(529,472)\pos(516.8,241.2)}Episode Four\NSteel Hardens Steel
+Dialogue: 0,0:02:50.08,0:02:51.71,Default,YAMANBAGIRI,0,0,0,,Yagen Toushirou,
+Dialogue: 0,0:02:51.98,0:02:53.36,Default,YAMANBAGIRI,0,0,0,,Souza Samonji,
+Dialogue: 0,0:02:53.71,0:02:55.13,Default,YAMANBAGIRI,0,0,0,,Fudou Yukimitsu,
+Dialogue: 0,0:02:55.79,0:02:57.03,Default,YAMANBAGIRI,0,0,0,,and Heshikiri Hasebe.
+Dialogue: 0,0:02:57.03,0:02:57.80,Default,HASEBE,0,0,0,,Wha—
+Dialogue: 0,0:02:57.80,0:02:59.80,sign_3982_27_Team_One_Yamanba,SIGN,0,0,0,,{\fs18\pos(261.6,285.2)\blur0.4\c&H1E3138&}Team Two\NMikazuki Munechika, Namazuo Toushirou, Kousetsu Samonji,\NSayo Samonji, Shokudaikiri Mitsutada, Ichigo Hitofuri
+Dialogue: 0,0:02:58.47,0:02:59.48,Main - Top,YAMANBAGIRI,0,0,0,,Team Two...
+Dialogue: 0,0:02:59.80,0:03:01.37,Default,YAMANBAGIRI,0,0,0,,Mikazuki Munechika,
+Dialogue: 0,0:03:01.80,0:03:03.40,Default,YAMANBAGIRI,0,0,0,,Namazuo Toushirou,
+Dialogue: 0,0:03:04.11,0:03:07.09,Default,YAMANBAGIRI,0,0,0,,Kousetsu Samonji, Sayo Samonji,
+Dialogue: 0,0:03:07.51,0:03:09.39,Default,YAMANBAGIRI,0,0,0,,Shokudaikiri Mitsutada,
+Dialogue: 0,0:03:09.39,0:03:10.82,Default,YAMANBAGIRI,0,0,0,,and Ichigo Hitofuri.
+Dialogue: 0,0:03:10.82,0:03:13.90,Default,ICHIGO,0,0,0,,Oh? That's an unexpected lineup.
+Dialogue: 0,0:03:13.90,0:03:15.65,sign_4649_44_Team_Three_Kasen,SIGN,0,0,0,,{\fs18\pos(260.8,280)\c&H1E343D&\blur0.4}Team Three\NKasen Kanesada, Honebami Toushirou, Yamabushi Kunihiro, \NHorikawa Kunihiro, Kashuu Kiyomitsu, Doudanuki Masakuni
+Dialogue: 0,0:03:14.51,0:03:15.65,Main - Top,YAMANBAGIRI,0,0,0,,Team Three...
+Dialogue: 0,0:03:15.65,0:03:17.19,Default,YAMANBAGIRI,0,0,0,,Kasen Kanesada,
+Dialogue: 0,0:03:17.48,0:03:18.77,Default,YAMANBAGIRI,0,0,0,,Honebami Toushirou,
+Dialogue: 0,0:03:19.55,0:03:20.95,Default,YAMANBAGIRI,0,0,0,,Yamabushi Kunihiro,
+Dialogue: 0,0:03:20.95,0:03:22.70,Default,YAMANBAGIRI,0,0,0,,Horikawa Kunihiro,
+Dialogue: 0,0:03:22.70,0:03:24.19,Default,YAMANBAGIRI,0,0,0,,Kashuu Kiyomitsu,
+Dialogue: 0,0:03:24.19,0:03:25.68,Default,YAMANBAGIRI,0,0,0,,and Doudanuki Masakuni.
+Dialogue: 0,0:03:25.68,0:03:27.91,Default,DOUDANUKI,0,0,0,,Okay, I can fight with that.
+Dialogue: 0,0:03:27.91,0:03:30.62,Default,KASHUU,0,0,0,,Hold back, okay? This is training, after all.
+Dialogue: 0,0:03:30.62,0:03:32.58,sign_4649_44_Team_Three_Kasen,SIGN,0,0,0,,{\fs18\c&H1C292F&\pos(312,303)\blur0.4}Team Four\NMutsunokami Yoshiyuki, Izuminokami Kanesada, \NYamatonokami Yasusada, Hachisuka Kotetsu, Jiroutachi, Taroutachi
+Dialogue: 0,0:03:31.28,0:03:32.58,Main - Top,YAMANBAGIRI,0,0,0,,Team Four...
+Dialogue: 0,0:03:32.58,0:03:34.58,Default,YAMANBAGIRI,0,0,0,,Mutsunokami Yoshiyuki,
+Dialogue: 0,0:03:34.58,0:03:36.24,Default,YAMANBAGIRI,0,0,0,,Izuminokami Kanesada,
+Dialogue: 0,0:03:36.59,0:03:38.29,Default,YAMANBAGIRI,0,0,0,,Yamatonokami Yasusada,
+Dialogue: 0,0:03:38.99,0:03:40.36,Default,YAMANBAGIRI,0,0,0,,Hachisuka Kotetsu,
+Dialogue: 0,0:03:41.02,0:03:43.16,Default,YAMANBAGIRI,0,0,0,,Jiroutachi, and Taroutachi.
+Dialogue: 0,0:03:43.16,0:03:45.43,Default,JIROUTACHI,0,0,0,,So I just gotta go wild, right?
+Dialogue: 0,0:03:45.89,0:03:47.27,Default,HASEBE,0,0,0,,I object!
+Dialogue: 0,0:03:47.27,0:03:48.38,Default,YAMANBAGIRI,0,0,0,,What's the problem?
+Dialogue: 0,0:03:48.38,0:03:50.59,Default,HASEBE,0,0,0,,What is with these lineups?!
+Dialogue: 0,0:03:51.07,0:03:52.94,Default,YAMANBAGIRI,0,0,0,,They were decided \Nwith a fair drawing of lots.
+Dialogue: 0,0:03:53.33,0:03:56.49,Default,HASEBE,0,0,0,,How am I supposed to fight with that team?!
+Dialogue: 0,0:03:57.44,0:04:01.78,Default,MIKAZUKI,0,0,0,,Oh? So, Heshikiri Hasebe, do you mean to say \Nyou won't follow our master's orders?
+Dialogue: 0,0:04:01.78,0:04:02.44,Default,HASEBE,0,0,0,,What?
+Dialogue: 0,0:04:03.04,0:04:07.27,Default,MIKAZUKI,0,0,0,,Master has approved these team lineups, too.
+Dialogue: 0,0:04:07.57,0:04:09.29,Default,MIKAZUKI,0,0,0,,Do you have an issue with that?
+Dialogue: 0,0:04:09.79,0:04:12.08,Default,HASEBE,0,0,0,,I-I don't.
+Dialogue: 0,0:04:13.93,0:04:16.63,Default,MIKAZUKI,0,0,0,,I'm glad you understand.
+Dialogue: 0,0:04:16.63,0:04:19.77,Default,YAMANBAGIRI,0,0,0,,This exercise will begin at noon tomorrow.
+Dialogue: 0,0:04:20.37,0:04:21.13,Default,YAMANBAGIRI,0,0,0,,Dismissed.
+Dialogue: 0,0:04:26.65,0:04:29.47,Default,YAGEN,0,0,0,,Well, looks like we have \Nto go through with this.
+Dialogue: 0,0:04:36.24,0:04:38.48,Default,KASHUU,0,0,0,,Someone's motivated.
+Dialogue: 0,0:04:38.91,0:04:42.53,Default,MUTSUNOKAMI,0,0,0,,An exercise under real battle conditions? \NIt's just what we need!
+Dialogue: 0,0:04:43.00,0:04:48.62,Default,KASEN,0,0,0,,I hope tomorrow's exercise patches \Nthings up between the Oda swords.
+Dialogue: 0,0:04:48.62,0:04:53.31,Default,MUTSUNOKAMI,0,0,0,,Oh! So that really is \Nthe reason behind all this.
+Dialogue: 0,0:04:53.31,0:04:55.46,Default,KASHUU,0,0,0,,Sure hope it works out.
+Dialogue: 0,0:04:55.46,0:05:00.41,Default,HACHISUKA,0,0,0,,Anyway, it's big news that Yamanbagiri \NKunihiro's been appointed Attendant again.
+Dialogue: 0,0:05:01.08,0:05:05.27,Default,KASHUU,0,0,0,,Well, he was the first sword \Nto manifest in this Citadel.
+Dialogue: 0,0:05:05.27,0:05:07.43,Default,KASHUU,0,0,0,,We can't have him sulking forever.
+Dialogue: 0,0:05:07.82,0:05:10.62,Default,MUTSUNOKAMI,0,0,0,,Okay! Time ta do some swings \Nand prepare for t'morrow!
+Dialogue: 0,0:05:10.62,0:05:12.44,Default,KASHUU,0,0,0,,Have fun. We're going to bed.
+Dialogue: 0,0:05:12.44,0:05:14.05,Default,MUTSUNOKAMI,0,0,0,,H-Hey!
+Dialogue: 0,0:05:19.32,0:05:20.83,Default,OTEGINE,0,0,0,,Looking forward to how this goes.
+Dialogue: 0,0:05:20.83,0:05:21.52,Default,TONBOKIRI,0,0,0,,Yeah.
+Dialogue: 0,0:05:24.86,0:05:29.67,Default,MIDARE,0,0,0,,All right, it's time for the four-team, \Nfree-for-all combat training exercise!
+Dialogue: 0,0:05:29.67,0:05:32.52,Default,MIDARE,0,0,0,,Here at this special stage \Nin the Citadel's courtyard,
+Dialogue: 0,0:05:32.52,0:05:35.12,Default,MIDARE,0,0,0,,we hope to bring you this \Nheated battle, live and up next.
+Dialogue: 0,0:05:35.48,0:05:38.39,Default,MIDARE,0,0,0,,I'm Midare Toushirou, and I'll \Nbe handling the play-by-play.
+Dialogue: 0,0:05:38.39,0:05:39.46,Default,MIDARE,0,0,0,,And...
+Dialogue: 0,0:05:40.17,0:05:44.14,Default,MIDARE,0,0,0,,On color commentary, we have \NIshikirimaru-san and Nikkari Aoe-san!
+Dialogue: 0,0:05:44.14,0:05:45.27,Default,AOE,0,0,0,,Glad to be here.
+Dialogue: 0,0:05:45.27,0:05:46.82,Default,ISHIKIRIMARU,0,0,0,,Are you sure you want me doing this?
+Dialogue: 0,0:05:46.82,0:05:49.64,Default,MIDARE,0,0,0,,Very sure! Glad to have you here!
+Dialogue: 0,0:05:49.64,0:05:51.68,Default,AIZEN,0,0,0,,They're really pumped up for this.
+Dialogue: 0,0:05:51.68,0:05:52.85,Default,AKITA,0,0,0,,Right?
+Dialogue: 0,0:05:53.20,0:05:57.14,Default,GOKOTAI,0,0,0,,I don't know which team to cheer for...
+Dialogue: 0,0:05:57.14,0:05:59.48,Default,MAEDA,0,0,0,,Just root for all of them to do their best.
+Dialogue: 0,0:05:59.87,0:06:01.61,Default,MIDARE,0,0,0,,Konnosuke, you're up!
+Dialogue: 0,0:06:09.95,0:06:13.74,Default,MIDARE,0,0,0,,We have placed a few dozen Konnosukes \Nin various locations across the forest.
+Dialogue: 0,0:06:13.74,0:06:19.57,Default,MIDARE,0,0,0,,We'll be bringing you the battles \Nthey see live and in color.
+Dialogue: 0,0:06:20.37,0:06:25.45,Default,MIDARE,0,0,0,,It looks like Yamanbagiri-san is explaining \Nthis exercise to the participants.
+Dialogue: 0,0:06:26.26,0:06:28.13,Default,YAMANBAGIRI,0,0,0,,You'll disperse into the forest,
+Dialogue: 0,0:06:28.13,0:06:30.63,Default,YAMANBAGIRI,0,0,0,,and the moment you run into an \Nopponent, you'll engage in combat.
+Dialogue: 0,0:06:31.04,0:06:33.05,Default,YAMANBAGIRI,0,0,0,,You win if you render your opponent immobile
+Dialogue: 0,0:06:33.05,0:06:34.81,Default,YAMANBAGIRI,0,0,0,,or make them surrender.
+Dialogue: 0,0:06:35.60,0:06:37.53,Default,YAMANBAGIRI,0,0,0,,You have until sunset.
+Dialogue: 0,0:06:38.06,0:06:40.87,Default,YAMANBAGIRI,0,0,0,,The team with the most surviving \Nmembers will win this exercise.
+Dialogue: 0,0:06:41.93,0:06:43.69,Default,MIDARE,0,0,0,,What do you think the highlight will be?
+Dialogue: 0,0:06:44.04,0:06:47.37,Default,ISHIKIRIMARU,0,0,0,,I would say the tag-team battles, \Nwhich will call for perfect teamwork.
+Dialogue: 0,0:06:47.37,0:06:50.61,Default,AOE,0,0,0,,I'm looking forward to seeing \Nhow they use the terrain, as well.
+Dialogue: 0,0:06:50.99,0:06:52.46,Default,MIDARE,0,0,0,,All right, everyone!
+Dialogue: 0,0:06:52.46,0:06:56.16,Default,MIDARE,0,0,0,,Are you excited for the heated battles to come?
+Dialogue: 0,0:06:56.48,0:06:58.76,Default,YAMABUSHI,0,0,0,,This is a chance to test ourselves, brother!
+Dialogue: 0,0:06:58.76,0:07:00.87,Default,HORIKAWA,0,0,0,,Yeah, let's do our best.
+Dialogue: 0,0:07:00.87,0:07:03.22,Default,SHOKUDAIKIRI,0,0,0,,Tsuru-san, you look like you're having fun.
+Dialogue: 0,0:07:03.22,0:07:07.38,Default,TSURUMARU,0,0,0,,Well, duh. I'm going to \Nenjoy this to the fullest.
+Dialogue: 0,0:07:08.13,0:07:09.97,Default,HASEBE,0,0,0,,I want you to know this.
+Dialogue: 0,0:07:09.97,0:07:10.97,Default,FUDOU,0,0,0,,What?
+Dialogue: 0,0:07:11.43,0:07:12.84,Default,HASEBE,0,0,0,,Don't hold us back.
+Dialogue: 0,0:07:13.29,0:07:14.14,Default,FUDOU,0,0,0,,Huh?
+Dialogue: 0,0:07:14.14,0:07:16.18,Default,YAGEN,0,0,0,,Hey, stop that.
+Dialogue: 0,0:07:16.18,0:07:18.89,Default,MIDARE,0,0,0,,The time has come!
+Dialogue: 0,0:07:18.89,0:07:22.98,Default,MIDARE,0,0,0,,The curtains are about \Nto open on the battle!
+Dialogue: 0,0:07:25.86,0:07:29.32,Default,FUDOU,0,0,0,,"Don't hold us back"? Right back at you.
+Dialogue: 0,0:07:29.32,0:07:32.71,Default,YAGEN,0,0,0,,This is not the time to be squabbling, you two.
+Dialogue: 0,0:07:32.71,0:07:35.82,Default,YAMANBAGIRI,0,0,0,,What are you doing? \NThe exercise is already underway.
+Dialogue: 0,0:07:37.35,0:07:38.33,Default,FUDOU,0,0,0,,Hmph!
+Dialogue: 0,0:07:44.23,0:07:45.75,Default,MIDARE,0,0,0,,Can you believe it?
+Dialogue: 0,0:07:45.75,0:07:48.75,Default,MIDARE,0,0,0,,They're so fast, \NKonnosuke's eyes can't keep up!
+Dialogue: 0,0:07:51.10,0:07:52.83,Default,NAMAZUO,0,0,0,,Yeah, you really are fast.
+Dialogue: 0,0:07:53.60,0:07:56.43,Default,HONEBAMI,0,0,0,,No holding back from either of us, brother.
+Dialogue: 0,0:07:57.07,0:07:58.97,Default,NAMAZUO,0,0,0,,Of course!
+Dialogue: 0,0:07:59.36,0:08:01.24,Default,AIZEN,0,0,0,,Yeah!
+Dialogue: 0,0:08:01.98,0:08:04.35,Default,ISHIKIRIMARU,0,0,0,,This is a battle of speed.
+Dialogue: 0,0:08:04.35,0:08:06.68,Default,AOE,0,0,0,,The forest has lots of footholds,
+Dialogue: 0,0:08:06.68,0:08:09.02,Default,AOE,0,0,0,,so it favors multidimensional attacks.
+Dialogue: 0,0:08:09.02,0:08:11.94,Default,ISHIKIRMARU,0,0,0,,Yeah. I couldn't hope to fight like that.
+Dialogue: 0,0:08:11.94,0:08:13.74,Default,MIDARE,0,0,0,,Right, right.
+Dialogue: 0,0:08:14.19,0:08:16.74,Default,MIDARE,0,0,0,,Oh, there's another encounter!
+Dialogue: 0,0:08:17.09,0:08:18.75,Default,MIDARE,0,0,0,,They're about to enter battle!
+Dialogue: 0,0:08:19.24,0:08:22.83,Default,YAMATONOKAMI,0,0,0,,It's hard to go all-out when \Nwe're fighting our friends.
+Dialogue: 0,0:08:22.83,0:08:26.82,Default,IZUMINOKAMI,0,0,0,,Come on. This exercise \Ntakes that into account.
+Dialogue: 0,0:08:26.82,0:08:28.88,Default,IZUMINOKAMI,0,0,0,,We just gotta do what we can!
+Dialogue: 0,0:08:28.88,0:08:32.26,Default,YAMABUSHI,0,0,0,,How do we attack Izuminokami-dono, brother?
+Dialogue: 0,0:08:32.26,0:08:34.91,Default,HORIKAWA,0,0,0,,I'll engage Kane-san in close quarters.
+Dialogue: 0,0:08:34.91,0:08:37.55,Default,YAMABUSHI,0,0,0,,So you plan to take away his reach advantage.
+Dialogue: 0,0:08:37.90,0:08:39.18,Default,HORIKAWA,0,0,0,,Here I go!
+Dialogue: 0,0:08:39.58,0:08:41.39,Default,YAMATONOKAMI,0,0,0,,Come on, come on!
+Dialogue: 0,0:08:48.56,0:08:52.07,Default,ISHIKIRIMARU,0,0,0,,We can clearly see the difference in \Nfighting style between these two teams.
+Dialogue: 0,0:08:52.72,0:08:56.21,Default,ISHIKIRIMARU,0,0,0,,Izuminokami and Yamatonokami \Nare both attackers.
+Dialogue: 0,0:08:57.07,0:09:02.41,Default,ISHIKIRIMARU,0,0,0,,But with Yamabushi and Horikawa, \None attacks while the other intercepts.
+Dialogue: 0,0:09:02.95,0:09:05.71,Default,ISHIKIRIMARU,0,0,0,,They're opposites, \Nwhich makes this so interesting.
+Dialogue: 0,0:09:05.71,0:09:08.21,Default,MIDARE,0,0,0,,Whoa, we have another fierce battle unfolding!
+Dialogue: 0,0:09:12.08,0:09:15.22,Default,DOUDAKUNI,0,0,0,,If I'd been slower to react, \Nmy head would've gone flying.
+Dialogue: 0,0:09:15.22,0:09:16.58,Default,JIROUTACHI,0,0,0,,Don't be silly.
+Dialogue: 0,0:09:16.58,0:09:18.76,Default,JIROUTACHI,0,0,0,,This is training. I wouldn't do that to you.
+Dialogue: 0,0:09:19.37,0:09:22.76,Default,JIROUTACHI,0,0,0,,But I'm still gonna go wild!
+Dialogue: 0,0:09:25.15,0:09:26.27,Default,JIROUTACHI,0,0,0,,There!
+Dialogue: 0,0:09:26.27,0:09:28.85,Default,DOUDANUKI,0,0,0,,Tch, your blade's too big!
+Dialogue: 0,0:09:29.59,0:09:31.28,Default,AOE,0,0,0,,A wise choice.
+Dialogue: 0,0:09:31.28,0:09:34.28,Default,AOE,0,0,0,,Taking those blows head-on would \Nput too much stress on his blade.
+Dialogue: 0,0:09:34.28,0:09:36.78,Default,ISHIKIRIMARU,0,0,0,,Yeah, he's deflecting them well.
+Dialogue: 0,0:09:41.19,0:09:44.03,Default,JIROUTACHI,0,0,0,,Well, here's an even bigger blade.
+Dialogue: 0,0:09:44.84,0:09:46.05,Default,TAROUTACHI,0,0,0,,Here I come.
+Dialogue: 0,0:09:46.46,0:09:48.58,Default,DOUDANUKI,0,0,0,,Bring it on!
+Dialogue: 0,0:09:56.13,0:09:58.77,Default,JIROUTACHI,0,0,0,,Whew, scary.
+Dialogue: 0,0:09:59.40,0:10:03.51,Default,DOUDANUKI,0,0,0,,Don't underestimate the toughness \Nof a sword forged in battle!
+Dialogue: 0,0:10:03.82,0:10:05.52,Default,ALL,0,0,0,,Way to go!
+Dialogue: 0,0:10:06.85,0:10:08.23,Default,MIDARE,0,0,0,,Oh, boy!
+Dialogue: 0,0:10:08.23,0:10:11.16,Default,MIDARE,0,0,0,,We've got two more encounters! \NAt the same time!
+Dialogue: 0,0:10:11.16,0:10:12.83,Default,MIDARE,0,0,0,,Who is it this time?
+Dialogue: 0,0:10:13.27,0:10:15.78,Default,MIDARE,0,0,0,,Now this is one exciting pair!
+Dialogue: 0,0:10:18.67,0:10:21.03,Default,KASHU,0,0,0,,I didn't expect to come up against you.
+Dialogue: 0,0:10:21.03,0:10:23.53,Default,MUTSUNOKAMI,0,0,0,,A worthy opponent!
+Dialogue: 0,0:10:24.67,0:10:29.04,Default,KASEN,0,0,0,,We're both proud art pieces. \NCome at me with all you've got.
+Dialogue: 0,0:10:29.48,0:10:32.83,Default,HACHISUKA,0,0,0,,Yes. This will be an all-out battle.
+Dialogue: 0,0:11:17.71,0:11:19.55,Default,AIZEN,0,0,0,,Hey, what's going on?
+Dialogue: 0,0:11:21.68,0:11:24.09,Default,MIDARE,0,0,0,,No! Konnosuke!
+Dialogue: 0,0:11:25.62,0:11:27.81,Default,MIKAZUKA,0,0,0,,Oho? Are you by yourself?
+Dialogue: 0,0:11:28.56,0:11:30.02,Default,YAMANBAGIRI,0,0,0,,Mikazuki.
+Dialogue: 0,0:11:30.75,0:11:32.69,Default,YAMANBAGIRI,0,0,0,,Will this really work out?
+Dialogue: 0,0:11:33.50,0:11:35.53,Default,YAMANBAGIRI,0,0,0,,Putting them on the same team...
+Dialogue: 0,0:11:38.28,0:11:40.16,Default,YAMANBAGIRI,0,0,0,,Hey, what was that for?
+Dialogue: 0,0:11:41.01,0:11:44.16,Default,MIKAZUKI,0,0,0,,I thought we were to engage in battle \Nthe moment we encountered a foe.
+Dialogue: 0,0:11:45.25,0:11:47.16,Default,YAMANBAGIRI,0,0,0,,Stop it, Mikazuki!
+Dialogue: 0,0:11:48.16,0:11:49.91,Default,MIKAZUKI,0,0,0,,This is a battle.
+Dialogue: 0,0:11:49.91,0:11:55.23,Default,MIKAZUKI,0,0,0,,The Oda swords will have to find \Ntheir own path through combat.
+Dialogue: 0,0:11:57.65,0:12:00.55,Default,MIKAZUKI,0,0,0,,And that goes for you and me, as well.
+Dialogue: 0,0:12:03.13,0:12:05.22,Default,TSURUMARU,0,0,0,,So you're my opponent, Sayo-boy.
+Dialogue: 0,0:12:09.73,0:12:12.35,Default,SAYO,0,0,0,,Do you have anyone you want to get revenge on?
+Dialogue: 0,0:12:13.09,0:12:15.48,Default,TSURUMARU,0,0,0,,Not revenge, no.
+Dialogue: 0,0:12:15.48,0:12:17.52,Default,TSURUMARU,0,0,0,,But I do have a target I want to surprise.
+Dialogue: 0,0:12:19.11,0:12:20.19,Default,TSURUMARU,0,0,0,,It's the heavens.
+Dialogue: 0,0:12:20.53,0:12:22.94,Default,TSURUMARU,0,0,0,,Now that I've taken this form,
+Dialogue: 0,0:12:22.94,0:12:26.03,Default,TSURUMARU,0,0,0,,I want to do something that shocks the heavens.
+Dialogue: 0,0:12:35.46,0:12:36.54,Default,TSURUMARU,0,0,0,,Take this!
+Dialogue: 0,0:12:40.03,0:12:41.84,Default,TSURUMARU,0,0,0,,One-on-two, eh?
+Dialogue: 0,0:12:42.47,0:12:47.09,Default,KOUSETSU,0,0,0,,I hate fighting, but I will fight to protect.
+Dialogue: 0,0:12:47.73,0:12:49.60,Default,TSURUMARU,0,0,0,,Well, this isn't ideal.
+Dialogue: 0,0:13:01.68,0:13:04.69,Default,HASEBE,0,0,0,,I apologize for the other day.
+Dialogue: 0,0:13:06.28,0:13:07.61,Default,SOUZA,0,0,0,,Hasebe.
+Dialogue: 0,0:13:07.94,0:13:09.84,Default,SOUZA,0,0,0,,I want to ask you something...
+Dialogue: 0,0:13:11.04,0:13:13.91,Default,SOUZA,0,0,0,,about the Nobunaga within you.
+Dialogue: 0,0:13:14.79,0:13:17.67,Default,HASEBE,0,0,0,,The Nobunaga within me?
+Dialogue: 0,0:13:18.41,0:13:22.37,Default,SOUZA,0,0,0,,Who do you think Oda Nobunaga really was?
+Dialogue: 0,0:13:28.13,0:13:31.42,Default,ICHIGO,0,0,0,,Stay on your toes, you two.
+Dialogue: 0,0:13:31.42,0:13:35.39,Default,ICHIGO,0,0,0,,Training or not, we're in the middle of a battle!
+Dialogue: 0,0:13:44.36,0:13:46.24,Default,HASEBE,0,0,0,,Shokudaikiri!
+Dialogue: 0,0:13:46.64,0:13:47.95,Default,SHOKUDAIKIRI,0,0,0,,Am I interrupting?
+Dialogue: 0,0:13:50.12,0:13:51.19,Default,NAMAZUO,0,0,0,,That's...
+Dialogue: 0,0:13:51.56,0:13:52.45,Default,HONEBAMI,0,0,0,,Brother.
+Dialogue: 0,0:13:52.78,0:13:56.10,Default,HONEBAMI,0,0,0,,Temporary ceasefire. We're helping Ichi-nii.
+Dialogue: 0,0:13:56.10,0:13:58.71,Default,NAMAZUO,0,0,0,,Aren't you on a different team?
+Dialogue: 0,0:13:59.37,0:14:00.92,Default,HONEBAMI,0,0,0,,Hasebe and Souza come first.
+Dialogue: 0,0:14:01.71,0:14:03.34,Default,NAMAZUO,0,0,0,,Okay, got it!
+Dialogue: 0,0:14:06.57,0:14:08.21,Default,HASEBE,0,0,0,,This is getting complicated.
+Dialogue: 0,0:14:08.55,0:14:12.24,Default,SOUZA,0,0,0,,Hasebe, I leave those two to you.
+Dialogue: 0,0:14:12.24,0:14:13.17,Default,HASEBE,0,0,0,,Sure.
+Dialogue: 0,0:14:29.27,0:14:32.93,Default,HASEBE,0,0,0,,You need to be quicker with your ambushes. \NYou won't defeat me like that.
+Dialogue: 0,0:14:33.96,0:14:36.04,Default,ICHIGO,0,0,0,,That was just our way of saying hello.
+Dialogue: 0,0:14:36.43,0:14:39.50,Default,SHOKUDAIKIRI,0,0,0,,Now, Hasebe-kun, get ready to go full-tilt!
+Dialogue: 0,0:14:40.32,0:14:43.04,Default,HASEBE,0,0,0,,Who even came up with this idea?
+Dialogue: 0,0:14:43.04,0:14:47.46,Default,HASEBE,0,0,0,,Actual battle training, fighting fellow \NCitadel members? Ridiculous!
+Dialogue: 0,0:14:57.41,0:14:59.34,Default,ICHIGO,0,0,0,,You're good.
+Dialogue: 0,0:14:59.34,0:15:03.10,Default,SHOKUDAIKIRI,0,0,0,,But we still have the numerical advantage.
+Dialogue: 0,0:15:03.10,0:15:06.36,Default,YAGEN,0,0,0,,How about I make it three-on-four, then?
+Dialogue: 0,0:15:06.36,0:15:07.51,Default,SOUZA,0,0,0,,Yagen.
+Dialogue: 0,0:15:07.93,0:15:08.82,Default,YAGEN,0,0,0,,Well...
+Dialogue: 0,0:15:09.16,0:15:11.24,Default,YAGEN,0,0,0,,We're still at a disadvantage, though.
+Dialogue: 0,0:15:11.79,0:15:12.68,Default,HASEBE,0,0,0,,Let's go!
+Dialogue: 0,0:15:15.20,0:15:19.20,Default,MIKAZUKI,0,0,0,,What's the matter, Yamanbagiri? \NWhy aren't you attacking?
+Dialogue: 0,0:15:20.07,0:15:23.71,Default,YAMANBAGIRI,0,0,0,,Wasn't this exercise for patching \Nthings up between the Oda swords?!
+Dialogue: 0,0:15:24.32,0:15:27.25,Default,MIKAZUKI,0,0,0,,Then you can simply cut\N me down and go do that.
+Dialogue: 0,0:15:27.57,0:15:28.57,Default,YAMANBAGIRI,0,0,0,,What?
+Dialogue: 0,0:15:29.64,0:15:33.09,Default,MIKAZUKI,0,0,0,,Feel free to attack as you please.
+Dialogue: 0,0:15:41.59,0:15:43.11,Default,HACHISUKA,0,0,0,,Aww, he dodged it.
+Dialogue: 0,0:15:43.11,0:15:46.06,Default,KASEN,0,0,0,,I told you not to bother \Nwith a surprise attack.
+Dialogue: 0,0:15:46.06,0:15:48.43,Default,YAMANBAGIRI,0,0,0,,Fighting together with \Nmembers of other teams?
+Dialogue: 0,0:15:48.78,0:15:51.76,Default,KASEN,0,0,0,,This tactic improves our chances of victory.
+Dialogue: 0,0:15:51.76,0:15:55.78,Default,HACHISUKA,0,0,0,,In a free-for-all, it's standard practice \Nto defeat the strongest foes first.
+Dialogue: 0,0:15:56.16,0:15:58.59,Default,HACHISUKA,0,0,0,,Care to join us, Mikazuki Munechika?
+Dialogue: 0,0:16:00.66,0:16:03.87,Default,HACHISUKA,0,0,0,,No, I shall team up with Yamanbagiri.
+Dialogue: 0,0:16:03.87,0:16:04.67,Default,YAMANBAGIRI,0,0,0,,Huh?
+Dialogue: 0,0:16:05.63,0:16:09.77,Default,MIKAZUKI,0,0,0,,"In a free-for-all, it's standard practice \Nto defeat the strongest foes first," no?
+Dialogue: 0,0:16:10.25,0:16:15.09,Default,MIKAZUKI,0,0,0,,Kasen Kanesada and Hachisuka Kotetsu \Nare both formidable opponents.
+Dialogue: 0,0:16:15.09,0:16:16.72,Default,KASEN,0,0,0,,What an honor.
+Dialogue: 0,0:16:16.72,0:16:18.35,Default,HACHISUKA,0,0,0,,All right. Let's do this.
+Dialogue: 0,0:16:21.12,0:16:23.60,Default,SHOKUDAIKIRI,0,0,0,,I know you've got more than this, Hasebe-kun!
+Dialogue: 0,0:16:24.24,0:16:26.60,Default,HASEBE,0,0,0,,Of course I do!
+Dialogue: 0,0:16:30.32,0:16:32.03,Default,FUDOU,0,0,0,,Crap, I missed.
+Dialogue: 0,0:16:32.38,0:16:33.23,Default,HASEBE,0,0,0,,Stay out of this!
+Dialogue: 0,0:16:33.23,0:16:34.61,Default,FUDOU,0,0,0,,I'll help you out!
+Dialogue: 0,0:16:34.92,0:16:36.75,Default,FUDOU,0,0,0,,Now it's four-on-four!
+Dialogue: 0,0:16:37.17,0:16:37.87,Default,YAGEN,0,0,0,,Hey!
+Dialogue: 0,0:16:38.16,0:16:42.11,Default,FUDOU,0,0,0,,You guys used to be Toyotomi \Nand Date swords, right?
+Dialogue: 0,0:16:42.11,0:16:44.12,Default,FUDOU,0,0,0,,That means we can't lose.
+Dialogue: 0,0:16:44.59,0:16:46.93,Default,FUDOU,0,0,0,,Mitsuhide ruined his dream,
+Dialogue: 0,0:16:47.56,0:16:52.38,Default,FUDOU,0,0,0,,but I'll prove that Nobunaga \Nwas the real great unifier!
+Dialogue: 0,0:16:52.38,0:16:54.86,Default,YAGEN,0,0,0,,What are you doing? Work as a team!
+Dialogue: 0,0:16:54.86,0:16:57.35,Default,FUDOU,0,0,0,,I can handle these scrubs myself—
+Dialogue: 0,0:16:57.84,0:17:00.65,Default,HASEBE,0,0,0,,Who could ever work together with this punk?
+Dialogue: 0,0:17:01.51,0:17:06.73,Default,FUDOU,0,0,0,,You're just jealous because \Nyou weren't Nobunaga's favorite.
+Dialogue: 0,0:17:07.00,0:17:10.11,Default,ICHIGO,0,0,0,,Stop that, newcomer. \NWe're in the middle of an exercise.
+Dialogue: 0,0:17:10.11,0:17:12.23,Default,FUDOU,0,0,0,,But I'm not like you.
+Dialogue: 0,0:17:12.23,0:17:16.07,Default,FUDOU,0,0,0,,I bet our current master will \Ncome to love me just as much.
+Dialogue: 0,0:17:16.92,0:17:22.33,Default,HASEBE,0,0,0,,Nobunaga was a terrible judge \Nif he chose to call you his favorite.
+Dialogue: 0,0:17:22.84,0:17:25.15,Default,SHOKUDAIKIRI,0,0,0,,Calm down, Hasebe-kun.
+Dialogue: 0,0:17:25.15,0:17:27.00,Default,HASEBE,0,0,0,,It was the same with Mitsuhide!
+Dialogue: 0,0:17:27.40,0:17:30.65,Default,HASEBE,0,0,0,,Nobunaga employed the kind of man \Nwho would rebel against his lord.
+Dialogue: 0,0:17:30.65,0:17:33.61,Default,HASEBE,0,0,0,,And look what happened! \NHe was betrayed and killed!
+Dialogue: 0,0:17:34.44,0:17:37.38,Default,FUDOU,0,0,0,,I don't care what you say about me! But...
+Dialogue: 0,0:17:37.38,0:17:40.01,Default,FUDOU,0,0,0,,Don't insult Nobunaga!
+Dialogue: 0,0:17:40.01,0:17:43.19,Default,FUDOU,0,0,0,,I love him with all my heart.
+Dialogue: 0,0:17:43.60,0:17:46.35,Default,FUDOU,0,0,0,,Is it so wrong to feel that way?!
+Dialogue: 0,0:17:47.19,0:17:48.73,Default,FUDOU,0,0,0,,What did he do to deserve this?!
+Dialogue: 0,0:17:48.73,0:17:52.88,Default,FUDOU,0,0,0,,What the hell were you guys looking at \Nwhen you were with Oda Nobunaga?!
+Dialogue: 0,0:17:59.68,0:18:01.32,Default,SOUZA,0,0,0,,Nobunaga...
+Dialogue: 0,0:18:06.13,0:18:08.04,Default,YAGEN,0,0,0,,Souza?! Hey!
+Dialogue: 0,0:18:08.04,0:18:08.83,Default,YAGEN,0,0,0,,Souza!
+Dialogue: 0,0:18:14.20,0:18:16.84,Default,TSURUMARU,0,0,0,,So the operation to patch things up failed.
+Dialogue: 0,0:18:17.44,0:18:21.04,Default,MIKAZUKI,0,0,0,,Indeed. It seems their conflict runs deep.
+Dialogue: 0,0:18:27.91,0:18:29.71,Default,SAYO,0,0,0,,How's Souza-niisama?
+Dialogue: 0,0:18:29.71,0:18:32.16,Default,YAGEN,0,0,0,,Don't worry. He wasn't injured.
+Dialogue: 0,0:18:32.88,0:18:34.64,Default,YAGEN,0,0,0,,He'll be fine with time.
+Dialogue: 0,0:18:35.76,0:18:38.63,Default,KOUSETSU,0,0,0,,Let him have his rest for now.
+Dialogue: 0,0:18:48.36,0:18:50.25,Default,MIKAZUKA,0,0,0,,Care for a drink?
+Dialogue: 0,0:18:57.55,0:19:03.15,Default,YAMANBAGIRI,0,0,0,,I thought things might change \Nif they fought together,
+Dialogue: 0,0:19:04.44,0:19:06.09,Default,YAMANBAGIRI,0,0,0,,but it's not so easy.
+Dialogue: 0,0:19:07.20,0:19:07.97,Default,MIKAZUKI,0,0,0,,Indeed.
+Dialogue: 0,0:19:08.93,0:19:11.48,Default,YAMANBAGIRI,0,0,0,,Emotions are truly a nuisance.
+Dialogue: 0,0:19:12.43,0:19:15.92,Default,YAMANBAGIRI,0,0,0,,Seeing the Oda swords \Nreally drove it home for me.
+Dialogue: 0,0:19:16.75,0:19:20.93,Default,YAMANBAGIRI,0,0,0,,If we didn't have emotions, \Nwe wouldn't be so easily swayed by them.
+Dialogue: 0,0:19:21.72,0:19:28.75,Default,MIKAZUKI,0,0,0,,Well, I believe that perhaps we have \Nemotions because we are objects.
+Dialogue: 0,0:19:29.04,0:19:31.43,Default,YAMANBAGIRI,0,0,0,,What do you mean?
+Dialogue: 0,0:19:32.05,0:19:35.15,Default,MIKAZUKI,0,0,0,,What do you feel when you look up at the moon?
+Dialogue: 0,0:19:38.49,0:19:40.01,Default,YAMANBAGIRI,0,0,0,,It's beautiful.
+Dialogue: 0,0:19:42.39,0:19:46.86,Default,MIKAZUKI,0,0,0,,That feeling will take root in the moon.
+Dialogue: 0,0:19:46.86,0:19:50.23,Default,MIKAZUKI,0,0,0,,Your emotion has traveled from your heart
+Dialogue: 0,0:19:50.55,0:19:54.09,Default,MIKAZUKI,0,0,0,,all the way to the moon there, you see?
+Dialogue: 0,0:19:54.82,0:19:59.03,Default,MIKAZUKI,0,0,0,,And it may come back to you one day.
+Dialogue: 0,0:19:59.51,0:20:01.51,Default,YAMANBAGIRI,0,0,0,,Come back?
+Dialogue: 0,0:20:02.03,0:20:04.99,Default,MIKAZUKI,0,0,0,,Emotions traverse through all creation.
+Dialogue: 0,0:20:05.43,0:20:10.44,Default,MIKAZUKI,0,0,0,,The Oda swords and you have \Ninherited wills and emotions,
+Dialogue: 0,0:20:10.44,0:20:13.88,Default,MIKAZUKI,0,0,0,,and those emotions are \Nwhat link everything together.
+Dialogue: 0,0:20:15.35,0:20:18.29,Default,MIKAZUKI,0,0,0,,Should the moon ever manifest here,
+Dialogue: 0,0:20:18.97,0:20:21.92,Default,MIKAZUKI,0,0,0,,I'm sure it would be truly beautiful.
+Dialogue: 0,0:20:24.05,0:20:25.88,Default,YAMANBAGIRI,0,0,0,,Say, Mikazuki.
+Dialogue: 0,0:20:26.55,0:20:28.85,Default,YAMANBAGIRI,0,0,0,,What should I do as Attendant?
+Dialogue: 0,0:20:29.68,0:20:31.11,Default,YAMANBAGIRI,0,0,0,,What can I do?
+Dialogue: 0,0:20:32.27,0:20:35.40,Default,MIKAZUKI,0,0,0,,In actuality, the moon has a rocky, \Nmountainous surface.
+Dialogue: 0,0:20:35.79,0:20:39.24,Default,MIKAZUKI,0,0,0,,It does not, and cannot, \Nlook like that of its own free will.
+Dialogue: 0,0:20:40.16,0:20:45.28,Default,MIKAZUKI,0,0,0,,Only when the rays of the sun shine \Nupon it does it gain such beauty.
+Dialogue: 0,0:20:46.03,0:20:48.57,Default,MIKAZUKI,0,0,0,,All you need do is trust yourself
+Dialogue: 0,0:20:48.88,0:20:54.61,Default,MIKAZUKI,0,0,0,,and shine upon our rocky Citadel \Nwith the rays of your heart.
+Dialogue: 0,0:20:54.96,0:20:58.75,Default,MIKAZUKI,0,0,0,,Just as the sun shines upon the moon.
+Dialogue: 0,0:21:04.11,0:21:05.84,Default,MIKAZUKI,0,0,0,,What did our master say?
+Dialogue: 0,0:21:05.84,0:21:07.59,Default,YAMANBAGIRI,0,0,0,,We have orders to sortie.
+Dialogue: 0,0:21:07.59,0:21:09.16,Default,TSURUMARU,0,0,0,,Figures.
+Dialogue: 0,0:21:09.16,0:21:13.10,Default,YAMANBAGIRI,0,0,0,,I'll lead a squad including myself, Mikazuki,
+Dialogue: 0,0:21:13.52,0:21:14.73,Default,YAMANBAGIRI,0,0,0,,Heshikiri Hasebe,
+Dialogue: 0,0:21:14.73,0:21:16.44,Default,YAMANBAGIRI,0,0,0,,Souza Samonji,
+Dialogue: 0,0:21:16.82,0:21:18.02,Default,YAMANBAGIRI,0,0,0,,Yagen Toushirou,
+Dialogue: 0,0:21:18.34,0:21:19.81,Default,YAMANBAGIRI,0,0,0,,and Fudou Yukimitsu.
+Dialogue: 0,0:21:20.15,0:21:23.17,Default,TSURUMARU,0,0,0,,Oho? And where are you going?
+Dialogue: 0,0:21:24.03,0:21:25.69,Default,YAMANBAGIRI,0,0,0,,The Honnoji Incident.
+Dialogue: 0,0:21:26.49,0:21:30.11,Default,MIKAZUKI,0,0,0,,Oda Nobunaga, who was one step \Naway from unifying the nation,
+Dialogue: 0,0:21:30.11,0:21:34.95,Default,MIKAZUKI,0,0,0,,was killed by his retainer, Akechi Mitsuhide, \Nin an event of huge historical magnitude.
+Dialogue: 0,0:21:34.95,0:21:39.21,Default,TSURUMARU,0,0,0,,I can't believe we're sending them on \Na mission involving their former master.
+Dialogue: 0,0:21:39.75,0:21:45.09,Default,MIKAZUKI,0,0,0,,Master must have deemed it unavoidable.
+Dialogue: 0,0:21:45.47,0:21:48.30,Default,MIKAZUKI,0,0,0,,If they are to grow,
+Dialogue: 0,0:21:48.30,0:21:52.64,Default,MIKAZUKI,0,0,0,,they must face up to Oda Nobunaga's story.
+Dialogue: 0,0:21:58.27,0:22:00.84,Default,YAMANBAGIRI,0,0,0,,Our master has ordered us to sortie.
+Dialogue: 0,0:22:02.48,0:22:04.03,Default,YAMANBAGIRI,0,0,0,,Our destination...
+Dialogue: 0,0:22:04.43,0:22:07.12,Default,YAMANBAGIRI,0,0,0,,Honnoji Temple in Taisho 10, 1582.
+

@@ -1,0 +1,324 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Show_Title,Times New Roman,27,&H00FBF5F9,&H000000FF,&H00DFF0FD,&H50000000,-1,0,0,0,110,110,0,0,1,1,1,8,10,10,18,1
+Style: Settings,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,8,10,10,18,1
+Style: Episode_Title,Times New Roman,15,&H00000000,&H000000FF,&H00D6D6D4,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,2,446,22,114,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.80,0:00:08.57,Main,FUDOU,0,0,0,,Huh?
+Dialogue: 0,0:00:10.72,0:00:12.38,Main,FUDOU,0,0,0,,What's this thing?
+Dialogue: 0,0:00:13.13,0:00:15.34,Main,TSURUMARU,0,0,0,,That's an earthworm.
+Dialogue: 0,0:00:15.80,0:00:17.72,Main,TSURUMARU,0,0,0,,They work wonders for soil.
+Dialogue: 0,0:00:18.11,0:00:21.35,Main,FUDOU,0,0,0,,Wow, even though they're so tiny?
+Dialogue: 0,0:00:21.78,0:00:25.89,Flashback,FUDOU,0,0,0,,You and I were both swords \Nbeloved by Lord Nobunaga!
+Dialogue: 0,0:00:27.48,0:00:28.86,Main,YAGEN,0,0,0,,He's having fun.
+Dialogue: 0,0:00:29.57,0:00:30.89,Main,YAGEN,0,0,0,,Fudou Yukimitsu, I mean.
+Dialogue: 0,0:00:31.69,0:00:32.32,Main,SOUZA,0,0,0,,Yes.
+Dialogue: 0,0:00:32.32,0:00:34.28,Main,FUDOU,0,0,0,,Works wonders, apparently!
+Dialogue: 0,0:00:35.28,0:00:37.69,Main,SOUZA,0,0,0,,We both served the same master,
+Dialogue: 0,0:00:38.13,0:00:40.37,Main,SOUZA,0,0,0,,and yet we are so different.
+Dialogue: 0,0:00:42.19,0:00:43.59,Main,YAGEN,0,0,0,,That's how it goes.
+Dialogue: 0,0:00:57.43,0:01:00.26,Show_Title,TITLECARD,0,0,0,,{\fad(575,625)\c&HFBF5F9&}T{\c&HF9F4F1&}o{\c&HF6F3E9&}u{\c&HF4F2E0&}k{\c&HF1F1D8&}e{\c&HEFF0D0&}n{\c&HECEFC8&} {\c&HEAEEBF&}R{\c&HE7EDB7&}a{\c&HE7EDB7&}n{\c&HEAEEBF&}b{\c&HECEFC8&}u{\c&HEFF0D0&} {\c&HF1F1D8&}-{\c&HF4F2E0&}K{\c&HF6F3E9&}a{\c&HF9F4F1&}i{\c&HFBF5F9&}-
+Dialogue: 0,0:02:15.67,0:02:18.92,Episode_Title,EPTITLE,0,0,0,,{\fad(350,450)\pos(118,260)}Episode Two\NThe Stories that Tell
+Dialogue: 0,0:02:15.92,0:02:17.84,Main - Top,FUDOU,0,0,0,,Whoa, awesome!
+Dialogue: 0,0:02:18.20,0:02:20.09,Main - Top,FUDOU,0,0,0,,Is this all gonna be dinner?
+Dialogue: 0,0:02:20.52,0:02:24.98,Main,KASEN,0,0,0,,Fudou Yukimitsu. This is your first time \Non kitchen duty, is it not?
+Dialogue: 0,0:02:24.98,0:02:29.10,Main,FUDOU,0,0,0,,Yeah, I never cooked when I was a sword.
+Dialogue: 0,0:02:30.87,0:02:33.11,Main,KASEN,0,0,0,,Start by learning how to peel the vegetables.
+Dialogue: 0,0:02:33.67,0:02:36.84,Main,KASEN,0,0,0,,Have Sayo teach you the basics.
+Dialogue: 0,0:02:37.48,0:02:39.86,Main,FUDOU,0,0,0,,Help me out, Sayo Samonji.
+Dialogue: 0,0:02:48.66,0:02:50.15,Main,YAMABUSHI,0,0,0,,Muscles!
+Dialogue: 0,0:02:50.15,0:02:52.63,Main,YAMABUSHI,0,0,0,,More muscles!
+Dialogue: 0,0:03:00.35,0:03:03.97,Main,YAMABUSHI,0,0,0,,You need to build muscle if you wish \Nto serve as Attendant, brother!
+Dialogue: 0,0:03:08.95,0:03:10.41,Main,YAMABUSHI,0,0,0,,Hasebe-dono.
+Dialogue: 0,0:03:11.52,0:03:13.55,Main,HASEBE,0,0,0,,Yamanbagiri Kunihiro.
+Dialogue: 0,0:03:13.55,0:03:15.94,Main,HASEBE,0,0,0,,I hear our master appointed you Attendant.
+Dialogue: 0,0:03:17.94,0:03:20.54,Main,HASEBE,0,0,0,,First, let me congratulate you.
+Dialogue: 0,0:03:20.54,0:03:23.94,Main,HASEBE,0,0,0,,But being Attendant is a big responsibility...
+Dialogue: 0,0:03:23.94,0:03:25.54,Main,YAMANBAGIRI,0,0,0,,What do you think, Hasebe?
+Dialogue: 0,0:03:25.54,0:03:26.45,Main,HASEBE,0,0,0,,About what?
+Dialogue: 0,0:03:27.93,0:03:32.46,Main,YAMANBAGIRI,0,0,0,,I really don't think I'm fit \Nto be Attendant Sword.
+Dialogue: 0,0:03:32.46,0:03:35.16,Main,YAMANBAGIRI,0,0,0,,I'm sure you guys feel the same way.
+Dialogue: 0,0:03:38.87,0:03:42.72,Main,HASEBE,0,0,0,,We'll comply with Master's decisions.
+Dialogue: 0,0:03:44.99,0:03:49.72,Main,HASEBE,0,0,0,,Follow your orders. So long as Master \Nhas appointed you Attendant,
+Dialogue: 0,0:03:49.72,0:03:53.73,Main,HASEBE,0,0,0,,living up to expectations \Nis the least you can do.
+Dialogue: 0,0:03:54.23,0:03:56.34,Main,YAMABUSHI,0,0,0,,Aye, this too is training.
+Dialogue: 0,0:03:56.34,0:04:00.31,Main,YAMABUSHI,0,0,0,,You can do this, brother. I guarantee it.
+Dialogue: 0,0:04:00.31,0:04:02.99,Main,DOUDANUKI,0,0,0,,Complaining right off the bat isn't gonna help.
+Dialogue: 0,0:04:02.99,0:04:06.52,Main,DOUDANUKI,0,0,0,,If you've got time to think, \Nyou've got time to train.
+Dialogue: 0,0:04:08.54,0:04:12.00,Main,YAMABUSHI,0,0,0,,Why don't you join us, Hasebe-dono?
+Dialogue: 0,0:04:12.51,0:04:13.95,Main,HASEBE,0,0,0,,Huh? Uh...
+Dialogue: 0,0:04:13.95,0:04:15.84,Main,YAMABUSHI,0,0,0,,Let us go!
+Dialogue: 0,0:04:15.84,0:04:18.99,Main,YAMABUSHI,0,0,0,,Come, come! Come on, now!
+Dialogue: 0,0:04:15.84,0:04:19.46,Main,HASEBE,0,0,0,,Hang on! I never said I'd join!
+Dialogue: 0,0:04:24.34,0:04:26.51,Main,MIDARE,0,0,0,,Let's eat!
+Dialogue: 0,0:04:29.15,0:04:30.88,Main,JIROU,0,0,0,,This is some good broth.
+Dialogue: 0,0:04:30.88,0:04:34.94,Main,TAROU,0,0,0,,I believe Kasen Kanesada's team \Nwas on kitchen duty today.
+Dialogue: 0,0:04:35.47,0:04:38.44,Main,FUDOU,0,0,0,,I made the miso soup. Isn't it delicious?
+Dialogue: 0,0:04:38.44,0:04:40.87,Main,SAYO,0,0,0,,I did most of the work, though.
+Dialogue: 0,0:04:40.87,0:04:43.55,Main,AIZEN,0,0,0,,Well, it doesn't matter \Nas long as it fills me up.
+Dialogue: 0,0:04:56.15,0:04:58.48,Main,TSURUMARU,0,0,0,,Oh, someone's already here.
+Dialogue: 0,0:05:07.05,0:05:10.85,Main,TSURUMARU,0,0,0,,Beautiful moon tonight. \NIt'd be a waste to sleep through it.
+Dialogue: 0,0:05:14.84,0:05:18.31,Main,TSURUMARU,0,0,0,,If you'd told me I'd be sitting here \Ndrinking under the night sky,
+Dialogue: 0,0:05:18.72,0:05:21.13,Main,TSURUMARU,0,0,0,,I never would've believed it back then.
+Dialogue: 0,0:05:21.62,0:05:23.82,Main,TSURUMARU,0,0,0,,This world is full of surprises.
+Dialogue: 0,0:05:29.52,0:05:31.45,Main,OOKURIKARA,0,0,0,,I'm not here to make friends.
+Dialogue: 0,0:05:57.60,0:05:58.80,Main,SOUZA,0,0,0,,What's happening?
+Dialogue: 0,0:06:22.23,0:06:23.94,Main,SAYO,0,0,0,,What's the matter?
+Dialogue: 0,0:06:23.94,0:06:26.80,Main,SOUZA,0,0,0,,Oh, it's nothing.
+Dialogue: 0,0:06:40.16,0:06:41.64,Main,YAGEN,0,0,0,,From the looks of it,
+Dialogue: 0,0:06:41.64,0:06:44.11,Main,YAGEN,0,0,0,,you had another bad dream?
+Dialogue: 0,0:06:44.56,0:06:45.57,Main,SOUZA,0,0,0,,Yes...
+Dialogue: 0,0:06:46.80,0:06:47.87,Main,YAGEN,0,0,0,,Are you okay?
+Dialogue: 0,0:06:48.93,0:06:50.87,Main,SOUZA,0,0,0,,I don't know...
+Dialogue: 0,0:06:51.28,0:06:53.53,Main,ICHIGO,0,0,0,,You seem pale.
+Dialogue: 0,0:06:54.26,0:06:56.03,Main,ICHIGO,0,0,0,,Is something bothering you?
+Dialogue: 0,0:06:59.37,0:07:01.17,Main,ICHIGO,0,0,0,,A dream?
+Dialogue: 0,0:07:02.01,0:07:04.25,Main,ICHIGO,0,0,0,,I'm just guessing,
+Dialogue: 0,0:07:04.25,0:07:06.96,Main,ICHIGO,0,0,0,,but that dream may be based on your story.
+Dialogue: 0,0:07:07.39,0:07:08.84,Main,SOUZA,0,0,0,,My... story?
+Dialogue: 0,0:07:09.21,0:07:12.12,Main,ICHIGO,0,0,0,,Yes. Your story as a sword.
+Dialogue: 0,0:07:12.12,0:07:15.95,Main,ICHIGO,0,0,0,,Our past memories, and our foundation.
+Dialogue: 0,0:07:17.07,0:07:21.44,Main,ICHIGO,0,0,0,,Everyone in this Citadel has their own story.
+Dialogue: 0,0:07:24.23,0:07:25.94,Main,YAGEN,0,0,0,,Hey, what's up?
+Dialogue: 0,0:07:26.28,0:07:27.44,Main,GOKOTAI,0,0,0,,S-Sorry!
+Dialogue: 0,0:07:27.72,0:07:29.59,Main,GOKOTAI,0,0,0,,You were having a serious discussion.
+Dialogue: 0,0:07:29.59,0:07:30.94,Main,ICHIGO,0,0,0,,It's fine.
+Dialogue: 0,0:07:34.33,0:07:36.95,Main,ICHIGO,0,0,0,,These tigers are important to Gokotai.
+Dialogue: 0,0:07:36.95,0:07:40.09,Main,ICHIGO,0,0,0,,And I'm sure they're a part of his story.
+Dialogue: 0,0:07:40.53,0:07:44.46,Main,ICHIGO,0,0,0,,Just as Gokotai needs his tigers, Souza,
+Dialogue: 0,0:07:45.25,0:07:49.46,Main,ICHIGO,0,0,0,,your dream may be something \Nnecessary for you.
+Dialogue: 0,0:07:49.83,0:07:52.47,Main,NAMEZUO,0,0,0,,Ichi-nii. We're ready to go.
+Dialogue: 0,0:07:53.19,0:07:54.97,Main,ICHIGO,0,0,0,,Thank you, Namazuo.
+Dialogue: 0,0:07:55.39,0:07:56.41,Main,YAGEN,0,0,0,,A mission?
+Dialogue: 0,0:07:56.97,0:07:59.92,Main,ICHIGO,0,0,0,,Master's orders. We'll be going now.
+Dialogue: 0,0:08:00.47,0:08:04.48,Main,TSURUMARU,0,0,0,,Leave this to me. \NI'll take point and set the table.
+Dialogue: 0,0:08:07.81,0:08:10.38,Main,FUDOU,0,0,0,,You going somewhere, Sayo?
+Dialogue: 0,0:08:10.38,0:08:12.99,Main,FUDOU,0,0,0,,I thought we were going \Nfishing together today.
+Dialogue: 0,0:08:13.45,0:08:15.49,Main,SAYO,0,0,0,,We have a mission.
+Dialogue: 0,0:08:16.09,0:08:17.54,Main,FUDOU,0,0,0,,A mission?
+Dialogue: 0,0:08:17.54,0:08:20.51,Main,FUDOU,0,0,0,,Oh, the defending history thing?
+Dialogue: 0,0:08:20.51,0:08:22.50,Main,FUDOU,0,0,0,,Take me with you.
+Dialogue: 0,0:08:22.87,0:08:25.50,Main,YAMANBAGIRI,0,0,0,,You sober up first.
+Dialogue: 0,0:08:25.97,0:08:28.00,Main,FUDOU,0,0,0,,Come on, what's the big deal?
+Dialogue: 0,0:08:28.65,0:08:30.30,Main,YAMANBAGIRI,0,0,0,,This isn't fun and games.
+Dialogue: 0,0:08:31.12,0:08:32.91,Main,YAMANBAGIRI,0,0,0,,They're setting off for battle.
+Dialogue: 0,0:08:35.30,0:08:37.30,Settings,SIGN,0,0,0,,{\blur2}Battle of Okehazama, 1560
+Dialogue: 0,0:08:36.03,0:08:37.75,Main,YAMANBAGIRI,0,0,0,,We Sword Warriors...
+Dialogue: 0,0:08:37.75,0:08:38.97,Main,URASHIMA,0,0,0,,I'm cutting you down!
+Dialogue: 0,0:08:39.66,0:08:43.68,Main,YAMANBAGIRI,0,0,0,,...jump to various places and eras \Nand fight to defend history.
+Dialogue: 0,0:08:44.60,0:08:46.35,Settings,SIGN,0,0,0,,{\blur2}Battle of Toba-Fushimi, 1868
+Dialogue: 0,0:08:44.60,0:08:48.23,Main,YAMANBAGIRI,0,0,0,,The historical revisionists \Nare plotting to alter history.
+Dialogue: 0,0:08:46.35,0:08:47.72,Main - Top,JIROU,0,0,0,,Take that!
+Dialogue: 0,0:08:48.23,0:08:53.90,Main,YAMANBAGIRI,0,0,0,,The Time Retrograde Army they control \Ncan appear anytime, anywhere.
+Dialogue: 0,0:08:52.28,0:08:53.37,Main - Top,AOE,0,0,0,,There!
+Dialogue: 0,0:08:53.37,0:08:54.35,Main - Top,KASHU,0,0,0,,Come on!
+Dialogue: 0,0:08:54.33,0:08:57.96,Main,YAMANBAGIRI,0,0,0,,We have no idea why they \Nwant to change history.
+Dialogue: 0,0:08:55.61,0:08:57.32,Settings,SIGN,0,0,0,,{\blur2}Battle of Atsukashiyama, 1189
+Dialogue: 0,0:08:58.32,0:09:03.54,Main,YAMANBAGIRI,0,0,0,,But our master manifested us \Nto defend that history.
+Dialogue: 0,0:09:10.29,0:09:11.80,Settings,SIGN,0,0,0,,{\blur2}Ikedaya Incident, 1864
+Dialogue: 0,0:09:11.80,0:09:17.67,Main,YAMANGBAGIRI,0,0,0,,As such, defending history \Nis what makes us who we are.
+Dialogue: 0,0:09:19.97,0:09:21.52,Main,YAMANGBAGIRI,0,0,0,,Never forget that.
+Dialogue: 0,0:09:28.27,0:09:29.55,Main,MIDARE,0,0,0,,What's wrong?
+Dialogue: 0,0:09:30.88,0:09:32.14,Main,FUDOU,0,0,0,,Oh, Midare.
+Dialogue: 0,0:09:32.14,0:09:36.11,Main,MIDARE,0,0,0,,Are you feeling down because \NYamanbagiri-san scolded you?
+Dialogue: 0,0:09:36.44,0:09:39.62,Main,FUDOU,0,0,0,,That's not it. It's just...
+Dialogue: 0,0:09:40.39,0:09:44.62,Main,FUDOU,0,0,0,,I still don't really understand \Nwhat it means to defend history.
+Dialogue: 0,0:09:45.83,0:09:47.19,Main,MIDARE,0,0,0,,Don't worry.
+Dialogue: 0,0:09:48.89,0:09:51.12,Main,MIDARE,0,0,0,,You'll figure it out eventually.
+Dialogue: 0,0:09:53.00,0:09:55.51,Settings,SIGN,0,0,0,,{\blur2}The Winter Siege of Osaka, 1614
+Dialogue: 0,0:09:55.84,0:09:58.40,Main,TOKUGAWASOLDIER,0,0,0,,Good. That hit the main keep.
+Dialogue: 0,0:09:58.40,0:10:01.72,Main,TOKUGAWASOLDIER,0,0,0,,The Toyotomis must be trembling in fear now.
+Dialogue: 0,0:10:02.76,0:10:04.10,Main,TOKUGAWASOLDIER,0,0,0,,Who are they?!
+Dialogue: 0,0:10:10.00,0:10:12.15,Main,SHOKUDAIKIRI,0,0,0,,How's the Time Retrograde Army looking?
+Dialogue: 0,0:10:12.15,0:10:14.65,Main,TSURUMARU,0,0,0,,They appear to be attacking \Nthe Tokugawa base camp.
+Dialogue: 0,0:10:14.65,0:10:18.16,Main,NAMAZUO,0,0,0,,Attacking the great Tokugawa Ieyasu?
+Dialogue: 0,0:10:18.16,0:10:20.66,Main,NAMAZUO,0,0,0,,Our enemy sure has some bold ideas.
+Dialogue: 0,0:10:20.66,0:10:24.41,Main,SAYO,0,0,0,,It doesn't matter. We'll simply \Nkill whoever we're up against.
+Dialogue: 0,0:10:27.17,0:10:28.23,Main,ICHIGO,0,0,0,,Let's go.
+Dialogue: 0,0:10:31.23,0:10:33.00,Main,NAMAZUO,0,0,0,,Say, Ichi-nii.
+Dialogue: 0,0:10:33.61,0:10:38.01,Main,NAMAZUO,0,0,0,,This castle has significant ties \Nto our former master, right?
+Dialogue: 0,0:10:39.08,0:10:43.16,Main,ICHIGO,0,0,0,,Yes. We once belonged to \Nthe Toyotomi clan, after all.
+Dialogue: 0,0:10:44.16,0:10:48.64,Main,NAMAZUO,0,0,0,,We were burned to a crisp here. \NIf we can stop that...
+Dialogue: 0,0:10:48.64,0:10:49.51,Main,ICHIGO,0,0,0,,Stop it.
+Dialogue: 0,0:10:50.96,0:10:53.08,Main,ICHIGO,0,0,0,,That would make us the same as the enemy.
+Dialogue: 0,0:10:59.99,0:11:04.16,Main,NAMAZUO,0,0,0,,I get it. I won't look back on the past.
+Dialogue: 0,0:11:09.35,0:11:11.33,Main,SHOKUDAIKIRI,0,0,0,,It's our moment to shine.
+Dialogue: 0,0:11:12.17,0:11:13.92,Main,SHOKUDAIKIRI,0,0,0,,Let's make it cool!
+Dialogue: 0,0:11:14.44,0:11:16.92,Main,SAYO,0,0,0,,Who do I need to kill?
+Dialogue: 0,0:11:16.92,0:11:19.51,Main,NAMAZUO,0,0,0,,Entering combat.
+Dialogue: 0,0:11:19.51,0:11:22.93,Main,TSURUMARU,0,0,0,,The stage is set!
+Dialogue: 0,0:11:23.60,0:11:25.00,Main,ICHIGO,0,0,0,,I am Ichigo Hitofuri.
+Dialogue: 0,0:11:25.87,0:11:26.69,Main,ICHIGO,0,0,0,,Here I come!
+Dialogue: 0,0:11:29.96,0:11:32.81,Main,KOUSETSU,0,0,0,,Is there no path to peace?
+Dialogue: 0,0:11:38.16,0:11:40.78,Main,KOUSETSU,0,0,0,,Itabeoka Kousetsusai...
+Dialogue: 0,0:11:41.49,0:11:45.45,Main,KOUSETSU,0,0,0,,I really cannot bring myself to fight here.
+Dialogue: 0,0:11:47.03,0:11:47.99,Main,SAYO,0,0,0,,Kousetsu-niisama!
+Dialogue: 0,0:11:47.99,0:11:48.58,Main,KOUSETSU,0,0,0,,Sayo!
+Dialogue: 0,0:11:57.09,0:11:59.59,Main,SHOKUDAIKIRI,0,0,0,,Is everyone all right?
+Dialogue: 0,0:11:59.59,0:12:00.50,Main,ICHIGO,0,0,0,,Yes.
+Dialogue: 0,0:12:00.50,0:12:01.67,Main,TSURUMARU,0,0,0,,I'm fine, too.
+Dialogue: 0,0:12:02.05,0:12:05.05,Main,NAMAZUO,0,0,0,,Huh? Where are Kousetsu-san and Sayo-chan?
+Dialogue: 0,0:12:08.11,0:12:09.17,Main,NAMAZUO,0,0,0,,Sayo-chan!
+Dialogue: 0,0:12:10.25,0:12:13.31,Main,KOUSETSU,0,0,0,,Sayo was wounded trying to protect me.
+Dialogue: 0,0:12:13.71,0:12:15.44,Main,NAMAZUO,0,0,0,,That cut looks deep.
+Dialogue: 0,0:12:16.12,0:12:18.82,Main,ICHIGO,0,0,0,,Shokudaikiri-san, please tend to Sayo!
+Dialogue: 0,0:12:28.73,0:12:32.79,Main,ICHIGO,0,0,0,,No need to worry. Sayo will be all right.
+Dialogue: 0,0:12:40.98,0:12:43.17,Main,ICHIGO,0,0,0,,I reported this to Master.
+Dialogue: 0,0:12:45.68,0:12:48.20,Main,NAMAZUO,0,0,0,,I'm glad the injuries weren't too serious.
+Dialogue: 0,0:12:49.28,0:12:53.18,Main,KOUSETSU,0,0,0,,Sayo... All because \NI wasn't thinking straight...
+Dialogue: 0,0:12:53.64,0:12:54.81,Main,YAMANBAGIRI,0,0,0,,What happened?
+Dialogue: 0,0:12:56.12,0:13:00.44,Main,KOUSETSU,0,0,0,,That place was where my former \Nmaster, Itabeoka Kousetsusai,
+Dialogue: 0,0:13:00.91,0:13:05.03,Main,KOUSETSU,0,0,0,,worked on peace negotiations \Nas a retainer of the Toyotomi clan.
+Dialogue: 0,0:13:05.59,0:13:08.65,Main,KOUSETSU,0,0,0,,I wasn't sure if I could \Nstain that place with blood.
+Dialogue: 0,0:13:08.65,0:13:12.54,Main,KOUSETSU,0,0,0,,The Time Retrograde Army \Ntook advantage of my hesitation...
+Dialogue: 0,0:13:12.92,0:13:15.13,Main,YAGEN,0,0,0,,But Sayo saved you?
+Dialogue: 0,0:13:15.67,0:13:17.54,Main,KOUSETSU,0,0,0,,Yes. But...
+Dialogue: 0,0:13:18.29,0:13:22.55,Main,KOUSETSU,0,0,0,,I wish I could've been wounded instead.
+Dialogue: 0,0:13:24.55,0:13:28.05,Main,HASEBE,0,0,0,,The more you blame yourself, \Nthe sadder it'll make Sayo.
+Dialogue: 0,0:13:28.65,0:13:32.68,Main,ICHIGO,0,0,0,,This is my responsibility as captain. \NI didn't make the right decisions.
+Dialogue: 0,0:13:33.00,0:13:38.25,Main,HASEBE,0,0,0,,No need to apologize. \NOur master manifested us to fight.
+Dialogue: 0,0:13:38.96,0:13:44.92,Main,HASEBE,0,0,0,,In battle, neither victory \Nnor safety is guaranteed.
+Dialogue: 0,0:13:55.98,0:13:59.46,Main,SAYO,0,0,0,,Revenge... I must have my revenge...
+Dialogue: 0,0:14:04.40,0:14:09.22,Main,KOUSETSU,0,0,0,,From time to time, the stories \Nof our past return to torment us.
+Dialogue: 0,0:14:09.84,0:14:14.67,Main,KOUSETSU,0,0,0,,My former master tried to bring \Npeace in an era of conflict.
+Dialogue: 0,0:14:15.40,0:14:19.23,Main,KOUSETSU,0,0,0,,My soul has inherited his will.
+Dialogue: 0,0:14:21.84,0:14:28.84,Main,KOUSETSU,0,0,0,,Sayo's former owner lost his mother \Nto bandits as a young child.
+Dialogue: 0,0:14:31.18,0:14:35.24,Main,KOUSETSU,0,0,0,,He spent years looking for \Nhis mother's killer, found him,
+Dialogue: 0,0:14:35.24,0:14:38.20,Main,KOUSETSU,0,0,0,,and exacted his revenge.
+Dialogue: 0,0:14:39.25,0:14:44.75,Main,KOUSETSU,0,0,0,,That thirst for revenge now resides \Nin Sayo's tiny body with nowhere to go.
+Dialogue: 0,0:14:45.84,0:14:47.63,Main,SOUZA,0,0,0,,I understand that.
+Dialogue: 0,0:14:47.63,0:14:50.26,Main,SOUZA,0,0,0,,But, regardless of our past,
+Dialogue: 0,0:14:50.80,0:14:55.08,Main,SOUZA,0,0,0,,we must fight in order to defend history.
+Dialogue: 0,0:14:56.63,0:15:01.48,Main,SOUZA,0,0,0,,Although it might not sound very convincing \Ncoming from me, a mere decoration.
+Dialogue: 0,0:15:02.08,0:15:04.98,Main,KOUSETSU,0,0,0,,We are all struggling \Nwith something, aren't we?
+Dialogue: 0,0:15:06.09,0:15:08.25,Main,KOUSETSU,0,0,0,,You look so agonized.
+Dialogue: 0,0:15:09.25,0:15:12.27,Main,KOUSETSU,0,0,0,,I won't ask you to smile, but please,
+Dialogue: 0,0:15:12.27,0:15:16.28,Main,KOUSETSU,0,0,0,,let us try to look like respectful \Nolder brothers, at least in front of Sayo.
+Dialogue: 0,0:15:21.69,0:15:23.88,Main,FUDOU,0,0,0,,Stories, huh?
+Dialogue: 0,0:15:30.29,0:15:33.69,Main,YAMANBAGIRI,0,0,0,,We will hereby begin our council of war.
+Dialogue: 0,0:15:34.16,0:15:35.80,Main,YAMANBAGIRI,0,0,0,,Or so I'd like to say, but...
+Dialogue: 0,0:15:36.35,0:15:37.31,Main,YAMANBAGIRI,0,0,0,,You!
+Dialogue: 0,0:15:37.31,0:15:38.81,Main,YAMANBAGIRI,0,0,0,,And you!
+Dialogue: 0,0:15:39.35,0:15:43.87,Main,YAMANBAGIRI,0,0,0,,Shape up, will you? \NThis is an important strategy meeting.
+Dialogue: 0,0:15:45.88,0:15:48.54,Main,MIKAZUKI,0,0,0,,Oh, my tea stalk stood up.
+Dialogue: 0,0:15:48.54,0:15:50.32,Main,MIKAZUKI,0,0,0,,A good omen.
+Dialogue: 0,0:15:50.75,0:15:52.96,Main,TSURUMARU,0,0,0,,Nah, when that happens,
+Dialogue: 0,0:15:52.96,0:15:56.67,Main,TSURUMARU,0,0,0,,you need to drink the tea without anyone \Nfinding out about it for good luck.
+Dialogue: 0,0:15:57.55,0:15:59.75,Main,YAMANBAGIRI,0,0,0,,Can you take this a bit more seriously?
+Dialogue: 0,0:15:59.75,0:16:01.83,Main,TSURUMARU,0,0,0,,I'm as serious as can be.
+Dialogue: 0,0:16:02.49,0:16:05.83,Main,TSURUMARU,0,0,0,,But calm and composure is just as important.
+Dialogue: 0,0:16:06.32,0:16:08.34,Main,HASEBE,0,0,0,,Please move on.
+Dialogue: 0,0:16:08.84,0:16:12.12,Main,TSURUMARU,0,0,0,,First, let's hear about the other day's battle.
+Dialogue: 0,0:16:12.56,0:16:13.24,Main,ICHIGO,0,0,0,,Sure.
+Dialogue: 0,0:16:14.20,0:16:16.59,Main,ICHIGO,0,0,0,,When we deployed at the Winter Siege of Osaka,
+Dialogue: 0,0:16:17.03,0:16:19.92,Main,ICHIGO,0,0,0,,the enemy's main force led a \Nconcentrated attack on Kousetsu.
+Dialogue: 0,0:16:20.35,0:16:23.96,Main,ICHIGO,0,0,0,,When they cornered him, \NSayo was wounded trying to protect him.
+Dialogue: 0,0:16:24.51,0:16:25.96,Main,HASEBE,0,0,0,,That makes no sense.
+Dialogue: 0,0:16:25.96,0:16:29.44,Main,HASEBE,0,0,0,,You should've been able to handle the \Nenemies of that era with no problem.
+Dialogue: 0,0:16:29.74,0:16:35.41,Main,TSURUMARU,0,0,0,,We're growing in strength. \NThe enemy must be responding in kind.
+Dialogue: 0,0:16:36.04,0:16:39.91,Main,ICHIGO,0,0,0,,So the Time Retrograde Army is growing \Nstronger through battle, as well?
+Dialogue: 0,0:16:40.24,0:16:45.92,Main,TSURUMARU,0,0,0,,From their standpoint, we get in their way \Nevery time they try to alter history.
+Dialogue: 0,0:16:46.67,0:16:51.92,Main,HASEBE,0,0,0,,It wouldn't be strange if they started \Ntaking measures to counter us.
+Dialogue: 0,0:16:51.92,0:16:55.93,Main,DOUDANUKI,0,0,0,,That's fine by us. \NWe'll just grow even stronger.
+Dialogue: 0,0:16:58.19,0:17:01.43,Main,MIKAZUKI,0,0,0,,What do you say, Attendant?
+Dialogue: 0,0:17:07.60,0:17:11.80,Main,YAMANBAGIRI,0,0,0,,We need to investigate the change \Nin the enemy's capabilities.
+Dialogue: 0,0:17:12.58,0:17:15.03,Main,YAMANBAGIRI,0,0,0,,We'll send expedition teams to various eras—
+Dialogue: 0,0:17:15.96,0:17:17.41,Main,SHOKUDAIKIRI,0,0,0,,Kept you waiting!
+Dialogue: 0,0:17:17.96,0:17:21.91,Main,SHOKUDAIKIRI,0,0,0,,I figured tea alone wouldn't be enough, \Nso I prepared some snacks.
+Dialogue: 0,0:17:23.43,0:17:25.91,Main,SHOKUDAIKIRI,0,0,0,,Mitsutada's special ohagi, made by yours truly.
+Dialogue: 0,0:17:27.75,0:17:28.37,Main,SHOKUDAIKIRI,0,0,0,,Now...
+Dialogue: 0,0:17:28.96,0:17:30.05,Main,SHOKUDAIKIRI,0,0,0,,Eat up.
+Dialogue: 0,0:17:35.47,0:17:38.47,Main,MIKAZUKI,0,0,0,,Yes, this is pretty good.
+Dialogue: 0,0:17:38.84,0:17:42.04,Main,TSURUMARU,0,0,0,,That's my Mitsu-boy. He gets hospitality.
+Dialogue: 0,0:17:42.04,0:17:44.64,Main,HASEBE,0,0,0,,Take this seriously, you guys.
+Dialogue: 0,0:17:44.64,0:17:46.30,Main,MIKAZUKI,0,0,0,,What's the problem?
+Dialogue: 0,0:17:46.30,0:17:50.48,Main,MIKAZUKI,0,0,0,,Looking all serious isn't going to \Nhelp us find a solution right away.
+Dialogue: 0,0:17:51.03,0:17:53.72,Main,TSURUMARU,0,0,0,,You really speak my language, Mikazuki.
+Dialogue: 0,0:17:53.72,0:17:56.23,Main,MIKAZUKI,0,0,0,,Why don't you have one?
+Dialogue: 0,0:17:56.23,0:17:57.87,Main,TSURUMARU,0,0,0,,If you don't want it,
+Dialogue: 0,0:17:57.87,0:18:00.03,Main,TSURUMARU,0,0,0,,I'll take it.
+Dialogue: 0,0:18:07.63,0:18:10.54,Main,HASEBE,0,0,0,,Eavesdropping isn't very nice.
+Dialogue: 0,0:18:12.40,0:18:13.13,Main,FUDOU,0,0,0,,Hic.
+Dialogue: 0,0:18:14.44,0:18:16.76,Main,YAMANBAGIRI,0,0,0,,Are you drunk again?
+Dialogue: 0,0:18:16.76,0:18:17.55,Main,FUDOU,0,0,0,,Listen.
+Dialogue: 0,0:18:18.07,0:18:21.30,Main,FUDOU,0,0,0,,If you're going on an expedition, \Ntake me with you.
+Dialogue: 0,0:18:21.83,0:18:22.60,Main,YAMANBAGIRI,0,0,0,,What?
+Dialogue: 0,0:18:22.88,0:18:24.90,Main,FUDOU,0,0,0,,We can go to any time period we want, right?
+Dialogue: 0,0:18:24.90,0:18:28.73,Main,FUDOU,0,0,0,,That means I can see Nobunaga again!
+Dialogue: 0,0:18:31.23,0:18:33.48,Main,SHOKUDAIKIRI,0,0,0,,I don't know about that.
+Dialogue: 0,0:18:33.79,0:18:35.98,Main,FUDOU,0,0,0,,Come on! Take me with you!
+Dialogue: 0,0:18:36.61,0:18:39.04,Main,TSURUMARU,0,0,0,,You'll see Oda Nobunaga, and then what?
+Dialogue: 0,0:18:40.04,0:18:42.47,Main,FUDOU,0,0,0,,That man treated me very well.
+Dialogue: 0,0:18:43.20,0:18:48.45,Main,FUDOU,0,0,0,,And yet I couldn't protect him \Nin his final moments.
+Dialogue: 0,0:18:49.44,0:18:50.46,Main,FUDOU,0,0,0,,So I...
+Dialogue: 0,0:18:51.07,0:18:55.46,Main,HASEBE,0,0,0,,You still don't seem to \Nunderstand why we're here.
+Dialogue: 0,0:18:55.93,0:18:57.88,Main,FUDOU,0,0,0,,Yeah, I don't.
+Dialogue: 0,0:18:57.88,0:19:00.47,Main,FUDOU,0,0,0,,Why do we need to defend \Nhistory in the first place?
+Dialogue: 0,0:19:01.19,0:19:05.11,Main,FUDOU,0,0,0,,Why did Sayo have to fight and end up hurt?
+Dialogue: 0,0:19:05.11,0:19:06.93,Main,FUDOU,0,0,0,,I still don't get it.
+Dialogue: 0,0:19:07.83,0:19:12.98,Main,FUDOU,0,0,0,,And I get the feeling \NI won't until I see Nobunaga.
+Dialogue: 0,0:19:13.40,0:19:14.48,Main,HASEBE,0,0,0,,What?
+Dialogue: 0,0:19:15.23,0:19:18.48,Main,FUDOU,0,0,0,,I used to be Oda Nobunaga's sword.
+Dialogue: 0,0:19:19.09,0:19:22.21,Main,FUDOU,0,0,0,,After his death, I belonged to Mori Ranmaru.
+Dialogue: 0,0:19:22.93,0:19:27.14,Main,FUDOU,0,0,0,,How will I feel when I see \Ntheir history play out?
+Dialogue: 0,0:19:27.87,0:19:29.45,Main,FUDOU,0,0,0,,Until I know that,
+Dialogue: 0,0:19:29.88,0:19:34.25,Main,FUDOU,0,0,0,,I don't have the confidence to live \Nhere and fight alongside you all.
+Dialogue: 0,0:19:34.55,0:19:36.25,Main,HASEBE,0,0,0,,Yamanbagiri Kunihiro.
+Dialogue: 0,0:19:36.71,0:19:42.33,Main,HASEBE,0,0,0,,Give this newcomer a lesson on what it \Nmeans to be a member of this Citadel.
+Dialogue: 0,0:19:42.33,0:19:44.51,Main,HASEBE,0,0,0,,You know that's part of your job as Attendant.
+Dialogue: 0,0:19:45.36,0:19:46.51,Main,YAMANBAGIRI,0,0,0,,My apologies.
+Dialogue: 0,0:19:47.44,0:19:49.23,Main,HASEBE,0,0,0,,I'll be leaving now.
+Dialogue: 0,0:19:53.52,0:19:57.52,Main,FUDOU,0,0,0,,Nobunaga took care of you, too, didn't he?!
+Dialogue: 0,0:19:57.87,0:19:59.82,Main,FUDOU,0,0,0,,Hey, get back here!
+Dialogue: 0,0:20:03.97,0:20:06.61,Main,MIKAZUKI,0,0,0,,So much for a strategy meeting.
+Dialogue: 0,0:20:14.97,0:20:16.48,Main,YAMANBAGIRI,0,0,0,,Fudou Yukimitsu.
+Dialogue: 0,0:20:19.91,0:20:22.21,Main,FUDOU,0,0,0,,What, here to lecture me?
+Dialogue: 0,0:20:29.20,0:20:30.89,Main,FUDOU,0,0,0,,Want a drink, Manba-chan?
+Dialogue: 0,0:20:32.00,0:20:33.69,Main,YAMANBAGIRI,0,0,0,,No, I'll pass.
+Dialogue: 0,0:20:39.65,0:20:44.49,Main,FUDOU,0,0,0,,Look, I'm just grateful to Nobunaga \Nfor all the love he gave me.
+Dialogue: 0,0:20:45.04,0:20:49.36,Main,YAMANBAGIRI,0,0,0,,Even if you do see Oda Nobunaga, \Nyou won't get to save him.
+Dialogue: 0,0:20:49.36,0:20:51.09,Main,YAMANBAGIRI,0,0,0,,Because that's a part of history.
+Dialogue: 0,0:20:52.40,0:20:53.45,Main,FUDOU,0,0,0,,Tell me.
+Dialogue: 0,0:20:53.88,0:20:57.00,Main,FUDOU,0,0,0,,Why do we need to keep history the way it is?
+Dialogue: 0,0:20:57.65,0:20:59.00,Main,FUDOU,0,0,0,,Why is that?
+Dialogue: 0,0:20:59.51,0:21:03.96,Main,MIKAZUKI,0,0,0,,Perhaps because we are mere objects.
+Dialogue: 0,0:21:05.09,0:21:06.28,Main,YAMANBAGIRI,0,0,0,,Mikazuki...
+Dialogue: 0,0:21:07.73,0:21:10.58,Main,MIKAZUKI,0,0,0,,Objects exist to be used.
+Dialogue: 0,0:21:10.58,0:21:13.52,Main,MIKAZUKI,0,0,0,,And our master puts us to use.
+Dialogue: 0,0:21:14.01,0:21:17.52,Main,MIKAZUKI,0,0,0,,It just happens to be \Nthat it's to defend history.
+Dialogue: 0,0:21:17.83,0:21:24.03,Main,FUDOU,0,0,0,,Then what happens if I don't do that?
+Dialogue: 0,0:21:24.93,0:21:26.53,Main,MIKAZUKI,0,0,0,,Well...
+Dialogue: 0,0:21:26.91,0:21:28.51,Main,MIKAZUKI,0,0,0,,In that case...
+Dialogue: 0,0:21:33.84,0:21:36.73,Main,MIKAZUKI,0,0,0,,We'll have to cut you down.
+Dialogue: 0,0:21:40.16,0:21:45.29,Main,MIKAZUKI,0,0,0,,It is only natural that an object that \Ndoesn't fulfill its purpose is disposed of.
+Dialogue: 0,0:21:52.99,0:21:59.96,Main,MIKAZUKI,0,0,0,,But our master doesn't wish for any \Nof us in this Citadel to meet that fate.
+Dialogue: 0,0:22:01.57,0:22:08.35,Main,MIKAZUKI,0,0,0,,So why don't we spend another \Ncheerful day defending history?
+
