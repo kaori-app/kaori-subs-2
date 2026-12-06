@@ -1,0 +1,418 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: untitled
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Maiandra GD,50.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,10,10,100,1
+Style: ws default,Maiandra GD,55.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: ws up,Maiandra GD,75.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1.0,8,10,10,150,1
+Style: ws signs 1,HanyiSentyFoundation,90,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1.0,2,10,10,10,1
+Style: ws song lyrics,HanyiSentyPailouArch,65,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,95,1
+Style: ws song lyrics up,HanyiSentyPailouArch,65,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,8,10,10,95,1
+Style: wc gold,HanyiSentyPagoda,150.0,&H0052B6D8,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,10,10,80,1
+Style: red flame,HanyiSentyPagoda,100.0,&H001D4AD8,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: green flame,HanyiSentyPagoda,100.0,&H006CB45E,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: water,HanyiSentyPagoda,100.0,&H00F9BD61,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: explosion,HanyiSentyPagoda,100.0,&H0050E2F0,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: red flame2,HanyiSentyPagoda,100.0,&H001D4AD8,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: green flame2,HanyiSentyPagoda,100.0,&H006CB45E,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: water2,HanyiSentyPagoda,100.0,&H00F9BD61,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+Style: explosion2,HanyiSentyPagoda,100.0,&H0050E2F0,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:46.76,0:00:51.32,ws song lyrics,,0,0,0,,{\fade(500,500)}The flames of war suddenly ceases revealing
+Dialogue: 0,0:00:51.34,0:00:56.46,ws song lyrics,,0,0,0,,{\fade(500,500)}The miasma following the shadows
+Dialogue: 0,0:00:57.99,0:01:02.79,ws song lyrics,,0,0,0,,{\fade(500,500)}All sensations from every direction
+Dialogue: 0,0:01:02.81,0:01:07.55,ws song lyrics,,0,0,0,,{\fade(500,500)}Give rise to both fortune and disaster
+Dialogue: 0,0:01:09.27,0:01:14.03,ws song lyrics,,0,0,0,,{\fade(500,500)}The fog is filled with suffering
+Dialogue: 0,0:01:14.06,0:01:19.63,ws song lyrics,,0,0,0,,{\fade(500,500)}Which the hill forest was not lucky to escape from
+Dialogue: 0,0:01:20.41,0:01:25.37,ws song lyrics,,0,0,0,,{\fade(500,500)}The viscera all burnt up
+Dialogue: 0,0:01:25.40,0:01:30.85,ws song lyrics,,0,0,0,,{\fade(500,500)}The brief obituary able to endure the pity
+Dialogue: 0,0:01:31.82,0:01:34.45,ws song lyrics,,0,0,0,,{\fade(500,500)}Mindlessly telling a thousand lies
+Dialogue: 0,0:01:34.47,0:01:37.38,ws song lyrics,,0,0,0,,{\fade(500,500)}The impermanence of the Dao like the harmony of the dust and light
+Dialogue: 0,0:01:37.41,0:01:40.24,ws song lyrics,,0,0,0,,{\fade(500,500)}The virtuous thoughts rise and fall with one breath
+Dialogue: 0,0:01:40.26,0:01:42.55,ws song lyrics,,0,0,0,,{\fade(500,500)}Retribution divides the three realms for tasting
+Dialogue: 0,0:01:42.57,0:01:47.76,ws song lyrics,,0,0,0,,{\fade(500,500)}The vast Heaven and Earth, the dark sky and yellow earth are limitless
+Dialogue: 0,0:01:47.91,0:01:53.53,ws song lyrics,,0,0,0,,{\fade(500,500)}The cycle of reincarnation is like cause that is inherently without fear
+Dialogue: 0,0:01:53.55,0:01:59.36,ws song lyrics,,0,0,0,,{\fade(500,500)}Fate and nirvana take refuge in Buddhism and obscurity
+Dialogue: 0,0:01:59.39,0:02:04.66,ws song lyrics,,0,0,0,,{\fade(500,500)}Hoping that the world and the human heart are like a clear mirror
+Dialogue: 0,0:02:05.06,0:02:09.22,ws song lyrics,,0,0,0,,{\fade(500,500)}Hoping that the world
+Dialogue: 0,0:02:09.24,0:02:12.12,ws song lyrics,,0,0,0,,{\fade(500,0)}And the human heart are like a clear mirror
+Dialogue: 0,0:02:20.53,0:02:25.42,wc gold,,0,0,0,,{\fade(600,600)}Subbed By Yun
+Dialogue: 0,0:02:20.53,0:02:25.42,ws default,,0,0,0,,{\fade(600,600)} 【Episode 5】\N【The Barren Flame Tied Up】
+Dialogue: 0,0:03:02.90,0:03:06.99,ws default,,0,0,0,,Where am I?
+Dialogue: 0,0:03:26.51,0:03:28.26,ws default,,0,0,0,,How is it you again?!
+Dialogue: 0,0:03:29.43,0:03:30.80,ws default,,0,0,0,,What are you doing here?
+Dialogue: 0,0:03:32.72,0:03:34.80,ws default,,0,0,0,,Don't you know that there are demons all over the place here?
+Dialogue: 0,0:03:36.30,0:03:38.34,ws default,,0,0,0,,I...
+Dialogue: 0,0:03:39.63,0:03:41.72,ws default,,0,0,0,,I'm looking for Brother Xuan here
+Dialogue: 0,0:03:43.72,0:03:46.01,ws default,,0,0,0,,Right, where are Brother Xuan and Little Qilin?
+Dialogue: 0,0:03:52.22,0:03:53.68,ws default,,0,0,0,,Little Qilin?
+Dialogue: 0,0:03:56.14,0:03:58.88,ws default,,0,0,0,,Are you talking about that fellow Brother Xuan took along with him?
+Dialogue: 0,0:03:59.34,0:04:00.72,ws default,,0,0,0,,It is the Ancient Divine Beast Qilin?
+Dialogue: 0,0:04:02.05,0:04:02.55,ws default,,0,0,0,,Correct
+Dialogue: 0,0:04:05.64,0:04:08.05,ws default,,0,0,0,,You just said you were looking for Brother Xuan, so...?
+Dialogue: 0,0:04:08.97,0:04:10.22,ws default,,0,0,0,,You are infatuated with my Brother Xuan?
+Dialogue: 0,0:04:12.09,0:04:12.64,ws default,,0,0,0,,I'm not!
+Dialogue: 0,0:04:13.80,0:04:16.68,ws default,,0,0,0,,I attracted an illness three years ago, which made me lose my memory
+Dialogue: 0,0:04:17.30,0:04:19.18,ws default,,0,0,0,,I feel like I forgot something very important
+Dialogue: 0,0:04:20.30,0:04:22.18,ws default,,0,0,0,,Lately I always get the same dream
+Dialogue: 0,0:04:22.93,0:04:24.80,ws default,,0,0,0,,In my dream is also that little demon
+Dialogue: 0,0:04:26.05,0:04:27.68,ws default,,0,0,0,,It's that Little Qilin
+Dialogue: 0,0:04:27.68,0:04:30.43,ws default,,0,0,0,,If I can get to know more about that Little Qilin from Brother Xuan...
+Dialogue: 0,0:04:30.85,0:04:32.39,ws default,,0,0,0,,...then perhaps I can remember some things
+Dialogue: 0,0:04:34.14,0:04:36.18,ws default,,0,0,0,,I advise you to leave the mountains as early as possible
+Dialogue: 0,0:04:37.47,0:04:39.84,ws default,,0,0,0,,There are countless of demons that want to capture it
+Dialogue: 0,0:04:43.05,0:04:44.59,ws default,,0,0,0,,And with your petite build...
+Dialogue: 0,0:04:45.68,0:04:48.59,ws default,,0,0,0,,...you'll lose your life before you even find him
+Dialogue: 0,0:04:51.39,0:04:52.60,ws default,,0,0,0,,My petite build?
+Dialogue: 0,0:04:53.35,0:04:54.64,ws default,,0,0,0,,But then aren't you...
+Dialogue: 0,0:04:56.30,0:04:59.47,ws default,,0,0,0,,I am the all-powerful dormant deity, Sage Shuiguan of Fog Hill
+Dialogue: 0,0:05:00.22,0:05:02.05,ws default,,0,0,0,,You dare to question my abilities?
+Dialogue: 0,0:05:03.93,0:05:05.05,ws default,,0,0,0,,You're right!
+Dialogue: 0,0:05:05.55,0:05:07.80,ws default,,0,0,0,,Lord Shuiguan is so powerful!
+Dialogue: 0,0:05:07.80,0:05:09.05,ws default,,0,0,0,,Wise and mighty!
+Dialogue: 0,0:05:09.06,0:05:12.22,ws default,,0,0,0,,So in this place there isn't even a single demon!
+Dialogue: 0,0:05:12.31,0:05:14.60,ws default,,0,0,0,,You're simply the duck of ducks!
+Dialogue: 0,0:05:17.60,0:05:18.76,ws default,,0,0,0,,The demon of demons!
+Dialogue: 0,0:05:19.10,0:05:19.55,ws default,,0,0,0,,That hurts!
+Dialogue: 0,0:05:21.51,0:05:22.22,ws default,,0,0,0,,Sorry...
+Dialogue: 0,0:05:36.47,0:05:38.56,ws default,,0,0,0,,Are you sure it's this way?
+Dialogue: 0,0:05:40.06,0:05:40.60,ws default,,0,0,0,,Of course!
+Dialogue: 0,0:05:41.51,0:05:44.89,ws default,,0,0,0,,I can't be more familiar with Brother Xuan's smell
+Dialogue: 0,0:05:47.88,0:05:50.60,ws default,,0,0,0,,That's right, what is your relation with Brother Xuan?
+Dialogue: 0,0:05:51.47,0:05:52.56,ws default,,0,0,0,,Great question!
+Dialogue: 0,0:05:53.27,0:05:56.89,ws default,,0,0,0,,Brother Xuan is a once in a century gifted youngster with the fire element
+Dialogue: 0,0:05:57.85,0:06:02.93,ws default,,0,0,0,,And I am a once in a millennium gifted young duck with the water attribute
+Dialogue: 0,0:06:03.47,0:06:05.85,ws default,,0,0,0,,Geniuses just know each other
+Dialogue: 0,0:06:06.27,0:06:07.72,ws default,,0,0,0,,We two geniuses cherish each other
+Dialogue: 0,0:06:07.81,0:06:10.22,ws default,,0,0,0,,We just can't help to be with each other!
+Dialogue: 0,0:06:11.35,0:06:13.47,ws default,,0,0,0,,Thus he became the Fire Envoy?
+Dialogue: 0,0:06:16.39,0:06:18.81,ws default,,0,0,0,,Strictly speaking he's a former one
+Dialogue: 0,0:06:19.22,0:06:21.35,ws default,,0,0,0,,The current Fire Envoy...
+Dialogue: 0,0:06:50.77,0:06:53.14,ws default,,0,0,0,,I can't move my body already
+Dialogue: 0,0:06:59.35,0:07:00.02,ws default,,0,0,0,,Jingxuan
+Dialogue: 0,0:07:08.85,0:07:09.98,ws default,,0,0,0,,You killed mother!
+Dialogue: 0,0:07:10.94,0:07:11.93,ws default,,0,0,0,,You still have the face to come back?!
+Dialogue: 0,0:07:13.89,0:07:15.06,ws default,,0,0,0,,Lin didn't die
+Dialogue: 0,0:07:18.35,0:07:19.02,ws default,,0,0,0,,What did you say?
+Dialogue: 0,0:07:20.69,0:07:22.56,ws default,,0,0,0,,She and Yuanshu are both still alive!
+Dialogue: 0,0:07:23.31,0:07:25.06,ws default,,0,0,0,,I am now on my way to save them!
+Dialogue: 0,0:07:29.98,0:07:31.93,ws default,,0,0,0,,All these years I've been repenting
+Dialogue: 0,0:07:32.69,0:07:36.02,ws default,,0,0,0,,Finally I found the Holy Beast Qilin that got lost back then
+Dialogue: 0,0:07:36.73,0:07:40.02,ws default,,0,0,0,,I want to bring it back to the Great Tower Aegis\Nto exchange it with Lin and Yuanshu
+Dialogue: 0,0:07:41.81,0:07:43.98,ws default,,0,0,0,,That is why I returned this time
+Dialogue: 0,0:07:51.52,0:07:52.64,ws default,,0,0,0,,You just walked away from it
+Dialogue: 0,0:07:53.98,0:07:54.98,ws default,,0,0,0,,And left me to myself...
+Dialogue: 0,0:07:56.10,0:07:56.73,ws default,,0,0,0,,...to myself
+Dialogue: 0,0:07:57.10,0:07:58.56,ws default,,0,0,0,,All the clansmen hid it from me
+Dialogue: 0,0:07:59.02,0:08:00.19,ws default,,0,0,0,,They weren't willing to tell me the truth
+Dialogue: 0,0:08:01.60,0:08:02.94,ws default,,0,0,0,,I didn't know anything!
+Dialogue: 0,0:08:04.27,0:08:05.81,ws default,,0,0,0,,I didn't understand anything!
+Dialogue: 0,0:08:06.40,0:08:09.44,ws default,,0,0,0,,Now that you're saying all of this, why would I believe you?!
+Dialogue: 0,0:08:17.02,0:08:17.81,ws default,,0,0,0,,These are...
+Dialogue: 0,0:08:18.65,0:08:19.81,ws default,,0,0,0,,...Barren Flame Seeds?
+Dialogue: 0,0:08:56.36,0:08:56.86,ws default,,0,0,0,,I did it!
+Dialogue: 0,0:08:59.12,0:09:01.63,ws up,,0,0,0,,{\fade(300,300)} 【Fire · Fire Chief】
+Dialogue: 0,0:08:58.36,0:08:59.81,ws default,,0,0,0,,Great!
+Dialogue: 0,0:09:00.06,0:09:04.90,ws default,,0,0,0,,Wenren Yixuan passed the Jia test as first place!
+Dialogue: 0,0:09:06.36,0:09:07.48,ws default,,0,0,0,,Amazing!
+Dialogue: 0,0:09:10.82,0:09:13.40,ws default,,0,0,0,,Lin, I got the first place in the test this time!
+Dialogue: 0,0:09:14.40,0:09:15.73,ws default,,0,0,0,,I know, I know
+Dialogue: 0,0:09:26.57,0:09:27.44,ws default,,0,0,0,,Slowly!
+Dialogue: 0,0:09:27.57,0:09:28.86,ws default,,0,0,0,,There's still a lot!
+Dialogue: 0,0:09:27.82,0:09:30.31,ws up,,0,0,0,,{\fade(300,300)} 【Fire · Lin】
+Dialogue: 0,0:09:35.73,0:09:38.77,ws default,,0,0,0,,Lin, do you know of a way...
+Dialogue: 0,0:09:38.77,0:09:40.61,ws default,,0,0,0,,...to improve the Fire ability in a short amount of time?
+Dialogue: 0,0:09:42.69,0:09:43.52,ws default,,0,0,0,,Is it for Jingxuan?
+Dialogue: 0,0:09:45.86,0:09:47.36,ws default,,0,0,0,,I want to help him improve his Fire ability
+Dialogue: 0,0:09:51.19,0:09:51.82,ws default,,0,0,0,,I'm sorry
+Dialogue: 0,0:09:53.53,0:09:54.33,ws default,,0,0,0,,There are no shortcuts
+Dialogue: 0,0:09:55.98,0:09:58.40,ws default,,0,0,0,,He can only rely on his own hard work and slowly train
+Dialogue: 0,0:10:01.32,0:10:03.32,ws default,,0,0,0,,I heard of the Red Flame Xi Ruo of our Wenren family...
+Dialogue: 0,0:10:03.32,0:10:06.19,ws default,,0,0,0,,...which has a mysterious spirit object called Barren Flame
+Dialogue: 0,0:10:08.90,0:10:11.77,ws default,,0,0,0,,I believe that it can help improve the Fire ability\Nand its control in a short amount of time
+Dialogue: 0,0:10:13.28,0:10:14.19,ws default,,0,0,0,,Is there such thing?
+Dialogue: 0,0:10:18.32,0:10:19.90,ws default,,0,0,0,,There is no so-called Barren Flame!
+Dialogue: 0,0:10:20.44,0:10:22.78,ws default,,0,0,0,,The Red Flame Xi Ruo is our clan's restricted area!
+Dialogue: 0,0:10:22.78,0:10:24.69,ws default,,0,0,0,,Many people have entered yet never returned!
+Dialogue: 0,0:10:25.15,0:10:27.11,ws default,,0,0,0,,I also haven't heard if that person has even seen the Barren Flame
+Dialogue: 0,0:10:28.15,0:10:29.36,ws default,,0,0,0,,You absolutely can't go!
+Dialogue: 0,0:10:30.28,0:10:30.86,ws default,,0,0,0,,Did you hear me?!
+Dialogue: 0,0:10:35.65,0:10:37.44,ws default,,0,0,0,,Right, where's Jingxuan?
+Dialogue: 0,0:10:41.40,0:10:44.28,ws default,,0,0,0,,Most likely training at some place again
+Dialogue: 0,0:10:48.53,0:10:49.48,ws default,,0,0,0,,Jingxuan this child...
+Dialogue: 0,0:10:51.07,0:10:51.90,ws default,,0,0,0,,I'll get him back
+Dialogue: 0,0:10:56.94,0:10:57.94,ws default,,0,0,0,,Be careful Xuan'er!
+Dialogue: 0,0:11:00.07,0:11:00.61,ws default,,0,0,0,,Don't worry!
+Dialogue: 0,0:11:28.82,0:11:31.99,ws default,,0,0,0,,Fucker! Why is it still like this?!
+Dialogue: 0,0:11:38.49,0:11:39.03,ws default,,0,0,0,,Jingxuan!
+Dialogue: 0,0:11:41.49,0:11:41.95,ws default,,0,0,0,,Brother
+Dialogue: 0,0:11:43.82,0:11:44.24,ws default,,0,0,0,,Jingxuan!
+Dialogue: 0,0:11:44.95,0:11:45.95,ws default,,0,0,0,,Let me tell you some good news!
+Dialogue: 0,0:11:46.53,0:11:48.53,ws default,,0,0,0,,I passed the test as first place!
+Dialogue: 0,0:11:49.20,0:11:50.24,ws default,,0,0,0,,What do you think, amazing right?!
+Dialogue: 0,0:11:57.66,0:11:58.24,ws default,,0,0,0,,Jingxuan...
+Dialogue: 0,0:12:00.45,0:12:01.24,ws default,,0,0,0,,It's alright!
+Dialogue: 0,0:12:01.82,0:12:03.82,ws default,,0,0,0,,There's still a chance at the second test in thirty days
+Dialogue: 0,0:12:04.32,0:12:05.07,ws default,,0,0,0,,You'll pass for sure!
+Dialogue: 0,0:12:08.36,0:12:09.36,ws default,,0,0,0,,Easy said
+Dialogue: 0,0:12:11.66,0:12:12.36,ws default,,0,0,0,,You're still young
+Dialogue: 0,0:12:13.32,0:12:15.74,ws default,,0,0,0,,When you get the knack of your Fire ability, you'll definitely-
+Dialogue: 0,0:12:16.11,0:12:16.57,ws default,,0,0,0,,Enough!
+Dialogue: 0,0:12:17.32,0:12:18.16,ws default,,0,0,0,,I'm not you!
+Dialogue: 0,0:12:19.20,0:12:20.53,ws default,,0,0,0,,You're the genius everyone acknowledged!
+Dialogue: 0,0:12:20.95,0:12:22.53,ws default,,0,0,0,,You could control the Fire ability at three years old
+Dialogue: 0,0:12:23.16,0:12:24.78,ws default,,0,0,0,,And effortlessly get the first place!
+Dialogue: 0,0:12:26.11,0:12:26.82,ws default,,0,0,0,,And I?!
+Dialogue: 0,0:12:28.07,0:12:29.66,ws default,,0,0,0,,No matter how hard I train...
+Dialogue: 0,0:12:30.82,0:12:33.45,ws default,,0,0,0,,...till now I'm still unable to steadily use the Fire ability
+Dialogue: 0,0:12:38.86,0:12:39.65,ws default,,0,0,0,,Fucker!
+Dialogue: 0,0:12:45.82,0:12:46.49,ws default,,0,0,0,,I...
+Dialogue: 0,0:12:48.57,0:12:50.49,ws default,,0,0,0,,...didn't get it effortlessly either...
+Dialogue: 0,0:12:52.53,0:12:53.66,ws default,,0,0,0,,I hate you!
+Dialogue: 0,0:12:55.41,0:12:55.99,ws default,,0,0,0,,Jingxuan, wait!
+Dialogue: 0,0:12:56.91,0:12:58.07,ws default,,0,0,0,,There must be a way to get stronger!
+Dialogue: 0,0:12:58.07,0:12:59.62,ws default,,0,0,0,,Get away from me! It's not your business!
+Dialogue: 0,0:13:00.03,0:13:01.03,ws default,,0,0,0,,I hate you!
+Dialogue: 0,0:13:01.62,0:13:02.12,ws default,,0,0,0,,Jingxuan!
+Dialogue: 0,0:13:05.53,0:13:06.03,ws default,,0,0,0,,Jing...
+Dialogue: 0,0:13:16.66,0:13:17.49,ws default,,0,0,0,,What's...
+Dialogue: 0,0:13:44.86,0:13:53.79,ws up,,0,0,0,,{\fade(700,700)} 【Red Flame Xi Ruo】
+Dialogue: 0,0:14:06.49,0:14:08.45,ws default,,0,0,0,,It is said the Barren Flame grows near the Magma Pond
+Dialogue: 0,0:14:09.70,0:14:11.20,ws default,,0,0,0,,It is created by undergoing centuries of high temperatures...
+Dialogue: 0,0:14:11.20,0:14:13.20,ws default,,0,0,0,,...roasting and condensing the red rock essence
+Dialogue: 0,0:14:15.24,0:14:16.16,ws default,,0,0,0,,I must get down and take a look
+Dialogue: 0,0:14:30.95,0:14:31.54,ws default,,0,0,0,,That was close!
+Dialogue: 0,0:14:37.79,0:14:39.66,ws default,,0,0,0,,Shit! I can't see anything!
+Dialogue: 0,0:14:40.16,0:14:41.16,ws default,,0,0,0,,The speed of descent is too high!
+Dialogue: 0,0:15:06.79,0:15:07.33,ws default,,0,0,0,,That hurts!
+Dialogue: 0,0:15:13.16,0:15:13.54,ws default,,0,0,0,,These-
+Dialogue: 0,0:15:15.08,0:15:16.00,ws default,,0,0,0,,These skeletons...
+Dialogue: 0,0:15:17.25,0:15:19.41,ws default,,0,0,0,,Are these the people who looked for the Barren Flame?
+Dialogue: 0,0:15:25.62,0:15:26.62,ws default,,0,0,0,,Can't care about that right now!
+Dialogue: 0,0:15:27.58,0:15:29.08,ws default,,0,0,0,,If I don't quickly find the Barren Flame and leave...
+Dialogue: 0,0:15:29.87,0:15:31.12,ws default,,0,0,0,,...I'm afraid I'll be cooked to death
+Dialogue: 0,0:15:33.00,0:15:36.24,ws up,,0,0,0,,{\fade(700,700)} 【Four Hours Later】
+Dialogue: 0,0:16:01.42,0:16:02.33,ws default,,0,0,0,,How hot
+Dialogue: 0,0:16:03.25,0:16:04.16,ws default,,0,0,0,,I can't anymore
+Dialogue: 0,0:16:13.79,0:16:14.79,ws default,,0,0,0,,If it keeps going like this...
+Dialogue: 0,0:16:16.37,0:16:17.92,ws default,,0,0,0,,...I'm afraid I'll die here
+Dialogue: 0,0:16:19.87,0:16:20.58,ws default,,0,0,0,,Is that so?
+Dialogue: 0,0:16:22.71,0:16:24.58,ws default,,0,0,0,,Who?! Who is talking?!
+Dialogue: 0,0:16:41.71,0:16:43.33,ws default,,0,0,0,,Are you looking for this?
+Dialogue: 0,0:16:45.71,0:16:48.00,ws default,,0,0,0,,The Barren Flame that many people dream about...
+Dialogue: 0,0:16:48.54,0:16:52.12,ws default,,0,0,0,,...how could it be that easily obtained by a child like you
+Dialogue: 0,0:17:04.83,0:17:07.46,ws default,,0,0,0,,Look at all the piles of skeletons next to you
+Dialogue: 0,0:17:08.50,0:17:12.50,ws default,,0,0,0,,They are all left by greedy people who overestimated themselves
+Dialogue: 0,0:17:13.71,0:17:17.54,ws default,,0,0,0,,Their souls ascended and converged into a ring...
+Dialogue: 0,0:17:17.54,0:17:20.71,ws default,,0,0,0,,...to float here for eternity!
+Dialogue: 0,0:17:22.71,0:17:27.00,ws default,,0,0,0,,Dying here is their best resting place
+Dialogue: 0,0:17:27.25,0:17:31.46,ws default,,0,0,0,,Real quick, you'll be just like them!
+Dialogue: 0,0:17:36.50,0:17:38.34,ws default,,0,0,0,,What the hell are you?!
+Dialogue: 0,0:17:39.29,0:17:41.50,ws default,,0,0,0,,Give the Barren Flame to me!
+Dialogue: 0,0:17:44.84,0:17:46.38,ws default,,0,0,0,,Worked up, worked up!
+Dialogue: 0,0:17:47.25,0:17:48.59,ws default,,0,0,0,,Your Fire ability isn't bad...
+Dialogue: 0,0:17:48.92,0:17:50.92,ws default,,0,0,0,,...yet you still want to take this kind of shortcut
+Dialogue: 0,0:17:51.96,0:17:53.59,ws default,,0,0,0,,I don't understand, I don't understand...
+Dialogue: 0,0:17:54.38,0:17:57.13,ws default,,0,0,0,,...why you are wasting this good body for nothing
+Dialogue: 0,0:17:57.88,0:17:58.75,ws default,,0,0,0,,I don't need it!
+Dialogue: 0,0:17:59.63,0:18:02.21,ws default,,0,0,0,,It's just for my little brother
+Dialogue: 0,0:18:05.30,0:18:06.42,ws default,,0,0,0,,How touching!
+Dialogue: 0,0:18:07.84,0:18:10.17,ws default,,0,0,0,,People coming here all have different excuses
+Dialogue: 0,0:18:10.84,0:18:14.21,ws default,,0,0,0,,What shit does a little kid know about brotherhood?
+Dialogue: 0,0:18:21.92,0:18:23.13,ws default,,0,0,0,,Don't!
+Dialogue: 0,0:18:36.38,0:18:36.96,ws default,,0,0,0,,What?!
+Dialogue: 0,0:18:47.17,0:18:47.92,ws default,,0,0,0,,This boy-
+Dialogue: 0,0:18:54.34,0:18:55.80,ws default,,0,0,0,,I didn't hear clearly...
+Dialogue: 0,0:18:57.80,0:18:59.34,ws default,,0,0,0,,...what you just said
+Dialogue: 0,0:18:59.34,0:19:02.34,ws default,,0,0,0,,Say it once more!
+Dialogue: 0,0:19:02.80,0:19:04.13,ws default,,0,0,0,,This power!
+Dialogue: 0,0:19:05.46,0:19:06.59,ws default,,0,0,0,,Could he be-
+Dialogue: 0,0:19:09.63,0:19:10.51,ws default,,0,0,0,,Wait, wait!
+Dialogue: 0,0:19:14.02,0:19:16.58,ws up,,0,0,0,,{\fade(300,300)} 【Demon · Huohuan】
+Dialogue: 0,0:19:14.84,0:19:17.67,ws default,,0,0,0,,I, Huohuan, am here by the orders of the Mahayana Celestial Master...
+Dialogue: 0,0:19:18.09,0:19:19.88,ws default,,0,0,0,,...to await the Yin Yang heir!
+Dialogue: 0,0:19:20.34,0:19:21.51,ws default,,0,0,0,,A thousand years have passed...
+Dialogue: 0,0:19:22.26,0:19:23.67,ws default,,0,0,0,,...and now the dust has dropped prematurely
+Dialogue: 0,0:19:24.80,0:19:25.42,ws default,,0,0,0,,From now on...
+Dialogue: 0,0:19:26.51,0:19:27.71,ws default,,0,0,0,,...I will follow you for life...
+Dialogue: 0,0:19:28.63,0:19:29.84,ws default,,0,0,0,,...until my death!
+Dialogue: 0,0:19:39.59,0:19:41.88,ws default,,0,0,0,,Master don't move, I'll heal you!
+Dialogue: 0,0:19:44.67,0:19:45.50,ws default,,0,0,0,,Huohuan?
+Dialogue: 0,0:19:47.46,0:19:51.34,ws default,,0,0,0,,Master, in your hands is a small refined Barren Flame Seed
+Dialogue: 0,0:19:51.34,0:19:52.55,ws default,,0,0,0,,It can be used at once
+Dialogue: 0,0:19:53.51,0:19:54.59,ws default,,0,0,0,,The rest of the Barren Flame...
+Dialogue: 0,0:19:55.18,0:19:57.97,ws default,,0,0,0,,...still needs to be refined before it can be used
+Dialogue: 0,0:20:00.68,0:20:01.63,ws default,,0,0,0,,Barren Flame Seed?
+Dialogue: 0,0:20:05.13,0:20:06.22,ws default,,0,0,0,,Since you follow me...
+Dialogue: 0,0:20:07.18,0:20:08.88,ws default,,0,0,0,,...you can't kill indiscriminately anymore
+Dialogue: 0,0:20:09.43,0:20:10.88,ws default,,0,0,0,,Otherwise I won't let you off!
+Dialogue: 0,0:20:12.58,0:20:13.48,ws default,,0,0,0,,Yes...
+Dialogue: 0,0:20:36.22,0:20:36.97,ws default,,0,0,0,,I still can't do it
+Dialogue: 0,0:20:37.84,0:20:39.26,ws default,,0,0,0,,Why can I still not control it?
+Dialogue: 0,0:20:53.72,0:20:54.84,ws default,,0,0,0,,What's this?
+Dialogue: 0,0:20:57.26,0:20:59.18,ws default,,0,0,0,,Brother! What's wrong?
+Dialogue: 0,0:21:00.05,0:21:01.47,ws default,,0,0,0,,What did you just feed me?
+Dialogue: 0,0:21:03.64,0:21:05.09,ws default,,0,0,0,,Barren Flame Seeds...
+Dialogue: 0,0:21:06.18,0:21:08.51,ws default,,0,0,0,,...can help you improve your Fire ability
+Dialogue: 0,0:21:09.93,0:21:12.09,ws default,,0,0,0,,What?! You went to the Red Flame Xi Ruo?
+Dialogue: 0,0:21:13.55,0:21:15.30,ws default,,0,0,0,,Never has there been a person that returned alive!
+Dialogue: 0,0:21:16.10,0:21:17.55,ws default,,0,0,0,,He's the first
+Dialogue: 0,0:21:17.97,0:21:19.72,ws default,,0,0,0,,Who?! Who is talking?
+Dialogue: 0,0:21:22.51,0:21:24.14,ws default,,0,0,0,,Really... Master
+Dialogue: 0,0:21:24.89,0:21:26.80,ws default,,0,0,0,,You risked your live for these Barren Flame Seeds...
+Dialogue: 0,0:21:26.80,0:21:28.59,ws default,,0,0,0,,...to just give it away to someone else
+Dialogue: 0,0:21:30.93,0:21:31.43,ws default,,0,0,0,,Shut it!
+Dialogue: 0,0:21:32.59,0:21:33.63,ws default,,0,0,0,,Alright...
+Dialogue: 0,0:21:34.60,0:21:36.18,ws default,,0,0,0,,The hen broods the duckling...
+Dialogue: 0,0:21:36.47,0:21:37.93,ws default,,0,0,0,,I'm sticking my nose into other people's business...
+Dialogue: 0,0:21:39.43,0:21:42.55,ws default,,0,0,0,,Jingxuan, I got a lot of Barren Flame
+Dialogue: 0,0:21:44.10,0:21:45.39,ws default,,0,0,0,,You will get strong for sure!
+Dialogue: 0,0:21:47.43,0:21:48.64,ws default,,0,0,0,,Brother, your hand!
+Dialogue: 0,0:21:50.10,0:21:52.60,ws default,,0,0,0,,Just a little burnt, it's fine
+Dialogue: 0,0:21:55.39,0:21:57.51,ws default,,0,0,0,,Brother, I'm sorry
+Dialogue: 0,0:21:58.51,0:22:00.26,ws default,,0,0,0,,Before I even talked to you like that
+Dialogue: 0,0:22:04.60,0:22:06.22,ws default,,0,0,0,,Stop practicing the Red Flame
+Dialogue: 0,0:22:07.26,0:22:08.35,ws default,,0,0,0,,Try out the Green Flame
+Dialogue: 0,0:22:09.81,0:22:10.68,ws default,,0,0,0,,Perhaps...
+Dialogue: 0,0:22:12.10,0:22:14.31,ws default,,0,0,0,,You'll have a breakthrough...
+Dialogue: 0,0:22:16.93,0:22:17.31,ws default,,0,0,0,,Brother!
+Dialogue: 0,0:22:18.10,0:22:18.76,ws default,,0,0,0,,Brother!
+Dialogue: 0,0:22:19.39,0:22:20.26,ws default,,0,0,0,,Shush!
+Dialogue: 0,0:22:21.26,0:22:22.31,ws default,,0,0,0,,Stop shouting
+Dialogue: 0,0:22:22.81,0:22:24.64,ws default,,0,0,0,,He's just tired and fell asleep
+Dialogue: 0,0:22:31.46,0:22:35.32,ws up,,0,0,0,,{\fade(700,700)} 【Second Test】
+Dialogue: 0,0:22:41.27,0:22:42.51,ws default,,0,0,0,,Yay, I did it!
+Dialogue: 0,0:22:43.60,0:22:44.68,ws default,,0,0,0,,Awesome!
+Dialogue: 0,0:22:47.85,0:22:49.18,ws default,,0,0,0,,The test has ended!
+Dialogue: 0,0:22:53.85,0:22:58.68,ws default,,0,0,0,,Next up, I'll anounce who passed the Jia and Yi test
+Dialogue: 0,0:23:00.89,0:23:02.06,ws default,,0,0,0,,Wenren Xin!
+Dialogue: 0,0:23:02.64,0:23:03.97,ws default,,0,0,0,,Wenren Hua!
+Dialogue: 0,0:23:04.68,0:23:05.89,ws default,,0,0,0,,Wenren Xun!
+Dialogue: 0,0:23:06.43,0:23:07.85,ws default,,0,0,0,,Wenren Fangshu!
+Dialogue: 0,0:23:08.72,0:23:10.02,ws default,,0,0,0,,And lastly!
+Dialogue: 0,0:23:11.73,0:23:13.64,ws default,,0,0,0,,Wenren Jingxuan!
+Dialogue: 0,0:23:15.68,0:23:16.31,ws default,,0,0,0,,What?
+Dialogue: 0,0:23:17.52,0:23:19.64,ws default,,0,0,0,,Elder, why isn't my brother on there?
+Dialogue: 0,0:23:20.43,0:23:22.52,ws default,,0,0,0,,He clearly finished the test as first place
+Dialogue: 0,0:23:24.73,0:23:28.18,ws default,,0,0,0,,Because Wenren Yixuan seriously injured his right hand...
+Dialogue: 0,0:23:28.18,0:23:30.14,ws default,,0,0,0,,...he is unable to proceed with the special training
+Dialogue: 0,0:23:31.06,0:23:34.39,ws default,,0,0,0,,So he was deprived of his test qualifications
+Dialogue: 0,0:23:35.56,0:23:38.35,ws default,,0,0,0,,Wenren Jingxuan progressed with great speed...
+Dialogue: 0,0:23:38.93,0:23:41.48,ws default,,0,0,0,,...and is experienced with using the Green Flame
+Dialogue: 0,0:23:41.93,0:23:43.60,ws default,,0,0,0,,And there happened to be a vacancy
+Dialogue: 0,0:23:44.56,0:23:45.77,ws default,,0,0,0,,The five mentioned...
+Dialogue: 0,0:23:45.77,0:23:50.60,ws default,,0,0,0,,...will set journey to Red-eye Peak in three days to advance their cultivation
+Dialogue: 0,0:23:51.48,0:23:52.64,ws default,,0,0,0,,Yes, Elder!
+Dialogue: 0,0:24:08.89,0:24:09.31,ws default,,0,0,0,,You're back!
+Dialogue: 0,0:24:11.85,0:24:13.60,ws default,,0,0,0,,Brother, the test results got revealed
+Dialogue: 0,0:24:13.60,0:24:14.89,ws default,,0,0,0,,Oh
+Dialogue: 0,0:24:16.52,0:24:17.98,ws default,,0,0,0,,Refining with one hand...
+Dialogue: 0,0:24:18.27,0:24:19.98,ws default,,0,0,0,,...is really somewhat strenuous
+Dialogue: 0,0:24:20.56,0:24:21.89,ws default,,0,0,0,,I can hardly keep it steady, you see it?
+Dialogue: 0,0:24:23.52,0:24:24.19,ws default,,0,0,0,,Stop standing there!
+Dialogue: 0,0:24:25.44,0:24:26.14,ws default,,0,0,0,,Come hold up your hand
+Dialogue: 0,0:24:27.35,0:24:27.81,ws default,,0,0,0,,Brother
+Dialogue: 0,0:24:29.89,0:24:30.77,ws default,,0,0,0,,Your position...
+Dialogue: 0,0:24:33.19,0:24:33.98,ws default,,0,0,0,,Almost forgot
+Dialogue: 0,0:24:35.56,0:24:37.60,ws default,,0,0,0,,Congratulations for passing the test!
+Dialogue: 0,0:24:40.73,0:24:41.14,ws default,,0,0,0,,You dummy!
+Dialogue: 0,0:24:42.65,0:24:43.98,ws default,,0,0,0,,You big dummy!
+Dialogue: 0,0:25:03.73,0:25:04.15,ws default,,0,0,0,,You...
+Dialogue: 0,0:25:05.60,0:25:06.94,ws default,,0,0,0,,...have still been refining?
+Dialogue: 0,0:25:10.15,0:25:11.48,ws default,,0,0,0,,These are the last few
+Dialogue: 0,0:25:13.98,0:25:14.98,ws default,,0,0,0,,Hey!
+Dialogue: 0,0:25:15.81,0:25:18.90,ws default,,0,0,0,,This isn't the time to chat about old times!
+Dialogue: 0,0:25:28.02,0:25:29.73,ws default,,0,0,0,,You are late!
+Dialogue: 0,0:25:30.44,0:25:31.60,ws default,,0,0,0,,Jueying!
+Dialogue: 0,0:25:33.90,0:25:35.06,ws default,,0,0,0,,Couldn't help it
+Dialogue: 0,0:25:35.44,0:25:37.40,ws default,,0,0,0,,I just discharged a water explosion...
+Dialogue: 0,0:25:37.40,0:25:39.69,ws default,,0,0,0,,...so recovery is a bit slower
+Dialogue: 0,0:25:44.52,0:25:45.61,ws default,,0,0,0,,You're still alive
+Dialogue: 0,0:25:58.40,0:25:59.27,ws default,,0,0,0,,Jingxuan be careful!
+Dialogue: 0,0:25:59.65,0:26:01.31,ws default,,0,0,0,,Jueying has the electric and water attributes
+Dialogue: 0,0:26:30.72,0:26:32.19,ws default,,0,0,0,,You overestimated yourself!
+Dialogue: 0,0:27:12.87,0:27:14.70,ws up,,0,0,0,,{\fade(0,700)}【Acupoints: Shenmen, Shaohai, Lingdao, Jiquan】
+Dialogue: 0,0:27:15.90,0:27:18.28,explosion,,0,0,0,,Jing Bao!
+Dialogue: 0,0:27:18.28,0:27:21.28,green flame,,0,0,0,,Green Flame Bomb!
+Dialogue: 0,0:27:42.40,0:27:44.24,green flame,,0,0,0,,Flame Ring Blast!
+Dialogue: 0,0:27:55.78,0:27:56.49,green flame,,0,0,0,,Obliterate!
+Dialogue: 0,0:28:13.78,0:28:16.28,ws default,,0,0,0,,I waited just for this moment!
+Dialogue: 0,0:28:16.65,0:28:17.28,ws default,,0,0,0,,Oh no!
+Dialogue: 0,0:28:17.86,0:28:20.53,ws default,,0,0,0,,You fire brothers are really foolish!
+Dialogue: 0,0:28:20.86,0:28:22.78,ws default,,0,0,0,,You clearly know our attributes clash
+Dialogue: 0,0:28:22.78,0:28:25.61,ws default,,0,0,0,,Yet you are in a hurry to send yourself to death
+Dialogue: 0,0:28:27.86,0:28:28.53,ws default,,0,0,0,,Jingxuan!
+Dialogue: 0,0:28:41.84,0:28:42.51,ws default,,0,0,0,,What?!
+Dialogue: 0,0:28:46.44,0:28:47.11,ws default,,0,0,0,,It broke off!
+Dialogue: 0,0:28:49.28,0:28:50.28,ws default,,0,0,0,,Who are you?!
+Dialogue: 0,0:29:04.74,0:29:05.36,ws default,,0,0,0,,Ziye
+Dialogue: 0,0:29:28.78,0:29:30.91,water,,0,0,0,,Torrential Explosion!
+Dialogue: 0,0:29:42.32,0:29:45.49,ws default,,0,0,0,,Nooooo!
+Dialogue: 0,0:00:00.02,0:00:06.52,ws default,,0,0,0,,{\a6}{\fs60}{\fade(1000,1000)}Brought to you by Yun@Nyaa
+Dialogue: 0,0:31:01.21,0:31:04.43,ws song lyrics up,,0,0,0,,{\fade(500,500)}I open my eyes
+Dialogue: 0,0:31:04.45,0:31:08.07,ws song lyrics up,,0,0,0,,{\fade(500,500)}To something heard but not seen
+Dialogue: 0,0:31:08.42,0:31:10.70,ws song lyrics up,,0,0,0,,{\fade(500,500)}The lone shadow and the last flicker
+Dialogue: 0,0:31:10.72,0:31:15.00,ws song lyrics up,,0,0,0,,{\fade(500,500)}Fall into the endless abyss
+Dialogue: 0,0:31:17.27,0:31:20.54,ws song lyrics up,,0,0,0,,{\fade(500,500)}I close my eyes
+Dialogue: 0,0:31:20.56,0:31:24.32,ws song lyrics up,,0,0,0,,{\fade(500,500)}To thoughts not fulfilled to my wishes
+Dialogue: 0,0:31:24.69,0:31:26.67,ws song lyrics up,,0,0,0,,{\fade(500,500)}Hold firm to both fists
+Dialogue: 0,0:31:26.70,0:31:32.17,ws song lyrics up,,0,0,0,,{\fade(500,500)}And the dead tree will blossom and ignite
+Dialogue: 0,0:31:33.00,0:31:36.61,ws song lyrics up,,0,0,0,,{\fade(500,500)}Escape the endless abusing and ridiculing
+Dialogue: 0,0:31:36.63,0:31:40.47,ws song lyrics up,,0,0,0,,{\fade(500,500)}That are unable to be solved with poison
+Dialogue: 0,0:31:41.06,0:31:43.63,ws song lyrics up,,0,0,0,,{\fade(500,500)}At this moment
+Dialogue: 0,0:31:43.66,0:31:47.33,ws song lyrics up,,0,0,0,,{\fade(500,500)}Only you yourself can understand
+Dialogue: 0,0:31:49.11,0:31:52.63,ws song lyrics,,0,0,0,,{\fade(500,500)}Struggle free from the shackles binding you
+Dialogue: 0,0:31:52.65,0:31:56.33,ws song lyrics,,0,0,0,,{\fade(500,500)}Disperse the thick fog at dawn
+Dialogue: 0,0:31:57.05,0:31:59.08,ws song lyrics,,0,0,0,,{\fade(500,500)}At this moment
+Dialogue: 0,0:31:59.11,0:32:03.82,ws song lyrics,,0,0,0,,{\fade(500,500)}All old scores are paid with a smile
+Dialogue: 0,0:32:04.67,0:32:08.65,ws song lyrics,,0,0,0,,{\fade(500,500)}Experiencing the fierce winds and heavy storms
+Dialogue: 0,0:32:08.67,0:32:12.49,ws song lyrics,,0,0,0,,{\fade(500,500)}Casting the transcendent body
+Dialogue: 0,0:32:12.76,0:32:14.85,ws song lyrics,,0,0,0,,{\fade(500,500)}The blood and bones are eternal
+Dialogue: 0,0:32:14.87,0:32:20.34,ws song lyrics,,0,0,0,,{\fade(500,500)}The scarlet soul continues as before
+Dialogue: 0,0:32:20.80,0:32:24.54,ws song lyrics,,0,0,0,,{\fade(500,500)}With a bang the divine fire scorches
+Dialogue: 0,0:32:24.57,0:32:28.40,ws song lyrics,,0,0,0,,{\fade(500,500)}Bright as the lofty aspirations
+Dialogue: 0,0:32:28.60,0:32:30.53,ws song lyrics,,0,0,0,,{\fade(500,500)}The stunning noble spirit
+Dialogue: 0,0:32:30.55,0:32:35.80,ws song lyrics,,0,0,0,,{\fade(500,500)}Oscillates throughout the whole world
+Dialogue: 0,0:32:53.15,0:32:57.24,ws song lyrics,,0,0,0,,{\fade(500,500)}Impermanent Ignorant Impudent Incompetent Irrational
+Dialogue: 0,0:32:57.26,0:33:01.43,ws song lyrics,,0,0,0,,{\fade(500,500)}Dauntless Selfless Endless Limitless Boundless
+Dialogue: 0,0:33:01.45,0:33:05.21,ws song lyrics,,0,0,0,,{\fade(500,500)}Impermanent Ignorant Impudent Incompetent Irrational
+Dialogue: 0,0:33:05.23,0:33:09.23,ws song lyrics,,0,0,0,,{\fade(500,500)}Dauntless Selfless Endless Limitless Boundless
+Dialogue: 0,0:33:09.32,0:33:12.72,ws song lyrics,,0,0,0,,{\fade(500,500)}Escape the endless abusing and ridiculing
+Dialogue: 0,0:33:12.75,0:33:16.26,ws song lyrics,,0,0,0,,{\fade(500,500)}That are unable to be solved with poison
+Dialogue: 0,0:33:17.13,0:33:19.61,ws song lyrics,,0,0,0,,{\fade(500,500)}At this moment
+Dialogue: 0,0:33:19.64,0:33:23.47,ws song lyrics,,0,0,0,,{\fade(500,500)}Only you yourself can understand
+Dialogue: 0,0:33:25.14,0:33:28.64,ws song lyrics up,,0,0,0,,{\fade(500,500)}Struggle free from the shackles binding you
+Dialogue: 0,0:33:28.67,0:33:32.39,ws song lyrics up,,0,0,0,,{\fade(500,500)}Disperse the thick fog at dawn
+Dialogue: 0,0:33:33.12,0:33:35.10,ws song lyrics up,,0,0,0,,{\fade(500,500)}At this moment
+Dialogue: 0,0:33:35.13,0:33:40.12,ws song lyrics up,,0,0,0,,{\fade(500,500)}All old scores are paid with a smile
+Dialogue: 0,0:33:40.74,0:33:44.71,ws song lyrics up,,0,0,0,,{\fade(500,500)}Experiencing the fierce winds and heavy storms
+Dialogue: 0,0:33:44.74,0:33:48.63,ws song lyrics up,,0,0,0,,{\fade(500,500)}Casting the transcendent body
+Dialogue: 0,0:33:48.66,0:33:50.56,ws song lyrics up,,0,0,0,,{\fade(500,500)}The blood and bones are eternal
+Dialogue: 0,0:33:50.59,0:33:56.45,ws song lyrics up,,0,0,0,,{\fade(500,500)}The scarlet soul continues as before
+Dialogue: 0,0:33:56.68,0:34:00.60,ws song lyrics up,,0,0,0,,{\fade(500,500)}With a bang the divine fire scorches
+Dialogue: 0,0:34:00.62,0:34:04.63,ws song lyrics up,,0,0,0,,{\fade(500,500)}Bright as the lofty aspirations
+Dialogue: 0,0:34:04.66,0:34:06.59,ws song lyrics up,,0,0,0,,{\fade(500,500)}The stunning noble spirit
+Dialogue: 0,0:34:06.62,0:34:12.10,ws song lyrics up,,0,0,0,,{\fade(500,500)}Oscillates throughout the whole world
+Dialogue: 0,0:34:12.71,0:34:16.60,ws song lyrics up,,0,0,0,,{\fade(500,500)}Experiencing the fierce winds and heavy storms
+Dialogue: 0,0:34:16.63,0:34:20.68,ws song lyrics up,,0,0,0,,{\fade(500,500)}Casting the transcendent body
+Dialogue: 0,0:34:20.70,0:34:22.63,ws song lyrics up,,0,0,0,,{\fade(500,500)}The blood and bones are eternal
+Dialogue: 0,0:34:22.65,0:34:28.34,ws song lyrics up,,0,0,0,,{\fade(500,500)}The scarlet soul continues as before
+Dialogue: 0,0:34:28.65,0:34:32.52,ws song lyrics up,,0,0,0,,{\fade(500,500)}With a bang the divine fire scorches
+Dialogue: 0,0:34:32.54,0:34:36.73,ws song lyrics up,,0,0,0,,{\fade(500,500)}Bright as the lofty aspirations
+Dialogue: 0,0:34:36.75,0:34:38.68,ws song lyrics up,,0,0,0,,{\fade(500,500)}The stunning noble spirit
+Dialogue: 0,0:34:38.70,0:34:45.23,ws song lyrics up,,0,0,0,,{\fade(500,500)}Oscillates throughout the whole world
+Dialogue: 0,0:34:45.25,0:34:49.10,ws song lyrics up,,0,0,0,,{\fade(500,500)}Impermanent Ignorant Impudent Incompetent Irrational
+Dialogue: 0,0:34:49.12,0:34:53.26,ws song lyrics up,,0,0,0,,{\fade(500,500)}Dauntless Selfless Endless Limitless Boundless
+Dialogue: 0,0:34:53.28,0:34:57.11,ws song lyrics up,,0,0,0,,{\fade(500,500)}Impermanent Ignorant Impudent Incompetent Irrational
+Dialogue: 0,0:34:57.14,0:35:01.16,ws song lyrics up,,0,0,0,,{\fade(500,0)}Dauntless Selfless Endless Limitless Boundless
+
