@@ -1,0 +1,1208 @@
+[Script Info]
+Title: The Star of Cottonland (綿の国星 Wata no Kuni-Hoshi)
+Original Script: #honobono@irc.aniverse.com ( Version 1 - 20050821 )
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 704
+PlayResY: 432
+WrapStyle: 0
+Timer: 100.0000
+Collisions: Normal
+Script Updated By: #honobono
+Update Details: Version 2 - RC1 20061223; RC2 20070112;
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H0000ffff,&Hff00ffff,&H80000008,&H80000008,-1,0,0,0,100,100,0,0.00,1,3,0,2,30,30,30,0
+Style: socDefault,Teen Bold,30,&H00d0fcfc,&Hff000000,&H40000000,&H40000000,-1,0,0,0,100,100,0,0.00,1,1,1,2,20,20,20,0
+Style: socNote,Teen Bold Italic,24,&H00fffff9,&Hff000000,&H00ff0000,&Haa000000,-1,-1,0,0,100,100,0,0.00,1,1,0,8,10,10,10,0
+Style: socSong,Teen Bold Italic,28,&Hffffff,&Hff000000,&H00ff0000,&Hff000000,-1,-1,0,0,100,100,0,0.00,1,1.25,0,2,20,20,20,0
+Style: socCredit1,Teen Bold,26,&Heff2ef,&Hff000000,0,0,-1,0,0,0,100,100,0,0.00,1,0,0,2,0,0,0,0
+Style: socCredit2,Teen Bold Italic,26,&Heff2ef,&Hff000000,0,0,-1,0,0,0,100,100,0,0.00,1,0,0,9,0,20,20,0
+Style: socTitle,Times New Roman,42,&He3ece3&,&Hff000000,&Hdab136&,&HAA000000,-1,0,0,0,100,100,0,0.00,1,2,0,2,0,0,0,0
+Style: socCredit,Tahoma,24,&H00eeeeee,&Hff000000,&Haa000000,&Haa000000,-1,0,0,0,100,100,0,0.00,1,0,0,2,0,0,0,0
+
+[Events]
+Format: Layer, Start, End, Style, Actor, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:36.69,0:00:40.86,socDefault,Chibi,0000,0000,0000,,{\i1}I have no idea why it’s raining this much.{\i0}
+Dialogue: 0,0:00:45.06,0:00:49.92,socDefault,Chibi,0000,0000,0000,,{\i1}I have no idea why they suddenly left me alone.{\i0}
+Dialogue: 0,0:01:05.43,0:01:08.63,socDefault,Chibi,0000,0000,0000,,{\i1}Oh no…  My strength is gone…{\i0}
+Dialogue: 0,0:01:09.54,0:01:11.44,socDefault,Chibi,0000,0000,0000,,{\i1}Oh?  Humans are coming…{\i0}
+Dialogue: 0,0:01:11.44,0:01:14.03,socDefault,Chibi,0000,0000,0000,,{\i1}I hope they have something for me to eat.{\i0}
+Dialogue: 0,0:01:18.91,0:01:20.41,socDefault,Girl A,0000,0000,0000,,Hey, look!
+Dialogue: 0,0:01:20.66,0:01:22.39,socDefault,Girl B,0000,0000,0000,,Wow, a kitten!
+Dialogue: 0,0:01:22.74,0:01:24.11,socDefault,Chibi,0000,0000,0000,,Gimme something.
+Dialogue: 0,0:01:25.27,0:01:27.54,socDefault,Girl A,0000,0000,0000,,Poor thing.  I guess it was abandoned.
+Dialogue: 0,0:01:27.71,0:01:29.16,socDefault,Girl B,0000,0000,0000,,It looks like it’s hungry.
+Dialogue: 0,0:01:29.16,0:01:30.03,socDefault,Girl B,0000,0000,0000,,Don’t you have anything?
+Dialogue: 0,0:01:30.03,0:01:32.13,socDefault,Girl A,0000,0000,0000,,I ate all my lunch.
+Dialogue: 0,0:01:34.63,0:01:38.43,socDefault,Girl B,0000,0000,0000,,Sorry, I live in an apartment house, where I can’t keep a cat.
+Dialogue: 0,0:01:38.81,0:01:39.98,socDefault,Girl A,0000,0000,0000,,Me too.
+Dialogue: 0,0:01:40.54,0:01:42.96,socDefault,Girl A,0000,0000,0000,,Let’s leave it here.  I guess someone will take it eventually.
+Dialogue: 0,0:01:43.18,0:01:44.44,socDefault,Girl B,0000,0000,0000,,Yeah.  Let’s go.
+Dialogue: 0,0:01:44.94,0:01:47.00,socDefault,Chibi,0000,0000,0000,,Wait, please!
+Dialogue: 0,0:01:47.23,0:01:48.30,socDefault,Girls,0000,0000,0000,,Good luck!
+Dialogue: 0,0:01:48.87,0:01:51.92,socDefault,Chibi,0000,0000,0000,,Open the lid of the garbage can for me before you go!
+Dialogue: 0,0:01:53.46,0:01:54.81,socDefault,Chibi,0000,0000,0000,,The garbage can…
+Dialogue: 0,0:01:55.69,0:01:57.79,socDefault,Chibi,0000,0000,0000,,…gar… bage… can…
+Dialogue: 0,0:01:58.24,0:01:59.34,socDefault,Chibi,0000,0000,0000,,…lid…
+Dialogue: 0,0:02:02.45,0:02:06.05,socDefault,Chibi,0000,0000,0000,,{\i1}I hope an okaka rice ball or something is lying on the ground…{\i0}
+Dialogue: 0,0:02:02.45,0:02:07.45,socNote,Text,0000,0000,0000,,NOTE: {\i1}okaka{\i0} = dried fish flakes mixed with soy sauce.
+Dialogue: 0,0:02:10.22,0:02:12.65,socDefault,Chibi,0000,0000,0000,,{\i1}It’s so cold…{\i0}
+Dialogue: 0,0:02:21.07,0:02:25.41,socDefault,Chibi,0000,0000,0000,,{\i1}I think… I’m beginning to feel dizzy…{\i0}
+Dialogue: 0,0:03:16.59,0:03:23.00,socCredit1,Text,0000,0000,0130,,{\fad(250,200)}Produced by:  Mushi Production, 1984
+Dialogue: 0,0:03:27.01,0:03:33.39,socCredit2,Text,0000,0000,0000,,{\fad(100,300)}Translated by:  Liisachan
+Dialogue: 0,0:03:37.19,0:03:43.57,socCredit1,Text,0000,0000,0040,,{\fad(100,300)}Original Manga by:  Oshima Yumiko\N(Published in {\i1}La La{\i0\fscx50} {\fscx100}, 1978)
+Dialogue: 0,0:03:48.05,0:03:54.42,socCredit2,Text,0000,0000,0000,,{\fad(100,300)}Edited by:  busante & Balthazaar
+Dialogue: 0,0:03:59.00,0:04:05.43,socCredit2,Text,0000,0000,0000,,{\fad(100,300)}Quality Checked by: georgetd,\N MinkyMomo, & Coolgurl
+Dialogue: 0,0:04:09.10,0:04:15.45,socCredit1,Text,0000,0000,0080,,{\fad(100,350)}Music by:  Richard Clayderman
+Dialogue: 0,0:04:22.07,0:04:28.57,socCredit2,Text,0000,0000,0000,,{\fad(100,350)}Special Thanks to:  LA-Hikari & Surye
+Dialogue: 0,0:04:32.45,0:04:39.43,socCredit1,Text,0000,0000,0140,,{\fad(100,350)}Director:  Tsuji Shin’ichi
+Dialogue: 0,0:04:44.45,0:04:46.69,socDefault,Chibi,0000,0000,0000,,{\i1}It’s so warm…{\i0}
+Dialogue: 0,0:04:47.99,0:04:50.18,socDefault,Chibi,0000,0000,0000,,{\i1}I hear water boiling…{\i0}
+Dialogue: 0,0:04:51.62,0:04:55.26,socDefault,Chibi,0000,0000,0000,,{\i1}Oh, yes.  I’m back in my old room now.{\i0}
+Dialogue: 0,0:04:56.61,0:05:02.37,socDefault,Chibi,0000,0000,0000,,{\i1}Thank goodness.  Mom left me, but she picked me up again.{\i0}
+Dialogue: 0,0:05:03.47,0:05:04.96,socDefault,Chibi,0000,0000,0000,,{\i1}Thank goodness.{\i0}
+Dialogue: 0,0:05:07.58,0:05:08.61,socDefault,Chibi,0000,0000,0000,,Mom…
+Dialogue: 0,0:05:11.44,0:05:12.73,socDefault,Tokio,0000,0000,0000,,Have you warmed up now?
+Dialogue: 0,0:05:13.68,0:05:15.48,socDefault,Chibi,0000,0000,0000,,{\i1}That isn’t Mom.{\i0}
+Dialogue: 0,0:05:18.70,0:05:20.42,socDefault,Tokio,0000,0000,0000,,Now, try to drink some milk.
+Dialogue: 0,0:05:21.39,0:05:23.84,socDefault,Tokio,0000,0000,0000,,Don’t be hasty.  Drink it slowly, slowly…
+Dialogue: 0,0:05:25.53,0:05:26.98,socDefault,Tokio,0000,0000,0000,,Good, good.
+Dialogue: 0,0:05:29.45,0:05:30.61,socDefault,Chibi,0000,0000,0000,,{\i1}This is good.{\i0}
+Dialogue: 0,0:05:33.20,0:05:35.86,socDefault,Chibi,0000,0000,0000,,{\i1}It’s so good and dreamy.{\i0}
+Dialogue: 0,0:05:42.47,0:05:43.98,socDefault,Mom (Fumiko),0000,0000,0000,,How is the kitten?
+Dialogue: 0,0:05:44.23,0:05:45.65,socDefault,Mom (Fumiko),0000,0000,0000,,Is she recovering?
+Dialogue: 0,0:05:46.47,0:05:50.35,socDefault,Tokio,0000,0000,0000,,Well, she just took a dropper of milk so far.
+Dialogue: 0,0:05:51.58,0:05:53.19,socDefault,Tokio,0000,0000,0000,,I’ll sit up late anyway.
+Dialogue: 0,0:05:53.53,0:05:56.21,socDefault,Tokio,0000,0000,0000,,When she wakes up, I’ll give it to her little by little.
+Dialogue: 0,0:05:57.35,0:05:58.87,socDefault,Mom (Fumiko),0000,0000,0000,,Tokio, listen…
+Dialogue: 0,0:05:59.46,0:06:02.63,socDefault,Tokio,0000,0000,0000,,I know, you have that cat allergy.
+Dialogue: 0,0:06:02.94,0:06:05.43,socDefault,Tokio,0000,0000,0000,,Once she recovers, I’ll look for someone who can keep her.
+Dialogue: 0,0:06:05.65,0:06:07.38,socDefault,Mom (Fumiko),0000,0000,0000,,That’s not what I meant, Tokio.
+Dialogue: 0,0:06:10.34,0:06:16.53,socDefault,Mom (Fumiko),0000,0000,0000,,Actually, my cat allergy hasn’t been that bad lately.
+Dialogue: 0,0:06:19.88,0:06:20.63,socDefault,Dad (Tobio),0000,0000,0000,,And…?
+Dialogue: 0,0:06:20.99,0:06:23.09,socDefault,Dad (Tobio),0000,0000,0000,,So you told him that he could keep the cat?
+Dialogue: 0,0:06:23.84,0:06:25.89,socDefault,Mom (Fumiko),0000,0000,0000,,Yes, I did.
+Dialogue: 0,0:06:28.27,0:06:30.39,socDefault,Dad (Tobio),0000,0000,0000,,That’s a lie.  Your allergy isn’t gone, is it?
+Dialogue: 0,0:06:30.72,0:06:34.68,socDefault,Dad (Tobio),0000,0000,0000,,You look pale already, just because there’s a cat in the house.
+Dialogue: 0,0:06:35.07,0:06:39.42,socDefault,Mom (Fumiko),0000,0000,0000,,But Darling, haven’t you noticed that Tokio has been acting weird?
+Dialogue: 0,0:06:39.67,0:06:42.59,socDefault,Mom (Fumiko),0000,0000,0000,,He no longer speaks much.  His eyes are blank.
+Dialogue: 0,0:06:43.33,0:06:45.02,socDefault,Dad (Tobio),0000,0000,0000,,That’s only natural.
+Dialogue: 0,0:06:45.02,0:06:48.02,socDefault,Dad (Tobio),0000,0000,0000,,He caught a cold and couldn’t take the entrance exam.
+Dialogue: 0,0:06:48.02,0:06:50.68,socDefault,Dad (Tobio),0000,0000,0000,,His efforts for the three years in high school were wasted.
+Dialogue: 0,0:06:51.89,0:06:57.03,socDefault,Mom (Fumiko),0000,0000,0000,,Maybe you don’t know, but he’s started talking to himself…
+Dialogue: 0,0:06:58.11,0:06:59.74,socDefault,Dad (Tobio),0000,0000,0000,,I know.
+Dialogue: 0,0:07:00.01,0:07:01.27,socDefault,Dad (Tobio),0000,0000,0000,,Well, did you hear him?  He says…
+Dialogue: 0,0:07:03.97,0:07:05.92,socDefault,Dad (Tobio),0000,0000,0000,,“If I act now, I am just a ‘Boy A’!”
+Dialogue: 0,0:07:06.22,0:07:08.63,socDefault,Dad (Tobio),0000,0000,0000,,“If I act now, I am just a ‘Boy A’!”
+Dialogue: 0,0:07:03.97,0:07:08.97,socNote,Text,0000,0000,0000,,NOTE: In Japan, an offender under 20 years is not named.
+Dialogue: 0,0:07:11.73,0:07:14.29,socDefault,Mom (Fumiko),0000,0000,0000,,What is he going to do that he could be just a ‘Boy A’?
+Dialogue: 0,0:07:14.82,0:07:16.15,socDefault,Dad (Tobio),0000,0000,0000,,Anything.
+Dialogue: 0,0:07:17.19,0:07:20.09,socDefault,Dad (Tobio),0000,0000,0000,,Injury, murder, suicide, etc, etc.
+Dialogue: 0,0:07:20.28,0:07:22.18,socDefault,Mom (Fumiko),0000,0000,0000,,Oh no!
+Dialogue: 0,0:07:22.35,0:07:25.47,socDefault,Mom (Fumiko),0000,0000,0000,,That’s why I’m telling you we should keep that cat!
+Dialogue: 0,0:07:26.10,0:07:30.42,socDefault,Mom (Fumiko),0000,0000,0000,,Tokio looked revitalized when he was taking care of it,
+Dialogue: 0,0:07:30.42,0:07:33.37,socDefault,Mom (Fumiko),0000,0000,0000,,just like he used to be.
+Dialogue: 0,0:07:34.53,0:07:39.85,socDefault,Mom (Fumiko),0000,0000,0000,,If an abandoned cat will help comfort him that much, there’s no reason to oppose it.
+Dialogue: 0,0:08:01.42,0:08:05.15,socDefault,Tokio,0000,0000,0000,,Hey, Mom and Dad say I can keep you, Chibi-neko.
+Dialogue: 0,0:08:05.91,0:08:08.24,socDefault,Tokio,0000,0000,0000,,I’m Tokio.  Suwano Tokio.
+Dialogue: 0,0:08:08.24,0:08:09.88,socDefault,Tokio,0000,0000,0000,,Let’s be good friends.
+Dialogue: 0,0:08:10.24,0:08:14.05,socDefault,Chibi,0000,0000,0000,,{\i1}Su, wa, no… To, ki, o…{\i0}
+Dialogue: 0,0:08:16.54,0:08:20.65,socDefault,Chibi,0000,0000,0000,,{\i1}Tokio, when I get better, I’ll catch a mouse for you!{\i0}
+Dialogue: 0,0:08:21.10,0:08:26.26,socDefault,Chibi,0000,0000,0000,,{\i1}And when I become a human, the first thing I’ll do will be to tell you “Thank you!”{\i0}
+Dialogue: 0,0:08:34.61,0:08:36.34,socDefault,Tokio,0000,0000,0000,,Now, Chibi-neko, I’m off.
+Dialogue: 0,0:08:36.64,0:08:37.97,socDefault,Tokio,0000,0000,0000,,Be a good girl until I come home, okay?
+Dialogue: 0,0:08:38.29,0:08:38.84,socDefault,Chibi,0000,0000,0000,,Yes!
+Dialogue: 0,0:08:45.60,0:08:46.27,socDefault,Tokio,0000,0000,0000,,See ya.
+Dialogue: 0,0:08:47.20,0:08:48.50,socDefault,Mom (Fumiko),0000,0000,0000,,Goodbye.
+Dialogue: 0,0:09:16.95,0:09:18.38,socDefault,Mom (Fumiko),0000,0000,0000,,Help me, Darling!
+Dialogue: 0,0:09:18.38,0:09:19.82,socDefault,Dad (Tobio),0000,0000,0000,,What’s wrong?
+Dialogue: 0,0:09:19.82,0:09:22.99,socDefault,Mom (Fumiko),0000,0000,0000,,She mews!  She mews!
+Dialogue: 0,0:09:23.39,0:09:25.72,socDefault,Dad (Tobio),0000,0000,0000,,That’s natural.  A cat mews.
+Dialogue: 0,0:09:26.33,0:09:27.92,socDefault,Dad (Tobio),0000,0000,0000,,Maybe she’s hungry.
+Dialogue: 0,0:09:28.90,0:09:31.06,socDefault,Mom (Fumiko),0000,0000,0000,,Y–Yes, maybe.
+Dialogue: 0,0:09:40.07,0:09:41.34,socDefault,Dad (Tobio),0000,0000,0000,,So little?
+Dialogue: 0,0:09:41.59,0:09:44.80,socDefault,Mom (Fumiko),0000,0000,0000,,Oh, that’s right, she’s not a sparrow.
+Dialogue: 0,0:09:45.14,0:09:46.98,socDefault,Mom (Fumiko),0000,0000,0000,,Stay away, so I can pour in more.
+Dialogue: 0,0:09:48.48,0:09:49.41,socDefault,Chibi,0000,0000,0000,,I’m away.
+Dialogue: 0,0:09:50.22,0:09:51.64,socDefault,Mom (Fumiko),0000,0000,0000,,Move further!
+Dialogue: 0,0:09:51.91,0:09:53.29,socDefault,Mom (Fumiko),0000,0000,0000,,Further!
+Dialogue: 0,0:09:54.64,0:09:56.96,socDefault,Mom (Fumiko),0000,0000,0000,,Move further, I’m begging you!
+Dialogue: 0,0:09:57.34,0:09:59.58,socDefault,Dad (Tobio),0000,0000,0000,,Oh, I will do that for you.
+Dialogue: 0,0:10:03.96,0:10:05.81,socDefault,Dad (Tobio),0000,0000,0000,,Here.  This is yummy.
+Dialogue: 0,0:10:09.73,0:10:12.82,socDefault,Chibi,0000,0000,0000,,{\i1}They are… Mom and Dad.{\i0}
+Dialogue: 0,0:10:16.58,0:10:17.63,socDefault,Dad (Tobio),0000,0000,0000,,So then…
+Dialogue: 0,0:10:17.74,0:10:19.41,socDefault,Chibi,0000,0000,0000,,Don’t pick me up like that!
+Dialogue: 0,0:10:19.53,0:10:22.77,socDefault,Chibi,0000,0000,0000,,Well, it’s okay, but my dress will get wrinkled…  And it’s my only dress.
+Dialogue: 0,0:10:23.08,0:10:25.76,socDefault,Dad (Tobio),0000,0000,0000,,Come with me to my study, will ya?
+Dialogue: 0,0:10:35.36,0:10:38.28,socDefault,Dad (Tobio),0000,0000,0000,,Perhaps she has Persian blood.
+Dialogue: 0,0:10:38.28,0:10:39.05,socDefault,Chibi,0000,0000,0000,,Persian?
+Dialogue: 0,0:10:39.69,0:10:42.93,socDefault,Dad (Tobio),0000,0000,0000,,Persia, the land of sun and sand…
+Dialogue: 0,0:10:43.54,0:10:47.35,socDefault,Dad (Tobio),0000,0000,0000,,Hmm, I can’t think of a good storyline…
+Dialogue: 0,0:10:47.80,0:10:51.25,socDefault,Chibi,0000,0000,0000,,{\i1}Looks like Dad’s job is sitting in front of his desk with his arms folded.{\i0}
+Dialogue: 0,0:11:05.24,0:11:08.77,socDefault,Chibi,0000,0000,0000,,{\i1}Mom likes making a fuss.  She likes working hard.{\i0}
+Dialogue: 0,0:11:10.92,0:11:13.98,socDefault,Chibi,0000,0000,0000,,{\i1}I know that… that is a sigh…{\i0}
+Dialogue: 0,0:11:23.33,0:11:25.07,socDefault,Man,0000,0000,0000,,{\shad0\1a&H20&}Stop sighing already.
+Dialogue: 0,0:11:25.68,0:11:26.54,socDefault,Man,0000,0000,0000,,{\shad0\1a&H20&}We’re off.
+Dialogue: 0,0:11:27.20,0:11:29.38,socDefault,Chibi,0000,0000,0000,,{\shad0\1a&H20}Where are you going, Mom?  Dad?
+Dialogue: 0,0:11:33.47,0:11:36.51,socDefault,Chibi,0000,0000,0000,,{\shad0\1a&H20&}Mom, wait for me!  I will go with you!
+Dialogue: 0,0:11:37.63,0:11:39.84,socDefault,Chibi,0000,0000,0000,,{\fad(0,400)}{\shad0\1a&H20&}Mom!
+Dialogue: 0,0:11:41.42,0:11:44.57,socDefault,Chibi,0000,0000,0000,,{\i1}Oh, yeah!  Maybe she’s back now to pick me up.{\i0}
+Dialogue: 0,0:11:46.25,0:11:47.89,socDefault,Chibi,0000,0000,0000,,{\i1}I’m sure she’s back.{\i0}
+Dialogue: 0,0:11:48.90,0:11:52.27,socDefault,Chibi,0000,0000,0000,,{\i1}And she’s in trouble now, because I’m not there.{\i0}
+Dialogue: 0,0:12:12.68,0:12:14.14,socDefault,Woman A,0000,0000,0000,,Hey, look!
+Dialogue: 0,0:12:14.14,0:12:16.78,socDefault,Woman B,0000,0000,0000,,Oh, poor thing.
+Dialogue: 0,0:12:17.00,0:12:20.59,socDefault,Woman A,0000,0000,0000,,The couple who lived in that room...  Their business failed, right?
+Dialogue: 0,0:12:20.59,0:12:24.16,socDefault,Woman B,0000,0000,0000,,They couldn’t even pay the rent and skipped town.
+Dialogue: 0,0:12:24.41,0:12:28.45,socDefault,Woman A,0000,0000,0000,,I guess they couldn’t take their cat with them.
+Dialogue: 0,0:12:34.06,0:12:37.76,socDefault,Landlord,0000,0000,0000,,Darn, cats always come back.  That’s why I told them not to keep it.
+Dialogue: 0,0:12:38.25,0:12:40.99,socDefault,Landlord,0000,0000,0000,,The new tenant might hate cats, so I can’t let it stay there.
+Dialogue: 0,0:12:41.79,0:12:44.13,socDefault,Landlord,0000,0000,0000,,I have no choice but to dump it somewhere far away.
+Dialogue: 0,0:12:45.04,0:12:46.50,socDefault,Landlord,0000,0000,0000,,Come here!
+Dialogue: 0,0:12:52.67,0:12:54.75,socDefault,Landlord,0000,0000,0000,,Don’t ever come back, or else!
+Dialogue: 0,0:12:55.14,0:12:56.79,socDefault,Chibi,0000,0000,0000,,Bleah!
+Dialogue: 0,0:13:10.46,0:13:13.10,socDefault,Chibi,0000,0000,0000,,Ah, I’m tired.
+Dialogue: 0,0:13:15.60,0:13:18.12,socDefault,Tokio,0000,0000,0000,,Oh?  If it isn’t Chibi-neko.
+Dialogue: 0,0:13:19.58,0:13:21.14,socDefault,Tokio,0000,0000,0000,,Why are you here?
+Dialogue: 0,0:13:21.55,0:13:25.15,socDefault,Tokio,0000,0000,0000,,Hey, so you can walk this far now!
+Dialogue: 0,0:13:26.63,0:13:27.68,socDefault,Tokio,0000,0000,0000,,Okay!
+Dialogue: 0,0:13:29.31,0:13:30.31,socDefault,Tokio,0000,0000,0000,,Chibi-neko!
+Dialogue: 0,0:13:32.88,0:13:33.87,socDefault,Tokio,0000,0000,0000,,Can you run?
+Dialogue: 0,0:13:34.44,0:13:35.76,socDefault,Tokio,0000,0000,0000,,Try and run here!
+Dialogue: 0,0:13:36.41,0:13:38.19,socDefault,Tokio,0000,0000,0000,,Come on!  Chibi-neko!
+Dialogue: 0,0:13:41.50,0:13:42.33,socDefault,Tokio,0000,0000,0000,,Now!
+Dialogue: 0,0:13:49.73,0:13:52.77,socDefault,Tokio,0000,0000,0000,,You did it!  You did it!
+Dialogue: 0,0:13:52.77,0:13:53.94,socDefault,Tokio,0000,0000,0000,,Yay, you did it!
+Dialogue: 0,0:13:55.55,0:13:57.53,socDefault,Tokio,0000,0000,0000,,Ouch, ouch.
+Dialogue: 0,0:13:57.53,0:13:58.88,socDefault,Tokio,0000,0000,0000,,You rascal!
+Dialogue: 0,0:14:00.01,0:14:04.33,socDefault,Chibi,0000,0000,0000,,{\i1}I got my claws out!  I clung to him!  And I chewed him!{\i0}
+Dialogue: 0,0:14:04.33,0:14:05.76,socDefault,Chibi,0000,0000,0000,,{\i1}You are so kind.{\i0}
+Dialogue: 0,0:14:06.97,0:14:08.87,socDefault,Chibi,0000,0000,0000,,{\i1}I sleep.  I wake up.  I drink milk.{\i0}
+Dialogue: 0,0:14:09.07,0:14:11.00,socDefault,Chibi,0000,0000,0000,,{\i1}I sleep.  I wake up.  I drink milk.{\i0}
+Dialogue: 0,0:14:11.00,0:14:13.27,socDefault,Chibi,0000,0000,0000,,{\i1}I’m getting better and better.{\i0}
+Dialogue: 0,0:14:14.58,0:14:16.97,socDefault,Chibi,0000,0000,0000,,{\i1}Someday I will become a human.{\i0}
+Dialogue: 0,0:14:17.63,0:14:20.02,socDefault,Chibi,0000,0000,0000,,{\i1}There are two ways to become a human:{\i0}
+Dialogue: 0,0:14:20.02,0:14:23.02,socDefault,Chibi,0000,0000,0000,,{\i1}A human baby will grow and become a man.{\i0}
+Dialogue: 0,0:14:23.02,0:14:26.22,socDefault,Chibi,0000,0000,0000,,{\i1}A kitten can become a human too, by transforming at some point in time.{\i0}
+Dialogue: 0,0:14:26.32,0:14:28.77,socDefault,Chibi,0000,0000,0000,,{\i1}At this time, I’m like this,{\i0}
+Dialogue: 0,0:14:28.77,0:14:31.46,socDefault,Chibi,0000,0000,0000,,{\i1}but someday my ears and tail will disappear,{\i0}
+Dialogue: 0,0:14:31.46,0:14:33.67,socDefault,Chibi,0000,0000,0000,,{\i1}and I will become human!{\i0}
+Dialogue: 0,0:14:33.86,0:14:36.82,socDefault,Chibi,0000,0000,0000,,{\i1}Oh, I hope I become a human very soon.{\i0}
+Dialogue: 0,0:14:38.69,0:14:40.85,socDefault,Chibi,0000,0000,0000,,{\i1}Eh?  What…?{\i0}
+Dialogue: 0,0:14:41.54,0:14:44.14,socDefault,Chibi,0000,0000,0000,,{\i1}Hey, I thought you were studying…{\i0}
+Dialogue: 0,0:14:48.69,0:14:50.03,socDefault,Chibi,0000,0000,0000,,{\i1}What is he doing, I wonder?{\i0}
+Dialogue: 0,0:14:51.30,0:14:53.45,socDefault,Chibi,0000,0000,0000,,{\i1}Is there anything in this direction?{\i0}
+Dialogue: 0,0:14:57.52,0:14:58.91,socDefault,Chibi,0000,0000,0000,,{\i1}He’s looking at me…{\i0}
+Dialogue: 0,0:14:59.69,0:15:01.08,socDefault,Chibi,0000,0000,0000,,{\i1}What is he doing?{\i0}
+Dialogue: 0,0:15:04.36,0:15:06.38,socDefault,Chibi,0000,0000,0000,,Oh!  Ooh!
+Dialogue: 0,0:15:06.38,0:15:08.06,socDefault,Chibi,0000,0000,0000,,{\i1}I know!{\i0}
+Dialogue: 0,0:15:09.24,0:15:11.43,socDefault,Chibi,0000,0000,0000,,{\i1}This is so funny, Tokio!{\i0}
+Dialogue: 0,0:15:11.43,0:15:12.92,socDefault,Chibi,0000,0000,0000,,{\i1}He’s mimicking me!{\i0}
+Dialogue: 0,0:15:12.92,0:15:15.62,socDefault,Chibi,0000,0000,0000,,{\i1}If I do this, he does that too.{\i0}
+Dialogue: 0,0:15:15.62,0:15:17.93,socDefault,Chibi,0000,0000,0000,,{\i1}If I sharpen my claws…{\i0}
+Dialogue: 0,0:15:17.93,0:15:19.56,socDefault,Chibi,0000,0000,0000,,{\i1}Look!  He’s doing the same thing!{\i0}
+Dialogue: 0,0:15:19.84,0:15:22.59,socDefault,Chibi,0000,0000,0000,,{\i1}Hey, this is fun!  So much fun!{\i0}
+Dialogue: 0,0:15:22.59,0:15:24.72,socDefault,Chibi,0000,0000,0000,,{\i1}Okay, now, then if I do this…{\i0}
+Dialogue: 0,0:15:26.14,0:15:27.59,socDefault,Chibi,0000,0000,0000,,Leaping down!
+Dialogue: 0,0:15:32.62,0:15:33.84,socDefault,Dad (Tobio),0000,0000,0000,,What just happened?
+Dialogue: 0,0:15:34.41,0:15:35.62,socDefault,Mom (Fumiko),0000,0000,0000,,Someone leaped…
+Dialogue: 0,0:15:36.41,0:15:37.98,socDefault,Mom (Fumiko),0000,0000,0000,,Don’t tell me he leaped to death…
+Dialogue: 0,0:15:37.98,0:15:40.39,socDefault,Mom (Fumiko),0000,0000,0000,,Oh, Darling!  Tokio!
+Dialogue: 0,0:15:41.58,0:15:43.66,socDefault,Tokio,0000,0000,0000,,What’s wrong?  You look so upset.
+Dialogue: 0,0:15:44.26,0:15:45.75,socDefault,Tokio,0000,0000,0000,,I just did a leaping exercise.
+Dialogue: 0,0:15:55.93,0:15:59.34,socDefault,Chibi,0000,0000,0000,,{\i1}I really wish I could play with Tokio all night.{\i0}
+Dialogue: 0,0:16:00.26,0:16:03.24,socDefault,Chibi,0000,0000,0000,,{\i1}If I keep playing, Tokio does too,{\i0}
+Dialogue: 0,0:16:04.21,0:16:08.82,socDefault,Chibi,0000,0000,0000,,{\i1}but we’ll get tired and we’ll be sleeping before we know it…{\i0}
+Dialogue: 0,0:16:10.01,0:16:14.52,socDefault,Chibi,0000,0000,0000,,{\i1}I hope we have sweet dreams, where we are flying between the Moon and stars,{\i0}
+Dialogue: 0,0:16:14.52,0:16:16.72,socDefault,Chibi,0000,0000,0000,,{\i1}as we are chewing dried sardines.{\i0}
+Dialogue: 0,0:16:16.72,0:16:19.63,socDefault,Chibi,0000,0000,0000,,{\i1}The stars should be made of yummy fish paste.{\i0}
+Dialogue: 0,0:16:19.63,0:16:21.86,socDefault,Chibi,0000,0000,0000,,{\i1}The Moon should be a nice shrimp pancake.{\i0}
+Dialogue: 0,0:16:31.87,0:16:34.85,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}I should be okay if I get used to it…{\i0}
+Dialogue: 0,0:16:41.40,0:16:43.33,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}Yes, now is my chance.{\i0}
+Dialogue: 0,0:16:43.33,0:16:45.23,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}I can safely touch her from behind.{\i0}
+Dialogue: 0,0:16:45.68,0:16:49.18,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}Yes, I just have to stroke her once.{\i0}
+Dialogue: 0,0:16:49.61,0:16:51.96,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}She is Tokio’s cat.  I have to love her too.{\i0}
+Dialogue: 0,0:16:51.96,0:16:55.81,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}Okay, I’ll try to imagine that she’s my daughter, Tokio’s sister.{\i0}
+Dialogue: 0,0:16:55.81,0:16:57.21,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}So I don’t need to fear her.{\i0}
+Dialogue: 0,0:17:02.42,0:17:05.50,socDefault,Mom (Fumiko),0000,0000,0000,,{\i1}I’ll just stroke her once…{\i0}
+Dialogue: 0,0:17:12.62,0:17:14.22,socDefault,Dad (Tobio),0000,0000,0000,,I–I warned you, didn’t I?
+Dialogue: 0,0:17:14.22,0:17:16.30,socDefault,Dad (Tobio),0000,0000,0000,,Hey, can you walk?
+Dialogue: 0,0:17:20.32,0:17:22.62,socDefault,Chibi,0000,0000,0000,,{\i1}Mom only stays with me for a little while.{\i0}
+Dialogue: 0,0:17:23.00,0:17:24.15,socDefault,Chibi,0000,0000,0000,,{\i1}Why?{\i0}
+Dialogue: 0,0:17:24.60,0:17:28.31,socDefault,Chibi,0000,0000,0000,,{\i1}I wonder if she will stay with me longer if I give her a nice present?{\i0}
+Dialogue: 0,0:17:33.00,0:17:35.99,socDefault,Chibi,0000,0000,0000,,{\i1}First, I’m going to sharpen my claws.{\i0}
+Dialogue: 0,0:17:39.49,0:17:40.44,socDefault,Chibi,0000,0000,0000,,{\i1}A present…{\i0}
+Dialogue: 0,0:17:43.20,0:17:46.07,socDefault,Chibi,0000,0000,0000,,{\i1}present… present…{\i0}
+Dialogue: 0,0:17:51.65,0:17:52.50,socDefault,Chibi,0000,0000,0000,,{\i1}A present!{\i0}
+Dialogue: 0,0:17:58.42,0:18:01.14,socDefault,Dad (Tobio),0000,0000,0000,,Hey, are you still going to try?
+Dialogue: 0,0:18:01.14,0:18:02.51,socDefault,Dad (Tobio),0000,0000,0000,,You’ll get a higher fever!
+Dialogue: 0,0:18:03.27,0:18:06.07,socDefault,Mom (Fumiko),0000,0000,0000,,I have to, even if my fever reaches 40 degrees.
+Dialogue: 0,0:18:03.27,0:18:08.27,socNote,Text,0000,0000,0000,,NOTE: 40 degrees Celsius = 104 degrees Fahrenheit.
+Dialogue: 0,0:18:06.28,0:18:07.72,socDefault,Mom (Fumiko),0000,0000,0000,,This is for Tokio.
+Dialogue: 0,0:18:10.90,0:18:11.89,socDefault,Mom (Fumiko),0000,0000,0000,,Hello cat!
+Dialogue: 0,0:18:12.16,0:18:13.25,socDefault,Mom (Fumiko),0000,0000,0000,,Where are you?
+Dialogue: 0,0:18:14.91,0:18:16.55,socDefault,Chibi,0000,0000,0000,,Here!  This is for you!
+Dialogue: 0,0:18:22.74,0:18:25.71,socDefault,Chibi,0000,0000,0000,,{\i1}I’m afraid she doesn’t like mice…{\i0}
+Dialogue: 0,0:18:26.10,0:18:28.52,socDefault,Chibi,0000,0000,0000,,{\i1}Why not?  Mice are so much fun.{\i0}
+Dialogue: 0,0:18:29.46,0:18:30.63,socDefault,Chibi,0000,0000,0000,,{\i1}Oh well, can’t be helped.{\i0}
+Dialogue: 0,0:18:31.96,0:18:33.76,socDefault,Chibi,0000,0000,0000,,{\i1}Wow, it’s so beautiful!{\i0}
+Dialogue: 0,0:18:40.06,0:18:43.40,socDefault,Chibi,0000,0000,0000,,{\i1}I hope Tokio will come back on this road soon.{\i0}
+Dialogue: 0,0:18:54.78,0:18:56.87,socDefault,Man,0000,0000,0000,,Welcome!  Thank you, Ma’am.
+Dialogue: 0,0:18:56.87,0:18:59.18,socDefault,Man,0000,0000,0000,,That one is really good.  I’ll give you a discount.
+Dialogue: 0,0:19:02.30,0:19:03.96,socDefault,Tokio,0000,0000,0000,,{\i1}As I suspected, he’s following me.{\i0}
+Dialogue: 0,0:19:05.36,0:19:09.32,socDefault,Tokio,0000,0000,0000,,{\i1}He’s a cat maniac, living with a lot of cats in a luxurious condo.{\i0}
+Dialogue: 0,0:19:09.32,0:19:12.46,socDefault,Tokio,0000,0000,0000,,{\i1}Why should he follow me?{\i0}
+Dialogue: 0,0:19:13.91,0:19:16.83,socDefault,Chibi,0000,0000,0000,,{\i1}To… ki… o…{\i0}
+Dialogue: 0,0:19:20.94,0:19:21.98,socDefault,Chibi,0000,0000,0000,,{\i1}Oh?!{\i0}
+Dialogue: 0,0:19:21.98,0:19:23.38,socDefault,Chibi,0000,0000,0000,,{\i1}That IS Tokio!{\i0}
+Dialogue: 0,0:19:23.62,0:19:25.93,socDefault,Chibi,0000,0000,0000,,Tokio!  Welcome back!
+Dialogue: 0,0:19:29.69,0:19:30.61,socDefault,Tokio,0000,0000,0000,,Hi, Dear!
+Dialogue: 0,0:19:30.61,0:19:32.14,socDefault,Tokio,0000,0000,0000,,I have to do something first.
+Dialogue: 0,0:19:32.78,0:19:34.56,socDefault,Tokio,0000,0000,0000,,I have to ask the pursuer a question.
+Dialogue: 0,0:19:44.18,0:19:45.65,socDefault,Tokio,0000,0000,0000,,Hello, Mr. Cat Maniac!
+Dialogue: 0,0:19:45.94,0:19:48.16,socDefault,Ruri,0000,0000,0000,,You surprised me, since when have you been there?
+Dialogue: 0,0:19:48.16,0:19:49.95,socDefault,Tokio,0000,0000,0000,,I am the one who should be surprised.
+Dialogue: 0,0:19:50.69,0:19:54.17,socDefault,Tokio,0000,0000,0000,,Why are you following me?  Am I a cat?
+Dialogue: 0,0:19:54.36,0:19:56.36,socDefault,Ruri,0000,0000,0000,,Um…  Excuse me.
+Dialogue: 0,0:19:56.58,0:19:58.04,socDefault,Ruri,0000,0000,0000,,So you knew that I was following you.
+Dialogue: 0,0:19:58.04,0:20:03.30,socDefault,Ruri,0000,0000,0000,,Actually, I’ve been in love with a certain cat since about a year ago.
+Dialogue: 0,0:20:03.45,0:20:06.92,socDefault,Ruri,0000,0000,0000,,A silver-furred cat with an elegant, streamlined body
+Dialogue: 0,0:20:06.92,0:20:07.86,socDefault,Ruri,0000,0000,0000,,and green eyes.
+Dialogue: 0,0:20:07.86,0:20:13.13,socDefault,Ruri,0000,0000,0000,,I don’t know why, but since yesterday that cat has been appearing around you.
+Dialogue: 0,0:20:13.87,0:20:18.26,socDefault,Tokio,0000,0000,0000,,Eh?  The only cat around me is this one.
+Dialogue: 0,0:20:18.98,0:20:20.15,socDefault,Ruri,0000,0000,0000,,He isn’t something like that.
+Dialogue: 0,0:20:20.90,0:20:23.47,socDefault,Ruri,0000,0000,0000,,He’s more beautiful.  A grown-up cat.
+Dialogue: 0,0:20:24.16,0:20:25.81,socDefault,Ruri,0000,0000,0000,,He must be a wild cat.
+Dialogue: 0,0:20:26.27,0:20:29.65,socDefault,Ruri,0000,0000,0000,,I couldn’t believe my eyes when I first saw him.
+Dialogue: 0,0:20:30.15,0:20:33.12,socDefault,Ruri,0000,0000,0000,,I didn’t imagine such a beautiful cat could ever exist.
+Dialogue: 0,0:20:33.78,0:20:35.33,socDefault,Ruri,0000,0000,0000,,I only have one dream:
+Dialogue: 0,0:20:35.33,0:20:38.43,socDefault,Ruri,0000,0000,0000,,I want to get that cat so that I can hug him!
+Dialogue: 0,0:20:39.12,0:20:40.12,socDefault,Ruri,0000,0000,0000,,That’s it.
+Dialogue: 0,0:20:40.46,0:20:47.21,socDefault,Ruri,0000,0000,0000,,I prepared gold and silver braids, cushions, a couch, and the most luxurious furniture for him.
+Dialogue: 0,0:20:47.73,0:20:49.55,socDefault,Ruri,0000,0000,0000,,I put some gold dust in his litter box.
+Dialogue: 0,0:20:50.34,0:20:54.10,socDefault,Tokio,0000,0000,0000,,Why is that cat following me?
+Dialogue: 0,0:20:54.69,0:20:56.67,socDefault,Ruri,0000,0000,0000,,That’s something I don’t understand either…
+Dialogue: 0,0:20:57.55,0:21:00.95,socDefault,Ruri,0000,0000,0000,,Anyway, contact me if you find him.
+Dialogue: 0,0:21:01.57,0:21:02.97,socDefault,Ruri,0000,0000,0000,,I’ll pay as much as you want.
+Dialogue: 0,0:21:03.21,0:21:03.83,socDefault,Tokio,0000,0000,0000,,Hmm…
+Dialogue: 0,0:21:05.07,0:21:06.93,socDefault,Ruri,0000,0000,0000,,Goodbye for now.
+Dialogue: 0,0:21:11.14,0:21:13.36,socDefault,Tokio,0000,0000,0000,,“Ruri Dousei, Poet”
+Dialogue: 0,0:21:14.02,0:21:14.94,socDefault,Tokio,0000,0000,0000,,He’s something, huh?
+Dialogue: 0,0:21:15.61,0:21:17.88,socDefault,Tokio,0000,0000,0000,,The world is getting even more tedious.
+Dialogue: 0,0:21:27.41,0:21:29.09,socDefault,Dad (Tobio),0000,0000,0000,,Hi, welcome back.
+Dialogue: 0,0:21:29.18,0:21:30.73,socDefault,Tokio,0000,0000,0000,,Hmm?  Where’s Mom?
+Dialogue: 0,0:21:31.00,0:21:31.92,socDefault,Dad (Tobio),0000,0000,0000,,She’s in bed.
+Dialogue: 0,0:21:33.43,0:21:35.53,socDefault,Tokio,0000,0000,0000,,She got an upset stomach?
+Dialogue: 0,0:21:39.59,0:21:41.57,socDefault,Dad (Tobio),0000,0000,0000,,It’s not because I am a bad cook!
+Dialogue: 0,0:21:42.36,0:21:45.15,socDefault,Dad (Tobio),0000,0000,0000,,You know, she still has that allergy.
+Dialogue: 0,0:21:45.28,0:21:46.81,socDefault,Tokio,0000,0000,0000,,Oh, does she?
+Dialogue: 0,0:21:47.19,0:21:48.37,socDefault,Dad (Tobio),0000,0000,0000,,She has a fever too.
+Dialogue: 0,0:21:48.37,0:21:49.36,socDefault,Tokio,0000,0000,0000,,Hmm…
+Dialogue: 0,0:21:52.96,0:21:57.34,socDefault,Dad (Tobio),0000,0000,0000,,If the cat is around her again tomorrow, like today, it will strain her heart.
+Dialogue: 0,0:21:57.86,0:21:59.56,socDefault,Dad (Tobio),0000,0000,0000,,What should we do?
+Dialogue: 0,0:22:00.56,0:22:03.31,socDefault,Dad (Tobio),0000,0000,0000,,The cat can stay in your room at night,
+Dialogue: 0,0:22:03.31,0:22:04.91,socDefault,Dad (Tobio),0000,0000,0000,,but the problem is the daytime.
+Dialogue: 0,0:22:05.65,0:22:07.03,socDefault,Dad (Tobio),0000,0000,0000,,Maybe we should keep her in the cage?
+Dialogue: 0,0:22:07.03,0:22:08.16,socDefault,Dad (Tobio),0000,0000,0000,,Like they do in a pet shop?
+Dialogue: 0,0:22:09.37,0:22:10.25,socDefault,Tokio,0000,0000,0000,,I’ll take her with me.
+Dialogue: 0,0:22:10.64,0:22:11.50,socDefault,Dad (Tobio),0000,0000,0000,,Where to?
+Dialogue: 0,0:22:11.65,0:22:12.50,socDefault,Tokio,0000,0000,0000,,To prep school.
+Dialogue: 0,0:22:13.00,0:22:13.94,socDefault,Chibi,0000,0000,0000,,“Prep School”?
+Dialogue: 0,0:22:23.15,0:22:25.89,socDefault,Chibi,0000,0000,0000,,{\i1}“Prep School”…?  Where are we going?{\i0}
+Dialogue: 0,0:22:28.23,0:22:29.49,socDefault,Chibi,0000,0000,0000,,{\i1}What’s the “silver-furred cat”?{\i0}
+Dialogue: 0,0:22:31.42,0:22:32.83,socDefault,Chibi,0000,0000,0000,,{\i1}What’s “allergy”?{\i0}
+Dialogue: 0,0:22:33.43,0:22:36.56,socDefault,Chibi,0000,0000,0000,,{\i1}Mom doesn’t like cats after all, does she?{\i0}
+Dialogue: 0,0:22:42.99,0:22:44.24,socDefault,Chibi,0000,0000,0000,,{\i1}But, hey!{\i0}
+Dialogue: 0,0:22:44.54,0:22:47.55,socDefault,Chibi,0000,0000,0000,,{\i1}I’m going to the “Prep School” with Tokio tomorrow!{\i0}
+Dialogue: 0,0:22:58.28,0:22:59.54,socDefault,Chibi,0000,0000,0000,,{\i1}Awesome!{\i0}
+Dialogue: 0,0:22:59.54,0:23:01.02,socDefault,Chibi,0000,0000,0000,,{\i1}This is awesome!{\i0}
+Dialogue: 0,0:23:01.02,0:23:02.05,socDefault,Chibi,0000,0000,0000,,{\i1}There’re so many humans!{\i0}
+Dialogue: 0,0:23:02.05,0:23:04.18,socDefault,Chibi,0000,0000,0000,,{\i1}And no cats!  No cats at all!{\i0}
+Dialogue: 0,0:23:05.90,0:23:09.64,socDefault,Announce,0000,0000,0000,,The down train will be arriving soon at platform 3.
+Dialogue: 0,0:23:05.90,0:23:12.41,socNote,Text,0000,0000,0000,,NOTE: A down train ({\i1}kudari densha{\i0}) is leaving the center of an area (Tokyo, in this case).
+Dialogue: 0,0:23:09.64,0:23:12.41,socDefault,Announce,0000,0000,0000,,Please wait behind the white line.
+Dialogue: 0,0:23:10.72,0:23:12.27,socDefault,Chibi,0000,0000,0000,,{\i1}What, what?  WHAT?{\i0}
+Dialogue: 0,0:23:12.27,0:23:13.68,socDefault,Chibi,0000,0000,0000,,{\i1}An animal?!{\i0}
+Dialogue: 0,0:23:13.68,0:23:15.55,socDefault,Chibi,0000,0000,0000,,{\i1}Is this “train” thing an animal?{\i0}
+Dialogue: 0,0:23:17.28,0:23:19.70,socDefault,Chibi,0000,0000,0000,,Wow, humans are coming out!
+Dialogue: 0,0:23:21.48,0:23:22.95,socDefault,Chibi,0000,0000,0000,,Now humans are going in!
+Dialogue: 0,0:23:22.95,0:23:26.00,socDefault,Chibi,0000,0000,0000,,Is this safe?  Isn’t it painful to be there?
+Dialogue: 0,0:23:31.22,0:23:32.82,socDefault,Chibi,0000,0000,0000,,Wow, it closed!
+Dialogue: 0,0:23:32.82,0:23:33.95,socDefault,Chibi,0000,0000,0000,,And now it’s moving!
+Dialogue: 0,0:23:34.79,0:23:37.02,socDefault,Chibi,0000,0000,0000,,It’s getting faster and faster…
+Dialogue: 0,0:23:37.64,0:23:41.28,socDefault,Chibi,0000,0000,0000,,Hey, you’re fast!  A utility pole!
+Dialogue: 0,0:23:42.09,0:23:45.05,socDefault,Chibi,0000,0000,0000,,Look!  Look!  Humans are running backwards!
+Dialogue: 0,0:23:45.05,0:23:47.89,socDefault,Chibi,0000,0000,0000,,Awesome!  Am-m-mazing skill!
+Dialogue: 0,0:23:49.51,0:23:51.51,socDefault,Chibi,0000,0000,0000,,I couldn’t do that…
+Dialogue: 0,0:23:51.73,0:23:55.15,socDefault,Tokio,0000,0000,0000,,Hey, don’t be so excited.  Stop mewing.
+Dialogue: 0,0:23:59.02,0:24:02.28,socDefault,Chibi,0000,0000,0000,,{\i1}Ah!  I’ve just found something so important!{\i0}
+Dialogue: 0,0:24:02.73,0:24:06.27,socDefault,Chibi,0000,0000,0000,,{\i1}How to tell humans born as cats from humans born as babies.{\i0}
+Dialogue: 0,0:24:06.54,0:24:10.46,socDefault,Chibi,0000,0000,0000,,{\i1}Humans who were formerly cats can stand alone.{\i0}
+Dialogue: 0,0:24:10.77,0:24:14.71,socDefault,Chibi,0000,0000,0000,,{\i1}Humans who were formerly babies have to sit in the seats or stand holding something.{\i0}
+Dialogue: 0,0:24:14.71,0:24:16.47,socDefault,Chibi,0000,0000,0000,,{\i1}Well, how about Tokio?{\i0}
+Dialogue: 0,0:24:16.65,0:24:19.72,socDefault,Chibi,0000,0000,0000,,He was a cat!  Look!  He’s standing alone!
+Dialogue: 0,0:24:26.99,0:24:28.07,socDefault,Chibi,0000,0000,0000,,It stopped.
+Dialogue: 0,0:24:41.14,0:24:43.25,socDefault,Chibi,0000,0000,0000,,Are we now near “Prep School”?
+Dialogue: 0,0:24:43.56,0:24:45.12,socDefault,Chibi,0000,0000,0000,,What kind of place will that be?
+Dialogue: 0,0:24:45.52,0:24:47.90,socDefault,Chibi,0000,0000,0000,,Wow, I’m getting so excited!
+Dialogue: 0,0:24:48.28,0:24:51.52,socDefault,Chibi,0000,0000,0000,,I guess I’ll be in “Prep School” when I get out of this basket.
+Dialogue: 0,0:24:52.38,0:24:53.94,socDefault,Chibi,0000,0000,0000,,Oh, I can’t wait!
+Dialogue: 0,0:24:53.94,0:24:55.10,socDefault,Chibi,0000,0000,0000,,I can’t wait!
+Dialogue: 0,0:25:00.66,0:25:01.85,socDefault,Tokio,0000,0000,0000,,Here we are.
+Dialogue: 0,0:25:02.45,0:25:03.77,socDefault,Chibi,0000,0000,0000,,You can get out, Chibi.
+Dialogue: 0,0:25:06.41,0:25:10.64,socDefault,Chibi,0000,0000,0000,,Wow, so {\i1}this{\i0} is “Prep School.”
+Dialogue: 0,0:25:11.12,0:25:13.46,socDefault,Chibi,0000,0000,0000,,And Tokio will be coming here everyday.
+Dialogue: 0,0:25:14.10,0:25:16.10,socDefault,Chibi,0000,0000,0000,,There are so many trees!
+Dialogue: 0,0:25:16.30,0:25:18.02,socDefault,Chibi,0000,0000,0000,,What a wide place!
+Dialogue: 0,0:25:22.15,0:25:25.11,socDefault,Chibi,0000,0000,0000,,Really, really wide, and there’s not even a single road.
+Dialogue: 0,0:25:25.52,0:25:27.12,socDefault,Chibi,0000,0000,0000,,Yay!
+Dialogue: 0,0:25:29.71,0:25:31.07,socDefault,Tokio,0000,0000,0000,,You can play as you like.
+Dialogue: 0,0:25:31.77,0:25:34.63,socDefault,Tokio,0000,0000,0000,,I’ll go get some bread and milk for you at lunchtime.
+Dialogue: 0,0:27:54.14,0:27:57.70,socDefault,Chibi,0000,0000,0000,,Uh!  I was surprised…  Phew, it was just a dream.
+Dialogue: 0,0:28:09.53,0:28:12.11,socDefault,Chibi,0000,0000,0000,,What’s wrong, Tokio?
+Dialogue: 0,0:28:19.79,0:28:20.63,socDefault,Mitsuami,0000,0000,0000,,Yes?
+Dialogue: 0,0:28:21.33,0:28:23.97,socDefault,Tokio,0000,0000,0000,,Um, er, nothing.
+Dialogue: 0,0:28:26.66,0:28:29.57,socDefault,Mitsuami,0000,0000,0000,,Oh… so cute!
+Dialogue: 0,0:28:55.77,0:28:58.02,socDefault,Chibi,0000,0000,0000,,Tokio!  Let’s play!
+Dialogue: 0,0:28:58.28,0:28:59.61,socDefault,Chibi,0000,0000,0000,,Let’s jump and leap!
+Dialogue: 0,0:28:59.83,0:29:01.28,socDefault,Chibi,0000,0000,0000,,How about the mimicking game?
+Dialogue: 0,0:29:03.40,0:29:04.41,socDefault,Chibi,0000,0000,0000,,Hey, come on!
+Dialogue: 0,0:29:06.51,0:29:08.65,socDefault,Chibi,0000,0000,0000,,Come on!  Let’s play together!
+Dialogue: 0,0:29:16.99,0:29:19.05,socDefault,Chibi,0000,0000,0000,,Stop making a face.  Let’s play!
+Dialogue: 0,0:29:20.81,0:29:23.26,socDefault,Chibi,0000,0000,0000,,{\i1}Can’t be helped.  He’s not gonna play…{\i0}
+Dialogue: 0,0:29:24.07,0:29:27.49,socDefault,Chibi,0000,0000,0000,,{\i1}The beat of his heart sounds like: “What… should I do?”{\i0}
+Dialogue: 0,0:29:28.05,0:29:29.63,socDefault,Tokio,0000,0000,0000,,{\fad(200,200)}{\i1}What should I do?{\i0}
+Dialogue: 0,0:29:30.68,0:29:32.13,socDefault,Tokio,0000,0000,0000,,{\fad(200,200)}{\i1}What should I do?{\i0}
+Dialogue: 0,0:29:32.51,0:29:34.35,socDefault,Tokio,0000,0000,0000,,{\fad(200,200)}{\i1}What should I do?{\i0}
+Dialogue: 0,0:29:35.25,0:29:39.89,socDefault,Chibi,0000,0000,0000,,{\i1}I’m still a kitten, so my feelings are not very reliable.{\i0}
+Dialogue: 0,0:29:40.80,0:29:45.79,socDefault,Chibi,0000,0000,0000,,{\i1}But…  Even if that girl is trying to steal Tokio’s heart,{\i0}
+Dialogue: 0,0:29:45.79,0:29:48.41,socDefault,Chibi,0000,0000,0000,,{\i1}I will become a human before that happens,{\i0}
+Dialogue: 0,0:29:48.41,0:29:49.90,socDefault,Chibi,0000,0000,0000,,{\i1}so that Tokio will be mine!{\i0}
+Dialogue: 0,0:29:50.47,0:29:53.01,socDefault,Chibi,0000,0000,0000,,{\i1}I’m the one who met him first.{\i0}
+Dialogue: 0,0:29:53.22,0:29:55.72,socDefault,Chibi,0000,0000,0000,,{\i1}I AM the one who met him first.{\i0}
+Dialogue: 0,0:30:02.96,0:30:07.90,socDefault,Chibi,0000,0000,0000,,Umm, what is supposed to transform under the full moon again…?
+Dialogue: 0,0:30:08.24,0:30:10.53,socDefault,Chibi,0000,0000,0000,,Let me turn into a human!  Let me turn into a human!
+Dialogue: 0,0:30:10.53,0:30:12.59,socDefault,Chibi,0000,0000,0000,,Let me turn into a human right away!
+Dialogue: 0,0:30:18.89,0:30:20.34,socDefault,Chibi,0000,0000,0000,,Oh, I’m still a cat.
+Dialogue: 0,0:30:26.82,0:30:29.42,socDefault,Chibi,0000,0000,0000,,Let me turn into a human!  Let me turn into a human!
+Dialogue: 0,0:30:33.70,0:30:36.01,socDefault,Chibi,0000,0000,0000,,It didn’t work.  I haven’t turned into a human!
+Dialogue: 0,0:30:36.01,0:30:36.96,socDefault,Chibi,0000,0000,0000,,Once more!
+Dialogue: 0,0:30:41.14,0:30:42.84,socDefault,Raphael,0000,0000,0000,,A cat can’t become human.
+Dialogue: 0,0:30:43.02,0:30:45.37,socDefault,Chibi,0000,0000,0000,,Eh?  Who is it?
+Dialogue: 0,0:30:46.21,0:30:47.04,socDefault,Raphael,0000,0000,0000,,Raphael.
+Dialogue: 0,0:30:54.25,0:30:55.64,socDefault,Raphael,0000,0000,0000,,I’m Raphael.
+Dialogue: 0,0:30:56.04,0:30:57.69,socDefault,Raphael,0000,0000,0000,,You know of me, eh?
+Dialogue: 0,0:31:00.02,0:31:00.95,socDefault,Chibi,0000,0000,0000,,I know of you…?
+Dialogue: 0,0:31:01.67,0:31:05.83,socDefault,Chibi,0000,0000,0000,,{\i1}Uh!  Green eyes, and silver fur…{\i0}
+Dialogue: 0,0:31:05.83,0:31:07.63,socDefault,Chibi,0000,0000,0000,,{\i1}He’s the cat the maniac is looking for!{\i0}
+Dialogue: 0,0:31:08.58,0:31:12.97,socDefault,Chibi,0000,0000,0000,,Hey, {\i1}you{\i0} don’t follow Tokio! \N He already has someone he loves!
+Dialogue: 0,0:31:13.24,0:31:17.78,socDefault,Raphael,0000,0000,0000,,{\i1}Who{\i0} do you mean?  You, or that girl with braids?
+Dialogue: 0,0:31:21.70,0:31:23.41,socDefault,Raphael,0000,0000,0000,,I’m not trying to make you cry.
+Dialogue: 0,0:31:24.05,0:31:25.65,socDefault,Raphael,0000,0000,0000,,You’re a good cat.
+Dialogue: 0,0:31:25.65,0:31:27.53,socDefault,Raphael,0000,0000,0000,,A human doesn’t deserve you.
+Dialogue: 0,0:31:28.78,0:31:31.59,socDefault,Raphael,0000,0000,0000,,I was following that guy for you.
+Dialogue: 0,0:31:31.78,0:31:34.06,socDefault,Raphael,0000,0000,0000,,I wanted to know what kind of guy Tokio is.
+Dialogue: 0,0:31:37.32,0:31:40.06,socDefault,Raphael,0000,0000,0000,,Wasting time worrying about trivial things,
+Dialogue: 0,0:31:40.06,0:31:42.56,socDefault,Raphael,0000,0000,0000,,he lies everyday that he goes to prep school, then just loafs around.
+Dialogue: 0,0:31:42.93,0:31:44.29,socDefault,Raphael,0000,0000,0000,,He’s such a jerk!
+Dialogue: 0,0:31:44.58,0:31:46.58,socDefault,Chibi,0000,0000,0000,,Don’t talk bad about Tokio!
+Dialogue: 0,0:31:46.58,0:31:48.27,socDefault,Chibi,0000,0000,0000,,You don’t know anything, do you?
+Dialogue: 0,0:31:48.27,0:31:50.67,socDefault,Chibi,0000,0000,0000,,Tokio is… really… really…
+Dialogue: 0,0:31:50.67,0:31:56.46,socDefault,Raphael,0000,0000,0000,,That girl with braids will be the one who lets him make a step forward.
+Dialogue: 0,0:31:56.76,0:31:57.80,socDefault,Raphael,0000,0000,0000,,That’s my hunch.
+Dialogue: 0,0:32:01.71,0:32:03.75,socDefault,Chibi,0000,0000,0000,,I didn’t lose yet.
+Dialogue: 0,0:32:03.75,0:32:05.76,socDefault,Chibi,0000,0000,0000,,I’ll become a human before she…
+Dialogue: 0,0:32:06.14,0:32:09.88,socDefault,Raphael,0000,0000,0000,,I already told you it is impossible for a cat to become a human.
+Dialogue: 0,0:32:16.12,0:32:17.49,socDefault,Chibi,0000,0000,0000,,Then, how about a duck?
+Dialogue: 0,0:32:17.67,0:32:18.73,socDefault,Raphael,0000,0000,0000,,The same thing.
+Dialogue: 0,0:32:19.45,0:32:21.83,socDefault,Chibi,0000,0000,0000,,Don’t make a fool of me because I’m a child!
+Dialogue: 0,0:32:22.18,0:32:24.26,socDefault,Raphael,0000,0000,0000,,Then what do you think a duck becomes?
+Dialogue: 0,0:32:25.35,0:32:26.32,socDefault,Chibi,0000,0000,0000,,A swan!
+Dialogue: 0,0:32:26.72,0:32:28.13,socDefault,Raphael,0000,0000,0000,,Heh, then how about a bat?
+Dialogue: 0,0:32:28.54,0:32:29.61,socDefault,Chibi,0000,0000,0000,,A vampire!
+Dialogue: 0,0:32:30.04,0:32:30.90,socDefault,Raphael,0000,0000,0000,,How about a wolf?
+Dialogue: 0,0:32:30.90,0:32:32.04,socDefault,Chibi,0000,0000,0000,,A wolf man!
+Dialogue: 0,0:32:34.55,0:32:36.81,socDefault,Raphael,0000,0000,0000,,You have been influenced by humans too much.
+Dialogue: 0,0:32:37.44,0:32:39.11,socDefault,Raphael,0000,0000,0000,,Will you just come with me?
+Dialogue: 0,0:32:39.73,0:32:40.60,socDefault,Chibi,0000,0000,0000,,Yes?
+Dialogue: 0,0:32:40.88,0:32:42.63,socDefault,Chibi,0000,0000,0000,,This is a bamboo grove…
+Dialogue: 0,0:32:42.98,0:32:44.59,socDefault,Chibi,0000,0000,0000,,Leaves are falling everywhere.
+Dialogue: 0,0:32:45.06,0:32:46.01,socDefault,Raphael,0000,0000,0000,,Because it’s spring.
+Dialogue: 0,0:32:49.33,0:32:51.07,socDefault,Chibi,0000,0000,0000,,Why are they falling when it’s spring?
+Dialogue: 0,0:32:51.72,0:32:53.18,socDefault,Chibi,0000,0000,0000,,Why did we come here?
+Dialogue: 0,0:32:53.61,0:32:54.13,socDefault,Raphael,0000,0000,0000,,Look.
+Dialogue: 0,0:33:04.53,0:33:05.73,socDefault,Chibi,0000,0000,0000,,What’s the matter?
+Dialogue: 0,0:33:06.18,0:33:07.10,socDefault,Chibi,0000,0000,0000,,Is he sick?
+Dialogue: 0,0:33:08.16,0:33:10.12,socDefault,Raphael,0000,0000,0000,,He became old… and died.
+Dialogue: 0,0:33:10.12,0:33:11.27,socDefault,Chibi,0000,0000,0000,,What’s “died”?
+Dialogue: 0,0:33:11.27,0:33:14.21,socDefault,Raphael,0000,0000,0000,,The separation of the body and the soul.  The soul goes up to the sky,
+Dialogue: 0,0:33:14.21,0:33:16.05,socDefault,Raphael,0000,0000,0000,,and the body decays.
+Dialogue: 0,0:33:19.04,0:33:20.83,socDefault,Chibi,0000,0000,0000,,What’s “decays”?  Rotten?
+Dialogue: 0,0:33:20.95,0:33:21.72,socDefault,Raphael,0000,0000,0000,,Yes.
+Dialogue: 0,0:33:22.05,0:33:23.64,socDefault,Chibi,0000,0000,0000,,I hate it.
+Dialogue: 0,0:33:23.64,0:33:24.77,socDefault,Raphael,0000,0000,0000,,This can’t be helped.
+Dialogue: 0,0:33:25.80,0:33:28.54,socDefault,Raphael,0000,0000,0000,,But he looks like he’s smiling, doesn’t he?
+Dialogue: 0,0:33:28.54,0:33:29.92,socDefault,Chibi,0000,0000,0000,,Yes, a little.
+Dialogue: 0,0:33:30.17,0:33:35.81,socDefault,Raphael,0000,0000,0000,,Just before he breathed his last, when I rested his head against my arm,
+Dialogue: 0,0:33:35.81,0:33:36.95,socDefault,Raphael,0000,0000,0000,,he said:
+Dialogue: 0,0:33:37.73,0:33:39.06,socDefault,Raphael,0000,0000,0000,,“Cottonland…”
+Dialogue: 0,0:33:39.80,0:33:41.42,socDefault,Raphael,0000,0000,0000,,“So wonderful.”
+Dialogue: 0,0:33:46.57,0:33:49.47,socDefault,Raphael,0000,0000,0000,,He was a nice guy who lived a carefree life.
+Dialogue: 0,0:33:50.00,0:33:55.36,socDefault,Raphael,0000,0000,0000,,When I was a child, he often told me a fairytale about Cottonland.
+Dialogue: 0,0:33:56.42,0:33:58.09,socDefault,Chibi,0000,0000,0000,,What’s “Cottonland”?
+Dialogue: 0,0:33:58.09,0:34:00.13,socDefault,Raphael,0000,0000,0000,,An imaginary land.
+Dialogue: 0,0:34:00.13,0:34:03.95,socDefault,Raphael,0000,0000,0000,,The land you might find someday, where there is a field of cotton.
+Dialogue: 0,0:34:05.22,0:34:09.73,socDefault,Raphael,0000,0000,0000,,All you can see are white, pillowy cotton balls with a nice fragrance,
+Dialogue: 0,0:34:09.73,0:34:13.71,socDefault,Raphael,0000,0000,0000,,where you can rest deeply, both your body and mind.
+Dialogue: 0,0:34:15.31,0:34:18.83,socDefault,Raphael,0000,0000,0000,,A brilliantly beautiful princess is there,
+Dialogue: 0,0:34:18.83,0:34:22.87,socDefault,Raphael,0000,0000,0000,,and she’ll kiss you tenderly if you get there.  That’s what he said.
+Dialogue: 0,0:34:32.92,0:34:34.20,socDefault,Chibi,0000,0000,0000,,It’s nice, isn’t it?
+Dialogue: 0,0:34:34.77,0:34:40.82,socDefault,Chibi,0000,0000,0000,,Eh?  Then, that old cat didn’t become a human, did he?
+Dialogue: 0,0:34:41.07,0:34:42.84,socDefault,Raphael,0000,0000,0000,,That’s exactly what I’ve been trying to tell you.
+Dialogue: 0,0:34:42.84,0:34:45.67,socDefault,Raphael,0000,0000,0000,,So you understand now. \N A cat doesn’t become a human.
+Dialogue: 0,0:34:46.27,0:34:49.05,socDefault,Raphael,0000,0000,0000,,A cat is born from a cat, and dies as a cat.
+Dialogue: 0,0:34:49.38,0:34:51.81,socDefault,Chibi,0000,0000,0000,,Then, was I born from a cat too?
+Dialogue: 0,0:34:52.21,0:34:54.31,socDefault,Chibi,0000,0000,0000,,Then, who’s my ex-mom?
+Dialogue: 0,0:34:54.85,0:34:58.26,socDefault,Raphael,0000,0000,0000,,She probably picked you up,\N or got you from someone else.
+Dialogue: 0,0:35:00.30,0:35:03.18,socDefault,Chibi,0000,0000,0000,,Then where’s my mother cat?
+Dialogue: 0,0:35:03.46,0:35:05.08,socDefault,Raphael,0000,0000,0000,,That’s something no one knows.
+Dialogue: 0,0:35:05.67,0:35:07.18,socDefault,Raphael,0000,0000,0000,,Almost all cats are like that.
+Dialogue: 0,0:35:07.70,0:35:08.97,socDefault,Raphael,0000,0000,0000,,Actually, me too.
+Dialogue: 0,0:35:10.41,0:35:12.35,socDefault,Raphael,0000,0000,0000,,There’s yet another thing I want to tell you.
+Dialogue: 0,0:35:13.02,0:35:15.78,socDefault,Raphael,0000,0000,0000,,The princess waiting in Cottonland…
+Dialogue: 0,0:35:17.15,0:35:19.67,socDefault,Raphael,0000,0000,0000,,Her name is White Field.
+Dialogue: 0,0:35:21.52,0:35:22.65,socDefault,Raphael,0000,0000,0000,,Hey, listen to me!
+Dialogue: 0,0:35:22.94,0:35:23.79,socDefault,Chibi,0000,0000,0000,,I’m listening.
+Dialogue: 0,0:35:24.16,0:35:30.43,socDefault,Raphael,0000,0000,0000,,The first time I saw you, my cat sense told me, “She is my White Field.”
+Dialogue: 0,0:35:31.78,0:35:33.09,socDefault,Raphael,0000,0000,0000,,My cat sense is reliable.
+Dialogue: 0,0:35:33.40,0:35:35.01,socDefault,Raphael,0000,0000,0000,,I instantly fell in love with you.
+Dialogue: 0,0:35:35.26,0:35:38.49,socDefault,Raphael,0000,0000,0000,,You’ll be a pretty cat, more beautiful than anyone else.
+Dialogue: 0,0:35:41.92,0:35:43.87,socDefault,Raphael,0000,0000,0000,,So, let’s go traveling together…
+Dialogue: 0,0:35:44.47,0:35:46.98,socDefault,Raphael,0000,0000,0000,,…to find how wonderful it is for a cat to be a cat.
+Dialogue: 0,0:35:47.25,0:35:50.16,socDefault,Chibi,0000,0000,0000,,I don’t believe in “cat sense”!
+Dialogue: 0,0:35:50.55,0:35:51.54,socDefault,Raphael,0000,0000,0000,,White Field!
+Dialogue: 0,0:35:52.56,0:35:53.90,socDefault,Raphael,0000,0000,0000,,White Field!
+Dialogue: 0,0:35:54.94,0:35:56.94,socDefault,Chibi,0000,0000,0000,,{\i1}I can’t become a human?{\i0}
+Dialogue: 0,0:35:57.18,0:35:59.15,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll die as a cat?{\i0}
+Dialogue: 0,0:36:10.86,0:36:14.55,socDefault,Chibi,0000,0000,0000,,{\i1}If so, I have a… too big…{\i0}
+Dialogue: 0,0:36:14.55,0:36:16.96,socDefault,Chibi,0000,0000,0000,,{\i1}I have too big of a handicap!{\i0}
+Dialogue: 0,0:36:18.04,0:36:19.96,socDefault,Chibi,0000,0000,0000,,{\i1}Why did you have to tell me that?{\i0}
+Dialogue: 0,0:36:19.96,0:36:23.31,socDefault,Chibi,0000,0000,0000,,{\i1}Why did you… have to… tell me that?{\i0}
+Dialogue: 0,0:36:24.56,0:36:28.45,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll never pee kicking around sand in the litter box anymore.{\i0}
+Dialogue: 0,0:36:29.28,0:36:31.08,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll never sleep on the floor anymore.{\i0}
+Dialogue: 0,0:36:31.80,0:36:33.95,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll never naively scratch between my legs anymore.{\i0}
+Dialogue: 0,0:36:34.68,0:36:36.19,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll change the way I wash my face too.{\i0}
+Dialogue: 0,0:36:37.20,0:36:41.22,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll do the same things that humans do,\N and I will become a human!{\i0}
+Dialogue: 0,0:37:00.78,0:37:03.62,socDefault,Chibi,0000,0000,0000,,First, I’ll try to use the rest room!
+Dialogue: 0,0:37:08.94,0:37:10.64,socDefault,Chibi,0000,0000,0000,,There’s no sand.
+Dialogue: 0,0:37:12.97,0:37:14.71,socDefault,Chibi,0000,0000,0000,,Or is it somewhere else?
+Dialogue: 0,0:37:17.35,0:37:18.87,socDefault,Chibi,0000,0000,0000,,What’s that?
+Dialogue: 0,0:37:20.76,0:37:22.99,socDefault,Chibi,0000,0000,0000,,Maybe sand is in that?
+Dialogue: 0,0:37:38.23,0:37:39.85,socDefault,Chibi,0000,0000,0000,,I’ll try to climb up along that thing.
+Dialogue: 0,0:37:43.48,0:37:44.66,socDefault,Chibi,0000,0000,0000,,Now…
+Dialogue: 0,0:37:51.60,0:37:52.62,socDefault,Chibi,0000,0000,0000,,Alright!
+Dialogue: 0,0:38:00.78,0:38:01.83,socDefault,Chibi,0000,0000,0000,,Okay…
+Dialogue: 0,0:38:13.99,0:38:14.90,socDefault,Mom,0000,0000,0000,,Huh?
+Dialogue: 0,0:38:16.71,0:38:19.26,socDefault,Mom,0000,0000,0000,,There shouldn’t be anyone in the rest room.
+Dialogue: 0,0:38:23.01,0:38:25.39,socDefault,Mom,0000,0000,0000,,D–Darling!  Darling!
+Dialogue: 0,0:38:27.05,0:38:29.13,socDefault,Mom,0000,0000,0000,,The cat p–plugged up the toilet!
+Dialogue: 0,0:38:29.13,0:38:30.11,socDefault,Dad,0000,0000,0000,,What?!
+Dialogue: 0,0:38:35.57,0:38:38.21,socDefault,Dad,0000,0000,0000,,I’m glad I found you before it was too late.
+Dialogue: 0,0:38:40.93,0:38:43.41,socDefault,Dad,0000,0000,0000,,Now, you are going to stay in this room.
+Dialogue: 0,0:38:45.00,0:38:47.70,socDefault,Mom,0000,0000,0000,,Let’s not lock her up,
+Dialogue: 0,0:38:48.14,0:38:51.13,socDefault,Mom,0000,0000,0000,,or I can’t get over my allergy.
+Dialogue: 0,0:38:52.41,0:38:56.16,socDefault,Dad,0000,0000,0000,,But you might have a high fever again.
+Dialogue: 0,0:38:59.19,0:39:01.66,socDefault,Dad,0000,0000,0000,,That’s a vicious circle rather than curing it.
+Dialogue: 0,0:39:04.02,0:39:07.75,socDefault,Mom,0000,0000,0000,,Just one stroke…  If only I could just stroke her once…
+Dialogue: 0,0:39:08.33,0:39:11.88,socDefault,Mom,0000,0000,0000,,Why can’t I like her?  She’s just a small animal.
+Dialogue: 0,0:39:12.30,0:39:13.43,socDefault,Mom,0000,0000,0000,,I hate my body.
+Dialogue: 0,0:39:13.86,0:39:16.49,socDefault,Dad,0000,0000,0000,,Isn’t it because you have a cat allergy?
+Dialogue: 0,0:39:17.40,0:39:23.05,socDefault,Mom,0000,0000,0000,,Oh, Darling, your answer is sometimes too realistic.
+Dialogue: 0,0:39:23.51,0:39:24.60,socDefault,Dad,0000,0000,0000,,I’m sorry.
+Dialogue: 0,0:39:32.82,0:39:35.48,socDefault,Mom,0000,0000,0000,,Eeek!  The–The–The cat is there!
+Dialogue: 0,0:39:35.48,0:39:36.71,socDefault,Mom,0000,0000,0000,,Darling!
+Dialogue: 0,0:39:36.71,0:39:38.43,socDefault,Mom,0000,0000,0000,,D–Darling!
+Dialogue: 0,0:39:38.43,0:39:40.67,socDefault,Dad,0000,0000,0000,,How did she get out of the room?
+Dialogue: 0,0:39:41.46,0:39:44.01,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll eat this way like humans do,{\i0}
+Dialogue: 0,0:39:44.01,0:39:45.61,socDefault,Chibi,0000,0000,0000,,{\i1}and I’ll become a human!{\i0}
+Dialogue: 0,0:39:47.89,0:39:48.46,socDefault,Dad,0000,0000,0000,,Hey!
+Dialogue: 0,0:39:48.91,0:39:49.77,socDefault,Dad,0000,0000,0000,,Chibi!
+Dialogue: 0,0:39:52.21,0:39:53.15,socDefault,Dad,0000,0000,0000,,You rascal!
+Dialogue: 0,0:39:53.91,0:39:57.11,socDefault,Dad,0000,0000,0000,,So you’re going to disobey me?
+Dialogue: 0,0:39:58.32,0:39:59.58,socDefault,Dad,0000,0000,0000,,Okay…
+Dialogue: 0,0:40:02.96,0:40:04.41,socDefault,Dad,0000,0000,0000,,Ouch.
+Dialogue: 0,0:40:20.28,0:40:23.19,socDefault,Dad,0000,0000,0000,,Hey, come on.  Chibi!  Just come here.
+Dialogue: 0,0:40:23.19,0:40:25.58,socDefault,Dad,0000,0000,0000,,Look.  Hey, just look at this.
+Dialogue: 0,0:40:29.01,0:40:31.45,socDefault,Dad,0000,0000,0000,,I’ll give you something nice.
+Dialogue: 0,0:40:31.45,0:40:33.63,socDefault,Dad,0000,0000,0000,,This is {\i1}really{\i0} delicious.
+Dialogue: 0,0:40:34.24,0:40:35.29,socDefault,Dad,0000,0000,0000,,Alright!
+Dialogue: 0,0:40:35.77,0:40:37.28,socDefault,Dad,0000,0000,0000,,I’ll get you no matter what!
+Dialogue: 0,0:40:44.16,0:40:44.88,socDefault,Dad,0000,0000,0000,,Fumiko!
+Dialogue: 0,0:40:45.05,0:40:45.79,socDefault,Tokio,0000,0000,0000,,I thought so.
+Dialogue: 0,0:40:46.35,0:40:49.72,socDefault,Dad,0000,0000,0000,,How could this happen, Tokio?  Didn’t you put the cat in the basket?
+Dialogue: 0,0:40:50.23,0:40:53.29,socDefault,Tokio,0000,0000,0000,,I noticed it on my way to school: the one in the basket was a mouse.
+Dialogue: 0,0:40:58.14,0:40:58.80,socDefault,Tokio,0000,0000,0000,,Chibi?
+Dialogue: 0,0:41:01.62,0:41:02.61,socDefault,Tokio,0000,0000,0000,,Idiot!
+Dialogue: 0,0:41:09.72,0:41:11.75,socDefault,Tokio,0000,0000,0000,,Chibi, come back and stay in the basket!
+Dialogue: 0,0:41:11.75,0:41:12.85,socDefault,Tokio,0000,0000,0000,,Chibi!
+Dialogue: 0,0:41:21.66,0:41:25.40,socDefault,Chibi,0000,0000,0000,,When Tokio hit my head and said “idiot,”
+Dialogue: 0,0:41:25.40,0:41:27.81,socDefault,Chibi,0000,0000,0000,,my head answered:
+Dialogue: 0,0:41:27.81,0:41:29.42,socDefault,Chibi,0000,0000,0000,,“I’m an idiot.”
+Dialogue: 0,0:41:30.39,0:41:32.66,socDefault,Chibi,0000,0000,0000,,I’m so hopeless…
+Dialogue: 0,0:41:33.73,0:41:35.60,socDefault,Chibi,0000,0000,0000,,I’ll call that cat for a change.
+Dialogue: 0,0:41:37.18,0:41:38.63,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,0:41:44.46,0:41:47.15,socDefault,Raphael,0000,0000,0000,,How may I help you, Princess?
+Dialogue: 0,0:41:49.00,0:41:56.76,socDefault,Chibi,0000,0000,0000,,Raphael, will I really be a pretty cat, more beautiful than anyone else?
+Dialogue: 0,0:41:59.45,0:42:00.58,socDefault,Raphael,0000,0000,0000,,Sure.
+Dialogue: 0,0:42:01.67,0:42:02.79,socDefault,Raphael,0000,0000,0000,,I guarantee that!
+Dialogue: 0,0:42:02.79,0:42:06.43,socDefault,Raphael,0000,0000,0000,,Sky-blue eyes.  The whole body is cottony white.  Just splendid.
+Dialogue: 0,0:42:08.94,0:42:13.53,socDefault,Raphael,0000,0000,0000,,Although, that maniac doesn’t even have the slightest idea how precious you are.
+Dialogue: 0,0:42:14.48,0:42:17.64,socDefault,Raphael,0000,0000,0000,,White Field, whenever you want to go traveling with me,
+Dialogue: 0,0:42:17.64,0:42:19.97,socDefault,Raphael,0000,0000,0000,,come to that bamboo grove.
+Dialogue: 0,0:42:20.64,0:42:21.46,socDefault,Maniac,0000,0000,0000,,Wait.
+Dialogue: 0,0:42:23.17,0:42:25.78,socDefault,Raphael,0000,0000,0000,,Try to catch me, Cat Maniac!
+Dialogue: 0,0:42:26.22,0:42:27.17,socDefault,Maniac,0000,0000,0000,,Wait!
+Dialogue: 0,0:42:37.90,0:42:38.73,socDefault,Tokio,0000,0000,0000,,Come with me.
+Dialogue: 0,0:42:39.16,0:42:41.07,socDefault,Tokio,0000,0000,0000,,I’m not angry anymore.
+Dialogue: 0,0:43:13.21,0:43:15.81,socDefault,Chibi,0000,0000,0000,,{\i1}Like yesterday, I’m in the basket.{\i0}
+Dialogue: 0,0:43:17.15,0:43:19.34,socDefault,Chibi,0000,0000,0000,,{\i1}Like yesterday, we’re going to Prep School.{\i0}
+Dialogue: 0,0:43:20.01,0:43:23.15,socDefault,Chibi,0000,0000,0000,,{\i1}And… like yesterday, we’re walking along this road…{\i0}
+Dialogue: 0,0:43:30.58,0:43:31.21,socDefault,Chibi,0000,0000,0000,,MEW!
+Dialogue: 0,0:43:31.90,0:43:32.43,socDefault,Tokio,0000,0000,0000,,Chibi!
+Dialogue: 0,0:43:32.82,0:43:34.81,socDefault,Tokio,0000,0000,0000,,Chibi!  Hey, wait!
+Dialogue: 0,0:43:35.25,0:43:37.51,socDefault,Tokio,0000,0000,0000,,Chibi!  Chibi!
+Dialogue: 0,0:43:37.77,0:43:38.64,socDefault,Tokio,0000,0000,0000,,CHIBI!
+Dialogue: 0,0:43:47.16,0:43:49.65,socDefault,Tokio,0000,0000,0000,,{\i1}As I suspected, it was impossible after all…{\i0}
+Dialogue: 0,0:43:50.69,0:43:53.28,socDefault,Tokio,0000,0000,0000,,{\i1}…to walk around keeping her in a tiny basket like this.{\i0}
+Dialogue: 0,0:43:53.81,0:43:56.06,socDefault,Mitsuami,0000,0000,0000,,Is this… your cat?
+Dialogue: 0,0:43:58.73,0:44:00.16,socDefault,Tokio,0000,0000,0000,,Y–Yes, she is.
+Dialogue: 0,0:44:03.38,0:44:05.48,socDefault,Mitsuami,0000,0000,0000,,It jumped onto me.
+Dialogue: 0,0:44:06.33,0:44:06.97,socDefault,Mitsuami,0000,0000,0000,,Here.
+Dialogue: 0,0:44:10.92,0:44:13.23,socDefault,Tokio,0000,0000,0000,,Could you… please keep her?
+Dialogue: 0,0:44:13.83,0:44:14.35,socDefault,Chibi,0000,0000,0000,,{\i1}Eh?{\i0}
+Dialogue: 0,0:44:17.07,0:44:20.02,socDefault,Tokio,0000,0000,0000,,In my home, I have to force her to do what she doesn’t want to.
+Dialogue: 0,0:44:20.02,0:44:22.52,socDefault,Tokio,0000,0000,0000,,So, could you keep her for me?
+Dialogue: 0,0:44:23.18,0:44:23.97,socDefault,Mitsuami,0000,0000,0000,,Yes.
+Dialogue: 0,0:44:24.85,0:44:26.30,socDefault,Tokio,0000,0000,0000,,You can have this basket too.
+Dialogue: 0,0:44:27.20,0:44:28.10,socDefault,Chibi,0000,0000,0000,,{\i1}Tokio…!{\i0}
+Dialogue: 0,0:44:28.10,0:44:29.29,socDefault,Chibi,0000,0000,0000,,{\i1}Don’t go!{\i0}
+Dialogue: 0,0:44:29.29,0:44:31.53,socDefault,Chibi,0000,0000,0000,,{\i1}You’re supposed to talk with this girl.{\i0}
+Dialogue: 0,0:44:34.64,0:44:35.79,socDefault,Tokio,0000,0000,0000,,{\i1}That was the right decision.{\i0}
+Dialogue: 0,0:44:36.46,0:44:38.08,socDefault,Tokio,0000,0000,0000,,{\i1}She looked like she likes cats.{\i0}
+Dialogue: 0,0:44:38.08,0:44:41.10,socDefault,Tokio,0000,0000,0000,,{\i1}My hand which hit that small head…{\i0}
+Dialogue: 0,0:44:41.10,0:44:43.08,socDefault,Tokio,0000,0000,0000,,{\i1}The terrible pain in my hand…{\i0}
+Dialogue: 0,0:44:43.08,0:44:45.15,socDefault,Tokio,0000,0000,0000,,{\i1}Don’t give me such a feeling anymore!{\i0}
+Dialogue: 0,0:44:45.54,0:44:47.52,socDefault,Tokio,0000,0000,0000,,{\i1}I’ll forget about it.  I’ll forget about it!{\i0}
+Dialogue: 0,0:44:53.40,0:44:54.40,socDefault,Mitsuami,0000,0000,0000,,Excuse me…
+Dialogue: 0,0:44:58.41,0:45:00.32,socDefault,Mitsuami,0000,0000,0000,,Help me to look for the cat!
+Dialogue: 0,0:45:02.14,0:45:03.65,socDefault,Mitsuami,0000,0000,0000,,She’s gone somewhere…
+Dialogue: 0,0:45:03.65,0:45:05.01,socDefault,Mitsuami,0000,0000,0000,,Look for her!
+Dialogue: 0,0:45:06.17,0:45:08.59,socDefault,Tokio,0000,0000,0000,,Chibi!  Chibi-neko!
+Dialogue: 0,0:45:11.73,0:45:12.95,socDefault,Mitsuami,0000,0000,0000,,Kitten-san!
+Dialogue: 0,0:45:13.58,0:45:14.44,socDefault,Tokio,0000,0000,0000,,Chibi!
+Dialogue: 0,0:45:18.98,0:45:21.37,socDefault,Tokio,0000,0000,0000,,I’ll check this way.  You check that way.
+Dialogue: 0,0:45:21.37,0:45:22.02,socDefault,Mitsuami,0000,0000,0000,,Okay.
+Dialogue: 0,0:45:25.51,0:45:26.68,socDefault,Tokio,0000,0000,0000,,Chibi-neko!
+Dialogue: 0,0:45:27.76,0:45:28.85,socDefault,Tokio,0000,0000,0000,,Chibi!
+Dialogue: 0,0:45:35.95,0:45:37.03,socDefault,Mitsuami,0000,0000,0000,,Kitten-san!
+Dialogue: 0,0:45:45.62,0:45:46.87,socDefault,Tokio,0000,0000,0000,,Did you find Chibi-neko?
+Dialogue: 0,0:45:47.01,0:45:47.83,socDefault,Mitsuami,0000,0000,0000,,No.
+Dialogue: 0,0:45:48.95,0:45:49.96,socDefault,Chibi,0000,0000,0000,,MEW!
+Dialogue: 0,0:45:52.27,0:45:54.26,socDefault,Tokio & Mitsuami,0000,0000,0000,,Ah, there she is!
+Dialogue: 0,0:45:54.83,0:45:56.10,socDefault,Tokio,0000,0000,0000,,Chibi-neko!
+Dialogue: 0,0:45:56.10,0:45:58.35,socDefault,Tokio,0000,0000,0000,,Thank goodness!  Chibi!
+Dialogue: 0,0:46:07.06,0:46:10.88,socDefault,Mitsuami,0000,0000,0000,,I guess you should keep her, even though it’s not very easy for you.
+Dialogue: 0,0:46:11.18,0:46:12.88,socDefault,Tokio,0000,0000,0000,,Yeah.  I will.
+Dialogue: 0,0:46:14.07,0:46:16.63,socDefault,Tokio (to Chibi),0000,0000,0000,,I’m sorry for saying I’ll give you to someone else.
+Dialogue: 0,0:46:17.53,0:46:22.94,socDefault,Mitsuami,0000,0000,0000,,In that bookstore from the other day, you wanted to ask me about this cat, right?
+Dialogue: 0,0:46:23.20,0:46:24.64,socDefault,Tokio,0000,0000,0000,,That’s not it.
+Dialogue: 0,0:46:24.95,0:46:26.21,socDefault,Tokio,0000,0000,0000,,I mean, er…
+Dialogue: 0,0:46:26.85,0:46:30.26,socDefault,Tokio,0000,0000,0000,,I was shocked to see you buying that law book,
+Dialogue: 0,0:46:30.26,0:46:31.84,socDefault,Tokio,0000,0000,0000,,and I wanted to say something to you.
+Dialogue: 0,0:46:32.46,0:46:36.46,socDefault,Mitsuami,0000,0000,0000,,Hmm, I can interpret that in two ways.
+Dialogue: 0,0:46:36.73,0:46:39.89,socDefault,Mitsuami,0000,0000,0000,,First: You were shocked to see {\i1}the book{\i0} I was buying.
+Dialogue: 0,0:46:39.89,0:46:43.06,socDefault,Mitsuami,0000,0000,0000,,Second: You were shocked to see {\i1}me{\i0}, who was buying the book.
+Dialogue: 0,0:46:43.49,0:46:47.18,socDefault,Tokio,0000,0000,0000,,Well, I can put it this way:
+Dialogue: 0,0:46:48.20,0:46:53.40,socDefault,Tokio,0000,0000,0000,,“I was shocked as if I’d seen a goddess with some cool water in the dried-up wilderness.”
+Dialogue: 0,0:46:53.78,0:46:55.83,socDefault,Mitsuami,0000,0000,0000,,Are you studying law too?
+Dialogue: 0,0:46:56.46,0:46:58.64,socDefault,Tokio,0000,0000,0000,,I was.  But…
+Dialogue: 0,0:46:59.34,0:47:01.15,socDefault,Tokio,0000,0000,0000,,I’m dried-up, so to speak.
+Dialogue: 0,0:47:02.71,0:47:05.34,socDefault,Mitsuami,0000,0000,0000,,So then, here’s your Coke, from a “goddess.”
+Dialogue: 0,0:47:05.58,0:47:06.62,socDefault,Tokio,0000,0000,0000,,Thank you.
+Dialogue: 0,0:47:07.87,0:47:09.50,socDefault,Tokio,0000,0000,0000,,I’m Suwano Tokio.
+Dialogue: 0,0:47:09.76,0:47:11.34,socDefault,Tokio,0000,0000,0000,,Are you a university student?
+Dialogue: 0,0:47:12.07,0:47:14.01,socDefault,Mitsuami,0000,0000,0000,,Yes, a first-year, studying law.
+Dialogue: 0,0:47:14.01,0:47:15.43,socDefault,Mitsuami,0000,0000,0000,,I’m Inada Mitsuko.
+Dialogue: 0,0:47:16.17,0:47:21.42,socDefault,Mitsuami,0000,0000,0000,,Let’s see…  “The water from the goddess” for me should be this…
+Dialogue: 0,0:47:21.67,0:47:22.77,socDefault,Tokio,0000,0000,0000,,Yes?
+Dialogue: 0,0:47:22.92,0:47:29.96,socDefault,Mitsuami,0000,0000,0000,,My father died young before I was born, after working too hard studying law.
+Dialogue: 0,0:47:30.31,0:47:34.78,socDefault,Mitsuami,0000,0000,0000,,The funny thing is, I was told that {\i1}after{\i0} I entered the university of law faculty.
+Dialogue: 0,0:47:35.23,0:47:39.18,socDefault,Mitsuami,0000,0000,0000,,My father’s passion didn’t die and is living on in me.
+Dialogue: 0,0:47:39.39,0:47:40.99,socDefault,Mitsuami,0000,0000,0000,,Isn’t this awesome?
+Dialogue: 0,0:47:40.99,0:47:45.60,socDefault,Mitsuami,0000,0000,0000,,I’ve never seen him, I’ve never talked to him, but still…!
+Dialogue: 0,0:47:48.36,0:47:50.65,socDefault,Chibi,0000,0000,0000,,{\i1}Dad, who I’ve never seen,{\i0}
+Dialogue: 0,0:47:50.91,0:47:53.32,socDefault,Chibi,0000,0000,0000,,{\i1}Mom, who I’ve never seen,{\i0}
+Dialogue: 0,0:47:55.90,0:47:58.24,socDefault,Chibi,0000,0000,0000,,{\i1}I am fine now…{\i0}
+Dialogue: 0,0:47:58.63,0:48:01.56,socDefault,Chibi,0000,0000,0000,,{\i1}Everything is going well as I planned…{\i0}
+Dialogue: 0,0:48:01.56,0:48:04.35,socDefault,Chibi,0000,0000,0000,,{\i1}…going very well.{\i0}
+Dialogue: 0,0:48:05.56,0:48:07.03,socDefault,Mitsuami,0000,0000,0000,,So then…
+Dialogue: 0,0:48:08.55,0:48:10.83,socDefault,Mitsuami,0000,0000,0000,,I’ve got to go cook dinner.
+Dialogue: 0,0:48:11.32,0:48:13.20,socDefault,Mitsuami,0000,0000,0000,,Kitten-san, bye-bye!
+Dialogue: 0,0:48:13.68,0:48:14.91,socDefault,Chibi,0000,0000,0000,,Bye-bye.
+Dialogue: 0,0:48:15.67,0:48:17.25,socDefault,Tokio,0000,0000,0000,,Can we… meet again?
+Dialogue: 0,0:48:17.57,0:48:20.93,socDefault,Mitsuami,0000,0000,0000,,Sure.  I often go to that bookstore, so…
+Dialogue: 0,0:48:21.76,0:48:22.62,socDefault,Mitsuami,0000,0000,0000,,Goodbye!
+Dialogue: 50,0:48:22.62,0:48:31.46,socSong,Song,0000,0000,0000,,{\i1}I’m becoming a grown-up little by little,{\i0}
+Dialogue: 50,0:48:31.46,0:48:41.02,socSong,Song,0000,0000,0000,,{\i1}every time I find another sad thing.{\i0}
+Dialogue: 50,0:48:41.02,0:48:50.44,socSong,Song,0000,0000,0000,,{\i1}A bird has his own name,{\i0}
+Dialogue: 50,0:48:50.44,0:48:59.08,socSong,Song,0000,0000,0000,,{\i1}and he doesn’t know my name.{\i0}
+Dialogue: 50,0:48:59.08,0:49:09.42,socSong,Song,0000,0000,0000,,{\i1}Until someday, when everyone is one,{\i0}
+Dialogue: 50,0:49:09.42,0:49:14.59,socSong,Song,0000,0000,0000,,{\i1}a bird is a bird, a man is a man,{\i0}
+Dialogue: 50,0:49:14.59,0:49:18.76,socSong,Song,0000,0000,0000,,{\i1}each one spending his own time.{\i0}
+Dialogue: 50,0:49:18.76,0:49:24.10,socSong,Song,0000,0000,0000,,{\i1}A wind is a wind, a star is a star,{\i0}
+Dialogue: 50,0:49:24.10,0:49:30.27,socSong,Song,0000,0000,0000,,{\fad(0,2000)}{\i1}each one having its own dream.{\i0}
+Dialogue: 0,0:49:47.76,0:49:50.26,socDefault,Chibi,0000,0000,0000,,Uh!  It’s Raphael!
+Dialogue: 0,0:49:50.76,0:49:52.23,socDefault,Maniac,0000,0000,0000,,I did it!
+Dialogue: 0,0:49:52.23,0:49:53.85,socDefault,Maniac,0000,0000,0000,,Finally I’ve got you!
+Dialogue: 0,0:49:53.85,0:49:56.69,socDefault,Raphael,0000,0000,0000,,Oops, I let my guard down because it was night!
+Dialogue: 0,0:49:57.32,0:49:58.60,socDefault,Maniac,0000,0000,0000,,This was a long-awaited dream for me!
+Dialogue: 0,0:49:58.80,0:50:00.94,socDefault,Maniac,0000,0000,0000,,Ooh, this is {\i1}so{\i0} thrilling!
+Dialogue: 0,0:50:02.24,0:50:03.33,socDefault,Chibi,0000,0000,0000,,Tokio!
+Dialogue: 0,0:50:05.25,0:50:07.53,socDefault,Chibi,0000,0000,0000,,{\i1}He got Raphael!{\i0}
+Dialogue: 0,0:50:07.79,0:50:08.55,socDefault,Tokio,0000,0000,0000,,What’s wrong?
+Dialogue: 0,0:50:08.55,0:50:09.92,socDefault,Chibi,0000,0000,0000,,{\i1}Raphael!  Raphael!{\i0}
+Dialogue: 0,0:50:09.92,0:50:10.96,socDefault,Chibi,0000,0000,0000,,{\i1}Cat Maniac got…{\i0}
+Dialogue: 0,0:50:10.96,0:50:12.41,socDefault,Chibi,0000,0000,0000,,{\i1}Help him, Tokio!{\i0}
+Dialogue: 0,0:50:12.41,0:50:14.33,socDefault,Tokio,0000,0000,0000,,Are you hungry again already?
+Dialogue: 0,0:50:12.81,0:50:14.37,socDefault,Chibi,0000,0000,0000,,{\i1}Maniac!  Tokio!{\i0}
+Dialogue: 0,0:50:14.97,0:50:17.87,socDefault,Chibi,0000,0000,0000,,{\i1}No, I’m not!  He got Raphael!{\i0}
+Dialogue: 0,0:50:17.87,0:50:19.99,socDefault,Chibi,0000,0000,0000,,{\i1}Cat Maniac got him.{\i0}
+Dialogue: 0,0:50:19.99,0:50:22.12,socDefault,Chibi,0000,0000,0000,,{\i1}That way!  That way!{\i0}
+Dialogue: 0,0:50:22.12,0:50:23.96,socDefault,Chibi,0000,0000,0000,,{\i1}Raphael!  Raphael!{\i0}
+Dialogue: 0,0:50:24.51,0:50:25.96,socDefault,Tokio,0000,0000,0000,,Is there something wrong there?
+Dialogue: 0,0:50:26.74,0:50:28.42,socDefault,Tokio,0000,0000,0000,,Oh, that’s the Cat Maniac.
+Dialogue: 0,0:50:29.08,0:50:31.05,socDefault,Chibi,0000,0000,0000,,{\i1}This way!  This way!{\i0}
+Dialogue: 0,0:50:44.31,0:50:46.43,socDefault,Tokio,0000,0000,0000,,Er, I’m guessing that…
+Dialogue: 0,0:50:46.70,0:50:48.35,socDefault,Maniac,0000,0000,0000,,Ah, I remember you.
+Dialogue: 0,0:50:48.75,0:50:50.49,socDefault,Maniac,0000,0000,0000,,I finally got that cat.
+Dialogue: 0,0:50:51.01,0:50:52.69,socDefault,Maniac,0000,0000,0000,,My dream has now come true.
+Dialogue: 0,0:50:53.38,0:50:55.41,socDefault,Tokio,0000,0000,0000,,This is a wild cat, isn’t it?
+Dialogue: 0,0:50:55.69,0:50:58.78,socDefault,Tokio,0000,0000,0000,,True cat lovers have to let wild cats to be wild!
+Dialogue: 0,0:50:59.17,0:51:00.49,socDefault,Maniac,0000,0000,0000,,You are wrong.
+Dialogue: 0,0:51:00.49,0:51:03.58,socDefault,Maniac,0000,0000,0000,,Getting it, keeping it, analyzing it,
+Dialogue: 0,0:51:03.77,0:51:05.29,socDefault,Maniac,0000,0000,0000,,that’s what a maniac is supposed to do.
+Dialogue: 0,0:51:05.98,0:51:06.68,socDefault,Tokio,0000,0000,0000,,But!
+Dialogue: 0,0:51:06.68,0:51:08.27,socDefault,Maniac,0000,0000,0000,,Excuse me.  I’m in a hurry.
+Dialogue: 0,0:51:08.41,0:51:09.58,socDefault,Chibi,0000,0000,0000,,{\i1}Raphael!{\i0}
+Dialogue: 0,0:51:10.65,0:51:11.78,socDefault,Chibi,0000,0000,0000,,{\i1}Tokio!{\i0}
+Dialogue: 0,0:51:13.46,0:51:14.70,socDefault,Chibi,0000,0000,0000,,{\i1}Now’s your chance!{\i0}
+Dialogue: 0,0:51:18.04,0:51:19.65,socDefault,Maniac,0000,0000,0000,,My cat!
+Dialogue: 0,0:51:32.10,0:51:33.75,socDefault,Maniac,0000,0000,0000,,Wait, wait!
+Dialogue: 0,0:51:33.83,0:51:35.01,socDefault,Maniac,0000,0000,0000,,Wait!
+Dialogue: 0,0:51:38.72,0:51:41.90,socDefault,Chibi,0000,0000,0000,,{\i1}Raphael’s eyes… looked mysterious.{\i0}
+Dialogue: 0,0:51:46.88,0:51:49.04,socDefault,Chibi,0000,0000,0000,,{\i1}Tokio, thank you.{\i0}
+Dialogue: 0,0:51:49.41,0:51:50.34,socDefault,Chibi,0000,0000,0000,,{\i1}Thank you so much!{\i0}
+Dialogue: 0,0:51:53.86,0:51:54.76,socDefault,Mom,0000,0000,0000,,Here.
+Dialogue: 0,0:52:12.45,0:52:14.12,socDefault,Mom,0000,0000,0000,,You have a really good appetite!
+Dialogue: 0,0:52:14.12,0:52:15.75,socDefault,Mom,0000,0000,0000,,I can’t help gazing.
+Dialogue: 0,0:52:15.75,0:52:20.33,socDefault,Tokio,0000,0000,0000,,Yeah, I’m gonna need more energy because of many reasons.
+Dialogue: 0,0:52:20.79,0:52:22.13,socDefault,Mom,0000,0000,0000,,Great!
+Dialogue: 0,0:52:22.13,0:52:25.81,socDefault,Mom,0000,0000,0000,,I’m so glad to see you’re like that, Tokio.
+Dialogue: 0,0:52:26.33,0:52:28.56,socDefault,Mom,0000,0000,0000,,Yes!  I’m starting to feel I can.
+Dialogue: 0,0:52:28.99,0:52:30.32,socDefault,Dad,0000,0000,0000,,You can what?
+Dialogue: 0,0:52:30.45,0:52:31.86,socDefault,Mom,0000,0000,0000,,The cat.
+Dialogue: 0,0:52:31.86,0:52:33.55,socDefault,Mom,0000,0000,0000,,I’m feeling that I can stroke the cat.
+Dialogue: 0,0:52:33.92,0:52:36.70,socDefault,Tokio,0000,0000,0000,,No!  What if you get a seizure again?
+Dialogue: 0,0:52:36.97,0:52:38.58,socDefault,Dad,0000,0000,0000,,Hey, Fumiko!
+Dialogue: 0,0:52:38.94,0:52:40.13,socDefault,Mom,0000,0000,0000,,Cat-san!
+Dialogue: 0,0:52:41.47,0:52:42.32,socDefault,Mom,0000,0000,0000,,Cat-san?
+Dialogue: 0,0:52:48.57,0:52:49.49,socDefault,Dad,0000,0000,0000,,We warned you!
+Dialogue: 0,0:52:49.49,0:52:51.15,socDefault,Dad,0000,0000,0000,,Tokio!  Hurry up and close the door.
+Dialogue: 0,0:52:52.77,0:52:53.82,socDefault,Tokio,0000,0000,0000,,Yes.
+Dialogue: 0,0:52:54.60,0:52:57.09,socDefault,Chibi,0000,0000,0000,,{\i1}It’s okay, even though I can’t be near you.{\i0}
+Dialogue: 0,0:52:57.53,0:52:59.73,socDefault,Chibi,0000,0000,0000,,{\i1}I love you, Mom.{\i0}
+Dialogue: 0,0:53:00.11,0:53:01.10,socDefault,Dad,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:53:01.45,0:53:02.67,socDefault,Chibi,0000,0000,0000,,{\i1}I love you too, Dad.{\i0}
+Dialogue: 0,0:53:02.96,0:53:04.53,socDefault,Tokio,0000,0000,0000,,Shall I bring her some water?
+Dialogue: 0,0:53:06.55,0:53:09.85,socDefault,Chibi,0000,0000,0000,,{\i1}Tokio, I love you the most of all!{\i0}
+Dialogue: 0,0:53:14.79,0:53:17.79,socNote,Text,0000,0000,0000,,Title of the book: “English Grammar: This Will Be on the Test!”
+Dialogue: 0,0:53:17.10,0:53:19.19,socDefault,Chibi,0000,0000,0000,,{\i1}Can I have this one?{\i0}
+Dialogue: 0,0:53:33.02,0:53:33.88,socDefault,Chibi,0000,0000,0000,,{\i1}Goodbye!{\i0}
+Dialogue: 0,0:53:34.09,0:53:37.58,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll go traveling with Raphael.{\i0}
+Dialogue: 0,0:53:48.56,0:53:49.75,socDefault,Chibi,0000,0000,0000,,Raphael…?
+Dialogue: 0,0:53:55.46,0:53:57.17,socDefault,Chibi,0000,0000,0000,,Raphael, where are you?
+Dialogue: 0,0:53:59.42,0:54:01.72,socDefault,Chibi,0000,0000,0000,,Raphael… where are you?
+Dialogue: 0,0:54:19.80,0:54:21.84,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,0:54:22.47,0:54:24.24,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,0:54:25.36,0:54:27.84,socDefault,Chibi,0000,0000,0000,,Raphael…
+Dialogue: 0,0:54:37.79,0:54:44.10,socDefault,Chibi,0000,0000,0000,,I was waiting for Raphael all night, but he didn’t show up after all.
+Dialogue: 0,0:54:45.42,0:54:48.75,socDefault,Chibi,0000,0000,0000,,Where have you gone, Raphael…?
+Dialogue: 0,0:54:50.80,0:54:54.02,socDefault,Chibi,0000,0000,0000,,Anyway, I’m hungry.
+Dialogue: 0,0:54:59.33,0:55:00.26,socDefault,Chibi,0000,0000,0000,,Oh no…
+Dialogue: 0,0:55:00.26,0:55:01.67,socDefault,Man,0000,0000,0000,,Hey, check this out!
+Dialogue: 0,0:55:01.67,0:55:03.96,socDefault,Man,0000,0000,0000,,How about getting some nice sashimi, Ma’am?
+Dialogue: 0,0:55:03.96,0:55:05.35,socDefault,Man,0000,0000,0000,,I’ll give you a discount!
+Dialogue: 0,0:55:05.93,0:55:07.63,socDefault,Chibi,0000,0000,0000,,Looks yummy!
+Dialogue: 0,0:55:09.52,0:55:11.35,socDefault,Woman,0000,0000,0000,,I’ll have some sashimi, please.
+Dialogue: 0,0:55:11.78,0:55:13.62,socDefault,Man,0000,0000,0000,,Thank you.  Sashimi, right?
+Dialogue: 0,0:55:13.62,0:55:15.12,socDefault,Chibi,0000,0000,0000,,{\i1}Give me this sashimi too!{\i0}
+Dialogue: 0,0:55:18.08,0:55:20.30,socDefault,Chibi,0000,0000,0000,,{\i1}Ouch…  Why did you hit me?{\i0}
+Dialogue: 0,0:55:20.88,0:55:24.43,socDefault,Chibi,0000,0000,0000,,{\i1}A human just points him to something and says hi.{\i0}
+Dialogue: 0,0:55:24.43,0:55:26.31,socDefault,Chibi,0000,0000,0000,,{\i1}And then that guy will wrap it up…{\i0}
+Dialogue: 0,0:55:26.56,0:55:27.63,socDefault,Man,0000,0000,0000,,Here.  Thank you.
+Dialogue: 0,0:55:27.63,0:55:29.10,socDefault,Chibi,0000,0000,0000,,{\i1}…saying that.{\i0}
+Dialogue: 0,0:55:29.81,0:55:33.00,socDefault,Chibi,0000,0000,0000,,{\i1}Ah?  Hmm?  She handed him a piece of paper!{\i0}
+Dialogue: 0,0:55:33.24,0:55:34.98,socDefault,Chibi,0000,0000,0000,,{\i1}I know!  That’s what matters!{\i0}
+Dialogue: 0,0:55:34.98,0:55:37.19,socDefault,Chibi,0000,0000,0000,,{\i1}I’m supposed to hand him a piece of paper.  Yeah!{\i0}
+Dialogue: 0,0:55:38.30,0:55:39.48,socDefault,Chibi,0000,0000,0000,,Paper…
+Dialogue: 0,0:55:39.84,0:55:40.84,socDefault,Chibi,0000,0000,0000,,Paper?
+Dialogue: 0,0:55:41.68,0:55:42.52,socDefault,Chibi,0000,0000,0000,,Paper…
+Dialogue: 0,0:55:42.72,0:55:44.18,socDefault,Chibi,0000,0000,0000,,There it is!
+Dialogue: 0,0:55:47.32,0:55:49.24,socDefault,Chibi,0000,0000,0000,,{\i1}Hi!  Give me sashimi!{\i0}
+Dialogue: 0,0:55:53.96,0:55:56.40,socDefault,Chibi,0000,0000,0000,,{\i1}Why?!  I’m bringing a piece of paper for you!{\i0}
+Dialogue: 0,0:55:57.35,0:55:58.53,socDefault,Man,0000,0000,0000,,Thank you!
+Dialogue: 0,0:55:58.53,0:55:59.78,socDefault,Chibi,0000,0000,0000,,{\i1}Hey!{\i0}
+Dialogue: 0,0:55:59.78,0:56:01.24,socDefault,Chibi,0000,0000,0000,,{\i1}What’re you doing that for?{\i0}
+Dialogue: 0,0:56:03.20,0:56:04.18,socDefault,Chibi,0000,0000,0000,,Nice landing!
+Dialogue: 0,0:56:04.58,0:56:06.27,socDefault,Man,0000,0000,0000,,Oops!
+Dialogue: 0,0:56:06.27,0:56:08.08,socDefault,Man,0000,0000,0000,,I didn’t know two cats were working together.
+Dialogue: 0,0:56:08.08,0:56:09.26,socDefault,Man,0000,0000,0000,,Darn it!
+Dialogue: 0,0:56:13.79,0:56:16.05,socDefault,Cat A,0000,0000,0000,,Hey, he did a good job.
+Dialogue: 0,0:56:16.87,0:56:21.36,socDefault,Cat B,0000,0000,0000,,Maybe that kitten will distract that fish seller’s attention again!
+Dialogue: 0,0:56:21.36,0:56:23.05,socDefault,Cat A,0000,0000,0000,,Hey, we’re gonna give it a try too!
+Dialogue: 0,0:56:23.05,0:56:23.45,socDefault,Cat B,0000,0000,0000,,Yeah.
+Dialogue: 0,0:56:27.33,0:56:28.46,socDefault,Chibi,0000,0000,0000,,I’m clueless.
+Dialogue: 0,0:56:28.46,0:56:31.52,socDefault,Chibi,0000,0000,0000,,Why doesn’t he give fish to a cat?
+Dialogue: 0,0:56:32.71,0:56:34.58,socDefault,Chibi,0000,0000,0000,,{\i1}Hello!  Gimme sashimi!{\i0}
+Dialogue: 0,0:56:34.85,0:56:36.40,socDefault,Man,0000,0000,0000,,Alright, you just stay there.
+Dialogue: 0,0:56:39.15,0:56:39.98,socDefault,Man,0000,0000,0000,,Take this!
+Dialogue: 0,0:56:43.26,0:56:45.11,socDefault,Man,0000,0000,0000,,Again another cat is coming.
+Dialogue: 0,0:56:45.86,0:56:46.96,socDefault,Man,0000,0000,0000,,Moron!
+Dialogue: 0,0:56:48.57,0:56:50.45,socDefault,Man,0000,0000,0000,,Ha!  I can see what’s going on behind me.
+Dialogue: 0,0:56:51.81,0:56:53.02,socDefault,Man,0000,0000,0000,,Aah!  Not again!
+Dialogue: 0,0:56:53.62,0:56:56.95,socDefault,Man,0000,0000,0000,,Darn them to heck!  {\i1}Three{\i0} cats are working as a group!
+Dialogue: 0,0:56:57.30,0:56:59.78,socDefault,Chibi,0000,0000,0000,,{\i1}Hello?  Sashimi, please…{\i0}
+Dialogue: 0,0:57:01.07,0:57:02.47,socDefault,Man,0000,0000,0000,,Quit fooling around already!
+Dialogue: 0,0:57:03.08,0:57:04.62,socDefault,Chibi,0000,0000,0000,,{\i1}No!  Freezing cold!{\i0}
+Dialogue: 0,0:57:04.62,0:57:05.46,socDefault,Man,0000,0000,0000,,Wait!
+Dialogue: 0,0:57:06.71,0:57:09.09,socDefault,Man,0000,0000,0000,,I’m really mad now!
+Dialogue: 0,0:57:17.21,0:57:19.85,socDefault,Man,0000,0000,0000,,Darn you cats!  Stop right there!
+Dialogue: 0,0:57:22.33,0:57:24.59,socDefault,Chibi,0000,0000,0000,,I want some sashimi…
+Dialogue: 0,0:57:25.28,0:57:30.41,socDefault,Cat A,0000,0000,0000,,Phew…  Don’t be so relaxed, or {\i1}you{\i0} will be frozen and made into sashimi!
+Dialogue: 0,0:57:30.41,0:57:32.83,socDefault,Cat B,0000,0000,0000,,Indeed.  It was a close one.
+Dialogue: 0,0:57:34.13,0:57:36.65,socDefault,Cat A,0000,0000,0000,,Hey, don’t you have any instinct as a cat?
+Dialogue: 0,0:57:36.85,0:57:37.83,socDefault,Chibi,0000,0000,0000,,What’s “instinct”?
+Dialogue: 0,0:57:38.71,0:57:42.62,socDefault,Cat B,0000,0000,0000,,Hunch as a cat.  You’re risking your life!
+Dialogue: 0,0:57:43.00,0:57:43.87,socDefault,Chibi,0000,0000,0000,,Hunch?
+Dialogue: 0,0:57:44.13,0:57:47.36,socDefault,Chibi,0000,0000,0000,,You mean, a human is risking his life to get fish?
+Dialogue: 0,0:57:47.36,0:57:50.43,socDefault,Cat B,0000,0000,0000,,A human uses money and buys a thing so darn slowly.
+Dialogue: 0,0:57:50.43,0:57:53.89,socDefault,Cat B,0000,0000,0000,,A cat has no money, so has to risk his life for hunting!
+Dialogue: 0,0:57:54.09,0:57:56.78,socDefault,Chibi,0000,0000,0000,,Is it hunting to get a thing from a shop too?
+Dialogue: 0,0:57:56.93,0:57:57.74,socDefault,Cat A,0000,0000,0000,,Yes.
+Dialogue: 0,0:57:58.14,0:58:00.05,socDefault,Cat B,0000,0000,0000,,Checking through garbage is hunting too.
+Dialogue: 0,0:58:00.37,0:58:02.35,socDefault,Cat B,0000,0000,0000,,Stealing something from a kitchen is hunting too.
+Dialogue: 0,0:58:02.35,0:58:03.57,socDefault,Chibi,0000,0000,0000,,Heh.
+Dialogue: 0,0:58:03.93,0:58:05.15,socDefault,Cat A,0000,0000,0000,,We’ll give you a lesson.
+Dialogue: 0,0:58:05.40,0:58:07.79,socDefault,Cat A,0000,0000,0000,,Now, here’s this fish we’ve just got.
+Dialogue: 0,0:58:08.72,0:58:10.52,socDefault,Chibi,0000,0000,0000,,Wow, a fish!
+Dialogue: 0,0:58:11.18,0:58:15.81,socDefault,Cat A,0000,0000,0000,,Try to get it with a surprising attack, like you’re risking your life.
+Dialogue: 0,0:58:19.53,0:58:21.37,socDefault,Cat A,0000,0000,0000,,That’s not a surprising attack at all!
+Dialogue: 0,0:58:21.74,0:58:25.35,socDefault,Cat A,0000,0000,0000,,You’re supposed to do it when I’m looking somewhere else,
+Dialogue: 0,0:58:25.35,0:58:28.15,socDefault,Cat A,0000,0000,0000,,or when I have my attention caught by something.
+Dialogue: 0,0:58:31.93,0:58:34.60,socDefault,Cat A,0000,0000,0000,,Oh, you have so much freakin’ drool…
+Dialogue: 0,0:58:34.60,0:58:36.56,socDefault,Chibi,0000,0000,0000,,Now!  Let’s eat!
+Dialogue: 0,0:58:36.56,0:58:37.38,socDefault,Cat B,0000,0000,0000,,Wait!
+Dialogue: 0,0:58:37.61,0:58:37.95,socDefault,Chibi,0000,0000,0000,,Yes?
+Dialogue: 0,0:58:37.96,0:58:39.76,socDefault,Cat B,0000,0000,0000,,A cat is not supposed to eat it on the spot.
+Dialogue: 0,0:58:40.06,0:58:42.79,socDefault,Cat A,0000,0000,0000,,When you get it, run and hide right away!
+Dialogue: 0,0:58:42.79,0:58:43.93,socDefault,Cat B,0000,0000,0000,,Run faster!
+Dialogue: 0,0:58:50.00,0:58:53.06,socDefault,Chibi,0000,0000,0000,,I ate a whole raw fish for the first time in my life.
+Dialogue: 0,0:58:53.91,0:58:56.02,socDefault,Chibi,0000,0000,0000,,It was really good!
+Dialogue: 0,0:58:59.68,0:59:02.37,socDefault,Chibi,0000,0000,0000,,Oh?  Where are the teacher cats?
+Dialogue: 0,0:59:02.99,0:59:05.50,socDefault,Chibi,0000,0000,0000,,I wanted to tell them: “I enjoyed it!”
+Dialogue: 0,0:59:07.88,0:59:10.39,socDefault,Chibi,0000,0000,0000,,Oh well… I’m going to look for Raphael!
+Dialogue: 0,0:59:18.02,0:59:20.98,socDefault,Chibi,0000,0000,0000,,After that, I looked for Raphael here and there,
+Dialogue: 0,0:59:20.98,0:59:23.67,socDefault,Chibi,0000,0000,0000,,but I couldn’t find him anywhere.
+Dialogue: 0,0:59:25.08,0:59:29.57,socDefault,Chibi,0000,0000,0000,,Maybe he’s already gone traveling alone?
+Dialogue: 0,0:59:32.67,0:59:35.92,socDefault,Chibi,0000,0000,0000,,To somewhere far, far away?
+Dialogue: 0,0:59:48.12,0:59:48.97,socDefault,Chibi,0000,0000,0000,,Sorry.
+Dialogue: 0,1:00:03.14,1:00:09.03,socDefault,TV news,0005,0005,0000,,{\i1}Today, around noon, a JR Chūō Line down train stopped suddenly between Ogikubo and Nishi-Ogikubo.{\i0}
+Dialogue: 0,1:00:03.14,1:00:10.67,socNote,Text,0000,0000,0000,,NOTE: The Chūō Line is one of the JR (Japan Railway) lines in Tokyo area.
+Dialogue: 0,1:00:09.03,1:00:10.67,socDefault,TV news,0000,0000,0000,,{\i1}The passengers were delayed.{\i0}
+Dialogue: 0,1:00:11.01,1:00:14.89,socDefault,TV news,0000,0000,0000,,{\i1}This happened because a cat got into the third car of the train,{\i0}
+Dialogue: 0,1:00:14.89,1:00:18.97,socDefault,TV news,0000,0000,0000,,{\i1}and a passenger who hates cats pushed the emergency stop button.{\i0}
+Dialogue: 0,1:00:18.44,1:00:19.97,socDefault,Dad,0000,0000,0000,,—Silly news…!
+Dialogue: 0,1:00:19.97,1:00:22.11,socDefault,Dad,0000,0000,0000,,Sounds like something I’d write in my novel.
+Dialogue: 0,1:00:24.56,1:00:27.06,socDefault,Mom,0000,0000,0000,,This is no laughing matter, Darling.
+Dialogue: 0,1:00:27.54,1:00:30.24,socDefault,Mom,0000,0000,0000,,I’m wondering if it could be our Chibi.
+Dialogue: 0,1:00:30.67,1:00:32.81,socDefault,Dad,0000,0000,0000,,Hmm?  Chibi?
+Dialogue: 0,1:00:33.32,1:00:34.49,socDefault,Dad,0000,0000,0000,,No way!
+Dialogue: 0,1:00:34.75,1:00:38.50,socDefault,Mom,0000,0000,0000,,But I didn’t see her even once today.
+Dialogue: 0,1:00:38.67,1:00:41.64,socDefault,Mom,0000,0000,0000,,And Tokio went to prep school without having the basket.
+Dialogue: 0,1:00:44.18,1:00:47.48,socDefault,Chibi,0000,0000,0000,,I’ve made up my mind to look for Persia,
+Dialogue: 0,1:00:47.48,1:00:51.30,socDefault,Chibi,0000,0000,0000,,“the land of sun and sand” that Dad talked about before.
+Dialogue: 0,1:00:51.90,1:00:55.53,socDefault,Chibi,0000,0000,0000,,The Cat Maniac said Raphael was Persian,
+Dialogue: 0,1:00:55.53,1:00:58.31,socDefault,Chibi,0000,0000,0000,,so I thought I could see Raphael if I go there.
+Dialogue: 0,1:00:59.03,1:01:03.45,socDefault,Chibi,0000,0000,0000,,But they kicked me out of the train, and upset my plan.
+Dialogue: 0,1:01:03.62,1:01:05.80,socDefault,Chibi,0000,0000,0000,,In this case, I have no other choice but to walk to there!
+Dialogue: 0,1:01:08.29,1:01:12.07,socDefault,Chibi,0000,0000,0000,,Alright, I’m stuffed.  Let’s get going.
+Dialogue: 0,1:01:12.22,1:01:13.10,socDefault,Chibi,0000,0000,0000,,Huh?
+Dialogue: 0,1:01:15.63,1:01:16.82,socDefault,Chibi,0000,0000,0000,,Why?
+Dialogue: 0,1:01:23.35,1:01:26.57,socDefault,Chibi,0000,0000,0000,,I’m afraid my body has become terribly heavy.
+Dialogue: 0,1:01:30.37,1:01:32.18,socDefault,Chibi,0000,0000,0000,,Sinking!  I’m sinking down!
+Dialogue: 0,1:01:32.18,1:01:33.57,socDefault,Chibi,0000,0000,0000,,Help!
+Dialogue: 0,1:01:34.51,1:01:35.98,socDefault,Suzuki,0000,0000,0000,,That’s what you are just feeling.
+Dialogue: 0,1:01:36.91,1:01:38.66,socDefault,Suzuki,0000,0000,0000,,Hurry up and eat these leaves.
+Dialogue: 0,1:01:39.19,1:01:42.09,socDefault,Chibi,0000,0000,0000,,Eh?  Is a cat supposed to eat leaves?
+Dialogue: 0,1:01:42.09,1:01:42.81,socDefault,Suzuki,0000,0000,0000,,Yes.
+Dialogue: 0,1:01:51.69,1:01:52.73,socDefault,Chibi,0000,0000,0000,,I ate some.
+Dialogue: 0,1:01:53.61,1:01:56.04,socDefault,Suzuki,0000,0000,0000,,Soon your tummy will be rumbling and you’ll have to go to the bathroom.
+Dialogue: 0,1:01:56.04,1:01:57.44,socDefault,Suzuki,0000,0000,0000,,Use that bush.
+Dialogue: 0,1:02:12.07,1:02:12.92,socDefault,Chibi,0000,0000,0000,,I’ve finished!
+Dialogue: 0,1:02:13.45,1:02:14.69,socDefault,Chibi,0000,0000,0000,,I feel okay now.
+Dialogue: 0,1:02:16.74,1:02:19.88,socDefault,Suzuki,0000,0000,0000,,If you happen to eat something bad, eat some leaves.
+Dialogue: 0,1:02:20.41,1:02:23.05,socDefault,Suzuki,0000,0000,0000,,Didn’t your parent cats tell you anything about it?
+Dialogue: 0,1:02:23.14,1:02:23.75,socDefault,Chibi,0000,0000,0000,,Nope.
+Dialogue: 0,1:02:24.47,1:02:25.82,socDefault,Suzuki,0000,0000,0000,,Are you a wild cat?
+Dialogue: 0,1:02:25.98,1:02:27.44,socDefault,Chibi,0000,0000,0000,,Yup, since yesterday.
+Dialogue: 0,1:02:27.82,1:02:29.19,socDefault,Chibi,0000,0000,0000,,I’m looking for Raphael.
+Dialogue: 0,1:02:29.41,1:02:30.67,socDefault,Chibi,0000,0000,0000,,Don’t you know Raphael?
+Dialogue: 0,1:02:31.05,1:02:35.62,socDefault,Suzuki,0000,0000,0000,,Raphael?  I might have heard that name before.
+Dialogue: 0,1:02:36.48,1:02:37.82,socDefault,Chibi,0000,0000,0000,,You know, he’s amazing!
+Dialogue: 0,1:02:39.33,1:02:42.73,socDefault,Chibi,0000,0000,0000,,He lightly jumps up to a tall tree like that one.
+Dialogue: 0,1:02:43.12,1:02:45.63,socDefault,Suzuki,0000,0000,0000,,Eh?  To such a tall tree?
+Dialogue: 0,1:02:46.17,1:02:49.03,socDefault,Chibi,0000,0000,0000,,Yup!  And even to a roof like that one.
+Dialogue: 0,1:02:50.04,1:02:53.19,socDefault,Suzuki,0000,0000,0000,,Wow…  He {\i1}is{\i0} an awesome cat!
+Dialogue: 0,1:02:54.03,1:02:56.30,socDefault,Chibi,0000,0000,0000,,I’ll go traveling with him!
+Dialogue: 0,1:02:56.30,1:02:59.67,socDefault,Chibi,0000,0000,0000,,I’m guessing he’s now in Persia.
+Dialogue: 0,1:03:00.04,1:03:01.12,socDefault,Suzuki,0000,0000,0000,,What’s Persia?
+Dialogue: 0,1:03:01.26,1:03:03.02,socDefault,Chibi,0000,0000,0000,,“The land of sun and sand.”
+Dialogue: 0,1:03:03.55,1:03:06.47,socDefault,Chibi,0000,0000,0000,,So, all you can see is sand in every direction!
+Dialogue: 0,1:03:06.92,1:03:09.08,socDefault,Chibi,0000,0000,0000,,I guess there are a lot of litter boxes for cats.
+Dialogue: 0,1:03:09.48,1:03:12.38,socDefault,Suzuki,0000,0000,0000,,Eh?  Litter boxes in every direction?!
+Dialogue: 0,1:03:15.13,1:03:16.94,socDefault,Suzuki,0000,0000,0000,,I’ll go there too!  With you!
+Dialogue: 0,1:03:16.94,1:03:21.48,socDefault,Suzuki,0000,0000,0000,,You know, I can read {\i1}katakana{\i0}, and I can tell good food from bad.
+Dialogue: 0,1:03:16.94,1:03:22.83,socNote,Text,0000,0000,0000,,NOTE: Katakana is one of the “Japanese alphabets.”
+Dialogue: 0,1:03:21.48,1:03:22.83,socDefault,Suzuki,0000,0000,0000,,I’d help you a lot!
+Dialogue: 0,1:03:23.30,1:03:26.11,socDefault,Chibi,0000,0000,0000,,{\i1}I{\i0} can’t help you much, though.
+Dialogue: 0,1:03:27.18,1:03:30.44,socDefault,Suzuki,0000,0000,0000,,I’m Suzuki Buchi-neko, male, 5-month-old!
+Dialogue: 0,1:03:30.44,1:03:33.72,socDefault,Chibi,0000,0000,0000,,I’m Suwano Chibi-neko, female, 2-month-old!
+Dialogue: 0,1:03:33.72,1:03:37.44,socDefault,Suzuki,0000,0000,0000,,Okay!  Then let’s go together to Persia!
+Dialogue: 0,1:03:37.44,1:03:38.96,socDefault,Chibi & Suzuki,0000,0000,0000,,Yay!
+Dialogue: 0,1:03:40.47,1:03:41.53,socDefault,Dad,0000,0000,0000,,Have you found her yet?
+Dialogue: 0,1:03:42.74,1:03:43.74,socDefault,Tokio,0000,0000,0000,,No.
+Dialogue: 0,1:03:45.57,1:03:48.39,socDefault,Mom,0000,0000,0000,,Did someone take her?
+Dialogue: 0,1:03:48.39,1:03:51.12,socDefault,Tokio,0000,0000,0000,,If so, she would have at least cried.
+Dialogue: 0,1:03:51.12,1:03:55.40,socDefault,Dad,0000,0000,0000,,A cat leaves you when it is about to die.
+Dialogue: 0,1:03:55.40,1:03:58.95,socDefault,Tokio,0000,0000,0000,,She’s just a kitten.  How could she be about to die?
+Dialogue: 0,1:03:58.95,1:04:01.02,socDefault,Tokio,0000,0000,0000,,I bet she’s gotten lost.
+Dialogue: 0,1:04:01.02,1:04:03.46,socDefault,Tokio,0000,0000,0000,,She often gets lost.
+Dialogue: 0,1:04:03.46,1:04:05.28,socDefault,Dad,0000,0000,0000,,I’ll look for her there too.
+Dialogue: 0,1:04:06.02,1:04:08.34,socDefault,Tokio,0000,0000,0000,,I don’t think she went that far…
+Dialogue: 0,1:04:18.06,1:04:20.90,socDefault,Man A,0000,0000,0000,,Come on!  Come on!  Come on!
+Dialogue: 0,1:04:21.61,1:04:22.79,socDefault,Chibi,0000,0000,0000,,What’s that?
+Dialogue: 0,1:04:22.79,1:04:23.96,socDefault,Chibi,0000,0000,0000,,Looks like he’s calling us.
+Dialogue: 0,1:04:24.75,1:04:27.14,socDefault,Chibi,0000,0000,0000,,Wow, he has a fish in his hand!
+Dialogue: 0,1:04:27.14,1:04:28.69,socDefault,Suzuki,0000,0000,0000,,Don’t go!
+Dialogue: 0,1:04:28.69,1:04:30.71,socDefault,Man A,0000,0000,0000,,Nice!  Only the white one is coming.
+Dialogue: 0,1:04:30.71,1:04:32.91,socDefault,Man B,0000,0000,0000,,If she’s female, she’s even better for a {\i1}shamisen{\i0}.
+Dialogue: 0,1:04:30.75,1:04:35.75,socNote,Text,0000,0000,0000,,NOTE: A {\i1}shamisen{\i0} is a guitar-like musical instrument.  Its wooden body is covered with cat skin.
+Dialogue: 0,1:04:33.72,1:04:36.27,socDefault,Chibi,0000,0000,0000,,Old man, are you going to give me that fish?
+Dialogue: 0,1:04:36.27,1:04:37.27,socDefault,Man A,0000,0000,0000,,Um-huh.
+Dialogue: 0,1:04:38.82,1:04:40.14,socDefault,Man A,0000,0000,0000,,Here!
+Dialogue: 0,1:04:41.56,1:04:42.72,socDefault,Chibi,0000,0000,0000,,No!
+Dialogue: 0,1:04:42.72,1:04:43.76,socDefault,Man A,0000,0000,0000,,Hey, it’s a female.
+Dialogue: 0,1:04:43.76,1:04:45.63,socDefault,Man B,0000,0000,0000,,Hooray!  We did it!
+Dialogue: 0,1:04:45.63,1:04:46.38,socDefault,Man A,0000,0000,0000,,Put her in the bag.
+Dialogue: 0,1:04:46.38,1:04:47.42,socDefault,Man B,0000,0000,0000,,Yeah.
+Dialogue: 0,1:04:53.43,1:04:54.56,socDefault,Man B,0000,0000,0000,,Ouch!  Ouch!
+Dialogue: 0,1:05:05.49,1:05:07.02,socDefault,Chibi,0000,0000,0000,,Hey!  I was eating that fish!
+Dialogue: 0,1:05:07.02,1:05:08.43,socDefault,Suzuki,0000,0000,0000,,You should know better!
+Dialogue: 0,1:05:08.43,1:05:10.62,socDefault,Suzuki,0000,0000,0000,,If they get you, they’re making a shamisen out of you!
+Dialogue: 0,1:05:11.63,1:05:14.09,socDefault,Chibi,0000,0000,0000,,Is a shamisen…
+Dialogue: 0,1:05:14.09,1:05:15.85,socDefault,Chibi,0000,0000,0000,,…made from a cat?
+Dialogue: 0,1:05:16.62,1:05:18.37,socDefault,Suzuki,0000,0000,0000,,They’d peel your skin…
+Dialogue: 0,1:05:18.37,1:05:20.20,socDefault,Suzuki,0000,0000,0000,,You really don’t know anything, do you?
+Dialogue: 0,1:05:20.76,1:05:22.44,socDefault,Chibi,0000,0000,0000,,I’ll go and complain!
+Dialogue: 0,1:05:22.44,1:05:24.54,socDefault,Chibi,0000,0000,0000,,About how much trouble not having my skin would cause me!
+Dialogue: 0,1:05:24.54,1:05:26.18,socDefault,Suzuki,0000,0000,0000,,D–Don’t!
+Dialogue: 0,1:05:26.18,1:05:28.04,socDefault,Suzuki,0000,0000,0000,,They’d just catch you again.
+Dialogue: 0,1:05:30.13,1:05:31.28,socDefault,Suzuki,0000,0000,0000,,More importantly,
+Dialogue: 0,1:05:31.28,1:05:33.45,socDefault,Suzuki,0000,0000,0000,,we’re going to Persia to look for Raphael, right?
+Dialogue: 0,1:05:33.91,1:05:34.94,socDefault,Chibi,0000,0000,0000,,Yeah.
+Dialogue: 0,1:05:34.54,1:05:36.19,socDefault,Suzuki,0000,0000,0000,,Let’s hurry.  Night is coming.
+Dialogue: 0,1:05:36.19,1:05:37.64,socDefault,Chibi,0000,0000,0000,,Bleah!
+Dialogue: 0,1:05:51.36,1:05:53.87,socDefault,Chibi,0000,0000,0000,,I’ve seen this scenery before.
+Dialogue: 0,1:05:57.28,1:05:59.14,socDefault,Chibi,0000,0000,0000,,This is Prep School!
+Dialogue: 0,1:05:59.59,1:06:03.64,socDefault,Chibi,0000,0000,0000,,Guess what?  Tokio took me here.
+Dialogue: 0,1:06:04.25,1:06:06.67,socDefault,Suzuki,0000,0000,0000,,Who’s Tokio?  Your owner?
+Dialogue: 0,1:06:06.67,1:06:09.23,socDefault,Chibi,0000,0000,0000,,Yup.  My lover number one!
+Dialogue: 0,1:06:10.18,1:06:11.76,socDefault,Chibi,0000,0000,0000,,Number two is Raphael.
+Dialogue: 0,1:06:11.76,1:06:16.95,socDefault,Chibi,0000,0000,0000,,Number three are Tokio’s Mom, Tokio’s Dad, and Mitsuko with braids!
+Dialogue: 0,1:06:16.95,1:06:19.27,socDefault,Suzuki,0000,0000,0000,,You have quite a few “lovers number three,” eh?
+Dialogue: 0,1:06:19.27,1:06:20.42,socDefault,Chibi,0000,0000,0000,,Heh-heh.
+Dialogue: 0,1:06:19.27,1:06:25.27,socNote,Text,0000,0000,0000,,NOTE: Chibi can count up to three, but she doesn’t know “four.”
+Dialogue: 0,1:06:23.34,1:06:24.81,socDefault,Suzuki,0000,0000,0000,,Let’s begin looking for it around here.
+Dialogue: 0,1:06:26.36,1:06:28.91,socDefault,Suzuki,0000,0000,0000,,Let’s see…  Where’s “Persia”…?
+Dialogue: 0,1:06:28.91,1:06:30.02,socDefault,Chibi,0000,0000,0000,,Persia!
+Dialogue: 0,1:06:29.91,1:06:32.25,socNote,Sign,0000,0000,0000,,Shop “New York”
+Dialogue: 0,1:06:31.54,1:06:32.73,socDefault,Chibi,0000,0000,0000,,Persia…
+Dialogue: 0,1:06:32.25,1:06:34.58,socNote,Sign,0000,0000,0000,,“London” “England” “Paris”
+Dialogue: 0,1:06:32.77,1:06:34.01,socDefault,Suzuki,0000,0000,0000,,Persia…
+Dialogue: 0,1:06:34.09,1:06:35.59,socDefault,Suzuki,0000,0000,0000,,Persia…
+Dialogue: 0,1:06:35.74,1:06:36.69,socDefault,Chibi,0000,0000,0000,,Persia…
+Dialogue: 0,1:06:36.76,1:06:37.62,socDefault,Chibi,0000,0000,0000,,Persia…
+Dialogue: 0,1:06:42.68,1:06:46.68,socNote,Sign,0000,0000,0000,,“Pachinko”
+Dialogue: 0,1:06:46.68,1:06:52.69,socNote,Sign,0000,0000,0000,,“Persia”
+Dialogue: 0,1:06:47.23,1:06:49.21,socDefault,Suzuki,0000,0000,0000,,Per…si…a…
+Dialogue: 0,1:06:49.70,1:06:51.06,socDefault,Suzuki,0000,0000,0000,,There it is!  We found it!
+Dialogue: 0,1:06:51.06,1:06:52.11,socDefault,Suzuki,0000,0000,0000,,That is Persia!
+Dialogue: 0,1:06:57.23,1:06:59.09,socDefault,Chibi,0000,0000,0000,,Is this Persia?
+Dialogue: 0,1:07:17.66,1:07:19.07,socDefault,Chibi,0000,0000,0000,,Where’s the sandbox?
+Dialogue: 0,1:07:19.07,1:07:20.54,socDefault,Chibi,0000,0000,0000,,Where’s Raphael?
+Dialogue: 0,1:07:30.81,1:07:32.60,socDefault,Suzuki,0000,0000,0000,,Hey, I found another Persia there!
+Dialogue: 0,1:07:32.60,1:07:35.60,socNote,Sign,0000,0000,0000,,Boutique “Persia”
+Dialogue: 0,1:07:37.30,1:07:39.42,socDefault,Chibi,0000,0000,0000,,Is this Persia too?
+Dialogue: 0,1:07:43.95,1:07:45.61,socDefault,Chibi,0000,0000,0000,,I don’t see a sandbox.
+Dialogue: 0,1:07:58.60,1:08:02.67,socDefault,Woman,0000,0000,0000,,Oh?  You have a cute cat!
+Dialogue: 0,1:08:06.41,1:08:08.20,socDefault,Woman,0000,0000,0000,,It’s Persian, right?
+Dialogue: 0,1:08:08.20,1:08:09.37,socDefault,Seller,0000,0000,0000,,Um, yes.
+Dialogue: 0,1:08:09.37,1:08:13.60,socDefault,Woman,0000,0000,0000,,I have a blue-point Siamese cat.
+Dialogue: 0,1:08:26.70,1:08:28.53,socNote,Sign,0000,0000,0000,,Persia
+Dialogue: 0,1:08:29.37,1:08:31.02,socDefault,Suzuki,0000,0000,0000,,I’ve found yet another Persia!
+Dialogue: 0,1:08:42.42,1:08:44.29,socDefault,Suzuki,0000,0000,0000,,No, this doesn’t open.
+Dialogue: 0,1:08:51.01,1:08:54.75,socDefault,Chibi,0000,0000,0000,,We decided to wait until the door opens,
+Dialogue: 0,1:08:55.63,1:09:01.21,socDefault,Chibi,0000,0000,0000,,because we thought there would be a huge sandbox inside,
+Dialogue: 0,1:09:01.21,1:09:04.38,socDefault,Chibi,0000,0000,0000,,and we would see Raphael there.
+Dialogue: 0,1:09:05.46,1:09:08.36,socDefault,Chibi,0000,0000,0000,,If we are waiting here like this,
+Dialogue: 0,1:09:08.36,1:09:11.04,socDefault,Chibi,0000,0000,0000,,the door will open eventually.
+Dialogue: 0,1:09:14.98,1:09:17.48,socDefault,Chibi,0000,0000,0000,,Wow!
+Dialogue: 0,1:09:18.56,1:09:21.45,socDefault,Suzuki,0000,0000,0000,,This is a huge litter box!
+Dialogue: 0,1:09:21.45,1:09:23.30,socDefault,Chibi,0000,0000,0000,,It’s so large!
+Dialogue: 0,1:09:24.17,1:09:25.88,socDefault,Suzuki,0000,0000,0000,,Really wide!
+Dialogue: 0,1:09:28.00,1:09:29.04,socDefault,Suzuki,0000,0000,0000,,Now!
+Dialogue: 0,1:09:29.97,1:09:31.18,socDefault,Chibi,0000,0000,0000,,Come on!
+Dialogue: 0,1:09:38.70,1:09:39.80,socDefault,Chibi,0000,0000,0000,,Raphael…
+Dialogue: 0,1:09:39.80,1:09:41.76,socDefault,Chibi,0000,0000,0000,,Raphael is waving his hand over there!
+Dialogue: 0,1:09:42.32,1:09:44.41,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,1:09:46.22,1:09:48.41,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,1:09:49.18,1:09:51.57,socDefault,Chibi,0000,0000,0000,,Ah!  I’m sinking down…
+Dialogue: 0,1:09:52.23,1:09:53.65,socDefault,Chibi,0000,0000,0000,,What should I do?
+Dialogue: 0,1:09:53.65,1:09:55.65,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,1:09:56.15,1:09:57.65,socDefault,Suzuki,0000,0000,0000,,Chibi-neko-kun!
+Dialogue: 0,1:10:01.91,1:10:03.75,socDefault,Suzuki,0000,0000,0000,,Chibi-kun, wake up!
+Dialogue: 0,1:10:03.75,1:10:05.23,socDefault,Suzuki,0000,0000,0000,,Hey, wake up!
+Dialogue: 0,1:10:05.23,1:10:06.48,socDefault,Suzuki,0000,0000,0000,,The door is going to open.
+Dialogue: 0,1:10:06.48,1:10:07.75,socDefault,Suzuki,0000,0000,0000,,The door to Persia!
+Dialogue: 0,1:10:07.75,1:10:10.20,socDefault,Chibi,0000,0000,0000,,Hmm?  So I was dreaming…
+Dialogue: 0,1:10:17.80,1:10:18.97,socDefault,Chibi,0000,0000,0000,,Rapha…
+Dialogue: 0,1:10:20.84,1:10:23.68,socDefault,Girl,0000,0000,0000,,Huh?  The first customers are cats?
+Dialogue: 0,1:10:24.04,1:10:25.37,socDefault,Chibi,0000,0000,0000,,Where’s the sandbox?
+Dialogue: 0,1:10:27.16,1:10:28.83,socDefault,Chibi,0000,0000,0000,,Hey, where’s the sandbox?
+Dialogue: 0,1:10:30.61,1:10:34.82,socDefault,Girl,0000,0000,0000,,Sorry, but I’ve got no time to play with cats.
+Dialogue: 0,1:10:47.43,1:10:48.84,socDefault,Suzuki,0000,0000,0000,,I’m hungry.
+Dialogue: 0,1:10:48.84,1:10:49.67,socDefault,Chibi,0000,0000,0000,,Yeah.
+Dialogue: 0,1:10:56.60,1:10:57.60,socDefault,Chibi,0000,0000,0000,,What?
+Dialogue: 0,1:10:58.16,1:10:59.55,socDefault,Suzuki,0000,0000,0000,,Shh!  Just wait.
+Dialogue: 0,1:10:59.87,1:11:01.89,socDefault,Suzuki,0000,0000,0000,,I’m going to get something to eat.
+Dialogue: 0,1:11:01.89,1:11:02.71,socDefault,Chibi,0000,0000,0000,,Eh?
+Dialogue: 0,1:11:02.71,1:11:04.04,socDefault,Suzuki,0000,0000,0000,,Hunting.
+Dialogue: 0,1:11:04.04,1:11:06.13,socDefault,Suzuki,0000,0000,0000,,My ma taught me how to catch a bird.
+Dialogue: 0,1:11:06.93,1:11:08.00,socDefault,Suzuki,0000,0000,0000,,Keep quiet and watch what I do.
+Dialogue: 0,1:11:13.67,1:11:14.84,socDefault,Chibi,0000,0000,0000,,{\i1}Something to eat?{\i0}
+Dialogue: 0,1:11:16.20,1:11:17.23,socDefault,Chibi,0000,0000,0000,,{\i1}Hunting…?{\i0}
+Dialogue: 0,1:11:41.29,1:11:42.30,socDefault,Chibi,0000,0000,0000,,I understand.
+Dialogue: 0,1:11:42.92,1:11:44.14,socDefault,Chibi,0000,0000,0000,,I understand now…
+Dialogue: 0,1:11:44.92,1:11:48.67,socDefault,Chibi,0000,0000,0000,,It’s not like food is dead from the beginning.
+Dialogue: 0,1:11:50.06,1:11:51.18,socDefault,Chibi,0000,0000,0000,,It was alive.
+Dialogue: 0,1:11:51.81,1:11:54.41,socDefault,Chibi,0000,0000,0000,,Every food was originally alive.
+Dialogue: 0,1:12:02.46,1:12:03.53,socDefault,Suzuki,0000,0000,0000,,Were you watching me?
+Dialogue: 0,1:12:04.26,1:12:07.99,socDefault,Suzuki,0000,0000,0000,,You know, if you are going to be a wild cat, you have to at least be able to do this.
+Dialogue: 0,1:12:38.91,1:12:41.42,socDefault,Suzuki,0000,0000,0000,,I’ll go get another thing to eat.
+Dialogue: 0,1:12:52.19,1:12:56.73,socDefault,Chibi,0000,0000,0000,,Fried fish balls, fish sausage, seasoned dried fish,
+Dialogue: 0,1:12:56.73,1:12:59.32,socDefault,Chibi,0000,0000,0000,,rice crackers, and sandwiches…
+Dialogue: 0,1:12:59.32,1:13:02.64,socDefault,Chibi,0000,0000,0000,,all of them were originally alive, right?
+Dialogue: 0,1:13:38.18,1:13:41.54,socDefault,Suzuki,0000,0000,0000,,{\i1}Chibi-neko-kun doesn’t want to eat anything now.{\i0}
+Dialogue: 0,1:13:44.59,1:13:47.19,socDefault,Suzuki,0000,0000,0000,,{\i1}At this rate, we can’t go on traveling.{\i0}
+Dialogue: 0,1:13:48.05,1:13:49.96,socDefault,Suzuki,0000,0000,0000,,{\i1}We have to stop looking for Persia now.{\i0}
+Dialogue: 0,1:13:51.23,1:13:52.86,socDefault,Suzuki,0000,0000,0000,,{\i1}We’ll stop at the end of this alley.{\i0}
+Dialogue: 0,1:13:53.78,1:13:55.73,socDefault,Suzuki,0000,0000,0000,,{\i1}We’ll return when we reach that wall.{\i0}
+Dialogue: 0,1:13:56.86,1:14:01.08,socDefault,Suzuki,0000,0000,0000,,{\i1}After all, there’s no such place like Persia with a huge sandbox.{\i0}
+Dialogue: 0,1:14:01.81,1:14:03.65,socDefault,Suzuki,0000,0000,0000,,{\i1}Plus, I don’t think we can find Raphael.{\i0}
+Dialogue: 0,1:14:04.57,1:14:07.07,socDefault,Suzuki,0000,0000,0000,,{\i1}We’ll walk to that wall and then give up.{\i0}
+Dialogue: 0,1:14:07.07,1:14:08.06,socDefault,Suzuki,0000,0000,0000,,Aah?!
+Dialogue: 0,1:14:07.66,1:14:12.66,socNote,Text,0000,0000,0000,,NOTE: He found an ad poster of the book titled “This is Persia.”
+Dialogue: 0,1:14:10.30,1:14:11.38,socDefault,Suzuki,0000,0000,0000,,There it is!
+Dialogue: 0,1:14:11.38,1:14:13.59,socDefault,Suzuki,0000,0000,0000,,This is P–Persia!
+Dialogue: 0,1:14:20.33,1:14:21.80,socDefault,Suzuki,0000,0000,0000,,So this is Persia, isn’t it?
+Dialogue: 0,1:14:21.80,1:14:23.37,socDefault,Chibi,0000,0000,0000,,And there’s a sandbox too!
+Dialogue: 0,1:14:23.37,1:14:25.97,socDefault,Chibi,0000,0000,0000,,Maybe Raphael is there!
+Dialogue: 0,1:14:41.03,1:14:42.95,socDefault,Suzuki,0000,0000,0000,,This is a picture drawn on the paper.
+Dialogue: 0,1:14:43.58,1:14:44.85,socDefault,Suzuki,0000,0000,0000,,We can’t get in.
+Dialogue: 0,1:14:46.41,1:14:48.16,socDefault,Chibi,0000,0000,0000,,Is this a picture?
+Dialogue: 0,1:14:49.34,1:14:51.43,socDefault,Chibi,0000,0000,0000,,But it looks like a real thing.
+Dialogue: 0,1:14:54.03,1:14:55.53,socDefault,Chibi,0000,0000,0000,,I see.
+Dialogue: 0,1:14:55.53,1:14:57.26,socDefault,Chibi,0000,0000,0000,,So Persia is a picture.
+Dialogue: 0,1:14:58.81,1:15:01.97,socDefault,Chibi,0000,0000,0000,,Then Raphael is not there, is he?
+Dialogue: 0,1:15:01.97,1:15:02.99,socDefault,Suzuki,0000,0000,0000,,Yeah,
+Dialogue: 0,1:15:02.99,1:15:05.28,socDefault,Suzuki,0000,0000,0000,,Raphael must be somewhere else.
+Dialogue: 0,1:15:05.28,1:15:06.66,socDefault,Suzuki,0000,0000,0000,,You better look for him elsewhere.
+Dialogue: 0,1:15:11.92,1:15:13.09,socDefault,Suzuki,0000,0000,0000,,Now,
+Dialogue: 0,1:15:13.09,1:15:14.86,socDefault,Suzuki,0000,0000,0000,,eat these, and you’ll feel better.
+Dialogue: 0,1:15:18.85,1:15:21.27,socDefault,Suzuki,0000,0000,0000,,If you don’t eat, you’ll just die,
+Dialogue: 0,1:15:21.27,1:15:26.18,socDefault,Suzuki,0000,0000,0000,,and you can’t see Raphael again, nor Tokio, your first boyfriend.
+Dialogue: 0,1:15:31.02,1:15:32.97,socDefault,Tokio,0000,0000,0000,,{\bord0\1a&H40&}Don’t run, Chibi!  Alright!
+Dialogue: 0,1:15:48.68,1:15:49.60,socDefault,Suzuki,0000,0000,0000,,She’s eating!
+Dialogue: 0,1:15:50.09,1:15:51.78,socDefault,Suzuki,0000,0000,0000,,She’s eating, she’s eating, she’s eating!
+Dialogue: 0,1:15:52.61,1:15:54.58,socDefault,Suzuki,0000,0000,0000,,Look, she’s eating!
+Dialogue: 0,1:15:55.06,1:15:56.93,socDefault,Suzuki,0000,0000,0000,,Hooray!
+Dialogue: 0,1:15:59.83,1:16:01.20,socDefault,Chibi,0000,0000,0000,,That night,
+Dialogue: 0,1:16:01.20,1:16:04.23,socDefault,Chibi,0000,0000,0000,,I slept next to another cat for the first time in my life.
+Dialogue: 0,1:16:05.93,1:16:10.23,socDefault,Chibi,0000,0000,0000,,The beat of his heart was more than twice as fast as Tokio’s.
+Dialogue: 0,1:16:11.80,1:16:14.06,socDefault,Chibi,0000,0000,0000,,I heard a cat’s heart sound,
+Dialogue: 0,1:16:14.06,1:16:15.98,socDefault,Chibi,0000,0000,0000,,remembering a human’s heart sound.
+Dialogue: 0,1:16:16.54,1:16:20.07,socDefault,Chibi,0000,0000,0000,,The difference between them was equal to the depth of my sadness.
+Dialogue: 0,1:16:21.43,1:16:23.86,socDefault,Chibi,0000,0000,0000,,I don’t know why, but I was really sad.
+Dialogue: 0,1:16:26.44,1:16:31.21,socDefault,Chibi,0000,0000,0000,,But the next morning, after a nice long sleep, I was feeling fine.
+Dialogue: 0,1:16:33.89,1:16:36.47,socDefault,Suzuki,0000,0000,0000,,So then, I’ll go home now.
+Dialogue: 0,1:16:36.47,1:16:37.89,socDefault,Suzuki,0000,0000,0000,,I guess my ma is worrying about me.
+Dialogue: 0,1:16:37.89,1:16:38.90,socDefault,Chibi,0000,0000,0000,,Okay.
+Dialogue: 0,1:16:39.70,1:16:41.72,socDefault,Suzuki,0000,0000,0000,,You’d better go home too.
+Dialogue: 0,1:16:41.72,1:16:45.32,socDefault,Suzuki,0000,0000,0000,,Who knows?  Raphael might be waiting for you at the place where you first saw him.
+Dialogue: 0,1:16:45.83,1:16:46.44,socDefault,Chibi,0000,0000,0000,,Yeah.
+Dialogue: 0,1:16:46.44,1:16:49.10,socDefault,Chibi,0000,0000,0000,,Are you disappointed because Persia was a picture?
+Dialogue: 0,1:16:49.10,1:16:50.16,socDefault,Suzuki,0000,0000,0000,,Nope.
+Dialogue: 0,1:16:50.16,1:16:52.75,socDefault,Suzuki,0000,0000,0000,,Sure I wanted to see a lot of huge sandboxes too,
+Dialogue: 0,1:16:53.39,1:16:54.56,socDefault,Suzuki,0000,0000,0000,,but that’s not a problem.
+Dialogue: 0,1:16:55.47,1:16:57.90,socDefault,Suzuki,0000,0000,0000,,You look similar to my little sister.
+Dialogue: 0,1:16:57.90,1:16:59.90,socDefault,Suzuki,0000,0000,0000,,Somehow I couldn’t just leave you alone.
+Dialogue: 0,1:17:00.53,1:17:01.90,socDefault,Suzuki,0000,0000,0000,,See ya!  Take care!
+Dialogue: 0,1:17:02.38,1:17:03.81,socDefault,Chibi,0000,0000,0000,,Goodbye!
+Dialogue: 0,1:17:04.52,1:17:05.81,socDefault,Suzuki,0000,0000,0000,,See you again!
+Dialogue: 0,1:17:06.91,1:17:08.64,socDefault,Chibi,0000,0000,0000,,See you again!
+Dialogue: 0,1:17:10.86,1:17:14.90,socDefault,Chibi,0000,0000,0000,,{\i1}My next lover after the third ones is Suzuki Buchi-neko-kun!{\i0}
+Dialogue: 0,1:17:15.33,1:17:18.18,socDefault,Mom,0000,0000,0000,,“It is especially dangerous for a kitten to travel alone.”
+Dialogue: 0,1:17:18.18,1:17:22.77,socDefault,Mom,0000,0000,0000,,“A wild dog or a fierce cat often bites it to death.”
+Dialogue: 0,1:17:22.77,1:17:27.59,socDefault,Mom,0000,0000,0000,,“A kitten doesn’t know how dangerous water can be, and occasionally drowns in the river.”
+Dialogue: 0,1:17:27.59,1:17:28.92,socDefault,Tokio,0000,0000,0000,,Mom…!
+Dialogue: 0,1:17:29.45,1:17:31.42,socDefault,Tokio,0000,0000,0000,,She’ll probably come back sooner or later just like that.
+Dialogue: 0,1:17:33.20,1:17:34.31,socDefault,Mom,0000,0000,0000,,Do you think so?
+Dialogue: 0,1:17:34.31,1:17:35.42,socDefault,Tokio,0000,0000,0000,,When she comes back,
+Dialogue: 0,1:17:35.42,1:17:38.04,socDefault,Tokio,0000,0000,0000,,I’m sure she’ll be mewing again for milk.
+Dialogue: 0,1:17:40.19,1:17:42.41,socDefault,Mom,0000,0000,0000,,Speaking of milk,
+Dialogue: 0,1:17:42.41,1:17:44.45,socDefault,Mom,0000,0000,0000,,since I didn’t know what to do,
+Dialogue: 0,1:17:44.45,1:17:47.51,socDefault,Mom,0000,0000,0000,,I added sugar to her milk.
+Dialogue: 0,1:17:47.51,1:17:48.42,socDefault,Tokio,0000,0000,0000,,Eh?
+Dialogue: 0,1:17:49.84,1:17:51.19,socDefault,Mom,0000,0000,0000,,According to this book,
+Dialogue: 0,1:17:51.19,1:17:54.44,socDefault,Mom,0000,0000,0000,,cats have a different sense of taste than humans.
+Dialogue: 0,1:17:54.44,1:17:58.97,socDefault,Mom,0000,0000,0000,,But, you know, when I was a child, I couldn’t drink milk without sugar.
+Dialogue: 0,1:17:59.71,1:18:02.77,socDefault,Dad,0000,0000,0000,,You think Chibi left home because of that?
+Dialogue: 0,1:18:03.49,1:18:04.71,socDefault,Tokio,0000,0000,0000,,That can’t be true!
+Dialogue: 0,1:18:05.12,1:18:07.61,socDefault,Tokio,0000,0000,0000,,Anyway, keep the window on the second floor open, will you?
+Dialogue: 0,1:18:08.04,1:18:09.15,socDefault,Mom,0000,0000,0000,,Y–Yes.
+Dialogue: 0,1:18:08.48,1:18:09.97,socDefault,Tokio,0000,0000,0000,,Then I’m off.
+Dialogue: 0,1:18:09.97,1:18:11.48,socDefault,Mom,0000,0000,0000,,See you.
+Dialogue: 0,1:18:12.30,1:18:16.36,socDefault,Dad,0000,0000,0000,,Doesn’t that book say: “While spacing out, it may be run over by a car”?
+Dialogue: 0,1:18:16.67,1:18:18.36,socDefault,Mom,0000,0000,0000,,Please!
+Dialogue: 0,1:19:26.19,1:19:28.62,socDefault,Chibi,0000,0000,0000,,Where… am I…?
+Dialogue: 0,1:19:52.42,1:19:54.29,socDefault,Chibi,0000,0000,0000,,What is this sound?
+Dialogue: 0,1:19:54.29,1:19:55.88,socDefault,Chibi,0000,0000,0000,,A train is coming?
+Dialogue: 0,1:19:57.29,1:19:59.45,socDefault,Chibi,0000,0000,0000,,There’s no way a train would come from the sk—
+Dialogue: 0,1:20:05.97,1:20:08.11,socDefault,Chibi,0000,0000,0000,,What’s that?  NO!
+Dialogue: 0,1:20:08.95,1:20:10.47,socDefault,Chibi,0000,0000,0000,,I’m scared!
+Dialogue: 0,1:20:13.11,1:20:14.69,socDefault,Chibi,0000,0000,0000,,I’m so scared!
+Dialogue: 0,1:20:34.73,1:20:37.08,socDefault,Chibi,0000,0000,0000,,What is this sound?
+Dialogue: 0,1:20:40.83,1:20:43.47,socDefault,Chibi,0000,0000,0000,,Somehow it sounds like it’s calling me.
+Dialogue: 0,1:20:50.06,1:20:52.34,socDefault,Chibi,0000,0000,0000,,It’s telling me: “Come this way”…
+Dialogue: 0,1:21:32.00,1:21:33.69,socDefault,Chibi,0000,0000,0000,,{\i1}That’s Tokio’s house.{\i0}
+Dialogue: 0,1:21:34.62,1:21:36.55,socDefault,Chibi,0000,0000,0000,,{\i1}I managed to come back here.{\i0}
+Dialogue: 0,1:21:37.14,1:21:40.05,socDefault,Chibi,0000,0000,0000,,{\i1}So I have “cat sense” too…{\i0}
+Dialogue: 0,1:21:56.87,1:21:59.59,socDefault,Mom,0000,0000,0000,,It’s been raining for a long time.
+Dialogue: 0,1:22:00.49,1:22:01.82,socDefault,Dad,0000,0000,0000,,Yeah.
+Dialogue: 0,1:22:07.84,1:22:10.21,socDefault,Mom,0000,0000,0000,,What is that cat doing now?
+Dialogue: 0,1:22:10.80,1:22:12.02,socDefault,Dad,0000,0000,0000,,Yeah…
+Dialogue: 0,1:22:39.95,1:22:41.72,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,1:23:02.86,1:23:05.68,socDefault,Mysterious Voice,0000,0000,0000,,I shall give him back his soul.
+Dialogue: 0,1:23:12.70,1:23:15.75,socDefault,Mysterious Voice,0000,0000,0000,,I shall give him back his soul!
+Dialogue: 0,1:23:20.06,1:23:22.12,socDefault,Mysterious Voice,0000,0000,0000,,Stand up!
+Dialogue: 0,1:23:27.24,1:23:28.43,socDefault,Chibi,0000,0000,0000,,Don’t stand up!
+Dialogue: 0,1:23:35.06,1:23:37.19,socDefault,Mysterious Voice,0000,0000,0000,,Stand up!
+Dialogue: 0,1:23:37.28,1:23:38.71,socDefault,Chibi,0000,0000,0000,,Don’t stand up…
+Dialogue: 0,1:23:39.56,1:23:41.40,socDefault,Chibi,0000,0000,0000,,Don’t stand up!
+Dialogue: 0,1:23:47.06,1:23:49.44,socDefault,Chibi,0000,0000,0000,,Disappear without doing anything!
+Dialogue: 0,1:23:51.67,1:23:53.80,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,1:23:55.26,1:23:58.24,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,1:25:00.00,1:25:00.98,socDefault,Mom,0000,0000,0000,,{\i1}No!{\i0}
+Dialogue: 0,1:25:00.98,1:25:02.18,socDefault,Mom,0000,0000,0000,,{\i1}I mustn’t run away!{\i0}
+Dialogue: 0,1:25:03.62,1:25:05.67,socDefault,Mom,0000,0000,0000,,{\i1}What am I wearing mittens for?{\i0}
+Dialogue: 0,1:25:05.67,1:25:07.56,socDefault,Mom,0000,0000,0000,,{\i1}What am I wearing a hood for?{\i0}
+Dialogue: 0,1:25:07.56,1:25:09.37,socDefault,Mom,0000,0000,0000,,{\i1}What am I fully armed for?{\i0}
+Dialogue: 0,1:25:12.06,1:25:14.98,socDefault,Mom,0000,0000,0000,,{\i1}Oh, please, God, help me!{\i0}
+Dialogue: 0,1:25:16.91,1:25:17.89,socDefault,Mom (to Chibi),0000,0000,0000,,Come here.
+Dialogue: 0,1:25:33.98,1:25:38.15,socDefault,Mom,0000,0000,0000,,{\i1}I hope my heart will be okay.{\i0}
+Dialogue: 0,1:25:40.24,1:25:43.73,socDefault,Mom (to Chibi),0000,0000,0000,,Come here.  Let me just stroke your head.
+Dialogue: 0,1:25:45.95,1:25:48.06,socDefault,Mom,0000,0000,0000,,{\i1}Please, God,{\i0}
+Dialogue: 0,1:25:48.06,1:25:50.57,socDefault,Mom,0000,0000,0000,,{\i1}let me not fall sick!{\i0}
+Dialogue: 0,1:27:03.46,1:27:06.29,socDefault,Mom,0000,0000,0000,,{\i1}I thank you…!{\i0}
+Dialogue: 0,1:28:42.57,1:28:44.35,socDefault,Chibi,0000,0000,0000,,It’s Raphael!
+Dialogue: 0,1:28:45.18,1:28:47.18,socDefault,Chibi,0000,0000,0000,,Raphael!
+Dialogue: 0,1:28:52.63,1:28:53.67,socDefault,Raphael,0000,0000,0000,,It’s been a long time.
+Dialogue: 0,1:28:54.60,1:28:57.93,socDefault,Chibi,0000,0000,0000,,Raphael, why did you leave by yourself?
+Dialogue: 0,1:28:57.93,1:28:59.93,socDefault,Chibi,0000,0000,0000,,I was looking for you!
+Dialogue: 0,1:29:01.10,1:29:03.31,socDefault,Raphael,0000,0000,0000,,I was hiding for a while,
+Dialogue: 0,1:29:03.31,1:29:05.32,socDefault,Raphael,0000,0000,0000,,so you could try to live on your own.
+Dialogue: 0,1:29:06.29,1:29:09.57,socDefault,Raphael,0000,0000,0000,,You had a great journey even without me.
+Dialogue: 0,1:29:09.78,1:29:11.30,socDefault,Chibi,0000,0000,0000,,Journey?
+Dialogue: 0,1:29:11.30,1:29:13.30,socDefault,Chibi,0000,0000,0000,,A lot has happened,
+Dialogue: 0,1:29:13.30,1:29:15.05,socDefault,Chibi,0000,0000,0000,,but was it a “journey”?
+Dialogue: 0,1:29:16.20,1:29:17.70,socDefault,Raphael,0000,0000,0000,,It was definitely a journey.
+Dialogue: 0,1:29:18.53,1:29:21.94,socDefault,Chibi,0000,0000,0000,,Hey, will you always be here from now on?
+Dialogue: 0,1:29:23.06,1:29:25.59,socDefault,Raphael,0000,0000,0000,,Until you wake from your dream, I’ll be here.
+Dialogue: 0,1:29:27.17,1:29:28.39,socDefault,Chibi,0000,0000,0000,,It’s okay even if this is a dream.
+Dialogue: 0,1:29:28.39,1:29:32.04,socDefault,Chibi,0000,0000,0000,,I hope this dream will go on and on forever!
+Dialogue: 0,1:29:56.97,1:30:00.61,socDefault,Chibi,0000,0000,0000,,Wow!  So many Raphaels!!
+Dialogue: 0,1:30:00.61,1:30:03.25,socDefault,Chibi,0000,0000,0000,,All of them are Raphaels!
+Dialogue: 0,1:30:13.91,1:30:15.42,socDefault,Chibi,0000,0000,0000,,Wow!
+Dialogue: 0,1:31:03.48,1:31:04.89,socDefault,Chibi,0000,0000,0000,,{\i1}I wonder…{\i0}
+Dialogue: 0,1:31:04.89,1:31:07.77,socDefault,Chibi,0000,0000,0000,,{\i1}…if I can grow up with Tokio?{\i0}
+Dialogue: 0,1:31:10.03,1:31:14.35,socDefault,Chibi,0000,0000,0000,,{\i1}What was that voice I heard in the rain?{\i0}
+Dialogue: 0,1:31:20.01,1:31:22.16,socDefault,Chibi,0000,0000,0000,,{\i1}My thoughts keep changing…{\i0}
+Dialogue: 0,1:31:22.16,1:31:23.50,socDefault,Chibi,0000,0000,0000,,{\i1}and changing…{\i0}
+Dialogue: 0,1:31:23.83,1:31:25.50,socDefault,Chibi,0000,0000,0000,,{\i1}like shimmering hot air.{\i0}
+Dialogue: 0,1:31:26.26,1:31:28.90,socDefault,Chibi,0000,0000,0000,,{\i1}Every time I try to think about one thing,{\i0}
+Dialogue: 0,1:31:29.66,1:31:32.35,socDefault,Chibi,0000,0000,0000,,{\i1}another thing comes into my mind,{\i0}
+Dialogue: 0,1:31:33.64,1:31:38.24,socDefault,Chibi,0000,0000,0000,,{\i1}as the scenery outside changes day after day.{\i0}
+Dialogue: 0,1:31:40.02,1:31:43.59,socDefault,Chibi,0000,0000,0000,,{\i1}Ghost-like cherry blossoms faded,{\i0}
+Dialogue: 0,1:31:43.59,1:31:45.31,socDefault,Chibi,0000,0000,0000,,{\i1}then another cherry tree, late-blooming and double-flowered, blooms.{\i0}
+Dialogue: 0,1:31:46.17,1:31:49.77,socDefault,Chibi,0000,0000,0000,,{\i1}Violets and forsythias.  Forest pansies.{\i0}
+Dialogue: 0,1:31:50.84,1:31:52.44,socDefault,Chibi,0000,0000,0000,,{\i1}Yellow roses.{\i0}
+Dialogue: 0,1:31:52.44,1:31:53.75,socDefault,Chibi,0000,0000,0000,,{\i1}Spiraeas.{\i0}
+Dialogue: 0,1:31:54.52,1:31:58.41,socDefault,Chibi,0000,0000,0000,,{\i1}What an amazing…  What an amazing season!{\i0}
+Dialogue: 0,1:32:02.74,1:32:07.69,socDefault,Chibi,0000,0000,0000,,{\i1}Mom’s cat allergy seems to be getting better, little by little.{\i0}
+Dialogue: 0,1:32:08.66,1:32:11.90,socDefault,Chibi,0000,0000,0000,,{\i1}Dad is now in his own world.{\i0}
+Dialogue: 0,1:32:11.90,1:32:16.04,socDefault,Chibi,0000,0000,0000,,{\i1}They say he’s practically absent until his work is done.{\i0}
+Dialogue: 0,1:32:30.91,1:32:32.63,socDefault,Chibi,0000,0000,0000,,I’m sleepy…
+Dialogue: 0,1:32:34.30,1:32:36.26,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll take a nap and when I wake up,{\i0}
+Dialogue: 0,1:32:36.82,1:32:41.34,socDefault,Chibi,0000,0000,0000,,{\i1}I’ll be a step closer to White Field.{\i0}
+Dialogue: 50,1:32:59.46,1:33:12.10,socSong,ED,0000,0000,0000,,{\fad(1000,0)}I feel kinda dizzy when I think of you at night.
+Dialogue: 50,1:33:12.10,1:33:19.23,socSong,ED,0000,0000,0000,,Even the stars in the sky look sparse and lonely,
+Dialogue: 50,1:33:19.23,1:33:25.36,socSong,ED,0000,0000,0000,,starlight falling on my chilled cheeks.
+Dialogue: 50,1:33:25.36,1:33:36.96,socSong,ED,0000,0000,0000,,Don’t smile a shady smile.  Just smile naively.
+Dialogue: 50,1:33:36.96,1:33:43.92,socSong,ED,0000,0000,0000,,I love to see you like that.
+Dialogue: 50,1:33:43.92,1:33:49.26,socSong,ED,0000,0000,0000,,So, come back to me.
+Dialogue: 50,1:33:49.26,1:33:57.77,socSong,ED,0000,0000,0000,,Darlin’, I hate to spend time alone with my chin in my hand.
+Dialogue: 50,1:33:57.77,1:34:04.78,socSong,ED,0000,0000,0000,,So cold!  At this rate, I’ll probably have a frosty dream.
+Dialogue: 50,1:34:04.78,1:34:19.17,socSong,ED,0000,0000,0000,,{\fad(0,2000)}Smile at me!  Bring him to me.  I love him.
+Dialogue: 50,1:34:29.18,1:34:41.98,socSong,ED,0000,0000,0000,,{\fad(1000,0)}My heart is an edgy star,
+Dialogue: 50,1:34:41.98,1:34:49.03,socSong,ED,0000,0000,0000,,emitting lonely, blue beams,
+Dialogue: 50,1:34:49.03,1:34:55.54,socSong,ED,0000,0000,0000,,thinking of you who are far away.
+Dialogue: 50,1:34:55.54,1:35:06.92,socSong,ED,0000,0000,0000,,When we meet again, let’s be smiling naively,
+Dialogue: 50,1:35:06.92,1:35:19.14,socSong,ED,0000,0000,0000,,feeling warmth of love, under the spring sun of midday.
+Dialogue: 50,1:35:19.14,1:35:27.61,socSong,ED,0000,0000,0000,,Darlin’, I hate to spend every night with my chin in my hand.
+Dialogue: 50,1:35:27.61,1:35:34.53,socSong,ED,0000,0000,0000,,So cold!  At this rate, I’ll probably have a frosty dream.
+Dialogue: 50,1:35:34.53,1:35:47.71,socSong,ED,0000,0000,0000,,{\fad(0,1500)}Smile at me!  Being like this, I can’t possibly wait for spring.
+Dialogue: 50,1:35:47.71,1:35:53.97,socSong,ED,0000,0000,0000,,{\fad(0,1500)}I can’t wait for spring.
+Dialogue: 50,1:35:53.97,1:36:01.23,socSong,ED,0000,0000,0000,,{\fad(0,3000)}I can’t wait for spring.
+Comment: 0,1:04:52.12,1:04:53.41,socDefault,Man A,0000,0000,0000,,What’re you doing?
+

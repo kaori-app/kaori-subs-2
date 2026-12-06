@@ -1,0 +1,65 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+; For Sub Station Alpha info and downloads,
+; go to http://www.eswat.demon.co.uk/
+; or email kotus@eswat.demon.co.uk
+Title: <untitled>
+Original Script: <unknown>
+ScriptType: v4.00+
+Collisions: Normal
+PlayResY: 768
+PlayDepth: 24
+Timer: 100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sign1,lucida grande,75,&H00A8ECA1,&H00000000,&H00000000,&H00393939,0,0,0,0,100,100,0,0,1,1.0,1.2,8,30,30,30,1
+Style: Default,lucida grande,75,&H00F6F6F6,&H00000000,&H00000000,&H00393939,0,0,0,0,100,100,0,0,1,1.0,1.2,2,30,30,30,1
+Style: Karaoke1,lucida grande,75,&H007DE8EF,&H00000000,&H00000000,&H00393939,0,0,0,0,100,100,0,0,1,1.0,1.2,2,30,30,30,1
+Style: Karaoke2,lucida grande,75,&H00E1CB53,&H00000000,&H00000000,&H00393939,0,0,0,0,100,100,0,0,1,1.0,1.2,2,30,30,30,1
+Style: Karaoke3,lucida grande,75,&H00DFCB53,&H00000000,&H00000000,&H00393939,0,0,0,0,100,100,0,0,1,1.0,1.2,8,30,30,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.18,0:00:04.95,Karaoke1,,0000,0000,0000,,How come I must know
+Dialogue: 0,0:00:05.25,0:00:09.05,Karaoke1,,0000,0000,0000,,where obsession needs to go?
+Dialogue: 0,0:00:09.32,0:00:12.23,Karaoke1,,0000,0000,0000,,How come I must know
+Dialogue: 0,0:00:12.49,0:00:16.49,Karaoke1,,0000,0000,0000,,the direction of relieving?
+Dialogue: 0,0:00:17.43,0:00:19.06,Karaoke1,,0000,0000,0000,,Deep in the night
+Dialogue: 0,0:00:19.27,0:00:20.93,Karaoke2,,0000,0000,0000,,Far off the light
+Dialogue: 0,0:00:21.07,0:00:24.06,Karaoke1,,0000,0000,0000,,Missing my headache
+Dialogue: 0,0:00:24.81,0:00:26.36,Karaoke1,,0000,0000,0000,,Visions of light
+Dialogue: 0,0:00:26.47,0:00:28.31,Karaoke2,,0000,0000,0000,,Sweeter delight
+Dialogue: 0,0:00:28.41,0:00:30.78,Karaoke1,,0000,0000,0000,,Kissin' my Loveache
+Dialogue: 0,0:00:46.33,0:00:47.82,Karaoke1,,0000,0000,0000,,Deep in the night
+Dialogue: 0,0:00:48.13,0:00:49.69,Karaoke2,,0000,0000,0000,,Far off the light
+Dialogue: 0,0:00:50.13,0:00:52.12,Karaoke1,,0000,0000,0000,,Missing my headache
+Dialogue: 0,0:00:53.50,0:00:54.99,Karaoke1,,0000,0000,0000,,Visions of light
+Dialogue: 0,0:00:55.37,0:00:57.07,Karaoke2,,0000,0000,0000,,Sweeter delight
+Dialogue: 0,0:00:57.34,0:00:59.47,Karaoke1,,0000,0000,0000,,Kissin' my Loveache
+Dialogue: 0,0:01:00.61,0:01:03.51,Karaoke1,,0000,0000,0000,,How come I must know
+Dialogue: 0,0:01:03.78,0:01:07.34,Karaoke1,,0000,0000,0000,,where obsession needs to go?
+Dialogue: 0,0:01:07.95,0:01:10.85,Karaoke1,,0000,0000,0000,,How come I must know
+Dialogue: 0,0:01:11.02,0:01:14.79,Karaoke1,,0000,0000,0000,,where the passion hides its feelings?
+Dialogue: 0,0:01:15.12,0:01:17.92,Karaoke1,,0000,0000,0000,,How come I must know
+Dialogue: 0,0:01:18.23,0:01:22.06,Karaoke1,,0000,0000,0000,,where obsession needs to go?
+Dialogue: 0,0:01:22.36,0:01:25.23,Karaoke1,,0000,0000,0000,,How come I must know
+Dialogue: 0,0:01:25.43,0:01:31.60,Karaoke1,,0000,0000,0000,,the direction of relieving?
+Dialogue: 0,0:20:09.72,0:20:13.12,Sign1,,0,0,0,,\N\NThis character cannot be recovered.
+Dialogue: 0,0:22:16.86,0:22:23.92,Karaoke3,,0,0,0,,eien sagasu kimi wa\Nutsurigi na yume mibito
+Dialogue: 0,0:22:16.86,0:22:23.92,Karaoke1,,0000,0000,0000,,Searching for eternity,\Nyou are a frivolous dreamer
+Dialogue: 0,0:22:24.30,0:22:31.70,Karaoke3,,0,0,0,,uwaki na yume ni sugari\Nanata wa doko e yuku
+Dialogue: 0,0:22:24.30,0:22:31.70,Karaoke1,,0000,0000,0000,,Holding fast to unreliable\Ndreams, where are you going?
+Dialogue: 0,0:22:39.28,0:22:46.41,Karaoke3,,0,0,0,,tasogare hiraku kagi wo\Nsagashite tsuki no kage
+Dialogue: 0,0:22:39.28,0:22:46.41,Karaoke1,,0000,0000,0000,,Searching for the\Nkey to open twilight,
+Dialogue: 0,0:22:46.75,0:22:53.82,Karaoke3,,0,0,0,,todokanai mama naita\Nwatashi wa doko e yuku
+Dialogue: 0,0:22:46.75,0:22:53.82,Karaoke1,,0000,0000,0000,,With the moon's shadow out of\Nreach, I cry. Where am I going?
+Dialogue: 0,0:22:54.26,0:23:01.50,Karaoke3,,0,0,0,,futari hitomi ni himitsu\Nnakushite mo
+Dialogue: 0,0:22:54.26,0:23:01.50,Karaoke1,,0000,0000,0000,,Even though secrets\Nare lost in our eyes,
+Dialogue: 0,0:23:01.77,0:23:09.04,Karaoke3,,0,0,0,,kasaneta ude wo hodoki\Nwa shinai wa
+Dialogue: 0,0:23:01.77,0:23:09.04,Karaoke1,,0000,0000,0000,,We will never break our embrace.
+Dialogue: 0,0:23:11.18,0:23:18.21,Karaoke3,,0,0,0,,ichigatsu no aoi tsuki\Nasa yake kakushite yo
+Dialogue: 0,0:23:11.18,0:23:18.21,Karaoke1,,0000,0000,0000,,Pale January moon,\Nhide the morning's glow.
+Dialogue: 0,0:23:18.72,0:23:27.68,Karaoke3,,0,0,0,,owaru hazu no nai\Nyoru ni yasashii yoake
+Dialogue: 0,0:23:18.72,0:23:27.68,Karaoke1,,0000,0000,0000,,The gentle dawn of a\Nnight that should not end.
+
