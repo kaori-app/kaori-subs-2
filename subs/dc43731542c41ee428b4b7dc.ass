@@ -1,0 +1,179 @@
+[Script Info]
+Title: SubsWhen
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,4,1.5,2,135,135,75,1
+Style: Signs,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,135,135,75,1
+Style: OP,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,135,135,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:31.56,0:00:36.69,Signs,,0,0,0,,Parental guidance is advised \Nfor children under the age of 13
+Dialogue: 0,0:02:18.56,0:02:24.19,Signs,,0,0,0,,Episode 3 \NThe Mystic Seal
+Dialogue: 0,0:10:04.06,0:10:05.69,Signs,,0,0,0,,{\an8}(Chi Ji)
+Dialogue: 0,0:10:06.18,0:10:08.11,Signs,,0,0,0,,{\an8}(Dao Li)
+Dialogue: 0,0:10:08.60,0:10:10.61,Signs,,0,0,0,,{\an8}(Ze Qi)
+Dialogue: 0,0:10:11.10,0:10:13.11,Signs,,0,0,0,,{\an8}(Lu Er)
+Dialogue: 0,0:12:11.43,0:12:15.32,Signs,,0,0,0,,{\an8}(Zhigan Pond)
+Dialogue: 0,0:12:34.89,0:12:38.36,Signs,,0,0,0,,{\an8}(Beast of Insanity)
+Dialogue: 0,0:12:46.93,0:12:49.82,Signs,,0,0,0,,{\an8}(Beast of Greed)
+Dialogue: 0,0:14:13.14,0:14:16.03,Signs,,0,0,0,,{\an8}(Xuanyuan Shenjun)
+Dialogue: 0,0:14:21.14,0:14:24.03,Signs,,0,0,0,,{\an8}(Rongcheng Moxi)
+Dialogue: 0,0:14:29.14,0:14:32.03,Signs,,0,0,0,,{\an8}(Shentu Ziye)
+Dialogue: 0,0:14:37.14,0:14:40.03,Signs,,0,0,0,,{\an8}(Wenren Jingxuan)
+Dialogue: 0,0:14:45.14,0:14:48.03,Signs,,0,0,0,,{\an8}(Gongyi Churen)
+Dialogue: 0,0:17:54.39,0:17:58.40,Signs,,0,0,0,,The Making of OP
+Dialogue: 0,0:18:46.10,0:18:52.86,Signs,,0,0,0,,The Making of ED
+Dialogue: 0,0:20:28.68,0:20:31.07,Signs,,0,0,0,,Season 2
+Dialogue: 0,0:20:57.93,0:21:02.78,Signs,,0,0,0,,The Mystic Forest
+Dialogue: 0,0:21:03.31,0:21:09.28,Signs,,0,0,0,,The story is not over yet. \NWe look forward to seeing you again.
+Dialogue: 0,0:00:41.22,0:00:43.18,OP,,0,0,0,,The wind reveals the tracks of men
+Dialogue: 0,0:00:43.18,0:00:45.36,OP,,0,0,0,,The forest hides the trails of beasts
+Dialogue: 0,0:00:45.36,0:00:47.30,OP,,0,0,0,,The fire draws chaos from demons
+Dialogue: 0,0:00:47.30,0:00:49.30,OP,,0,0,0,,The mountain grants life to spirits
+Dialogue: 0,0:00:49.30,0:00:51.39,OP,,0,0,0,,The dawn preaches inaction
+Dialogue: 0,0:00:51.39,0:00:53.39,OP,,0,0,0,,The bell rouses every being
+Dialogue: 0,0:00:53.39,0:00:55.43,OP,,0,0,0,,The dusk instills selflessness
+Dialogue: 0,0:00:55.43,0:00:57.48,OP,,0,0,0,,The drum guides lost souls home
+Dialogue: 0,0:00:58.80,0:01:01.14,OP,,0,0,0,,The fog awakens men from slumber
+Dialogue: 0,0:01:01.14,0:01:04.94,OP,,0,0,0,,The hill lets the clouds soar free
+Dialogue: 0,0:01:05.76,0:01:09.89,OP,,0,0,0,,The five virtues form the circle of life
+Dialogue: 0,0:01:09.89,0:01:14.36,OP,,0,0,0,,The elements may lead men astray
+Dialogue: 0,0:01:29.66,0:01:31.66,OP,,0,0,0,,Morality separates good and evil
+Dialogue: 0,0:01:31.66,0:01:33.70,OP,,0,0,0,,Quotes from Zen are no mortal words
+Dialogue: 0,0:01:33.70,0:01:35.89,OP,,0,0,0,,Heaven and earth rule without favor
+Dialogue: 0,0:01:35.89,0:01:37.84,OP,,0,0,0,,Passions of men are but a joke
+Dialogue: 0,0:01:37.84,0:01:39.84,OP,,0,0,0,,All living things are formless
+Dialogue: 0,0:01:39.84,0:01:42.09,OP,,0,0,0,,All living beings are powerless
+Dialogue: 0,0:01:42.09,0:01:43.72,OP,,0,0,0,,Mother Nature is senseless
+Dialogue: 0,0:01:43.72,0:01:45.80,OP,,0,0,0,,The possibilities are endless
+Dialogue: 0,0:01:45.80,0:01:52.44,OP,,0,0,0,,Wiping out evil in the name of justice
+Dialogue: 0,0:01:53.89,0:02:01.56,OP,,0,0,0,,Letting the stars above be the final judge
+Dialogue: 0,0:03:29.85,0:03:32.11,Default,,0,0,0,,Ow, my head.
+Dialogue: 0,0:03:43.76,0:03:45.76,Default,,0,0,0,,It's that dream again.
+Dialogue: 0,0:03:45.76,0:03:48.57,Default,,0,0,0,,Why do I keep dreaming about it?
+Dialogue: 0,0:04:05.51,0:04:07.23,Default,,0,0,0,,Dad, you're awake?
+Dialogue: 0,0:04:13.06,0:04:14.51,Default,,0,0,0,,Pour me some water.
+Dialogue: 0,0:04:14.51,0:04:16.28,Default,,0,0,0,,All right, just a moment.
+Dialogue: 0,0:04:25.18,0:04:26.78,Default,,0,0,0,,Here.
+Dialogue: 0,0:04:34.26,0:04:39.64,Default,,0,0,0,,How are Fifth Brother, \NSixth Brother and Seventh Brother?
+Dialogue: 0,0:04:39.64,0:04:43.93,Default,,0,0,0,,Fifth Uncle and Seventh Uncle \Nare still recovering.
+Dialogue: 0,0:04:43.93,0:04:45.56,Default,,0,0,0,,But Sixth Uncle...
+Dialogue: 0,0:04:45.56,0:04:47.35,Default,,0,0,0,,What's wrong with him?!
+Dialogue: 0,0:04:47.35,0:04:50.00,Default,,0,0,0,,Sixth Uncle was...
+Dialogue: 0,0:04:52.64,0:04:54.40,Default,,0,0,0,,Brother...
+Dialogue: 0,0:05:24.35,0:05:26.68,Default,,0,0,0,,More than half of the villagers are dead,
+Dialogue: 0,0:05:26.68,0:05:28.44,Default,,0,0,0,,and it's all this demon's fault!
+Dialogue: 0,0:05:31.26,0:05:34.72,Default,,0,0,0,,Wh-What are we going to do with it?
+Dialogue: 0,0:05:34.72,0:05:36.31,Default,,0,0,0,,Burn it?
+Dialogue: 0,0:05:36.31,0:05:37.39,Default,,0,0,0,,No good.
+Dialogue: 0,0:05:37.39,0:05:39.57,Default,,0,0,0,,What if the fumes are toxic?
+Dialogue: 0,0:05:40.60,0:05:43.90,Default,,0,0,0,,Well, let's just wait for \Nthe chief to decide then.
+Dialogue: 0,0:05:45.64,0:05:47.36,Default,,0,0,0,,I suppose that's all we can do.
+Dialogue: 0,0:05:49.81,0:05:52.81,Default,,0,0,0,,Master Chi and Master Dao, \Nyou have returned.
+Dialogue: 0,0:05:52.81,0:05:53.48,Default,,0,0,0,,Yes.
+Dialogue: 0,0:06:13.51,0:06:15.51,Default,,0,0,0,,It's gone?!
+Dialogue: 0,0:06:15.51,0:06:17.53,Default,,0,0,0,,Master Chi, what did you...
+Dialogue: 0,0:06:20.47,0:06:22.32,Default,,0,0,0,,Where is Third Brother?
+Dialogue: 0,0:06:23.14,0:06:25.82,Default,,0,0,0,,The chief is resting in his home.
+Dialogue: 0,0:06:27.14,0:06:28.47,Default,,0,0,0,,Take care of things here.
+Dialogue: 0,0:06:28.47,0:06:30.65,Default,,0,0,0,,Yes, Master Chi.
+Dialogue: 0,0:06:31.56,0:06:34.89,Default,,0,0,0,,Master Chi seems kind of different.
+Dialogue: 0,0:06:34.89,0:06:36.03,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:07:25.43,0:07:26.93,Default,,0,0,0,,Brother Yu Qing.
+Dialogue: 0,0:07:26.93,0:07:29.15,Default,,0,0,0,,We wish to return these dried fruits.
+Dialogue: 0,0:07:33.87,0:07:36.61,Default,,0,0,0,,I-It's all those demons' fault that Dan was—
+Dialogue: 0,0:07:38.81,0:07:39.86,Default,,0,0,0,,I'm sorry!
+Dialogue: 0,0:07:41.93,0:07:43.32,Default,,0,0,0,,We're sorry!
+Dialogue: 0,0:08:03.26,0:08:06.89,Default,,0,0,0,,Dad, why would the demons attack us?
+Dialogue: 0,0:08:06.89,0:08:09.86,Default,,0,0,0,,Were they looking for \Nthat thing in the inner hall?
+Dialogue: 0,0:08:11.22,0:08:13.26,Default,,0,0,0,,And Shan Po said that—
+Dialogue: 0,0:08:13.26,0:08:13.98,Default,,0,0,0,,Enough!
+Dialogue: 0,0:08:17.56,0:08:20.28,Default,,0,0,0,,I suppose it's time I told you the truth.
+Dialogue: 0,0:08:21.97,0:08:23.03,Default,,0,0,0,,Three years ago,
+Dialogue: 0,0:08:23.81,0:08:27.07,Default,,0,0,0,,a devastating plague struck our village.
+Dialogue: 0,0:08:28.06,0:08:30.32,Default,,0,0,0,,The reason why you lost your memories
+Dialogue: 0,0:08:31.10,0:08:33.94,Default,,0,0,0,,is also because of the plague.
+Dialogue: 0,0:08:35.64,0:08:37.18,Default,,0,0,0,,At the time,
+Dialogue: 0,0:08:37.18,0:08:40.40,Default,,0,0,0,,more than half of the villagers were sick.
+Dialogue: 0,0:08:42.89,0:08:50.65,Default,,0,0,0,,We tried everything possible \Nwith all kinds of herbs, but to no avail.
+Dialogue: 0,0:08:52.01,0:08:57.86,Default,,0,0,0,,We understood what a living hell truly meant.
+Dialogue: 0,0:08:59.35,0:09:04.32,Default,,0,0,0,,You could see despair and hopelessness on the face of every single person.
+Dialogue: 0,0:09:05.76,0:09:07.10,Default,,0,0,0,,At that moment,
+Dialogue: 0,0:09:07.10,0:09:09.89,Default,,0,0,0,,the young demon appeared.
+Dialogue: 0,0:09:09.89,0:09:13.39,Default,,0,0,0,,Its scale fell into the village well.
+Dialogue: 0,0:09:13.39,0:09:17.82,Default,,0,0,0,,The villagers who drank from \Nthe well were miraculously cured.
+Dialogue: 0,0:09:19.72,0:09:24.03,Default,,0,0,0,,You can probably guess \Nwhat happened afterward.
+Dialogue: 0,0:09:25.39,0:09:28.35,Default,,0,0,0,,The Elixir Pills were made from its scales?!
+Dialogue: 0,0:09:28.35,0:09:29.44,Default,,0,0,0,,That's right.
+Dialogue: 0,0:09:33.43,0:09:36.07,Default,,0,0,0,,So, I've taken the pills too...
+Dialogue: 0,0:09:37.31,0:09:38.03,Default,,0,0,0,,Yes.
+Dialogue: 0,0:09:43.72,0:09:44.60,Default,,0,0,0,,Third Brother.
+Dialogue: 0,0:09:45.89,0:09:47.43,Default,,0,0,0,,Big Brother!
+Dialogue: 0,0:09:47.43,0:09:49.48,Default,,0,0,0,,Big Uncle, Second Uncle, welcome back!
+Dialogue: 0,0:09:53.93,0:09:55.61,Default,,0,0,0,,Y-Your faces!
+Dialogue: 0,0:09:57.22,0:10:00.86,Default,,0,0,0,,We came back as soon as possible \Nonce we heard the news.
+Dialogue: 0,0:10:13.39,0:10:15.26,Default,,0,0,0,,What happened here?
+Dialogue: 0,0:10:15.26,0:10:18.19,Default,,0,0,0,,We heard that the young demon has been taken.
+Dialogue: 0,0:10:19.55,0:10:21.68,Default,,0,0,0,,O-Oh, that's correct.
+Dialogue: 0,0:10:21.68,0:10:26.18,Default,,0,0,0,,I'm afraid that the Elixir Pills \Nnot only can cure diseases,
+Dialogue: 0,0:10:26.18,0:10:28.98,Default,,0,0,0,,but also seem to boost \Nthe power of the demons.
+Dialogue: 0,0:10:29.60,0:10:30.89,Default,,0,0,0,,I don't know why,
+Dialogue: 0,0:10:30.89,0:10:32.81,Default,,0,0,0,,but those who have taken the pills
+Dialogue: 0,0:10:32.81,0:10:35.18,Default,,0,0,0,,suddenly turned into demons.
+Dialogue: 0,0:10:35.18,0:10:38.64,Default,,0,0,0,,After that Peacock demon \Nabsorbed their energy,
+Dialogue: 0,0:10:38.64,0:10:41.73,Default,,0,0,0,,its form and appearance changed.
+Dialogue: 0,0:10:42.68,0:10:48.15,Default,,0,0,0,,Even the fire wielder had a tough time \Nfighting the demon after that.
+Dialogue: 0,0:10:49.97,0:10:51.60,Default,,0,0,0,,If that's really the case,
+Dialogue: 0,0:10:51.60,0:10:53.07,Default,,0,0,0,,I fear that
+Dialogue: 0,0:10:53.93,0:10:56.76,Default,,0,0,0,,we will all become food for the demons.
+Dialogue: 0,0:10:56.76,0:10:58.86,Default,,0,0,0,,Fire wielder?
+Dialogue: 0,0:10:59.60,0:11:01.72,Default,,0,0,0,,The Fire Elemental of Fog Hill.
+Dialogue: 0,0:11:01.72,0:11:03.86,Default,,0,0,0,,It was him who took the young demon.
+Dialogue: 0,0:11:05.43,0:11:08.93,Default,,0,0,0,,The Demon Realm must not know about this.
+Dialogue: 0,0:11:08.93,0:11:11.36,Default,,0,0,0,,We must retrieve the demon at once.
+Dialogue: 0,0:11:12.31,0:11:15.64,Default,,0,0,0,,But, not even the Peacock demon can defeat that fire wielder.
+Dialogue: 0,0:11:15.64,0:11:19.86,Default,,0,0,0,,Isn't it too risky if we try to \Nseize the demon from him?
+Dialogue: 0,0:11:21.72,0:11:26.11,Default,,0,0,0,,{\i1}What Shan Po said to me probably \Nhas something to do with this young demon.
+Dialogue: 0,0:11:26.93,0:11:28.94,Default,,0,0,0,,{\i1}I have to figure out what's going on.
+Dialogue: 0,0:11:30.00,0:11:31.47,Default,,0,0,0,,Oh right, Big Uncle.
+Dialogue: 0,0:11:31.47,0:11:33.86,Default,,0,0,0,,I've met the fire wielder before.
+Dialogue: 0,0:11:34.35,0:11:37.11,Default,,0,0,0,,How about letting me go \Nand bring the young demon back?
+Dialogue: 0,0:11:41.01,0:11:41.93,Default,,0,0,0,,You know him?
+Dialogue: 0,0:11:41.93,0:11:42.36,Default,,0,0,0,,Yes.
+Dialogue: 0,0:11:43.60,0:11:45.36,Default,,0,0,0,,We can give it a shot.
+Dialogue: 0,0:11:46.93,0:11:48.06,Default,,0,0,0,,Third Brother,
+Dialogue: 0,0:11:48.06,0:11:49.61,Default,,0,0,0,,stay here and get some rest.
+Dialogue: 0,0:11:52.31,0:11:59.40,Default,,0,0,0,,Ze Qi, help Xiao'an bring the demon back, \Nand leave a trail along the way.
+Dialogue: 0,0:12:00.37,0:12:03.89,Default,,0,0,0,,Once we're used to these bodies,
+Dialogue: 0,0:12:03.89,0:12:05.90,Default,,0,0,0,,we'll be joining you.
+Dialogue: 0,0:12:41.43,0:12:42.72,Default,,0,0,0,,What?!
+Dialogue: 0,0:12:42.72,0:12:45.61,Default,,0,0,0,,The Beast of Wrath has perished?!
+Dialogue: 0,0:12:49.72,0:12:51.81,Default,,0,0,0,,How many years has it been?
+Dialogue: 0,0:12:51.81,0:12:54.18,Default,,0,0,0,,Just because we are demons,
+Dialogue: 0,0:12:54.18,0:12:56.07,Default,,0,0,0,,and they are humans,
+Dialogue: 0,0:12:56.72,0:13:02.39,Default,,0,0,0,,we have been confined to \Nthis tiny place in the world!
+Dialogue: 0,0:13:02.39,0:13:06.51,Default,,0,0,0,,Why can they enjoy the blessings of nature,
+Dialogue: 0,0:13:06.51,0:13:12.64,Default,,0,0,0,,yet we are imprisoned here \Nwithin this hellish Mystic Seal?!
+Dialogue: 0,0:13:12.64,0:13:16.69,Default,,0,0,0,,This is unfair! \NThis is outrageous!
+Dialogue: 0,0:13:17.64,0:13:23.14,Default,,0,0,0,,Now, we have finally found \NQilin, the Sacred Beast.
+Dialogue: 0,0:13:23.14,0:13:28.43,Default,,0,0,0,,Once we seize it, we will be able to boost our power and break through the Seal!
+Dialogue: 0,0:13:28.43,0:13:33.65,Default,,0,0,0,,We shall slay the Five Elementals \Nand reclaim our freedom!
+Dialogue: 0,0:14:56.10,0:14:58.27,Default,,0,0,0,,Jiao Wei.
+Dialogue: 0,0:14:58.27,0:14:59.23,Default,,0,0,0,,Jue Ying.
+Dialogue: 0,0:14:59.76,0:15:01.03,Default,,0,0,0,,Shan Chu.
+Dialogue: 0,0:15:03.06,0:15:07.15,Default,,0,0,0,,Bring the Sacred Beast back!
+Dialogue: 0,0:17:12.06,0:17:13.51,Default,,0,0,0,,Who am I?
+Dialogue: 0,0:17:13.51,0:17:15.01,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:17:15.01,0:17:16.40,Default,,0,0,0,,Who was I fighting?
+Dialogue: 0,0:17:31.72,0:17:35.37,Default,,0,0,0,,Yep, that's it, let's get going!
+

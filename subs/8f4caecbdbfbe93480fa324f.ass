@@ -1,0 +1,87 @@
+[Script Info]
+Title: English (US)
+Original Script: Crunchyroll
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: sign_240_3_The_Ant_and_the_,Trebuchet MS,30,&H00A0D8DC,&H000000FF,&H00317BA8,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0220,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.11,0:00:05.54,Default,A,0000,0000,0000,,Have you fallen asleep?
+Dialogue: 0,0:00:07.25,0:00:11.79,sign_240_3_The_Ant_and_the_,Text,0000,0000,0000,,{\fad(1091,1747)}Jack and the Beanstalk
+Dialogue: 0,0:00:08.42,0:00:09.99,Default,Text,0000,0000,0000,,Sweet dreams.
+Dialogue: 0,0:00:14.66,0:00:15.99,Default,Red,0000,0000,0000,,Sorry,
+Dialogue: 0,0:00:17.47,0:00:19.33,Default,,0000,0000,0000,,could you get out of the way?
+Dialogue: 0,0:00:21.97,0:00:24.59,Default,Yellow,0000,0000,0000,,Man, I'm not sure,
+Dialogue: 0,0:00:25.35,0:00:28.67,Default,,0000,0000,0000,,it's actually harder coming \Nback down than going up.
+Dialogue: 0,0:00:29.28,0:00:31.59,Default,Yellow,0000,0000,0000,,It might be hard to move.
+Dialogue: 0,0:00:31.59,0:00:34.42,Default,Red,0000,0000,0000,,No, I mean,
+Dialogue: 0,0:00:34.95,0:00:38.88,Default,,0000,0000,0000,,It took a lot of energy for me to \Nget to here. I'm pretty exhausted.
+Dialogue: 0,0:00:39.39,0:00:41.22,Default,Red,0000,0000,0000,,Is there nothing you can do?
+Dialogue: 0,0:00:41.22,0:00:43.69,Default,Yellow,0000,0000,0000,,I'm not sure I can.
+Dialogue: 0,0:00:43.69,0:00:44.60,Default,Yellow,0000,0000,0000,,And...
+Dialogue: 0,0:00:45.35,0:00:48.49,Default,Yellow,0000,0000,0000,,Just so you know,
+Dialogue: 0,0:00:48.49,0:00:51.91,Default,,0000,0000,0000,,there was {\i1}nothing{\i0} at the top.
+Dialogue: 0,0:00:54.13,0:00:55.23,Default,Red,0000,0000,0000,,Liar.
+Dialogue: 0,0:00:56.00,0:00:58.54,Default,Red,0000,0000,0000,,You have a buffet's worth \Nof treasure on your back.
+Dialogue: 0,0:00:59.42,0:01:01.34,Default,Red,0000,0000,0000,,You got that up top, didn't you?
+Dialogue: 0,0:01:01.90,0:01:03.91,Default,Yellow,0000,0000,0000,,No, no.
+Dialogue: 0,0:01:03.91,0:01:05.64,Default,Yellow,0000,0000,0000,,I had this all along.
+Dialogue: 0,0:01:05.64,0:01:06.90,Default,Yellow,0000,0000,0000,,I brought it from below.
+Dialogue: 0,0:01:08.55,0:01:10.40,Default,Yellow,0000,0000,0000,,I have this with me all the time.
+Dialogue: 0,0:01:10.40,0:01:12.72,Default,Yellow,0000,0000,0000,,Like, even when I go to \Nthe convenience store.
+Dialogue: 0,0:01:12.72,0:01:15.20,Default,Yellow,0000,0000,0000,,I took it up from the bottom,
+Dialogue: 0,0:01:15.20,0:01:17.83,Default,,0000,0000,0000,,but there was nowhere to put \Nit. The lockers were full.
+Dialogue: 0,0:01:18.38,0:01:20.59,Default,Yellow,0000,0000,0000,,So I took it back with me.
+Dialogue: 0,0:01:20.59,0:01:22.31,Default,Red,0000,0000,0000,,No, sir, you're lying.
+Dialogue: 0,0:01:22.71,0:01:25.66,Default,Red,0000,0000,0000,,You totally found that treasure up top.
+Dialogue: 0,0:01:25.66,0:01:26.42,Default,Yellow,0000,0000,0000,,Nope, nope.
+Dialogue: 0,0:01:26.42,0:01:30.30,Default,Yellow,0000,0000,0000,,There was nothing but garbage.
+Dialogue: 0,0:01:30.92,0:01:34.11,Default,Yellow,0000,0000,0000,,Like, food scraps. Vegetable peels.
+Dialogue: 0,0:01:34.72,0:01:35.77,Default,Yellow,0000,0000,0000,,Nothing but vegetable peels--
+Dialogue: 0,0:01:35.77,0:01:36.77,Default,Red,0000,0000,0000,,You're lying!
+Dialogue: 0,0:01:36.77,0:01:38.64,Default,Red,0000,0000,0000,,You're totally lying! There was treasure!
+Dialogue: 0,0:01:38.64,0:01:40.29,Default,Yellow,0000,0000,0000,,No, I'm serious.
+Dialogue: 0,0:01:41.27,0:01:43.75,Default,Yellow,0000,0000,0000,,You might as well turn back.
+Dialogue: 0,0:01:43.75,0:01:45.04,Default,Red,0000,0000,0000,,No way.
+Dialogue: 0,0:01:45.04,0:01:46.76,Default,Red,0000,0000,0000,,I'm going to the top.
+Dialogue: 0,0:01:47.47,0:01:48.42,Default,Red,0000,0000,0000,,No matter what.
+Dialogue: 0,0:01:49.24,0:01:51.16,Default,Red,0000,0000,0000,,This is a once-in-a-lifetime opportunity.
+Dialogue: 0,0:01:51.76,0:01:52.84,Default,Red,0000,0000,0000,,I'm going up.
+Dialogue: 0,0:01:59.24,0:02:00.06,Default,Red,0000,0000,0000,,Ow.
+Dialogue: 0,0:02:00.06,0:02:01.36,Default,Red,0000,0000,0000,,What was that for?
+Dialogue: 0,0:02:03.70,0:02:04.75,Default,Red,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:02:06.61,0:02:07.94,Default,Red,0000,0000,0000,,Ow!
+Dialogue: 0,0:02:07.94,0:02:08.67,Default,Red,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:02:08.67,0:02:10.73,Default,Red,0000,0000,0000,,No, dude, that one's huge.
+Dialogue: 0,0:02:10.73,0:02:12.10,Default,Red,0000,0000,0000,,That one's huge!
+Dialogue: 0,0:02:19.75,0:02:21.21,Default,Yellow,0000,0000,0000,,Well, then.
+Dialogue: 0,0:02:23.18,0:02:24.79,Default,Yellow,0000,0000,0000,,Time to go back.
+Dialogue: 0,0:02:29.15,0:02:30.80,Default,Yellow,0000,0000,0000,,Yeah, I got that one.
+Dialogue: 0,0:02:30.80,0:02:32.58,Default,Yellow,0000,0000,0000,,I'll get the next one.

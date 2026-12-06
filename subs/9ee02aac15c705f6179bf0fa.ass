@@ -1,0 +1,559 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.16,0:00:23.08,BottomCenter,,0000,0000,0000,,{\i1}Looks like it’s raining again{\i0}\N{\i1}in this anonymous world{\i0}
+Dialogue: 0,0:00:23.37,0:00:26.55,BottomCenter,,0000,0000,0000,,{\i1}Where crowds prop up{\i0}\N{\i1}revolutionaries' screeds{\i0}
+Dialogue: 0,0:00:26.63,0:00:30.80,BottomCenter,,0000,0000,0000,,{\i1}Polarity may as well not exist{\i0}
+Dialogue: 0,0:00:31.46,0:00:34.09,BottomCenter,,0000,0000,0000,,{\i1}Crumbling agony{\i0}
+Dialogue: 0,0:00:34.68,0:00:38.10,BottomCenter,,0000,0000,0000,,{\i1}We erased the dots we stared at{\i0}
+Dialogue: 0,0:00:38.39,0:00:41.52,BottomCenter,,0000,0000,0000,,{\i1}Without connecting them{\i0}\N{\i1}Filling me with loss{\i0}
+Dialogue: 0,0:00:41.60,0:00:47.06,BottomCenter,,0000,0000,0000,,{\i1}Synthetic Sympathy{\i0}
+Dialogue: 0,0:00:55.82,0:00:57.83,BottomCenter,,0000,0000,0000,,{\i1}The desire to be revealed and embraced{\i0}
+Dialogue: 0,0:00:57.91,0:01:02.12,BottomCenter,,0000,0000,0000,,{\i1}Even solitude is dissolved{\i0}\N{\i1}in the reticent sea{\i0}
+Dialogue: 0,0:01:02.20,0:01:05.29,BottomCenter,,0000,0000,0000,,{\i1}Unliberated freedom{\i0}\N{\i1}leads to senseless crime{\i0}
+Dialogue: 0,0:01:05.37,0:01:07.50,BottomCenter,,0000,0000,0000,,{\i1}Bursting my eardrums{\i0}
+Dialogue: 0,0:01:07.58,0:01:10.80,BottomCenter,,0000,0000,0000,,{\i1}Sympathy{\i0}\N{\i1}The sentiments to hurt and be kissed{\i0}
+Dialogue: 0,0:01:10.88,0:01:15.14,BottomCenter,,0000,0000,0000,,{\i1}Let the vortex of resonating memories{\i0}\N{\i1}break free of time{\i0}
+Dialogue: 0,0:01:15.22,0:01:20.01,BottomCenter,,0000,0000,0000,,{\i1}Grasping the end of falsehood{\i0}\N{\i1}to open our eyes{\i0}
+Dialogue: 0,0:01:42.74,0:01:45.08,BottomCenter,,0000,0000,0000,,Shouldn't you be the one saving me?
+Dialogue: 0,0:01:46.20,0:01:47.87,BottomCenter,,0000,0000,0000,,Sorry.
+Dialogue: 0,0:01:50.63,0:01:52.25,BottomCenter,,0000,0000,0000,,{\i1}You're useless.{\i0}
+Dialogue: 0,0:01:54.21,0:01:56.13,BottomCenter,,0000,0000,0000,,{\i1}Anyway, I'm glad you're safe.{\i0}
+Dialogue: 0,0:01:56.21,0:02:00.97,BottomCenter,,0000,0000,0000,,{\i1}Head for the server room. If we get{\i0}\N{\i1}the analyst in there, we can strike back.{\i0}
+Dialogue: 0,0:02:01.76,0:02:02.68,BottomCenter,,0000,0000,0000,,Roger.
+Dialogue: 0,0:02:14.19,0:02:16.40,BottomCenter,,0000,0000,0000,,No Shindo?
+Dialogue: 0,0:02:20.99,0:02:22.91,BottomCenter,,0000,0000,0000,,Get back. I'll take the controls.
+Dialogue: 0,0:02:23.24,0:02:24.24,BottomCenter,,0000,0000,0000,,Roger.
+Dialogue: 0,0:02:30.50,0:02:32.04,BottomCenter,,0000,0000,0000,,Those are our Enforcers!
+Dialogue: 0,0:02:33.21,0:02:35.42,BottomCenter,,0000,0000,0000,,They plan to take out drones unarmed?
+Dialogue: 0,0:02:36.46,0:02:38.67,BottomCenter,,0000,0000,0000,,Are there anti-drone weapons on board?
+Dialogue: 0,0:02:38.97,0:02:41.05,BottomCenter,,0000,0000,0000,,Conventional handguns and grenades.
+Dialogue: 0,0:02:41.51,0:02:44.89,BottomCenter,,0000,0000,0000,,EMP rounds are only issued to\NPublic Safety and the NDF.
+Dialogue: 0,0:02:45.35,0:02:49.60,BottomCenter,,0000,0000,0000,,Better than nothing. We'll draw its fire\Nand get the weapons to them.
+Dialogue: 0,0:02:50.31,0:02:51.21,BottomCenter,,0000,0000,0000,,Gino!
+Dialogue: 0,0:02:51.52,0:02:52.44,BottomCenter,,0000,0000,0000,,Roger.
+Dialogue: 0,0:03:23.14,0:03:24.39,BottomCenter,,0000,0000,0000,,It dropped something.
+Dialogue: 0,0:03:24.47,0:03:25.93,BottomCenter,,0000,0000,0000,,Okay. I'll grab it.
+Dialogue: 0,0:03:32.73,0:03:34.73,BottomCenter,,0000,0000,0000,,They want us to use these?
+Dialogue: 0,0:03:35.02,0:03:36.23,BottomCenter,,0000,0000,0000,,There's a device.
+Dialogue: 0,0:03:38.82,0:03:40.49,BottomCenter,,0000,0000,0000,,{\i1}I'm glad you're both safe.{\i0}
+Dialogue: 0,0:03:40.94,0:03:42.03,BottomCenter,,0000,0000,0000,,Inspector.
+Dialogue: 0,0:03:42.90,0:03:44.36,BottomCenter,,0000,0000,0000,,{\i1}Relation progress.{\i0}
+Dialogue: 0,0:03:44.78,0:03:47.16,BottomCenter,,0000,0000,0000,,{\i1}The Sibyl System{\i0}\N{\i1}is controlling the press.{\i0}
+Dialogue: 0,0:03:47.58,0:03:51.12,BottomCenter,,0000,0000,0000,,{\i1}Blocks of reduced safety{\i0}\N{\i1}have emerged due to area stress.{\i0}
+Dialogue: 0,0:03:51.96,0:03:54.25,BottomCenter,,0000,0000,0000,,Invest in short funds.
+Dialogue: 0,0:03:55.08,0:03:57.25,BottomCenter,,0000,0000,0000,,Short selling in these circumstances?
+Dialogue: 0,0:03:57.96,0:03:59.96,BottomCenter,,0000,0000,0000,,With the death of Karina Komiya,
+Dialogue: 0,0:04:00.96,0:04:04.05,BottomCenter,,0000,0000,0000,,the ensuing chaos\Nwill yield massive profits.
+Dialogue: 0,0:04:04.89,0:04:08.05,BottomCenter,,0000,0000,0000,,Direct bet on Public Safety Bureau CID.
+Dialogue: 0,0:04:09.72,0:04:11.27,BottomCenter,,0000,0000,0000,,How simplistic.
+Dialogue: 0,0:04:11.81,0:04:14.27,BottomCenter,,0000,0000,0000,,You could never imitate me.
+Dialogue: 0,0:04:14.69,0:04:19.27,BottomCenter,,0000,0000,0000,,Yes, Mr. Shirogane.\NYour moves are complex.
+Dialogue: 0,0:04:19.69,0:04:23.70,BottomCenter,,0000,0000,0000,,But that also makes you miss\Nyour opportunities to fold.
+Dialogue: 0,0:04:25.07,0:04:28.78,BottomCenter,,0000,0000,0000,,I could say the same to you.\NJust you watch.
+Dialogue: 0,0:04:30.20,0:04:31.12,BottomCenter,,0000,0000,0000,,Let's go!
+Dialogue: 0,0:04:54.77,0:04:55.81,BottomCenter,,0000,0000,0000,,Brace for impact!
+Dialogue: 0,0:05:17.62,0:05:18.67,BottomCenter,,0000,0000,0000,,Inspector Ignatov!
+Dialogue: 0,0:05:24.92,0:05:26.30,BottomCenter,,0000,0000,0000,,Run! It'll self-destruct!
+Dialogue: 0,0:05:27.09,0:05:28.09,BottomCenter,,0000,0000,0000,,Gino, fall back!
+Dialogue: 0,0:06:01.21,0:06:01.92,BottomCenter,,0000,0000,0000,,Damn!
+Dialogue: 0,0:06:02.00,0:06:04.71,BottomCenter,,0000,0000,0000,,Kogami,\NI'll back you up from outside.
+Dialogue: 0,0:06:05.17,0:06:06.63,BottomCenter,,0000,0000,0000,,{\i1}I'm counting on you, Gino.{\i0}
+Dialogue: 0,0:06:12.97,0:06:15.93,BottomCenter,,0000,0000,0000,,No hope of backup\Nwith the heliport destroyed.
+Dialogue: 0,0:06:16.35,0:06:18.39,BottomCenter,,0000,0000,0000,,We'll have to make do on our own.
+Dialogue: 0,0:06:19.48,0:06:22.31,BottomCenter,,0000,0000,0000,,What were you doing in a MOFA craft?
+Dialogue: 0,0:06:22.86,0:06:24.27,BottomCenter,,0000,0000,0000,,It's complicated.
+Dialogue: 0,0:06:29.20,0:06:31.83,BottomCenter,,0000,0000,0000,,{\i1}Thank goodness. I've confirmed three more.{\i0}
+Dialogue: 0,0:06:31.91,0:06:32.95,BottomCenter,,0000,0000,0000,,Shion!
+Dialogue: 0,0:06:33.49,0:06:35.79,BottomCenter,,0000,0000,0000,,{\i1}Oh, is Kogami with you?{\i0}
+Dialogue: 0,0:06:35.87,0:06:37.46,BottomCenter,,0000,0000,0000,,Yeah, I am.
+Dialogue: 0,0:06:37.54,0:06:39.29,BottomCenter,,0000,0000,0000,,{\i1}Kei! I'm glad you're safe!{\i0}
+Dialogue: 0,0:06:39.83,0:06:41.04,BottomCenter,,0000,0000,0000,,Are you safe, too?
+Dialogue: 0,0:06:41.12,0:06:44.13,BottomCenter,,0000,0000,0000,,{\i1}I'm fine. Did something happen to you?{\i0}
+Dialogue: 0,0:06:44.21,0:06:47.09,BottomCenter,,0000,0000,0000,,It's okay, we pulled through.\NWhat's the situation?
+Dialogue: 0,0:06:47.76,0:06:51.51,BottomCenter,,0000,0000,0000,,{\i1}Azusawa's group hijacked the system{\i0}\N{\i1}and took over the building.{\i0}
+Dialogue: 0,0:06:52.09,0:06:53.01,BottomCenter,,0000,0000,0000,,Any casualties?
+Dialogue: 0,0:06:53.97,0:06:55.39,BottomCenter,,0000,0000,0000,,I saw the bureau chief fall.
+Dialogue: 0,0:06:56.22,0:06:57.60,BottomCenter,,0000,0000,0000,,{\i1}Division 2 is down.{\i0}
+Dialogue: 0,0:06:58.31,0:07:00.31,BottomCenter,,0000,0000,0000,,{\i1}Division 3 can't get inside.{\i0}
+Dialogue: 0,0:07:00.89,0:07:05.02,BottomCenter,,0000,0000,0000,,The staff are being held hostage\Non the lower floors.
+Dialogue: 0,0:07:05.90,0:07:07.69,BottomCenter,,0000,0000,0000,,And Division 1 is all right?
+Dialogue: 0,0:07:07.98,0:07:08.87,BottomCenter,,0000,0000,0000,,{\i1}Yeah.{\i0}
+Dialogue: 0,0:07:09.24,0:07:13.49,BottomCenter,,0000,0000,0000,,{\i1}The chief, Todoroki, and Hinakawa{\i0}\N{\i1}are heading for Dominator Storage.{\i0}
+Dialogue: 0,0:07:13.87,0:07:14.78,BottomCenter,,0000,0000,0000,,And the governor?
+Dialogue: 0,0:07:15.28,0:07:18.54,BottomCenter,,0000,0000,0000,,{\i1}She's with us.{\i0}\N{\i1}We're going to the server room.{\i0}
+Dialogue: 0,0:07:19.16,0:07:21.25,BottomCenter,,0000,0000,0000,,Okay. We'll rendezvous there.
+Dialogue: 0,0:07:24.67,0:07:26.67,BottomCenter,,0000,0000,0000,,It's going well.
+Dialogue: 0,0:07:27.71,0:07:30.34,BottomCenter,,0000,0000,0000,,Now for the next move.
+Dialogue: 0,0:07:34.39,0:07:38.93,BottomCenter,,0000,0000,0000,,{\i1}Your attention, please. General Affairs{\i0}\N{\i1}has reported a lost child.{\i0}
+Dialogue: 0,0:07:45.23,0:07:46.12,BottomCenter,,0000,0000,0000,,En!
+Dialogue: 0,0:07:46.69,0:07:49.11,BottomCenter,,0000,0000,0000,,{\i1}The governor's ex-secretary{\i0}\N{\i1}is the ringleader?!{\i0}
+Dialogue: 0,0:07:49.19,0:07:52.74,BottomCenter,,0000,0000,0000,,{\i1}I'm transmitting{\i0}\N{\i1}from the Public Safety Bureau Building.{\i0}
+Dialogue: 0,0:07:53.57,0:07:57.08,BottomCenter,,0000,0000,0000,,{\i1}Immigrants and latent criminals{\i0}\N{\i1}are out of control.{\i0}
+Dialogue: 0,0:07:58.03,0:08:02.37,BottomCenter,,0000,0000,0000,,{\i1}Their ringleader is the governor's{\i0}\N{\i1}former secretary, En Owanee!{\i0}
+Dialogue: 0,0:08:02.75,0:08:04.21,BottomCenter,,0000,0000,0000,,What is going on?!
+Dialogue: 0,0:08:05.17,0:08:09.67,BottomCenter,,0000,0000,0000,,Azusawa will need another culprit\Nin order to make his getaway.
+Dialogue: 0,0:08:10.42,0:08:11.72,BottomCenter,,0000,0000,0000,,We have to rescue her!
+Dialogue: 0,0:08:12.13,0:08:13.22,BottomCenter,,0000,0000,0000,,That's the point.
+Dialogue: 0,0:08:13.80,0:08:19.35,BottomCenter,,0000,0000,0000,,Azusawa's goal is to keep us\Nfrom going to the server floor.
+Dialogue: 0,0:08:19.72,0:08:20.97,BottomCenter,,0000,0000,0000,,No way...
+Dialogue: 0,0:08:21.39,0:08:24.19,BottomCenter,,0000,0000,0000,,But we can't abandon her. What's the plan?
+Dialogue: 0,0:08:27.23,0:08:28.12,BottomCenter,,0000,0000,0000,,Up there!
+Dialogue: 0,0:08:36.57,0:08:38.91,BottomCenter,,0000,0000,0000,,{\i1}Governor Komiya.{\i0}
+Dialogue: 0,0:08:39.58,0:08:40.83,BottomCenter,,0000,0000,0000,,{\i1}Can you hear me?{\i0}
+Dialogue: 0,0:08:42.08,0:08:43.16,BottomCenter,,0000,0000,0000,,I hear you.
+Dialogue: 0,0:08:44.08,0:08:47.13,BottomCenter,,0000,0000,0000,,I'm happy to see\Nyou managed to save Arata.
+Dialogue: 0,0:08:47.71,0:08:50.63,BottomCenter,,0000,0000,0000,,I'm afraid the staff are still in danger.
+Dialogue: 0,0:08:51.05,0:08:54.80,BottomCenter,,0000,0000,0000,,Why not come back\Nand announce your resignation?
+Dialogue: 0,0:08:55.51,0:08:56.72,BottomCenter,,0000,0000,0000,,Don't answer him.
+Dialogue: 0,0:08:57.72,0:09:00.97,BottomCenter,,0000,0000,0000,,Release the hostages,\Nand I'll do as you say.
+Dialogue: 0,0:09:01.72,0:09:04.43,BottomCenter,,0000,0000,0000,,{\i1}This isn't a negotiation, Governor.{\i0}
+Dialogue: 0,0:09:05.44,0:09:08.69,BottomCenter,,0000,0000,0000,,{\i1}It's a question of what choice{\i0}\N{\i1}you're going to make.{\i0}
+Dialogue: 0,0:09:08.77,0:09:10.06,BottomCenter,,0000,0000,0000,,Choice?
+Dialogue: 0,0:09:10.69,0:09:12.94,BottomCenter,,0000,0000,0000,,{\i1}You've made one choice already.{\i0}
+Dialogue: 0,0:09:13.49,0:09:17.32,BottomCenter,,0000,0000,0000,,{\i1}You fired your trusted partner{\i0}\N{\i1}the moment you became governor.{\i0}
+Dialogue: 0,0:09:17.91,0:09:22.16,BottomCenter,,0000,0000,0000,,{\i1}You obeyed your allies{\i0}\N{\i1}and cracked down on immigrants. {\i0}
+Dialogue: 0,0:09:23.29,0:09:27.92,BottomCenter,,0000,0000,0000,,{\i1}I know how you feel. You can't{\i0}\N{\i1}change reality with a vision alone.{\i0}
+Dialogue: 0,0:09:28.67,0:09:31.71,BottomCenter,,0000,0000,0000,,I will change things one day. I'm...
+Dialogue: 0,0:09:32.00,0:09:35.09,BottomCenter,,0000,0000,0000,,{\i1}A former pop idol{\i0}\N{\i1}who let an AI run her campaign.{\i0}
+Dialogue: 0,0:09:35.80,0:09:38.68,BottomCenter,,0000,0000,0000,,{\i1}Your strength is your gorgeous Hue.{\i0}
+Dialogue: 0,0:09:39.39,0:09:45.52,BottomCenter,,0000,0000,0000,,{\i1}But if you leave your friend to die,{\i0}\N{\i1}it will put your precious Hue at risk.{\i0}
+Dialogue: 0,0:09:45.60,0:09:49.40,BottomCenter,,0000,0000,0000,,{\i1}Are you doing all of this{\i0}\N{\i1}just to cloud my Hue?{\i0}
+Dialogue: 0,0:09:52.27,0:09:56.32,BottomCenter,,0000,0000,0000,,You're a coward who coerces people\Nwhile you hide in safety.
+Dialogue: 0,0:09:57.53,0:09:59.45,BottomCenter,,0000,0000,0000,,Say that to our faces or shut up.
+Dialogue: 0,0:10:02.28,0:10:04.45,BottomCenter,,0000,0000,0000,,Are you sure you should provoke him?
+Dialogue: 0,0:10:05.20,0:10:08.04,BottomCenter,,0000,0000,0000,,Azusawa won't deviate from his plan.
+Dialogue: 0,0:10:08.71,0:10:12.13,BottomCenter,,0000,0000,0000,,Let's go. I promise I'll save Ms. Owanee.
+Dialogue: 0,0:10:17.01,0:10:19.30,BottomCenter,,0000,0000,0000,,Rioting immigrants?
+Dialogue: 0,0:10:19.38,0:10:23.81,BottomCenter,,0000,0000,0000,,That's not enough to occupy Public Safety.\NWhat's going on?
+Dialogue: 0,0:10:24.68,0:10:27.23,BottomCenter,,0000,0000,0000,,There may be foreign mercenaries\Nwith them.
+Dialogue: 0,0:10:28.18,0:10:29.31,BottomCenter,,0000,0000,0000,,And you are?
+Dialogue: 0,0:10:29.39,0:10:30.81,BottomCenter,,0000,0000,0000,,MOFA, SAD.
+Dialogue: 0,0:10:32.02,0:10:36.53,BottomCenter,,0000,0000,0000,,This disturbance is related to a case\Nwe were investigating with Division 1.
+Dialogue: 0,0:10:37.44,0:10:39.82,BottomCenter,,0000,0000,0000,,Ask Chief Shimotsuki for the details.
+Dialogue: 0,0:10:40.49,0:10:41.53,BottomCenter,,0000,0000,0000,,The chief?
+Dialogue: 0,0:10:42.62,0:10:44.08,BottomCenter,,0000,0000,0000,,Do you have a Dominator?
+Dialogue: 0,0:10:44.58,0:10:45.66,BottomCenter,,0000,0000,0000,,Yes, of course.
+Dialogue: 0,0:10:46.45,0:10:48.71,BottomCenter,,0000,0000,0000,,I want you to get it into the building.
+Dialogue: 0,0:11:02.55,0:11:03.45,BottomCenter,,0000,0000,0000,,It's this way.
+Dialogue: 0,0:11:05.31,0:11:07.56,BottomCenter,,0000,0000,0000,,Strange. Their defenses are light.
+Dialogue: 0,0:11:08.31,0:11:09.81,BottomCenter,,0000,0000,0000,,Shion, get down!
+Dialogue: 0,0:11:15.40,0:11:16.82,BottomCenter,,0000,0000,0000,,They laid an ambush.
+Dialogue: 0,0:11:18.03,0:11:18.94,BottomCenter,,0000,0000,0000,,Hey, wait!
+Dialogue: 0,0:11:19.49,0:11:21.15,BottomCenter,,0000,0000,0000,,Take care of the Dominator!
+Dialogue: 0,0:11:23.62,0:11:26.12,BottomCenter,,0000,0000,0000,,That was a close one. Thanks.
+Dialogue: 0,0:11:26.49,0:11:28.91,BottomCenter,,0000,0000,0000,,Don't thank me just yet.
+Dialogue: 0,0:11:30.12,0:11:33.42,BottomCenter,,0000,0000,0000,,You've got nowhere to run.\NHand over the governor.
+Dialogue: 0,0:11:34.08,0:11:35.55,BottomCenter,,0000,0000,0000,,I should've known.
+Dialogue: 0,0:11:35.63,0:11:36.63,BottomCenter,,0000,0000,0000,,This way!
+Dialogue: 0,0:12:09.37,0:12:10.83,BottomCenter,,0000,0000,0000,,Shinya Kogami!
+Dialogue: 0,0:12:11.41,0:12:12.91,BottomCenter,,0000,0000,0000,,Hold it, you fossil!
+Dialogue: 0,0:12:17.50,0:12:19.46,BottomCenter,,0000,0000,0000,,We're wasting ammo, Inspector.
+Dialogue: 0,0:12:21.30,0:12:22.26,BottomCenter,,0000,0000,0000,,Kei!
+Dialogue: 0,0:12:22.34,0:12:23.26,BottomCenter,,0000,0000,0000,,Arata!
+Dialogue: 0,0:12:24.80,0:12:26.68,BottomCenter,,0000,0000,0000,,Kisaragi and I can handle this!
+Dialogue: 0,0:12:26.76,0:12:28.73,BottomCenter,,0000,0000,0000,,Inspector, protect the governor.
+Dialogue: 0,0:12:28.81,0:12:30.18,BottomCenter,,0000,0000,0000,,All right. It's up to you.
+Dialogue: 0,0:12:37.81,0:12:39.57,BottomCenter,,0000,0000,0000,,I'm sorry, Arata.
+Dialogue: 0,0:12:41.15,0:12:42.57,BottomCenter,,0000,0000,0000,,I wanted to say that now.
+Dialogue: 0,0:12:43.61,0:12:45.53,BottomCenter,,0000,0000,0000,,Well... OK.
+Dialogue: 0,0:12:46.24,0:12:47.53,BottomCenter,,0000,0000,0000,,I'll punch you later.
+Dialogue: 0,0:12:48.28,0:12:49.18,BottomCenter,,0000,0000,0000,,Fine.
+Dialogue: 0,0:12:50.33,0:12:51.62,BottomCenter,,0000,0000,0000,,The server room first.
+Dialogue: 0,0:12:52.16,0:12:55.08,BottomCenter,,0000,0000,0000,,I'll go underground.\NWe have to protect Ms. Owanee.
+Dialogue: 0,0:12:55.58,0:12:57.00,BottomCenter,,0000,0000,0000,,You're going alone?
+Dialogue: 0,0:12:57.38,0:13:00.92,BottomCenter,,0000,0000,0000,,Azusawa focused his forces\Non the governor and server room.
+Dialogue: 0,0:13:01.42,0:13:02.84,BottomCenter,,0000,0000,0000,,It should be safe now.
+Dialogue: 0,0:13:03.63,0:13:05.76,BottomCenter,,0000,0000,0000,,But we can't use the elevators.
+Dialogue: 0,0:13:06.59,0:13:08.43,BottomCenter,,0000,0000,0000,,I'll open one and use the shaft.
+Dialogue: 0,0:13:09.47,0:13:11.60,BottomCenter,,0000,0000,0000,,All right. Take this.
+Dialogue: 0,0:13:13.10,0:13:16.02,BottomCenter,,0000,0000,0000,,Hang on to it, Kei. Give me that instead.
+Dialogue: 0,0:13:17.19,0:13:18.48,BottomCenter,,0000,0000,0000,,Be careful.
+Dialogue: 0,0:13:18.56,0:13:20.15,BottomCenter,,0000,0000,0000,,Are you taking the Pillbug?
+Dialogue: 0,0:13:20.73,0:13:22.19,BottomCenter,,0000,0000,0000,,We won't have enough.
+Dialogue: 0,0:13:22.94,0:13:25.99,BottomCenter,,0000,0000,0000,,You can restore comms\Nfrom the server room, right?
+Dialogue: 0,0:13:26.32,0:13:28.41,BottomCenter,,0000,0000,0000,,Of course. Have faith in me.
+Dialogue: 0,0:13:29.28,0:13:31.03,BottomCenter,,0000,0000,0000,,Then I'll wait for that.
+Dialogue: 0,0:13:42.00,0:13:44.96,BottomCenter,,0000,0000,0000,,Inspector Shindo, please come back.
+Dialogue: 0,0:13:45.38,0:13:47.43,BottomCenter,,0000,0000,0000,,You're my bodyguard, after all.
+Dialogue: 0,0:13:48.55,0:13:50.09,BottomCenter,,0000,0000,0000,,Yes, I promise.
+Dialogue: 0,0:13:55.39,0:13:57.31,BottomCenter,,0000,0000,0000,,We'll hold each other's ropes.
+Dialogue: 0,0:13:57.60,0:13:59.69,BottomCenter,,0000,0000,0000,,Yeah, take care of those two.
+Dialogue: 0,0:14:05.78,0:14:07.28,BottomCenter,,0000,0000,0000,,Let's get to the server room.
+Dialogue: 0,0:14:08.57,0:14:11.45,BottomCenter,,0000,0000,0000,,We need to do something\Nabout the snipers first.
+Dialogue: 0,0:14:15.54,0:14:16.44,BottomCenter,,0000,0000,0000,,Inspector?
+Dialogue: 0,0:14:21.38,0:14:26.42,BottomCenter,,0000,0000,0000,,{\i1}Hi there, rookie Thirteen.{\i0}\N{\i1}Ran into a little trouble at the airport?{\i0}
+Dialogue: 0,0:14:27.09,0:14:29.68,BottomCenter,,0000,0000,0000,,Is Shirogane your master?
+Dialogue: 0,0:14:30.68,0:14:33.14,BottomCenter,,0000,0000,0000,,We have a give-and-take relationship.
+Dialogue: 0,0:14:33.55,0:14:39.56,BottomCenter,,0000,0000,0000,,That aside, take care of Karina Komiya\Nand I'll release the other hostages.
+Dialogue: 0,0:14:40.06,0:14:42.77,BottomCenter,,0000,0000,0000,,That's your job as an inspector.
+Dialogue: 0,0:14:43.11,0:14:45.82,BottomCenter,,0000,0000,0000,,{\i1}Do you really think I'd do that?{\i0}
+Dialogue: 0,0:14:47.11,0:14:50.78,BottomCenter,,0000,0000,0000,,If I don't like your answer,\Nyour wife goes back to quarantine.
+Dialogue: 0,0:14:51.99,0:14:53.49,BottomCenter,,0000,0000,0000,,{\i1}You can't intimidate me.{\i0}
+Dialogue: 0,0:14:53.95,0:14:55.99,BottomCenter,,0000,0000,0000,,I'm asking you to choose.
+Dialogue: 0,0:14:56.33,0:15:03.08,BottomCenter,,0000,0000,0000,,A governor who can't make decisions alone,\Nor Bifrost who will set your family free.
+Dialogue: 0,0:15:03.75,0:15:07.63,BottomCenter,,0000,0000,0000,,{\i1}Are you willing to lose your partner{\i0}\N{\i1}for that political figurehead?{\i0}
+Dialogue: 0,0:15:10.22,0:15:13.59,BottomCenter,,0000,0000,0000,,{\i1}He's on his way to save Ms. Owanee,{\i0}\N{\i1}isn't he?{\i0}
+Dialogue: 0,0:15:13.97,0:15:15.93,BottomCenter,,0000,0000,0000,,{\i1}You think I wouldn't set a trap?{\i0}
+Dialogue: 0,0:15:17.52,0:15:23.69,BottomCenter,,0000,0000,0000,,The very thought of you losing\Nyour dear partner saddens me. I could cry.
+Dialogue: 0,0:15:25.19,0:15:26.11,BottomCenter,,0000,0000,0000,,{\i1}Listen.{\i0}
+Dialogue: 0,0:15:27.28,0:15:31.65,BottomCenter,,0000,0000,0000,,Your ridiculous game will be over soon.\NWe're going to end it.
+Dialogue: 0,0:16:11.32,0:16:12.45,BottomCenter,,0000,0000,0000,,Give it up!
+Dialogue: 0,0:16:32.09,0:16:34.34,BottomCenter,,0000,0000,0000,,It didn't make that easy!
+Dialogue: 0,0:16:35.97,0:16:37.64,BottomCenter,,0000,0000,0000,,Why the music box?
+Dialogue: 0,0:16:38.68,0:16:43.81,BottomCenter,,0000,0000,0000,,They're illegally modified\Nfighting robots. Their sensors are weak.
+Dialogue: 0,0:16:44.10,0:16:46.73,BottomCenter,,0000,0000,0000,,No, I mean, why do you have it?
+Dialogue: 0,0:16:48.77,0:16:52.15,BottomCenter,,0000,0000,0000,,Well, isn't it your birthday tomorrow?
+Dialogue: 0,0:16:53.86,0:16:55.70,BottomCenter,,0000,0000,0000,,The worst birthday ever.
+Dialogue: 0,0:17:03.75,0:17:06.00,BottomCenter,,0000,0000,0000,,From the looks of things here...
+Dialogue: 0,0:17:09.00,0:17:10.34,BottomCenter,,0000,0000,0000,,This is awful.
+Dialogue: 0,0:17:14.72,0:17:18.01,BottomCenter,,0000,0000,0000,,But this is what I'd do\Nin our opponent's position.
+Dialogue: 0,0:17:19.10,0:17:21.64,BottomCenter,,0000,0000,0000,,{\i1}I've got you trapped, idiots.{\i0}
+Dialogue: 0,0:17:21.72,0:17:25.27,BottomCenter,,0000,0000,0000,,{\i1}You think we'd ignore{\i0}\N{\i1}Public Safety's top weaponry?{\i0}
+Dialogue: 0,0:17:26.06,0:17:27.77,BottomCenter,,0000,0000,0000,,{\i1}You get a consolation prize.{\i0}
+Dialogue: 0,0:17:31.61,0:17:33.32,BottomCenter,,0000,0000,0000,,We walked into their trap.
+Dialogue: 0,0:17:33.86,0:17:35.24,BottomCenter,,0000,0000,0000,,What do we do, Chief?
+Dialogue: 0,0:17:37.07,0:17:38.61,BottomCenter,,0000,0000,0000,,Maybe they didn't find it...
+Dialogue: 0,0:17:48.75,0:17:52.55,BottomCenter,,0000,0000,0000,,Here we go!\NDon't mess with state power!
+Dialogue: 0,0:17:55.80,0:17:59.76,BottomCenter,,0000,0000,0000,,{\i1}Dominator SG Prototype{\i0}\N{\i1}Portable Psychological Diagnosis{\i0}
+Dialogue: 0,0:18:00.05,0:18:03.18,BottomCenter,,0000,0000,0000,,{\i1}and Multi-Suppression System{\i0}\N{\i1}has been activated.{\i0}
+Dialogue: 0,0:18:03.60,0:18:06.77,BottomCenter,,0000,0000,0000,,{\i1}User authentication,{\i0}\N{\i1}Enforcer Temma Todoroki.{\i0}
+Dialogue: 0,0:18:07.77,0:18:11.77,BottomCenter,,0000,0000,0000,,{\i1}Multiple targets{\i0}\N{\i1}with Crime Coefficients over 100 detected.{\i0}
+Dialogue: 0,0:18:12.06,0:18:14.03,BottomCenter,,0000,0000,0000,,{\i1}Bring the targets under control.{\i0}
+Dialogue: 0,0:18:19.11,0:18:20.87,BottomCenter,,0000,0000,0000,,This thing packs a punch!
+Dialogue: 0,0:18:21.91,0:18:25.54,BottomCenter,,0000,0000,0000,,{\i1}Now cooling. Please wait a moment{\i0}\N{\i1}before firing.{\i0}
+Dialogue: 0,0:18:25.91,0:18:27.33,BottomCenter,,0000,0000,0000,,What the hell?
+Dialogue: 0,0:18:29.58,0:18:30.67,BottomCenter,,0000,0000,0000,,What is this?
+Dialogue: 0,0:18:31.00,0:18:35.67,BottomCenter,,0000,0000,0000,,An experimental model\Nfor the shotgun-type Dominator I proposed.
+Dialogue: 0,0:18:36.21,0:18:37.47,BottomCenter,,0000,0000,0000,,You're kidding!
+Dialogue: 0,0:18:37.88,0:18:43.51,BottomCenter,,0000,0000,0000,,The bureau chief shelved it due to risk,\Nbut it really came in handy.
+Dialogue: 0,0:18:44.22,0:18:47.06,BottomCenter,,0000,0000,0000,,{\i1}Cooling complete. System rebooted.{\i0}
+Dialogue: 0,0:18:47.14,0:18:48.04,BottomCenter,,0000,0000,0000,,All right!
+Dialogue: 0,0:19:10.71,0:19:12.71,BottomCenter,,0000,0000,0000,,They just keep coming!
+Dialogue: 0,0:19:48.87,0:19:50.00,BottomCenter,,0000,0000,0000,,Inspector Ignatov,
+Dialogue: 0,0:19:51.58,0:19:53.62,BottomCenter,,0000,0000,0000,,{\i1}I've neutralized the sniper turret.{\i0}
+Dialogue: 0,0:19:54.17,0:19:56.13,BottomCenter,,0000,0000,0000,,Thank you, Ginoza.
+Dialogue: 0,0:19:56.92,0:19:59.63,BottomCenter,,0000,0000,0000,,{\i1}I also sent you something useful.{\i0}
+Dialogue: 0,0:20:06.68,0:20:08.39,BottomCenter,,0000,0000,0000,,{\i1}A present from your seniors.{\i0}
+Dialogue: 0,0:20:18.90,0:20:19.90,BottomCenter,,0000,0000,0000,,Dominators.
+Dialogue: 0,0:20:20.86,0:20:24.11,BottomCenter,,0000,0000,0000,,What should we do?\NThey finally got the Dominators.
+Dialogue: 0,0:20:24.53,0:20:28.28,BottomCenter,,0000,0000,0000,,{\i1}Nothing. Just proceed according to plan.{\i0}
+Dialogue: 0,0:20:34.46,0:20:37.67,BottomCenter,,0000,0000,0000,,We're getting nowhere!\NDoesn't this have a Decomposer?
+Dialogue: 0,0:20:38.09,0:20:40.92,BottomCenter,,0000,0000,0000,,That would demolish the whole building!
+Dialogue: 0,0:20:41.67,0:20:43.22,BottomCenter,,0000,0000,0000,,Get the elevator working!
+Dialogue: 0,0:20:43.30,0:20:44.55,BottomCenter,,0000,0000,0000,,{\i1}Just a moment.{\i0}
+Dialogue: 0,0:20:53.85,0:20:55.81,BottomCenter,,0000,0000,0000,,Now, time to strike back.
+Dialogue: 0,0:21:00.73,0:21:03.86,BottomCenter,,0000,0000,0000,,I'll stand guard outside.\NMove quickly, Shion.
+Dialogue: 0,0:21:03.94,0:21:05.11,BottomCenter,,0000,0000,0000,,I've got this.
+Dialogue: 0,0:21:10.33,0:21:11.41,BottomCenter,,0000,0000,0000,,Too bad.
+Dialogue: 0,0:21:14.46,0:21:15.33,BottomCenter,,0000,0000,0000,,Are you hurt?
+Dialogue: 0,0:21:15.41,0:21:17.92,BottomCenter,,0000,0000,0000,,Those tin dolls are a piece of cake.
+Dialogue: 0,0:21:18.00,0:21:19.63,BottomCenter,,0000,0000,0000,,Are the servers back up?
+Dialogue: 0,0:21:19.71,0:21:22.71,BottomCenter,,0000,0000,0000,,Soon. We'll guard this hallway.
+Dialogue: 0,0:21:23.13,0:21:24.03,BottomCenter,,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:21:25.55,0:21:26.72,BottomCenter,,0000,0000,0000,,Damn!
+Dialogue: 0,0:21:29.43,0:21:31.14,BottomCenter,,0000,0000,0000,,{\i1}I'm impressed you made it.{\i0}
+Dialogue: 0,0:21:31.22,0:21:35.06,BottomCenter,,0000,0000,0000,,{\i1}I'm afraid to inform you{\i0}\N{\i1}that you can't leave this room.{\i0}
+Dialogue: 0,0:21:35.85,0:21:40.23,BottomCenter,,0000,0000,0000,,{\i1}Touch the console again and poison gas{\i0}\N{\i1}will be released in three minutes.{\i0}
+Dialogue: 0,0:21:41.02,0:21:44.15,BottomCenter,,0000,0000,0000,,{\i1}Don't do anything suicidal.{\i0}
+Dialogue: 0,0:21:44.61,0:21:46.36,BottomCenter,,0000,0000,0000,,{\i1}Consider this a warning.{\i0}
+Dialogue: 0,0:21:50.70,0:21:51.62,BottomCenter,,0000,0000,0000,,Here, Governor.
+Dialogue: 0,0:21:51.70,0:21:53.54,BottomCenter,,0000,0000,0000,,But this is your...
+Dialogue: 0,0:21:53.62,0:21:56.00,BottomCenter,,0000,0000,0000,,You're the one they're after.
+Dialogue: 0,0:21:57.00,0:21:59.59,BottomCenter,,0000,0000,0000,,In chess,\Nyou can't let the king be captured.
+Dialogue: 0,0:21:59.67,0:22:02.38,BottomCenter,,0000,0000,0000,,But...\NThis is our job,
+Dialogue: 0,0:22:02.92,0:22:03.96,BottomCenter,,0000,0000,0000,,Governor Komiya.
+Dialogue: 0,0:22:14.43,0:22:16.35,BottomCenter,,0000,0000,0000,,Don't patronize me, criminal.
+Dialogue: 0,0:22:21.65,0:22:23.57,BottomCenter,,0000,0000,0000,,Three minutes is all I need.
+Dialogue: 0,0:22:25.69,0:22:28.82,BottomCenter,,0000,0000,0000,,To be honest,\NI may have been waiting for this.
+Dialogue: 0,0:22:29.70,0:22:36.16,BottomCenter,,0000,0000,0000,,I provide support from a place of safety,\Nso I'm always watching others get hurt.
+Dialogue: 0,0:22:36.75,0:22:40.58,BottomCenter,,0000,0000,0000,,Part of me has longed\Nto be out there in the field.
+Dialogue: 0,0:22:41.21,0:22:42.67,BottomCenter,,0000,0000,0000,,Shion.
+Dialogue: 0,0:22:43.38,0:22:48.13,BottomCenter,,0000,0000,0000,,It's true that my Crime Coefficient\Nhas been dropping.
+Dialogue: 0,0:22:48.92,0:22:53.85,BottomCenter,,0000,0000,0000,,But the thought of going out\Ninto the world one day scared me.
+Dialogue: 0,0:22:54.35,0:22:59.18,BottomCenter,,0000,0000,0000,,I got too used to life here.\NI'm just a coward.
+Dialogue: 0,0:23:00.02,0:23:04.98,BottomCenter,,0000,0000,0000,,But I feel like I can change,\Nif I manage to save you all now.
+Dialogue: 0,0:23:06.53,0:23:10.78,BottomCenter,,0000,0000,0000,,I just want to go outside,\Ndine somewhere nice,
+Dialogue: 0,0:23:11.20,0:23:13.45,BottomCenter,,0000,0000,0000,,and go for walks with someone I love.
+Dialogue: 0,0:23:13.95,0:23:16.62,BottomCenter,,0000,0000,0000,,If I overcome this,\NI can change my life.
+Dialogue: 0,0:23:27.67,0:23:28.80,BottomCenter,,0000,0000,0000,,Shion!
+Dialogue: 0,0:23:44.31,0:23:45.90,BottomCenter,,0000,0000,0000,,Just in the nick of time.
+Dialogue: 0,0:23:48.19,0:23:51.20,BottomCenter,,0000,0000,0000,,Shion? Shion!
+Dialogue: 0,0:23:55.91,0:23:56.83,BottomCenter,,0000,0000,0000,,Analyst!
+Dialogue: 0,0:23:56.91,0:23:59.66,BottomCenter,,0000,0000,0000,,Stay back! I'll carry her!
+Dialogue: 0,0:24:06.00,0:24:07.80,BottomCenter,,0000,0000,0000,,{\i1}Energy reserves at zero.{\i0}
+Dialogue: 0,0:24:07.88,0:24:11.72,BottomCenter,,0000,0000,0000,,{\i1}Exchange the battery{\i0}\N{\i1}or set the device in its charging dock.{\i0}
+Dialogue: 0,0:24:11.80,0:24:12.70,BottomCenter,,0000,0000,0000,,Crap!
+Dialogue: 0,0:24:17.05,0:24:18.31,BottomCenter,,0000,0000,0000,,About time!
+Dialogue: 0,0:24:24.52,0:24:25.77,BottomCenter,,0000,0000,0000,,We're saved.
+Dialogue: 0,0:24:26.06,0:24:28.86,BottomCenter,,0000,0000,0000,,Inspector, you've regained control, right?
+Dialogue: 0,0:24:28.94,0:24:31.90,BottomCenter,,0000,0000,0000,,{\i1}Yes, ma'am, but not completely.{\i0}
+Dialogue: 0,0:24:32.70,0:24:37.78,BottomCenter,,0000,0000,0000,,{\i1}Also, Analyst Karanomori{\i0}\N{\i1}is in critical condition.{\i0}
+Dialogue: 0,0:24:38.74,0:24:39.83,BottomCenter,,0000,0000,0000,,No...
+Dialogue: 0,0:24:45.42,0:24:47.17,BottomCenter,,0000,0000,0000,,Don't worry, she's breathing.
+Dialogue: 0,0:24:48.88,0:24:52.67,BottomCenter,,0000,0000,0000,,Irie, Kisaragi,\Ncarry the analyst to the infirmary.
+Dialogue: 0,0:24:53.26,0:24:54.39,BottomCenter,,0000,0000,0000,,And you, sir?
+Dialogue: 0,0:24:54.47,0:24:56.80,BottomCenter,,0000,0000,0000,,I'll guard the server room and governor.
+Dialogue: 0,0:24:57.30,0:24:58.85,BottomCenter,,0000,0000,0000,,I'll give you a Dominator.
+Dialogue: 0,0:24:58.93,0:25:00.68,BottomCenter,,0000,0000,0000,,We'll be fine.
+Dialogue: 0,0:25:00.76,0:25:02.35,BottomCenter,,0000,0000,0000,,Right, Irie?
+Dialogue: 0,0:25:02.43,0:25:04.44,BottomCenter,,0000,0000,0000,,Yeah, this is plenty.
+Dialogue: 0,0:25:05.10,0:25:06.65,BottomCenter,,0000,0000,0000,,You keep one, Inspector,
+Dialogue: 0,0:25:07.19,0:25:10.44,BottomCenter,,0000,0000,0000,,and give the other to the chief\Nor Inspector Shindo.
+Dialogue: 0,0:25:11.32,0:25:12.94,BottomCenter,,0000,0000,0000,,All right. Thanks.
+Dialogue: 0,0:25:14.49,0:25:19.37,BottomCenter,,0000,0000,0000,,Hold out a little longer, Shion.\NI promise we'll save you.
+Dialogue: 0,0:25:22.58,0:25:23.71,BottomCenter,,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:25:23.79,0:25:25.96,BottomCenter,,0000,0000,0000,,Oh, it's nothing.
+Dialogue: 0,0:25:29.42,0:25:31.46,BottomCenter,,0000,0000,0000,,Sorry, Azusawa.
+Dialogue: 0,0:25:32.13,0:25:35.22,BottomCenter,,0000,0000,0000,,They took back control\Nof a third of the building.
+Dialogue: 0,0:25:35.76,0:25:38.97,BottomCenter,,0000,0000,0000,,I could have handled it\Neven if they took it all back.
+Dialogue: 0,0:25:39.26,0:25:42.22,BottomCenter,,0000,0000,0000,,It's fine, Obata dear.\NYou're doing your best.
+Dialogue: 0,0:25:42.60,0:25:45.35,BottomCenter,,0000,0000,0000,,Holding on to two thirds is good enough.
+Dialogue: 0,0:25:45.73,0:25:48.90,BottomCenter,,0000,0000,0000,,That attitude of yours
+Dialogue: 0,0:25:48.98,0:25:50.69,BottomCenter,,0000,0000,0000,,really ticks me off!
+Dialogue: 0,0:26:03.91,0:26:05.58,BottomCenter,,0000,0000,0000,,Governor, you're safe!
+Dialogue: 0,0:26:06.41,0:26:07.75,BottomCenter,,0000,0000,0000,,Thanks to all of you.
+Dialogue: 0,0:26:08.71,0:26:09.79,BottomCenter,,0000,0000,0000,,What is that thing?
+Dialogue: 0,0:26:10.33,0:26:12.09,BottomCenter,,0000,0000,0000,,It's a long story.
+Dialogue: 0,0:26:12.17,0:26:13.26,BottomCenter,,0000,0000,0000,,And the analyst?
+Dialogue: 0,0:26:13.34,0:26:16.22,BottomCenter,,0000,0000,0000,,Irie and Kisaragi\Ntook her to the infirmary.
+Dialogue: 0,0:26:16.30,0:26:20.93,BottomCenter,,0000,0000,0000,,Hinakawa, take over for Shion.\NYou can handle it, right?
+Dialogue: 0,0:26:21.01,0:26:22.39,BottomCenter,,0000,0000,0000,,Yes, I'll try.
+Dialogue: 0,0:26:23.39,0:26:27.77,BottomCenter,,0000,0000,0000,,I'll guard the kid. I can probably\Ncharge this thing while I'm at it.
+Dialogue: 0,0:26:28.89,0:26:31.02,BottomCenter,,0000,0000,0000,,We have two Dominators.
+Dialogue: 0,0:26:31.44,0:26:36.15,BottomCenter,,0000,0000,0000,,I'd like to send one to Arata,\Nwho went to rescue En Owanee.
+Dialogue: 0,0:26:36.90,0:26:39.28,BottomCenter,,0000,0000,0000,,Hinakawa, can we use Pillbugs?
+Dialogue: 0,0:26:40.24,0:26:44.45,BottomCenter,,0000,0000,0000,,Thanks to Shion,\Nwe've regained control of a lot of them.
+Dialogue: 0,0:26:45.04,0:26:46.70,BottomCenter,,0000,0000,0000,,They can carry the Dominator.
+Dialogue: 0,0:26:47.79,0:26:48.83,BottomCenter,,0000,0000,0000,,{\i1}Do it.{\i0}
+Dialogue: 0,0:26:54.96,0:26:59.26,BottomCenter,,0000,0000,0000,,The issue is securing the governor's\Nsafety. It's too dangerous here.
+Dialogue: 0,0:26:59.34,0:27:02.80,BottomCenter,,0000,0000,0000,,How about the bureau chief's office?\NThey won't expect it.
+Dialogue: 0,0:27:03.64,0:27:06.93,BottomCenter,,0000,0000,0000,,I see. That may be our best option\Nin this situation.
+Dialogue: 0,0:27:07.22,0:27:09.86,BottomCenter,,0000,0000,0000,,Take the governor there, then.
+Dialogue: 0,0:27:09.94,0:27:10.86,BottomCenter,,0000,0000,0000,,And you, Chief?
+Dialogue: 0,0:27:10.94,0:27:14.94,BottomCenter,,0000,0000,0000,,I'll guard this point. As chief,\NI should make a good decoy, right?
+Dialogue: 0,0:27:15.52,0:27:17.53,BottomCenter,,0000,0000,0000,,Then take this Dominator, ma'am.
+Dialogue: 0,0:27:19.61,0:27:25.45,BottomCenter,,0000,0000,0000,,I'll use this. With your Dominator, you're\Nthe strongest force we have right now.
+Dialogue: 0,0:27:25.95,0:27:28.08,BottomCenter,,0000,0000,0000,,Keep the governor safe.
+Dialogue: 0,0:27:28.16,0:27:29.06,BottomCenter,,0000,0000,0000,,Yes, ma'am.
+Dialogue: 0,0:27:36.09,0:27:36.99,BottomCenter,,0000,0000,0000,,{\i1}Inspector!{\i0}
+Dialogue: 0,0:27:39.42,0:27:41.01,BottomCenter,,0000,0000,0000,,You restored the comms!
+Dialogue: 0,0:27:41.55,0:27:44.22,BottomCenter,,0000,0000,0000,,I sent you a Dominator via Pillbugs.
+Dialogue: 0,0:27:44.93,0:27:46.43,BottomCenter,,0000,0000,0000,,It'll take time, though.
+Dialogue: 0,0:27:47.81,0:27:49.77,BottomCenter,,0000,0000,0000,,{\i1}Where's Shion?{\i0}
+Dialogue: 0,0:27:50.48,0:27:52.27,BottomCenter,,0000,0000,0000,,In critical condition?
+Dialogue: 0,0:27:53.06,0:27:54.77,BottomCenter,,0000,0000,0000,,{\i1}I'm taking over her duties.{\i0}
+Dialogue: 0,0:27:55.81,0:28:00.44,BottomCenter,,0000,0000,0000,,Understood. I'll continue\Ntoward Ms. Owanee's position.
+Dialogue: 0,0:28:14.63,0:28:16.25,BottomCenter,,0000,0000,0000,,{\i1}Shizuka: Come in.{\i0}
+Dialogue: 0,0:28:21.30,0:28:23.35,BottomCenter,,0000,0000,0000,,{\i1}What do you want?{\i0}
+Dialogue: 0,0:28:23.43,0:28:27.10,BottomCenter,,0000,0000,0000,,{\i1}The governor always carries{\i0}\N{\i1}the Ma-Karina AI's black box.{\i0}
+Dialogue: 0,0:28:27.18,0:28:29.26,BottomCenter,,0000,0000,0000,,{\i1}Send its contents here.{\i0}
+Dialogue: 0,0:28:30.60,0:28:31.50,BottomCenter,,0000,0000,0000,,Um...
+Dialogue: 0,0:28:32.68,0:28:35.31,BottomCenter,,0000,0000,0000,,I heard about you being removed\Nfrom my guard,
+Dialogue: 0,0:28:35.60,0:28:38.52,BottomCenter,,0000,0000,0000,,and about your wife.
+Dialogue: 0,0:28:41.82,0:28:43.78,BottomCenter,,0000,0000,0000,,{\i1}Why?{\i0}
+Dialogue: 0,0:28:49.08,0:28:51.33,BottomCenter,,0000,0000,0000,,Why bring that up now?
+Dialogue: 0,0:28:51.62,0:28:55.67,BottomCenter,,0000,0000,0000,,Is it hard for you to protect me?
+Dialogue: 0,0:28:56.21,0:28:57.79,BottomCenter,,0000,0000,0000,,{\i1}None of your concern.{\i0}
+Dialogue: 0,0:28:59.80,0:29:02.21,BottomCenter,,0000,0000,0000,,You think I'd betray you and my comrades?
+Dialogue: 0,0:29:02.55,0:29:05.09,BottomCenter,,0000,0000,0000,,No, that's not what I mean.
+Dialogue: 0,0:29:06.01,0:29:11.39,BottomCenter,,0000,0000,0000,,Our being immigrants, your\Nsecurity detail, none of that matters.
+Dialogue: 0,0:29:11.47,0:29:12.73,BottomCenter,,0000,0000,0000,,{\i1}In this situation? How?{\i0}
+Dialogue: 0,0:29:12.81,0:29:14.81,BottomCenter,,0000,0000,0000,,{\i1}Figuring that out is your job.{\i0}
+Dialogue: 0,0:29:18.86,0:29:23.36,BottomCenter,,0000,0000,0000,,As a detective, letting a criminal\Nget away scot-free
+Dialogue: 0,0:29:23.94,0:29:25.82,BottomCenter,,0000,0000,0000,,is the one thing I won't stand.
+Dialogue: 0,0:29:25.90,0:29:28.03,BottomCenter,,0000,0000,0000,,I feel the same way.
+Dialogue: 0,0:29:38.04,0:29:40.13,BottomCenter,,0000,0000,0000,,It's like I'm falling down a dark pit.
+Dialogue: 0,0:31:00.04,0:31:00.94,BottomCenter,,0000,0000,0000,,Help me!
+Dialogue: 0,0:32:08.61,0:32:11.53,BottomCenter,,0000,0000,0000,,{\i1}Target’s Threat Judgment{\i0}\N{\i1}has been updated.{\i0}
+Dialogue: 0,0:32:11.90,0:32:14.91,BottomCenter,,0000,0000,0000,,{\i1}Enforcement mode is Destroy Decomposer.{\i0}
+Dialogue: 0,0:32:15.28,0:32:17.41,BottomCenter,,0000,0000,0000,,{\i1}Target will be completely eliminated.{\i0}
+Dialogue: 0,0:32:29.71,0:32:31.21,BottomCenter,,0000,0000,0000,,That was a close one.
+Dialogue: 0,0:32:32.80,0:32:35.10,BottomCenter,,0000,0000,0000,,You're safe now. Are you hurt?
+Dialogue: 0,0:32:35.18,0:32:36.34,BottomCenter,,0000,0000,0000,,I'm fine!
+Dialogue: 0,0:32:37.43,0:32:39.43,BottomCenter,,0000,0000,0000,,Put on that gas mask.
+Dialogue: 0,0:32:39.51,0:32:40.41,BottomCenter,,0000,0000,0000,,All right.
+Dialogue: 0,0:32:45.23,0:32:47.98,BottomCenter,,0000,0000,0000,,The governor is worried about you.
+Dialogue: 0,0:32:48.65,0:32:49.69,BottomCenter,,0000,0000,0000,,Karina is?
+Dialogue: 0,0:32:51.15,0:32:52.61,BottomCenter,,0000,0000,0000,,I rescued Ms. Owanee.
+Dialogue: 0,0:32:53.57,0:32:54.47,BottomCenter,,0000,0000,0000,,Karina!
+Dialogue: 0,0:32:55.49,0:32:57.87,BottomCenter,,0000,0000,0000,,En, I'm...
+Dialogue: 0,0:32:58.66,0:33:02.95,BottomCenter,,0000,0000,0000,,I'm really sorry for getting you mixed up\Nin something so dangerous.
+Dialogue: 0,0:33:04.00,0:33:08.13,BottomCenter,,0000,0000,0000,,{\i1}Silly. I'm on your side{\i0}\N{\i1}no matter what, Karina.{\i0}
+Dialogue: 0,0:33:08.63,0:33:12.96,BottomCenter,,0000,0000,0000,,{\i1}Didn't I tell you? I've always{\i0}\N{\i1}supported you, and I always will.{\i0}
+Dialogue: 0,0:33:13.34,0:33:14.26,BottomCenter,,0000,0000,0000,,En...
+Dialogue: 0,0:33:17.64,0:33:18.54,BottomCenter,,0000,0000,0000,,Well done.
+Dialogue: 0,0:33:18.97,0:33:21.47,BottomCenter,,0000,0000,0000,,{\i1}I promised the governor I'd save her.{\i0}
+Dialogue: 0,0:33:33.36,0:33:37.61,BottomCenter,,0000,0000,0000,,Choosing wrong means death.\NBut the reverse is also true.
+Dialogue: 0,0:33:37.95,0:33:39.07,BottomCenter,,0000,0000,0000,,I get it!
+Dialogue: 0,0:33:39.66,0:33:40.70,BottomCenter,,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:33:41.41,0:33:44.12,BottomCenter,,0000,0000,0000,,Ms. Owanee,\Nhow did you end up in this car?
+Dialogue: 0,0:33:44.70,0:33:46.33,BottomCenter,,0000,0000,0000,,I was here when I came to.
+Dialogue: 0,0:33:47.12,0:33:52.00,BottomCenter,,0000,0000,0000,,I wanted to run, but there was gas\Noutside, not to mention the robots.
+Dialogue: 0,0:33:52.75,0:33:58.13,BottomCenter,,0000,0000,0000,,There was a gas mask in the car, though,\Nso I was looking for an opening.
+Dialogue: 0,0:33:58.64,0:34:00.01,BottomCenter,,0000,0000,0000,,But I was scared.
+Dialogue: 0,0:34:00.80,0:34:04.27,BottomCenter,,0000,0000,0000,,He locked her up with the means to escape.
+Dialogue: 0,0:34:05.06,0:34:08.10,BottomCenter,,0000,0000,0000,,She could have saved herself\Nif she chose correctly.
+Dialogue: 0,0:34:10.98,0:34:14.28,BottomCenter,,0000,0000,0000,,Kei, there's something I want to try.
+Dialogue: 0,0:34:17.95,0:34:21.07,BottomCenter,,0000,0000,0000,,This is a secure line, right, Hinakawa?
+Dialogue: 0,0:34:21.53,0:34:23.29,BottomCenter,,0000,0000,0000,,{\i1}Yes, definitely.{\i0}
+Dialogue: 0,0:34:24.95,0:34:26.91,BottomCenter,,0000,0000,0000,,{\i1}What? What is it?{\i0}
+Dialogue: 0,0:34:27.62,0:34:31.54,BottomCenter,,0000,0000,0000,,Listen, the gas filling the building\Nis a bluff.
+Dialogue: 0,0:34:32.67,0:34:35.30,BottomCenter,,0000,0000,0000,,The hostages won't die from the gas.
+Dialogue: 0,0:34:35.67,0:34:36.76,BottomCenter,,0000,0000,0000,,{\i1}What did you say?{\i0}
+Dialogue: 0,0:34:36.84,0:34:41.55,BottomCenter,,0000,0000,0000,,{\i1}Wait a second!{\i0}\N{\i1}The gas knocked out Karanomori.{\i0}
+Dialogue: 0,0:34:42.18,0:34:44.64,BottomCenter,,0000,0000,0000,,That was a bluff to hide their bluff.
+Dialogue: 0,0:34:45.27,0:34:49.23,BottomCenter,,0000,0000,0000,,Azusawa arranges things so people die\Nif they make the wrong choice.
+Dialogue: 0,0:34:49.77,0:34:53.06,BottomCenter,,0000,0000,0000,,But he doesn't intend to kill people.
+Dialogue: 0,0:34:53.73,0:34:56.07,BottomCenter,,0000,0000,0000,,I'm about to prove it.
+Dialogue: 0,0:34:56.65,0:34:58.62,BottomCenter,,0000,0000,0000,,{\i1}Don't do anything stupid!{\i0}
+Dialogue: 0,0:34:58.70,0:35:00.53,BottomCenter,,0000,0000,0000,,{\i1}All right. Show me.{\i0}
+Dialogue: 0,0:35:00.61,0:35:02.87,BottomCenter,,0000,0000,0000,,{\i1}You two are so...!{\i0}
+Dialogue: 0,0:35:02.95,0:35:03.85,BottomCenter,,0000,0000,0000,,I'll do it.
+Dialogue: 0,0:35:20.26,0:35:22.05,BottomCenter,,0000,0000,0000,,It's a little smelly,
+Dialogue: 0,0:35:23.26,0:35:24.16,BottomCenter,,0000,0000,0000,,but I'm OK.
+Dialogue: 0,0:35:26.43,0:35:29.98,BottomCenter,,0000,0000,0000,,{\i1}I can't believe{\i0}\N{\i1}they'd take a bluff that far.{\i0}
+Dialogue: 0,0:35:30.52,0:35:36.40,BottomCenter,,0000,0000,0000,,If they find out we know, they might\Ntake direct action against the staff.
+Dialogue: 0,0:35:36.48,0:35:41.49,BottomCenter,,0000,0000,0000,,{\i1}So, should I keep pretending{\i0}\N{\i1}to negotiate with Azusawa?{\i0}
+Dialogue: 0,0:35:41.78,0:35:44.99,BottomCenter,,0000,0000,0000,,Yes. Meanwhile, we'll arrest Azusawa.
+Dialogue: 0,0:35:46.33,0:35:48.37,BottomCenter,,0000,0000,0000,,You're working awfully hard.
+Dialogue: 0,0:35:48.95,0:35:50.63,BottomCenter,,0000,0000,0000,,Harder than I imagined.
+Dialogue: 0,0:35:50.71,0:35:54.88,BottomCenter,,0000,0000,0000,,{\i1}Really? Your imagination must be lacking.{\i0}
+Dialogue: 0,0:35:55.79,0:35:59.01,BottomCenter,,0000,0000,0000,,You sound awfully complacent.
+Dialogue: 0,0:35:59.63,0:36:04.89,BottomCenter,,0000,0000,0000,,Just hurry up\Nand record the governor's resignation.
+Dialogue: 0,0:36:05.30,0:36:06.20,BottomCenter,,0000,0000,0000,,Wait...
+Dialogue: 0,0:36:09.72,0:36:12.60,BottomCenter,,0000,0000,0000,,They figured out the gas is a bluff.
+Dialogue: 0,0:36:18.61,0:36:22.32,BottomCenter,,0000,0000,0000,,Chief, and members\Nof the Criminal Investigation Department.
+Dialogue: 0,0:36:22.40,0:36:23.53,BottomCenter,,0000,0000,0000,,{\i1}We're listening.{\i0}
+Dialogue: 0,0:36:23.99,0:36:26.70,BottomCenter,,0000,0000,0000,,You've done something you shouldn't have.
+Dialogue: 0,0:36:27.53,0:36:30.16,BottomCenter,,0000,0000,0000,,That will put a lot of people at risk.
+Dialogue: 0,0:36:30.58,0:36:32.83,BottomCenter,,0000,0000,0000,,Hold on, what have we...
+Dialogue: 0,0:36:32.91,0:36:38.67,BottomCenter,,0000,0000,0000,,{\i1}If you don't want to bring the governor{\i0}\N{\i1}here, enforce her at Public Safety.{\i0}
+Dialogue: 0,0:36:40.00,0:36:43.05,BottomCenter,,0000,0000,0000,,You mean kill her?
+Dialogue: 0,0:36:43.13,0:36:45.01,BottomCenter,,0000,0000,0000,,I'm not saying that.
+Dialogue: 0,0:36:45.55,0:36:47.14,BottomCenter,,0000,0000,0000,,I'm just testing you.
+Dialogue: 0,0:36:47.22,0:36:51.98,BottomCenter,,0000,0000,0000,,Weigh the governor's life\Nagainst the lives of numerous hostages
+Dialogue: 0,0:36:52.48,0:36:54.94,BottomCenter,,0000,0000,0000,,and make a choice Sibyl would approve of.
+Dialogue: 0,0:36:55.23,0:36:57.52,BottomCenter,,0000,0000,0000,,Oh, Inspector Ignatov.
+Dialogue: 0,0:36:58.02,0:36:58.94,BottomCenter,,0000,0000,0000,,{\i1}What is it?{\i0}
+Dialogue: 0,0:36:59.57,0:37:04.20,BottomCenter,,0000,0000,0000,,Those Pathfinders\Naren't right in the head.
+Dialogue: 0,0:37:04.61,0:37:06.08,BottomCenter,,0000,0000,0000,,They'll kill everyone.
+Dialogue: 0,0:37:06.16,0:37:07.37,BottomCenter,,0000,0000,0000,,{\i1}You bastard!{\i0}
+Dialogue: 0,0:37:07.70,0:37:12.25,BottomCenter,,0000,0000,0000,,A quick decision is advisable.\NAt least I think so.
+Dialogue: 0,0:37:16.92,0:37:19.17,BottomCenter,,0000,0000,0000,,Hide here, Ms. Owanee.
+Dialogue: 0,0:37:19.75,0:37:25.59,BottomCenter,,0000,0000,0000,,Now that the elevators work, it's actually\Nsafer here in the Public Safety Bureau.
+Dialogue: 0,0:37:26.34,0:37:27.24,BottomCenter,,0000,0000,0000,,All right.
+Dialogue: 0,0:37:27.55,0:37:29.93,BottomCenter,,0000,0000,0000,,Keep your gas mask on, just in case.
+Dialogue: 0,0:37:40.48,0:37:42.11,BottomCenter,,0000,0000,0000,,What's wrong, Inspector?
+Dialogue: 0,0:37:42.44,0:37:45.28,BottomCenter,,0000,0000,0000,,Something's bugging me.
+Dialogue: 0,0:37:46.07,0:37:50.58,BottomCenter,,0000,0000,0000,,It's like Azusawa rushed things\Nand made a big mistake...
+Dialogue: 0,0:37:57.67,0:38:01.38,BottomCenter,,0000,0000,0000,,Inspector, the Pathfinders and robots\Nare headed your way.
+Dialogue: 0,0:38:01.75,0:38:03.59,BottomCenter,,0000,0000,0000,,What? Have they found us?
+Dialogue: 0,0:38:04.01,0:38:05.39,BottomCenter,,0000,0000,0000,,{\i1}They can't have...{\i0}
+Dialogue: 0,0:38:05.47,0:38:09.55,BottomCenter,,0000,0000,0000,,{\i1}We control the surveillance cameras{\i0}\N{\i1}on the upper floors.{\i0}
+Dialogue: 0,0:38:10.05,0:38:13.64,BottomCenter,,0000,0000,0000,,Strange. They wouldn't come for no reason.
+Dialogue: 0,0:38:14.47,0:38:17.14,BottomCenter,,0000,0000,0000,,{\i1}Anyway,{\i0}\N{\i1}hole up in the bureau chief's office.{\i0}
+Dialogue: 0,0:38:17.64,0:38:21.65,BottomCenter,,0000,0000,0000,,Now we've taken back the system,\Nthat door won't open for them.
+Dialogue: 0,0:38:22.02,0:38:27.53,BottomCenter,,0000,0000,0000,,We can't give in to their demands,\Nso how do you plan to buy time?
+Dialogue: 0,0:38:28.03,0:38:29.99,BottomCenter,,0000,0000,0000,,{\i1}Use their demands against them.{\i0}
+Dialogue: 0,0:38:30.53,0:38:33.28,BottomCenter,,0000,0000,0000,,{\i1}We'll say that one of us{\i0}\N{\i1}killed the governor.{\i0}
+Dialogue: 0,0:38:33.66,0:38:36.88,BottomCenter,,0000,0000,0000,,We make them check,\Nthen launch a surprise attack.
+Dialogue: 0,0:38:36.96,0:38:38.04,BottomCenter,,0000,0000,0000,,You're a genius!
+Dialogue: 0,0:38:38.46,0:38:39.54,BottomCenter,,0000,0000,0000,,{\i1}Let's do it!{\i0}
+Dialogue: 0,0:38:41.13,0:38:42.17,BottomCenter,,0000,0000,0000,,That's it.
+Dialogue: 0,0:38:42.79,0:38:46.05,BottomCenter,,0000,0000,0000,,Azusawa must have factored that in.
+Dialogue: 0,0:38:46.55,0:38:51.43,BottomCenter,,0000,0000,0000,,He'll be vulnerable the moment\Nhe makes contact to confirm the body.
+Dialogue: 0,0:38:51.76,0:38:52.76,BottomCenter,,0000,0000,0000,,{\i1}True.{\i0}
+Dialogue: 0,0:38:53.43,0:38:57.14,BottomCenter,,0000,0000,0000,,{\i1}It's impossible to be certain{\i0}\N{\i1}via communication or video.{\i0}
+Dialogue: 0,0:38:57.85,0:39:02.48,BottomCenter,,0000,0000,0000,,We need to know why they're coming here.\NThey shouldn't know her position yet.
+Dialogue: 0,0:39:03.02,0:39:06.32,BottomCenter,,0000,0000,0000,,{\i1}Could they have put a tracking device{\i0}\N{\i1}on the governor?{\i0}
+Dialogue: 0,0:39:14.66,0:39:15.56,BottomCenter,,0000,0000,0000,,What's this?
+Dialogue: 0,0:39:17.41,0:39:19.46,BottomCenter,,0000,0000,0000,,It's a present from Arata.
+Dialogue: 0,0:39:20.29,0:39:23.92,BottomCenter,,0000,0000,0000,,He gave me this lipstick,\Nso I gave him cologne.
+Dialogue: 0,0:39:24.00,0:39:27.88,BottomCenter,,0000,0000,0000,,Giving a girl a present?\NThat doesn't sound like him.
+Dialogue: 0,0:39:29.22,0:39:30.26,BottomCenter,,0000,0000,0000,,Arata.
+Dialogue: 0,0:39:30.34,0:39:31.39,BottomCenter,,0000,0000,0000,,{\i1}What's wrong?{\i0}
+Dialogue: 0,0:39:31.47,0:39:33.93,BottomCenter,,0000,0000,0000,,Did you give the governor a present?
+Dialogue: 0,0:39:36.64,0:39:38.14,BottomCenter,,0000,0000,0000,,We'll talk later.
+Dialogue: 0,0:39:40.02,0:39:42.98,BottomCenter,,0000,0000,0000,,Lipstick... It could be from Azusawa.
+Dialogue: 0,0:39:43.94,0:39:49.32,BottomCenter,,0000,0000,0000,,This bio-monitor activated after\Nyou passed inspection and put it on.
+Dialogue: 0,0:39:51.91,0:39:55.37,BottomCenter,,0000,0000,0000,,Enforcer Hinakawa,\Ngive this a thorough analysis.
+Dialogue: 0,0:39:55.74,0:39:57.41,BottomCenter,,0000,0000,0000,,{\i1}Yes, sir. Right away.{\i0}
+Dialogue: 0,0:39:57.74,0:39:59.12,BottomCenter,,0000,0000,0000,,Governor.\NYes?
+Dialogue: 0,0:39:59.41,0:40:02.87,BottomCenter,,0000,0000,0000,,We'll need your AI to outwit our enemy.
+Dialogue: 0,0:40:03.37,0:40:05.00,BottomCenter,,0000,0000,0000,,Do you have its black box?
+Dialogue: 0,0:40:05.38,0:40:08.30,BottomCenter,,0000,0000,0000,,You mean the access key\Nfor its master data?
+Dialogue: 0,0:40:08.38,0:40:09.28,BottomCenter,,0000,0000,0000,,Yes.
+Dialogue: 0,0:40:13.13,0:40:14.43,BottomCenter,,0000,0000,0000,,I don't have a spare.
+Dialogue: 0,0:40:16.01,0:40:17.06,BottomCenter,,0000,0000,0000,,Let me borrow it.
+Dialogue: 0,0:40:20.77,0:40:23.65,BottomCenter,,0000,0000,0000,,Ma-Karina is important to me.
+Dialogue: 0,0:40:24.02,0:40:26.90,BottomCenter,,0000,0000,0000,,Don't worry. I'll return it.
+Dialogue: 0,0:40:31.86,0:40:35.03,BottomCenter,,0000,0000,0000,,{\i1}Chief, I'll intercept the enemies here.{\i0}
+Dialogue: 0,0:40:35.41,0:40:38.95,BottomCenter,,0000,0000,0000,,Hinakawa can handle himself\Nin the server room for now.
+Dialogue: 0,0:40:39.41,0:40:43.84,BottomCenter,,0000,0000,0000,,Enforcer Todoroki and I will go up, too.\NWe'll catch them in a pincer.
+Dialogue: 0,0:40:43.92,0:40:44.82,BottomCenter,,0000,0000,0000,,Roger.
+Dialogue: 0,0:40:53.09,0:40:56.18,BottomCenter,,0000,0000,0000,,{\i1}I'll skip the formalities,{\i0}\N{\i1}Foreign Affairs.{\i0}
+Dialogue: 0,0:40:56.84,0:40:58.05,BottomCenter,,0000,0000,0000,,{\i1}Let's make a deal.{\i0}
+Dialogue: 0,0:41:03.52,0:41:06.77,BottomCenter,,0000,0000,0000,,Kei, I'm going to try\Nto trace Azusawa now.
+Dialogue: 0,0:41:07.86,0:41:10.78,BottomCenter,,0000,0000,0000,,{\i1}All right. Don't let go of the rope.{\i0}
+Dialogue: 0,0:41:11.19,0:41:13.49,BottomCenter,,0000,0000,0000,,Yeah, I won't.
+Dialogue: 0,0:41:20.95,0:41:23.25,BottomCenter,,0000,0000,0000,,It's raining.
+Dialogue: 0,0:41:53.23,0:41:54.15,BottomCenter,,0000,0000,0000,,{\i1}Dad.{\i0}
+Dialogue: 0,0:41:58.99,0:42:00.66,BottomCenter,,0000,0000,0000,,{\i1}Hello, Mr. Shindo.{\i0}
+Dialogue: 0,0:42:01.12,0:42:04.25,BottomCenter,,0000,0000,0000,,Koichi? Sorry I'm late.
+Dialogue: 0,0:42:04.91,0:42:07.67,BottomCenter,,0000,0000,0000,,{\i1}Is your son with you?{\i0}
+Dialogue: 0,0:42:07.75,0:42:10.13,BottomCenter,,0000,0000,0000,,No, it's just me.
+Dialogue: 0,0:42:11.17,0:42:12.50,BottomCenter,,0000,0000,0000,,My memories...
+Dialogue: 0,0:42:13.63,0:42:17.22,BottomCenter,,0000,0000,0000,,What does this have to do\Nwith what Azusawa wants?
+Dialogue: 0,0:42:44.12,0:42:47.50,BottomCenter,,0000,0000,0000,,This is the only way I can protect you.
+Dialogue: 0,0:42:54.67,0:42:57.26,BottomCenter,,0000,0000,0000,,I'll seal away your memories.
+Dialogue: 0,0:43:00.43,0:43:04.26,BottomCenter,,0000,0000,0000,,There they stand, quietly.
+Dialogue: 0,0:43:05.26,0:43:07.48,BottomCenter,,0000,0000,0000,,Soaking wet in the rain,
+Dialogue: 0,0:43:08.14,0:43:12.65,BottomCenter,,0000,0000,0000,,forever gathered in one place,\Nmaking nary a sound.
+Dialogue: 0,0:43:13.48,0:43:17.94,BottomCenter,,0000,0000,0000,,If an entire century were\Nto pass in this moment,
+Dialogue: 0,0:43:18.24,0:43:20.03,BottomCenter,,0000,0000,0000,,it would not seem strange at all.
+Dialogue: 0,0:43:21.03,0:43:22.66,BottomCenter,,0000,0000,0000,,It's raining.
+Dialogue: 0,0:43:23.28,0:43:24.99,BottomCenter,,0000,0000,0000,,It's raining.
+Dialogue: 0,0:43:25.74,0:43:28.50,BottomCenter,,0000,0000,0000,,It's mournfully raining, on and on.
+Dialogue: 0,0:43:33.42,0:43:38.76,BottomCenter,,0000,0000,0000,,{\i1}I’ve lost so much{\i0}
+Dialogue: 0,0:43:38.84,0:43:45.84,BottomCenter,,0000,0000,0000,,{\i1}But I’ve promised myself to keep moving on{\i0}
+Dialogue: 0,0:43:52.27,0:43:57.86,BottomCenter,,0000,0000,0000,,{\i1}Noisy heart beats{\i0}\N{\i1}Come on, calm down{\i0}
+Dialogue: 0,0:43:57.94,0:44:03.03,BottomCenter,,0000,0000,0000,,{\i1}I never want to see you broken again{\i0}
+Dialogue: 0,0:44:03.32,0:44:10.32,BottomCenter,,0000,0000,0000,,{\i1}Take my hand once again{\i0}
+Dialogue: 0,0:44:14.38,0:44:19.84,BottomCenter,,0000,0000,0000,,{\i1}I’ll never let you go this time{\i0}
+Dialogue: 0,0:44:19.92,0:44:25.18,BottomCenter,,0000,0000,0000,,{\i1}How can I save you{\i0}\N{\i1}when I’m scared of falling?{\i0}
+Dialogue: 0,0:44:25.26,0:44:30.65,BottomCenter,,0000,0000,0000,,{\i1}I have my belief{\i0}\N{\i1}Still burning red{\i0}
+Dialogue: 0,0:44:30.73,0:44:34.65,BottomCenter,,0000,0000,0000,,{\i1}Even if my path leads to a cruel truth{\i0}
+Dialogue: 0,0:44:34.73,0:44:38.57,BottomCenter,,0000,0000,0000,,{\i1}Labels make no sense{\i0}
+Dialogue: 0,0:44:38.65,0:44:42.53,BottomCenter,,0000,0000,0000,,{\i1}No one should deprive you of who you are{\i0}
+Dialogue: 0,0:44:42.61,0:44:45.95,BottomCenter,,0000,0000,0000,,{\i1}I just love the way you are{\i0}
+Dialogue: 0,0:44:46.53,0:44:50.21,BottomCenter,,0000,0000,0000,,{\i1}Are you trembling with fear{\i0}
+Dialogue: 0,0:44:50.29,0:44:54.84,BottomCenter,,0000,0000,0000,,{\i1}Of the monster that eats up everything?{\i0}
+Dialogue: 0,0:44:54.92,0:45:01.09,BottomCenter,,0000,0000,0000,,{\i1}We’ve shared the same destiny{\i0}
+Dialogue: 0,0:45:01.17,0:45:03.13,BottomCenter,,0000,0000,0000,,{\i1}Let’s go together{\i0}
+

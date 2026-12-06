@@ -1,0 +1,80 @@
+[Script Info]
+Title: English (US)
+Original Script: Crunchyroll
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: sign_240_3_The_Ant_and_the_,Trebuchet MS,30,&H00A0D8DC,&H000000FF,&H00317BA8,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0220,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.11,0:00:05.54,Default,A,0000,0000,0000,,Have you fallen asleep?
+Dialogue: 0,0:00:07.25,0:00:11.79,sign_240_3_The_Ant_and_the_,Text,0000,0000,0000,,{\fad(1091,1747)}The Golden Axe
+Dialogue: 0,0:00:08.42,0:00:09.99,Default,Text,0000,0000,0000,,Sweet dreams.
+Dialogue: 0,0:00:14.51,0:00:15.56,Default,Pikotaro,0000,0000,0000,,Hey, kid.
+Dialogue: 0,0:00:15.99,0:00:17.09,Default,Pikotaro,0000,0000,0000,,Hey, kid.
+Dialogue: 0,0:00:18.04,0:00:19.05,Default,A,0000,0000,0000,,Yes?
+Dialogue: 0,0:00:21.27,0:00:22.33,Default,Pikotaro,0000,0000,0000,,Did you drop these?
+Dialogue: 0,0:00:22.90,0:00:23.56,Default,A,0000,0000,0000,,No.
+Dialogue: 0,0:00:24.38,0:00:25.74,Default,Pikotaro,0000,0000,0000,,This is a lot of axes.
+Dialogue: 0,0:00:25.74,0:00:26.98,Default,Pikotaro,0000,0000,0000,,Are you going to war or something?
+Dialogue: 0,0:00:27.70,0:00:29.92,Default,A,0000,0000,0000,,No, I don't walk around with an axe.
+Dialogue: 0,0:00:30.58,0:00:34.79,Default,Pikotaro,0000,0000,0000,,I was just writing some music downstairs.
+Dialogue: 0,0:00:35.71,0:00:37.81,Default,Pikotaro,0000,0000,0000,,I usually write music in a cafe.
+Dialogue: 0,0:00:37.81,0:00:41.14,Default,Pikotaro,0000,0000,0000,,But when I'm trying to write something {\i1}really{\i0} good, I write in the pond.
+Dialogue: 0,0:00:41.73,0:00:43.62,Default,Pikotaro,0000,0000,0000,,That's when an axe came from above.
+Dialogue: 0,0:00:43.62,0:00:47.04,Default,A,0000,0000,0000,,No, I'm in the baseball club.
+Dialogue: 0,0:00:47.50,0:00:49.49,Default,A,0000,0000,0000,,I was playing baseball nearby.
+Dialogue: 0,0:00:49.49,0:00:52.80,Default,A,0000,0000,0000,,The ball fell into this pond.
+Dialogue: 0,0:00:52.80,0:00:56.13,Default,A,0000,0000,0000,,That's when you... What's your name?
+Dialogue: 0,0:00:56.13,0:00:57.91,Default,Pikotaro,0000,0000,0000,,My name is Pikotaro.
+Dialogue: 0,0:00:57.91,0:01:01.46,Default,A,0000,0000,0000,,Yes, Pikotaro-san, those aren't mine.
+Dialogue: 0,0:01:03.03,0:01:05.20,Default,Pikotaro,0000,0000,0000,,That's a shame.
+Dialogue: 0,0:01:05.20,0:01:07.11,Default,Pikotaro,0000,0000,0000,,I just wrote a piece about the golden axe and silver axe.
+Dialogue: 0,0:01:07.91,0:01:14.13,Default,Pikotaro,0000,0000,0000,,I wanted to have a conversation with you about whether
+Dialogue: 0,0:01:14.13,0:01:18.90,Default,,0000,0000,0000,,you wanted the golden axe, the silver axe, or the music.
+Dialogue: 0,0:01:19.99,0:01:24.27,Default,A,0000,0000,0000,,Oh, yeah, sure, I mean, I guess that's cool.
+Dialogue: 0,0:01:24.27,0:01:25.56,Default,A,0000,0000,0000,,I'm kind of interested.
+Dialogue: 0,0:01:25.56,0:01:28.00,Default,Pikotaro,0000,0000,0000,,I see. I'll try it, then, just in case.
+Dialogue: 0,0:01:28.34,0:01:33.97,Default,Pikotaro,0000,0000,0000,,Was it the golden axe, the silver axe, or the song that you dropped?
+Dialogue: 0,0:01:36.36,0:01:37.45,Default,A,0000,0000,0000,,The song.
+Dialogue: 0,0:01:40.72,0:01:45.09,Default,Pikotaro,0000,0000,0000,,Just as there
+Dialogue: 0,0:01:46.20,0:01:49.93,Default,,0000,0000,0000,,are stars in the sky,
+Dialogue: 0,0:01:51.26,0:01:55.13,Default,,0000,0000,0000,,there are grass
+Dialogue: 0,0:01:55.74,0:02:00.10,Default,,0000,0000,0000,,and bugs on the ground.
+Dialogue: 0,0:02:00.10,0:02:01.48,Default,A,0000,0000,0000,,Pikotaro-san, wait...
+Dialogue: 0,0:02:03.73,0:02:05.59,Default,A,0000,0000,0000,,So the axes don't have anything to do with this?
+Dialogue: 0,0:02:06.58,0:02:08.11,Default,A,0000,0000,0000,,It sounds like
+Dialogue: 0,0:02:08.69,0:02:10.98,Default,,0000,0000,0000,,you're ripping someone off, too.
+Dialogue: 0,0:02:12.18,0:02:14.26,Default,Pikotaro,0000,0000,0000,,Good point.
+Dialogue: 0,0:02:14.26,0:02:17.39,Default,Pikotaro,0000,0000,0000,,The golden axe and silver axe have nothing to do with it.
+Dialogue: 0,0:02:19.45,0:02:22.23,Default,A,0000,0000,0000,,Forget it. They're calling me back.
+Dialogue: 0,0:02:22.23,0:02:24.03,Default,Pikotaro,0000,0000,0000,,Oh okay, sorry.
+Dialogue: 0,0:02:24.03,0:02:30.17,Default,Pikotaro,0000,0000,0000,,Did you drop the golden axe, the silver axe, the song, or...
+Dialogue: 0,0:02:30.17,0:02:31.05,Default,Pikotaro,0000,0000,0000,,This?
+Dialogue: 0,0:02:31.05,0:02:33.00,Default,A,0000,0000,0000,,The ball!

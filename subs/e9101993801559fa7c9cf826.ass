@@ -1,0 +1,89 @@
+[Script Info]
+Title: English (US)
+Original Script: Crunchyroll
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: sign_240_3_The_Ant_and_the_,Trebuchet MS,30,&H00A0D8DC,&H000000FF,&H00317BA8,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0220,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.21,0:00:05.62,main,A,0000,0000,0000,,Have you fallen asleep?
+Dialogue: 0,0:00:07.25,0:00:11.79,sign_240_3_The_Ant_and_the_,Text,0000,0000,0000,,{\fad(1091,1747)}The Ant and the Grasshopper
+Dialogue: 0,0:00:08.44,0:00:10.02,main,,0000,0000,0000,,Sweet dreams.
+Dialogue: 0,0:00:16.33,0:00:17.68,main,Grasshopper,0000,0000,0000,,Ant-san.
+Dialogue: 0,0:00:18.82,0:00:20.71,main,Grasshopper,0000,0000,0000,,Ant-san, Ant-san!
+Dialogue: 0,0:00:22.21,0:00:23.29,main,Grasshopper,0000,0000,0000,,Ant-san!
+Dialogue: 0,0:00:24.00,0:00:25.57,main,Grasshopper,0000,0000,0000,,Um...
+Dialogue: 0,0:00:26.32,0:00:28.37,main,Grasshopper,0000,0000,0000,,I'm kind of an idiot.
+Dialogue: 0,0:00:28.37,0:00:34.40,main,Grasshopper,0000,0000,0000,,I really blew it during the summer, huh?
+Dialogue: 0,0:00:34.40,0:00:35.71,main,Grasshopper,0000,0000,0000,,Ant-san!
+Dialogue: 0,0:00:40.98,0:00:42.29,main,Grasshopper,0000,0000,0000,,Who's that, Ant-san?
+Dialogue: 0,0:00:43.54,0:00:44.96,main,Piko,0000,0000,0000,,My name is...
+Dialogue: 0,0:00:44.96,0:00:46.77,main,,0000,0000,0000,,Pikotaro.
+Dialogue: 0,0:00:48.09,0:00:49.58,main,Grasshopper,0000,0000,0000,,Who, what?
+Dialogue: 0,0:00:49.58,0:00:50.51,main,Grasshopper,0000,0000,0000,,Whatever.
+Dialogue: 0,0:00:50.51,0:00:51.66,main,Grasshopper,0000,0000,0000,,Ant-san!
+Dialogue: 0,0:00:51.66,0:00:52.90,main,Ant,0000,0000,0000,,What?
+Dialogue: 0,0:00:54.30,0:00:56.06,main,Ant,0000,0000,0000,,Dude, Grasshopper, what do you want?
+Dialogue: 0,0:00:56.77,0:00:58.75,main,Grasshopper,0000,0000,0000,,Were you always like that?
+Dialogue: 0,0:00:59.57,0:01:01.38,main,Grasshopper,0000,0000,0000,,Your voice is so low.
+Dialogue: 0,0:01:02.01,0:01:03.73,main,Ant,0000,0000,0000,,I told you.
+Dialogue: 0,0:01:04.48,0:01:07.21,main,Grasshopper,0000,0000,0000,,Yeah, I was listening.
+Dialogue: 0,0:01:07.21,0:01:09.69,main,Ant,0000,0000,0000,,I told you, kid.
+Dialogue: 0,0:01:11.01,0:01:16.13,main,Piko,0000,0000,0000,,You shouldn't be so mean, Mohammed-san.
+Dialogue: 0,0:01:16.57,0:01:20.89,main,Ant,0000,0000,0000,,No, no, Piko-chan, he wastes all \Nhis time messing around.
+Dialogue: 0,0:01:20.89,0:01:22.63,main,Piko,0000,0000,0000,,Mohammed-san, are you...
+Dialogue: 0,0:01:22.63,0:01:27.13,main,Grasshopper,0000,0000,0000,,Sorry, but your name is Mohammed, Ant-san?
+Dialogue: 0,0:01:27.79,0:01:29.53,main,Grasshopper,0000,0000,0000,,As in, like, Mohammed Ant?
+Dialogue: 0,0:01:30.99,0:01:32.36,main,Grasshopper,0000,0000,0000,,Wait, sorry, Ant-san!
+Dialogue: 0,0:01:32.36,0:01:34.03,main,Grasshopper,0000,0000,0000,,I don't care about your name.
+Dialogue: 0,0:01:34.03,0:01:35.31,main,Grasshopper,0000,0000,0000,,I really don't mind what it is.
+Dialogue: 0,0:01:35.95,0:01:37.35,main,Grasshopper,0000,0000,0000,,Man, I'm about to die.
+Dialogue: 0,0:01:38.28,0:01:41.89,main,Grasshopper,0000,0000,0000,,It's freaking cold.
+Dialogue: 0,0:01:42.55,0:01:43.67,main,Ant,0000,0000,0000,,All right, then.
+Dialogue: 0,0:01:43.67,0:01:44.53,main,Ant,0000,0000,0000,,Grasshopper.
+Dialogue: 0,0:01:44.53,0:01:45.75,main,Grasshopper,0000,0000,0000,,Yes, yes! Yes?
+Dialogue: 0,0:01:46.87,0:01:48.32,main,Ant,0000,0000,0000,,Change your name...
+Dialogue: 0,0:01:49.15,0:01:50.56,main,,0000,0000,0000,,to Locust.
+Dialogue: 0,0:01:52.79,0:01:54.86,main,Grasshopper,0000,0000,0000,,Come on, man, I'm a grasshopper.
+Dialogue: 0,0:01:54.86,0:01:57.75,main,Grasshopper,0000,0000,0000,,I chirp in the fall.
+Dialogue: 0,0:01:59.39,0:02:00.80,main,Grasshopper,0000,0000,0000,,Well...
+Dialogue: 0,0:02:04.57,0:02:05.96,main,Grasshopper,0000,0000,0000,,I'm Locust.
+Dialogue: 0,0:02:07.11,0:02:08.37,main,Ant,0000,0000,0000,,Locust.
+Dialogue: 0,0:02:09.54,0:02:10.51,main,Ant,0000,0000,0000,,Answer me!
+Dialogue: 0,0:02:11.32,0:02:12.23,main,Grasshopper,0000,0000,0000,,Sir.
+Dialogue: 0,0:02:13.01,0:02:14.08,main,Ant,0000,0000,0000,,Locust.
+Dialogue: 0,0:02:14.41,0:02:15.51,main,Grasshopper,0000,0000,0000,,Sir.
+Dialogue: 0,0:02:15.51,0:02:16.55,main,Piko,0000,0000,0000,,Locust.
+Dialogue: 0,0:02:16.55,0:02:17.65,main,Grasshopper,0000,0000,0000,,Sir.
+Dialogue: 0,0:02:18.12,0:02:19.15,main,Ant,0000,0000,0000,,Locust.
+Dialogue: 0,0:02:19.73,0:02:20.55,main,Grasshopper,0000,0000,0000,,Sir.
+Dialogue: 0,0:02:20.80,0:02:21.59,main,Ant,0000,0000,0000,,Locust.
+Dialogue: 0,0:02:23.13,0:02:24.38,main,Ant,0000,0000,0000,,Locust?
+Dialogue: 0,0:02:29.27,0:02:30.88,main,Ant,0000,0000,0000,,He fell asleep or something.

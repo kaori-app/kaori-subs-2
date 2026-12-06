@@ -1,0 +1,282 @@
+[Script Info]
+Title: English (US)
+Original Script: Crunchyroll
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+Style: Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: DefaultLow,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: B1,Arial,32,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0070,0070,0030,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:06.29,0:00:08.50,Default,Jeremy,0000,0000,0000,,Enemy mass approaching bow!
+Dialogue: 0,0:00:09.05,0:00:12.06,Default,Fumihiko,0000,0000,0000,,But how? How do they know our every move?
+Dialogue: 0,0:00:12.06,0:00:13.76,Default,Jeremy,0000,0000,0000,,Alert from Wadatsumi Island!
+Dialogue: 0,0:00:14.20,0:00:16.17,Default,Jeremy,0000,0000,0000,,An enemy mass is approaching stern!
+Dialogue: 0,0:00:19.29,0:00:20.80,Default,Fumihiko,0000,0000,0000,,Halt operation!
+Dialogue: 0,0:00:20.80,0:00:24.06,Default,Fumihiko,0000,0000,0000,,Switch from autopilot to manual rudder! \NReturn to island!
+Dialogue: 0,0:00:24.71,0:00:26.40,Default,Fumihiko,0000,0000,0000,,All Fafners stand by!
+Dialogue: 0,0:00:26.94,0:00:28.14,Default,Kenji,0000,0000,0000,,Roger that!
+Dialogue: 0,0:00:28.14,0:00:30.78,Default,Kenji,0000,0000,0000,,System clear. All units stand by.
+Dialogue: 0,0:00:31.27,0:00:34.17,Default,Kenji,0000,0000,0000,,Deploying Troopers to slow down adversaries.
+Dialogue: 0,0:00:34.17,0:00:35.11,Default,Kenji,0000,0000,0000,,Requesting torpedoes.
+Dialogue: 0,0:01:23.33,0:01:25.50,Default,Maris,0000,0000,0000,,Do you think those will stop us?
+Dialogue: 0,0:01:36.92,0:01:39.14,Default,Legato,0000,0000,0000,,Perseus company, engage!
+Dialogue: 0,0:03:11.52,0:03:15.48,On Top,Sign,0000,0000,0000,,Episode 9: Second Plan L
+Dialogue: 0,0:03:13.45,0:03:15.98,Default,Kouyou,0000,0000,0000,,Most of the foes withdrew from the island.
+Dialogue: 0,0:03:15.98,0:03:19.52,Default,Kouyou,0000,0000,0000,,The only ones coming are \Nthe swarm sent to stall us.
+Dialogue: 0,0:03:19.52,0:03:22.28,Default,Misao,0000,0000,0000,,What'll we do? Mom's in danger!
+Dialogue: 0,0:03:22.28,0:03:26.42,Default,Kouyou,0000,0000,0000,,Stay put, Kurusu. \NWe need your swarm to stop the enemy.
+Dialogue: 0,0:03:26.42,0:03:28.41,Default,Kouyou,0000,0000,0000,,Kazuki, you go.
+Dialogue: 0,0:03:28.79,0:03:30.59,Default,Kouyou,0000,0000,0000,,We'll stay here and defend.
+Dialogue: 0,0:03:32.20,0:03:33.07,Default,Kazuki,0000,0000,0000,,Please do.
+Dialogue: 0,0:04:01.87,0:04:04.15,Default,Ian,0000,0000,0000,,Finished inputting return course!
+Dialogue: 0,0:04:04.65,0:04:06.53,Default,Fumihiko,0000,0000,0000,,Fafner team, take off!
+Dialogue: 0,0:04:20.91,0:04:24.30,Default,Jeremy,0000,0000,0000,,Mark Nicht and Mark Sein took off from port.
+Dialogue: 0,0:04:24.30,0:04:26.51,Default,Jeremy,0000,0000,0000,,Amaterasu and Azrael took off from starboard.
+Dialogue: 0,0:04:26.99,0:04:31.27,Default,Jeremy,0000,0000,0000,,Susanoo and Tsukuyomi \Nboth finished taking off from stern.
+Dialogue: 0,0:04:36.51,0:04:38.92,Default,Soushi,0000,0000,0000,,Stop right there!
+Dialogue: 0,0:04:46.78,0:04:47.73,Default,Miwa,0000,0000,0000,,Sheesh!
+Dialogue: 0,0:04:53.77,0:04:55.37,Default,Miwa,0000,0000,0000,,What are you doing, Soushi?
+Dialogue: 0,0:04:56.47,0:04:57.88,Default,Soushi,0000,0000,0000,,You're amazing.
+Dialogue: 0,0:04:58.26,0:05:00.05,Default,Soushi,0000,0000,0000,,I'll cop to that.
+Dialogue: 0,0:05:00.05,0:05:01.63,Default,Miwa,0000,0000,0000,,What's that about?
+Dialogue: 0,0:05:10.95,0:05:14.47,Default,Kenji,0000,0000,0000,,Maintain position until the Boat's \Ninside the island's shield.
+Dialogue: 0,0:05:14.47,0:05:15.14,Default,Kenji,0000,0000,0000,,Can you do it?
+Dialogue: 0,0:05:15.72,0:05:18.65,Default,Leo,0000,0000,0000,,Roger that. We'll watch your back.
+Dialogue: 0,0:05:18.65,0:05:20.73,Default,Maris,0000,0000,0000,,You won't protect anything.
+Dialogue: 0,0:05:21.15,0:05:22.69,Default,Maris,0000,0000,0000,,Erase their powers!
+Dialogue: 0,0:05:37.96,0:05:40.00,Default,Mimika,0000,0000,0000,,Leo! My force field is down!
+Dialogue: 0,0:05:40.54,0:05:41.88,Default,Leo,0000,0000,0000,,I'm coming to you!
+Dialogue: 0,0:05:46.05,0:05:47.12,Default,Leo,0000,0000,0000,,I can't warp?
+Dialogue: 0,0:05:48.48,0:05:49.64,Default,Leo,0000,0000,0000,,Maris?
+Dialogue: 0,0:05:49.95,0:05:51.89,Default,Maris,0000,0000,0000,,I said you all will die.
+Dialogue: 0,0:05:52.52,0:05:57.02,Default,Kenji,0000,0000,0000,,Tsukuyomi and Susanoo's SDPs \Nhave been jammed. Updating positions.
+Dialogue: 0,0:06:09.73,0:06:13.66,Default,Kenji,0000,0000,0000,,Amaterasu, can you pull out \Nthe two units with your SDP?
+Dialogue: 0,0:06:14.51,0:06:17.25,Default,Sui,0000,0000,0000,,I'm trying, but my attempts are being blocked.
+Dialogue: 0,0:06:17.72,0:06:19.38,Default,Kenji,0000,0000,0000,,Azrael, fall back.
+Dialogue: 0,0:06:19.84,0:06:21.38,Default,Kenji,0000,0000,0000,,Render support to Susanoo and Tsukuyomi.
+Dialogue: 0,0:06:22.06,0:06:23.00,Default,Maya,0000,0000,0000,,Roger.
+Dialogue: 0,0:06:25.50,0:06:28.34,Default,Legato,0000,0000,0000,,I'll show you real fear!
+Dialogue: 0,0:06:40.98,0:06:43.56,Default,Legato,0000,0000,0000,,I'll destroy you with your own powers!
+Dialogue: 0,0:06:44.15,0:06:46.82,Default,Maya,0000,0000,0000,,System. Fallback meeting interference.
+Dialogue: 0,0:06:47.16,0:06:49.82,Default,Kenji,0000,0000,0000,,Shoot. Can't provide support.
+Dialogue: 0,0:06:49.82,0:06:53.24,Default,Kenji,0000,0000,0000,,Susanoo, Tsukuyomi, can you \Nwithdraw inside the boat's shield?
+Dialogue: 0,0:06:58.84,0:07:00.62,Default,Mimika,0000,0000,0000,,I'm afraid I'm a little busy!
+Dialogue: 0,0:07:03.00,0:07:06.25,Default,Leo,0000,0000,0000,,Same here. I'm taking down Maris!
+Dialogue: 0,0:07:10.99,0:07:13.30,Default,Kenji,0000,0000,0000,,That's insane. Sein, fall back and assist!
+Dialogue: 0,0:07:13.65,0:07:14.64,Default,Miwa,0000,0000,0000,,I'll go!
+Dialogue: 0,0:07:14.64,0:07:16.39,Default,Miwa,0000,0000,0000,,Soushi, you take over here.
+Dialogue: 0,0:07:16.39,0:07:18.89,Default,Soushi,0000,0000,0000,,Wait! If you're fighting Maris, \NI'm coming with!
+Dialogue: 0,0:07:19.31,0:07:20.97,Default,Miwa,0000,0000,0000,,That's not for you to decide!
+Dialogue: 0,0:07:21.95,0:07:22.97,Default,Selenoa,0000,0000,0000,,Miwa.
+Dialogue: 0,0:07:33.20,0:07:34.05,Default,Yumiko (Selenoa),0000,0000,0000,,Miwa...
+Dialogue: 0,0:07:39.75,0:07:41.52,Default,Yumiko,0000,0000,0000,,Come here, Miwa.
+Dialogue: 0,0:07:48.46,0:07:50.38,Default,Soushi,0000,0000,0000,,Miwa? What're you doing?
+Dialogue: 0,0:07:50.81,0:07:52.63,Default,Kenji,0000,0000,0000,,Crossing attack detected.
+Dialogue: 0,0:07:53.26,0:07:56.01,Default,Kenji,0000,0000,0000,,Initiating resist phase, Mind Block.
+Dialogue: 0,0:08:05.04,0:08:06.94,Default,Soushi,0000,0000,0000,,Miwa! Shake it off!
+Dialogue: 0,0:08:10.73,0:08:12.24,Default,Soushi,0000,0000,0000,,Show yourself, coward!
+Dialogue: 0,0:08:14.33,0:08:17.31,Default,Selenoa,0000,0000,0000,,I will remove your minds from your bodies.
+Dialogue: 0,0:08:17.91,0:08:19.41,Default,Selenoa,0000,0000,0000,,I won't hesitate this time.
+Dialogue: 0,0:08:19.96,0:08:22.01,Default,Kenji,0000,0000,0000,,She's counteracting the Mind Block.
+Dialogue: 0,0:08:23.17,0:08:25.67,Default,Kenji,0000,0000,0000,,They've gotten wise to our resist phase.
+Dialogue: 0,0:08:26.28,0:08:28.67,Default,Jeremy,0000,0000,0000,,Shields depleted! Taking fire port side!
+Dialogue: 0,0:08:29.13,0:08:32.65,Default,Ian,0000,0000,0000,,Enemy swarm dead ahead! Can't evade!
+Dialogue: 0,0:08:32.65,0:08:33.87,Default,Fumihiko,0000,0000,0000,,Maintain course.
+Dialogue: 0,0:08:34.37,0:08:36.34,Default,Fumihiko,0000,0000,0000,,There's no other way to break through.
+Dialogue: 0,0:08:47.47,0:08:48.15,Default,Maya,0000,0000,0000,,Our Boat!
+Dialogue: 0,0:08:52.23,0:08:53.84,Default,Legato,0000,0000,0000,,I won't let you defend it.
+Dialogue: 0,0:09:04.33,0:09:07.29,Default,Maris,0000,0000,0000,,He has no SDP! Stop him now!
+Dialogue: 0,0:09:36.74,0:09:38.19,Default,Leo,0000,0000,0000,,You're mine—
+Dialogue: 0,0:09:50.57,0:09:52.92,Default,Leo,0000,0000,0000,,I was this close to killing you.
+Dialogue: 0,0:09:52.92,0:09:55.92,Default,Maris,0000,0000,0000,,I didn't expect that... That was close.
+Dialogue: 0,0:10:00.30,0:10:01.18,Default,Mimika,0000,0000,0000,,Leo!
+Dialogue: 0,0:10:04.39,0:10:05.58,Default,Leo,0000,0000,0000,,Mikima...
+Dialogue: 0,0:10:09.08,0:10:11.90,Default,Mimika,0000,0000,0000,,I'm with you to the bitter end, Leo!
+Dialogue: 0,0:10:12.56,0:10:14.45,Default,Leo,0000,0000,0000,,Y-Yeah!
+Dialogue: 0,0:10:19.15,0:10:20.45,Default,Mimika,0000,0000,0000,,Can you still fight?
+Dialogue: 0,0:10:22.10,0:10:25.44,Default,Leo,0000,0000,0000,,I can at least take out this bunch.
+Dialogue: 0,0:10:27.39,0:10:28.97,Default,Soushi,0000,0000,0000,,You have to wake up, Miwa!
+Dialogue: 0,0:10:30.08,0:10:31.29,Default,Soushi,0000,0000,0000,,Guess it's up to me.
+Dialogue: 0,0:10:45.13,0:10:47.72,Default,Yumiko,0000,0000,0000,,Good girl... come to me...
+Dialogue: 0,0:10:52.29,0:10:53.31,Default,Yumiko,0000,0000,0000,,Soushi?
+Dialogue: 0,0:10:54.49,0:10:55.77,Default,Soushi,0000,0000,0000,,Shut up, you phony!
+Dialogue: 0,0:10:57.43,0:10:59.65,Default,Soushi,0000,0000,0000,,Wake up already!
+Dialogue: 0,0:11:00.72,0:11:02.99,Default,Miwa,0000,0000,0000,,O-Ow!
+Dialogue: 0,0:11:07.47,0:11:09.48,Default,Selenoa,0000,0000,0000,,They broke my link!
+Dialogue: 0,0:11:10.07,0:11:12.67,Default,Miwa,0000,0000,0000,,Don't talk to me looking like that!
+Dialogue: 0,0:11:19.03,0:11:21.43,Default,Soushi,0000,0000,0000,,You're more hardheaded than I took you for.
+Dialogue: 0,0:11:21.95,0:11:25.26,Default,Miwa,0000,0000,0000,,Jeez, why'd you do that? You jerk!
+Dialogue: 0,0:11:25.73,0:11:28.01,Default,Soushi,0000,0000,0000,,Get mad at our enemies, not me!
+Dialogue: 0,0:11:40.09,0:11:42.69,Default,Selenoa,0000,0000,0000,,That power was equal to that of a Mir.
+Dialogue: 0,0:11:43.07,0:11:45.15,Default,Selenoa,0000,0000,0000,,I could never subjugate it.
+Dialogue: 0,0:11:45.15,0:11:47.20,Default,Selenoa,0000,0000,0000,,But I bought us time.
+Dialogue: 0,0:11:48.62,0:11:50.84,Default,Kenji,0000,0000,0000,,Sein's Crossing cleared.
+Dialogue: 0,0:11:50.84,0:11:54.21,Default,Kenji,0000,0000,0000,,We're recovering Susanoo and Tsukuyomi \Nbefore the front swarm approaches.
+Dialogue: 0,0:11:54.59,0:11:56.93,Default,Leo,0000,0000,0000,,You won't make it in time, Doc.
+Dialogue: 0,0:11:56.93,0:11:57.88,Default,Kenji,0000,0000,0000,,What?
+Dialogue: 0,0:11:57.88,0:12:00.21,Default,Leo,0000,0000,0000,,We'll handle the bad guys over here.
+Dialogue: 0,0:12:01.72,0:12:02.81,Default,Kenji,0000,0000,0000,,You guys...
+Dialogue: 0,0:12:03.82,0:12:05.47,Default,Leo,0000,0000,0000,,Don't! Come back!
+Dialogue: 0,0:12:22.97,0:12:25.10,Default,Leo,0000,0000,0000,,We aren't going to survive this.
+Dialogue: 0,0:12:25.80,0:12:29.66,Default,Leo,0000,0000,0000,,We wanted to at least \Nbring back our units, sorry.
+Dialogue: 0,0:12:30.35,0:12:34.72,Default,Mimika,0000,0000,0000,,We don't want to get assimilated \Nand attack the island.
+Dialogue: 0,0:12:34.72,0:12:36.34,Default,Mimika,0000,0000,0000,,So we'll fight to the end.
+Dialogue: 0,0:12:37.08,0:12:40.84,Default,Mimika,0000,0000,0000,,We're able to live this long because of you.
+Dialogue: 0,0:12:40.84,0:12:42.37,Default,Mimika,0000,0000,0000,,Thank you very much.
+Dialogue: 0,0:12:42.37,0:12:44.59,Default,Kenji,0000,0000,0000,,You idiots! Comply with orders!
+Dialogue: 0,0:12:45.09,0:12:46.97,Default,Miwa,0000,0000,0000,,System, I'm heading to them!
+Dialogue: 0,0:12:46.97,0:12:50.09,Default,Soushi,0000,0000,0000,,No way! Not on my watch!
+Dialogue: 0,0:12:52.56,0:12:53.81,Default,Miwa,0000,0000,0000,,Soushi?
+Dialogue: 0,0:12:54.81,0:12:56.36,Default,Kenji,0000,0000,0000,,Updating positions.
+Dialogue: 0,0:12:56.36,0:13:00.57,Default,Kenji,0000,0000,0000,,Mark Nicht will assist Susanoo \Nand Tsukuyomi. All others stay put!
+Dialogue: 0,0:13:00.99,0:13:02.44,Default,Maya,0000,0000,0000,,He's sending Soushi in there?
+Dialogue: 0,0:13:03.04,0:13:05.57,Default,Sui,0000,0000,0000,,That's crazy! We might lose the Nicht too!
+Dialogue: 0,0:13:05.57,0:13:07.80,Default,Miwa,0000,0000,0000,,You're always doing your own thing!
+Dialogue: 0,0:13:07.80,0:13:11.37,Default,Miwa,0000,0000,0000,,If you don't save them, I'll be really mad!
+Dialogue: 0,0:13:14.34,0:13:17.75,Default,Leo,0000,0000,0000,,We better finish this before \Nour dumb trainee shows up.
+Dialogue: 0,0:13:18.45,0:13:22.96,Default,Mimika,0000,0000,0000,,I've always wanted to die \Nin the sea if I had a choice.
+Dialogue: 0,0:13:22.96,0:13:27.38,Default,Mimika,0000,0000,0000,,I also wanted to die together with you, Leo.
+Dialogue: 0,0:13:28.09,0:13:31.39,Default,Leo,0000,0000,0000,,We were always together. Even to the end.
+Dialogue: 0,0:13:32.94,0:13:33.80,Default,Mimika,0000,0000,0000,,Yeah.
+Dialogue: 0,0:13:42.42,0:13:43.40,Default,Mimika,0000,0000,0000,,Leo!
+Dialogue: 0,0:13:56.19,0:13:58.00,Default,Mimika,0000,0000,0000,,L... Leo...
+Dialogue: 0,0:13:59.98,0:14:01.18,Default,Mimika,0000,0000,0000,,Where are you?
+Dialogue: 0,0:14:02.62,0:14:04.96,Default,Voice,0000,0000,0000,,Fenrir activation confirmed.
+Dialogue: 0,0:14:09.40,0:14:10.92,Default,Leo,0000,0000,0000,,I'm right here.
+Dialogue: 0,0:14:10.92,0:14:12.76,Default,Voice,0000,0000,0000,,Fenrir activation confirmed.
+Dialogue: 0,0:14:17.67,0:14:18.85,Default,Leo,0000,0000,0000,,Mimika.
+Dialogue: 0,0:14:19.27,0:14:21.96,Default,Voice,0000,0000,0000,,Ten seconds to Fenrir execution.
+Dialogue: 0,0:14:22.27,0:14:26.15,Default,Soushi,0000,0000,0000,,Oh no you don't!
+Dialogue: 0,0:14:32.87,0:14:35.37,Default,Voice,0000,0000,0000,,Fenrir sequence canceled.
+Dialogue: 0,0:14:36.84,0:14:38.37,Default,Leo,0000,0000,0000,,You dumbass...
+Dialogue: 0,0:14:40.38,0:14:41.48,Default,Maris,0000,0000,0000,,Soushi?
+Dialogue: 0,0:14:42.87,0:14:44.06,Default,Leo,0000,0000,0000,,Soushi...
+Dialogue: 0,0:14:44.75,0:14:47.02,Default,Leo,0000,0000,0000,,Go ahead and assimilate us.
+Dialogue: 0,0:14:48.13,0:14:51.63,Default,Leo,0000,0000,0000,,Don't forget what we taught you.
+Dialogue: 0,0:14:53.30,0:14:56.81,Default,Soushi,0000,0000,0000,,I said that's not happening on my watch!
+Dialogue: 0,0:15:11.50,0:15:13.32,Default,Selenoa,0000,0000,0000,,It's that light again?
+Dialogue: 0,0:15:16.92,0:15:17.92,Default,Maris,0000,0000,0000,,What the?
+Dialogue: 0,0:15:18.46,0:15:19.83,Default,Maris,0000,0000,0000,,What is he trying to do?
+Dialogue: 0,0:15:23.48,0:15:26.28,Default,Soushi,0000,0000,0000,,Gobain program activate!
+Dialogue: 0,0:15:36.65,0:15:41.60,Default,Soushi,0000,0000,0000,,There's absolutely nothing \NKazuki Makabe can do...
+Dialogue: 0,0:15:42.43,0:15:45.12,Default,Soushi,0000,0000,0000,,that I can't do!
+Dialogue: 0,0:16:01.21,0:16:02.54,Default,Maris,0000,0000,0000,,No way...
+Dialogue: 0,0:16:02.54,0:16:04.58,Default,Maris,0000,0000,0000,,That's already a Salvator model.
+Dialogue: 0,0:16:04.58,0:16:06.75,Default,Maris,0000,0000,0000,,Is he trying to evolve it further?
+Dialogue: 0,0:16:26.56,0:16:28.65,Default,Old Soushi,0000,0000,0000,,I don't know your name.
+Dialogue: 0,0:16:31.28,0:16:33.15,Default,Old Soushi,0000,0000,0000,,My name is Soushi Minashiro.
+Dialogue: 0,0:16:34.69,0:16:36.02,Default,Soushi,0000,0000,0000,,Shut up!
+Dialogue: 0,0:16:36.02,0:16:37.78,Default,Soushi,0000,0000,0000,,That's supposed to be my name!
+Dialogue: 0,0:17:32.11,0:17:33.90,Default,Legato,0000,0000,0000,,Are you okay, Maris?
+Dialogue: 0,0:17:37.16,0:17:38.09,Default,Kazuki,0000,0000,0000,,Just made it.
+Dialogue: 0,0:17:41.65,0:17:43.57,Default,Jeremy,0000,0000,0000,,Attackers eliminated in droves!
+Dialogue: 0,0:17:43.57,0:17:46.05,Default,Jeremy,0000,0000,0000,,Mark Alles is cutting through the swarm!
+Dialogue: 0,0:17:46.47,0:17:47.60,Default,Jeremy,0000,0000,0000,,And approaching us!
+Dialogue: 0,0:17:47.99,0:17:50.48,Default,Fumihiko,0000,0000,0000,,Maintain course! Full speed ahead!
+Dialogue: 0,0:17:53.93,0:17:54.98,Default,Sui,0000,0000,0000,,Mark Alles!
+Dialogue: 0,0:17:57.16,0:17:58.29,Default,Maya,0000,0000,0000,,Kazuki...
+Dialogue: 0,0:18:00.91,0:18:01.87,Default,Kazuki,0000,0000,0000,,Soushi...
+Dialogue: 0,0:18:24.67,0:18:26.02,Default,Kazuki,0000,0000,0000,,Don't go there, Soushi.
+Dialogue: 0,0:18:26.55,0:18:28.02,Default,Soushi,0000,0000,0000,,Why are you here?
+Dialogue: 0,0:18:28.39,0:18:29.52,Default,Soushi,0000,0000,0000,,Lemme go!
+Dialogue: 0,0:18:35.18,0:18:36.32,Default,Soushi,0000,0000,0000,,Let me go...
+Dialogue: 0,0:18:40.48,0:18:42.53,Default,Kazuki,0000,0000,0000,,You have to lead us to a future.
+Dialogue: 0,0:18:43.59,0:18:45.39,Default,Kazuki,0000,0000,0000,,Let's go home, Soushi.
+Dialogue: 0,0:18:59.83,0:19:02.05,Default,Madeline,0000,0000,0000,,L Boat proceeding inside shield.
+Dialogue: 0,0:19:02.42,0:19:06.06,Default,Jinnai,0000,0000,0000,,Can't believe they survived \Nthat mess. What a miracle.
+Dialogue: 0,0:19:06.60,0:19:10.44,Default,Mizoguchi,0000,0000,0000,,On the other hand, \Nthey got us all trapped like rats.
+Dialogue: 0,0:19:16.48,0:19:19.65,On Top,Sign,0000,0000,0000,,The Next Day
+Dialogue: 0,0:19:25.66,0:19:29.41,On Top,Sign,0000,0000,0000,,Nishio Shop
+Dialogue: 0,0:19:26.38,0:19:29.41,Default,Soushi,0000,0000,0000,,You see? You gotta get angry to get anywhere.
+Dialogue: 0,0:19:29.73,0:19:32.67,Default,Miwa,0000,0000,0000,,How could I? I was too sad!
+Dialogue: 0,0:19:33.15,0:19:35.53,Default,Soushi,0000,0000,0000,,You need to show you're mad.
+Dialogue: 0,0:19:35.53,0:19:36.62,Default,Soushi,0000,0000,0000,,Am I right?
+Dialogue: 0,0:19:37.32,0:19:39.42,Default,Rina,0000,0000,0000,,I'm waiting for a phone call.
+Dialogue: 0,0:19:39.73,0:19:42.68,Default,Miwa,0000,0000,0000,,A phone call? From who?
+Dialogue: 0,0:19:42.96,0:19:46.05,Default,Rina,0000,0000,0000,,Sui tells me news about the island.
+Dialogue: 0,0:19:46.05,0:19:48.01,Default,Rina,0000,0000,0000,,I have to wait here for his calls.
+Dialogue: 0,0:19:55.47,0:19:57.82,Default,Soushi,0000,0000,0000,,You were with me just now, weren't you?
+Dialogue: 0,0:19:58.38,0:20:00.41,Default,Miwa,0000,0000,0000,,That was Tatsumiya Island, but it's not.
+Dialogue: 0,0:20:00.99,0:20:02.57,Default,Miwa,0000,0000,0000,,Someone made that place.
+Dialogue: 0,0:20:03.19,0:20:04.45,Default,Soushi,0000,0000,0000,,It's the phone.
+Dialogue: 0,0:20:04.45,0:20:05.18,Default,Miwa,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:06.38,0:20:08.45,Default,Soushi,0000,0000,0000,,She said she's waiting for a phone call.
+Dialogue: 0,0:20:12.91,0:20:14.10,Default,Soushi,0000,0000,0000,,Are they really...?
+Dialogue: 0,0:20:14.10,0:20:15.54,Default,Miwa,0000,0000,0000,,I think so too.
+Dialogue: 0,0:20:15.54,0:20:17.00,Default,Soushi,0000,0000,0000,,Don't read my mind.
+Dialogue: 0,0:20:17.00,0:20:18.62,Default,Miwa,0000,0000,0000,,But I didn't.
+Dialogue: 0,0:20:18.62,0:20:21.92,Default,Soushi,0000,0000,0000,,Whatever. Let's check it out... Oh?
+Dialogue: 0,0:20:23.18,0:20:24.35,Default,Soushi,0000,0000,0000,,The battle!
+Dialogue: 0,0:20:24.85,0:20:26.43,Default,Soushi,0000,0000,0000,,What happened to Leo and Mimika?
+Dialogue: 0,0:20:37.10,0:20:38.44,Default,Soushi,0000,0000,0000,,Assimilation phenomena...
+Dialogue: 0,0:20:39.18,0:20:40.45,Default,Soushi,0000,0000,0000,,And terminal cases?
+Dialogue: 0,0:20:41.59,0:20:45.09,Default,Miwa,0000,0000,0000,,But they said there's a chance they'll recover.
+Dialogue: 0,0:20:45.60,0:20:47.45,Default,Miwa,0000,0000,0000,,Because you made it on time.
+Dialogue: 0,0:20:47.45,0:20:50.20,Default,Soushi,0000,0000,0000,,This still doesn't make you mad?
+Dialogue: 0,0:20:51.84,0:20:53.48,Default,Soushi,0000,0000,0000,,I want them to pay!
+Dialogue: 0,0:20:54.16,0:20:58.92,Default,Soushi,0000,0000,0000,,I'll make sure Maris pays for what he's done!
+Dialogue: 0,0:21:05.10,0:21:06.93,Default,Jeremy,0000,0000,0000,,Our adversaries have completely \Nencircled our island.
+Dialogue: 0,0:21:07.60,0:21:10.68,Default,Jeremy,0000,0000,0000,,The shields and Ashoka \Nare both steadily losing power.
+Dialogue: 0,0:21:11.43,0:21:13.71,Default,Sui,0000,0000,0000,,They'll know our next moves \Nno matter how we respond.
+Dialogue: 0,0:21:14.55,0:21:18.02,Default,Sui,0000,0000,0000,,We may need to call the \NNeo UN's rescue team after all.
+Dialogue: 0,0:21:18.42,0:21:21.38,Default,Mizoguchi,0000,0000,0000,,Meaning we only save Soushi, Miwa-chan, and Ruvi.
+Dialogue: 0,0:21:21.38,0:21:24.61,Default,Mizuguchi,0000,0000,0000,,While the rest of us go down fighting \Nwith the island, I suppose.
+Dialogue: 0,0:21:26.04,0:21:28.41,Default,Miwa,0000,0000,0000,,We don't want to be \Nthe only ones getting saved.
+Dialogue: 0,0:21:28.86,0:21:30.58,Default,Soushi,0000,0000,0000,,And you don't need to anyway.
+Dialogue: 0,0:21:31.11,0:21:33.28,Default,Soushi,0000,0000,0000,,We figured out how our enemy is tailing us.
+Dialogue: 0,0:21:40.13,0:21:43.34,Default,Sui,0000,0000,0000,,They were gathering intel... through Rina?
+Dialogue: 0,0:21:43.34,0:21:45.22,Default,Fumihiko,0000,0000,0000,,This is near-inexplicable.
+Dialogue: 0,0:21:45.77,0:21:49.68,Default,Sui,0000,0000,0000,,Two of our most powerful \NEsperantos say it's true.
+Dialogue: 0,0:21:50.23,0:21:51.68,Default,Sui,0000,0000,0000,,I believe them.
+Dialogue: 0,0:21:52.68,0:21:54.16,Default,Sui,0000,0000,0000,,What have I done?
+Dialogue: 0,0:21:54.69,0:21:56.68,Default,Sui,0000,0000,0000,,I put our island in danger...
+Dialogue: 0,0:21:57.03,0:21:59.08,Default,Soushi,0000,0000,0000,,But this is an opportunity.
+Dialogue: 0,0:21:59.08,0:22:02.60,Default,Sui,0000,0000,0000,,I know. We can use this against them...
+Dialogue: 0,0:22:02.60,0:22:04.19,Default,Soushi,0000,0000,0000,,It's not just that.
+Dialogue: 0,0:22:04.67,0:22:08.20,Default,Soushi,0000,0000,0000,,Remember what Maris said? \NThey can relocate minds.
+Dialogue: 0,0:22:10.83,0:22:14.45,Default,Miwa,0000,0000,0000,,I'm sure Rina will wake up again \Nif she gets her mind back.
+Dialogue: 0,0:22:28.64,0:22:30.21,Default,Sui,0000,0000,0000,,I'll follow your lead.
+Dialogue: 0,0:22:31.07,0:22:32.70,Default,Sui,0000,0000,0000,,Please tell me what to do.
+Dialogue: 0,0:22:38.77,0:22:41.12,Default,Saki,0000,0000,0000,,Did we really find out how we're being tracked?
+Dialogue: 0,0:22:41.56,0:22:44.46,Default,Mizoguchi,0000,0000,0000,,Yeah. Soushi and Miwa-chan figured it out.
+Dialogue: 0,0:22:51.32,0:22:54.08,Default,Soushi,0000,0000,0000,,I'm not telling you if you don't apologize.
+Dialogue: 0,0:22:59.80,0:23:01.71,Default,Soushi,0000,0000,0000,,What are you doing? Put me down!
+Dialogue: 0,0:23:02.06,0:23:05.13,Default,Jinnai,0000,0000,0000,,Sorry, all right? Now spill the beans.
+Dialogue: 0,0:23:05.69,0:23:07.55,Default,Soushi,0000,0000,0000,,You're not sorry at all!
+Dialogue: 0,0:23:08.31,0:23:10.24,Default,Soushi,0000,0000,0000,,Put me down already!
+Dialogue: 0,0:23:10.24,0:23:11.58,Default,Soushi,0000,0000,0000,,Put me down!
+Dialogue: 0,0:23:11.58,0:23:14.05,Default,Fumihiko,0000,0000,0000,,Can it serve as an enemy blind spot?
+Dialogue: 0,0:23:12.75,0:23:14.73,On Top,Soushi {overlap},0000,0000,0000,,Will you quit it?
+Dialogue: 0,0:23:14.37,0:23:16.88,Default,Mizoguchi,0000,0000,0000,,Long as they don't know their secret's blown.
+Dialogue: 0,0:23:15.35,0:23:20.05,On Top,Soushi {overlap},0000,0000,0000,,For crying out loud! Stop it!
+Dialogue: 0,0:23:17.26,0:23:22.31,Default,Sui,0000,0000,0000,,It's a gamble, but with much \Nbetter odds than before.
+Dialogue: 0,0:23:22.31,0:23:24.05,Default,Soushi,0000,0000,0000,,Put me down!
+Dialogue: 0,0:23:24.05,0:23:24.97,Default,Fumihiko,0000,0000,0000,,Listen up, everyone.
+Dialogue: 0,0:23:27.64,0:23:29.32,Default,Fumihiko,0000,0000,0000,,We've finally found a way out.
+Dialogue: 0,0:23:29.84,0:23:34.21,Default,Fumihiko,0000,0000,0000,,From here on, we'll commit all of Alvis' resources to a counteroffensive.
+Dialogue: 0,0:25:08.50,0:25:17.01,On Top,Sign,0000,0000,0000,,Episode 10: The Storm Cometh
+Dialogue: 0,0:25:09.29,0:25:12.67,Default,Ruvi,0000,0000,0000,,Next time, on {\i1}Fafner in the Azure: The Beyond.{\i0}.
+Dialogue: 0,0:25:12.67,0:25:16.04,Default,Ruvi,0000,0000,0000,,Episode 10: The Storm Cometh
+

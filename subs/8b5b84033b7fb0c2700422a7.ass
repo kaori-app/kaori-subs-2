@@ -1,0 +1,347 @@
+[Script Info]
+Title: SubsWhen
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,4,1.5,2,135,135,75,1
+Style: Signs,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,135,135,75,1
+Style: OP,Gandhi Sans,74,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,135,135,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:31.56,0:00:36.69,Signs,,0,0,0,,Parental guidance is advised \Nfor children under the age of 13
+Dialogue: 0,0:01:02.39,0:01:06.78,Signs,,0,0,0,,{\an8}(Lin)
+Dialogue: 0,0:01:07.22,0:01:09.36,Signs,,0,0,0,,{\an8}(Shentu Yuanshu)
+Dialogue: 0,0:01:13.56,0:01:15.94,Signs,,0,0,0,,{\an8}(Wenren Yixuan)
+Dialogue: 0,0:01:49.43,0:01:51.82,Signs,,0,0,0,,{\an8}(Qilin)
+Dialogue: 0,0:03:23.35,0:03:26.15,Signs,,0,0,0,,{\an8}(Shentu Yuanshu)
+Dialogue: 0,0:03:36.64,0:03:38.57,Signs,,0,0,0,,{\an8}(Earth Elemental)
+Dialogue: 0,0:03:39.39,0:03:41.98,Signs,,0,0,0,,{\an8}(Wood Elemental)
+Dialogue: 0,0:04:02.89,0:04:05.48,Signs,,0,0,0,,{\an8}(Metal Elemental)
+Dialogue: 0,0:07:13.89,0:07:19.53,Signs,,0,0,0,,Episode 1 \NFlame in Exile
+Dialogue: 0,0:07:52.26,0:07:55.69,Signs,,0,0,0,,{\an8}(Shan Po)
+Dialogue: 0,0:08:05.10,0:08:07.53,Signs,,0,0,0,,{\an8}(Su Xiao'an)
+Dialogue: 0,0:08:39.39,0:08:42.32,Signs,,0,0,0,,{\an8}(Qu Huang)
+Dialogue: 0,0:08:43.85,0:08:46.78,Signs,,0,0,0,,{\an8}(Hua Liu)
+Dialogue: 0,0:09:00.56,0:09:05.53,Signs,,0,0,0,,{\an8}(Teahouse)
+Dialogue: 0,0:09:49.06,0:09:51.98,Signs,,0,0,0,,{\an8}(Cheng Si Apothecary)
+Dialogue: 0,0:10:04.14,0:10:06.57,Signs,,0,0,0,,{\an8}(Shan Zi)
+Dialogue: 0,0:10:39.89,0:10:42.98,Signs,,0,0,0,,{\an8}(Bai Yi)
+Dialogue: 0,0:26:54.31,0:26:57.73,Signs,,0,0,0,,{\an8}(Shui Guan)
+Dialogue: 0,0:05:35.39,0:05:37.35,OP,,0,0,0,,The wind reveals the tracks of men
+Dialogue: 0,0:05:37.35,0:05:39.53,OP,,0,0,0,,The forest hides the trails of beasts
+Dialogue: 0,0:05:39.53,0:05:41.47,OP,,0,0,0,,The fire draws chaos from demons
+Dialogue: 0,0:05:41.47,0:05:43.47,OP,,0,0,0,,The mountain grants life to spirits
+Dialogue: 0,0:05:43.47,0:05:45.56,OP,,0,0,0,,The dawn preaches inaction
+Dialogue: 0,0:05:45.56,0:05:47.56,OP,,0,0,0,,The bell rouses every being
+Dialogue: 0,0:05:47.56,0:05:49.60,OP,,0,0,0,,The dusk instills selflessness
+Dialogue: 0,0:05:49.60,0:05:51.65,OP,,0,0,0,,The drum guides lost souls home
+Dialogue: 0,0:05:52.97,0:05:55.31,OP,,0,0,0,,The fog awakens men from slumber
+Dialogue: 0,0:05:55.31,0:05:59.11,OP,,0,0,0,,The hill lets the clouds soar free
+Dialogue: 0,0:05:59.93,0:06:04.06,OP,,0,0,0,,The five virtues form the circle of life
+Dialogue: 0,0:06:04.06,0:06:08.53,OP,,0,0,0,,The elements may lead men astray
+Dialogue: 0,0:06:23.83,0:06:25.83,OP,,0,0,0,,Morality separates good and evil
+Dialogue: 0,0:06:25.83,0:06:27.87,OP,,0,0,0,,Quotes from Zen are no mortal words
+Dialogue: 0,0:06:27.87,0:06:30.06,OP,,0,0,0,,Heaven and earth rule without favor
+Dialogue: 0,0:06:30.06,0:06:32.01,OP,,0,0,0,,Passions of men are but a joke
+Dialogue: 0,0:06:32.01,0:06:34.01,OP,,0,0,0,,All living things are formless
+Dialogue: 0,0:06:34.01,0:06:36.26,OP,,0,0,0,,All living beings are powerless
+Dialogue: 0,0:06:36.26,0:06:37.89,OP,,0,0,0,,Mother Nature is senseless
+Dialogue: 0,0:06:37.89,0:06:39.97,OP,,0,0,0,,The possibilities are endless
+Dialogue: 0,0:06:39.97,0:06:46.61,OP,,0,0,0,,Wiping out evil in the name of justice
+Dialogue: 0,0:06:48.06,0:06:55.73,OP,,0,0,0,,Letting the stars above be the final judge
+Dialogue: 0,0:01:02.90,0:01:06.98,Default,,0,0,0,,G-Get away from here, you two.
+Dialogue: 0,0:01:07.72,0:01:09.40,Default,,0,0,0,,You should get some rest.
+Dialogue: 0,0:01:52.64,0:01:54.82,Default,,0,0,0,,I-It's too late.
+Dialogue: 0,0:01:56.22,0:01:57.82,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:01:58.68,0:02:00.78,Default,,0,0,0,,You've got something I want.
+Dialogue: 0,0:02:02.76,0:02:04.78,Default,,0,0,0,,Intriguing.
+Dialogue: 0,0:02:30.93,0:02:32.48,Default,,0,0,0,,Too slow.
+Dialogue: 0,0:02:43.72,0:02:46.19,Default,,0,0,0,,Flame Burst!
+Dialogue: 0,0:03:23.31,0:03:25.00,Default,,0,0,0,,What a mess.
+Dialogue: 0,0:03:26.76,0:03:30.78,Default,,0,0,0,,Why are you here? \NThis is none of your business.
+Dialogue: 0,0:03:33.56,0:03:35.53,Default,,0,0,0,,Why's the Great Divine Shield open?
+Dialogue: 0,0:03:36.61,0:03:38.78,Default,,0,0,0,,Did you do that, Flame Bro?
+Dialogue: 0,0:03:39.89,0:03:43.15,Default,,0,0,0,,You little brat. \NWhat have you gotten us into?
+Dialogue: 0,0:03:43.81,0:03:45.98,Default,,0,0,0,,{\i1}They've made it in time.
+Dialogue: 0,0:03:52.64,0:03:53.82,Default,,0,0,0,,{\i1}That's...?
+Dialogue: 0,0:04:02.72,0:04:06.48,Default,,0,0,0,,If the Shield's open, \Nthen we'll seal it again.
+Dialogue: 0,0:04:15.81,0:04:16.86,Default,,0,0,0,,Xuan!
+Dialogue: 0,0:04:36.85,0:04:38.36,Default,,0,0,0,,Lin!
+Dialogue: 0,0:04:41.43,0:04:43.48,Default,,0,0,0,,Let go of Yuanshu!
+Dialogue: 0,0:04:45.18,0:04:45.86,Default,,0,0,0,,Brother!
+Dialogue: 0,0:05:04.31,0:05:08.14,Default,,0,0,0,,Fire Elemental, you recklessly \Nopened the Divine Shield.
+Dialogue: 0,0:05:08.14,0:05:12.94,Default,,0,0,0,,Now my son has gone missing, \Nand the Demon Realm will plunge into chaos.
+Dialogue: 0,0:05:12.94,0:05:18.36,Default,,0,0,0,,Bring back my son, \Nthen I shall let your family go.
+Dialogue: 0,0:05:18.36,0:05:20.65,Default,,0,0,0,,Yuanshu!
+Dialogue: 0,0:05:20.65,0:05:22.15,Default,,0,0,0,,Brother!
+Dialogue: 0,0:05:22.15,0:05:23.28,Default,,0,0,0,,Lin!
+Dialogue: 0,0:07:50.76,0:07:51.69,Default,,0,0,0,,Shan Po!
+Dialogue: 0,0:07:54.22,0:07:55.90,Default,,0,0,0,,You're early today.
+Dialogue: 0,0:07:56.47,0:07:59.69,Default,,0,0,0,,Yep, I got these from some \Nnew spots I found yesterday!
+Dialogue: 0,0:08:00.31,0:08:02.28,Default,,0,0,0,,Put it down and take a break.
+Dialogue: 0,0:08:02.28,0:08:04.68,Default,,0,0,0,,I'm almost done with this one.
+Dialogue: 0,0:08:04.68,0:08:06.86,Default,,0,0,0,,You can take that one to your father.
+Dialogue: 0,0:08:10.56,0:08:11.40,Default,,0,0,0,,I'm off!
+Dialogue: 0,0:08:11.40,0:08:14.57,Default,,0,0,0,,Slow down, or you might trip!
+Dialogue: 0,0:08:15.01,0:08:16.23,Default,,0,0,0,,Got it!
+Dialogue: 0,0:08:18.68,0:08:20.19,Default,,0,0,0,,{\i1}This child...
+Dialogue: 0,0:08:36.76,0:08:41.07,Default,,0,0,0,,I've been feeling a lot better \Nafter taking this medicine.
+Dialogue: 0,0:08:42.81,0:08:47.03,Default,,0,0,0,,Same, it has helped \Nreduce my chronic leg pain.
+Dialogue: 0,0:08:47.03,0:08:49.19,Default,,0,0,0,,It's quite miraculous.
+Dialogue: 0,0:08:50.56,0:08:54.69,Default,,0,0,0,,It has also boosted my kidneys \Nand you-know-what.
+Dialogue: 0,0:08:57.31,0:09:00.53,Default,,0,0,0,,No wonder I could never \Nfind you after nightfall.
+Dialogue: 0,0:09:00.53,0:09:02.57,Default,,0,0,0,,You've got me there!
+Dialogue: 0,0:09:10.35,0:09:14.57,Default,,0,0,0,,Hey, Xiao'an, where did you get all those herbs from at this hour?
+Dialogue: 0,0:09:15.47,0:09:17.57,Default,,0,0,0,,Morning! I went to the back mountain!
+Dialogue: 0,0:09:18.26,0:09:20.48,Default,,0,0,0,,The back mountain? \NThat's dangerous.
+Dialogue: 0,0:09:20.48,0:09:24.32,Default,,0,0,0,,Let me check your pulse \Nand give you a physical later.
+Dialogue: 0,0:09:24.32,0:09:26.03,Default,,0,0,0,,I'm good, thanks, Sixth Uncle!
+Dialogue: 0,0:09:26.03,0:09:28.94,Default,,0,0,0,,You old perv! \NShe's the daughter of Third Brother!
+Dialogue: 0,0:09:28.94,0:09:30.36,Default,,0,0,0,,Cut it out!
+Dialogue: 0,0:09:30.36,0:09:33.98,Default,,0,0,0,,That girl is the perfect fit for my son!
+Dialogue: 0,0:09:33.98,0:09:34.98,Default,,0,0,0,,Your son?
+Dialogue: 0,0:09:36.76,0:09:38.07,Default,,0,0,0,,What are you laughing at?
+Dialogue: 0,0:09:38.07,0:09:39.36,Default,,0,0,0,,What's wrong with my son?
+Dialogue: 0,0:09:39.36,0:09:41.94,Default,,0,0,0,,He's got my skills \Nand my handsome face.
+Dialogue: 0,0:09:42.39,0:09:43.53,Default,,0,0,0,,It's about time.
+Dialogue: 0,0:09:43.53,0:09:44.94,Default,,0,0,0,,I gotta go collect rent.
+Dialogue: 0,0:10:07.64,0:10:09.78,Default,,0,0,0,,Fifth Uncle, these are the herbs for today.
+Dialogue: 0,0:10:11.14,0:10:11.90,Default,,0,0,0,,Not bad.
+Dialogue: 0,0:10:11.90,0:10:13.19,Default,,0,0,0,,Quite a variety.
+Dialogue: 0,0:10:13.19,0:10:14.48,Default,,0,0,0,,You did good this time.
+Dialogue: 0,0:10:14.48,0:10:15.86,Default,,0,0,0,,Thanks, Fifth Uncle!
+Dialogue: 0,0:10:15.86,0:10:17.94,Default,,0,0,0,,Is my dad in the inner hall?
+Dialogue: 0,0:10:17.94,0:10:20.61,Default,,0,0,0,,He just treated three patients, \Nso he should be free.
+Dialogue: 0,0:10:20.61,0:10:21.44,Default,,0,0,0,,Okay!
+Dialogue: 0,0:10:28.31,0:10:29.48,Default,,0,0,0,,That hurts.
+Dialogue: 0,0:10:31.60,0:10:35.40,Default,,0,0,0,,You're always so reckless. \NYou've disturbed the qi in this medicine.
+Dialogue: 0,0:10:36.97,0:10:39.69,Default,,0,0,0,,Didn't I say that the inner hall \Nis a forbidden place?
+Dialogue: 0,0:10:39.69,0:10:43.15,Default,,0,0,0,,You are not to enter \Nwithout my permission.
+Dialogue: 0,0:10:44.43,0:10:45.94,Default,,0,0,0,,I'm sorry, dad.
+Dialogue: 0,0:10:45.94,0:10:47.78,Default,,0,0,0,,Are you hurt?
+Dialogue: 0,0:10:47.78,0:10:48.78,Default,,0,0,0,,Not at all.
+Dialogue: 0,0:10:49.22,0:10:50.28,Default,,0,0,0,,Why are you here?
+Dialogue: 0,0:10:51.64,0:10:53.61,Default,,0,0,0,,Take care of this.
+Dialogue: 0,0:10:54.43,0:10:56.57,Default,,0,0,0,,Shan Po has a heap of herbs to sort through.
+Dialogue: 0,0:10:56.57,0:10:58.48,Default,,0,0,0,,She's been good to me since I was small,
+Dialogue: 0,0:10:58.48,0:11:00.82,Default,,0,0,0,,and her leg pain has flared up again recently.
+Dialogue: 0,0:11:00.82,0:11:03.78,Default,,0,0,0,,So I want to stay at her place and help out.
+Dialogue: 0,0:11:03.78,0:11:04.57,Default,,0,0,0,,Can I?
+Dialogue: 0,0:11:07.14,0:11:10.11,Default,,0,0,0,,That's fine. It's good that \Nyou show concern for your elders.
+Dialogue: 0,0:11:10.60,0:11:11.44,Default,,0,0,0,,Thanks, dad!
+Dialogue: 0,0:11:12.35,0:11:13.28,Default,,0,0,0,,Wait.
+Dialogue: 0,0:11:13.72,0:11:17.53,Default,,0,0,0,,You have to take responsibility \Nfor the broken gallipot.
+Dialogue: 0,0:11:17.53,0:11:19.31,Default,,0,0,0,,Um, well...
+Dialogue: 0,0:11:19.31,0:11:22.11,Default,,0,0,0,,Drunkard Zhang lives in the back mountain.
+Dialogue: 0,0:11:22.11,0:11:24.82,Default,,0,0,0,,He made all of my gallipots.
+Dialogue: 0,0:11:24.82,0:11:26.90,Default,,0,0,0,,It's about time to pick up another batch.
+Dialogue: 0,0:11:26.90,0:11:29.53,Default,,0,0,0,,I'd like you to retrieve them in my stead.
+Dialogue: 0,0:11:29.53,0:11:31.15,Default,,0,0,0,,No problem! You can count on me!
+Dialogue: 0,0:11:31.97,0:11:35.23,Default,,0,0,0,,Beware of the forked paths \Nand the miasma buildup after dark.
+Dialogue: 0,0:11:35.23,0:11:36.57,Default,,0,0,0,,Return swiftly.
+Dialogue: 0,0:11:39.39,0:11:41.90,Default,,0,0,0,,Don't worry! \NI'll get them without a hitch!
+Dialogue: 0,0:11:44.01,0:11:46.31,Default,,0,0,0,,Bring Shan Po here.
+Dialogue: 0,0:11:46.31,0:11:47.19,Default,,0,0,0,,Yes.
+Dialogue: 0,0:12:32.72,0:12:35.11,Default,,0,0,0,,{\i1}Do people really live all the way out here?
+Dialogue: 0,0:12:35.11,0:12:37.19,Default,,0,0,0,,{\i1}I could easily get lost if I'm not careful.
+Dialogue: 0,0:12:39.39,0:12:40.23,Default,,0,0,0,,{\i1}Drunkard Zhang?
+Dialogue: 0,0:12:42.97,0:12:45.61,Default,,0,0,0,,{\i1}There are three of them?
+Dialogue: 0,0:12:47.65,0:12:48.48,Default,,0,0,0,,{\i1}This isn't right.
+Dialogue: 0,0:12:54.26,0:12:55.61,Default,,0,0,0,,Excuse me,
+Dialogue: 0,0:12:56.39,0:13:00.28,Default,,0,0,0,,is there a village nearby?
+Dialogue: 0,0:13:03.97,0:13:07.57,Default,,0,0,0,,The three of us have traveled a long way here.
+Dialogue: 0,0:13:07.57,0:13:09.19,Default,,0,0,0,,We are exhausted.
+Dialogue: 0,0:13:09.19,0:13:12.90,Default,,0,0,0,,So we would like to find a place to rest for the night.
+Dialogue: 0,0:13:16.14,0:13:17.48,Default,,0,0,0,,May I ask...
+Dialogue: 0,0:13:18.60,0:13:22.36,Default,,0,0,0,,Continue straight for 3 km, go left at the banyan tree for 10 km, go right after the mountain creek for 5 km,
+Dialogue: 0,0:13:22.36,0:13:24.07,Default,,0,0,0,,cross the bridge, cross the stream, go around the pond, go over the hill,
+Dialogue: 0,0:13:24.07,0:13:25.86,Default,,0,0,0,,and our village is right at the end there!
+Dialogue: 0,0:13:25.86,0:13:27.94,Default,,0,0,0,,Yep! That's it!
+Dialogue: 0,0:13:32.64,0:13:33.53,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:13:35.31,0:13:36.44,Default,,0,0,0,,{\i1}They believed that?!
+Dialogue: 0,0:13:41.64,0:13:43.23,Default,,0,0,0,,{\i1}Those three were such weirdos.
+Dialogue: 0,0:13:43.23,0:13:44.94,Default,,0,0,0,,{\i1}Thank goodness, my silver is safe.
+Dialogue: 0,0:13:55.85,0:13:57.57,Default,,0,0,0,,{\i1}Wh-Where am I?
+Dialogue: 0,0:13:59.01,0:14:00.82,Default,,0,0,0,,I'm lost?!
+Dialogue: 0,0:14:06.89,0:14:11.28,Default,,0,0,0,,"Sacred Fog Hill"?
+Dialogue: 0,0:14:33.26,0:14:34.69,Default,,0,0,0,,What was that?
+Dialogue: 0,0:15:20.51,0:15:22.73,Default,,0,0,0,,Die, you perv!
+Dialogue: 0,0:15:47.06,0:15:48.23,Default,,0,0,0,,Third Brother.
+Dialogue: 0,0:15:52.18,0:15:54.28,Default,,0,0,0,,Third Brother, what is it?
+Dialogue: 0,0:15:56.72,0:15:58.82,Default,,0,0,0,,The Elixir Pills have run out again.
+Dialogue: 0,0:15:59.76,0:16:02.23,Default,,0,0,0,,Big Brother wants us to send some more.
+Dialogue: 0,0:16:02.23,0:16:03.23,Default,,0,0,0,,What?!
+Dialogue: 0,0:16:03.23,0:16:05.78,Default,,0,0,0,,We just delivered a batch the other day!
+Dialogue: 0,0:16:05.78,0:16:08.23,Default,,0,0,0,,Make another trip with Seventh Brother.
+Dialogue: 0,0:16:08.89,0:16:10.28,Default,,0,0,0,,But...
+Dialogue: 0,0:16:10.89,0:16:12.57,Default,,0,0,0,,This is not up for discussion.
+Dialogue: 0,0:16:12.57,0:16:15.73,Default,,0,0,0,,Big Brother is doing this \Nfor the prosperity of our village.
+Dialogue: 0,0:16:16.60,0:16:19.28,Default,,0,0,0,,All we want is a better life.
+Dialogue: 0,0:16:19.28,0:16:20.11,Default,,0,0,0,,That's—
+Dialogue: 0,0:16:20.11,0:16:21.90,Default,,0,0,0,,Sixth Brother, let's go!
+Dialogue: 0,0:16:29.51,0:16:32.40,Default,,0,0,0,,It's always the two of us \Ndoing the tedious work,
+Dialogue: 0,0:16:32.40,0:16:36.15,Default,,0,0,0,,while all of them just \Ndrink tea and count money!
+Dialogue: 0,0:16:36.15,0:16:38.65,Default,,0,0,0,,Keep it down, \Nor Third Brother may hear you.
+Dialogue: 0,0:16:38.65,0:16:39.90,Default,,0,0,0,,I don't care!
+Dialogue: 0,0:16:39.90,0:16:40.65,Default,,0,0,0,,I'm not scared!
+Dialogue: 0,0:16:40.65,0:16:41.69,Default,,0,0,0,,And you!
+Dialogue: 0,0:16:41.69,0:16:45.19,Default,,0,0,0,,Your coffer can't hold any more gold, \Nyet you keep looking for more!
+Dialogue: 0,0:16:50.31,0:16:52.19,Default,,0,0,0,,Getting peeked on and beaten up...
+Dialogue: 0,0:16:52.19,0:16:54.11,Default,,0,0,0,,That's a first for me.
+Dialogue: 0,0:16:55.31,0:16:56.48,Default,,0,0,0,,I'm so sorry!
+Dialogue: 0,0:16:57.01,0:16:58.40,Default,,0,0,0,,And you!
+Dialogue: 0,0:16:58.40,0:17:00.69,Default,,0,0,0,,You'll be a braised duck \Nif you run off again!
+Dialogue: 0,0:17:01.97,0:17:03.94,Default,,0,0,0,,This is a first for me too.
+Dialogue: 0,0:17:06.60,0:17:08.48,Default,,0,0,0,,Why are you here by yourself?
+Dialogue: 0,0:17:09.76,0:17:11.28,Default,,0,0,0,,What time is it now?
+Dialogue: 0,0:17:11.28,0:17:12.40,Default,,0,0,0,,Just past four.
+Dialogue: 0,0:17:12.40,0:17:16.36,Default,,0,0,0,,Crap! My dad sent me here to \Npick up gallipots from Drunkard Zhang!
+Dialogue: 0,0:17:16.36,0:17:19.23,Default,,0,0,0,,There's no way I can get back \Nto the village before dark.
+Dialogue: 0,0:17:20.31,0:17:21.41,Default,,0,0,0,,What a coincidence.
+Dialogue: 0,0:17:21.41,0:17:23.19,Default,,0,0,0,,You're looking for that old man?
+Dialogue: 0,0:17:23.19,0:17:24.36,Default,,0,0,0,,I know a shortcut.
+Dialogue: 0,0:17:24.36,0:17:26.73,Default,,0,0,0,,You'll be back to your village before dark.
+Dialogue: 0,0:17:27.22,0:17:28.36,Default,,0,0,0,,Really?
+Dialogue: 0,0:17:28.36,0:17:29.73,Default,,0,0,0,,But we just met.
+Dialogue: 0,0:17:29.73,0:17:30.94,Default,,0,0,0,,Why should I trust you?
+Dialogue: 0,0:17:31.97,0:17:33.23,Default,,0,0,0,,You can beat me in a fight.
+Dialogue: 0,0:17:34.22,0:17:36.28,Default,,0,0,0,,Fair enough. Let's go then.
+Dialogue: 0,0:17:38.26,0:17:39.23,Default,,0,0,0,,{\i1}She believed that?!
+Dialogue: 0,0:17:43.39,0:17:47.76,Default,,0,0,0,,Oh right, what does "Sacred Fog Hill" \Nwritten on that stone slab mean?
+Dialogue: 0,0:17:47.76,0:17:49.15,Default,,0,0,0,,You don't know?
+Dialogue: 0,0:17:49.15,0:17:50.61,Default,,0,0,0,,Well, buy a duck first.
+Dialogue: 0,0:17:51.85,0:17:53.57,Default,,0,0,0,,These ducks exercise every day!
+Dialogue: 0,0:17:53.57,0:17:55.23,Default,,0,0,0,,They're super healthy and plump!
+Dialogue: 0,0:17:55.23,0:17:56.86,Default,,0,0,0,,Steam 'em, fry 'em, grill 'em, roast 'em,
+Dialogue: 0,0:17:56.86,0:18:00.48,Default,,0,0,0,,no matter how you cook 'em, \Nthey'll be the finest delicacies!
+Dialogue: 0,0:18:02.01,0:18:04.15,Default,,0,0,0,,If I'm happy with your explanation,
+Dialogue: 0,0:18:04.15,0:18:05.73,Default,,0,0,0,,I'll consider buying one.
+Dialogue: 0,0:18:07.64,0:18:09.65,Default,,0,0,0,,It was a long, long time ago.
+Dialogue: 0,0:18:10.31,0:18:14.19,Default,,0,0,0,,The Sacred Fog Hill was home \Nto many vicious demons.
+Dialogue: 0,0:18:15.60,0:18:18.73,Default,,0,0,0,,They hunted and devoured people, spreading evil far and wide.
+Dialogue: 0,0:18:20.18,0:18:22.11,Default,,0,0,0,,Humans were too weak to fight back.
+Dialogue: 0,0:18:22.11,0:18:25.35,Default,,0,0,0,,They could only accept their fate.
+Dialogue: 0,0:18:25.35,0:18:30.48,Default,,0,0,0,,Just as humanity fell into despair, \Nthe Five Elementals appeared.
+Dialogue: 0,0:18:31.18,0:18:33.36,Default,,0,0,0,,They drew power from heaven and earth,
+Dialogue: 0,0:18:33.36,0:18:38.28,Default,,0,0,0,,and harnessed the elements of metal, wood, water, fire and earth.
+Dialogue: 0,0:18:38.28,0:18:42.11,Default,,0,0,0,,Together, they drove the demons \Nup the Sacred Fog Hill,
+Dialogue: 0,0:18:42.11,0:18:47.44,Default,,0,0,0,,and formed the Great Divine Shield, \Nsealing the most vicious demon within it.
+Dialogue: 0,0:18:48.22,0:18:52.23,Default,,0,0,0,,The Five Elementals guarded \Nthe five entrances to the Fog Hill
+Dialogue: 0,0:18:52.25,0:18:55.07,Default,,0,0,0,,to prevent the lesser demons \Nfrom entering or leaving.
+Dialogue: 0,0:18:55.07,0:18:59.86,Default,,0,0,0,,They maintained balance between the worlds of humans and demons.
+Dialogue: 0,0:19:00.64,0:19:05.03,Default,,0,0,0,,Since then, there has been no more conflict between humanity and demonkind.
+Dialogue: 0,0:19:05.03,0:19:07.73,Default,,0,0,0,,And the world is at peace.
+Dialogue: 0,0:19:10.26,0:19:11.94,Default,,0,0,0,,{\i1}Isn't that just a legend?
+Dialogue: 0,0:19:11.94,0:19:14.32,Default,,0,0,0,,The Fire Elemental was the strongest one.
+Dialogue: 0,0:19:14.32,0:19:16.99,Default,,0,0,0,,He was smart, handsome, \Nconfident, cool, and a pervert—
+Dialogue: 0,0:19:16.99,0:19:19.32,Default,,0,0,0,,Wait no, I meant to say a perfect gentleman.
+Dialogue: 0,0:19:18.14,0:19:19.86,Default,,0,0,0,,{\an8}If the demons were sealed in,
+Dialogue: 0,0:19:19.86,0:19:22.53,Default,,0,0,0,,{\an8}why put the stone slab there to keep people away?
+Dialogue: 0,0:19:19.32,0:19:21.94,Default,,0,0,0,,Hey, I'm not done talking yet...
+Dialogue: 0,0:19:24.01,0:19:27.82,Default,,0,0,0,,Well, only the vicious demons were sealed in, the lesser ones were not.
+Dialogue: 0,0:19:27.82,0:19:30.90,Default,,0,0,0,,So, it's better to stay away from the place.
+Dialogue: 0,0:19:32.85,0:19:35.19,Default,,0,0,0,,{\i1}No wonder I felt chills back then.
+Dialogue: 0,0:19:35.64,0:19:36.40,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:19:36.40,0:19:38.28,Default,,0,0,0,,How did you know about all that?
+Dialogue: 0,0:19:38.28,0:19:39.11,Default,,0,0,0,,We're here.
+Dialogue: 0,0:19:45.18,0:19:46.73,Default,,0,0,0,,I'm back, old man!
+Dialogue: 0,0:19:52.01,0:19:53.61,Default,,0,0,0,,It reeks of booze!
+Dialogue: 0,0:20:01.85,0:20:05.50,Default,,0,0,0,,That old fart was drinking again, \Neven the hearth has gone cold.
+Dialogue: 0,0:20:07.14,0:20:08.90,Default,,0,0,0,,Quiet out there!
+Dialogue: 0,0:20:08.90,0:20:12.44,Default,,0,0,0,,I-I haven't slept for two days.
+Dialogue: 0,0:20:13.72,0:20:18.61,Default,,0,0,0,,Why don't you show concern for your elder?
+Dialogue: 0,0:20:22.14,0:20:26.15,Default,,0,0,0,,Oh, you've brought a pretty girl back with you?
+Dialogue: 0,0:20:27.01,0:20:28.48,Default,,0,0,0,,N-No, it's not like that!
+Dialogue: 0,0:20:29.10,0:20:32.98,Default,,0,0,0,,Um, the chief of Dishan Village \Nsent me here for the gallipots.
+Dialogue: 0,0:20:32.98,0:20:34.78,Default,,0,0,0,,Here's the silver for you.
+Dialogue: 0,0:20:34.78,0:20:37.69,Default,,0,0,0,,Oh, it's that guy.
+Dialogue: 0,0:20:38.93,0:20:40.32,Default,,0,0,0,,Xuan!
+Dialogue: 0,0:20:40.32,0:20:45.28,Default,,0,0,0,,Get the cushioned box for the young lady!
+Dialogue: 0,0:20:46.60,0:20:48.82,Default,,0,0,0,,That sounds like I'm getting engaged.
+Dialogue: 0,0:20:49.64,0:20:51.98,Default,,0,0,0,,Did you make all this porcelain?
+Dialogue: 0,0:20:51.98,0:20:53.69,Default,,0,0,0,,They look great!
+Dialogue: 0,0:20:55.14,0:20:57.86,Default,,0,0,0,,Oh, those are all made by Xuan.
+Dialogue: 0,0:20:57.86,0:21:00.48,Default,,0,0,0,,He's much better than me at it.
+Dialogue: 0,0:21:01.51,0:21:03.11,Default,,0,0,0,,That duck seller?
+Dialogue: 0,0:21:08.85,0:21:12.82,Default,,0,0,0,,Hey, why is there a gouge on all of them?
+Dialogue: 0,0:21:14.81,0:21:19.94,Default,,0,0,0,,The boy did it to remind himself of \Nthe mistake he had made in the past.
+Dialogue: 0,0:21:20.64,0:21:22.61,Default,,0,0,0,,A mistake?
+Dialogue: 0,0:21:22.61,0:21:24.19,Default,,0,0,0,,Is this it?
+Dialogue: 0,0:21:24.19,0:21:24.90,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:21:25.60,0:21:29.11,Default,,0,0,0,,You're on your own \Nif you get lost after nightfall.
+Dialogue: 0,0:21:29.11,0:21:31.61,Default,,0,0,0,,Hey, wait for me!
+Dialogue: 0,0:21:32.23,0:21:33.57,Default,,0,0,0,,I'll be going now, Old Zhang!
+Dialogue: 0,0:21:39.47,0:21:41.61,Default,,0,0,0,,You haven't told me your name yet.
+Dialogue: 0,0:21:41.61,0:21:42.64,Default,,0,0,0,,It's Su Xiao'an.
+Dialogue: 0,0:21:42.64,0:21:45.28,Default,,0,0,0,,What about yours? \NI heard the old man call you Xuan.
+Dialogue: 0,0:21:45.28,0:21:46.69,Default,,0,0,0,,Yep, you got it.
+Dialogue: 0,0:21:47.64,0:21:49.32,Default,,0,0,0,,Why do you bring a duck with you?
+Dialogue: 0,0:21:49.32,0:21:50.61,Default,,0,0,0,,'Cause you bought it, ma'am.
+Dialogue: 0,0:21:50.61,0:21:52.65,Default,,0,0,0,,When did I agree to that?!
+Dialogue: 0,0:21:52.65,0:21:55.03,Default,,0,0,0,,Hey, don't back out on your word!
+Dialogue: 0,0:21:55.03,0:21:57.07,Default,,0,0,0,,You're just hard selling me now!
+Dialogue: 0,0:21:57.07,0:21:58.82,Default,,0,0,0,,I don't have any money left!
+Dialogue: 0,0:21:59.56,0:22:02.87,Default,,0,0,0,,Well then, I can't seem to remember the way down the mountain!
+Dialogue: 0,0:22:07.43,0:22:08.86,Default,,0,0,0,,It gets worse every time!
+Dialogue: 0,0:22:08.86,0:22:10.01,Default,,0,0,0,,I've had enough!
+Dialogue: 0,0:22:10.72,0:22:13.78,Default,,0,0,0,,If you'd stop complaining, \NI'll treat you to a drink later.
+Dialogue: 0,0:22:14.14,0:22:15.23,Default,,0,0,0,,I want bull pizzles!
+Dialogue: 0,0:22:16.10,0:22:16.78,Default,,0,0,0,,Deal!
+Dialogue: 0,0:22:16.78,0:22:17.53,Default,,0,0,0,,I want ten!
+Dialogue: 0,0:22:19.39,0:22:20.23,Default,,0,0,0,,That's greedy!
+Dialogue: 0,0:22:20.23,0:22:21.32,Default,,0,0,0,,Deal!
+Dialogue: 0,0:22:27.43,0:22:29.98,Default,,0,0,0,,What's wrong? \NDid something happen?
+Dialogue: 0,0:22:29.98,0:22:31.90,Default,,0,0,0,,Grab your weapons \Nand go check it out.
+Dialogue: 0,0:22:31.90,0:22:32.78,Default,,0,0,0,,Yes.
+Dialogue: 0,0:22:44.60,0:22:47.48,Default,,0,0,0,,Shitou... They killed Shitou!
+Dialogue: 0,0:22:48.18,0:22:50.19,Default,,0,0,0,,Ms. Lu'e is also dead!
+Dialogue: 0,0:22:54.06,0:22:56.44,Default,,0,0,0,,This is the place for sure.
+Dialogue: 0,0:22:58.64,0:23:01.48,Default,,0,0,0,,Open the door! Let me in!
+Dialogue: 0,0:23:02.01,0:23:04.03,Default,,0,0,0,,Open the door! \NLi Zi is still out there!
+Dialogue: 0,0:23:04.03,0:23:05.50,Default,,0,0,0,,Do you want him to die?!
+Dialogue: 0,0:23:06.51,0:23:07.44,Default,,0,0,0,,We can't.
+Dialogue: 0,0:23:07.44,0:23:09.44,Default,,0,0,0,,If we do that, we will all die!
+Dialogue: 0,0:23:09.89,0:23:12.90,Default,,0,0,0,,Open the door! I don't wanna die!
+Dialogue: 0,0:23:18.93,0:23:21.90,Default,,0,0,0,,Who are you people, \Nand why are you here?!
+Dialogue: 0,0:23:22.85,0:23:23.90,Default,,0,0,0,,Chief.
+Dialogue: 0,0:23:47.43,0:23:48.82,Default,,0,0,0,,Be careful, Fifth Brother.
+Dialogue: 0,0:23:48.82,0:23:51.19,Default,,0,0,0,,He's quiet but deadly.
+Dialogue: 0,0:23:59.06,0:24:01.68,Default,,0,0,0,,They're the weirdos from earlier.
+Dialogue: 0,0:24:01.68,0:24:04.65,Default,,0,0,0,,Mr. Shitou and Ms. Lu'e...
+Dialogue: 0,0:24:04.65,0:24:06.73,Default,,0,0,0,,What happened to them?
+Dialogue: 0,0:24:07.97,0:24:08.82,Default,,0,0,0,,Stop!
+Dialogue: 0,0:24:09.89,0:24:11.69,Default,,0,0,0,,Let me go! I have to get over there!
+Dialogue: 0,0:24:11.69,0:24:13.23,Default,,0,0,0,,They're dead.
+Dialogue: 0,0:24:13.23,0:24:14.61,Default,,0,0,0,,I don't believe you!
+Dialogue: 0,0:24:14.61,0:24:15.69,Default,,0,0,0,,Let go of me!
+Dialogue: 0,0:24:15.69,0:24:17.19,Default,,0,0,0,,I'll go see for myself!
+Dialogue: 0,0:24:17.19,0:24:19.32,Default,,0,0,0,,Do you hear me?! I said stop!
+Dialogue: 0,0:25:04.26,0:25:05.36,Default,,0,0,0,,{\i1}What?!
+Dialogue: 0,0:25:06.39,0:25:07.36,Default,,0,0,0,,- Fifth Brother! \N- Fifth Brother!
+Dialogue: 0,0:25:08.64,0:25:09.86,Default,,0,0,0,,Fifth Brother...
+Dialogue: 0,0:25:23.85,0:25:25.23,Default,,0,0,0,,{\i1}It didn't go in?!
+Dialogue: 0,0:25:27.68,0:25:29.57,Default,,0,0,0,,Fifth Brother, get out of the way!
+Dialogue: 0,0:25:41.26,0:25:42.53,Default,,0,0,0,,Dad!
+Dialogue: 0,0:25:48.31,0:25:49.98,Default,,0,0,0,,Why did this happen?
+Dialogue: 0,0:25:51.64,0:25:52.28,Default,,0,0,0,,Look out!
+Dialogue: 0,0:25:52.28,0:25:53.73,Default,,0,0,0,,Fifth Brother!
+Dialogue: 0,0:25:58.26,0:26:00.57,Default,,0,0,0,,Calm down there, buddy.
+Dialogue: 0,0:26:02.43,0:26:04.90,Default,,0,0,0,,Oh, you look familiar.
+Dialogue: 0,0:26:29.18,0:26:31.73,Default,,0,0,0,,The Fire Elemental of Fog Hill?
+Dialogue: 0,0:26:32.68,0:26:36.23,Default,,0,0,0,,The Fire Elemental of Fog Hill...?
+Dialogue: 0,0:26:36.97,0:26:40.73,Default,,0,0,0,,{\i1}He's the Fire Elemental of Fog Hill?
+Dialogue: 0,0:26:40.76,0:26:45.23,Default,,0,0,0,,{\i1}In this moment, I feel an intense fear
+Dialogue: 0,0:26:45.23,0:26:49.78,Default,,0,0,0,,{\i1}of their power against \Nthe meekness of humanity.
+Dialogue: 0,0:26:55.39,0:26:58.23,Default,,0,0,0,,Have you forgotten your oath?!
+Dialogue: 0,0:26:59.64,0:27:02.40,Default,,0,0,0,,Th-The duck just spoke!
+Dialogue: 0,0:27:03.56,0:27:06.28,Default,,0,0,0,,Demons! They're all demons!
+
