@@ -1,0 +1,1000 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,LinotypeFinneganW01-Medium,21,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,1.5,1.0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:42.12,0:01:43.12,Default,,0,0,0,,Sai...
+Dialogue: 0,0:01:47.92,0:01:48.72,Default,,0,0,0,,Sai
+Dialogue: 0,0:01:49.32,0:01:52.02,Default,,0,0,0,,You came into my dream
+Dialogue: 0,0:01:53.62,0:01:54.32,Default,,0,0,0,,Sai...
+Dialogue: 0,0:01:56.12,0:01:56.82,Default,,0,0,0,,Don't go
+Dialogue: 0,0:01:57.22,0:01:58.22,Default,,0,0,0,,Say something!
+Dialogue: 0,0:01:59.02,0:01:59.82,Default,,0,0,0,,Don't disappear!
+Dialogue: 0,0:02:00.52,0:02:01.32,Default,,0,0,0,,Sai...
+Dialogue: 0,0:02:27.62,0:02:32.52,Default,,0,0,0,,Road to Hokutohai
+Dialogue: 0,0:03:05.02,0:03:06.22,Default,,0,0,0,,Is Hikaru playing the board game?
+Dialogue: 0,0:03:08.92,0:03:10.62,Default,,0,0,0,,Huh? Did you say something?
+Dialogue: 0,0:03:11.42,0:03:12.92,Default,,0,0,0,,Hikaru is doing 'this' again?
+Dialogue: 0,0:03:13.32,0:03:15.52,Default,,0,0,0,,Yes, as soon as he came home...
+Dialogue: 0,0:03:15.82,0:03:18.12,Default,,0,0,0,,He said, I'm hungary, Ramen"...
+Dialogue: 0,0:03:18.52,0:03:20.82,Default,,0,0,0,,So I cooked it for him...
+Dialogue: 0,0:03:20.82,0:03:22.82,Default,,0,0,0,,And he finished it before I could blink and went to his room
+Dialogue: 0,0:03:24.72,0:03:27.62,Default,,0,0,0,,That child has been like that recently
+Dialogue: 0,0:03:35.82,0:03:36.52,Default,,0,0,0,,Sai...
+Dialogue: 0,0:03:37.32,0:03:39.52,Default,,0,0,0,,I'm at a pretty good pace these days
+Dialogue: 0,0:03:40.22,0:03:42.12,Default,,0,0,0,,I am continuausly winning the Honinbou matches
+Dialogue: 0,0:03:44.92,0:03:46.62,Default,,0,0,0,,I want to hurry up and compete against the experts
+Dialogue: 0,0:03:48.32,0:03:49.92,Default,,0,0,0,,I want to keep winning and winning
+Dialogue: 0,0:03:50.22,0:03:51.22,Default,,0,0,0,,and winning like this...
+Dialogue: 0,0:03:52.32,0:03:53.02,Default,,0,0,0,,And someday...
+Dialogue: 0,0:03:53.92,0:03:54.92,Default,,0,0,0,,Someday... You...
+Dialogue: 0,0:03:56.32,0:03:56.82,Default,,0,0,0,,Hikaru...?
+Dialogue: 0,0:03:58.72,0:04:01.52,Default,,0,0,0,,Hikaru, you have a phone call from the Go Institute
+Dialogue: 0,0:04:02.12,0:04:03.02,Default,,0,0,0,,Okay, I'm coming
+Dialogue: 0,0:04:09.52,0:04:10.12,Default,,0,0,0,,Hello?
+Dialogue: 0,0:04:10.62,0:04:11.82,Default,,0,0,0,,Shindou-Kun...
+Dialogue: 0,0:04:12.12,0:04:14.32,Default,,0,0,0,,I'm Kosemura from the publishing department of Japan's Go Institute
+Dialogue: 0,0:04:14.72,0:04:16.87,Default,,0,0,0,,I want to ask you something...
+Dialogue: 0,0:04:18.52,0:04:20.72,Default,,0,0,0,,Yes
+Dialogue: 0,0:04:22.72,0:04:23.72,Default,,0,0,0,,Huh? Hokutohai?
+Dialogue: 0,0:04:24.32,0:04:26.32,Default,,0,0,0,,Note: Ni = Nihon = Japan: Chuu = Chuugoku = Cina: Kan = Kankoku = Korea\NNi and Chuu and Kan junoir team competition?
+Dialogue: 0,0:04:27.92,0:04:31.42,Default,,0,0,0,,Japan, China and Korea junior team competition?
+Dialogue: 0,0:04:31.52,0:04:33.42,Default,,0,0,0,,Yeah, sounds like fun... Huh?
+Dialogue: 0,0:04:34.22,0:04:35.52,Default,,0,0,0,,He said it was at Hokutohai
+Dialogue: 0,0:04:36.92,0:04:39.12,Default,,0,0,0,,You must be under eighteen and there are three members per team
+Dialogue: 0,0:04:39.62,0:04:40.42,Default,,0,0,0,,I know
+Dialogue: 0,0:04:41.62,0:04:43.92,Default,,0,0,0,,Player selection preliminary matches start in April
+Dialogue: 0,0:04:44.42,0:04:45.72,Default,,0,0,0,,Do you think I can try out for it, too?
+Dialogue: 0,0:04:46.12,0:04:47.32,Default,,0,0,0,,I passed this year
+Dialogue: 0,0:04:48.22,0:04:50.42,Default,,0,0,0,,Isumi-san, Shindou just told you...
+Dialogue: 0,0:04:51.02,0:04:52.22,Default,,0,0,0,,That it's for under eighteen only
+Dialogue: 0,0:04:56.72,0:04:59.22,Default,,0,0,0,,It is.. Junior...
+Dialogue: 0,0:05:00.12,0:05:03.52,Default,,0,0,0,,Even though Isumi-san and Kodowaki-san can't enter this year...
+Dialogue: 0,0:05:03.92,0:05:05.72,Default,,0,0,0,,Honda-san is eighteen, right?
+Dialogue: 0,0:05:06.12,0:05:08.12,Default,,0,0,0,,That's right. Do you remember Su-Young?
+Dialogue: 0,0:05:08.42,0:05:09.02,Default,,0,0,0,,Su-Young?
+Dialogue: 0,0:05:10.02,0:05:11.92,Default,,0,0,0,,You mean the Korean boy we saw at the Go salon?
+Dialogue: 0,0:05:12.32,0:05:15.82,Default,,0,0,0,,The man at the publishing department said that he is a pro now
+Dialogue: 0,0:05:16.62,0:05:18.62,Default,,0,0,0,,He said he might be entering Hokutohai
+Dialogue: 0,0:05:20.12,0:05:21.92,Default,,0,0,0,,Korean teens are incredible
+Dialogue: 0,0:05:22.62,0:05:25.12,Default,,0,0,0,,Go Young-Ha is already at the top age of sixteen...
+Dialogue: 0,0:05:25.82,0:05:26.92,Default,,0,0,0,,China is the same...
+Dialogue: 0,0:05:28.02,0:05:28.52,Default,,0,0,0,,Well,
+Dialogue: 0,0:05:28.82,0:05:30.52,Default,,0,0,0,,Japan has Touya Akira...
+Dialogue: 0,0:05:31.12,0:05:32.32,Default,,0,0,0,,They have me too!
+Dialogue: 0,0:05:37.82,0:05:41.22,Default,,0,0,0,,I'm not planning on staring at the back side of Touya forever
+Dialogue: 0,0:05:44.02,0:05:45.82,Default,,0,0,0,,This is your only game this week?
+Dialogue: 0,0:05:46.12,0:05:49.72,Default,,0,0,0,,Yes. It's the Honinbou match, first preliminary final
+Dialogue: 0,0:05:50.82,0:05:53.32,Default,,0,0,0,,It's all wrong... You're completely pinched
+Dialogue: 0,0:05:53.72,0:05:56.22,Default,,0,0,0,,What are you talking about? I've reversed!
+Dialogue: 0,0:05:56.62,0:05:57.92,Default,,0,0,0,,I won by 1.5 moku
+Dialogue: 0,0:05:58.32,0:06:01.52,Default,,0,0,0,,Reverse was possible because the opponent's hand was too simple
+Dialogue: 0,0:06:02.32,0:06:06.32,Default,,0,0,0,,You're not thinking that you won because you played well, are you?
+Dialogue: 0,0:06:08.82,0:06:11.42,Default,,0,0,0,,Must you say it like that?
+Dialogue: 0,0:06:11.42,0:06:13.22,Default,,0,0,0,,That's the truth
+Dialogue: 0,0:06:13.52,0:06:14.32,Default,,0,0,0,,What?
+Dialogue: 0,0:06:14.32,0:06:17.22,Default,,0,0,0,,This game... I wouldn't have allowed a reverse if it was me
+Dialogue: 0,0:06:18.82,0:06:19.72,Default,,0,0,0,,If it was me
+Dialogue: 0,0:06:19.72,0:06:22.02,Default,,0,0,0,,I would've went in for the kill before you surrounded the middle
+Dialogue: 0,0:06:23.02,0:06:24.42,Default,,0,0,0,,If you can't take over the middle
+Dialogue: 0,0:06:24.82,0:06:26.32,Default,,0,0,0,,There's no way black could've won
+Dialogue: 0,0:06:27.12,0:06:27.92,Default,,0,0,0,,How about it?
+Dialogue: 0,0:06:27.92,0:06:28.92,Default,,0,0,0,,You can't reverse, can you?
+Dialogue: 0,0:06:30.02,0:06:32.42,Default,,0,0,0,,Just a minute, if it's me... I would change it like this
+Dialogue: 0,0:06:33.22,0:06:35.52,Default,,0,0,0,,In this case, you won't be able to do as you planned
+Dialogue: 0,0:06:35.92,0:06:38.52,Default,,0,0,0,,But then, you're giving up space on this side
+Dialogue: 0,0:06:39.32,0:06:40.82,Default,,0,0,0,,If the middle clears up
+Dialogue: 0,0:06:41.22,0:06:44.22,Default,,0,0,0,,It'll increase the number of moku you'll lose by... Let alone reversing
+Dialogue: 0,0:06:44.72,0:06:48.92,Default,,0,0,0,,No, if I destroy the white territory with the trigonal form here... It's not bad
+Dialogue: 0,0:06:48.92,0:06:50.22,Default,,0,0,0,,What's not bad!?
+Dialogue: 0,0:06:50.62,0:06:52.62,Default,,0,0,0,,How can you fight with this form?
+Dialogue: 0,0:06:52.62,0:06:53.92,Default,,0,0,0,,If it's me, I can fight!
+Dialogue: 0,0:06:54.32,0:06:56.02,Default,,0,0,0,,This trigonal form here is more than enough!
+Dialogue: 0,0:06:56.42,0:06:59.22,Default,,0,0,0,,They're always so violent...
+Dialogue: 0,0:07:01.12,0:07:02.12,Default,,0,0,0,,Why don't you just give up...
+Dialogue: 0,0:07:02.62,0:07:03.72,Default,,0,0,0,,You think I'm crazy?
+Dialogue: 0,0:07:08.72,0:07:10.82,Default,,0,0,0,,Acting like you're all that is only for now
+Dialogue: 0,0:07:11.52,0:07:13.72,Default,,0,0,0,,Someday.. I'll defeat you in an official match
+Dialogue: 0,0:07:15.52,0:07:16.22,Default,,0,0,0,,Just a minute,
+Dialogue: 0,0:07:16.82,0:07:18.22,Default,,0,0,0,,there are preliminary matches for Hokutohai
+Dialogue: 0,0:07:18.52,0:07:20.62,Default,,0,0,0,,You know the team competition, right?
+Dialogue: 0,0:07:21.52,0:07:23.32,Default,,0,0,0,,We might be able to have a match there
+Dialogue: 0,0:07:27.12,0:07:30.22,Default,,0,0,0,,That Hokutohai... I'm not in the preliminaries
+Dialogue: 0,0:07:31.82,0:07:33.22,Default,,0,0,0,,I've already been selected as a player
+Dialogue: 0,0:07:35.62,0:07:36.62,Default,,0,0,0,,Why is that?
+Dialogue: 0,0:07:36.92,0:07:38.22,Default,,0,0,0,,Why do you get out of it?!
+Dialogue: 0,0:07:38.62,0:07:39.52,Default,,0,0,0,,That's not fair!
+Dialogue: 0,0:07:40.82,0:07:42.92,Default,,0,0,0,,Even in other things...
+Dialogue: 0,0:07:42.92,0:07:44.42,Default,,0,0,0,,A person with good results recieves seed
+Dialogue: 0,0:07:44.82,0:07:47.12,Default,,0,0,0,,Akira-sensei enters the league matches, too
+Dialogue: 0,0:07:47.42,0:07:48.32,Default,,0,0,0,,Do you have more to say?
+Dialogue: 0,0:07:48.82,0:07:49.42,Default,,0,0,0,,Right, right...
+Dialogue: 0,0:07:49.82,0:07:51.22,Default,,0,0,0,,Shindou-Kun is shodan
+Dialogue: 0,0:07:51.52,0:07:52.42,Default,,0,0,0,,Do you understand?
+Dialogue: 0,0:07:54.72,0:07:58.12,Default,,0,0,0,,It's the difference between a person who enters the league matches and just a mere shodan...?
+Dialogue: 0,0:08:01.32,0:08:02.02,Default,,0,0,0,,Shindou?
+Dialogue: 0,0:08:02.72,0:08:05.02,Default,,0,0,0,,But it's not the difference in skills
+Dialogue: 0,0:08:05.32,0:08:08.42,Default,,0,0,0,,Hey, that's enough bragging!
+Dialogue: 0,0:08:09.72,0:08:12.62,Default,,0,0,0,,I'll definitely pass the preliminary match in April
+Dialogue: 0,0:08:13.32,0:08:15.12,Default,,0,0,0,,Until then... I won't be coming here
+Dialogue: 0,0:08:21.22,0:08:22.22,Default,,0,0,0,,It's four months away
+Dialogue: 0,0:08:23.12,0:08:26.92,Default,,0,0,0,,At that time, I will be a member of Japan's team... Just like you
+Dialogue: 0,0:08:35.72,0:08:36.52,Default,,0,0,0,,Superior...
+Dialogue: 0,0:08:36.82,0:08:39.32,Default,,0,0,0,,You know the Hokutohai our compay is sponsoring...?
+Dialogue: 0,0:08:40.22,0:08:42.72,Default,,0,0,0,,It's a big project to celebrate the stock list, right?
+Dialogue: 0,0:08:43.12,0:08:44.32,Default,,0,0,0,,Go is so boring...
+Dialogue: 0,0:08:44.62,0:08:46.42,Default,,0,0,0,,I wonder if it's going to be interesting for the people
+Dialogue: 0,0:08:46.92,0:08:48.92,Default,,0,0,0,,That's why I made it a team competition
+Dialogue: 0,0:08:49.42,0:08:52.42,Default,,0,0,0,,Japan verses China or prehaps Korea...
+Dialogue: 0,0:08:52.82,0:08:55.02,Default,,0,0,0,,Even the general people will take interest
+Dialogue: 0,0:08:55.52,0:08:56.22,Default,,0,0,0,,I see...
+Dialogue: 0,0:08:56.52,0:08:57.42,Default,,0,0,0,,I think they will
+Dialogue: 0,0:08:57.72,0:09:01.32,Default,,0,0,0,,National Rivalry competitions make your blood boil, just like the olympics
+Dialogue: 0,0:09:01.82,0:09:03.82,Default,,0,0,0,,I'm going to cheer for Japan, too!
+Dialogue: 0,0:09:04.12,0:09:05.32,Default,,0,0,0,,For Touya Akira
+Dialogue: 0,0:09:07.32,0:09:09.82,Default,,0,0,0,,It's surprising that you remember a player's name
+Dialogue: 0,0:09:10.32,0:09:13.52,Default,,0,0,0,,The security guards were talking about it yesterday
+Dialogue: 0,0:09:13.82,0:09:15.92,Default,,0,0,0,,That Touya Akira will show us something
+Dialogue: 0,0:09:16.22,0:09:17.22,Default,,0,0,0,,But...
+Dialogue: 0,0:09:17.22,0:09:21.02,Default,,0,0,0,,I heard Touya is the only one who might be able to defeat China or Korea
+Dialogue: 0,0:09:21.32,0:09:22.42,Default,,0,0,0,,There is one more
+Dialogue: 0,0:09:23.52,0:09:24.42,Default,,0,0,0,,Really?
+Dialogue: 0,0:09:24.72,0:09:26.02,Default,,0,0,0,,Then Japan can, too...?
+Dialogue: 0,0:09:26.32,0:09:29.32,Default,,0,0,0,,Even though we have him... There's only an expectation from the surroundings...
+Dialogue: 0,0:09:29.62,0:09:31.62,Default,,0,0,0,,His pro skills are zero
+Dialogue: 0,0:09:32.22,0:09:33.02,Default,,0,0,0,,Zero?
+Dialogue: 0,0:09:34.72,0:09:35.92,Default,,0,0,0,,Who is he?
+Dialogue: 0,0:09:36.42,0:09:38.42,Default,,0,0,0,,He's the one who became a pro in Kansai Go Institute
+Dialogue: 0,0:09:38.92,0:09:41.42,Default,,0,0,0,,He hasn't cut the start line as a pro yet
+Dialogue: 0,0:09:41.82,0:09:43.92,Default,,0,0,0,,Heh... From Kansai?
+Dialogue: 0,0:09:44.52,0:09:46.42,Default,,0,0,0,,Superior, you know so much
+Dialogue: 0,0:09:46.92,0:09:50.22,Default,,0,0,0,,Someone from the Kansai Go Institute told me over the phone...
+Dialogue: 0,0:09:51.22,0:09:52.92,Default,,0,0,0,,... That he is pretty good
+Dialogue: 0,0:09:54.32,0:09:55.32,Default,,0,0,0,,Now the two of you...
+Dialogue: 0,0:09:55.82,0:09:57.12,Default,,0,0,0,,Stand right about there
+Dialogue: 0,0:10:01.42,0:10:02.32,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:10:02.32,0:10:04.22,Default,,0,0,0,,You look stiff
+Dialogue: 0,0:10:05.62,0:10:09.52,Default,,0,0,0,,Don't be nervous just because you're the first player of the new shodan matches, Isumi-kun
+Dialogue: 0,0:10:10.12,0:10:11.52,Default,,0,0,0,,You're not used to the camera?
+Dialogue: 0,0:10:11.82,0:10:14.72,Default,,0,0,0,,You're not like the young people these days
+Dialogue: 0,0:10:15.42,0:10:18.12,Default,,0,0,0,,But even if you're nervous...
+Dialogue: 0,0:10:18.12,0:10:21.62,Default,,0,0,0,,An old man like me won't even be a match for you
+Dialogue: 0,0:10:21.92,0:10:24.52,Default,,0,0,0,,After all, aren't you the talented Go player who passed the Pro exam
+Dialogue: 0,0:10:24.52,0:10:26.92,Default,,0,0,0,,With a complete victory?
+Dialogue: 0,0:10:26.92,0:10:28.52,Default,,0,0,0,,No way...
+Dialogue: 0,0:10:29.32,0:10:32.92,Default,,0,0,0,,Wow... Kuwabara-sensei... Is already giving him pressure...
+Dialogue: 0,0:10:33.82,0:10:36.52,Default,,0,0,0,,You look skinny, but very firm...
+Dialogue: 0,0:10:36.52,0:10:38.72,Default,,0,0,0,,Do you play sports?
+Dialogue: 0,0:10:38.72,0:10:39.62,Default,,0,0,0,,N...No.
+Dialogue: 0,0:10:49.02,0:10:52.42,Default,,0,0,0,,I can't believe Isumi-san's New Shodan match's opponent is Kuwabara-sensei
+Dialogue: 0,0:10:52.82,0:10:53.72,Default,,0,0,0,,I'm looking forward to it
+Dialogue: 0,0:10:55.52,0:10:56.42,Default,,0,0,0,,Shindou-Kun...
+Dialogue: 0,0:11:03.12,0:11:04.82,Default,,0,0,0,,Shindou Hikaru... Shodan, right?
+Dialogue: 0,0:11:15.12,0:11:16.22,Default,,0,0,0,,Kadowaki-san?
+Dialogue: 0,0:11:17.72,0:11:19.92,Default,,0,0,0,,You remember my name. I'm glad
+Dialogue: 0,0:11:20.82,0:11:23.02,Default,,0,0,0,,Did you see me in the Weekly Go?
+Dialogue: 0,0:11:23.03,0:11:27.72,Default,,0,0,0,,Yes, I was surprised when I saw the pictures of the successful candidates from the pro exam
+Dialogue: 0,0:11:28.02,0:11:31.72,Default,,0,0,0,,I remembered that you're the one I played against when I was an Insei
+Dialogue: 0,0:11:33.42,0:11:34.72,Default,,0,0,0,,You still remembered?
+Dialogue: 0,0:11:35.32,0:11:36.32,Default,,0,0,0,,It's an honor
+Dialogue: 0,0:11:37.82,0:11:42.12,Default,,0,0,0,,Truthfully... I wanted to take the pro exam in the same year as you did
+Dialogue: 0,0:11:43.82,0:11:48.12,Default,,0,0,0,,At that time, I wanted to warm up so I asked you to play a game with me
+Dialogue: 0,0:11:48.42,0:11:53.42,Default,,0,0,0,,But... I got beaten by you, an Insei
+Dialogue: 0,0:11:54.02,0:11:55.52,Default,,0,0,0,,So, I realized my incapability
+Dialogue: 0,0:11:55.82,0:12:00.12,Default,,0,0,0,,and postponed it for a year... Thinking that I wasn't good enough like this
+Dialogue: 0,0:12:02.42,0:12:04.12,Default,,0,0,0,,Even though I had the confidence to pass it...
+Dialogue: 0,0:12:04.42,0:12:07.32,Default,,0,0,0,,I didn't have the confidence to defeat a Go player like yourself
+Dialogue: 0,0:12:07.82,0:12:09.32,Default,,0,0,0,,Thinking that I should look further up abit...
+Dialogue: 0,0:12:09.72,0:12:11.82,Default,,0,0,0,,And choose a higher goal
+Dialogue: 0,0:12:12.62,0:12:14.72,Default,,0,0,0,,You, at the time
+Dialogue: 0,0:12:14.72,0:12:16.72,Default,,0,0,0,,Were incredible enough to make a conceited person like me feel that way
+Dialogue: 0,0:12:20.92,0:12:22.82,Default,,0,0,0,,I wasn't the one who played that time...
+Dialogue: 0,0:12:24.72,0:12:27.22,Default,,0,0,0,,The one who played at that time was... Sai
+Dialogue: 0,0:12:31.72,0:12:32.42,Default,,0,0,0,,However...
+Dialogue: 0,0:12:32.72,0:12:35.52,Default,,0,0,0,,You recorded three losses in the pro exam
+Dialogue: 0,0:12:37.02,0:12:41.32,Default,,0,0,0,,And you were defeated shamefully in Touya Kouyou's new shodan match
+Dialogue: 0,0:12:41.92,0:12:45.02,Default,,0,0,0,,Plus, after you became a pro...\NYou continuosly forfeited...
+Dialogue: 0,0:12:46.92,0:12:47.82,Default,,0,0,0,,Hey now.
+Dialogue: 0,0:12:52.82,0:12:54.02,Default,,0,0,0,,What the hell went wrong?
+Dialogue: 0,0:12:55.82,0:12:57.22,Default,,0,0,0,,What are you doing...
+Dialogue: 0,0:12:57.92,0:12:58.82,Default,,0,0,0,,Shindou?
+Dialogue: 0,0:13:00.62,0:13:01.52,Default,,0,0,0,,He's late
+Dialogue: 0,0:13:02.32,0:13:05.72,Default,,0,0,0,,He did say he was going to come and watch Isumi-san's new shodan match
+Dialogue: 0,0:13:06.42,0:13:08.42,Default,,0,0,0,,Kadowaki-san isn't here yet either
+Dialogue: 0,0:13:09.82,0:13:12.82,Default,,0,0,0,,Honda-san had six losses in the pro exam, right?
+Dialogue: 0,0:13:13.32,0:13:15.52,Default,,0,0,0,,You surely passed well with that kind of a record
+Dialogue: 0,0:13:15.92,0:13:17.42,Default,,0,0,0,,Isumi-san has a complete victory and...
+Dialogue: 0,0:13:17.72,0:13:20.12,Default,,0,0,0,,Kadowaki-san lost only once to Isumi-san
+Dialogue: 0,0:13:20.82,0:13:23.52,Default,,0,0,0,,The two of them won everything this year
+Dialogue: 0,0:13:23.92,0:13:25.72,Default,,0,0,0,,So the rest of us had confusing fights
+Dialogue: 0,0:13:34.02,0:13:34.92,Default,,0,0,0,,He's not coming....
+Dialogue: 0,0:13:40.92,0:13:41.72,Default,,0,0,0,,You know, Hokutohai...
+Dialogue: 0,0:13:42.02,0:13:43.72,Default,,0,0,0,,I heard Touya has already been selected as a representative, right?
+Dialogue: 0,0:13:44.12,0:13:45.62,Default,,0,0,0,,If they took skills into consideration
+Dialogue: 0,0:13:45.62,0:13:47.72,Default,,0,0,0,,I think I should be selected aswell...
+Dialogue: 0,0:13:48.52,0:13:49.42,Default,,0,0,0,,In order to do that
+Dialogue: 0,0:13:49.72,0:13:53.22,Default,,0,0,0,,Anyone under eighteen should be difficult to divide since their skills aren't great
+Dialogue: 0,0:13:53.92,0:13:54.62,Default,,0,0,0,,Isn't that right?
+Dialogue: 0,0:13:55.02,0:13:58.02,Default,,0,0,0,,Honda-san, Who became a pro this year, is qualified...
+Dialogue: 0,0:13:58.72,0:14:00.12,Default,,0,0,0,,If you include the pros
+Dialogue: 0,0:14:00.62,0:14:03.32,Default,,0,0,0,,I heard that there was an up and coming player from Kansai Go Institute
+Dialogue: 0,0:14:04.22,0:14:05.32,Default,,0,0,0,,Kansai Go Institute?
+Dialogue: 0,0:14:05.72,0:14:06.52,Default,,0,0,0,,I see
+Dialogue: 0,0:14:06.82,0:14:08.62,Default,,0,0,0,,Players are coming from the Kansai Go Institute, too
+Dialogue: 0,0:14:11.42,0:14:12.22,Default,,0,0,0,,Isumi-san is playing
+Dialogue: 0,0:14:12.62,0:14:13.22,Default,,0,0,0,,It started
+Dialogue: 0,0:14:14.12,0:14:16.02,Default,,0,0,0,,He has a diferent feeling than Shindou last year
+Dialogue: 0,0:14:16.62,0:14:19.22,Default,,0,0,0,,He... Took twenty minutes to play the first stone
+Dialogue: 0,0:14:21.92,0:14:23.92,Default,,0,0,0,,Did something happen to... Shindou...?
+Dialogue: 0,0:14:24.62,0:14:26.12,Default,,0,0,0,,Kadowaki-san isn't coming either...
+Dialogue: 0,0:14:27.52,0:14:29.92,Default,,0,0,0,,It's impossible that they'd be playing each other...
+Dialogue: 0,0:14:30.52,0:14:31.82,Default,,0,0,0,,It's not that they know each other...
+Dialogue: 0,0:14:34.32,0:14:35.32,Default,,0,0,0,,Know each other?
+Dialogue: 0,0:14:36.22,0:14:38.32,Default,,0,0,0,,They don't know each other?
+Dialogue: 0,0:14:38.32,0:14:40.12,Default,,0,0,0,,That's right!\NThat was Shindou!
+Dialogue: 0,0:14:41.22,0:14:41.72,Default,,0,0,0,,Honda-san?
+Dialogue: 0,0:14:42.22,0:14:43.62,Default,,0,0,0,,That was about Shindou...
+Dialogue: 0,0:14:44.22,0:14:46.92,Default,,0,0,0,,At that time.\NWhat Kadowaki-san was mumbling about...
+Dialogue: 0,0:14:48.32,0:14:51.92,Default,,0,0,0,,Ooshima... Fuku... Honda...
+Dialogue: 0,0:14:54.52,0:14:57.22,Default,,0,0,0,,Ones he lost to.. Were these three
+Dialogue: 0,0:14:58.52,0:14:59.82,Default,,0,0,0,,I can't believe it after all...
+Dialogue: 0,0:15:01.42,0:15:03.42,Default,,0,0,0,,Ooshima, Fuku, Honda...
+Dialogue: 0,0:15:04.82,0:15:08.02,Default,,0,0,0,,Those are the opponents Shindou lost to in the last year's pro exam
+Dialogue: 0,0:15:08.42,0:15:09.62,Default,,0,0,0,,You remember that well
+Dialogue: 0,0:15:10.92,0:15:12.12,Default,,0,0,0,,Because at that time...
+Dialogue: 0,0:15:12.42,0:15:14.92,Default,,0,0,0,,Me and Honda-san competed against him until the end, too
+Dialogue: 0,0:15:16.32,0:15:18.22,Default,,0,0,0,,Then, was that about Shindou, too?
+Dialogue: 0,0:15:18.22,0:15:19.92,Default,,0,0,0,,Waya, you know something, too?
+Dialogue: 0,0:15:20.32,0:15:22.62,Default,,0,0,0,,What...? Everyone is talking about Shindou, Shindou...
+Dialogue: 0,0:15:23.42,0:15:29.42,Default,,0,0,0,,I read a rumor about Kadowaki-san postponing the pro exam for a year on the net
+Dialogue: 0,0:15:29.92,0:15:33.72,Default,,0,0,0,,The reason for that was... Because he lost to a kid
+Dialogue: 0,0:15:34.62,0:15:35.72,Default,,0,0,0,,That kid was...
+Dialogue: 0,0:15:36.52,0:15:37.32,Default,,0,0,0,,Shindou?
+Dialogue: 0,0:15:50.62,0:15:52.72,Default,,0,0,0,,The reason you lost three matches in the pro exam...
+Dialogue: 0,0:15:53.02,0:15:56.42,Default,,0,0,0,,I thought it could've been because your skills have ups and downs, since you're still a kid
+Dialogue: 0,0:15:57.02,0:16:00.02,Default,,0,0,0,,But your skills aren't at that kind of level
+Dialogue: 0,0:16:03.62,0:16:04.72,Default,,0,0,0,,With that one game
+Dialogue: 0,0:16:05.12,0:16:10.32,Default,,0,0,0,,I even felt respect towards you, who is twelve years younger than I
+Dialogue: 0,0:16:11.22,0:16:12.02,Default,,0,0,0,,Isn't that funny?
+Dialogue: 0,0:16:15.62,0:16:19.92,Default,,0,0,0,,However, I feel as though that could've been a dream or an illusion right now
+Dialogue: 0,0:16:22.02,0:16:23.92,Default,,0,0,0,,What should I do about...
+Dialogue: 0,0:16:24.42,0:16:26.22,Default,,0,0,0,,The big expectation I had for you?
+Dialogue: 0,0:16:26.92,0:16:30.12,Default,,0,0,0,,Do you think I can still expect it even now? Right?
+Dialogue: 0,0:16:37.02,0:16:39.62,Default,,0,0,0,,I'm sorry for stopping you
+Dialogue: 0,0:16:41.02,0:16:41.72,Default,,0,0,0,,Let's go
+Dialogue: 0,0:16:44.02,0:16:46.92,Default,,0,0,0,,I think Isumi's new shodan match has already started
+Dialogue: 0,0:16:55.62,0:16:56.42,Default,,0,0,0,,Kadowaki-san...
+Dialogue: 0,0:17:07.22,0:17:08.52,Default,,0,0,0,,Would you like to play me...
+Dialogue: 0,0:17:09.52,0:17:10.22,Default,,0,0,0,,Right now?
+Dialogue: 0,0:17:21.22,0:17:22.52,Default,,0,0,0,,We'll be using the space for a little bit
+Dialogue: 0,0:17:23.12,0:17:23.62,Default,,0,0,0,,Okay
+Dialogue: 0,0:17:30.02,0:17:31.62,Default,,0,0,0,,What's wrong, Shindou-Kun?
+Dialogue: 0,0:17:34.72,0:17:36.12,Default,,0,0,0,,It looks like it'll be an important game
+Dialogue: 0,0:17:37.82,0:17:38.42,Default,,0,0,0,,Why?
+Dialogue: 0,0:17:41.82,0:17:44.52,Default,,0,0,0,,Since you can compare me to me from last year
+Dialogue: 0,0:17:45.12,0:17:48.02,Default,,0,0,0,,I really want to compare myself to my old self
+Dialogue: 0,0:17:48.02,0:17:50.82,Default,,0,0,0,,Clearly... The difference between you and me... Probably isn't much anymore
+Dialogue: 0,0:17:51.52,0:17:52.82,Default,,0,0,0,,Don't be surprised when you hear it, but...
+Dialogue: 0,0:17:53.22,0:17:55.02,Default,,0,0,0,,My pro exam record is...
+Dialogue: 0,0:17:56.22,0:17:57.52,Default,,0,0,0,,You lost to Isumi-san
+Dialogue: 0,0:17:58.22,0:17:58.92,Default,,0,0,0,,Isumi...!
+Dialogue: 0,0:17:59.22,0:18:01.72,Default,,0,0,0,,That's... I lost to Isumi, but...
+Dialogue: 0,0:18:02.72,0:18:03.82,Default,,0,0,0,,Only one loss.
+Dialogue: 0,0:18:05.82,0:18:08.42,Default,,0,0,0,,I didn't surrender to Isumi with that one loss
+Dialogue: 0,0:18:09.02,0:18:12.02,Default,,0,0,0,,Taking revenge is one of the things I have to do after I become a pro
+Dialogue: 0,0:18:13.62,0:18:15.62,Default,,0,0,0,,And the other is...
+Dialogue: 0,0:18:16.12,0:18:17.32,Default,,0,0,0,,Playing a game with you
+Dialogue: 0,0:18:18.02,0:18:20.62,Default,,0,0,0,,My wish came true rather quickly
+Dialogue: 0,0:18:26.72,0:18:27.62,Default,,0,0,0,,Good luck
+Dialogue: 0,0:18:51.52,0:18:53.62,Default,,0,0,0,,Hoshi... Hoshi... Hoshi...
+Dialogue: 0,0:18:54.12,0:18:55.52,Default,,0,0,0,,Three in a row...
+Dialogue: 0,0:18:58.12,0:19:00.52,Default,,0,0,0,,Now... What should I do?
+Dialogue: 0,0:19:02.22,0:19:03.62,Default,,0,0,0,,Should I make the first move?
+Dialogue: 0,0:19:04.42,0:19:05.82,Default,,0,0,0,,Just like a year and a half ago...?
+Dialogue: 0,0:19:07.22,0:19:09.02,Default,,0,0,0,,I was toyed with at that time, but...
+Dialogue: 0,0:19:09.42,0:19:11.22,Default,,0,0,0,,That won't happen again to me now
+Dialogue: 0,0:19:15.02,0:19:17.82,Default,,0,0,0,,No... I might be wanting to be toyed with...
+Dialogue: 0,0:19:18.92,0:19:21.12,Default,,0,0,0,,In the corner of my mind. I feel as though I don't want to lose to anyone, but...
+Dialogue: 0,0:19:21.82,0:19:24.52,Default,,0,0,0,,Yearning for a skill which I can't follow...
+Dialogue: 0,0:19:25.22,0:19:27.72,Default,,0,0,0,,Is it because I want to see the future this kid is walking on...?
+Dialogue: 0,0:19:29.12,0:19:32.92,Default,,0,0,0,,That future...\NWhich surpasses him greatly...
+Dialogue: 0,0:19:36.82,0:19:38.82,Default,,0,0,0,,Is my punch working...?
+Dialogue: 0,0:19:42.32,0:19:43.62,Default,,0,0,0,,Or... Are you avoiding...?
+Dialogue: 0,0:19:49.02,0:19:50.22,Default,,0,0,0,,Seems like it might be working...
+Dialogue: 0,0:19:55.32,0:19:58.42,Default,,0,0,0,,The feeling I get from this Go is different compared to that time...
+Dialogue: 0,0:20:09.72,0:20:10.72,Default,,0,0,0,,It's on from now...
+Dialogue: 0,0:20:11.32,0:20:13.62,Default,,0,0,0,,He penetrated into my strong territory...
+Dialogue: 0,0:20:55.22,0:20:56.82,Default,,0,0,0,,What did you say your name was?
+Dialogue: 0,0:21:04.52,0:21:05.52,Default,,0,0,0,,It's Isumi-kun
+Dialogue: 0,0:21:06.22,0:21:07.32,Default,,0,0,0,,Isumi Shinichiro
+Dialogue: 0,0:21:08.62,0:21:09.82,Default,,0,0,0,,Isumi, eh...
+Dialogue: 0,0:21:10.12,0:21:11.52,Default,,0,0,0,,I'll keep that in mind
+Dialogue: 0,0:21:12.32,0:21:17.52,Default,,0,0,0,,The new comers these days were unbecoming... But after Touya's son appeared...
+Dialogue: 0,0:21:17.52,0:21:20.22,Default,,0,0,0,,Interesting kids are starting to appear... Slowly...
+Dialogue: 0,0:21:28.12,0:21:31.12,Default,,0,0,0,,It was worth hanging around in the Go world
+Dialogue: 0,0:21:31.92,0:21:37.02,Default,,0,0,0,,Plus... He hasn't shown his true abilities yet...
+Dialogue: 0,0:21:50.72,0:21:51.92,Default,,0,0,0,,This kid...
+Dialogue: 0,0:22:03.12,0:22:03.72,Default,,0,0,0,,It's no good...
+Dialogue: 0,0:22:04.12,0:22:04.72,Default,,0,0,0,,He got me!
+Dialogue: 0,0:22:26.22,0:22:27.12,Default,,0,0,0,,I resign
+Dialogue: 0,0:22:28.52,0:22:29.52,Default,,0,0,0,,Thank you very much
+Dialogue: 0,0:22:32.42,0:22:34.22,Default,,0,0,0,,This move I made here was good
+Dialogue: 0,0:22:34.22,0:22:36.42,Default,,0,0,0,,But you came in by putting it together here which prohibited me from doing anything
+Dialogue: 0,0:22:37.02,0:22:39.22,Default,,0,0,0,,That move was one I thought of instantly
+Dialogue: 0,0:22:39.92,0:22:42.42,Default,,0,0,0,,I thought it would be pretty difficult in the last phase, but...
+Dialogue: 0,0:22:43.12,0:22:46.02,Default,,0,0,0,,But your judgement was levelheaded in dealing with it
+Dialogue: 0,0:22:47.42,0:22:48.72,Default,,0,0,0,,I did it, but I did it pretty good...
+Dialogue: 0,0:22:49.52,0:22:51.62,Default,,0,0,0,,Thank you. It was a good thing I played you
+Dialogue: 0,0:22:53.62,0:22:55.72,Default,,0,0,0,,Whan I think that there are Go players like you...
+Dialogue: 0,0:22:56.52,0:22:58.32,Default,,0,0,0,,It's worth taking the path of pros
+Dialogue: 0,0:23:06.52,0:23:08.72,Default,,0,0,0,,I forgot all about Isumi-san's game!
+Dialogue: 0,0:23:10.72,0:23:12.52,Default,,0,0,0,,Kadowaki-san came to watch that too, right?
+Dialogue: 0,0:23:13.32,0:23:14.72,Default,,0,0,0,,I wonder if they are still playing...
+Dialogue: 0,0:23:24.12,0:23:24.92,Default,,0,0,0,,Kadowaki-san...
+Dialogue: 0,0:23:27.92,0:23:30.32,Default,,0,0,0,,You mean Isumi's game?\NLet's go... Let's so
+Dialogue: 0,0:23:31.72,0:23:32.42,Default,,0,0,0,,Kadowaki-san...
+Dialogue: 0,0:23:33.62,0:23:37.12,Default,,0,0,0,,You just said that it was a good thing to play me...
+Dialogue: 0,0:23:38.52,0:23:39.72,Default,,0,0,0,,Was that the truth?
+Dialogue: 0,0:23:45.42,0:23:46.92,Default,,0,0,0,,It's... The truth
+Dialogue: 0,0:23:47.52,0:23:48.62,Default,,0,0,0,,You are strong
+Dialogue: 0,0:23:50.22,0:23:52.32,Default,,0,0,0,,What I just said was the truth
+Dialogue: 0,0:23:53.92,0:23:54.42,Default,,0,0,0,,Anything else
+Dialogue: 0,0:23:55.42,0:23:57.02,Default,,0,0,0,,That's not all, right?
+Dialogue: 0,0:23:59.72,0:24:00.22,Default,,0,0,0,,No...
+Dialogue: 0,0:24:00.22,0:24:02.32,Default,,0,0,0,,That... That's...
+Dialogue: 0,0:24:03.62,0:24:07.22,Default,,0,0,0,,How should I say....?\NYou, in the former years...
+Dialogue: 0,0:24:08.32,0:24:12.42,Default,,0,0,0,,Seemed stronger after all...
+Dialogue: 0,0:24:20.02,0:24:21.02,Default,,0,0,0,,I'm sorry...
+Dialogue: 0,0:24:21.62,0:24:22.62,Default,,0,0,0,,Don't worry about it
+Dialogue: 0,0:24:24.72,0:24:26.32,Default,,0,0,0,,I think so, too
+Dialogue: 0,0:24:41.22,0:24:42.62,Default,,0,0,0,,He thinks that way, too?
+Dialogue: 0,0:24:43.62,0:24:45.72,Default,,0,0,0,,Former years of himself was stronger...
+Dialogue: 0,0:24:46.02,0:24:48.02,Default,,0,0,0,,It's not a situation you can laugh about, kid
+Dialogue: 0,0:24:49.92,0:24:56.52,Default,,0,0,0,,I really can't figure out if he is really an incredible player or not
+Dialogue: 0,0:25:01.32,0:25:01.82,Default,,0,0,0,,Shindou
+Dialogue: 0,0:25:02.12,0:25:02.72,Default,,0,0,0,,Waya
+Dialogue: 0,0:25:03.52,0:25:04.32,Default,,0,0,0,,Is it over?
+Dialogue: 0,0:25:04.82,0:25:05.92,Default,,0,0,0,,What happened to Isumi-san?
+Dialogue: 0,0:25:06.22,0:25:08.12,Default,,0,0,0,,Isumi-san won by 6.5 moku
+Dialogue: 0,0:25:08.42,0:25:09.42,Default,,0,0,0,,They just started the examination
+Dialogue: 0,0:25:09.72,0:25:11.02,Default,,0,0,0,,6.5 moku?
+Dialogue: 0,0:25:11.02,0:25:11.82,Default,,0,0,0,,Wow
+Dialogue: 0,0:25:11.82,0:25:14.22,Default,,0,0,0,,Why are you coming now? You're late
+Dialogue: 0,0:25:15.02,0:25:16.82,Default,,0,0,0,,I met Kadowaki-san on the way
+Dialogue: 0,0:25:17.22,0:25:19.42,Default,,0,0,0,,I played a game on the second floor just now
+Dialogue: 0,0:25:21.92,0:25:22.82,Default,,0,0,0,,It's over already?
+Dialogue: 0,0:25:23.62,0:25:24.22,Default,,0,0,0,,Kadowaki-san...
+Dialogue: 0,0:25:25.12,0:25:25.82,Default,,0,0,0,,What happened?
+Dialogue: 0,0:25:26.22,0:25:27.52,Default,,0,0,0,,Isumi-san won...
+Dialogue: 0,0:25:28.02,0:25:28.92,Default,,0,0,0,,By 6.5 Moku
+Dialogue: 0,0:25:29.42,0:25:31.02,Default,,0,0,0,,umm.. Kadowaki-san...
+Dialogue: 0,0:25:32.32,0:25:34.42,Default,,0,0,0,,Do you know Shindou?
+Dialogue: 0,0:25:35.22,0:25:35.92,Default,,0,0,0,,Do I know him?
+Dialogue: 0,0:25:36.92,0:25:40.52,Default,,0,0,0,,Rather than knowing each other...\NI played against him once before.
+Dialogue: 0,0:25:41.32,0:25:44.92,Default,,0,0,0,,When he was an Insei about a year and a half ago, I called him over...
+Dialogue: 0,0:25:45.32,0:25:47.52,Default,,0,0,0,,I lost completely at that time
+Dialogue: 0,0:25:48.22,0:25:51.22,Default,,0,0,0,,The kid we were talking about earlier was really Shindou after all!
+Dialogue: 0,0:25:51.62,0:25:53.82,Default,,0,0,0,,But I played him again today...
+Dialogue: 0,0:25:55.02,0:25:58.32,Default,,0,0,0,,I felt as though he was stronger before...
+Dialogue: 0,0:25:59.82,0:26:02.82,Default,,0,0,0,,Plus... He said he also thinks so too and just laughed
+Dialogue: 0,0:26:03.42,0:26:04.92,Default,,0,0,0,,I just can't figure him out
+Dialogue: 0,0:26:06.72,0:26:09.52,Default,,0,0,0,,I don't know either.\NIt's confusing
+Dialogue: 0,0:26:10.22,0:26:11.42,Default,,0,0,0,,I told you...
+Dialogue: 0,0:26:11.82,0:26:13.62,Default,,0,0,0,,It's no use worrying about Shindou
+Dialogue: 0,0:26:14.22,0:26:14.72,Default,,0,0,0,,That's right.
+Dialogue: 0,0:26:15.22,0:26:16.82,Default,,0,0,0,,Let's worry about ourselves
+Dialogue: 0,0:26:17.32,0:26:20.82,Default,,0,0,0,,We weren't the only ones who were moving towards Hokutohai
+Dialogue: 0,0:26:21.82,0:26:26.52,Default,,0,0,0,,At that time, I didn't know anything about the player candidate from Kansai Go Institute
+Dialogue: 0,0:26:37.12,0:26:37.72,Default,,0,0,0,,It's Honda
+Dialogue: 0,0:26:40.42,0:26:41.02,Default,,0,0,0,,Excuse me
+Dialogue: 0,0:26:41.82,0:26:42.72,Default,,0,0,0,,You're here
+Dialogue: 0,0:26:43.42,0:26:45.32,Default,,0,0,0,,This is Yoshikawa from Kansai Go Institute. He is hachidan
+Dialogue: 0,0:26:45.72,0:26:47.72,Default,,0,0,0,,It's been along time since he has been here
+Dialogue: 0,0:26:48.42,0:26:49.12,Default,,0,0,0,,Hello
+Dialogue: 0,0:26:52.52,0:26:53.32,Default,,0,0,0,,Hello
+Dialogue: 0,0:26:54.92,0:26:55.52,Default,,0,0,0,,Toshinori
+Dialogue: 0,0:26:56.02,0:26:58.32,Default,,0,0,0,,This is Yashiiro Kiyoharu-kun. Who became a pro at the Kansai Go Institute
+Dialogue: 0,0:26:58.32,0:26:59.72,Default,,0,0,0,,This is Yashiro Kiyoharu-kun
+Dialogue: 0,0:27:00.12,0:27:01.82,Default,,0,0,0,,He is three years younger than you
+Dialogue: 0,0:27:02.42,0:27:08.42,Default,,0,0,0,,I remember that sensei had a student who passed the pro exam at the Japan Go Institute...
+Dialogue: 0,0:27:08.92,0:27:10.72,Default,,0,0,0,,When I remembered that... I brought him here
+Dialogue: 0,0:27:10.72,0:27:11.92,Default,,0,0,0,,He's pretty good
+Dialogue: 0,0:27:11.92,0:27:13.02,Default,,0,0,0,,Would you like to play him once?
+Dialogue: 0,0:27:13.72,0:27:14.22,Default,,0,0,0,,Yes
+Dialogue: 0,0:27:23.52,0:27:25.82,Default,,0,0,0,,Now that I think about it, Ochi said...
+Dialogue: 0,0:27:26.32,0:27:28.62,Default,,0,0,0,,That there is an up-and-coming player from Kansai Go Institute...
+Dialogue: 0,0:27:29.12,0:27:30.32,Default,,0,0,0,,It must be him
+Dialogue: 0,0:27:31.92,0:27:34.22,Default,,0,0,0,,This is like the Hokutohai preliminaries pre-match
+Dialogue: 0,0:27:35.12,0:27:36.02,Default,,0,0,0,,I don't want to lose...
+Dialogue: 0,0:27:36.42,0:27:38.22,Default,,0,0,0,,Please, do me the honor of teaching me
+Dialogue: 0,0:27:38.22,0:27:39.32,Default,,0,0,0,,Good luck
+Dialogue: 0,0:27:39.82,0:27:40.72,Default,,0,0,0,,Good luck!
+Dialogue: 0,0:27:41.22,0:27:42.22,Default,,0,0,0,,Good luck
+Dialogue: 0,0:27:56.92,0:27:58.82,Default,,0,0,0,,Should I... Try that?
+Dialogue: 0,0:27:59.92,0:28:00.42,Default,,0,0,0,,That?
+Dialogue: 0,0:28:20.52,0:28:22.02,Default,,0,0,0,,First move. Tengen...
+Dialogue: 0,0:28:32.22,0:28:32.62,Default,,0,0,0,,Alright
+Dialogue: 0,0:28:33.42,0:28:35.32,Default,,0,0,0,,I'll accept any kind of moves
+Dialogue: 0,0:28:40.92,0:28:42.62,Default,,0,0,0,,Yashiro-kun is incredible
+Dialogue: 0,0:28:43.22,0:28:45.42,Default,,0,0,0,,Toshinori still has alot to learn
+Dialogue: 0,0:28:46.02,0:28:49.02,Default,,0,0,0,,No, Kiyoharu won this time, but...
+Dialogue: 0,0:28:49.02,0:28:50.72,Default,,0,0,0,,This is the beginning for Honda-kun aswell
+Dialogue: 0,0:28:51.02,0:28:53.12,Default,,0,0,0,,Excuse me for staying so late
+Dialogue: 0,0:29:02.32,0:29:03.52,Default,,0,0,0,,First move, Tengen...
+Dialogue: 0,0:29:03.52,0:29:06.82,Default,,0,0,0,,Isn't a move which is not used at all in the pro matches, but
+Dialogue: 0,0:29:07.22,0:29:10.02,Default,,0,0,0,,That's right, but it becomes a difficult Go
+Dialogue: 0,0:29:10.32,0:29:12.22,Default,,0,0,0,,Normally, they'll first play your corner...
+Dialogue: 0,0:29:12.22,0:29:13.92,Default,,0,0,0,,It's easy to make a territory in the corners...
+Dialogue: 0,0:29:15.52,0:29:18.42,Default,,0,0,0,,But in the middle of the board, Tengen has nothing to do with territory...
+Dialogue: 0,0:29:18.72,0:29:20.52,Default,,0,0,0,,Except it keeps the eyes on the entire Go board
+Dialogue: 0,0:29:21.02,0:29:23.22,Default,,0,0,0,,If this stone plays its role,. it's victory
+Dialogue: 0,0:29:23.22,0:29:24.72,Default,,0,0,0,,If it doesn't, it's defeat
+Dialogue: 0,0:29:25.52,0:29:27.92,Default,,0,0,0,,The opponent will play as it Confuses you
+Dialogue: 0,0:29:28.52,0:29:30.12,Default,,0,0,0,,Thoughts are simple...
+Dialogue: 0,0:29:32.22,0:29:34.02,Default,,0,0,0,,But the method of playing is difficult
+Dialogue: 0,0:29:34.72,0:29:36.62,Default,,0,0,0,,However, first move Tengen
+Dialogue: 0,0:29:36.62,0:29:38.32,Default,,0,0,0,,Which was used by the kid from Kansai\NHe played its role properly.
+Dialogue: 0,0:29:38.62,0:29:39.80,Default,,0,0,0,,It's Honda's complete defeat
+Dialogue: 0,0:29:40.02,0:29:41.30,Default,,0,0,0,,He said he was fifteen?
+Dialogue: 0,0:29:41.32,0:29:42.36,Default,,0,0,0,,He's incredible
+Dialogue: 0,0:29:42.72,0:29:45.22,Default,,0,0,0,,Did he say he was going to enter the preliminaries for the Hokutohai?
+Dialogue: 0,0:29:46.32,0:29:49.32,Default,,0,0,0,,Now that I think about it, did you say the preliminary schedule notice came?
+Dialogue: 0,0:29:53.22,0:29:53.82,Default,,0,0,0,,Toshinori
+Dialogue: 0,0:29:54.72,0:29:55.42,Default,,0,0,0,,Yes
+Dialogue: 0,0:29:55.82,0:29:58.22,Default,,0,0,0,,Hokutohai's preliminary schedule... What happened?
+Dialogue: 0,0:29:58.92,0:30:02.02,Default,,0,0,0,,Four players from Tokyo and four from Middle Kansai...
+Dialogue: 0,0:30:02.62,0:30:04.82,Default,,0,0,0,,A total of eight players will play in April
+Dialogue: 0,0:30:05.32,0:30:07.92,Default,,0,0,0,,Tokyo will host the first preliminary which will select four players
+Dialogue: 0,0:30:08.62,0:30:09.72,Default,,0,0,0,,That's next week...
+Dialogue: 0,0:30:10.92,0:30:12.02,Default,,0,0,0,,Next week...
+Dialogue: 0,0:30:12.72,0:30:15.82,Default,,0,0,0,,All the ones who joined recently are strong...
+Dialogue: 0,0:30:16.52,0:30:18.32,Default,,0,0,0,,You must do your best, too
+Dialogue: 0,0:30:18.92,0:30:23.62,Default,,0,0,0,,That's right... I still have a lot to learn even if I compare myself to Ochi
+Dialogue: 0,0:30:25.82,0:30:26.52,Default,,0,0,0,,Toshinori
+Dialogue: 0,0:30:30.82,0:30:31.52,Default,,0,0,0,,Toshinori!
+Dialogue: 0,0:30:34.22,0:30:34.82,Default,,0,0,0,,Yes
+Dialogue: 0,0:30:37.22,0:30:40.32,Default,,0,0,0,,Hokutohai\NTokyo District First Round of Preliminaries
+Dialogue: 0,0:30:46.82,0:30:48.12,Default,,0,0,0,,Let me tell you one thing
+Dialogue: 0,0:30:49.32,0:30:50.72,Default,,0,0,0,,The road to becoming a pro is long...
+Dialogue: 0,0:30:51.62,0:30:53.52,Default,,0,0,0,,Long and there isn't any resting along the way...
+Dialogue: 0,0:30:54.92,0:30:56.22,Default,,0,0,0,,You must study it for life
+Dialogue: 0,0:30:58.62,0:31:00.12,Default,,0,0,0,,Do you understand, Toshinori?
+Dialogue: 0,0:31:04.22,0:31:06.92,Default,,0,0,0,,That's right. I'm a Pro Go player
+Dialogue: 0,0:31:08.62,0:31:09.92,Default,,0,0,0,,The road to becoming a pro is long...
+Dialogue: 0,0:31:10.62,0:31:12.42,Default,,0,0,0,,Long and there isn't any resting in the Go world...
+Dialogue: 0,0:31:14.82,0:31:16.22,Default,,0,0,0,,I must study it for life
+Dialogue: 0,0:31:22.82,0:31:23.92,Default,,0,0,0,,First move, Tengen...
+Dialogue: 0,0:31:25.02,0:31:27.12,Default,,0,0,0,,It's an iteresting move you played, Honda-san
+Dialogue: 0,0:31:27.72,0:31:28.32,Default,,0,0,0,,Alright
+Dialogue: 0,0:31:54.92,0:31:55.52,Default,,0,0,0,,How about it?
+Dialogue: 0,0:31:55.82,0:31:58.22,Default,,0,0,0,,You can't easily connect the black in this case, right?
+Dialogue: 0,0:31:59.52,0:32:01.52,Default,,0,0,0,,I'll make that first move Tengen into a bad move
+Dialogue: 0,0:32:04.52,0:32:05.22,Default,,0,0,0,,In order to do that,
+Dialogue: 0,0:32:05.72,0:32:07.02,Default,,0,0,0,,I can't fall back here!
+Dialogue: 0,0:32:10.82,0:32:12.32,Default,,0,0,0,,A world which I'll be in forever!
+Dialogue: 0,0:32:14.32,0:32:18.32,Default,,0,0,0,,Honda-san, that kind of play...\NYou can't beat me with that!
+Dialogue: 0,0:32:27.02,0:32:27.72,Default,,0,0,0,,I resign
+Dialogue: 0,0:32:32.12,0:32:32.82,Default,,0,0,0,,I lost
+Dialogue: 0,0:32:40.92,0:32:41.72,Default,,0,0,0,,I resign!
+Dialogue: 0,0:32:43.12,0:32:45.12,Default,,0,0,0,,Hokutohai's first preliminary is over
+Dialogue: 0,0:32:45.82,0:32:46.92,Default,,0,0,0,,Next preliminary is in two months from now
+Dialogue: 0,0:32:48.12,0:32:49.32,Default,,0,0,0,,I'll definitely become a memeber!
+Dialogue: 0,0:32:50.52,0:32:52.52,Default,,0,0,0,,Touya, by that time...
+Dialogue: 0,0:32:53.02,0:32:55.82,Default,,0,0,0,,I will be a member of Japans team just like you are!
+Dialogue: 0,0:33:36.22,0:33:36.92,Default,,0,0,0,,Hikaru
+Dialogue: 0,0:33:37.92,0:33:38.72,Default,,0,0,0,,I'm coming now
+Dialogue: 0,0:33:41.52,0:33:42.42,Default,,0,0,0,,See you later
+Dialogue: 0,0:33:48.62,0:33:49.72,Default,,0,0,0,,Hikaru, what are you doing?
+Dialogue: 0,0:33:50.12,0:33:51.22,Default,,0,0,0,,Let's play one game
+Dialogue: 0,0:33:53.72,0:33:55.72,Default,,0,0,0,,Were you looking in the shed again?
+Dialogue: 0,0:33:57.42,0:33:59.92,Default,,0,0,0,,You always go in there when you come here
+Dialogue: 0,0:34:00.62,0:34:03.62,Default,,0,0,0,,If you want that Go board, I'll give it to you
+Dialogue: 0,0:34:05.02,0:34:07.52,Default,,0,0,0,,What? You said I couldn't have it before
+Dialogue: 0,0:34:09.22,0:34:11.72,Default,,0,0,0,,It's different now, since you became a pro
+Dialogue: 0,0:34:13.12,0:34:13.72,Default,,0,0,0,,Do you want it?
+Dialogue: 0,0:34:15.32,0:34:17.62,Default,,0,0,0,,No, I have the one Grandpa bought me...
+Dialogue: 0,0:34:18.22,0:34:20.12,Default,,0,0,0,,So just leave that Go board there
+Dialogue: 0,0:34:20.72,0:34:21.32,Default,,0,0,0,,Alright
+Dialogue: 0,0:34:21.72,0:34:22.82,Default,,0,0,0,,now...\NLet's play
+Dialogue: 0,0:34:25.42,0:34:26.32,Default,,0,0,0,,Now, Nigiri...
+Dialogue: 0,0:34:26.92,0:34:29.92,Default,,0,0,0,,Grandpa, do you understand that I'm a pro?
+Dialogue: 0,0:34:30.22,0:34:31.52,Default,,0,0,0,,Why don't you place afew stones on the board?
+Dialogue: 0,0:34:31.52,0:34:32.42,Default,,0,0,0,,Don't be silly
+Dialogue: 0,0:34:32.72,0:34:34.72,Default,,0,0,0,,You think you can beat me easily
+Dialogue: 0,0:34:35.82,0:34:36.82,Default,,0,0,0,,I'm black
+Dialogue: 0,0:34:38.52,0:34:39.02,Default,,0,0,0,,Oh yeah
+Dialogue: 0,0:34:39.52,0:34:41.82,Default,,0,0,0,,Don't you have a game with kudan this week?
+Dialogue: 0,0:34:43.72,0:34:44.42,Default,,0,0,0,,This is it... this
+Dialogue: 0,0:34:44.82,0:34:47.62,Default,,0,0,0,,Honinbou match, second preliminary...\NSecond round!
+Dialogue: 0,0:34:48.02,0:34:50.92,Default,,0,0,0,,Morishita Shigeo kudan verses Shindou Hikaru shodan
+Dialogue: 0,0:34:53.42,0:34:58.22,Default,,0,0,0,,Every week, I study at the strategy sessions lead by that Morishita-sensei
+Dialogue: 0,0:34:59.02,0:35:00.02,Default,,0,0,0,,It's already been two years
+Dialogue: 0,0:35:00.62,0:35:02.82,Default,,0,0,0,,I've been studying there since I was an Insei...
+Dialogue: 0,0:35:04.92,0:35:06.42,Default,,0,0,0,,That kind of person is your opponent?
+Dialogue: 0,0:35:07.12,0:35:10.72,Default,,0,0,0,,That might be a difficult match for you
+Dialogue: 0,0:35:11.62,0:35:12.42,Default,,0,0,0,,It might be difficult
+Dialogue: 0,0:35:12.82,0:35:15.42,Default,,0,0,0,,But in order to move up...\NI must defeat any kind of opponent
+Dialogue: 0,0:35:17.02,0:35:17.72,Default,,0,0,0,,Good luck
+Dialogue: 0,0:35:18.32,0:35:19.72,Default,,0,0,0,,Is that right? Do your best
+Dialogue: 0,0:35:20.42,0:35:21.52,Default,,0,0,0,,Good luck
+Dialogue: 0,0:35:21.92,0:35:25.62,Default,,0,0,0,,Alright, first... I'm going to beat grandpa by 50 moku!
+Dialogue: 0,0:35:25.62,0:35:28.52,Default,,0,0,0,,W-what? You! You almost gave me a heart attack!
+Dialogue: 0,0:35:42.12,0:35:43.02,Default,,0,0,0,,Good morning
+Dialogue: 0,0:36:02.22,0:36:03.42,Default,,0,0,0,,Good morning
+Dialogue: 0,0:36:06.32,0:36:07.02,Default,,0,0,0,,Morning
+Dialogue: 0,0:36:14.42,0:36:17.22,Default,,0,0,0,,Honinbou Match league
+Dialogue: 0,0:36:28.52,0:36:31.32,Default,,0,0,0,,Well, I thought this day would come someday, but...
+Dialogue: 0,0:36:32.52,0:36:33.72,Default,,0,0,0,,Since it came like this...
+Dialogue: 0,0:36:36.32,0:36:38.32,Default,,0,0,0,,It seems it came too early... Or.. Perhaps too late...
+Dialogue: 0,0:36:53.12,0:36:54.92,Default,,0,0,0,,He's an opponent that I can see through completely, but...
+Dialogue: 0,0:36:57.32,0:36:58.32,Default,,0,0,0,,Good morning
+Dialogue: 0,0:36:58.82,0:36:59.62,Default,,0,0,0,,Ogata-san
+Dialogue: 0,0:37:00.72,0:37:01.42,Default,,0,0,0,,Morning
+Dialogue: 0,0:37:04.82,0:37:07.02,Default,,0,0,0,,This is his first game in a pro league
+Dialogue: 0,0:37:08.42,0:37:17.22,Default,,0,0,0,,Honinbou League Fifth Match\NOgata Seiji · Jyuudan Master\NVs\NTouya Akira · Sandan
+Dialogue: 0,0:37:24.32,0:37:33.02,Default,,0,0,0,,Honinbou League Second Preliminary Second Round\NMorishita Sigeo · Kudan\NVs\NShindou Hikaru · Shodan
+Dialogue: 0,0:37:40.12,0:37:42.92,Default,,0,0,0,,This kid is confident right now
+Dialogue: 0,0:37:44.42,0:37:47.92,Default,,0,0,0,,I must gather my strength if I want to attack
+Dialogue: 0,0:38:02.82,0:38:05.22,Default,,0,0,0,,He has good judgement, plus... He's fast
+Dialogue: 0,0:38:06.62,0:38:08.72,Default,,0,0,0,,I played him in the strategy sessions
+Dialogue: 0,0:38:09.52,0:38:11.92,Default,,0,0,0,,But I can't see the bottom of his talent
+Dialogue: 0,0:38:13.72,0:38:17.12,Default,,0,0,0,,But he has only played against me in the strategy sessions
+Dialogue: 0,0:38:17.92,0:38:20.42,Default,,0,0,0,,He doesn't know me in the place of a match
+Dialogue: 0,0:38:21.42,0:38:22.42,Default,,0,0,0,,I have the upper hand
+Dialogue: 0,0:38:23.32,0:38:24.82,Default,,0,0,0,,I just have to go along like this
+Dialogue: 0,0:38:26.32,0:38:28.02,Default,,0,0,0,,If sensei attacks the bottom side...
+Dialogue: 0,0:38:28.42,0:38:31.62,Default,,0,0,0,,I will pressure him by winning the upper territories
+Dialogue: 0,0:38:38.42,0:38:40.52,Default,,0,0,0,,When Ogata-san became the student of my father was...
+Dialogue: 0,0:38:41.32,0:38:42.62,Default,,0,0,0,,Before I was even born
+Dialogue: 0,0:38:43.52,0:38:44.62,Default,,0,0,0,,Excluding my father
+Dialogue: 0,0:38:45.02,0:38:47.22,Default,,0,0,0,,I played against Ogata-san the most
+Dialogue: 0,0:38:48.52,0:38:50.22,Default,,0,0,0,,I can do it. This game...
+Dialogue: 0,0:38:51.02,0:38:51.92,Default,,0,0,0,,I have a good feeling
+Dialogue: 0,0:38:52.72,0:38:53.32,Default,,0,0,0,,I have the confidence
+Dialogue: 0,0:38:54.42,0:38:58.22,Default,,0,0,0,,It's the confidence I've gotten from the games I played against Ogata-san during the strategy sessions
+Dialogue: 0,0:39:07.92,0:39:09.22,Default,,0,0,0,,No...
+Dialogue: 0,0:39:10.62,0:39:11.72,Default,,0,0,0,,If this place opens up...!
+Dialogue: 0,0:39:18.92,0:39:19.62,Default,,0,0,0,,Be patient...
+Dialogue: 0,0:39:20.12,0:39:22.32,Default,,0,0,0,,If I fall back here, I'll ruin this Go!
+Dialogue: 0,0:39:41.22,0:39:43.22,Default,,0,0,0,,Somehow... He seems different than usual...
+Dialogue: 0,0:39:47.52,0:39:48.62,Default,,0,0,0,,I'm being pressured by the mood...
+Dialogue: 0,0:40:04.02,0:40:07.02,Default,,0,0,0,,My fingers aren't coming off the stones that easily...
+Dialogue: 0,0:40:08.72,0:40:09.52,Default,,0,0,0,,Damn it...
+Dialogue: 0,0:40:09.92,0:40:11.02,Default,,0,0,0,,I can't get nervous...!
+Dialogue: 0,0:40:11.62,0:40:12.52,Default,,0,0,0,,I can't fall back...!
+Dialogue: 0,0:40:19.42,0:40:20.62,Default,,0,0,0,,He took his hand off...?!
+Dialogue: 0,0:40:24.32,0:40:25.22,Default,,0,0,0,,He... Got me.
+Dialogue: 0,0:40:25.52,0:40:26.82,Default,,0,0,0,,The center was first...
+Dialogue: 0,0:40:37.42,0:40:38.32,Default,,0,0,0,,An advancement such as this...!
+Dialogue: 0,0:40:48.02,0:40:50.82,Default,,0,0,0,,I must bring back the lead somehow...
+Dialogue: 0,0:40:54.72,0:40:55.32,Default,,0,0,0,,It's a big problem.
+Dialogue: 0,0:40:55.92,0:40:57.72,Default,,0,0,0,,It's over if the form scatters...
+Dialogue: 0,0:41:21.12,0:41:21.82,Default,,0,0,0,,I lost
+Dialogue: 0,0:41:31.82,0:41:32.52,Default,,0,0,0,,I resign...!
+Dialogue: 0,0:41:38.72,0:41:40.62,Default,,0,0,0,,Let's review it in another room
+Dialogue: 0,0:41:41.62,0:41:43.62,Default,,0,0,0,,Touya-Kun, you fought well
+Dialogue: 0,0:41:43.62,0:41:47.12,Default,,0,0,0,,But I'm sure it was a bit difficult since he is a close senpai of yours
+Dialogue: 0,0:41:48.02,0:41:48.72,Default,,0,0,0,,I...
+Dialogue: 0,0:41:49.12,0:41:51.42,Default,,0,0,0,,It's natural that you would be nervous, too
+Dialogue: 0,0:41:52.22,0:41:54.42,Default,,0,0,0,,The reason for defeat is that after all, right?
+Dialogue: 0,0:41:55.42,0:41:57.42,Default,,0,0,0,,He was not nervous
+Dialogue: 0,0:41:59.22,0:42:01.12,Default,,0,0,0,,He wasn't overpowered by me
+Dialogue: 0,0:42:01.62,0:42:04.52,Default,,0,0,0,,He wasn't unreasonable nor was he bluffing
+Dialogue: 0,0:42:05.62,0:42:08.52,Default,,0,0,0,,He showed his skills calmly as he always does
+Dialogue: 0,0:42:09.02,0:42:13.02,Default,,0,0,0,,So you're saying that he splendidly played his game no matter who the opponent was?
+Dialogue: 0,0:42:13.52,0:42:15.22,Default,,0,0,0,,He's incredible for a fifteen year old
+Dialogue: 0,0:42:15.92,0:42:17.62,Default,,0,0,0,,I'm not praising him
+Dialogue: 0,0:42:19.52,0:42:22.12,Default,,0,0,0,,You can say that the difference in skills have been displayed
+Dialogue: 0,0:42:22.82,0:42:25.22,Default,,0,0,0,,Since there weren't any minus elements
+Dialogue: 0,0:42:28.72,0:42:29.72,Default,,0,0,0,,Ogata-sensei...
+Dialogue: 0,0:42:30.82,0:42:32.42,Default,,0,0,0,,You were trying to beat me, but...
+Dialogue: 0,0:42:33.22,0:42:35.02,Default,,0,0,0,,You definitely realized it through this match, right?
+Dialogue: 0,0:42:39.02,0:42:40.52,Default,,0,0,0,,You are below me!
+Dialogue: 0,0:42:41.42,0:42:42.32,Default,,0,0,0,,Ogata-sensei...
+Dialogue: 0,0:42:43.52,0:42:45.32,Default,,0,0,0,,I can't find any room to spare in his appearance...
+Dialogue: 0,0:42:46.52,0:42:48.22,Default,,0,0,0,,“You're below me”...
+Dialogue: 0,0:42:48.62,0:42:50.02,Default,,0,0,0,,He couldn't stand it without saying those words...
+Dialogue: 0,0:42:51.12,0:42:53.82,Default,,0,0,0,,That's how close Touya-Kun has pursued him
+Dialogue: 0,0:42:54.82,0:42:56.62,Default,,0,0,0,,Ogata Jyuudan, Go master!
+Dialogue: 0,0:42:58.62,0:43:03.02,Default,,0,0,0,,I've been watching you for two years in the strategy sessions which are held once a week...
+Dialogue: 0,0:43:04.42,0:43:05.42,Default,,0,0,0,,You've grown
+Dialogue: 0,0:43:09.12,0:43:10.82,Default,,0,0,0,,I thought that I've grown...
+Dialogue: 0,0:43:13.32,0:43:18.02,Default,,0,0,0,,I never felt dispirited even when I played sensei in the strategy sessions
+Dialogue: 0,0:43:19.32,0:43:20.52,Default,,0,0,0,,That's how I thought...
+Dialogue: 0,0:43:21.32,0:43:21.82,Default,,0,0,0,,But...
+Dialogue: 0,0:43:22.32,0:43:24.72,Default,,0,0,0,,I couldn't surpass sensei in the place of a match
+Dialogue: 0,0:43:26.42,0:43:28.42,Default,,0,0,0,,There's something I lack still
+Dialogue: 0,0:43:29.42,0:43:32.47,Default,,0,0,0,,Place of a match.. Is it?
+Dialogue: 0,0:43:32.52,0:43:36.92,Default,,0,0,0,,You'll never know the fear of a Go player.\NUnless you fight them in the place of a match
+Dialogue: 0,0:43:39.32,0:43:40.52,Default,,0,0,0,,But that fan...
+Dialogue: 0,0:43:41.62,0:43:44.72,Default,,0,0,0,,You didn't start carrying it around for looks, did you?
+Dialogue: 0,0:43:46.02,0:43:49.42,Default,,0,0,0,,It's to show some kind of determination, right?
+Dialogue: 0,0:43:50.42,0:43:52.42,Default,,0,0,0,,That you must attack...
+Dialogue: 0,0:44:36.22,0:44:37.22,Default,,0,0,0,,There she is. There she is
+Dialogue: 0,0:44:37.22,0:44:38.02,Default,,0,0,0,,Kaneko-san!
+Dialogue: 0,0:44:40.62,0:44:42.02,Default,,0,0,0,,Kaneko-san, where's Mitani-kun?
+Dialogue: 0,0:44:42.52,0:44:45.52,Default,,0,0,0,,He already went home. Why?
+Dialogue: 0,0:44:46.22,0:44:48.32,Default,,0,0,0,,We want to take a group picture of the Go club
+Dialogue: 0,0:44:48.82,0:44:50.32,Default,,0,0,0,,Shindou-Kun isn't here, either...
+Dialogue: 0,0:44:50.32,0:44:52.02,Default,,0,0,0,,That's enough about Hikaru!
+Dialogue: 0,0:44:52.42,0:44:54.02,Default,,0,0,0,,He quit during the first year of Jr.High
+Dialogue: 0,0:44:56.02,0:44:57.82,Default,,0,0,0,,Nori-chan, will you take our picture?
+Dialogue: 0,0:44:58.82,0:44:59.42,Default,,0,0,0,,Sure
+Dialogue: 0,0:45:00.52,0:45:01.42,Default,,0,0,0,,Now, cheeeesse!
+Dialogue: 0,0:45:03.12,0:45:03.82,Default,,0,0,0,,Thank you
+Dialogue: 0,0:45:04.32,0:45:04.82,Default,,0,0,0,,Akari
+Dialogue: 0,0:45:06.42,0:45:07.82,Default,,0,0,0,,Hikaru, what?
+Dialogue: 0,0:45:08.42,0:45:11.82,Default,,0,0,0,,My mom and your mom are chatting away over there
+Dialogue: 0,0:45:13.12,0:45:15.22,Default,,0,0,0,,I want to hurry up and eat...
+Dialogue: 0,0:45:15.62,0:45:18.22,Default,,0,0,0,,We've been friends since we were very young...
+Dialogue: 0,0:45:18.82,0:45:20.52,Default,,0,0,0,,They probably have alot to talk about
+Dialogue: 0,0:45:21.62,0:45:23.42,Default,,0,0,0,,Should we retake the picture with Shindou-Kun in it?
+Dialogue: 0,0:45:24.22,0:45:25.02,Default,,0,0,0,,Let me see that for a minute
+Dialogue: 0,0:45:31.12,0:45:32.72,Default,,0,0,0,,Which high school are you going to?
+Dialogue: 0,0:45:33.22,0:45:34.92,Default,,0,0,0,,I didn't take the public school exam, yet
+Dialogue: 0,0:45:36.32,0:45:37.82,Default,,0,0,0,,You're still a student in preparation to take the exam
+Dialogue: 0,0:45:38.42,0:45:40.82,Default,,0,0,0,,But... No matter where I go
+Dialogue: 0,0:45:40.82,0:45:41.92,Default,,0,0,0,,I'm going to join the Go club
+Dialogue: 0,0:45:42.22,0:45:43.72,Default,,0,0,0,,It would be nice if they have a Go club
+Dialogue: 0,0:45:44.22,0:45:45.52,Default,,0,0,0,,If they don't have it, I'll make one!
+Dialogue: 0,0:45:48.22,0:45:49.72,Default,,0,0,0,,Just as Tsutsui-san did...
+Dialogue: 0,0:45:50.42,0:45:51.92,Default,,0,0,0,,Just as hard as Koike tried...
+Dialogue: 0,0:45:52.52,0:45:53.82,Default,,0,0,0,,I'm going to try it, too!
+Dialogue: 0,0:45:55.32,0:45:56.32,Default,,0,0,0,,Yeah, do your best
+Dialogue: 0,0:45:57.72,0:45:58.92,Default,,0,0,0,,At that time, Hikaru...
+Dialogue: 0,0:45:59.62,0:46:01.92,Default,,0,0,0,,Will you come and teach once in awhile?
+Dialogue: 0,0:46:03.22,0:46:04.02,Default,,0,0,0,,You can't?
+Dialogue: 0,0:46:04.02,0:46:06.02,Default,,0,0,0,,Do I have to pay for pros?
+Dialogue: 0,0:46:06.52,0:46:08.72,Default,,0,0,0,,I don't need money.\NI'll come so don't worry
+Dialogue: 0,0:46:09.12,0:46:09.82,Default,,0,0,0,,Really?
+Dialogue: 0,0:46:11.52,0:46:13.52,Default,,0,0,0,,Of course. Any days I don't have a game...
+Dialogue: 0,0:46:17.22,0:46:17.92,Default,,0,0,0,,And...
+Dialogue: 0,0:46:18.42,0:46:20.52,Default,,0,0,0,,Hokutohai's second preliminary has started
+Dialogue: 0,0:46:23.62,0:46:24.92,Default,,0,0,0,,Waya, hello
+Dialogue: 0,0:46:25.82,0:46:26.52,Default,,0,0,0,,Shindou
+Dialogue: 0,0:46:27.62,0:46:29.32,Default,,0,0,0,,It's finally the Hokutohai
+Dialogue: 0,0:46:29.32,0:46:29.42,Default,,0,0,0,,Yeah... Finally\NIt's finally the Hokutohai
+Dialogue: 0,0:46:29.42,0:46:31.12,Default,,0,0,0,,Yeah... Finally
+Dialogue: 0,0:46:32.22,0:46:33.72,Default,,0,0,0,,Two players from the Kansai Go Institute
+Dialogue: 0,0:46:34.22,0:46:35.52,Default,,0,0,0,,One player from Central headquarters
+Dialogue: 0,0:46:36.22,0:46:37.52,Default,,0,0,0,,One player from Kansai headquarters
+Dialogue: 0,0:46:38.42,0:46:40.42,Default,,0,0,0,,Me, Waya, Ochi, and Ingaki-san...
+Dialogue: 0,0:46:40.92,0:46:43.52,Default,,0,0,0,,Four players from Tokyo are all seperated
+Dialogue: 0,0:46:44.42,0:46:46.92,Default,,0,0,0,,Well, since we won't be playing each other...
+Dialogue: 0,0:46:47.52,0:46:49.92,Default,,0,0,0,,Let's comfortably eat lunch together
+Dialogue: 0,0:47:05.42,0:47:06.92,Default,,0,0,0,,Shindou and I won't play each other...
+Dialogue: 0,0:47:07.82,0:47:09.32,Default,,0,0,0,,Truthfully, I'm thankful
+Dialogue: 0,0:47:11.72,0:47:15.22,Default,,0,0,0,,At Morishita-sensei's strategy sessions or strategy sessions at my apartment...
+Dialogue: 0,0:47:15.62,0:47:18.42,Default,,0,0,0,,There were times where I couldn't follow his deep thoughts
+Dialogue: 0,0:47:20.52,0:47:22.02,Default,,0,0,0,,Because he is always near me
+Dialogue: 0,0:47:22.52,0:47:25.42,Default,,0,0,0,,I feel the difference in our skills whether I want to or not
+Dialogue: 0,0:47:26.52,0:47:29.62,Default,,0,0,0,,Hokutohai\NPlayer Selection Match - First Round
+Dialogue: 0,0:47:29.62,0:47:31.62,Default,,0,0,0,,Then I'll confirm the rules\NHokutohai\NPlayer Selection Match - First Round
+Dialogue: 0,0:47:33.02,0:47:35.32,Default,,0,0,0,,Match time is one hour and a half per player
+Dialogue: 0,0:47:35.92,0:47:37.52,Default,,0,0,0,,After you use up all of your time,
+Dialogue: 0,0:47:37.52,0:47:38.62,Default,,0,0,0,,You have one minute per move
+Dialogue: 0,0:47:39.22,0:47:40.52,Default,,0,0,0,,Komi is 5.5
+Dialogue: 0,0:47:41.02,0:47:43.92,Default,,0,0,0,,Second round will start here at 3 P.M
+Dialogue: 0,0:47:44.92,0:47:49.42,Default,,0,0,0,,The four players who've won in the first round should finish their lunch before that time
+Dialogue: 0,0:47:50.82,0:47:52.62,Default,,0,0,0,,Then, please start
+Dialogue: 0,0:47:56.32,0:47:57.22,Default,,0,0,0,,Good luck
+Dialogue: 0,0:47:58.02,0:47:58.62,Default,,0,0,0,,Good luck
+Dialogue: 0,0:47:59.12,0:47:59.82,Default,,0,0,0,,Good luck
+Dialogue: 0,0:48:30.62,0:48:31.42,Default,,0,0,0,,Shitatsuke...?
+Dialogue: 0,0:48:33.22,0:48:34.62,Default,,0,0,0,,It's a surprising move...
+Dialogue: 0,0:48:36.12,0:48:38.02,Default,,0,0,0,,Is that possible?
+Dialogue: 0,0:48:52.82,0:48:55.02,Default,,0,0,0,,It's his choice to use the time limit however he wants to, but...
+Dialogue: 0,0:48:55.52,0:48:57.52,Default,,0,0,0,,He already used up twenty minutes on this one move...
+Dialogue: 0,0:49:15.02,0:49:17.72,Default,,0,0,0,,After thinking for that long... He played a pretty common move
+Dialogue: 0,0:49:29.22,0:49:29.92,Default,,0,0,0,,I lost
+Dialogue: 0,0:49:30.92,0:49:32.02,Default,,0,0,0,,Thanks for the game
+Dialogue: 0,0:49:35.42,0:49:36.72,Default,,0,0,0,,I lost completely in reading the moves
+Dialogue: 0,0:49:37.62,0:49:39.62,Default,,0,0,0,,To someone who was just an Insei not too long ago...
+Dialogue: 0,0:49:44.22,0:49:47.62,Default,,0,0,0,,My next opponent will be one of those two...
+Dialogue: 0,0:50:00.32,0:50:02.02,Default,,0,0,0,,He completely broke through the middle...!?
+Dialogue: 0,0:50:03.82,0:50:06.02,Default,,0,0,0,,I can't believe the white was pressured this much...
+Dialogue: 0,0:50:06.72,0:50:07.62,Default,,0,0,0,,Plus... With just a glance
+Dialogue: 0,0:50:07.62,0:50:09.52,Default,,0,0,0,,He quickly obtained such an advantageous territory!
+Dialogue: 0,0:50:16.22,0:50:18.22,Default,,0,0,0,,This kid... Is strong
+Dialogue: 0,0:50:23.52,0:50:25.12,Default,,0,0,0,,Now, next is the second round
+Dialogue: 0,0:50:26.52,0:50:29.72,Default,,0,0,0,,If we win this time, we become the reps of Hokutohai's Japan team
+Dialogue: 0,0:50:33.42,0:50:35.32,Default,,0,0,0,,My second round opponent is Ochi
+Dialogue: 0,0:50:35.92,0:50:37.82,Default,,0,0,0,,Since the number of participants are small...
+Dialogue: 0,0:50:37.82,0:50:40.02,Default,,0,0,0,,You will play against your friends, too
+Dialogue: 0,0:50:41.12,0:50:42.62,Default,,0,0,0,,Ochi definitely plays well
+Dialogue: 0,0:50:43.22,0:50:46.62,Default,,0,0,0,,But I've always done well against him even from the Insei years
+Dialogue: 0,0:50:47.42,0:50:48.12,Default,,0,0,0,,You did
+Dialogue: 0,0:50:49.92,0:50:50.92,Default,,0,0,0,,I want to win!
+Dialogue: 0,0:50:52.82,0:50:55.62,Default,,0,0,0,,My opponent is Yashiro after all
+Dialogue: 0,0:50:56.22,0:50:57.62,Default,,0,0,0,,The one Honda-san mentioned?
+Dialogue: 0,0:50:58.82,0:51:00.12,Default,,0,0,0,,The one who played Tengen for his first move
+Dialogue: 0,0:51:01.42,0:51:04.72,Default,,0,0,0,,I know that he's pretty strong because Honda-san told me, but...
+Dialogue: 0,0:51:06.02,0:51:07.22,Default,,0,0,0,,I wanted to play against him once
+Dialogue: 0,0:51:08.42,0:51:09.22,Default,,0,0,0,,I'm really looking forward to it
+Dialogue: 0,0:51:13.82,0:51:14.62,Default,,0,0,0,,Yashiro-kun...
+Dialogue: 0,0:51:15.32,0:51:17.62,Default,,0,0,0,,I'm not playing against Yashiro nor Hikaru...
+Dialogue: 0,0:51:19.32,0:51:19.92,Default,,0,0,0,,It's fortunate
+Dialogue: 0,0:51:21.72,0:51:24.02,Default,,0,0,0,,I don't care how they fight it out...
+Dialogue: 0,0:51:30.32,0:51:31.42,Default,,0,0,0,,I'm pissed off...
+Dialogue: 0,0:51:31.82,0:51:34.12,Default,,0,0,0,,I didn't get to display my skills from ordinary times
+Dialogue: 0,0:51:34.62,0:51:35.12,Default,,0,0,0,,Yashiro,
+Dialogue: 0,0:51:35.72,0:51:37.62,Default,,0,0,0,,I lost in the first round, but...
+Dialogue: 0,0:51:37.92,0:51:39.22,Default,,0,0,0,,You should do well
+Dialogue: 0,0:51:39.62,0:51:42.52,Default,,0,0,0,,What an embarrasment it would be, if both of us from Kansai Go Institute lose
+Dialogue: 0,0:51:43.02,0:51:45.32,Default,,0,0,0,,What kind of player is Shindou?
+Dialogue: 0,0:51:45.92,0:51:47.12,Default,,0,0,0,,You saw my game
+Dialogue: 0,0:51:51.82,0:51:53.42,Default,,0,0,0,,It doesn't matter who the opponent is
+Dialogue: 0,0:51:54.82,0:51:58.52,Default,,0,0,0,,I don't care what happens to Kansai Go Institute, but...
+Dialogue: 0,0:51:59.82,0:52:02.02,Default,,0,0,0,,In order to become a rep of Japans team
+Dialogue: 0,0:52:02.82,0:52:04.92,Default,,0,0,0,,I can't lose to anyone
+Dialogue: 0,0:52:05.62,0:52:06.42,Default,,0,0,0,,That's it
+Dialogue: 0,0:52:07.32,0:52:10.82,Default,,0,0,0,,Hokutohai\NPlayer Selection Match - Second Round
+Dialogue: 0,0:52:10.82,0:52:12.12,Default,,0,0,0,,Then, everyone take a seat\NHokutohai\NPlayer Selection Match - Second Round
+Dialogue: 0,0:52:12.12,0:52:12.52,Default,,0,0,0,,Then, everyone take a seat
+Dialogue: 0,0:52:13.92,0:52:15.72,Default,,0,0,0,,That side is Waya-kun and Ochi-kun
+Dialogue: 0,0:52:16.62,0:52:18.72,Default,,0,0,0,,This side is Shindou-Kun and Yashiro-kun
+Dialogue: 0,0:52:29.12,0:52:31.02,Default,,0,0,0,,This games two winners will be selected as the players
+Dialogue: 0,0:52:31.52,0:52:35.02,Default,,0,0,0,,Who will represent Japans team in Hokutohai.\NWhich is to be held a month from now
+Dialogue: 0,0:52:42.02,0:52:43.82,Default,,0,0,0,,Then, Please start
+Dialogue: 0,0:52:50.12,0:52:51.42,Default,,0,0,0,,Yashiro is black
+Dialogue: 0,0:52:53.22,0:52:54.62,Default,,0,0,0,,What would he play...?
+Dialogue: 0,0:52:56.42,0:52:57.62,Default,,0,0,0,,First move, Tengen...
+Dialogue: 0,0:52:59.72,0:53:01.52,Default,,0,0,0,,I played a game at the sensei's place..
+Dialogue: 0,0:53:02.32,0:53:05.82,Default,,0,0,0,,At that time, he played Tengen as his first move and I lost
+Dialogue: 0,0:53:06.52,0:53:10.92,Default,,0,0,0,,I got pissed off so I found a Kifu of a pro who played Tengen as the first move...
+Dialogue: 0,0:53:11.72,0:53:15.72,Default,,0,0,0,,And I was black today so I played it against you, Shindou, but...
+Dialogue: 0,0:53:17.12,0:53:18.22,Default,,0,0,0,,I lost again
+Dialogue: 0,0:53:22.22,0:53:24.32,Default,,0,0,0,,That Go was really making my heart beat, Honda-san
+Dialogue: 0,0:53:26.82,0:53:27.52,Default,,0,0,0,,Good luck
+Dialogue: 0,0:53:45.12,0:53:45.92,Default,,0,0,0,,First move Tengen...
+Dialogue: 0,0:53:47.02,0:53:48.72,Default,,0,0,0,,Is he not going to play that against me...?
+Dialogue: 0,0:53:51.42,0:53:53.12,Default,,0,0,0,,Play it... Hey!
+Dialogue: 0,0:54:12.92,0:54:13.92,Default,,0,0,0,,5-5?
+Dialogue: 0,0:54:34.02,0:54:35.62,Default,,0,0,0,,I can't belive that he played 5-5 on his first move!
+Dialogue: 0,0:54:36.72,0:54:39.92,Default,,0,0,0,,That is not a move you can make unless he has considerable confidence in his skills
+Dialogue: 0,0:54:41.92,0:54:43.22,Default,,0,0,0,,That's just like Yashiro, but...
+Dialogue: 0,0:54:43.62,0:54:45.52,Default,,0,0,0,,Why at a time like this...?
+Dialogue: 0,0:54:45.92,0:54:46.92,Default,,0,0,0,,First move... 5-5...
+Dialogue: 0,0:54:47.72,0:54:49.22,Default,,0,0,0,,It's not a move players don't play at all, but...
+Dialogue: 0,0:54:50.12,0:54:54.02,Default,,0,0,0,,It's probably a move they don't even play as much as the first move, Tengen
+Dialogue: 0,0:55:06.42,0:55:07.52,Default,,0,0,0,,Not bad!
+Dialogue: 0,0:55:29.62,0:55:31.02,Default,,0,0,0,,Second move... Tengen!!
+Dialogue: 0,0:55:54.22,0:55:56.02,Default,,0,0,0,,No, it's not bad
+Dialogue: 0,0:55:56.92,0:56:00.12,Default,,0,0,0,,If my move was aiming for a confusing fight...
+Dialogue: 0,0:56:01.32,0:56:05.92,Default,,0,0,0,,He plays the Tengen which controls the whole board. He's not bad
+Dialogue: 0,0:56:06.82,0:56:08.92,Default,,0,0,0,,Second move... Tengen
+Dialogue: 0,0:56:10.02,0:56:10.82,Default,,0,0,0,,It's surprising
+Dialogue: 0,0:56:12.22,0:56:13.72,Default,,0,0,0,,Second move... Tengen...
+Dialogue: 0,0:56:15.32,0:56:17.02,Default,,0,0,0,,What kind of person is he...?
+Dialogue: 0,0:56:17.52,0:56:19.72,Default,,0,0,0,,More incredible than Yashiro...
+Dialogue: 0,0:56:33.42,0:56:34.62,Default,,0,0,0,,W-what...
+Dialogue: 0,0:56:35.42,0:56:38.12,Default,,0,0,0,,Third move... 5-5 again??
+Dialogue: 0,0:56:43.82,0:56:45.52,Default,,0,0,0,,What are those two doing...?
+Dialogue: 0,0:56:46.72,0:56:47.92,Default,,0,0,0,,This guy...
+Dialogue: 0,0:56:51.42,0:56:53.92,Default,,0,0,0,,If you play it like that... I can't lose, either
+Dialogue: 0,0:56:59.22,0:57:01.72,Default,,0,0,0,,I really want to overturn the board...
+Dialogue: 0,0:57:02.22,0:57:04.62,Default,,0,0,0,,Yashiro, do you have the confidence to beat him, right?
+Dialogue: 0,0:57:12.92,0:57:13.92,Default,,0,0,0,,Each at Hoshi
+Dialogue: 0,0:57:14.42,0:57:15.62,Default,,0,0,0,,Kakari...
+Dialogue: 0,0:57:16.12,0:57:16.72,Default,,0,0,0,,And...
+Dialogue: 0,0:57:18.82,0:57:20.52,Default,,0,0,0,,I'll completely seal the Tengen!
+Dialogue: 0,0:57:27.22,0:57:28.12,Default,,0,0,0,,Do you think I'll let you do that?!
+Dialogue: 0,0:57:29.02,0:57:30.12,Default,,0,0,0,,Why don't you try!
+Dialogue: 0,0:57:46.12,0:57:47.82,Default,,0,0,0,,Shifting of black... It's a good move
+Dialogue: 0,0:57:50.92,0:57:51.80,Default,,0,0,0,,He came to break through!
+Dialogue: 0,0:58:01.42,0:58:03.02,Default,,0,0,0,,Now, how will you respond?
+Dialogue: 0,0:58:19.22,0:58:21.22,Default,,0,0,0,,It's shape I've built with hard work...
+Dialogue: 0,0:58:21.72,0:58:22.92,Default,,0,0,0,,How will you respond, Ochi?
+Dialogue: 0,0:58:38.02,0:58:39.72,Default,,0,0,0,,It changed into positive Kakari...
+Dialogue: 0,0:58:40.32,0:58:42.52,Default,,0,0,0,,It might be difficult for Ochi...
+Dialogue: 0,0:58:54.62,0:58:58.02,Default,,0,0,0,,White territory is big, but there's only one...
+Dialogue: 0,0:58:58.62,0:58:59.92,Default,,0,0,0,,Waya, looks good...
+Dialogue: 0,0:59:01.32,0:59:05.12,Default,,0,0,0,,In the beginning, Ochi's offensive movement aimed for the main spot aswell, but...
+Dialogue: 0,0:59:07.32,0:59:09.02,Default,,0,0,0,,No one is next to this game?
+Dialogue: 0,0:59:09.92,0:59:11.82,Default,,0,0,0,,Did everyone go to another room?
+Dialogue: 0,0:59:20.02,0:59:21.52,Default,,0,0,0,,What... Is this?!
+Dialogue: 0,0:59:22.12,0:59:24.92,Default,,0,0,0,,This corner, that corner...\NI can't tell the order of the moves...
+Dialogue: 0,0:59:25.32,0:59:27.42,Default,,0,0,0,,Plus... They crossed each other at Tengen...!
+Dialogue: 0,0:59:29.12,0:59:30.42,Default,,0,0,0,,What is this?
+Dialogue: 0,0:59:54.72,0:59:55.12,Default,,0,0,0,,How is it?
+Dialogue: 0,0:59:55.52,0:59:57.82,Default,,0,0,0,,Wow, it's really an incredible battle
+Dialogue: 0,0:59:59.92,1:00:03.52,Default,,0,0,0,,When one penetrates the other's weakness, instead of accepting it... They counterattack...
+Dialogue: 0,1:00:06.62,1:00:07.42,Default,,0,0,0,,It's a big confussion...
+Dialogue: 0,1:00:08.22,1:00:10.12,Default,,0,0,0,,Here and there are all thined ground
+Dialogue: 0,1:00:10.52,1:00:12.72,Default,,0,0,0,,Jeez... How can they play such frightening Go as this...?
+Dialogue: 0,1:00:13.22,1:00:15.02,Default,,0,0,0,,This move that the white has made is a good move, right?
+Dialogue: 0,1:00:16.62,1:00:18.42,Default,,0,0,0,,That's right, he connects his own stones...
+Dialogue: 0,1:00:19.02,1:00:23.82,Default,,0,0,0,,At the same time, he cuts through the opponent's stones while he invades towards the top
+Dialogue: 0,1:00:24.82,1:00:26.82,Default,,0,0,0,,But Yashiro isn't falling back either
+Dialogue: 0,1:00:27.52,1:00:30.32,Default,,0,0,0,,Truthfully, I never thought he could play at this level
+Dialogue: 0,1:00:31.82,1:00:35.32,Default,,0,0,0,,It's regrettable...\NThat one of the two has to fall...
+Dialogue: 0,1:00:37.12,1:00:42.12,Default,,0,0,0,,If it's these two, they could put up an interesting match with Korea and China
+Dialogue: 0,1:00:45.82,1:00:47.52,Default,,0,0,0,,Shindou, Yashiro...
+Dialogue: 0,1:00:48.22,1:00:51.62,Default,,0,0,0,,These two and... If Touya Akira is added...
+Dialogue: 0,1:00:55.22,1:00:55.82,Default,,0,0,0,,Touya...
+Dialogue: 0,1:00:57.52,1:00:58.22,Default,,0,0,0,,Kurata-san
+Dialogue: 0,1:00:58.72,1:01:00.12,Default,,0,0,0,,You came to watch it, too?
+Dialogue: 0,1:01:00.62,1:01:02.62,Default,,0,0,0,,Hokutohai representative selection preliminary
+Dialogue: 0,1:01:03.42,1:01:04.62,Default,,0,0,0,,Kurata-san, too?
+Dialogue: 0,1:01:04.62,1:01:07.62,Default,,0,0,0,,I am Japan's team leader!
+Dialogue: 0,1:01:08.22,1:01:09.02,Default,,0,0,0,,Kurata-san is?
+Dialogue: 0,1:01:09.52,1:01:12.72,Default,,0,0,0,,Yeah, I couldn't just sit around when Korea and China are the opponents
+Dialogue: 0,1:01:13.42,1:01:14.02,Default,,0,0,0,,Let's go
+Dialogue: 0,1:01:17.02,1:01:18.52,Default,,0,0,0,,One of the two other members...
+Dialogue: 0,1:01:19.42,1:01:22.92,Default,,0,0,0,,Shindou, it's you... Right?
+Dialogue: 0,1:01:35.72,1:01:37.12,Default,,0,0,0,,It's here. He played here!
+Dialogue: 0,1:01:40.52,1:01:43.02,Default,,0,0,0,,It's a move that defends as it closes in
+Dialogue: 0,1:01:43.02,1:01:43.22,Default,,0,0,0,,Wow
+Dialogue: 0,1:01:43.22,1:01:43.72,Default,,0,0,0,,It's incredible...
+Dialogue: 0,1:01:43.72,1:01:45.42,Default,,0,0,0,,It's one move that's completely solid
+Dialogue: 0,1:01:48.22,1:01:48.82,Default,,0,0,0,,But
+Dialogue: 0,1:01:49.32,1:01:51.82,Default,,0,0,0,,this Shindou-Yashiro's game was really incredible
+Dialogue: 0,1:01:53.82,1:01:55.72,Default,,0,0,0,,Even though the match has been decided with this one move...
+Dialogue: 0,1:01:56.22,1:01:57.42,Default,,0,0,0,,But still... It's a bit regrettable
+Dialogue: 0,1:01:58.82,1:02:01.82,Default,,0,0,0,,It's regrettable for this kid... He plays this well...
+Dialogue: 0,1:02:09.82,1:02:10.42,Default,,0,0,0,,Impossible...!
+Dialogue: 0,1:02:15.02,1:02:15.62,Default,,0,0,0,,Shindou!
+Dialogue: 0,1:02:42.12,1:02:44.52,Default,,0,0,0,,The one who is winning is white... Shindou!
+Dialogue: 0,1:02:46.12,1:02:48.62,Default,,0,0,0,,But... What kind of Go is this...?
+Dialogue: 0,1:02:49.22,1:02:50.32,Default,,0,0,0,,I can't see the order of the moves...
+Dialogue: 0,1:02:50.82,1:02:52.92,Default,,0,0,0,,What kind of Go... Was this?
+Dialogue: 0,1:03:05.02,1:03:05.52,Default,,0,0,0,,Touya!
+Dialogue: 0,1:03:12.72,1:03:15.12,Default,,0,0,0,,All you can see in your eyes is Shindou's game?
+Dialogue: 0,1:03:16.22,1:03:17.32,Default,,0,0,0,,It's as always
+Dialogue: 0,1:03:26.52,1:03:32.02,Default,,0,0,0,,I admit that Waya played well, but if the stones on this side die... It's over
+Dialogue: 0,1:03:45.82,1:03:46.62,Default,,0,0,0,,I resign
+Dialogue: 0,1:03:47.62,1:03:48.82,Default,,0,0,0,,Thank you very much
+Dialogue: 0,1:03:51.22,1:03:52.92,Default,,0,0,0,,Thank you very much
+Dialogue: 0,1:03:53.82,1:03:58.62,Default,,0,0,0,,Touya, with this... I am a Hokutohai player who stands shoulder to shoulder with you
+Dialogue: 0,1:04:01.02,1:04:04.92,Default,,0,0,0,,Between Waya and me... The answer to who is better suited as a player has been answered
+Dialogue: 0,1:04:05.62,1:04:06.72,Default,,0,0,0,,It was me after all
+Dialogue: 0,1:04:10.32,1:04:11.72,Default,,0,0,0,,Damm it!
+Dialogue: 0,1:04:14.32,1:04:15.82,Default,,0,0,0,,Let's not worry about it, it's over
+Dialogue: 0,1:04:16.32,1:04:17.42,Default,,0,0,0,,I should just go home
+Dialogue: 0,1:04:20.22,1:04:20.92,Default,,0,0,0,,Ochi...
+Dialogue: 0,1:04:29.02,1:04:30.52,Default,,0,0,0,,What... Is this game?!
+Dialogue: 0,1:04:34.02,1:04:35.32,Default,,0,0,0,,First move 5-5...?
+Dialogue: 0,1:04:36.22,1:04:37.42,Default,,0,0,0,,Second move, Tengen!?
+Dialogue: 0,1:04:37.92,1:04:40.72,Default,,0,0,0,,And! On the third move, Yashiro played 5-5 again!
+Dialogue: 0,1:04:42.12,1:04:44.02,Default,,0,0,0,,It's really an incredible game
+Dialogue: 0,1:04:47.32,1:04:49.82,Default,,0,0,0,,Black has covered it well like this, but...
+Dialogue: 0,1:04:50.52,1:04:54.02,Default,,0,0,0,,It was incredible for white to attack from there alone...
+Dialogue: 0,1:04:54.42,1:04:57.92,Default,,0,0,0,,After Shindou broke through, his fight was something to see
+Dialogue: 0,1:05:00.12,1:05:02.72,Default,,0,0,0,,Black is frozen by the sight of white
+Dialogue: 0,1:05:03.32,1:05:05.32,Default,,0,0,0,,But Yashiro didn't just sit and watch
+Dialogue: 0,1:05:11.42,1:05:12.52,Default,,0,0,0,,Target move on that side...!
+Dialogue: 0,1:05:13.42,1:05:13.72,Default,,0,0,0,,right
+Dialogue: 0,1:05:14.32,1:05:19.72,Default,,0,0,0,,he left the extremely uncertain upper portion alone and tried to win this side
+Dialogue: 0,1:05:25.02,1:05:28.62,Default,,0,0,0,,Of course, that was blocked by Shindou aswell...
+Dialogue: 0,1:05:35.82,1:05:38.72,Default,,0,0,0,,The match is almost over, since he allowed the white to make an important move...
+Dialogue: 0,1:05:39.12,1:05:41.52,Default,,0,0,0,,They both have the skills which are regretful to fail
+Dialogue: 0,1:05:43.92,1:05:47.72,Default,,0,0,0,,Ochi-kun, you're a represesntative player. Congratulations
+Dialogue: 0,1:05:51.12,1:05:52.72,Default,,0,0,0,,I'm going to see the game
+Dialogue: 0,1:05:58.12,1:06:00.52,Default,,0,0,0,,That Ochi has been decided?
+Dialogue: 0,1:06:00.52,1:06:01.02,Default,,0,0,0,,Yes
+Dialogue: 0,1:06:01.62,1:06:03.32,Default,,0,0,0,,How was Ochi's game?
+Dialogue: 0,1:06:03.72,1:06:05.12,Default,,0,0,0,,Level was high
+Dialogue: 0,1:06:05.92,1:06:08.82,Default,,0,0,0,,But compared to this Shindou-Yashiro match...
+Dialogue: 0,1:06:09.62,1:06:12.32,Default,,0,0,0,,Ochi-kun and Waya-kun know each other well...
+Dialogue: 0,1:06:12.72,1:06:15.12,Default,,0,0,0,,And that could've helped the other opponent...
+Dialogue: 0,1:06:15.62,1:06:18.32,Default,,0,0,0,,This game is just too incredible after all
+Dialogue: 0,1:06:20.02,1:06:22.32,Default,,0,0,0,,Yashiro, huh? It's regrettable, but...
+Dialogue: 0,1:06:23.22,1:06:26.52,Default,,0,0,0,,There's nothing we can do if the result of the preliminary is like this
+Dialogue: 0,1:06:27.42,1:06:29.42,Default,,0,0,0,,No matter who looks at it, they can tell...
+Dialogue: 0,1:06:29.92,1:06:32.32,Default,,0,0,0,,The difference between Ochi and Yashiro's Go sense...
+Dialogue: 0,1:06:33.72,1:06:35.82,Default,,0,0,0,,Shall we go and watch the match for a little while?
+Dialogue: 0,1:06:40.52,1:06:41.52,Default,,0,0,0,,Watanabe-sensei...
+Dialogue: 0,1:06:42.22,1:06:43.72,Default,,0,0,0,,Have the players been decided?
+Dialogue: 0,1:06:44.52,1:06:45.32,Default,,0,0,0,,Kosemura-san
+Dialogue: 0,1:06:47.32,1:06:51.42,Default,,0,0,0,,This is Hokuto communication system's Togari-san and Aikawa-san
+Dialogue: 0,1:06:52.02,1:06:52.82,Default,,0,0,0,,I'm Togari
+Dialogue: 0,1:06:53.32,1:06:54.12,Default,,0,0,0,,I'm Aikawa
+Dialogue: 0,1:06:54.62,1:06:56.52,Default,,0,0,0,,We just stopped by
+Dialogue: 0,1:06:57.22,1:06:59.02,Default,,0,0,0,,How are the games going?
+Dialogue: 0,1:06:59.82,1:07:01.82,Default,,0,0,0,,One person has been selected, Ochi
+Dialogue: 0,1:07:02.32,1:07:04.52,Default,,0,0,0,,We'll know the other person after the game is over, but...
+Dialogue: 0,1:07:05.22,1:07:06.02,Default,,0,0,0,,Watanabe-sensei
+Dialogue: 0,1:07:06.72,1:07:07.92,Default,,0,0,0,,Yashiro threw in the stones
+Dialogue: 0,1:07:09.22,1:07:10.32,Default,,0,0,0,,Is that right? I'll be there now
+Dialogue: 0,1:07:10.92,1:07:12.62,Default,,0,0,0,,Yashiro must've lost, right?
+Dialogue: 0,1:07:13.32,1:07:15.22,Default,,0,0,0,,Looks like it. Then...
+Dialogue: 0,1:07:16.92,1:07:17.82,Default,,0,0,0,,Let us go, too
+Dialogue: 0,1:07:18.22,1:07:20.62,Default,,0,0,0,,No, we'll wait here
+Dialogue: 0,1:07:21.12,1:07:21.92,Default,,0,0,0,,Is that what you want?
+Dialogue: 0,1:07:22.42,1:07:25.42,Default,,0,0,0,,Then, since I have to go get their pictures and comments...
+Dialogue: 0,1:07:26.32,1:07:27.32,Default,,0,0,0,,Please take care of it
+Dialogue: 0,1:07:32.22,1:07:35.02,Default,,0,0,0,,Congratulations for being selected as a Hokutohai member!
+Dialogue: 0,1:07:49.72,1:07:51.32,Default,,0,0,0,,But, Ochi-kun
+Dialogue: 0,1:07:52.72,1:07:55.82,Default,,0,0,0,,Please...\NLet me have a match with Yashiro
+Dialogue: 0,1:07:56.52,1:07:59.32,Default,,0,0,0,,I would like for you to decide on the member from the result of that!
+Dialogue: 0,1:08:01.12,1:08:04.42,Default,,0,0,0,,Everyone would complain if I became a member like this, right?
+Dialogue: 0,1:08:05.12,1:08:06.72,Default,,0,0,0,,By seeing their game...
+Dialogue: 0,1:08:07.02,1:08:10.52,Default,,0,0,0,,I can't accept the fact that I was selected!
+Dialogue: 0,1:08:11.12,1:08:15.72,Default,,0,0,0,,I want to confirm who deserves to be a member between Yashiro and I!
+Dialogue: 0,1:08:21.22,1:08:23.32,Default,,0,0,0,,Ochi... That's incredible pride...
+Dialogue: 0,1:08:23.72,1:08:27.72,Default,,0,0,0,,I was happy that I wasn't paired up with Shindou or ashiro...
+Dialogue: 0,1:08:33.22,1:08:37.22,Default,,0,0,0,,The kid, from Kansai Go Institute that Superior was talking about, lost
+Dialogue: 0,1:08:38.22,1:08:42.72,Default,,0,0,0,,Yeah, I guess he wasn't as good as the person in Kansai Go Institute said he was
+Dialogue: 0,1:08:43.92,1:08:47.42,Default,,0,0,0,,But you never know if the opponent was the one with incredible skills
+Dialogue: 0,1:08:49.12,1:08:50.42,Default,,0,0,0,,I hope that's the case
+Dialogue: 0,1:08:51.42,1:08:53.02,Default,,0,0,0,,It's not that Japan must win, but...
+Dialogue: 0,1:08:53.42,1:08:55.12,Default,,0,0,0,,It'll be difficult if the quality drops in the compitition
+Dialogue: 0,1:08:55.42,1:08:57.42,Default,,0,0,0,,Since the competition must be popular...
+Dialogue: 0,1:08:58.12,1:08:59.42,Default,,0,0,0,,Superior...
+Dialogue: 0,1:08:59.42,1:09:00.32,Default,,0,0,0,,Togari-san...!
+Dialogue: 0,1:09:04.52,1:09:05.82,Default,,0,0,0,,Are you done with the data gathering?
+Dialogue: 0,1:09:06.42,1:09:08.02,Default,,0,0,0,,No, truthfully...
+Dialogue: 0,1:09:10.82,1:09:12.12,Default,,0,0,0,,I heard the story
+Dialogue: 0,1:09:13.32,1:09:15.42,Default,,0,0,0,,I heard you want to add another game to the preliminary matches?
+Dialogue: 0,1:09:16.12,1:09:16.72,Default,,0,0,0,,Yes
+Dialogue: 0,1:09:17.32,1:09:18.72,Default,,0,0,0,,I know it's a difficult request, but...
+Dialogue: 0,1:09:20.52,1:09:21.22,Default,,0,0,0,,Alright.
+Dialogue: 0,1:09:21.82,1:09:22.32,Default,,0,0,0,,You may do so
+Dialogue: 0,1:09:23.52,1:09:26.22,Default,,0,0,0,,But we have a situation on this side too
+Dialogue: 0,1:09:26.72,1:09:28.32,Default,,0,0,0,,so if you can rush it...
+Dialogue: 0,1:09:28.62,1:09:30.62,Default,,0,0,0,,I don't care if I have to it tromorrow...
+Dialogue: 0,1:09:31.52,1:09:32.52,Default,,0,0,0,,How about it Yashiro?
+Dialogue: 0,1:09:32.82,1:09:34.32,Default,,0,0,0,,Of course, I'm okay anytime
+Dialogue: 0,1:09:34.92,1:09:36.52,Default,,0,0,0,,If I can have the opportunity!
+Dialogue: 0,1:09:38.72,1:09:39.52,Default,,0,0,0,,Is it really okay?
+Dialogue: 0,1:09:41.22,1:09:41.82,Default,,0,0,0,,Of course!
+Dialogue: 0,1:09:52.02,1:09:55.02,Default,,0,0,0,,The following day, Ochi and Yashiro had their game
+Dialogue: 0,1:10:08.62,1:10:11.92,Default,,0,0,0,,Yashiro didn't play an aerial match like yesterday...
+Dialogue: 0,1:10:13.02,1:10:14.32,Default,,0,0,0,,And Ochi did well, too
+Dialogue: 0,1:10:15.52,1:10:16.12,Default,,0,0,0,,But...
+Dialogue: 0,1:10:35.02,1:10:35.92,Default,,0,0,0,,I resign
+Dialogue: 0,1:10:41.42,1:10:42.92,Default,,0,0,0,,End of one fight...
+Dialogue: 0,1:10:43.42,1:10:45.02,Default,,0,0,0,,Is the beginning of the next fight
+Dialogue: 0,1:10:46.92,1:10:51.02,Default,,0,0,0,,This isn't everything, but this isn't the end either
+Dialogue: 0,1:10:52.62,1:10:56.32,Default,,0,0,0,,We're within a long and huge flow...
+Dialogue: 0,1:11:03.42,1:11:04.72,Default,,0,0,0,,That kind of move isn't going to work!
+Dialogue: 0,1:11:06.22,1:11:09.12,Default,,0,0,0,,In this place, instead of protecting.\NWaiting for the moment is advantageous
+Dialogue: 0,1:11:09.82,1:11:12.92,Default,,0,0,0,,It's not a good form for me
+Dialogue: 0,1:11:14.02,1:11:18.42,Default,,0,0,0,,Because you keep choosing what you like and dislike, you lost in the Honinbou league, right?
+Dialogue: 0,1:11:19.12,1:11:19.82,Default,,0,0,0,,Hey, Shindou!
+Dialogue: 0,1:11:20.32,1:11:23.72,Default,,0,0,0,,You failed from the second preliminary round in the Honinbou league yourself...
+Dialogue: 0,1:11:24.22,1:11:25.02,Default,,0,0,0,,Kitajima-san...
+Dialogue: 0,1:11:25.52,1:11:28.02,Default,,0,0,0,,There are many other matches, too. You just wait and see!
+Dialogue: 0,1:11:28.42,1:11:30.22,Default,,0,0,0,,I'll catch up to someone like Touya soon!
+Dialogue: 0,1:11:30.72,1:11:32.32,Default,,0,0,0,,Try it if you can!
+Dialogue: 0,1:11:32.32,1:11:33.52,Default,,0,0,0,,Look forward to it!
+Dialogue: 0,1:11:34.02,1:11:34.92,Default,,0,0,0,,There, there...
+Dialogue: 0,1:11:35.52,1:11:39.92,Default,,0,0,0,,Those two are good rivals who are able to lively share their opinions
+Dialogue: 0,1:11:40.62,1:11:44.12,Default,,0,0,0,,Isn't having a good rival something to be thankful about?
+Dialogue: 0,1:11:45.02,1:11:47.22,Default,,0,0,0,,First, it's just enjoyable to play Go with each other
+Dialogue: 0,1:11:48.12,1:11:53.62,Default,,0,0,0,,For me... I have fun playing Go because I have Kitajima-san who is just my match
+Dialogue: 0,1:11:54.02,1:11:57.62,Default,,0,0,0,,As.. Is saying "just my match" impolite to say to Kitajima-san?
+Dialogue: 0,1:12:00.52,1:12:01.42,Default,,0,0,0,,You know.. then..
+Dialogue: 0,1:12:03.02,1:12:05.02,Default,,0,0,0,,God of Go must be lonely
+Dialogue: 0,1:12:07.92,1:12:11.02,Default,,0,0,0,,He won't have any opponents who are equal to himself
+Dialogue: 0,1:12:12.82,1:12:14.42,Default,,0,0,0,,That's an interesting conversation
+Dialogue: 0,1:12:15.42,1:12:21.02,Default,,0,0,0,,Perhaps that's why the God of Go has taught humans how to play Go to advance in it
+Dialogue: 0,1:12:22.82,1:12:26.62,Default,,0,0,0,,In order to bring up a Go player who can be good enough to be his opponent
+Dialogue: 0,1:12:34.72,1:12:35.12,Default,,0,0,0,,Then...
+Dialogue: 0,1:12:35.52,1:12:39.02,Default,,0,0,0,,Even the Go players who lived before, and those Go players who are living now...
+Dialogue: 0,1:12:39.92,1:12:43.62,Default,,0,0,0,,Are all cutting and polishing the stones over and over again for that reason?
+Dialogue: 0,1:12:44.12,1:12:45.62,Default,,0,0,0,,That's it. That's it
+Dialogue: 0,1:12:46.12,1:12:49.12,Default,,0,0,0,,With giving everyone each other's influences
+Dialogue: 0,1:12:50.82,1:12:55.12,Default,,0,0,0,,In that case, it's a huge plan that will take about one million years
+Dialogue: 0,1:12:55.72,1:13:01.22,Default,,0,0,0,,Then, I'm putting in a little contribution to that plan by playing Go
+Dialogue: 0,1:13:01.62,1:13:03.72,Default,,0,0,0,,There's no contribution, no contribution at all!
+Dialogue: 0,1:13:03.72,1:13:05.12,Default,,0,0,0,,Shindou!
+Dialogue: 0,1:13:05.12,1:13:06.52,Default,,0,0,0,,Really,
+Dialogue: 0,1:13:07.12,1:13:11.42,Default,,0,0,0,,Shindou-Kun's opponent these days isn't Akira, but Kitajima-san!
+Dialogue: 0,1:13:13.42,1:13:14.12,Default,,0,0,0,,Let's continue
+Dialogue: 0,1:13:15.42,1:13:15.92,Default,,0,0,0,,Yeah
+Dialogue: 0,1:13:39.72,1:13:40.22,Default,,0,0,0,,Sai
+Dialogue: 0,1:13:41.02,1:13:42.22,Default,,0,0,0,,I'm going to become stronger
+Dialogue: 0,1:13:44.02,1:13:46.62,Default,,0,0,0,,And someday... I'll definitely play...
+Dialogue: 0,1:13:47.32,1:13:48.32,Default,,0,0,0,,The Divine Move!
+Dialogue: 0,1:13:55.52,1:13:57.72,Default,,0,0,0,,The one you continuously pursued...
+Dialogue: 0,1:13:58.12,1:13:58.92,Default,,0,0,0,,The Divine Move!
+Dialogue: 0,1:13:59.72,1:14:00.42,Default,,0,0,0,,Wait!
+Dialogue: 0,1:14:00.82,1:14:01.62,Default,,0,0,0,,Sai!
