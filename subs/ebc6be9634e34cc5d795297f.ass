@@ -1,0 +1,111 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Onscreen_Text,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,33,1
+Style: RGZ_Ep_Title,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,20,1
+Style: RGZ_Ep_TitleB,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,480,13,33,1
+Style: RGZ_Onscreen_Text_Left,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,427,33,1
+Style: RGZ_Onscreen_Text_Right,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,427,13,33,1
+Style: Nerima,Open Sans Semibold,30,&H00745F58,&H000000FF,&H00F0F1EE,&H00000000,1,0,0,0,100,100,0,0,1,4,0,2,13,13,13,1
+Style: heroes,Open Sans Semibold,30,&H00523B2F,&H000000FF,&H00ACE4EE,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,13,13,27,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:45.04,0:01:47.76,RGZ_Ep_Title,,0000,0000,0000,,Invincible! Team Z's New Power
+Dialogue: 0,0:01:50.86,0:01:52.61,RGZ_Main,Gi,0000,0000,0000,,Your banishment is complete!
+Dialogue: 0,0:01:52.61,0:01:57.78,RGZ_Main,Gi,0000,0000,0000,,Citizens, this is the end of the Robot \NGirls who brought terror to Nerima—
+Dialogue: 0,0:02:03.91,0:02:04.70,RGZ_Main,Gi,0000,0000,0000,,You guys!
+Dialogue: 0,0:02:05.06,0:02:08.94,RGZ_Main,Gu,0000,0000,0000,,Protecting our mistress, \Nno matter what, is our task in life!
+Dialogue: 0,0:02:08.94,0:02:10.46,RGZ_Main,Gu,0000,0000,0000,,Guts!
+Dialogue: 0,0:02:11.45,0:02:12.71,RGZ_Main,Gi,0000,0000,0000,,You guys!
+Dialogue: 0,0:02:12.71,0:02:14.45,RGZ_Main,Z,0000,0000,0000,,Hey, you bastards!
+Dialogue: 0,0:02:14.45,0:02:15.86,RGZ_Main,Z,0000,0000,0000,,Are you ignoring us?
+Dialogue: 0,0:02:15.86,0:02:18.47,RGZ_Main,Gu,0000,0000,0000,,No, you all just looked tough \Nenough to take care of yourselves.
+Dialogue: 0,0:02:18.47,0:02:20.90,RGZ_Main,Gi,0000,0000,0000,,I'd just done my makeup, too!
+Dialogue: 0,0:02:22.98,0:02:25.97,RGZ_Main,Gi,0000,0000,0000,,You are some tough little idiots.
+Dialogue: 0,0:02:26.39,0:02:29.23,RGZ_Main,Gi,0000,0000,0000,,This time, I'll banish you for sure!
+Dialogue: 0,0:02:32.64,0:02:35.57,RGZ_Main,Z,0000,0000,0000,,Now I'm mad, Gingira Ginko!
+Dialogue: 0,0:02:35.57,0:02:38.74,RGZ_Main,Gi,0000,0000,0000,,We're not going to take \Nthis lying down, either!
+Dialogue: 0,0:02:40.35,0:02:42.24,RGZ_Main,Gi,0000,0000,0000,,I'm glad to see you've \Nstill got some energy left.
+Dialogue: 0,0:02:42.24,0:02:47.49,RGZ_Main,Gi,0000,0000,0000,,I'll show you how nasty \Nlocal politics can be!
+Dialogue: 0,0:02:47.49,0:02:49.87,RGZ_Main,Z,0000,0000,0000,,Bring it!
+Dialogue: 0,0:02:49.87,0:02:51.96,RGZ_Main,Z,0000,0000,0000,,Rocket Punch!
+Dialogue: 0,0:02:53.95,0:02:54.71,RGZ_Main,Z,0000,0000,0000,,What?!
+Dialogue: 0,0:02:54.71,0:02:56.85,RGZ_Main,Gi,0000,0000,0000,,Is that all you've got?
+Dialogue: 0,0:03:07.56,0:03:08.34,RGZ_Main,Gi,0000,0000,0000,,Rai-yan!
+Dialogue: 0,0:03:08.34,0:03:09.48,RGZ_Main,Gi,0000,0000,0000,,Gure-chan-san!
+Dialogue: 0,0:03:18.03,0:03:20.11,RGZ_Main,Gi,0000,0000,0000,,Double Tomahawk!
+Dialogue: 0,0:03:31.08,0:03:32.50,RGZ_Main,Gi,0000,0000,0000,,So weak!
+Dialogue: 0,0:03:32.50,0:03:36.71,RGZ_Main,Gi,0000,0000,0000,,And now you've destroyed even more buildings!
+Dialogue: 0,0:03:36.71,0:03:39.88,RGZ_Main,Gi,0000,0000,0000,,Time for some eminent domain!
+Dialogue: 0,0:03:42.54,0:03:43.57,RGZ_Main,Gi,0000,0000,0000,,Did you see that?
+Dialogue: 0,0:03:43.57,0:03:45.39,RGZ_Main,Gi,0000,0000,0000,,This is political power!
+Dialogue: 0,0:03:45.39,0:03:48.78,RGZ_Main,Gi,0000,0000,0000,,This is localized government!
+Dialogue: 0,0:03:54.16,0:03:55.58,RGZ_Main,Z,0000,0000,0000,,This is so frustrating!
+Dialogue: 0,0:03:55.58,0:04:00.40,RGZ_Main,Z,0000,0000,0000,,Is it impossible for youth \Nlike us to fight city hall?
+Dialogue: 0,0:04:03.05,0:04:03.95,RGZ_Main,Z,0000,0000,0000,,You...
+Dialogue: 0,0:04:05.10,0:04:07.88,RGZ_Main,Z,0000,0000,0000,,Are you Dr. Yumi?
+Dialogue: 0,0:04:10.90,0:04:12.16,RGZ_Main,Z,0000,0000,0000,,This can't be—
+Dialogue: 0,0:04:13.52,0:04:15.78,RGZ_Main,Z,0000,0000,0000,,Thank you, Doctor!
+Dialogue: 0,0:04:21.08,0:04:25.10,RGZ_Main,Z,0000,0000,0000,,Now I can redevelop and turn Nerima \Ninto a huge city like Michida!
+Dialogue: 0,0:04:25.94,0:04:27.32,RGZ_Main,Z,0000,0000,0000,,What is that?
+Dialogue: 0,0:04:28.14,0:04:30.26,RGZ_Main,Z,0000,0000,0000,,What's going on?
+Dialogue: 0,0:04:34.52,0:04:36.92,RGZ_Main,Z,0000,0000,0000,,We'll stop you!
+Dialogue: 0,0:04:37.51,0:04:38.56,RGZ_Main,Gi,0000,0000,0000,,What?
+Dialogue: 0,0:04:39.39,0:04:41.27,RGZ_Main,Z,0000,0000,0000,,With the power of the Devil,
+Dialogue: 0,0:04:41.27,0:04:46.82,RGZ_Main,Z,0000,0000,0000,,we are Robot Girls Team Z EX!
+Dialogue: 0,0:04:48.24,0:04:49.91,RGZ_Main,Gi,0000,0000,0000,,Glenda-san, that outfit is ridiculous.
+Dialogue: 0,0:04:50.20,0:04:55.29,RGZ_Main,Gi,0000,0000,0000,,Oh, this? I'm choosing to show it, \Nso it's not embarrassing at all.
+Dialogue: 0,0:04:56.08,0:04:59.29,RGZ_Main,Z,0000,0000,0000,,Devil Rocket Punch!
+Dialogue: 0,0:04:59.29,0:05:01.05,RGZ_Main,Z,0000,0000,0000,,Booster Blade!
+Dialogue: 0,0:04:59.29,0:05:01.05,RGZ_Main,Z,0000,0000,0000,,Triple Hawken!
+Dialogue: 0,0:05:05.31,0:05:07.52,RGZ_Main,Gi,0000,0000,0000,,What is this power?
+Dialogue: 0,0:05:07.52,0:05:11.68,RGZ_Main,Gi,0000,0000,0000,,Is the Photonic Research Institute \Nwasting its budget again?
+Dialogue: 0,0:05:11.68,0:05:14.67,RGZ_Main,Z,0000,0000,0000,,Now! Let's go, Gren-chan, Glenda-san!
+Dialogue: 0,0:05:20.36,0:05:25.07,RGZ_Main,Gi,0000,0000,0000,,Photonic Beam Dynamic!
+Dialogue: 0,0:05:25.07,0:05:26.70,RGZ_Main,Gi,0000,0000,0000,,What?!
+Dialogue: 0,0:05:26.70,0:05:30.78,RGZ_Main,Gi,0000,0000,0000,,Even I won't be able to withstand this blast!
+Dialogue: 0,0:05:30.78,0:05:31.98,RGZ_Main,Gi,0000,0000,0000,,So I'll just dodge it!
+Dialogue: 0,0:05:31.98,0:05:33.61,RGZ_Main,Z,0000,0000,0000,,It missed!
+Dialogue: 0,0:05:33.61,0:05:35.35,RGZ_Main,Gi,0000,0000,0000,,It's really strong,
+Dialogue: 0,0:05:35.35,0:05:36.33,RGZ_Main,Gi,0000,0000,0000,,but it's so slow...
+Dialogue: 0,0:05:37.35,0:05:40.71,RGZ_Main,Gi,0000,0000,0000,,You used all your power just now, didn't you?
+Dialogue: 0,0:05:40.99,0:05:43.09,RGZ_Main,Gi,0000,0000,0000,,It's my turn now!
+Dialogue: 0,0:05:48.28,0:05:50.89,RGZ_Main,Gi,0000,0000,0000,,No, stay away!
+Dialogue: 0,0:05:52.43,0:05:55.06,RGZ_Main,Gi,0000,0000,0000,,This time I'll banish you for su—
+Dialogue: 0,0:05:57.46,0:06:00.77,RGZ_Main,Gi,0000,0000,0000,,Ganko dies, but Nerima lives on!
+Dialogue: 0,0:06:02.42,0:06:04.96,RGZ_Main,Z,0000,0000,0000,,I don't know what happened, but we did it!
+Dialogue: 0,0:06:04.96,0:06:07.28,RGZ_Main,Gu,0000,0000,0000,,That was... Yeah.
+Dialogue: 0,0:06:07.80,0:06:09.76,Nerima,Gu,0378,0001,0106,,{\an8\fad(504,997)}Nerima City Hall
+Dialogue: 0,0:06:11.78,0:06:14.28,heroes,Gu,0000,0000,0000,,Heroes of Nerima Statue Unveiling
+Dialogue: 0,0:06:17.11,0:06:18.37,RGZ_Main,Gi,0000,0000,0000,,Oh, wow! Ooh!
+Dialogue: 0,0:06:18.37,0:06:20.04,RGZ_Main,Z,0000,0000,0000,,Hold it!
+Dialogue: 0,0:06:20.04,0:06:22.22,RGZ_Main,Z,0000,0000,0000,,Why is Boss the hero?
+Dialogue: 0,0:06:22.22,0:06:23.91,RGZ_Main,Z,0000,0000,0000,,That doesn't make any sense!
+Dialogue: 0,0:06:23.91,0:06:25.25,RGZ_Main,Gi,0000,0000,0000,,Well, why not?
+Dialogue: 0,0:06:25.25,0:06:27.45,RGZ_Main,Gi,0000,0000,0000,,We only won thanks to her.
+Dialogue: 0,0:06:27.45,0:06:28.43,RGZ_Main,Gi,0000,0000,0000,,That's right!
+Dialogue: 0,0:06:28.43,0:06:29.68,RGZ_Main,Gi,0000,0000,0000,,She's in the hall of fame now!
+Dialogue: 0,0:06:29.68,0:06:32.06,RGZ_Main,Gi,0000,0000,0000,,We spent the whole time knocked out!
+Dialogue: 0,0:06:32.06,0:06:33.55,RGZ_Main,Gi,0000,0000,0000,,Boss is so great!
+Dialogue: 0,0:06:33.55,0:06:37.39,RGZ_Main,Gi,0000,0000,0000,,See? Everybody's talking \Nabout how great I am!
+Dialogue: 0,0:06:38.07,0:06:39.33,RGZ_Main,Z,0000,0000,0000,,Shut up!
+Dialogue: 0,0:06:39.33,0:06:42.43,RGZ_Main,Z,0000,0000,0000,,I'm not letting you have all the glory!
+Dialogue: 0,0:06:42.43,0:06:44.09,RGZ_Main,Z,0000,0000,0000,,It's just not right!
+Dialogue: 0,0:06:44.09,0:06:45.09,RGZ_Main,Z,0000,0000,0000,,You bitch!
+Dialogue: 0,0:06:45.62,0:06:46.90,RGZ_Main,Z,0000,0000,0000,,You make so mad!
+Dialogue: 0,0:06:49.01,0:06:50.99,RGZ_Ep_Title,Z,0000,0000,0000,,{\an2}Finished
+Dialogue: 0,0:06:50.99,0:06:52.99,RGZ_Main,,0000,0000,0000,,
+

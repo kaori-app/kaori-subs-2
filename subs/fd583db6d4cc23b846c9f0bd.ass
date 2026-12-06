@@ -1,0 +1,405 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Fontin Sans Rg,75,&H00FFFFFF,&H000000FF,&H002D0200,&HB42A0006,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,180,180,60,1
+Style: Alternate,Fontin Sans Rg,75,&H00FFFFFF,&H000000FF,&H0000012D,&HB400002A,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,180,180,60,1
+Style: Title,Kozuka Mincho Pr6N-H,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Title2,TMotoyaAporo-W5,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 1,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 2,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&\alpha&HCC&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 3,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 0,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 1,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 2,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}S{\alpha&HCC&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 3,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 0,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&\alpha&H66&}Cha{\alpha&HFF&}sing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&\alpha&H66&}Cha{\alpha&HFF&}sing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75\alpha&H66&\c&HFFFFFF&}Cha{\alpha&HFF&}sing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75\alpha&H66&}Cha{\alpha&HFF&}sing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 0,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 1,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 2,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seir{\alpha&HCC&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 3,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 0,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Cha{\alpha&H66&}sing {\alpha&HFF&}the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Cha{\alpha&H66&}sing {\alpha&HFF&}the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Cha{\alpha&H66&\c&HFFFFFF&}sing {\alpha&HFF&}the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Cha{\alpha&H66&}sing {\alpha&HFF&}the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 0,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 1,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 2,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei {\alpha&HCC&}Tsu{\alpha&HFF&}kai no
+Dialogue: 3,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 0,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\alpha&H66&\blur4.5\bord3\3c&HBB79F8&}Bo{\alpha&HFF&}nus Mini OVA Vol. 4
+Dialogue: 1,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\alpha&H66&\blur3\bord2.4\3c&HB77AF2&}Bo{\alpha&HFF&}nus Mini OVA Vol. 4
+Dialogue: 2,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\3c&H2B005D&\c&HFFFFFF&\bord0.75\fs60\pos(961.35,662.25)\alpha&H66&\blur0.75}Bo{\alpha&HFF&}nus Mini OVA Vol. 4
+Dialogue: 3,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\alpha&H66&\blur0.75}Bo{\alpha&HFF&}nus Mini OVA Vol. 4
+Dialogue: 0,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing {\alpha&H66&}the {\alpha&HFF&}Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing {\alpha&H66&}the {\alpha&HFF&}Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing {\alpha&H66&\c&HFFFFFF&}the {\alpha&HFF&}Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing {\alpha&H66&}the {\alpha&HFF&}Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 0,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 1,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 2,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsu{\alpha&HCC&}ka{\alpha&HFF&}i no
+Dialogue: 3,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 0,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 4
+Dialogue: 1,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 4
+Dialogue: 2,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bo{\alpha&H66&\c&HFFFFFF&}nus {\alpha&HFF&}Mini OVA Vol. 4
+Dialogue: 3,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 4
+Dialogue: 0,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the {\alpha&H66&}Leg{\alpha&HFF&}endary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the {\alpha&H66&}Leg{\alpha&HFF&}endary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the {\alpha&H66&\c&HFFFFFF&}Leg{\alpha&HFF&}endary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the {\alpha&H66&}Leg{\alpha&HFF&}endary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 0,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 1,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 2,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsuka{\alpha&HCC&}i {\alpha&HFF&}no
+Dialogue: 3,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 0,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 4
+Dialogue: 1,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 4
+Dialogue: 2,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus {\alpha&H66&\c&HFFFFFF&}Mini {\alpha&HFF&}OVA Vol. 4
+Dialogue: 3,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 4
+Dialogue: 0,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Leg{\alpha&H66&}en{\alpha&HFF&}dary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Leg{\alpha&H66&}en{\alpha&HFF&}dary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Leg{\alpha&H66&\c&HFFFFFF&}en{\alpha&HFF&}dary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Leg{\alpha&H66&}en{\alpha&HFF&}dary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 0,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 1,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 2,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsukai {\alpha&HCC&}no
+Dialogue: 3,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 0,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 4
+Dialogue: 1,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 4
+Dialogue: 2,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini {\alpha&H66&\c&HFFFFFF&}OV{\alpha&HFF&}A Vol. 4
+Dialogue: 3,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 4
+Dialogue: 0,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Legen{\alpha&H66&}dary {\alpha&HFF&}Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Legen{\alpha&H66&}dary {\alpha&HFF&}Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Legen{\alpha&H66&\c&HFFFFFF&}dary {\alpha&HFF&}Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Legen{\alpha&H66&}dary {\alpha&HFF&}Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 0,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 1,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 3,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsukai no
+Dialogue: 2,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsukai no
+Dialogue: 4,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 5,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 6,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}{\alpha&HCC&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 0,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 4
+Dialogue: 1,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 4
+Dialogue: 2,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OV{\alpha&H66&\c&HFFFFFF&}A {\alpha&HFF&}Vol. 4
+Dialogue: 3,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 4
+Dialogue: 0,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Legendary {\alpha&H66&}Big{\alpha&HFF&}-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Legendary {\alpha&H66&}Big{\alpha&HFF&}-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Legendary {\alpha&H66&\c&HFFFFFF&}Big{\alpha&HFF&}-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Legendary {\alpha&H66&}Big{\alpha&HFF&}-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 4,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 5,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 6,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}Bl{\alpha&HCC&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 0,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OVA {\alpha&H66&}Vol. 4
+Dialogue: 1,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OVA {\alpha&H66&}Vol. 4
+Dialogue: 2,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OVA {\alpha&H66&\c&HFFFFFF&}Vol. 4
+Dialogue: 3,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OVA {\alpha&H66&}Vol. 4
+Dialogue: 0,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Legendary Big{\alpha&H66&}-B{\alpha&HFF&}oob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Legendary Big{\alpha&H66&}-B{\alpha&HFF&}oob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Legendary Big{\alpha&H66&\c&HFFFFFF&}-B{\alpha&HFF&}oob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Legendary Big{\alpha&H66&}-B{\alpha&HFF&}oob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 4,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 5,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 6,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}Blad{\alpha&HCC&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Blad{\alpha&H66&}e
+Dialogue: 0,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OVA Vol. 4
+Dialogue: 1,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OVA Vol. 4
+Dialogue: 2,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OVA Vol. 4
+Dialogue: 3,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OVA Vol. 4
+Dialogue: 0,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Legendary Big-B{\alpha&H66&}oob {\alpha&HFF&}Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Legendary Big-B{\alpha&H66&}oob {\alpha&HFF&}Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Legendary Big-B{\alpha&H66&\c&HFFFFFF&}oob {\alpha&HFF&}Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Legendary Big-B{\alpha&H66&}oob {\alpha&HFF&}Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 4,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 5,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 6,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Blade
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 6,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.063,77.25)\c&H000000&}{\alpha&HCC&}Dan{\alpha&HFF&}ce
+Dialogue: 7,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 0,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Legendary Big-Boob {\alpha&H66&}Spir{\alpha&HFF&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Legendary Big-Boob {\alpha&H66&}Spir{\alpha&HFF&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Legendary Big-Boob {\alpha&H66&\c&HFFFFFF&}Spir{\alpha&HFF&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Legendary Big-Boob {\alpha&H66&}Spir{\alpha&HFF&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 6,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.063,77.25)\c&H000000&}Dan{\alpha&HCC&}ce
+Dialogue: 7,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}Dan{\alpha&H66&}ce
+Dialogue: 0,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Legendary Big-Boob Spir{\alpha&H66&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Legendary Big-Boob Spir{\alpha&H66&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Legendary Big-Boob Spir{\alpha&H66&\c&HFFFFFF&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Legendary Big-Boob Spir{\alpha&H66&}it{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 6,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.063,77.25)\c&H000000&}Dance
+Dialogue: 7,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}Dance
+Dialogue: 0,0:00:01.66,0:00:06.00,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Chasing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 1,0:00:01.66,0:00:06.00,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Chasing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 2,0:00:01.66,0:00:06.00,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Chasing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 3,0:00:01.66,0:00:06.00,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Chasing the Legendary Big-Boob Spirit{\fnKozuka Mincho Pro B\i1\fs99}!
+Dialogue: 100,0:00:07.17,0:00:09.71,Default,,0,0,0,,Listen up. If you look, I'll burn you to cinders!
+Dialogue: 100,0:00:09.71,0:00:11.26,Default,,0,0,0,,I know.
+Dialogue: 100,0:00:11.80,0:00:14.30,Default,,0,0,0,,I'm supposed to be on lookout,\N but I'm not allowed to look?
+Dialogue: 100,0:00:14.30,0:00:15.30,Default,,0,0,0,,What'd you say?
+Dialogue: 100,0:00:15.30,0:00:16.64,Default,,0,0,0,,Not a thing!
+Dialogue: 100,0:00:21.72,0:00:24.06,Default,,0,0,0,,It must've just been a myth.
+Dialogue: 100,0:00:24.06,0:00:26.90,Default,,0,0,0,,The big-boob spirit being around here.
+Dialogue: 100,0:00:27.52,0:00:30.73,Default,,0,0,0,,No, I'm sure it's here!
+Dialogue: 100,0:00:30.73,0:00:32.69,Default,,0,0,0,,And we're gonna catch it!
+Dialogue: 100,0:00:33.61,0:00:37.61,Default,,0,0,0,,Why are you so dedicated just to help me?
+Dialogue: 100,0:00:37.95,0:00:38.87,Default,,0,0,0,,Huh?
+Dialogue: 100,0:00:39.32,0:00:43.08,Default,,0,0,0,,I mean, you didn't have your boobs stolen.
+Dialogue: 100,0:00:43.08,0:00:48.04,Default,,0,0,0,,If everyone around you lost theirs,\N you would then be considered well-endowed.
+Dialogue: 100,0:00:48.50,0:00:49.79,Default,,0,0,0,,Relatively speaking.
+Dialogue: 100,0:00:50.50,0:00:53.84,Default,,0,0,0,,I don't think being relatively well-endowed will help.
+Dialogue: 100,0:00:53.84,0:00:59.55,Default,,0,0,0,,But if we catch the big-boob spirit,\N I might also be able to grow my boobs.
+Dialogue: 100,0:00:59.55,0:01:00.18,Default,,0,0,0,,Besides...
+Dialogue: 100,0:01:02.43,0:01:04.18,Default,,0,0,0,,I'm indebted to you.
+Dialogue: 100,0:01:04.56,0:01:05.60,Default,,0,0,0,,You are?
+Dialogue: 100,0:01:05.60,0:01:07.52,Default,,0,0,0,,It was long ago.
+Dialogue: 100,0:01:07.52,0:01:09.65,Default,,0,0,0,,I doubt you'd remember.
+Dialogue: 100,0:01:15.78,0:01:18.28,Default,,0,0,0,,You think its flames will go out \Nif we put it in the water?
+Dialogue: 100,0:01:19.32,0:01:20.28,Default,,0,0,0,,Do it!
+Dialogue: 100,0:01:20.28,0:01:23.29,Default,,0,0,0,,Stop it! Leave the spirit alone!
+Dialogue: 100,0:01:23.29,0:01:24.66,Default,,0,0,0,,It ran away!
+Dialogue: 100,0:01:25.12,0:01:28.50,Default,,0,0,0,,What are you doing, Calamity Queen's sister?
+Dialogue: 100,0:01:28.50,0:01:30.33,Default,,0,0,0,,Got a problem with us?
+Dialogue: 100,0:01:31.42,0:01:32.50,Alternate,,0,0,0,,That hurts!
+Dialogue: 100,0:01:31.42,0:01:33.55,Default,,0,0,0,,Jeez, it got stuck!
+Dialogue: 100,0:01:33.55,0:01:35.09,Default,,0,0,0,,You need to keep your hair tidy!
+Dialogue: 100,0:01:34.21,0:01:35.09,Alternate,,0,0,0,,Stop it!
+Dialogue: 100,0:01:37.22,0:01:38.13,Default,,0,0,0,,What's happening?
+Dialogue: 100,0:01:40.59,0:01:42.64,Default,,0,0,0,,Bullying the weak?
+Dialogue: 100,0:01:42.64,0:01:45.64,Default,,0,0,0,,Don't you have any pride as elementalists?
+Dialogue: 100,0:01:46.18,0:01:47.73,Default,,0,0,0,,We shouldn't mess with her!
+Dialogue: 100,0:01:47.73,0:01:49.48,Default,,0,0,0,,She's from the Laurenfrost family!
+Dialogue: 100,0:01:49.48,0:01:50.60,Default,,0,0,0,,Let's get out of here!
+Dialogue: 100,0:01:52.06,0:01:53.73,Default,,0,0,0,,You're at fault here too, you know.
+Dialogue: 100,0:01:53.73,0:01:56.44,Default,,0,0,0,,You're an Elstein. Don't be so pathetic.
+Dialogue: 100,0:01:57.15,0:02:00.86,Default,,0,0,0,,I'm no longer an Elstein.
+Dialogue: 100,0:02:00.86,0:02:01.91,Default,,0,0,0,,Really?
+Dialogue: 100,0:02:04.03,0:02:10.17,Default,,0,0,0,,I know that the flame of Elstein \Nresides within you.
+Dialogue: 100,0:02:16.38,0:02:17.92,Default,,0,0,0,,They've grown.
+Dialogue: 100,0:02:18.76,0:02:19.63,Default,,0,0,0,,A tiny bit.
+Dialogue: 100,0:02:20.72,0:02:22.47,Default,,0,0,0,,Not at all!
+Dialogue: 100,0:02:22.47,0:02:25.51,Default,,0,0,0,,Have you been trying the method I taught you?
+Dialogue: 100,0:02:26.10,0:02:28.98,Default,,0,0,0,,I tried it, but it didn't work at all!
+Dialogue: 100,0:02:28.98,0:02:32.06,Default,,0,0,0,,You just made that up, didn't you?
+Dialogue: 100,0:02:32.56,0:02:35.73,Default,,0,0,0,,If we don't find the big-boob spirit,
+Dialogue: 100,0:02:35.73,0:02:39.19,Default,,0,0,0,,I'll have to rely on that method as well.
+Dialogue: 100,0:02:40.65,0:02:42.70,Default,,0,0,0,,You're doing it wrong.\N I'll show you how it's done.
+Dialogue: 100,0:02:44.24,0:02:46.08,Default,,0,0,0,,L-Like this?
+Dialogue: 100,0:02:55.21,0:02:56.21,Default,,0,0,0,,What's that?!
+Dialogue: 100,0:02:56.21,0:02:57.71,Default,,0,0,0,,Could it be the big-boob spirit?!
+Dialogue: 100,0:02:59.21,0:03:00.80,Default,,0,0,0,,K-Kamito-san?
+Dialogue: 100,0:03:02.34,0:03:04.43,Default,,0,0,0,,What are you looking at, Kamito?!
+Dialogue: 100,0:03:04.43,0:03:05.64,Default,,0,0,0,,You pervert!
+Dialogue: 100,0:03:04.80,0:03:06.39,Alternate,,0,0,0,,S-Sorry!
+Dialogue: 100,0:03:05.64,0:03:07.14,Default,,0,0,0,,Lewd beast!
+

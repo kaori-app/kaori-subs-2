@@ -1,0 +1,362 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Fontin Sans Rg,75,&H00FFFFFF,&H000000FF,&H002D0200,&HB42A0006,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,180,180,60,1
+Style: Title,Kozuka Mincho Pr6N-H,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Title2,TMotoyaAporo-W5,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 1,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 2,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&\alpha&HCC&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 3,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 0,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 1,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 2,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}S{\alpha&HCC&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 3,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 0,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 1,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 2,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seir{\alpha&HCC&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 3,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 0,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 1,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 2,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei {\alpha&HCC&}Tsu{\alpha&HFF&}kai no
+Dialogue: 3,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 0,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\alpha&H66&\blur4.5\bord3\3c&HBB79F8&}Bo{\alpha&HFF&}nus Mini OVA Vol. 2
+Dialogue: 1,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\alpha&H66&\blur3\bord2.4\3c&HB77AF2&}Bo{\alpha&HFF&}nus Mini OVA Vol. 2
+Dialogue: 2,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\3c&H2B005D&\c&HFFFFFF&\bord0.75\fs60\pos(961.35,662.25)\alpha&H66&\blur0.75}Bo{\alpha&HFF&}nus Mini OVA Vol. 2
+Dialogue: 3,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\alpha&H66&\blur0.75}Bo{\alpha&HFF&}nus Mini OVA Vol. 2
+Dialogue: 0,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 1,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 2,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsu{\alpha&HCC&}ka{\alpha&HFF&}i no
+Dialogue: 3,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 0,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 2
+Dialogue: 1,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 2
+Dialogue: 2,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bo{\alpha&H66&\c&HFFFFFF&}nus {\alpha&HFF&}Mini OVA Vol. 2
+Dialogue: 3,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 2
+Dialogue: 0,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}{\alpha&H66&}Es{\alpha&HFF&}t Nursing
+Dialogue: 1,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}{\alpha&H66&}Es{\alpha&HFF&}t Nursing
+Dialogue: 2,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}{\alpha&H66&\c&HFFFFFF&}Es{\alpha&HFF&}t Nursing
+Dialogue: 3,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}{\alpha&H66&}Es{\alpha&HFF&}t Nursing
+Dialogue: 0,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 1,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 2,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsuka{\alpha&HCC&}i {\alpha&HFF&}no
+Dialogue: 3,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 0,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 2
+Dialogue: 1,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 2
+Dialogue: 2,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus {\alpha&H66&\c&HFFFFFF&}Mini {\alpha&HFF&}OVA Vol. 2
+Dialogue: 3,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 2
+Dialogue: 0,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Es{\alpha&H66&}t {\alpha&HFF&}Nursing
+Dialogue: 1,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Es{\alpha&H66&}t {\alpha&HFF&}Nursing
+Dialogue: 2,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Es{\alpha&H66&\c&HFFFFFF&}t {\alpha&HFF&}Nursing
+Dialogue: 3,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Es{\alpha&H66&}t {\alpha&HFF&}Nursing
+Dialogue: 0,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 1,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 2,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsukai {\alpha&HCC&}no
+Dialogue: 3,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 0,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 2
+Dialogue: 1,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 2
+Dialogue: 2,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini {\alpha&H66&\c&HFFFFFF&}OV{\alpha&HFF&}A Vol. 2
+Dialogue: 3,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 2
+Dialogue: 0,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Est {\alpha&H66&}Nurs{\alpha&HFF&}ing
+Dialogue: 1,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Est {\alpha&H66&}Nurs{\alpha&HFF&}ing
+Dialogue: 2,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Est {\alpha&H66&\c&HFFFFFF&}Nurs{\alpha&HFF&}ing
+Dialogue: 3,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Est {\alpha&H66&}Nurs{\alpha&HFF&}ing
+Dialogue: 0,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 1,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 3,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsukai no
+Dialogue: 2,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.528,77.25)\c&H000000&}Seirei Tsukai no
+Dialogue: 4,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 5,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 6,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}{\alpha&HCC&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}{\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 0,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 2
+Dialogue: 1,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 2
+Dialogue: 2,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OV{\alpha&H66&\c&HFFFFFF&}A {\alpha&HFF&}Vol. 2
+Dialogue: 3,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 2
+Dialogue: 0,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Est Nurs{\alpha&H66&}ing{\alpha&HFF&}
+Dialogue: 1,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Est Nurs{\alpha&H66&}ing{\alpha&HFF&}
+Dialogue: 2,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Est Nurs{\alpha&H66&\c&HFFFFFF&}ing{\alpha&HFF&}
+Dialogue: 3,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Est Nurs{\alpha&H66&}ing{\alpha&HFF&}
+Dialogue: 4,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 5,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 6,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}Bl{\alpha&HCC&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 0,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OVA {\alpha&H66&}Vol. 2
+Dialogue: 1,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OVA {\alpha&H66&}Vol. 2
+Dialogue: 2,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OVA {\alpha&H66&\c&HFFFFFF&}Vol. 2
+Dialogue: 3,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OVA {\alpha&H66&}Vol. 2
+Dialogue: 0,0:00:01.50,0:00:06.00,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}Est Nursing
+Dialogue: 1,0:00:01.50,0:00:06.00,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}Est Nursing
+Dialogue: 2,0:00:01.50,0:00:06.00,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}Est Nursing
+Dialogue: 3,0:00:01.50,0:00:06.00,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}Est Nursing
+Dialogue: 4,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 5,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 6,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}Blad{\alpha&HCC&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Blad{\alpha&H66&}e
+Dialogue: 0,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OVA Vol. 2
+Dialogue: 1,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OVA Vol. 2
+Dialogue: 2,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OVA Vol. 2
+Dialogue: 3,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OVA Vol. 2
+Dialogue: 4,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 5,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 6,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.716,77.25)\c&H000000&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Blade
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 6,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.062,77.25)\c&H000000&}{\alpha&HCC&}Dan{\alpha&HFF&}ce
+Dialogue: 7,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}{\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 6,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.062,77.25)\c&H000000&}Dan{\alpha&HCC&}ce
+Dialogue: 7,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 6,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.062,77.25)\c&H000000&}Dance
+Dialogue: 7,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}Dance
+Dialogue: 0,0:00:11.59,0:00:14.22,Default,,0,0,0,,Are you all right, Kamito?
+Dialogue: 0,0:00:14.84,0:00:15.80,Default,,0,0,0,,Est...
+Dialogue: 0,0:00:17.34,0:00:18.10,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:00:19.93,0:00:23.03,Default,,0,0,0,,I made rice porridge for you.
+Dialogue: 0,0:00:24.64,0:00:25.56,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:00:26.14,0:00:27.60,Default,,0,0,0,,I appreciate it.
+Dialogue: 0,0:00:30.11,0:00:31.19,Default,,0,0,0,,Stare.
+Dialogue: 0,0:00:32.19,0:00:33.11,Default,,0,0,0,,Est?
+Dialogue: 0,0:00:33.65,0:00:36.15,Default,,0,0,0,,Open your mouth, Kamito.
+Dialogue: 0,0:00:37.03,0:00:39.95,Default,,0,0,0,,Say "Ah," Kamito.
+Dialogue: 0,0:00:39.95,0:00:41.29,Default,,0,0,0,,Ah!
+Dialogue: 0,0:00:41.99,0:00:45.08,Default,,0,0,0,,Oh, I can handle eating it by myself.
+Dialogue: 0,0:00:45.08,0:00:46.46,Default,,0,0,0,,Could I just have the spoon?
+Dialogue: 0,0:00:46.46,0:00:47.62,Default,,0,0,0,,No.
+Dialogue: 0,0:00:48.13,0:00:49.13,Default,,0,0,0,,But...
+Dialogue: 0,0:00:53.25,0:00:55.13,Default,,0,0,0,,Fine.
+Dialogue: 0,0:00:57.26,0:00:58.18,Default,,0,0,0,,Hot!
+Dialogue: 0,0:00:59.01,0:01:01.60,Default,,0,0,0,,Stay still, Kamito.
+Dialogue: 0,0:01:02.89,0:01:04.27,Default,,0,0,0,,You're making it hard to aim.
+Dialogue: 0,0:01:06.30,0:01:07.39,Default,,0,0,0,,Hey!
+Dialogue: 0,0:01:07.39,0:01:10.31,Default,,0,0,0,,Kamito, open your mouth already.
+Dialogue: 0,0:01:10.31,0:01:11.27,Default,,0,0,0,,That's hot!
+Dialogue: 0,0:01:11.27,0:01:18.16,Default,,0,0,0,,Est, I think I'd enjoy the porridge\N a bit more if I let it cool down a little first.
+Dialogue: 0,0:01:21.58,0:01:22.91,Default,,0,0,0,,I understand.
+Dialogue: 0,0:01:32.46,0:01:33.30,Default,,0,0,0,,All right.
+Dialogue: 0,0:01:39.13,0:01:41.72,Default,,0,0,0,,Wh-What are you doing?
+Dialogue: 0,0:01:41.72,0:01:45.97,Default,,0,0,0,,I heard that warming up through skin-on-skin contact helps when you have a cold.
+Dialogue: 0,0:01:45.97,0:01:47.52,Default,,0,0,0,,Wh-Who told you that?
+Dialogue: 0,0:01:47.52,0:01:49.69,Default,,0,0,0,,Actually I could probably guess who it was.
+Dialogue: 0,0:01:49.69,0:01:52.73,Default,,0,0,0,,Stay still, Kamito.
+Dialogue: 0,0:01:53.32,0:01:54.69,Default,,0,0,0,,You'll catch a cold!
+Dialogue: 0,0:01:54.69,0:01:56.94,Default,,0,0,0,,Spirits don't catch colds.
+Dialogue: 0,0:02:04.08,0:02:06.16,Default,,0,0,0,,Wh-What's the green onion for?
+Dialogue: 0,0:02:06.54,0:02:09.12,Default,,0,0,0,,Let me see your buttocks, Kamito.
+Dialogue: 0,0:02:09.12,0:02:09.96,Default,,0,0,0,,My butt?
+Dialogue: 0,0:02:09.96,0:02:11.21,Default,,0,0,0,,Why?!
+Dialogue: 0,0:02:11.21,0:02:13.38,Default,,0,0,0,,Rinslet told me
+Dialogue: 0,0:02:13.38,0:02:15.63,Default,,0,0,0,,that if I stick this vegetable up your buttocks,
+Dialogue: 0,0:02:15.63,0:02:18.59,Default,,0,0,0,,you'll recover from your cold.
+Dialogue: 0,0:02:18.59,0:02:21.26,Default,,0,0,0,,That's one fishy as hell folk remedy!
+Dialogue: 0,0:02:21.26,0:02:22.89,Default,,0,0,0,,It's gotta be wrong!
+Dialogue: 0,0:02:22.89,0:02:24.89,Default,,0,0,0,,You're not running away, Kamito.
+Dialogue: 0,0:02:29.68,0:02:31.90,Default,,0,0,0,,Let me see your buttocks, Kamito.
+Dialogue: 0,0:02:32.23,0:02:34.65,Default,,0,0,0,,Stop this, Est.
+Dialogue: 0,0:02:34.65,0:02:39.24,Default,,0,0,0,,{\t(3559,0,1,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)}No!
+

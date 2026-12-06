@@ -1,0 +1,138 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Onscreen_Text,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,33,1
+Style: RGZ_Ep_Title,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,20,1
+Style: RGZ_Ep_TitleB,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,480,13,33,1
+Style: advertisement,Open Sans Semibold,30,&H000A071D,&H000000FF,&H004FA4CC,&H00000000,1,0,0,0,100,100,0,0,1,3,0,3,13,133,200,1
+Style: RGZ_Onscreen_TextL,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,427,33,1
+Style: RGZ_Onscreen_TextR,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,427,13,33,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:54.63,0:01:56.59,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(254,1)}Sky Beast Grangen: Sky Magical Girl Grangen \N(VA: Aimi Maeda)
+Dialogue: 0,0:01:56.61,0:02:01.27,RGZ_Main,Gu,0000,0000,0000,,I'm gonna get all the girls in \Nbathing suits wet and sticky!
+Dialogue: 0,0:02:01.89,0:02:02.91,RGZ_Main,,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:02.91,0:02:05.27,RGZ_Ep_Title,,0000,0000,0000,,Great Peril! Team G is Shocked!
+Dialogue: 0,0:02:03.29,0:02:05.29,RGZ_Main,,0000,0000,0000,,Huh-wha?
+Dialogue: 0,0:02:05.68,0:02:07.64,RGZ_Main,,0000,0000,0000,,It's all old guys?
+Dialogue: 0,0:02:08.41,0:02:09.71,RGZ_Main,,0000,0000,0000,,No!
+Dialogue: 0,0:02:09.71,0:02:12.05,RGZ_Main,,0000,0000,0000,,At this time of year Toshimaen \Npool becomes a fishing spot
+Dialogue: 0,0:02:12.05,0:02:15.90,RGZ_Main,,0000,0000,0000,,where you can catch all the fish you want \Nfor the low, low price of 1,000 yen!
+Dialogue: 0,0:02:14.52,0:02:15.58,advertisement,,0000,0000,0000,,{\fad(134,175)}Advertisement
+Dialogue: 0,0:02:15.90,0:02:18.42,RGZ_Main,,0000,0000,0000,,No wonder the water was cold!
+Dialogue: 0,0:02:19.30,0:02:22.01,RGZ_Main,B,0000,0000,0000,,We're going to fish up \Nour side dish for dinner!
+Dialogue: 0,0:02:19.36,0:02:22.00,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(257,1)}Boss Robot: Boss \N(VA: Ayana Taketatsu)
+Dialogue: 0,0:02:22.79,0:02:24.44,RGZ_Main,G,0000,0000,0000,,I found a girl!
+Dialogue: 0,0:02:24.44,0:02:27.47,RGZ_Main,G,0000,0000,0000,,Not very sexy, but I guess that's okay!
+Dialogue: 0,0:02:27.47,0:02:29.62,RGZ_Main,B,0000,0000,0000,,Twenty more rainbow trout!
+Dialogue: 0,0:02:31.42,0:02:33.56,RGZ_Main,G,0000,0000,0000,,Play with me!
+Dialogue: 0,0:02:33.92,0:02:36.45,RGZ_Main,B,0000,0000,0000,,Yucky! Stay away!
+Dialogue: 0,0:02:37.57,0:02:38.51,RGZ_Main,G,0000,0000,0000,,Hold it!
+Dialogue: 0,0:02:39.47,0:02:42.18,RGZ_Main,G,0000,0000,0000,,Team G won't let you cause \Ntrouble at the fishing hole
+Dialogue: 0,0:02:41.93,0:02:43.81,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(260,260)}Getter Dragon: Ge-cchan \N(VA: Maaya Uchida)
+Dialogue: 0,0:02:42.18,0:02:44.60,RGZ_Main,,0000,0000,0000,,where the people of the city relax!
+Dialogue: 0,0:02:43.93,0:02:45.82,RGZ_Onscreen_TextL,,0000,0000,0000,,{\fad(252,260)}Getter Liger Liger-sama \N(VA: Sayuri Yahagi)
+Dialogue: 0,0:02:44.60,0:02:46.25,RGZ_Main,G,0000,0000,0000,,For justice and order!
+Dialogue: 0,0:02:45.93,0:02:47.96,RGZ_Onscreen_TextR,,0000,0000,0000,,{\fad(252,260)}Getter Poseidon: Pon-chan \N(VA: Misaki Kuno)
+Dialogue: 0,0:02:46.25,0:02:47.91,RGZ_Main,G,0000,0000,0000,,We're going to hit a home run!
+Dialogue: 0,0:02:47.91,0:02:50.69,RGZ_Main,,0000,0000,0000,,Some cute girls showed up!
+Dialogue: 0,0:02:52.25,0:02:55.10,RGZ_Main,G,0000,0000,0000,,Come on and do something \Nthat feels good with me!
+Dialogue: 0,0:02:55.59,0:02:57.56,RGZ_Main,D,0000,0000,0000,,Double tomahawk!
+Dialogue: 0,0:02:58.40,0:02:59.23,RGZ_Main,G,0000,0000,0000,,Ow!
+Dialogue: 0,0:02:59.93,0:03:01.43,RGZ_Main,G,0000,0000,0000,,That hurt...
+Dialogue: 0,0:03:01.65,0:03:04.09,RGZ_Main,G,0000,0000,0000,,But I love strong-willed girls!
+Dialogue: 0,0:03:07.62,0:03:08.39,RGZ_Main,D,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:03:11.74,0:03:13.71,RGZ_Main,D,0000,0000,0000,,What is this?
+Dialogue: 0,0:03:13.71,0:03:15.15,RGZ_Main,D,0000,0000,0000,,No!
+Dialogue: 0,0:03:15.15,0:03:15.88,RGZ_Main,Girls,0000,0000,0000,,Gecchi!
+Dialogue: 0,0:03:15.88,0:03:16.67,RGZ_Main,Girls,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:03:16.67,0:03:17.23,RGZ_Main,Girls,0000,0000,0000,,Go!
+Dialogue: 0,0:03:17.23,0:03:18.98,RGZ_Main,Girls,0000,0000,0000,,Drill Arm! \NStrong Missile!
+Dialogue: 0,0:03:22.85,0:03:24.41,RGZ_Main,Girls,0000,0000,0000,,What is this?
+Dialogue: 0,0:03:24.41,0:03:26.41,RGZ_Main,G,0000,0000,0000,,You guys want it now?
+Dialogue: 0,0:03:26.41,0:03:27.63,RGZ_Main,G,0000,0000,0000,,That makes me so happy!
+Dialogue: 0,0:03:27.63,0:03:29.54,RGZ_Main,G,0000,0000,0000,,It makes me want to play tricks on you!
+Dialogue: 0,0:03:33.15,0:03:36.17,RGZ_Main,G,0000,0000,0000,,We're all gonna have a wet \Nand sticky party today!
+Dialogue: 0,0:03:36.17,0:03:38.51,RGZ_Main,D,0000,0000,0000,,Fine, I'll just have to use Shine—
+Dialogue: 0,0:03:38.51,0:03:39.39,RGZ_Main,J,0000,0000,0000,,Hold it!
+Dialogue: 0,0:03:40.42,0:03:42.29,RGZ_Main,J,0000,0000,0000,,When the land is filled with evil,
+Dialogue: 0,0:03:42.29,0:03:44.51,RGZ_Main,,0000,0000,0000,,my passionate heart slices \Nthrough the darkness!
+Dialogue: 0,0:03:44.70,0:03:47.54,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(253,252)}Steel Jeeg: Jeeg-san\N(VA: Manami Tsuda)
+Dialogue: 0,0:03:44.98,0:03:49.22,RGZ_Main,J,0000,0000,0000,,Steel King Jeeg is here, in heaven's place!
+Dialogue: 0,0:03:49.70,0:03:52.72,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(258,260)}Pantheroid Pan-san\N(VA: Natsumi Koike)
+Dialogue: 0,0:03:49.73,0:03:52.21,RGZ_Main,P,0000,0000,0000,,I am the invincible chariot!
+Dialogue: 0,0:03:52.21,0:03:54.65,RGZ_Main,P,0000,0000,0000,,Laugh, rage, worry, no matter what you do,
+Dialogue: 0,0:03:54.65,0:03:57.59,RGZ_Main,P,0000,0000,0000,,regrets shall be your only requiem!
+Dialogue: 0,0:03:58.11,0:03:59.20,RGZ_Main,D,0000,0000,0000,,Jeeg-san!
+Dialogue: 0,0:03:59.20,0:04:01.57,RGZ_Main,D,0000,0000,0000,,Where have you been?
+Dialogue: 0,0:04:01.57,0:04:03.20,RGZ_Main,D,0000,0000,0000,,And who is this?
+Dialogue: 0,0:04:03.61,0:04:05.84,RGZ_Main,J,0000,0000,0000,,This is my ally, Pan-san.
+Dialogue: 0,0:04:05.84,0:04:08.22,RGZ_Main,J,0000,0000,0000,,She came from a nearby cosplay event.
+Dialogue: 0,0:04:08.22,0:04:10.78,RGZ_Main,P,0000,0000,0000,,Now I will show you the rondo of hell!
+Dialogue: 0,0:04:10.78,0:04:12.96,RGZ_Main,D,0000,0000,0000,,Another girl who's irritating as heck...
+Dialogue: 0,0:04:13.17,0:04:16.08,RGZ_Main,P,0000,0000,0000,,Jeeg-san, now's the time to do "it"!
+Dialogue: 0,0:04:16.08,0:04:17.81,RGZ_Main,J,0000,0000,0000,,You can't mean... "it"?
+Dialogue: 0,0:04:18.25,0:04:19.21,RGZ_Main,J,0000,0000,0000,,Very well!
+Dialogue: 0,0:04:21.93,0:04:23.05,RGZ_Main,J,0000,0000,0000,,Pantheroid!
+Dialogue: 0,0:04:24.04,0:04:25.43,RGZ_Main,J,0000,0000,0000,,Through In!
+Dialogue: 0,0:04:25.43,0:04:26.10,RGZ_Main,L,0000,0000,0000,,What?
+Dialogue: 0,0:04:26.10,0:04:26.96,RGZ_Main,B,0000,0000,0000,,That looks stupid.
+Dialogue: 0,0:04:26.96,0:04:28.80,RGZ_Main,D,0000,0000,0000,,What's the point of combining like that?
+Dialogue: 0,0:04:30.55,0:04:32.66,RGZ_Main,J,0000,0000,0000,,There's only one reason we combined.
+Dialogue: 0,0:04:33.29,0:04:34.81,RGZ_Main,J,0000,0000,0000,,Because it looks cool, right?
+Dialogue: 0,0:04:42.46,0:04:43.53,RGZ_Main,P,0000,0000,0000,,No!
+Dialogue: 0,0:04:49.54,0:04:52.29,RGZ_Main,G,0000,0000,0000,,So many girls!
+Dialogue: 0,0:04:52.29,0:04:53.92,RGZ_Main,G,0000,0000,0000,,I'm so happy!
+Dialogue: 0,0:04:53.92,0:04:56.54,RGZ_Main,G,0000,0000,0000,,So excited!
+Dialogue: 0,0:04:56.54,0:05:00.54,RGZ_Main,G,0000,0000,0000,,I've got so many slippery, squirming friends!
+Dialogue: 0,0:05:00.54,0:05:04.05,RGZ_Main,G,0000,0000,0000,,Let's all get wet and sticky!
+Dialogue: 0,0:05:04.26,0:05:05.81,RGZ_Main,D,0000,0000,0000,,No!
+Dialogue: 0,0:05:06.41,0:05:07.52,RGZ_Main,D,0000,0000,0000,,I'll just have to use Shine...
+Dialogue: 0,0:05:07.52,0:05:08.72,RGZ_Main,R,0000,0000,0000,,Miss!
+Dialogue: 0,0:05:08.97,0:05:11.04,RGZ_Main,R,0000,0000,0000,,We're here to save you!
+Dialogue: 0,0:05:10.12,0:05:11.99,RGZ_Onscreen_TextL,,0000,0000,0000,,{\fad(251,1)}Musashi Tomoe \N(VA: Yasuhiko Kawadzu)
+Dialogue: 0,0:05:10.12,0:05:11.99,RGZ_Onscreen_TextR,,0000,0000,0000,,{\fad(251,1)}Ryouma Nagare \N(VA: Tetsu Inada)
+Dialogue: 0,0:05:12.04,0:05:12.83,RGZ_Main,L,0000,0000,0000,,That's...
+Dialogue: 0,0:05:12.83,0:05:14.39,RGZ_Main,Gi,0000,0000,0000,,Gecchi's butlers!
+Dialogue: 0,0:05:14.39,0:05:16.23,RGZ_Main,Ryouma,0000,0000,0000,,Getter Machine Gun!
+Dialogue: 0,0:05:16.82,0:05:18.29,RGZ_Main,G,0000,0000,0000,,Ow, ow, ow, ow, ow!
+Dialogue: 0,0:05:18.29,0:05:20.48,RGZ_Main,G,0000,0000,0000,,I don't like people who are mean!
+Dialogue: 0,0:05:21.05,0:05:21.79,RGZ_Main,T,0000,0000,0000,,Ryouma!
+Dialogue: 0,0:05:22.05,0:05:24.79,RGZ_Main,T,0000,0000,0000,,I'm not done yet!
+Dialogue: 0,0:05:27.13,0:05:29.27,RGZ_Main,B,0000,0000,0000,,We need to call Team Z—
+Dialogue: 0,0:05:29.91,0:05:31.49,RGZ_Main,B,0000,0000,0000,,Did we catch something?
+Dialogue: 0,0:05:35.12,0:05:36.37,RGZ_Main,B,0000,0000,0000,,Gotcha!
+Dialogue: 0,0:05:39.51,0:05:41.00,RGZ_Main,G,0000,0000,0000,,My balance...
+Dialogue: 0,0:05:41.95,0:05:43.75,RGZ_Main,P,0000,0000,0000,,This is my chance for a \Ncome-from-behind homerun!
+Dialogue: 0,0:05:44.09,0:05:46.02,RGZ_Main,P,0000,0000,0000,,Great Snowy Mountain—
+Dialogue: 0,0:05:49.67,0:05:51.22,RGZ_Main,P,0000,0000,0000,,Drop!
+Dialogue: 0,0:05:58.41,0:06:01.15,RGZ_Main,R,0000,0000,0000,,Musashi!
+Dialogue: 0,0:06:07.05,0:06:08.67,RGZ_Main,R,0000,0000,0000,,I'm so sorry...
+Dialogue: 0,0:06:08.67,0:06:11.56,RGZ_Main,R,0000,0000,0000,,I'm the leader... if only \NI'd done a better job.
+Dialogue: 0,0:06:11.56,0:06:13.16,RGZ_Main,D,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:06:13.16,0:06:15.99,RGZ_Main,D,0000,0000,0000,,I'm going to hire Benkei Kuruma, \Nwho's been training hard to be
+Dialogue: 0,0:06:15.99,0:06:18.16,RGZ_Main,,0000,0000,0000,,a replacement butler, in Musashi's place.
+Dialogue: 0,0:06:16.06,0:06:18.86,RGZ_Onscreen_TextR,,0000,0000,0000,,{\fad(252,1)}Benkei Kuruma: Benkei \N(VA: Yasuhiko Kawadzu)
+Dialogue: 0,0:06:18.16,0:06:18.87,RGZ_Main,B,0000,0000,0000,,Hi there.
+Dialogue: 0,0:06:18.87,0:06:21.13,RGZ_Main,L,0000,0000,0000,,Oh, that'll be fine!
+Dialogue: 0,0:06:21.13,0:06:22.43,RGZ_Main,R,0000,0000,0000,,Way to go, miss!
+Dialogue: 0,0:06:22.43,0:06:23.29,RGZ_Main,R,0000,0000,0000,,You're on top of things!
+Dialogue: 0,0:06:23.29,0:06:24.71,RGZ_Main,P,0000,0000,0000,,I'm so impressed.
+Dialogue: 0,0:06:26.99,0:06:28.17,RGZ_Main,R,0000,0000,0000,,Nice to meet you, Benkei!
+Dialogue: 0,0:06:28.17,0:06:29.62,RGZ_Main,B,0000,0000,0000,,But I'm alive...
+Dialogue: 0,0:06:28.17,0:06:29.62,RGZ_Main,R(Background),0000,0000,0000,,{\a6}He looks like he'll be \Nmore useful than Musashi.
+Dialogue: 0,0:06:29.62,0:06:30.77,RGZ_Main,G,0000,0000,0000,,{\a6}That's right!
+

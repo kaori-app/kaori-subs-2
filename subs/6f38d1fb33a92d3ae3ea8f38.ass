@@ -1,0 +1,643 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Fontin Sans Rg,75,&H00FFFFFF,&H000000FF,&H002D0200,&HB42A0006,-1,0,0,0,100,100,0,0,1,4.5,1.5,2,180,180,60,1
+Style: Title,Kozuka Mincho Pr6N-H,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Title2,TMotoyaAporo-W5,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 1,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 2,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&\alpha&HCC&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 3,0:00:01.16,0:00:01.20,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 0,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 1,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 2,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&}S{\alpha&HCC&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 3,0:00:01.20,0:00:01.25,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 0,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&\alpha&H66&}The {\alpha&HFF&}Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 1,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&\alpha&H66&}The {\alpha&HFF&}Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 2,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\3c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75\alpha&H66&\c&HFFFFFF&}The {\alpha&HFF&}Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 3,0:00:01.20,0:00:01.25,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75\alpha&H66&}The {\alpha&HFF&}Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 0,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 1,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 2,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&}Seir{\alpha&HCC&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 3,0:00:01.25,0:00:01.29,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 0,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The {\alpha&H66&}Pr{\alpha&HFF&}incess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 1,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The {\alpha&H66&}Pr{\alpha&HFF&}incess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 2,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The {\alpha&H66&\c&HFFFFFF&}Pr{\alpha&HFF&}incess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 3,0:00:01.25,0:00:01.29,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The {\alpha&H66&}Pr{\alpha&HFF&}incess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 0,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 1,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 2,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&}Seirei {\alpha&HCC&}Tsu{\alpha&HFF&}kai no
+Dialogue: 3,0:00:01.29,0:00:01.33,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 0,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\alpha&H66&\blur4.5\bord3\3c&HBB79F8&}Bo{\alpha&HFF&}nus Mini OVA Vol. 3
+Dialogue: 1,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\alpha&H66&\blur3\bord2.4\3c&HB77AF2&}Bo{\alpha&HFF&}nus Mini OVA Vol. 3
+Dialogue: 2,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\3c&H2B005D&\c&HFFFFFF&\bord0.75\fs60\pos(961.35,662.25)\alpha&H66&\blur0.75}Bo{\alpha&HFF&}nus Mini OVA Vol. 3
+Dialogue: 3,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\alpha&H66&\blur0.75}Bo{\alpha&HFF&}nus Mini OVA Vol. 3
+Dialogue: 0,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Pr{\alpha&H66&}ince{\alpha&HFF&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 1,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Pr{\alpha&H66&}ince{\alpha&HFF&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 2,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Pr{\alpha&H66&\c&HFFFFFF&}ince{\alpha&HFF&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 3,0:00:01.29,0:00:01.33,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Pr{\alpha&H66&}ince{\alpha&HFF&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 0,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 1,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 2,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&}Seirei Tsu{\alpha&HCC&}ka{\alpha&HFF&}i no
+Dialogue: 3,0:00:01.33,0:00:01.37,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 0,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 3
+Dialogue: 1,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 3
+Dialogue: 2,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bo{\alpha&H66&\c&HFFFFFF&}nus {\alpha&HFF&}Mini OVA Vol. 3
+Dialogue: 3,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bo{\alpha&H66&}nus {\alpha&HFF&}Mini OVA Vol. 3
+Dialogue: 0,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Prince{\alpha&H66&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&HFF&}Secret Part-Time Work
+Dialogue: 1,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Prince{\alpha&H66&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&HFF&}Secret Part-Time Work
+Dialogue: 2,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Prince{\alpha&H66&\c&HFFFFFF&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&HFF&}Secret Part-Time Work
+Dialogue: 3,0:00:01.33,0:00:01.37,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Prince{\alpha&H66&}ss{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&HFF&}Secret Part-Time Work
+Dialogue: 0,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 1,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 2,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&}Seirei Tsuka{\alpha&HCC&}i {\alpha&HFF&}no
+Dialogue: 3,0:00:01.37,0:00:01.41,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 0,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 3
+Dialogue: 1,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 3
+Dialogue: 2,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus {\alpha&H66&\c&HFFFFFF&}Mini {\alpha&HFF&}OVA Vol. 3
+Dialogue: 3,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus {\alpha&H66&}Mini {\alpha&HFF&}OVA Vol. 3
+Dialogue: 0,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&H66&}Sec{\alpha&HFF&}ret Part-Time Work
+Dialogue: 1,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&H66&}Sec{\alpha&HFF&}ret Part-Time Work
+Dialogue: 2,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&H66&\c&HFFFFFF&}Sec{\alpha&HFF&}ret Part-Time Work
+Dialogue: 3,0:00:01.37,0:00:01.41,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s {\alpha&H66&}Sec{\alpha&HFF&}ret Part-Time Work
+Dialogue: 0,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 1,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 2,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&}Seirei Tsukai {\alpha&HCC&}no
+Dialogue: 3,0:00:01.41,0:00:01.45,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 0,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 3
+Dialogue: 1,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 3
+Dialogue: 2,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini {\alpha&H66&\c&HFFFFFF&}OV{\alpha&HFF&}A Vol. 3
+Dialogue: 3,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini {\alpha&H66&}OV{\alpha&HFF&}A Vol. 3
+Dialogue: 0,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Sec{\alpha&H66&}ret {\alpha&HFF&}Part-Time Work
+Dialogue: 1,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Sec{\alpha&H66&}ret {\alpha&HFF&}Part-Time Work
+Dialogue: 2,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Sec{\alpha&H66&\c&HFFFFFF&}ret {\alpha&HFF&}Part-Time Work
+Dialogue: 3,0:00:01.41,0:00:01.45,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Sec{\alpha&H66&}ret {\alpha&HFF&}Part-Time Work
+Dialogue: 0,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 1,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 3,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,75)}Seirei Tsukai no
+Dialogue: 2,0:00:01.45,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,77.25)\c&H000000&}Seirei Tsukai no
+Dialogue: 4,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 5,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 6,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,77.25)\c&H000000&\alpha&HCC&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:00:01.45,0:00:01.50,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 0,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 3
+Dialogue: 1,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 3
+Dialogue: 2,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OV{\alpha&H66&\c&HFFFFFF&}A {\alpha&HFF&}Vol. 3
+Dialogue: 3,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OV{\alpha&H66&}A {\alpha&HFF&}Vol. 3
+Dialogue: 0,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret {\alpha&H66&}Part{\alpha&HFF&}-Time Work
+Dialogue: 1,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret {\alpha&H66&}Part{\alpha&HFF&}-Time Work
+Dialogue: 2,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret {\alpha&H66&\c&HFFFFFF&}Part{\alpha&HFF&}-Time Work
+Dialogue: 3,0:00:01.45,0:00:01.50,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret {\alpha&H66&}Part{\alpha&HFF&}-Time Work
+Dialogue: 4,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 5,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 6,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,77.25)\c&H000000&}Bl{\alpha&HCC&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:00:01.50,0:00:01.54,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 0,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OVA {\alpha&H66&}Vol. 3
+Dialogue: 1,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OVA {\alpha&H66&}Vol. 3
+Dialogue: 2,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OVA {\alpha&H66&\c&HFFFFFF&}Vol. 3
+Dialogue: 3,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OVA {\alpha&H66&}Vol. 3
+Dialogue: 0,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part{\alpha&H66&}-Ti{\alpha&HFF&}me Work
+Dialogue: 1,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part{\alpha&H66&}-Ti{\alpha&HFF&}me Work
+Dialogue: 2,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part{\alpha&H66&\c&HFFFFFF&}-Ti{\alpha&HFF&}me Work
+Dialogue: 3,0:00:01.50,0:00:01.54,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part{\alpha&H66&}-Ti{\alpha&HFF&}me Work
+Dialogue: 4,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 5,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 6,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,77.25)\c&H000000&}Blad{\alpha&HCC&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:00:01.54,0:00:01.58,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Blad{\alpha&H66&}e
+Dialogue: 0,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HBB79F8&\fs60\pos(960,660)\blur4.5\bord3\3c&HBB79F8&}Bonus Mini OVA Vol. 3
+Dialogue: 1,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HB77AF2&\fs60\pos(960,660)\blur3\bord2.4\3c&HB77AF2&}Bonus Mini OVA Vol. 3
+Dialogue: 2,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs60\pos(961.35,662.25)\blur0.75}Bonus Mini OVA Vol. 3
+Dialogue: 3,0:00:01.54,0:00:06.00,Title2,,0,0,0,,{\c&HFFFFFF&\fs60\pos(960,660)\blur0.75}Bonus Mini OVA Vol. 3
+Dialogue: 0,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Ti{\alpha&H66&}me {\alpha&HFF&}Work
+Dialogue: 1,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Ti{\alpha&H66&}me {\alpha&HFF&}Work
+Dialogue: 2,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Ti{\alpha&H66&\c&HFFFFFF&}me {\alpha&HFF&}Work
+Dialogue: 3,0:00:01.54,0:00:01.58,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Ti{\alpha&H66&}me {\alpha&HFF&}Work
+Dialogue: 4,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,75)\bord5.25\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 5,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,75)\bord3.75\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 6,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,77.25)\c&H000000&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,6,1337,98)\pos(1195.841,75)\blur0.6\fs124.5\c&H00FFFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,98,1337,99)\pos(1195.841,75)\blur0.6\fs124.5\c&H05F8FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,99,1337,101)\pos(1195.841,75)\blur0.6\fs124.5\c&H0AF1FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,101,1337,102)\pos(1195.841,75)\blur0.6\fs124.5\c&H0FEAFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,102,1337,104)\pos(1195.841,75)\blur0.6\fs124.5\c&H14E3FB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,104,1337,105)\pos(1195.841,75)\blur0.6\fs124.5\c&H19DCFB&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,105,1337,107)\pos(1195.841,75)\blur0.6\fs124.5\c&H1ED6FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,107,1337,108)\pos(1195.841,75)\blur0.6\fs124.5\c&H23CFFA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,108,1337,110)\pos(1195.841,75)\blur0.6\fs124.5\c&H28C8FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,110,1337,111)\pos(1195.841,75)\blur0.6\fs124.5\c&H2DC1FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,111,1337,113)\pos(1195.841,75)\blur0.6\fs124.5\c&H32BAFA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,113,1337,114)\pos(1195.841,75)\blur0.6\fs124.5\c&H37B3FA&}Blade
+Dialogue: 7,0:00:01.58,0:00:06.00,Title,,0,0,0,,{\clip(1055,114,1337,116)\pos(1195.841,75)\blur0.6\fs124.5\c&H3CACFA&}Blade
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 6,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.07,77.25)\c&H000000&\alpha&HCC&}Dan{\alpha&HFF&}ce
+Dialogue: 7,0:00:01.58,0:00:01.62,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 0,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time {\alpha&H66&}Wo{\alpha&HFF&}rk
+Dialogue: 1,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time {\alpha&H66&}Wo{\alpha&HFF&}rk
+Dialogue: 2,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time {\alpha&H66&\c&HFFFFFF&}Wo{\alpha&HFF&}rk
+Dialogue: 3,0:00:01.58,0:00:01.62,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time {\alpha&H66&}Wo{\alpha&HFF&}rk
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 6,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.07,77.25)\c&H000000&}Dan{\alpha&HCC&}ce
+Dialogue: 7,0:00:01.62,0:00:01.66,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}Dan{\alpha&H66&}ce
+Dialogue: 0,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wo{\alpha&H66&}r{\alpha&HFF&}k
+Dialogue: 1,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wo{\alpha&H66&}r{\alpha&HFF&}k
+Dialogue: 2,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wo{\alpha&H66&\c&HFFFFFF&}r{\alpha&HFF&}k
+Dialogue: 3,0:00:01.62,0:00:01.66,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wo{\alpha&H66&}r{\alpha&HFF&}k
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 4,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,11,1658,87)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,87,1658,89)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,89,1658,90)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,90,1658,92)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,92,1658,93)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,93,1658,95)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,95,1658,96)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,96,1658,98)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,98,1658,99)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,99,1658,101)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,101,1658,102)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,102,1658,104)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,104,1658,105)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,105,1658,107)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,107,1658,108)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,108,1658,110)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,110,1658,111)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,111,1658,113)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,113,1658,114)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,114,1658,116)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,116,1658,117)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,117,1658,119)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,119,1658,120)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,120,1658,122)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 5,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\clip(1347,122,1658,123)\pos(1503.188,75)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 6,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.07,77.25)\c&H000000&}Dance
+Dialogue: 7,0:00:01.66,0:00:06.00,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,75)}Dance
+Dialogue: 0,0:00:01.66,0:00:01.70,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wor{\alpha&H66&}k
+Dialogue: 1,0:00:01.66,0:00:01.70,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wor{\alpha&H66&}k
+Dialogue: 2,0:00:01.66,0:00:01.70,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wor{\alpha&H66&\c&HFFFFFF&}k
+Dialogue: 3,0:00:01.66,0:00:01.70,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Wor{\alpha&H66&}k
+Dialogue: 0,0:00:01.70,0:00:06.00,Title2,,0,0,0,,{\c&HBB79F8&\fs67.5\pos(960,997.5)\blur4.5\bord3\3c&HBB79F8&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 1,0:00:01.70,0:00:06.00,Title2,,0,0,0,,{\c&HB77AF2&\fs67.5\pos(960,997.5)\blur3\bord2.4\3c&HB77AF2&}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 2,0:00:01.70,0:00:06.00,Title2,,0,0,0,,{\3c&H2B005D&\c&H2B005D&\bord0.75\fs67.5\pos(961.35,999.75)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 3,0:00:01.70,0:00:06.00,Title2,,0,0,0,,{\c&HFFFFFF&\fs67.5\pos(960,997.5)\blur0.75}The Princess{\fnKozuka Mincho Pro B}'{\fnTMotoyaAporo-W5}s Secret Part-Time Work
+Dialogue: 100,0:00:14.42,0:00:16.01,Default,,0,0,0,,This uniform is pretty cute!
+Dialogue: 100,0:00:17.64,0:00:20.14,Default,,0,0,0,,Why do {\i1}I{\i0} have to do this too?
+Dialogue: 100,0:00:22.60,0:00:26.44,Default,,0,0,0,,How else are we going to pay for the ruined cake?
+Dialogue: 100,0:00:26.44,0:00:28.56,Default,,0,0,0,,W-Well...
+Dialogue: 100,0:00:28.56,0:00:30.36,Default,,0,0,0,,I'm the most miserable one here.
+Dialogue: 100,0:00:31.90,0:00:33.40,Default,,0,0,0,,K-Kamito!
+Dialogue: 100,0:00:33.40,0:00:34.95,Default,,0,0,0,,Oh, Kamito-kun.
+Dialogue: 100,0:00:34.95,0:00:36.91,Default,,0,0,0,,I'm not surprised it looks good on you.
+Dialogue: 100,0:00:38.03,0:00:41.16,Default,,0,0,0,,Uh, Kamito...
+Dialogue: 100,0:00:41.62,0:00:43.58,Default,,0,0,0,,You look very pretty.
+Dialogue: 100,0:00:43.58,0:00:45.33,Default,,0,0,0,,You're not helping.
+Dialogue: 100,0:00:46.37,0:00:47.42,Default,,0,0,0,,Oh, look.
+Dialogue: 100,0:00:48.38,0:00:49.42,Default,,0,0,0,,Kamito-kun...
+Dialogue: 100,0:00:52.25,0:00:54.17,Default,,0,0,0,,Your collar's loose.
+Dialogue: 100,0:00:55.63,0:00:56.97,Default,,0,0,0,,Thanks.
+Dialogue: 100,0:00:57.34,0:00:58.51,Default,,0,0,0,,Hey!
+Dialogue: 100,0:00:58.51,0:01:00.76,Default,,0,0,0,,What are you doing, you perv princess?!
+Dialogue: 100,0:01:01.93,0:01:05.23,Default,,0,0,0,,Kamito, does this look good on me?
+Dialogue: 100,0:01:05.23,0:01:06.73,Default,,0,0,0,,Yeah.
+Dialogue: 100,0:01:07.27,0:01:10.94,Default,,0,0,0,,The socks are too short. \NIt's embarrassing.
+Dialogue: 100,0:01:11.27,0:01:13.40,Default,,0,0,0,,The uniform looks great on you.
+Dialogue: 100,0:01:13.40,0:01:15.69,Default,,0,0,0,,I'm happy to hear that, Kamito.
+Dialogue: 100,0:01:17.11,0:01:19.03,Default,,0,0,0,,He's too easy on Est!
+Dialogue: 100,0:01:20.95,0:01:22.87,Default,,0,0,0,,All right, everyone.
+Dialogue: 100,0:01:23.41,0:01:25.45,Default,,0,0,0,,Time to get to work.
+Dialogue: 100,0:01:25.45,0:01:28.62,Default,,0,0,0,,My, you all look great.
+Dialogue: 100,0:01:29.00,0:01:33.13,Default,,0,0,0,,Since Carol-san referred you, I'm sure you'll do a good job!
+Dialogue: 100,0:01:33.13,0:01:36.38,Default,,0,0,0,,Carol takes her job here seriously, huh?
+Dialogue: 100,0:01:36.38,0:01:38.05,Default,,0,0,0,,Sounds like it. What a surprise.
+Dialogue: 100,0:01:38.72,0:01:39.68,Default,,0,0,0,,You two...
+Dialogue: 100,0:01:40.18,0:01:42.89,Default,,0,0,0,,No side conversations, okay?
+Dialogue: 100,0:01:46.48,0:01:49.02,Default,,0,0,0,,W-Will this work out?
+Dialogue: 100,0:01:49.02,0:01:51.31,Default,,0,0,0,,Gosh, I'm so nervous.
+Dialogue: 100,0:01:51.31,0:01:52.31,Default,,0,0,0,,What are you doing?
+Dialogue: 100,0:01:52.31,0:01:55.57,Default,,0,0,0,,J-Just because I'm here doesn't mean I'm worried about Claire!
+Dialogue: 100,0:01:55.86,0:01:57.65,Default,,0,0,0,,Oh, Knight Leader!
+Dialogue: 100,0:01:58.82,0:02:01.70,Default,,0,0,0,,Isn't that the princess? She's working shifts here?
+Dialogue: 100,0:02:02.24,0:02:04.79,Default,,0,0,0,,The school code doesn't forbid having a job on the side,
+Dialogue: 100,0:02:05.37,0:02:08.96,Default,,0,0,0,,but isn't that uniform a bit inappropriate?
+Dialogue: 100,0:02:09.71,0:02:11.21,Default,,0,0,0,,No!
+Dialogue: 100,0:02:11.54,0:02:14.63,Default,,0,0,0,,Yeah, I'll need to look into this.
+Dialogue: 100,0:02:16.09,0:02:17.76,Default,,0,0,0,,Knight Leader!
+Dialogue: 0,0:02:18.30,0:02:18.34,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 1,0:02:18.30,0:02:18.34,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 2,0:02:18.30,0:02:18.34,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&\alpha&HCC&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 3,0:02:18.30,0:02:18.34,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)\alpha&H66&}S{\alpha&HFF&}eirei Tsukai no
+Dialogue: 0,0:02:18.34,0:02:18.38,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 1,0:02:18.34,0:02:18.38,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 2,0:02:18.34,0:02:18.38,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&}S{\alpha&HCC&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 3,0:02:18.34,0:02:18.38,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)}S{\alpha&H66&}eir{\alpha&HFF&}ei Tsukai no
+Dialogue: 0,0:02:18.38,0:02:18.42,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 1,0:02:18.38,0:02:18.42,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 2,0:02:18.38,0:02:18.42,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&}Seir{\alpha&HCC&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 3,0:02:18.38,0:02:18.42,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)}Seir{\alpha&H66&}ei {\alpha&HFF&}Tsukai no
+Dialogue: 0,0:02:18.42,0:02:18.47,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 1,0:02:18.42,0:02:18.47,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 2,0:02:18.42,0:02:18.47,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&}Seirei {\alpha&HCC&}Tsu{\alpha&HFF&}kai no
+Dialogue: 3,0:02:18.42,0:02:18.47,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)}Seirei {\alpha&H66&}Tsu{\alpha&HFF&}kai no
+Dialogue: 0,0:02:18.47,0:02:18.51,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 1,0:02:18.47,0:02:18.51,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 2,0:02:18.47,0:02:18.51,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&}Seirei Tsu{\alpha&HCC&}ka{\alpha&HFF&}i no
+Dialogue: 3,0:02:18.47,0:02:18.51,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)}Seirei Tsu{\alpha&H66&}ka{\alpha&HFF&}i no
+Dialogue: 0,0:02:18.51,0:02:18.55,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 1,0:02:18.51,0:02:18.55,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 2,0:02:18.51,0:02:18.55,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&}Seirei Tsuka{\alpha&HCC&}i {\alpha&HFF&}no
+Dialogue: 3,0:02:18.51,0:02:18.55,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)}Seirei Tsuka{\alpha&H66&}i {\alpha&HFF&}no
+Dialogue: 0,0:02:18.55,0:02:18.59,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 1,0:02:18.55,0:02:18.59,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 2,0:02:18.55,0:02:18.59,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&}Seirei Tsukai {\alpha&HCC&}no
+Dialogue: 3,0:02:18.55,0:02:18.59,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)}Seirei Tsukai {\alpha&H66&}no
+Dialogue: 0,0:02:18.59,0:02:20.13,Title,,0,0,0,,{\blur4.5\fs124.5\pos(652.653,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 1,0:02:18.59,0:02:20.13,Title,,0,0,0,,{\blur1.5\fs124.5\pos(652.653,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Seirei Tsukai no
+Dialogue: 3,0:02:18.59,0:02:20.13,Title,,0,0,0,,{\blur0.6\fs124.5\pos(652.653,240)}Seirei Tsukai no
+Dialogue: 2,0:02:18.59,0:02:20.13,Title,,0,0,0,,{\blur0.6\fs124.5\pos(654.525,242.25)\c&H000000&}Seirei Tsukai no
+Dialogue: 4,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,240)\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 5,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,240)\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 6,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,242.25)\c&H000000&\alpha&HCC&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,171,1337,263)\pos(1195.841,240)\blur0.6\fs124.5\c&H00FFFB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,263,1337,264)\pos(1195.841,240)\blur0.6\fs124.5\c&H05F8FB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,264,1337,266)\pos(1195.841,240)\blur0.6\fs124.5\c&H0AF1FB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,266,1337,267)\pos(1195.841,240)\blur0.6\fs124.5\c&H0FEAFB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,267,1337,269)\pos(1195.841,240)\blur0.6\fs124.5\c&H14E3FB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,269,1337,270)\pos(1195.841,240)\blur0.6\fs124.5\c&H19DCFB&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,270,1337,272)\pos(1195.841,240)\blur0.6\fs124.5\c&H1ED6FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,272,1337,273)\pos(1195.841,240)\blur0.6\fs124.5\c&H23CFFA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,273,1337,275)\pos(1195.841,240)\blur0.6\fs124.5\c&H28C8FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,275,1337,276)\pos(1195.841,240)\blur0.6\fs124.5\c&H2DC1FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,276,1337,278)\pos(1195.841,240)\blur0.6\fs124.5\c&H32BAFA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,278,1337,279)\pos(1195.841,240)\blur0.6\fs124.5\c&H37B3FA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 7,0:02:18.59,0:02:18.63,Title,,0,0,0,,{\clip(1055,279,1337,281)\pos(1195.841,240)\blur0.6\fs124.5\c&H3CACFA&\alpha&H66&}Bl{\alpha&HFF&}ade
+Dialogue: 4,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 5,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 6,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,242.25)\c&H000000&}Bl{\alpha&HCC&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,171,1337,263)\pos(1195.841,240)\blur0.6\fs124.5\c&H00FFFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,263,1337,264)\pos(1195.841,240)\blur0.6\fs124.5\c&H05F8FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,264,1337,266)\pos(1195.841,240)\blur0.6\fs124.5\c&H0AF1FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,266,1337,267)\pos(1195.841,240)\blur0.6\fs124.5\c&H0FEAFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,267,1337,269)\pos(1195.841,240)\blur0.6\fs124.5\c&H14E3FB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,269,1337,270)\pos(1195.841,240)\blur0.6\fs124.5\c&H19DCFB&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,270,1337,272)\pos(1195.841,240)\blur0.6\fs124.5\c&H1ED6FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,272,1337,273)\pos(1195.841,240)\blur0.6\fs124.5\c&H23CFFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,273,1337,275)\pos(1195.841,240)\blur0.6\fs124.5\c&H28C8FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,275,1337,276)\pos(1195.841,240)\blur0.6\fs124.5\c&H2DC1FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,276,1337,278)\pos(1195.841,240)\blur0.6\fs124.5\c&H32BAFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,278,1337,279)\pos(1195.841,240)\blur0.6\fs124.5\c&H37B3FA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 7,0:02:18.63,0:02:18.67,Title,,0,0,0,,{\clip(1055,279,1337,281)\pos(1195.841,240)\blur0.6\fs124.5\c&H3CACFA&}Bl{\alpha&H66&}ad{\alpha&HFF&}e
+Dialogue: 4,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 5,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Blad{\alpha&H66&}e
+Dialogue: 6,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,242.25)\c&H000000&}Blad{\alpha&HCC&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,171,1337,263)\pos(1195.841,240)\blur0.6\fs124.5\c&H00FFFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,263,1337,264)\pos(1195.841,240)\blur0.6\fs124.5\c&H05F8FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,264,1337,266)\pos(1195.841,240)\blur0.6\fs124.5\c&H0AF1FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,266,1337,267)\pos(1195.841,240)\blur0.6\fs124.5\c&H0FEAFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,267,1337,269)\pos(1195.841,240)\blur0.6\fs124.5\c&H14E3FB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,269,1337,270)\pos(1195.841,240)\blur0.6\fs124.5\c&H19DCFB&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,270,1337,272)\pos(1195.841,240)\blur0.6\fs124.5\c&H1ED6FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,272,1337,273)\pos(1195.841,240)\blur0.6\fs124.5\c&H23CFFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,273,1337,275)\pos(1195.841,240)\blur0.6\fs124.5\c&H28C8FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,275,1337,276)\pos(1195.841,240)\blur0.6\fs124.5\c&H2DC1FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,276,1337,278)\pos(1195.841,240)\blur0.6\fs124.5\c&H32BAFA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,278,1337,279)\pos(1195.841,240)\blur0.6\fs124.5\c&H37B3FA&}Blad{\alpha&H66&}e
+Dialogue: 7,0:02:18.67,0:02:18.72,Title,,0,0,0,,{\clip(1055,279,1337,281)\pos(1195.841,240)\blur0.6\fs124.5\c&H3CACFA&}Blad{\alpha&H66&}e
+Dialogue: 4,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\blur4.5\fs124.5\pos(1195.841,240)\bord5.25\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 5,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1195.841,240)\bord3.75\c&H7702FA&\3c&H7702FA&}Blade
+Dialogue: 6,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1197.72,242.25)\c&H000000&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,171,1337,263)\pos(1195.841,240)\blur0.6\fs124.5\c&H00FFFB&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,263,1337,264)\pos(1195.841,240)\blur0.6\fs124.5\c&H05F8FB&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,264,1337,266)\pos(1195.841,240)\blur0.6\fs124.5\c&H0AF1FB&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,266,1337,267)\pos(1195.841,240)\blur0.6\fs124.5\c&H0FEAFB&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,267,1337,269)\pos(1195.841,240)\blur0.6\fs124.5\c&H14E3FB&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,269,1337,270)\pos(1195.841,240)\blur0.6\fs124.5\c&H19DCFB&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,270,1337,272)\pos(1195.841,240)\blur0.6\fs124.5\c&H1ED6FA&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,272,1337,273)\pos(1195.841,240)\blur0.6\fs124.5\c&H23CFFA&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,273,1337,275)\pos(1195.841,240)\blur0.6\fs124.5\c&H28C8FA&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,275,1337,276)\pos(1195.841,240)\blur0.6\fs124.5\c&H2DC1FA&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,276,1337,278)\pos(1195.841,240)\blur0.6\fs124.5\c&H32BAFA&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,278,1337,279)\pos(1195.841,240)\blur0.6\fs124.5\c&H37B3FA&}Blade
+Dialogue: 7,0:02:18.72,0:02:20.13,Title,,0,0,0,,{\clip(1055,279,1337,281)\pos(1195.841,240)\blur0.6\fs124.5\c&H3CACFA&}Blade
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,252,1658,254)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,254,1658,255)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,255,1658,257)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,257,1658,258)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,258,1658,260)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,260,1658,261)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,261,1658,263)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,263,1658,264)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,264,1658,266)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,266,1658,267)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,267,1658,269)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,269,1658,270)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,270,1658,272)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,272,1658,273)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,273,1658,275)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,275,1658,276)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,276,1658,278)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,278,1658,279)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,279,1658,281)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,281,1658,282)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,282,1658,284)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,284,1658,285)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,285,1658,287)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,176,1658,252)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,287,1658,288)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,176,1658,252)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,252,1658,254)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,254,1658,255)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,255,1658,257)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,257,1658,258)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,258,1658,260)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,260,1658,261)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,261,1658,263)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,263,1658,264)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,264,1658,266)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,266,1658,267)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,267,1658,269)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,269,1658,270)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,270,1658,272)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,272,1658,273)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,273,1658,275)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,275,1658,276)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,276,1658,278)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,278,1658,279)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,279,1658,281)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,281,1658,282)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,282,1658,284)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,284,1658,285)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,285,1658,287)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 5,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\clip(1347,287,1658,288)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 6,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.07,242.25)\c&H000000&\alpha&HCC&}Dan{\alpha&HFF&}ce
+Dialogue: 7,0:02:18.72,0:02:18.76,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,240)\alpha&H66&}Dan{\alpha&HFF&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,252,1658,254)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,254,1658,255)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,255,1658,257)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,257,1658,258)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,258,1658,260)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,260,1658,261)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,261,1658,263)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,263,1658,264)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,264,1658,266)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,266,1658,267)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,267,1658,269)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,269,1658,270)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,270,1658,272)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,272,1658,273)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,273,1658,275)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,275,1658,276)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,276,1658,278)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,278,1658,279)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,279,1658,281)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,281,1658,282)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,282,1658,284)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,284,1658,285)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,285,1658,287)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,176,1658,252)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,287,1658,288)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,176,1658,252)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,252,1658,254)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,254,1658,255)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,255,1658,257)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,257,1658,258)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,258,1658,260)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,260,1658,261)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,261,1658,263)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,263,1658,264)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,264,1658,266)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,266,1658,267)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,267,1658,269)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,269,1658,270)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,270,1658,272)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,272,1658,273)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,273,1658,275)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,275,1658,276)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,276,1658,278)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,278,1658,279)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,279,1658,281)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,281,1658,282)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,282,1658,284)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,284,1658,285)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,285,1658,287)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dan{\alpha&H66&}ce
+Dialogue: 5,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\clip(1347,287,1658,288)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dan{\alpha&H66&}ce
+Dialogue: 6,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.07,242.25)\c&H000000&}Dan{\alpha&HCC&}ce
+Dialogue: 7,0:02:18.76,0:02:18.80,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,240)}Dan{\alpha&H66&}ce
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,252,1658,254)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,254,1658,255)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,255,1658,257)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,257,1658,258)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,258,1658,260)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,260,1658,261)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,261,1658,263)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,263,1658,264)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,264,1658,266)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,266,1658,267)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,267,1658,269)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,269,1658,270)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,270,1658,272)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,272,1658,273)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,273,1658,275)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,275,1658,276)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,276,1658,278)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,278,1658,279)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,279,1658,281)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,281,1658,282)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,282,1658,284)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,284,1658,285)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,285,1658,287)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,176,1658,252)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 4,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,287,1658,288)\pos(1503.188,240)\blur4.5\fs124.5\bord5.25\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,176,1658,252)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H7702FA&\3c&H7702FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,252,1658,254)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H730CFA&\3c&H730CFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,254,1658,255)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6E16FA&\3c&H6E16FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,255,1658,257)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6A20FA&\3c&H6A20FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,257,1658,258)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H662AFA&\3c&H662AFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,258,1658,260)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H6234FA&\3c&H6234FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,260,1658,261)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5D3EFA&\3c&H5D3EFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,261,1658,263)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5948FA&\3c&H5948FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,263,1658,264)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H5552FA&\3c&H5552FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,264,1658,266)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H505CFA&\3c&H505CFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,266,1658,267)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H4C66FA&\3c&H4C66FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,267,1658,269)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H4870FA&\3c&H4870FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,269,1658,270)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H447AFA&\3c&H447AFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,270,1658,272)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3F85FA&\3c&H3F85FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,272,1658,273)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3B8FFA&\3c&H3B8FFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,273,1658,275)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H3799FA&\3c&H3799FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,275,1658,276)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H32A3FA&\3c&H32A3FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,276,1658,278)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H2EADFA&\3c&H2EADFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,278,1658,279)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H2AB7FA&\3c&H2AB7FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,279,1658,281)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H25C1FA&\3c&H25C1FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,281,1658,282)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H21CBFA&\3c&H21CBFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,282,1658,284)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H1DD5FA&\3c&H1DD5FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,284,1658,285)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H19DFFA&\3c&H19DFFA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,285,1658,287)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H14E9FA&\3c&H14E9FA&}Dance
+Dialogue: 5,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\clip(1347,287,1658,288)\pos(1503.188,240)\blur1.5\fs124.5\bord3.75\c&H10F3FA&\3c&H10F3FA&}Dance
+Dialogue: 6,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\blur1.5\fs124.5\pos(1505.07,242.25)\c&H000000&}Dance
+Dialogue: 7,0:02:18.80,0:02:20.13,Title,,0,0,0,,{\blur0.6\fs124.5\pos(1503.188,240)}Dance
+

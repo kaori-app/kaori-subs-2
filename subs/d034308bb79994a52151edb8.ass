@@ -1,0 +1,141 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Onscreen_Text,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,33,1
+Style: RGZ_Ep_Title,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,20,1
+Style: RGZ_Ep_TitleB,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,480,13,33,1
+Style: RGZ_Onscreen_Text_Left,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,427,33,1
+Style: RGZ_Onscreen_Text_Right,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,427,13,33,1
+Style: elevator,Open Sans Semibold,21,&H00676A67,&H000000FF,&H00D9D7D6,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,13,53,93,1
+Style: award,Open Sans Semibold,30,&H003F4046,&H000000FF,&H00F6F6F6,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,13,13,27,1
+Style: gilgil,Open Sans Semibold,24,&H005263EB,&H000000FF,&H00F7F4F6,&H00000000,0,0,0,0,100,100,0,0,1,4,0,7,53,13,27,1
+Style: newnerima,Open Sans Semibold,24,&H00FFFFFF,&H000000FF,&H005D78DD,&H00424FA5,1,0,0,0,100,100,0,0,1,2,3,1,53,13,133,1
+Style: violence,Open Sans Semibold,30,&H00F02A79,&H000000FF,&H00FCF3F9,&H00000000,1,0,0,0,100,100,0,0,1,4,0,6,13,53,13,1
+Style: marmalade,Open Sans Semibold,24,&H00FDD7FD,&H000000FF,&H00F378DC,&H00000000,1,0,0,0,100,100,0,0,1,4,0,3,13,53,133,1
+Style: banishment,Open Sans Semibold,36,&H00252424,&H000000FF,&H00EBECE4,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,13,13,27,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:45.02,0:01:47.52,RGZ_Ep_Title,,0000,0000,0000,,Dumbfounded! Banished from Nerima?!
+Dialogue: 0,0:01:47.82,0:01:49.76,RGZ_Main,All,0000,0000,0000,,Congratulations!
+Dialogue: 0,0:01:50.22,0:01:52.27,RGZ_Main,Z,0000,0000,0000,,Thank you, thank you.
+Dialogue: 0,0:01:52.27,0:01:54.96,RGZ_Main,Z,0000,0000,0000,,It feels pretty good, huh?
+Dialogue: 0,0:01:54.96,0:01:57.36,RGZ_Main,Gl,0000,0000,0000,,I can't believe we're getting \Na medal from Nerima district.
+Dialogue: 0,0:01:57.36,0:01:58.15,RGZ_Main,Gr,0000,0000,0000,,It's surprising.
+Dialogue: 0,0:01:58.54,0:02:02.18,RGZ_Main,L,0000,0000,0000,,It seems they're recognizing us for \Nour contributions to the district.
+Dialogue: 0,0:02:02.18,0:02:03.91,RGZ_Main,L,0000,0000,0000,,Well, of course they are.
+Dialogue: 0,0:02:03.91,0:02:06.23,RGZ_Main,Z,0000,0000,0000,,I'm so proud!
+Dialogue: 0,0:02:06.23,0:02:08.76,RGZ_Main,Gi,0000,0000,0000,,All you ever do is break stuff!
+Dialogue: 0,0:02:08.76,0:02:09.50,RGZ_Main,Z,0000,0000,0000,,What?
+Dialogue: 0,0:02:09.50,0:02:11.63,RGZ_Main,Gi,0000,0000,0000,,I don't want them thinking we're like you.
+Dialogue: 0,0:02:11.82,0:02:14.83,RGZ_Main,Gi,0000,0000,0000,,Either way, we'll be getting a new medal...
+Dialogue: 0,0:02:14.83,0:02:17.20,RGZ_Main,Gi,0000,0000,0000,,Huh? Were you there, Jeeg-san?
+Dialogue: 0,0:02:17.67,0:02:18.82,RGZ_Main,Gi,0000,0000,0000,,I sure was!
+Dialogue: 0,0:02:18.82,0:02:20.89,RGZ_Main,Gi,0000,0000,0000,,I'm the manager of Team G!
+Dialogue: 0,0:02:22.66,0:02:25.48,RGZ_Main,Gi,0000,0000,0000,,This is the biggest moment of my life!
+Dialogue: 0,0:02:25.48,0:02:26.93,RGZ_Main,Gi,0000,0000,0000,,I need to pretty myself!
+Dialogue: 0,0:02:26.93,0:02:28.74,RGZ_Main,Z,0000,0000,0000,,What are you doing here?
+Dialogue: 0,0:02:29.20,0:02:32.12,RGZ_Main,Gi,0000,0000,0000,,I'm like your guardian!
+Dialogue: 0,0:02:31.52,0:02:33.44,RGZ_Main,Z,0000,0000,0000,,{\a6}Whose guardian?
+Dialogue: 0,0:02:33.44,0:02:36.44,RGZ_Main,Z,0000,0000,0000,,{\a6}You always, always—
+Dialogue: 0,0:02:34.02,0:02:37.13,RGZ_Main,Gi,0000,0000,0000,,Everyone, thank you for coming here.
+Dialogue: 0,0:02:37.82,0:02:39.62,RGZ_Main,Gi,0000,0000,0000,,The District Mayor is right this way.
+Dialogue: 0,0:02:38.61,0:02:40.82,elevator,Gi,0000,0000,0000,,{\fad(694,1)}Super-Direct Elevator to the District Mayor's Office
+Dialogue: 0,0:02:47.84,0:02:49.58,RGZ_Main,Z,0000,0000,0000,,Look at the view!
+Dialogue: 0,0:02:49.58,0:02:50.88,RGZ_Main,Gi,0000,0000,0000,,It's wonderful!
+Dialogue: 0,0:02:50.88,0:02:52.12,RGZ_Main,Gr,0000,0000,0000,,This is paid with our tax dollars.
+Dialogue: 0,0:02:52.12,0:02:53.96,RGZ_Main,Gi,0000,0000,0000,,Welcome, everyone.
+Dialogue: 0,0:02:55.76,0:02:59.97,RGZ_Main,Gi,0000,0000,0000,,I'm the mayor of Nerima.
+Dialogue: 0,0:03:00.14,0:03:01.86,RGZ_Main,Z,0000,0000,0000,,H-Hello.
+Dialogue: 0,0:03:01.86,0:03:03.60,RGZ_Main,Gi,0000,0000,0000,,So you're Z-chan?
+Dialogue: 0,0:03:03.60,0:03:05.10,RGZ_Main,Gi,0000,0000,0000,,We meet at last, huh?
+Dialogue: 0,0:03:05.38,0:03:08.60,RGZ_Main,Gi,0000,0000,0000,,Please keep working for the \Nbenefit of Nerima, okay?
+Dialogue: 0,0:03:08.60,0:03:10.12,RGZ_Main,Z,0000,0000,0000,,Right...
+Dialogue: 0,0:03:10.12,0:03:12.04,RGZ_Main,Z,0000,0000,0000,,Th-Thank you.
+Dialogue: 0,0:03:12.04,0:03:13.18,RGZ_Main,Gr,0000,0000,0000,,She looks happy.
+Dialogue: 0,0:03:13.18,0:03:15.93,RGZ_Main,Gl,0000,0000,0000,,Nobody ever compliments her, after all.
+Dialogue: 0,0:03:15.93,0:03:17.33,RGZ_Main,B,0000,0000,0000,,So? So?
+Dialogue: 0,0:03:17.33,0:03:18.61,RGZ_Main,B,0000,0000,0000,,Is there a reward?
+Dialogue: 0,0:03:18.61,0:03:20.26,RGZ_Main,B,0000,0000,0000,,Like a hundred years \Nworth of gift certificates
+Dialogue: 0,0:03:20.26,0:03:21.61,RGZ_Main,B,0000,0000,0000,,for a restaurant with an amazing view?
+Dialogue: 0,0:03:22.94,0:03:23.92,RGZ_Main,Gi,0000,0000,0000,,Don't be in such a hurry.
+Dialogue: 0,0:03:24.28,0:03:26.78,RGZ_Main,Gi,0000,0000,0000,,First, I'll give you your awards.
+Dialogue: 0,0:03:26.78,0:03:30.30,RGZ_Main,Gi,0000,0000,0000,,Oh, dear. Where did I put them?
+Dialogue: 0,0:03:31.28,0:03:33.97,RGZ_Main,Gi,0000,0000,0000,,Oh, they're right over there!
+Dialogue: 0,0:03:33.97,0:03:36.81,RGZ_Main,Gi,0000,0000,0000,,I'm sorry, could you go get them?
+Dialogue: 0,0:03:37.09,0:03:39.34,RGZ_Main,Gi,0000,0000,0000,,Eve-ry sin-gle one of you?
+Dialogue: 0,0:03:40.36,0:03:42.55,RGZ_Main,Gi,0000,0000,0000,,Why do we have to go get them?
+Dialogue: 0,0:03:42.55,0:03:43.66,RGZ_Main,Z,0000,0000,0000,,Who cares?
+Dialogue: 0,0:03:43.66,0:03:45.30,RGZ_Main,{Award,0000,0000,0000,,Let's just go get them.
+Dialogue: 0,0:03:44.34,0:03:46.05,award,{Award,0000,0000,0000,,Award \N{\fs24}Great!
+Dialogue: 0,0:03:46.37,0:03:47.20,RGZ_Main,{Award,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:47.20,0:03:48.17,RGZ_Main,{Award,0000,0000,0000,,They're heavy...
+Dialogue: 0,0:03:48.17,0:03:50.20,RGZ_Main,{Award,0000,0000,0000,,And they're glued together?
+Dialogue: 0,0:03:53.12,0:03:54.72,RGZ_Main,{Award,0000,0000,0000,,What is this?!
+Dialogue: 0,0:03:54.72,0:03:56.88,RGZ_Main,Gi,0000,0000,0000,,What's going on?
+Dialogue: 0,0:04:01.44,0:04:03.01,RGZ_Main,Z,0000,0000,0000,,Everybody!
+Dialogue: 0,0:04:04.74,0:04:08.62,RGZ_Main,Gi,0000,0000,0000,,Fools! Did you really \Nthink you'd get an award?
+Dialogue: 0,0:04:09.03,0:04:13.36,RGZ_Main,Gi,0000,0000,0000,,I called you here to beat \Nthe stuffing out of you
+Dialogue: 0,0:04:13.36,0:04:15.75,RGZ_Main,Gi,0000,0000,0000,,and kick you out of Nerima!
+Dialogue: 0,0:04:15.75,0:04:17.00,RGZ_Main,Z,0000,0000,0000,,What?
+Dialogue: 0,0:04:17.00,0:04:19.63,RGZ_Main,Gi,0000,0000,0000,,Kick us out? How can you be so selfish?!
+Dialogue: 0,0:04:19.63,0:04:21.14,RGZ_Main,Gi,0000,0000,0000,,I'm not being selfish.
+Dialogue: 0,0:04:21.14,0:04:23.62,RGZ_Main,Gi,0000,0000,0000,,This is the will of the people of Nerima.
+Dialogue: 0,0:04:23.62,0:04:25.57,RGZ_Main,Z,0000,0000,0000,,Do you have any proof?
+Dialogue: 0,0:04:25.57,0:04:26.34,RGZ_Main,Gi,0000,0000,0000,,Look.
+Dialogue: 0,0:04:26.34,0:04:31.49,RGZ_Main,Gi,0000,0000,0000,,I was elected on a platform of protecting \Nthe town and exiling the violence!
+Dialogue: 0,0:04:26.34,0:04:35.98,gilgil,Gi,0000,0000,0000,,Gilgil\N{\fs20\b1}Ganko
+Dialogue: 0,0:04:26.34,0:04:35.98,newnerima,Gi,0000,0000,0000,,A New Nerima!\NA Nerima You Can Live In!
+Dialogue: 0,0:04:26.34,0:04:35.98,violence,Gi,0000,0000,0000,,Violence
+Dialogue: 0,0:04:26.34,0:04:35.98,marmalade,Gi,0000,0000,0000,,For a Sweet and Better \NMarma Lade Government
+Dialogue: 0,0:04:31.49,0:04:34.90,RGZ_Main,Gi,0000,0000,0000,,In other words, the Robot Girls that \Ndestroy the city must be eliminated!
+Dialogue: 0,0:04:35.98,0:04:37.19,RGZ_Main,Z,0000,0000,0000,,Damn it!
+Dialogue: 0,0:04:37.19,0:04:39.97,RGZ_Main,Z,0000,0000,0000,,You're taking advantage of the fact \Nthat we don't have voting rights!
+Dialogue: 0,0:04:40.35,0:04:42.26,RGZ_Main,Gl,0000,0000,0000,,I'm an exchange student...
+Dialogue: 0,0:04:43.55,0:04:47.78,RGZ_Main,Gi,0000,0000,0000,,You really are just violent \Nlittle kids made of superalloy.
+Dialogue: 0,0:04:47.78,0:04:52.49,RGZ_Main,Gi,0000,0000,0000,,I can understand why Bong, Grangen, and \NPicudron were all beaten so easily!
+Dialogue: 0,0:04:52.49,0:04:53.58,RGZ_Main,Gi,0000,0000,0000,,Those names...
+Dialogue: 0,0:04:53.58,0:04:54.87,RGZ_Main,Gi,0000,0000,0000,,Are they foreign baseball players?
+Dialogue: 0,0:04:54.87,0:04:57.19,RGZ_Main,Gi,0000,0000,0000,,No! They're the guys we beat!
+Dialogue: 0,0:04:57.19,0:04:59.13,RGZ_Main,Z,0000,0000,0000,,Who are you?
+Dialogue: 0,0:04:59.13,0:05:02.18,RGZ_Main,Gi,0000,0000,0000,,I am a Damdomian from space!
+Dialogue: 0,0:05:02.18,0:05:05.01,RGZ_Main,Gi,0000,0000,0000,,But my heart is nice and warm.
+Dialogue: 0,0:05:06.84,0:05:08.88,RGZ_Main,Gi,0000,0000,0000,,The permanent honorary mayor of Nerima,
+Dialogue: 0,0:05:06.97,0:05:09.89,RGZ_Onscreen_Text,Gi,0000,0000,0000,,{\fad(273,270)}Super Space Beast Gigilgan Gilgil Ganko\N(VA: Mariko Kouda)
+Dialogue: 0,0:05:08.88,0:05:11.06,RGZ_Main,Gi,0000,0000,0000,,Gilgil Ganko!
+Dialogue: 0,0:05:11.06,0:05:12.96,RGZ_Main,Z,0000,0000,0000,,She's from space!
+Dialogue: 0,0:05:14.55,0:05:19.73,RGZ_Main,Gi,0000,0000,0000,,I'm doing all this to make Nerima a \Npeaceful place for its citizens to live!
+Dialogue: 0,0:05:19.73,0:05:22.07,RGZ_Main,Gi,0000,0000,0000,,Come forth, my authority!
+Dialogue: 0,0:05:33.26,0:05:34.70,RGZ_Main,Gu,0000,0000,0000,,What is that?
+Dialogue: 0,0:05:34.70,0:05:36.96,RGZ_Main,Gi,0000,0000,0000,,There's something on top \Nof the mayor's office!
+Dialogue: 0,0:05:38.21,0:05:39.71,RGZ_Main,Gu,0000,0000,0000,,That's coming from Nerima station!
+Dialogue: 0,0:05:39.71,0:05:41.21,RGZ_Main,Gu,0000,0000,0000,,Is that the mayor?
+Dialogue: 0,0:05:42.34,0:05:44.59,RGZ_Main,Gi,0000,0000,0000,,My beloved citizens!
+Dialogue: 0,0:05:44.59,0:05:50.48,RGZ_Main,Gi,0000,0000,0000,,I, your mayor, am going to get \Nrid of the violent little insects
+Dialogue: 0,0:05:50.48,0:05:53.19,RGZ_Main,Gi,0000,0000,0000,,that have plagued your city for far too long!
+Dialogue: 0,0:05:53.19,0:05:55.60,RGZ_Main,Gi,0000,0000,0000,,I call it "Nerima Banishment"!
+Dialogue: 0,0:05:53.47,0:05:55.60,banishment,,0000,0000,0000,,Nerima Banishment
+Dialogue: 0,0:05:56.64,0:05:57.88,RGZ_Main,Z,0000,0000,0000,,Let us out!
+Dialogue: 0,0:05:57.88,0:06:00.13,RGZ_Main,Z,0000,0000,0000,,Let us out, damn it!
+Dialogue: 0,0:06:01.18,0:06:06.32,RGZ_Main,Gi,0000,0000,0000,,If you insist, I'll banish you right now!
+Dialogue: 0,0:06:06.32,0:06:09.45,RGZ_Main,J,0000,0000,0000,,Oh, no! That's a \NBlack-Death-Bringing-Lightning-Shadow-Bullet!
+Dialogue: 0,0:06:09.45,0:06:10.82,RGZ_Main,Gi,0000,0000,0000,,How did you know the name?
+Dialogue: 0,0:06:10.82,0:06:12.91,RGZ_Main,Gi,0000,0000,0000,,She just made it up now.
+Dialogue: 0,0:06:13.81,0:06:14.93,RGZ_Main,J,0000,0000,0000,,It's also called—
+Dialogue: 0,0:06:14.93,0:06:17.04,RGZ_Main,Gi,0000,0000,0000,,Now's not the time for joking around!
+Dialogue: 0,0:06:17.30,0:06:19.42,RGZ_Main,Gi,0000,0000,0000,,Blow up!
+Dialogue: 0,0:06:19.42,0:06:21.75,RGZ_Main,Gi,0000,0000,0000,,For the sake of Nerima!
+Dialogue: 0,0:06:25.21,0:06:26.96,RGZ_Onscreen_Text,Gi,0000,0000,0000,,{\fs36}To be continued
+

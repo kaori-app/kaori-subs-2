@@ -1,0 +1,140 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Onscreen_Text,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,33,1
+Style: RGZ_Ep_Title,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00F0D487,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,20,1
+Style: RGZ_Ep_TitleB,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,480,13,33,1
+Style: RGZ_Main - Copy,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: photonic,Open Sans Semibold,42,&H00BB7C63,&H000000FF,&H00ECF1EF,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,13,13,20,1
+Style: gre-chan,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,267,13,33,1
+Style: grenda,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,300,33,1
+Style: thwap,Open Sans Semibold,42,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,27,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:45.02,0:01:47.64,RGZ_Ep_Title,,0000,0000,0000,,{\fad(1,430)}Here We Are! \NRobot Girls Z!
+Dialogue: 0,0:01:49.52,0:01:53.15,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(484,1)}Nerima Ward Ooizumi Academy Photonic District
+Dialogue: 0,0:01:57.51,0:01:59.70,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(252,270)}Mazinger Z: Z-chan \N(VA: Mariko Honda)
+Dialogue: 0,0:01:57.67,0:01:59.91,RGZ_Main - Copy,Z,0000,0000,0000,,Now you've done it, damn it!
+Dialogue: 0,0:01:59.80,0:02:01.99,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(256,266)}Boss Robot: Boss \N(VA: Ayana Taketatsu)
+Dialogue: 0,0:01:59.91,0:02:03.03,RGZ_Main - Copy,B,0000,0000,0000,,Let me into Team Z already!
+Dialogue: 0,0:02:03.37,0:02:05.88,RGZ_Main,Z,0000,0000,0000,,Shut up! We're full!
+Dialogue: 0,0:02:05.88,0:02:07.86,RGZ_Main,B,0000,0000,0000,,That's no fun!
+Dialogue: 0,0:02:07.86,0:02:08.83,RGZ_Main,Z,0000,0000,0000,,Die!
+Dialogue: 0,0:02:09.26,0:02:12.59,RGZ_Main,B,0000,0000,0000,,If you let me into Team Z I'd \Nbe the strongest, right? Right?
+Dialogue: 0,0:02:13.37,0:02:15.61,RGZ_Main,Z,0000,0000,0000,,Shut up, balloon-head!
+Dialogue: 0,0:02:20.67,0:02:22.55,RGZ_Main,Z,0000,0000,0000,,Take this!
+Dialogue: 0,0:02:24.56,0:02:26.02,RGZ_Main,B,0000,0000,0000,,You can't hit me!
+Dialogue: 0,0:02:26.02,0:02:27.22,photonic,B,0000,0000,0000,,Photonic A-
+Dialogue: 0,0:02:29.07,0:02:30.10,RGZ_Main,Z,0000,0000,0000,,Nice!
+Dialogue: 0,0:02:30.35,0:02:33.70,RGZ_Main,B,0000,0000,0000,,That's my eternal rival!
+Dialogue: 0,0:02:33.70,0:02:35.73,RGZ_Main,B,0000,0000,0000,,Not bad!
+Dialogue: 0,0:02:35.73,0:02:37.52,RGZ_Main,Z,0000,0000,0000,,I win again!
+Dialogue: 0,0:02:39.83,0:02:42.07,RGZ_Main,G,0000,0000,0000,,You guys are such good friends.
+Dialogue: 0,0:02:42.63,0:02:44.28,RGZ_Main,Z,0000,0000,0000,,Grenda-san! Gre-chan!
+Dialogue: 0,0:02:44.35,0:02:46.33,gre-chan,,0000,0000,0000,,{\fad(250,270)}Great Mazinger: Gre-chan \N(VA: Inori Minase)
+Dialogue: 0,0:02:44.66,0:02:46.23,RGZ_Main - Copy,GM,0000,0000,0000,,You two are the exact same.
+Dialogue: 0,0:02:46.23,0:02:49.46,RGZ_Main - Copy,G,0000,0000,0000,,They say conflict only occurs when \Nyou're both on the same level.
+Dialogue: 0,0:02:46.43,0:02:48.41,grenda,,0000,0000,0000,,{\fad(256,264)}Grendizer: Grenda-san \N(VA: Kazusa Aranami)
+Dialogue: 0,0:02:49.46,0:02:51.25,RGZ_Main,Z,0000,0000,0000,,We are not the same!
+Dialogue: 0,0:02:51.25,0:02:53.94,RGZ_Main,Z,0000,0000,0000,,And we are not friends!
+Dialogue: 0,0:02:54.61,0:02:56.60,RGZ_Main,B,0000,0000,0000,,Aww, you don't have to blush!
+Dialogue: 0,0:02:56.60,0:03:01.22,RGZ_Main,,0000,0000,0000,,Z-chan and me are each other's \Nbest friends and greatest rivals!
+Dialogue: 0,0:03:01.22,0:03:05.31,RGZ_Main,Z,0000,0000,0000,,I just said, you are not my friend!
+Dialogue: 0,0:03:06.88,0:03:10.05,RGZ_Main,Bo,0000,0000,0000,,Target confirmed. Mission start.
+Dialogue: 0,0:03:11.40,0:03:15.36,RGZ_Main,Z,0000,0000,0000,,You've been like this ever since preschool...
+Dialogue: 0,0:03:15.93,0:03:17.02,RGZ_Main,G,0000,0000,0000,,What was that?
+Dialogue: 0,0:03:17.02,0:03:18.56,RGZ_Main,GM,0000,0000,0000,,It sounded like a cannon...
+Dialogue: 0,0:03:24.23,0:03:25.62,RGZ_Main,M,0000,0000,0000,,What? What's going on?
+Dialogue: 0,0:03:28.28,0:03:32.16,RGZ_Main - Copy,Bo,0000,0000,0000,,Bong-bonga-bong! I'm Bong-chan, \Nthe Combined Girl!
+Dialogue: 0,0:03:28.49,0:03:31.49,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(280,260)}Combined Beast Bong: Combined Girl Bong \N(VA: Minami Takahashi)
+Dialogue: 0,0:03:32.16,0:03:33.80,RGZ_Main,Z,0000,0000,0000,,Bon-bon girl?
+Dialogue: 0,0:03:33.80,0:03:36.54,RGZ_Main,G,0000,0000,0000,,Oh, my! Pretty girls plus military!
+Dialogue: 0,0:03:36.54,0:03:38.25,RGZ_Main,GM,0000,0000,0000,,Trying to copy what's popular...
+Dialogue: 0,0:03:38.46,0:03:40.34,RGZ_Main,B,0000,0000,0000,,I have sighted the enemy!
+Dialogue: 0,0:03:40.34,0:03:41.77,RGZ_Main,B,0000,0000,0000,,Climbing Mt. Takao!
+Dialogue: 0,0:03:41.77,0:03:43.72,RGZ_Italics,B,0000,0000,0000,,Wipe them all out!
+Dialogue: 0,0:03:47.84,0:03:49.70,RGZ_Main,B,0000,0000,0000,,Moderate damage! Severe damage! Wipeout!
+Dialogue: 0,0:03:49.70,0:03:51.04,RGZ_Main,B,0000,0000,0000,,Oh, do we have someone sunk already?
+Dialogue: 0,0:03:51.04,0:03:53.51,RGZ_Main,B,0000,0000,0000,,Sunk, sunk, Nagai Go-down!
+Dialogue: 0,0:03:53.51,0:03:54.40,RGZ_Main,Go Nagai,0000,0000,0000,,Hi!
+Dialogue: 0,0:03:55.67,0:03:56.98,RGZ_Main,Z,0000,0000,0000,,We're not out of the game yet!
+Dialogue: 0,0:03:56.98,0:03:58.52,RGZ_Main,Z,0000,0000,0000,,Gre-chan! Grenda-san!
+Dialogue: 0,0:04:00.33,0:04:01.34,RGZ_Main,Z,0000,0000,0000,,Here we go!
+Dialogue: 0,0:04:01.34,0:04:02.17,RGZ_Main,Both,0000,0000,0000,,Right!
+Dialogue: 0,0:04:01.34,0:04:02.17,RGZ_Main,Both,0000,0000,0000,,Right!
+Dialogue: 0,0:04:02.17,0:04:03.03,RGZ_Main,B,0000,0000,0000,,Me, too!
+Dialogue: 0,0:04:03.03,0:04:04.78,RGZ_Main,Z,0000,0000,0000,,This has nothing to do with you!
+Dialogue: 0,0:04:05.16,0:04:07.11,RGZ_Main,Z,0000,0000,0000,,Pilder on!
+Dialogue: 0,0:04:13.84,0:04:15.50,RGZ_Main,All,0000,0000,0000,,Great Mazinger.
+Dialogue: 0,0:04:16.14,0:04:18.04,RGZ_Main,All,0000,0000,0000,,Grendaizer!
+Dialogue: 0,0:04:18.63,0:04:21.51,RGZ_Main,All,0000,0000,0000,,Mazinger Z!
+Dialogue: 0,0:04:23.40,0:04:29.76,RGZ_Main,All,0000,0000,0000,,We are Robot Girls Team Z!
+Dialogue: 0,0:04:29.76,0:04:31.35,RGZ_Main,Z,0000,0000,0000,,Give it up!
+Dialogue: 0,0:04:31.35,0:04:33.77,RGZ_Italics,Z,0000,0000,0000,,Rocket punch!
+Dialogue: 0,0:04:35.43,0:04:36.35,RGZ_Main,Z,0000,0000,0000,,I got her!
+Dialogue: 0,0:04:41.75,0:04:43.51,RGZ_Main,Bong,0000,0000,0000,,I have combined!
+Dialogue: 0,0:04:43.51,0:04:44.46,RGZ_Main,Z,0000,0000,0000,,What?
+Dialogue: 0,0:04:44.46,0:04:46.07,RGZ_Main,GM,0000,0000,0000,,She's just changing clothes quickly...
+Dialogue: 0,0:04:46.74,0:04:48.47,RGZ_Italics,Bong,0000,0000,0000,,Cat! Cat! Cat!
+Dialogue: 0,0:04:48.47,0:04:50.37,RGZ_Italics,Z,0000,0000,0000,,Photonic Barrier!
+Dialogue: 0,0:04:52.12,0:04:53.58,RGZ_Main,Bong,0000,0000,0000,,Defenses confirmed.
+Dialogue: 0,0:04:54.29,0:04:56.83,RGZ_Main,B,0000,0000,0000,,We can't fight this girl!
+Dialogue: 0,0:04:56.83,0:04:59.17,RGZ_Main,Bong,0000,0000,0000,,Give me the glory of victory!
+Dialogue: 0,0:05:03.48,0:05:05.13,RGZ_Main,Z,0000,0000,0000,,Boss!
+Dialogue: 0,0:05:05.59,0:05:06.97,RGZ_Italics,R,0000,0000,0000,,Drill Arm!
+Dialogue: 0,0:05:10.60,0:05:11.47,RGZ_Main,Z,0000,0000,0000,,What?
+Dialogue: 0,0:05:14.93,0:05:17.84,RGZ_Main,L,0000,0000,0000,,There is nothing my spear, \NKomatsubara, cannot pierce!
+Dialogue: 0,0:05:17.96,0:05:20.13,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(252,260)}Getter Liger Liger-sama \N(VA: Sayuri Yahagi)
+Dialogue: 0,0:05:18.52,0:05:20.40,RGZ_Main - Copy,L,0000,0000,0000,,Are you okay, everyone?
+Dialogue: 0,0:05:21.02,0:05:21.82,RGZ_Main,GM,0000,0000,0000,,Who's that?
+Dialogue: 0,0:05:22.73,0:05:25.15,RGZ_Main,Bong,0000,0000,0000,,Enemy reinforcements confirmed. So I'll...
+Dialogue: 0,0:05:27.43,0:05:29.90,thwap,Bong,0000,0000,0000,,THWAPAWHACK
+Dialogue: 0,0:05:27.48,0:05:29.48,RGZ_Italics,L,0000,0000,0000,,Sliding!
+Dialogue: 0,0:05:30.72,0:05:33.66,RGZ_Main,Bo,0000,0000,0000,,A swing as good as Yamamoto \NKouji in his prime?
+Dialogue: 0,0:05:38.94,0:05:42.25,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(252,260)}Getter Poseidon: Pon-chan \N(VA: Misaki Kuno)
+Dialogue: 0,0:05:39.45,0:05:41.12,RGZ_Main - Copy,Po,0000,0000,0000,,Whatch'all doin'?
+Dialogue: 0,0:05:41.12,0:05:43.05,RGZ_Main - Copy,Po,0000,0000,0000,,Play sum baseball with me!
+Dialogue: 0,0:05:43.05,0:05:45.17,RGZ_Main,G,0000,0000,0000,,Oh, my. Another one?
+Dialogue: 0,0:05:48.48,0:05:50.02,RGZ_Main,BM,0000,0000,0000,,They've got me outnumbered.
+Dialogue: 0,0:05:50.02,0:05:51.55,RGZ_Main,BM,0000,0000,0000,,How cowardly!
+Dialogue: 0,0:05:51.55,0:05:54.72,RGZ_Main,BM,0000,0000,0000,,Recover all parts and recombine!
+Dialogue: 0,0:05:55.02,0:05:55.85,RGZ_Main,Both,0000,0000,0000,,I won't let you!
+Dialogue: 0,0:05:55.85,0:05:57.10,RGZ_Italics,Both,0000,0000,0000,,Chain attack! Finger Net!
+Dialogue: 0,0:06:00.47,0:06:02.25,RGZ_Main,L,0000,0000,0000,,Okay, it's your turn now!
+Dialogue: 0,0:06:04.50,0:06:06.52,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(260,260)}Getter Dragon: Ge-cchan \N(VA: Maaya Uchida)
+Dialogue: 0,0:06:04.57,0:06:06.68,RGZ_Main - Copy,D,0000,0000,0000,,Here I am!
+Dialogue: 0,0:06:06.68,0:06:07.64,RGZ_Main,All,0000,0000,0000,,That...
+Dialogue: 0,0:06:07.64,0:06:08.56,RGZ_Main,All,0000,0000,0000,,can't be...
+Dialogue: 0,0:06:08.56,0:06:09.53,RGZ_Main,All,0000,0000,0000,,Ge-cchan-san!
+Dialogue: 0,0:06:09.53,0:06:12.62,RGZ_Italics,D,0000,0000,0000,,Double Tomahawk Boomerang!
+Dialogue: 0,0:06:14.20,0:06:16.83,RGZ_Main,BO,0000,0000,0000,,Strategic withdrawal!
+Dialogue: 0,0:06:19.96,0:06:23.21,RGZ_Main,All,0000,0000,0000,,We are the new Team G!
+Dialogue: 0,0:06:24.92,0:06:26.85,RGZ_Main,Z,0000,0000,0000,,New Team G?
+Dialogue: 0,0:06:26.85,0:06:28.80,RGZ_Main,G,0000,0000,0000,,They've got new members.
+Dialogue: 0,0:06:28.80,0:06:32.02,RGZ_Main,GR,0000,0000,0000,,What happened to that weird older \Nlady that was there before?
+Dialogue: 0,0:06:32.02,0:06:34.60,RGZ_Main,G,0000,0000,0000,,She was a little old to be called a girl...
+Dialogue: 0,0:06:36.06,0:06:39.94,RGZ_Main,D,0000,0000,0000,,We're ten times more powerful \Nthan we were before.
+Dialogue: 0,0:06:40.20,0:06:42.55,RGZ_Main,B,0000,0000,0000,,You're so cool!
+Dialogue: 0,0:06:42.55,0:06:45.52,RGZ_Main,B,0000,0000,0000,,Maybe I'll cheat on Z-chan \Nand join this team instead!
+Dialogue: 0,0:06:45.52,0:06:47.57,RGZ_Main,Z,0000,0000,0000,,Sure thing. You can have her.
+Dialogue: 0,0:06:48.04,0:06:49.61,RGZ_Main,D,0000,0000,0000,,We don't need that thing.
+Dialogue: 0,0:06:50.14,0:06:51.53,RGZ_Main,B,0000,0000,0000,,That's so mean!
+Dialogue: 0,0:06:51.53,0:06:54.85,RGZ_Main,B,0000,0000,0000,,I knew Team Z is the only team for me!
+Dialogue: 0,0:06:54.85,0:06:56.20,RGZ_Main,Z,0000,0000,0000,,Shut up!
+Dialogue: 0,0:06:56.98,0:06:58.21,RGZ_Main,B,0000,0000,0000,,That's so mean!
+Dialogue: 0,0:06:59.52,0:07:01.48,RGZ_Main,GM,0000,0000,0000,,They really are a lot alike.
+Dialogue: 0,0:07:01.89,0:07:07.62,RGZ_Main,G,0000,0000,0000,,Anyway, where did that toy girl come from?
+

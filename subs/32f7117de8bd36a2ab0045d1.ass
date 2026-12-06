@@ -1,0 +1,151 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Flashback_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: RGZ_Onscreen_Text,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,33,1
+Style: RGZ_Ep_Title,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,20,1
+Style: RGZ_Ep_TitleB,Open Sans Semibold,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,480,13,33,1
+Style: festival_01:47,Open Sans Semibold,36,&H00DE9DEA,&H000000FF,&H0067EFED,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,13,13,27,1
+Style: waiting_01:52,Open Sans Semibold,36,&H00333635,&H000000FF,&H00F6F6F6,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,13,13,27,1
+Style: teamZ,Open Sans Semibold,36,&H00282E2E,&H000000FF,&H00EEF3F2,&H00000000,1,0,0,0,100,100,0,0,1,3,0,5,13,13,13,1
+Style: roster,Open Sans Semibold,30,&H00262724,&H000000FF,&H00F2F4F3,&H00000000,0,0,0,0,100,100,0,0,1,3,0,3,13,107,40,1
+Style: RGZ_Onscreen_Text_Left,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,427,33,1
+Style: RGZ_Onscreen_Text_Right,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,427,13,33,1
+Style: enteringteams,Open Sans Semibold,36,&H003B42EF,&H000000FF,&H0068D2E7,&H00F8F7F3,1,0,0,0,100,100,0,0,1,2,4,8,13,13,27,1
+Style: teamZ - Copy,Open Sans Semibold,36,&H004D4F4F,&H000000FF,&H00EEF3F2,&H00000000,1,0,0,0,100,100,0,0,1,3,0,9,13,133,133,1
+Style: teamG,Open Sans Semibold,36,&H004D4F4F,&H000000FF,&H00EEF3F2,&H00000000,1,0,0,0,100,100,0,0,1,3,0,1,133,13,160,1
+Style: getterrobogou,Open Sans Semibold,36,&H001F14E1,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,13,13,27,1
+Style: gaiking,Open Sans Semibold,36,&H00150CDA,&H000000FF,&H007ECDE5,&H001C1E2F,1,0,0,0,100,100,0,0,1,2,2,2,13,13,107,1
+Style: getroG,Open Sans Semibold,36,&H00160AE9,&H000000FF,&H000C1573,&H00000000,1,0,0,0,100,100,0,0,1,2,2,8,13,13,27,1
+Style: BossRobot,Open Sans Semibold,36,&H00101AEB,&H000000FF,&H0012B0EB,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,13,13,27,1
+Style: strongestteam,Open Sans Semibold,33,&H00332520,&H000000FF,&H00F0F3F1,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,13,13,27,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:45.25,0:01:47.23,RGZ_Ep_Title,,0000,0000,0000,,Decide! \NWho is the Strongest Robot Girl?
+Dialogue: 0,0:01:47.23,0:01:50.19,festival_01:47,,0000,0000,0000,,The First {\c&H7D5CE7&}Robot Girls {\c&HB2DB39&}Festival
+Dialogue: 0,0:01:52.56,0:01:53.82,teamZ,,0000,0000,0000,,Team Z
+Dialogue: 0,0:01:52.56,0:01:53.82,roster,,0000,0000,0000,,Z-Sama\NGreat-Sama\NGlenda-Sama
+Dialogue: 0,0:01:52.56,0:01:53.82,waiting_01:52,,0000,0000,0000,,Waiting Room
+Dialogue: 0,0:01:54.09,0:01:57.10,RGZ_Main,Z,0000,0000,0000,,We're the ones everybody thinks \Nof when you think of Robot Girls!
+Dialogue: 0,0:01:57.10,0:01:59.86,RGZ_Main,Z,0000,0000,0000,,What do you mean you're \Npicking the strongest now?!
+Dialogue: 0,0:01:59.93,0:02:02.81,RGZ_Onscreen_Text_Left,,0000,0000,0000,,{\fad(251,251)}Grendaizer: Glenda-san \N(VA: Kazusa Aranami)
+Dialogue: 0,0:02:00.27,0:02:03.05,RGZ_Main,Gl,0000,0000,0000,,Well, it looks like there are \Na lot more teams nowadays.
+Dialogue: 0,0:02:02.97,0:02:06.07,RGZ_Onscreen_Text_Right,,0000,0000,0000,,{\fad(251,251)}Great Mazinger: Grey-chan \N(VA: Inori Minase)
+Dialogue: 0,0:02:03.05,0:02:06.33,RGZ_Main,Gr,0000,0000,0000,,And so now Nerima District \Nis even holding a festival.
+Dialogue: 0,0:02:06.33,0:02:08.90,RGZ_Main,,0000,0000,0000,,Oh?
+Dialogue: 0,0:02:07.25,0:02:08.62,enteringteams,Gr,0000,0000,0000,,{\fad(1,250)}Entering Teams
+Dialogue: 0,0:02:07.25,0:02:09.12,teamZ - Copy,Gr,0000,0000,0000,,Team Z
+Dialogue: 0,0:02:07.25,0:02:09.42,teamG,Gr,0000,0000,0000,,Team G
+Dialogue: 0,0:02:08.90,0:02:11.71,RGZ_Main,Gr,0000,0000,0000,,Team... I can't read that.
+Dialogue: 0,0:02:09.12,0:02:11.71,teamZ - Copy,Gr,0000,0000,0000,,Team LOD
+Dialogue: 0,0:02:09.42,0:02:11.71,teamG,Gr,0000,0000,0000,,Team Gou
+Dialogue: 0,0:02:11.71,0:02:13.31,RGZ_Main,Z,0000,0000,0000,,Fine by me!
+Dialogue: 0,0:02:11.86,0:02:16.33,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(250,250)}Mazinger Z: Z-chan \N(VA: Mariko Honda)
+Dialogue: 0,0:02:13.31,0:02:14.91,RGZ_Main,Z,0000,0000,0000,,If you want to decide who the strongest is,
+Dialogue: 0,0:02:14.91,0:02:16.71,RGZ_Main,Z,0000,0000,0000,,I'll just destroy them all.
+Dialogue: 0,0:02:17.81,0:02:22.72,RGZ_Main,Gi,0000,0000,0000,,Oh, my... Your mind is still \Nstuck in the early stone age.
+Dialogue: 0,0:02:22.78,0:02:26.43,RGZ_Onscreen_Text_Left,,0000,0000,0000,,{\fad(257,264)}Getter Liger Liger-sama \N(VA: Sayuri Yahagi)
+Dialogue: 0,0:02:22.78,0:02:26.43,RGZ_Onscreen_Text_Right,,0000,0000,0000,,{\fad(257,264)}Getter Dragon: Ge-cchan \N(VA: Maaya Uchida)
+Dialogue: 0,0:02:23.01,0:02:24.58,RGZ_Main,,0000,0000,0000,,This isn't a battle.
+Dialogue: 0,0:02:24.58,0:02:26.75,RGZ_Main,,0000,0000,0000,,It's a performance competition.
+Dialogue: 0,0:02:27.08,0:02:29.69,RGZ_Onscreen_Text_Right,,0000,0000,0000,,{\fad(252,271)}Getter Poseidon: Pon-chan \N(VA: Misaki Kuno)
+Dialogue: 0,0:02:27.23,0:02:30.22,RGZ_Main,,0000,0000,0000,,And that means Team G is number 1!
+Dialogue: 0,0:02:30.22,0:02:32.03,RGZ_Main,Gl,0000,0000,0000,,Oh my! How provocative.
+Dialogue: 0,0:02:32.35,0:02:34.48,RGZ_Main,Gr,0000,0000,0000,,I don't really care.
+Dialogue: 0,0:02:34.77,0:02:40.09,RGZ_Main,Gi,0000,0000,0000,,Well, you just sit back and \Nwatch us steal the spotlight!
+Dialogue: 0,0:02:40.09,0:02:41.14,RGZ_Main,H,0000,0000,0000,,Not happening!
+Dialogue: 0,0:02:41.80,0:02:44.98,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(256,254)}Jin Hayato: Hayato\N(VA: Takemoto Eiji)
+Dialogue: 0,0:02:41.95,0:02:45.20,RGZ_Main,H,0000,0000,0000,,The age of Team Z and Team G is over.
+Dialogue: 0,0:02:45.20,0:02:47.98,RGZ_Main,Z,0000,0000,0000,,Have a rocket punch to the crotch!
+Dialogue: 0,0:02:51.45,0:02:53.77,RGZ_Main,Gi,0000,0000,0000,,You're... Hayato?
+Dialogue: 0,0:02:53.77,0:02:55.74,RGZ_Main,Gi,0000,0000,0000,,I thought you went back \Nto your parents' house!
+Dialogue: 0,0:02:57.35,0:03:01.87,RGZ_Main,Gi,0000,0000,0000,,More importantly, what the hell do \Nyou mean the era of Team G is over?
+Dialogue: 0,0:03:01.87,0:03:02.93,RGZ_Main,Gi,0000,0000,0000,,What on Earth...
+Dialogue: 0,0:03:04.25,0:03:08.43,RGZ_Main,H,0000,0000,0000,,Listen to those cheers!
+Dialogue: 0,0:03:08.90,0:03:12.19,RGZ_Main,Gi,0000,0000,0000,,Hey there! We're Team Gou!
+Dialogue: 0,0:03:12.64,0:03:15.09,RGZ_Main,Gi,0000,0000,0000,,I'm Gou-chan, the leader!
+Dialogue: 0,0:03:13.75,0:03:16.55,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(255,1)}Getter Gou: Gou-chan\N(VA: Mikami Shiori
+Dialogue: 0,0:03:15.09,0:03:16.57,RGZ_Main,,0000,0000,0000,,Nice to meet you!
+Dialogue: 0,0:03:17.46,0:03:23.07,RGZ_Main,,0000,0000,0000,,I'm sure I haven't met some \Nof you, but... I'm Shou.
+Dialogue: 0,0:03:20.26,0:03:23.06,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(251,1)}Getter Shou: Shou-chan \N(VA: Hirayama Emi)
+Dialogue: 0,0:03:23.48,0:03:25.41,RGZ_Main,,0000,0000,0000,,Hi! I'm Gai!
+Dialogue: 0,0:03:25.41,0:03:28.33,RGZ_Main,,0000,0000,0000,,Call me Lady Gai, everyone!
+Dialogue: 0,0:03:25.51,0:03:28.33,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(257,1)}Getter Gai: Lady Gai\N(VA: Ozawa Ari)
+Dialogue: 0,0:03:28.69,0:03:31.48,RGZ_Main,,0000,0000,0000,,We want to make our hearts become one,
+Dialogue: 0,0:03:32.20,0:03:34.79,RGZ_Main,,0000,0000,0000,,and be friends with you!
+Dialogue: 0,0:03:34.73,0:03:36.34,getterrobogou,,0000,0000,0000,,Getter Robo Go{\c&HB1733E&}u
+Dialogue: 0,0:03:39.28,0:03:41.51,RGZ_Main,,0000,0000,0000,,There are still more of us!
+Dialogue: 0,0:03:44.91,0:03:47.38,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(251,1)}Triple Gaiking: Triple Gai-Chan \N(VA: Takaoka Kaori)
+Dialogue: 0,0:03:45.18,0:03:47.39,RGZ_Main,,0000,0000,0000,,Gaiking, go!
+Dialogue: 0,0:03:47.70,0:03:50.51,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(256,1)}Raiking: Rai-cchi \N(VA: Nitta Emi)
+Dialogue: 0,0:03:47.72,0:03:50.52,RGZ_Main,,0000,0000,0000,,Raiking, Skull Hawken!
+Dialogue: 0,0:03:50.95,0:03:54.51,RGZ_Onscreen_Text,,0000,0000,0000,,{\fad(217,1)}Balking: Baru-chan \N(VA: Oozora Naomi)
+Dialogue: 0,0:03:51.35,0:03:53.93,RGZ_Main,,0000,0000,0000,,Balking, Hydolute cannon!
+Dialogue: 0,0:03:53.93,0:03:54.52,RGZ_Main,,0000,0000,0000,,Bal!
+Dialogue: 0,0:03:54.52,0:03:56.70,RGZ_Main,,0000,0000,0000,,Burn bright, hearts of justice!
+Dialogue: 0,0:03:56.70,0:04:01.32,RGZ_Main,,0000,0000,0000,,We're Team L O D!
+Dialogue: 0,0:04:01.69,0:04:03.45,gaiking,,0000,0000,0000,,Gaiking
+Dialogue: 0,0:04:07.06,0:04:08.15,RGZ_Main,Z,0000,0000,0000,,Damn it!
+Dialogue: 0,0:04:08.15,0:04:09.42,RGZ_Main,Z,0000,0000,0000,,Fine, then!
+Dialogue: 0,0:04:09.42,0:04:10.99,RGZ_Main,Z,0000,0000,0000,,Let's go, you two!
+Dialogue: 0,0:04:16.23,0:04:18.33,RGZ_Main,Gi,0000,0000,0000,,Hey, wait!
+Dialogue: 0,0:04:25.13,0:04:27.97,RGZ_Main,Gi,0000,0000,0000,,You're pretty popular \Nfor a team of new girls!
+Dialogue: 0,0:04:29.36,0:04:32.41,RGZ_Main,Gi,0000,0000,0000,,Looks like our local supporters \Ncame from Setouchi for us!
+Dialogue: 0,0:04:32.41,0:04:34.96,RGZ_Main,Gi,0000,0000,0000,,I'm embarrassed...
+Dialogue: 0,0:04:34.96,0:04:37.61,RGZ_Main,Gi,0000,0000,0000,,Hayato-niichan told me to do this, but...
+Dialogue: 0,0:04:37.61,0:04:39.28,RGZ_Main,Gi,0000,0000,0000,,You're cute, Shou-chan,
+Dialogue: 0,0:04:39.28,0:04:40.95,RGZ_Main,Gi,0000,0000,0000,,so you need to give them a bit more service!
+Dialogue: 0,0:04:42.32,0:04:44.07,RGZ_Main,Z,0000,0000,0000,,Hold it!
+Dialogue: 0,0:04:44.07,0:04:48.86,RGZ_Main,Z,0000,0000,0000,,The Nerima police may be okay with you \Ngetting all the applause without us,
+Dialogue: 0,0:04:48.86,0:04:50.83,RGZ_Main,Z,0000,0000,0000,,but the anime police won't!
+Dialogue: 0,0:04:51.14,0:04:53.22,RGZ_Main,Gi,0000,0000,0000,,There you are, iron-head!
+Dialogue: 0,0:04:53.49,0:04:55.50,RGZ_Main,Gi,0000,0000,0000,,Huh? Are you entered in this, too?
+Dialogue: 0,0:04:55.50,0:04:57.14,RGZ_Main,Z,0000,0000,0000,,What?
+Dialogue: 0,0:04:57.14,0:05:00.02,RGZ_Main,Z,0000,0000,0000,,You've never heard of Team Z?
+Dialogue: 0,0:05:00.02,0:05:01.67,RGZ_Main,Z,0000,0000,0000,,Then I'll tell you!
+Dialogue: 0,0:05:01.67,0:05:03.38,RGZ_Main,Z,0000,0000,0000,,The invincible—
+Dialogue: 0,0:05:03.94,0:05:06.38,RGZ_Main,Gi,0000,0000,0000,,Young lives burning bright!
+Dialogue: 0,0:05:07.05,0:05:09.26,RGZ_Main,Gi,0000,0000,0000,,Getter spark, high in the sky!
+Dialogue: 0,0:05:09.63,0:05:12.68,RGZ_Main,Gi,0000,0000,0000,,Did you see them combine? Getter guts!
+Dialogue: 0,0:05:12.93,0:05:15.89,RGZ_Main,Gi,0000,0000,0000,,We are the new Team G!
+Dialogue: 0,0:05:16.96,0:05:18.42,getroG,Gi,0000,0000,0000,,Getter {\c&H13EEF3&}Robo {\c&H622CDB&}G
+Dialogue: 0,0:05:18.50,0:05:20.44,RGZ_Main,H,0000,0000,0000,,My lady!
+Dialogue: 0,0:05:20.59,0:05:21.49,RGZ_Main,Z,0000,0000,0000,,Damn it!
+Dialogue: 0,0:05:21.49,0:05:25.09,RGZ_Main,Z,0000,0000,0000,,We've got invincible power, too!
+Dialogue: 0,0:05:25.63,0:05:27.65,RGZ_Main,B,0000,0000,0000,,Jan-ja-jan!
+Dialogue: 0,0:05:27.93,0:05:33.04,RGZ_Main,B,0000,0000,0000,,It's me, Boss Robot, \Nthe last of the Robot Girls!
+Dialogue: 0,0:05:32.06,0:05:33.02,BossRobot,B,0000,0000,0000,,Boss Robot
+Dialogue: 0,0:05:33.04,0:05:34.49,RGZ_Main,Z,0000,0000,0000,,Her!
+Dialogue: 0,0:05:46.19,0:05:48.54,RGZ_Onscreen_Text_Left,,0000,0000,0000,,{\fad(259,256)}Boss Robot: Boss \N(VA: Taketatsu Ayana)
+Dialogue: 0,0:05:46.45,0:05:49.06,RGZ_Main,,0000,0000,0000,,Hey, boss! What the hell \Ndo you think you're doing?
+Dialogue: 0,0:05:50.72,0:05:52.39,RGZ_Main,Gi,0000,0000,0000,,Everybody, run!
+Dialogue: 0,0:05:59.81,0:06:04.53,RGZ_Main,Gu,0000,0000,0000,,And now a word from our \Nsponsor, the District Mayor.
+Dialogue: 0,0:06:04.87,0:06:06.97,RGZ_Main,Gu,0000,0000,0000,,If like, you all made a team,
+Dialogue: 0,0:06:06.76,0:06:12.48,strongestteam,Gu,0000,0000,0000,,Born! \NThe Strongest Team\NNRM 12
+Dialogue: 0,0:06:06.97,0:06:09.46,RGZ_Main,,0000,0000,0000,,instead of deciding who the strongest \Nwas, that'd be like, badass, right?
+Dialogue: 0,0:06:09.46,0:06:10.51,RGZ_Main,Gu,0000,0000,0000,,He says.
+Dialogue: 0,0:06:13.23,0:06:14.49,RGZ_Main,gi,0000,0000,0000,,What?
+Dialogue: 0,0:06:14.49,0:06:16.85,RGZ_Main,gi,0000,0000,0000,,Then what was the point of all this?
+Dialogue: 0,0:06:16.85,0:06:18.11,RGZ_Main,gi,0000,0000,0000,,It doesn't matter, I guess.
+Dialogue: 0,0:06:18.11,0:06:19.78,RGZ_Main,gi,0000,0000,0000,,Let's all be friends!
+Dialogue: 0,0:06:20.36,0:06:22.92,RGZ_Main,gi,0000,0000,0000,,An idol's always ready to collaborate!
+Dialogue: 0,0:06:22.92,0:06:25.00,RGZ_Main,gi,0000,0000,0000,,It's great that we're all the strongest!
+Dialogue: 0,0:06:29.15,0:06:30.76,RGZ_Main,gi,0000,0000,0000,,The strongest?
+Dialogue: 0,0:06:30.76,0:06:33.72,RGZ_Main,gi,0000,0000,0000,,What? That's kind of lame, isn't it?
+Dialogue: 0,0:06:33.99,0:06:37.81,RGZ_Main,gi,0000,0000,0000,,You guys think you know what it means...
+Dialogue: 0,0:06:37.98,0:06:41.19,RGZ_Main,gi,0000,0000,0000,,to be the strongest?!
+Dialogue: 0,0:06:39.58,0:06:41.18,RGZ_Ep_Title,gi,0000,0000,0000,,To Be Continued
+Dialogue: 0,0:06:54.42,0:06:56.42,RGZ_Main,,0000,0000,0000,,
+
