@@ -1,0 +1,450 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+ScaledBorderAndShadow: No
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,22,&H00EEFDFF,&H0300FFFF,&H000C005A,&H4B000000,0,0,0,0,100,100,0,0,1,3.8,3.8,2,16,16,16,1
+
+[Events]
+Format: Layer, Start, End, Style, Actor, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.49,0:00:07.73,Default,,0,0,0,,Kirari hikaru yume wo\Ntaisetsu ni dakishimete,
+Dialogue: 0,0:00:07.73,0:00:08.20,Default,,0,0,0,,~~ Keitaro ~~\NKirari hikaru yume wo\Ntaisetsu ni dakishimete,
+Dialogue: 0,0:00:08.20,0:00:11.70,Default,,0,0,0,,~~ Keitaro ~~\Nippozutsu aruite ikou,\Nashita e to.
+Dialogue: 0,0:00:11.70,0:00:15.33,Default,,0,0,0,,ippozutsu aruite ikou,\Nashita e to.
+Dialogue: 0,0:00:19.54,0:00:24.81,Default,,0,0,0,,Ah, irotoridori no machi ni,
+Dialogue: 0,0:00:25.45,0:00:31.01,Default,,0,0,0,,ah, egao de aisatsu shite\Nhashiri dasu.
+Dialogue: 0,0:00:31.19,0:00:38.85,Default,,0,0,0,,Moshimo fukitsukeru\Nkaze ga tsumetakkutemo,
+Dialogue: 0,0:00:39.06,0:00:43.66,Default,,0,0,0,,omoikkiri ketobashi\Npatto tobikoeruno.
+Dialogue: 0,0:00:45.00,0:00:52.77,Default,,0,0,0,,Kirari hikaru ima wo\Ntaisetsu ni dakishimete,
+Dialogue: 0,0:00:52.81,0:00:57.18,Default,,0,0,0,,subete ga\Nsutekina takaramono!
+Dialogue: 0,0:00:57.28,0:01:01.87,Default,,0,0,0,,Kibou terasu taiyo...
+Dialogue: 0,0:01:01.95,0:01:04.88,Default,,0,0,0,,...itsumademo kokoro ni,
+Dialogue: 0,0:01:05.29,0:01:12.06,Default,,0,0,0,,ippozutsu aruite ikou,\Nashita e to.
+Dialogue: 0,0:01:30.51,0:01:32.50,Default,,0,0,0,,Manager:\NKeitaro Urashima
+Dialogue: 0,0:01:35.78,0:01:37.84,Default,,0,0,0,,W-What's this all about?!
+Dialogue: 0,0:01:41.02,0:01:45.72,Default,,0,0,0,,My, Keitaro's all grown up, buying\Noh so exciting gifts like this for just us...!
+Dialogue: 0,0:01:45.93,0:01:47.90,Default,,0,0,0,,All grown up?\NDoes that mean...?
+Dialogue: 0,0:01:47.93,0:01:49.76,Default,,0,0,0,,Oh, so that's what it means?
+Dialogue: 0,0:01:49.86,0:01:51.92,Default,,0,0,0,,Urashima, you dog!
+Dialogue: 0,0:01:51.97,0:01:53.90,Default,,0,0,0,,No, you have it all wrong!
+Dialogue: 0,0:01:53.94,0:01:56.67,Default,,0,0,0,,This is the stuff I got for you.\NIt's over here.
+Dialogue: 0,0:01:57.07,0:01:58.30,Default,,0,0,0,,Hey, where'd it go?
+Dialogue: 0,0:01:58.41,0:01:59.70,Default,,0,0,0,,Is this it? Or this?
+Dialogue: 0,0:02:00.04,0:02:03.88,Default,,0,0,0,,Mr. Seta asked me to give\Nthat underwear to Ms. Haruka.
+Dialogue: 0,0:02:04.18,0:02:07.20,Default,,0,0,0,,You've gotta believe me!\NWon't you? Please?
+Dialogue: 0,0:02:08.65,0:02:09.88,Default,,0,0,0,,Narusegawa...?
+Dialogue: 0,0:02:12.59,0:02:14.56,Default,,0,0,0,,Huh? Where'd Narusegawa go?
+Dialogue: 0,0:02:17.89,0:02:20.19,Default,,0,0,0,,So, what's this about\Nthat idiot Seta?
+Dialogue: 0,0:02:20.63,0:02:24.22,Default,,0,0,0,,Oh, right! He he told me\Nto give this to--
+Dialogue: 0,0:02:29.57,0:02:30.70,Default,,0,0,0,,Mr. Urashima--!
+Dialogue: 0,0:02:32.71,0:02:35.30,Default,,0,0,0,,Please, you must\Nstay strong, my big brother.
+Dialogue: 0,0:02:41.52,0:02:43.64,Default,,0,0,0,,Oh, are you a new resident?
+Dialogue: 0,0:02:43.72,0:02:45.38,Default,,0,0,0,,I'm sorry for being so slow\Nto introduce myself.
+Dialogue: 0,0:02:45.42,0:02:46.89,Default,,0,0,0,,My name is Urashima.
+Dialogue: 0,0:02:48.12,0:02:49.45,Default,,0,0,0,,What are you\Ntalking about?
+Dialogue: 0,0:02:49.49,0:02:51.05,Default,,0,0,0,,That's your younger\Nsister, {\i1}Kanako!{\i0}
+Dialogue: 0,0:02:51.39,0:02:53.55,Default,,0,0,0,,Huh? Younger sister?
+Dialogue: 0,0:02:54.06,0:02:55.89,Default,,0,0,0,,Ka-{\i1}Kanako?!{\i0}
+Dialogue: 0,0:03:04.17,0:03:06.54,Default,,0,0,0,,Big brother...
+Dialogue: 0,0:03:07.58,0:03:12.44,Default,,0,0,0,,K-Kanako... {\i1}Really?{\i0}\NWhy are you here?
+Dialogue: 0,0:03:13.98,0:03:15.31,Default,,0,0,0,,It has been a long time.
+Dialogue: 0,0:03:15.85,0:03:18.48,Default,,0,0,0,,Well, you haven't seen each\Nother for quite a while.
+Dialogue: 0,0:03:18.52,0:03:21.42,Default,,0,0,0,,She's been traveling around with\Ngrandma for a while, apparently.
+Dialogue: 0,0:03:21.56,0:03:25.55,Default,,0,0,0,,Yeah, that's right.\NSo, what are you doing now?
+Dialogue: 0,0:03:28.16,0:03:33.16,Default,,0,0,0,,Well... While you were gone,\NI tried to act as manager here...
+Dialogue: 0,0:03:33.27,0:03:35.74,Default,,0,0,0,,Wow, hey, thanks.\NTough work, huh?
+Dialogue: 0,0:03:35.77,0:03:38.33,Default,,0,0,0,,And I'm all grown up now.
+Dialogue: 0,0:03:39.44,0:03:42.67,Default,,0,0,0,,So could you fulfill that\Npromise you made...
+Dialogue: 0,0:03:43.78,0:03:44.77,Default,,0,0,0,,Promise...?
+Dialogue: 0,0:03:45.21,0:03:46.54,Default,,0,0,0,,Oh, {\i1}that{\i0} one?
+Dialogue: 0,0:03:47.82,0:03:50.05,Default,,0,0,0,,I promised I'd write you\Nletters, didn't I?
+Dialogue: 0,0:03:50.08,0:03:54.32,Default,,0,0,0,,I'm sorry, I've been so busy studying,\NI never got a chance to write any.
+Dialogue: 0,0:03:55.56,0:03:58.12,Default,,0,0,0,,{\i1}Hey!{\i0} Stop playing around\Nwith your sister like that!
+Dialogue: 0,0:03:58.73,0:04:01.56,Default,,0,0,0,,I'm not playing around\Nwith my sister!
+Dialogue: 0,0:04:03.60,0:04:05.86,Default,,0,0,0,,You smell real nice, Keitaro!
+Dialogue: 0,0:04:08.54,0:04:10.33,Default,,0,0,0,,How'd things go over there?
+Dialogue: 0,0:04:10.37,0:04:12.86,Default,,0,0,0,,Well, where can I begin...?
+Dialogue: 0,0:04:13.21,0:04:15.20,Default,,0,0,0,,But don't worry, I got\Npresents for everybody.
+Dialogue: 0,0:04:16.18,0:04:17.37,Default,,0,0,0,,Later, okay?
+Dialogue: 0,0:04:18.81,0:04:20.01,Default,,0,0,0,,Those aren't for you!
+Dialogue: 0,0:04:26.89,0:04:28.38,Default,,0,0,0,,Boy, I don't know\Nwhat to do...
+Dialogue: 0,0:04:28.96,0:04:32.36,Default,,0,0,0,,I still haven't decided\Nwhat I should say to him...
+Dialogue: 0,0:04:32.93,0:04:35.49,Default,,0,0,0,,And is Kanako really...
+Dialogue: 0,0:04:37.13,0:04:39.86,Default,,0,0,0,,I'm the promise girl.
+Dialogue: 0,0:04:41.70,0:04:44.67,Default,,0,0,0,,Then even if we went to Tokyo U\Ntogether, Keitaro wouldn't...
+Dialogue: 0,0:04:44.97,0:04:47.46,Default,,0,0,0,,Oh, why did you have\Nto come back?!
+Dialogue: 0,0:04:47.51,0:04:50.48,Default,,0,0,0,,That's a cruel thing to say to someone\Nwho just walked in the door!
+Dialogue: 0,0:04:50.98,0:04:51.88,Default,,0,0,0,,Hup!
+Dialogue: 0,0:04:54.88,0:04:58.34,Default,,0,0,0,,What's with all this stuff?.\NWere you trying to block the hole?
+Dialogue: 0,0:04:58.65,0:05:01.71,Default,,0,0,0,,Well, I thought that would be\Nbetter for Kanako.
+Dialogue: 0,0:05:02.12,0:05:05.62,Default,,0,0,0,,What that about? And aren't you\Neven a little bit happy I'm back?
+Dialogue: 0,0:05:05.73,0:05:08.22,Default,,0,0,0,,N-No, not really. Same as always.\NYeah, it feels the same as always.
+Dialogue: 0,0:05:08.36,0:05:09.99,Default,,0,0,0,,O-Oh, okay...
+Dialogue: 0,0:05:11.00,0:05:12.63,Default,,0,0,0,,Well, {\i1}I'm{\i0} happy, anyway.
+Dialogue: 0,0:05:13.03,0:05:13.83,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:14.20,0:05:20.63,Default,,0,0,0,,You know, it gets lonely, w-when\Nyou're not with someone you love.
+Dialogue: 0,0:05:22.51,0:05:23.84,Default,,0,0,0,,Keitaro...
+Dialogue: 0,0:05:24.71,0:05:26.04,Default,,0,0,0,,What are you saying?
+Dialogue: 0,0:05:49.97,0:05:51.63,Default,,0,0,0,,What do you think you're doing?!
+Dialogue: 0,0:05:52.34,0:05:53.70,Default,,0,0,0,,Oh, I'm sorry!
+Dialogue: 0,0:05:53.74,0:05:55.94,Default,,0,0,0,,I didn't even {\i1}do{\i0} anything yet!
+Dialogue: 0,0:05:56.41,0:05:58.64,Default,,0,0,0,,I {\i1}had{\i0} kinda missed the\Nold Naru Punch, though...
+Dialogue: 0,0:06:01.35,0:06:03.01,Default,,0,0,0,,Um, Keitaro...
+Dialogue: 0,0:06:03.18,0:06:04.01,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:04.05,0:06:06.95,Default,,0,0,0,,Kanako was waiting for you\Nall this time, you know.
+Dialogue: 0,0:06:07.72,0:06:09.28,Default,,0,0,0,,You should be nicer to her.
+Dialogue: 0,0:06:10.02,0:06:11.49,Default,,0,0,0,,Don't worry on my account.
+Dialogue: 0,0:06:12.79,0:06:14.28,Default,,0,0,0,,What's {\i1}that{\i0} supposed\Nto mean?!
+Dialogue: 0,0:06:14.33,0:06:16.73,Default,,0,0,0,,Just forget it.\NI'm going to bed now!
+Dialogue: 0,0:06:16.76,0:06:17.49,Default,,0,0,0,,Beat it!
+Dialogue: 0,0:06:17.53,0:06:18.52,Default,,0,0,0,,Hey, wait!
+Dialogue: 0,0:06:18.77,0:06:21.46,Default,,0,0,0,,I don't know if you'd call it a {\i1}souvenir,{\i0}\Nexactly, but I want you to have this.
+Dialogue: 0,0:06:21.57,0:06:24.33,Default,,0,0,0,,It's some perverted lingerie, I bet.\NI was listening!
+Dialogue: 0,0:06:24.37,0:06:25.84,Default,,0,0,0,,No, you've got it all wrong!
+Dialogue: 0,0:06:33.85,0:06:36.75,Default,,0,0,0,,Hey...!\NC'mon, Narusegawa!
+Dialogue: 0,0:06:37.02,0:06:39.18,Default,,0,0,0,,Why does it have\Nto be like this?
+Dialogue: 0,0:06:39.35,0:06:42.58,Default,,0,0,0,,It's nice, having him do this...\NI {\i1}ought{\i0} to be happy about it, but...
+Dialogue: 0,0:06:43.42,0:06:46.09,Default,,0,0,0,,It seems like she isn't\Nvery happy about things.
+Dialogue: 0,0:06:46.76,0:06:50.09,Default,,0,0,0,,Big brother was much more wonderful\Nthan I remembered...
+Dialogue: 0,0:06:50.30,0:06:53.82,Default,,0,0,0,,So it wouldn't be a surprise if he had\Na wonderful lover as well.
+Dialogue: 0,0:06:53.97,0:06:55.37,Default,,0,0,0,,I knew that.
+Dialogue: 0,0:06:56.64,0:07:00.23,Default,,0,0,0,,Even if we're not related by blood,\Na younger sister is only a younger sister.
+Dialogue: 0,0:07:00.71,0:07:03.84,Default,,0,0,0,,He'll never see me as\Nanything more than that...
+Dialogue: 0,0:07:04.11,0:07:06.64,Default,,0,0,0,,Maybe this was a battle\Nyou couldn't win.
+Dialogue: 0,0:07:10.62,0:07:14.11,Default,,0,0,0,,Well, it {\i1}does{\i0} look like he's\Nforgotten about his promise...
+Dialogue: 0,0:07:23.20,0:07:24.96,Default,,0,0,0,,Are you sure?
+Dialogue: 0,0:07:25.50,0:07:29.46,Default,,0,0,0,,I don't want to be here if it means\Nbeing pitied by Ms. Naru.
+Dialogue: 0,0:07:29.70,0:07:32.40,Default,,0,0,0,,That would be too\Nwretched for words.
+Dialogue: 0,0:07:40.11,0:07:40.98,Default,,0,0,0,,Big brother!
+Dialogue: 0,0:07:42.98,0:07:44.54,Default,,0,0,0,,Come back here,\NUrashima!
+Dialogue: 0,0:07:44.79,0:07:46.55,Default,,0,0,0,,Wait! Just hold on, Motoko!
+Dialogue: 0,0:07:49.76,0:07:50.88,Default,,0,0,0,,Rock Splitting Blade!
+Dialogue: 0,0:07:53.23,0:07:54.69,Default,,0,0,0,,You're good as ever, Motoko.
+Dialogue: 0,0:07:55.66,0:07:58.03,Default,,0,0,0,,Attack me like you mean it!\NThis is useless as practice!
+Dialogue: 0,0:07:59.33,0:08:00.96,Default,,0,0,0,,Give me a break!
+Dialogue: 0,0:08:05.61,0:08:07.07,Default,,0,0,0,,Yeah! Go, go!
+Dialogue: 0,0:08:07.27,0:08:08.67,Default,,0,0,0,,Hang in there, Keitaro!
+Dialogue: 0,0:08:08.78,0:08:10.27,Default,,0,0,0,,This is turning into\Nan interesting fight!
+Dialogue: 0,0:08:10.81,0:08:11.94,Default,,0,0,0,,Get back here, Urashima!
+Dialogue: 0,0:08:18.79,0:08:20.62,Default,,0,0,0,,My eyes don't deceive me, Urashima.
+Dialogue: 0,0:08:20.65,0:08:23.71,Default,,0,0,0,,Urashima, you've received training\Nfrom Mr. Seta, {\i1}haven't{\i0} you?
+Dialogue: 0,0:08:24.53,0:08:25.86,Default,,0,0,0,,Only a little!
+Dialogue: 0,0:08:26.73,0:08:28.32,Default,,0,0,0,,But you have\Nmuch to learn!
+Dialogue: 0,0:08:28.36,0:08:30.96,Default,,0,0,0,,Motoko, what's this I hear about\Nyou studying to get into Tokyo U?
+Dialogue: 0,0:08:34.24,0:08:35.57,Default,,0,0,0,,I'm sorry!
+Dialogue: 0,0:08:35.77,0:08:38.33,Default,,0,0,0,,But Motoko, is that true?!\NYou're going to Tokyo U?
+Dialogue: 0,0:08:38.37,0:08:40.47,Default,,0,0,0,,Haitani and Shirai\Nwere talking about it.
+Dialogue: 0,0:08:42.14,0:08:44.20,Default,,0,0,0,,Oops! I'd better get going.
+Dialogue: 0,0:08:44.25,0:08:46.18,Default,,0,0,0,,I was in the\Nmiddle of something.
+Dialogue: 0,0:08:46.55,0:08:47.61,Default,,0,0,0,,Later.
+Dialogue: 0,0:08:51.25,0:08:52.45,Default,,0,0,0,,Those swine!
+Dialogue: 0,0:08:52.49,0:08:54.65,Default,,0,0,0,,Motoko, you're going\Nfor Tokyo U?
+Dialogue: 0,0:08:54.82,0:08:57.99,Default,,0,0,0,,I-I just want to live up to the warrior ideal\Nof mastering both military {\i1}and{\i0} literary arts.
+Dialogue: 0,0:08:58.56,0:09:01.36,Default,,0,0,0,,Uh, my decision has nothing\Nto do with Urashima as such...
+Dialogue: 0,0:09:01.40,0:09:02.95,Default,,0,0,0,,Oh, {\i1}really?{\i0}
+Dialogue: 0,0:09:06.73,0:09:07.79,Default,,0,0,0,,What's all this?
+Dialogue: 0,0:09:07.97,0:09:10.60,Default,,0,0,0,,Oh, hey, Shinobu.\NI hope you don't mind.
+Dialogue: 0,0:09:11.17,0:09:14.77,Default,,0,0,0,,It's your welcome home party, so why are\Nyou doing the cooking, Mr. Urashima?
+Dialogue: 0,0:09:15.08,0:09:17.51,Default,,0,0,0,,Of course, I'm not as\Ngood as {\i1}you,{\i0} Shinobu.
+Dialogue: 0,0:09:17.71,0:09:20.37,Default,,0,0,0,,Besides, it's been so long, and I really\Nought to start acting like the manager.
+Dialogue: 0,0:09:21.82,0:09:24.11,Default,,0,0,0,,What's all this?\NIt looks delicious.
+Dialogue: 0,0:09:24.15,0:09:26.12,Default,,0,0,0,,Keitaro, do you have--
+Dialogue: 0,0:09:26.22,0:09:29.55,Default,,0,0,0,,Watermelons?\NI already sliced one up.
+Dialogue: 0,0:09:33.36,0:09:34.02,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:09:39.80,0:09:43.07,Default,,0,0,0,,Wow, check out Keitaro.\NHe's really got his act together!
+Dialogue: 0,0:09:43.27,0:09:44.50,Default,,0,0,0,,For a dropout.
+Dialogue: 0,0:09:44.97,0:09:47.57,Default,,0,0,0,,At any rate, he seems\Nto have grown a little.
+Dialogue: 0,0:09:50.95,0:09:52.14,Default,,0,0,0,,{\i1}I can't...{\i0}
+Dialogue: 0,0:09:52.48,0:09:55.57,Default,,0,0,0,,{\i1}I'm the one that likes{\i0}\N{\i1}big brother the most.{\i0}
+Dialogue: 0,0:09:56.15,0:10:00.31,Default,,0,0,0,,{\i1}It doesn't matter how you see him,{\i0}\N{\i1}I like him more...{\i0}
+Dialogue: 0,0:10:02.09,0:10:06.08,Default,,0,0,0,,{\i1}I can't...{\i0}\N{\i1}I can't just give up on him.{\i0}
+Dialogue: 0,0:10:23.74,0:10:25.30,Default,,0,0,0,,Isn't it a beautiful morning?
+Dialogue: 0,0:10:29.85,0:10:30.87,Default,,0,0,0,,Okay!
+Dialogue: 0,0:10:33.79,0:10:35.48,Default,,0,0,0,,Morning, Keitaro!
+Dialogue: 0,0:10:37.39,0:10:39.66,Default,,0,0,0,,What the hell\Nare you two doing?!
+Dialogue: 0,0:10:41.80,0:10:44.23,Default,,0,0,0,,Ms. Naru?\NWhat are you doing?
+Dialogue: 0,0:10:44.63,0:10:46.36,Default,,0,0,0,,Wha--? A b-blanket?
+Dialogue: 0,0:10:47.23,0:10:49.83,Default,,0,0,0,,I was just enjoying\Nbig brother's scent.
+Dialogue: 0,0:10:50.24,0:10:51.73,Default,,0,0,0,,That's not healthy!
+Dialogue: 0,0:10:52.27,0:10:53.67,Default,,0,0,0,,It's none of your concern.
+Dialogue: 0,0:10:54.61,0:10:59.78,Default,,0,0,0,,Um, what if you found someone more\Nspecial? Someone {\i1}other{\i0} than Keitaro?
+Dialogue: 0,0:10:59.78,0:11:01.44,Default,,0,0,0,,I've made up my mind.
+Dialogue: 0,0:11:01.95,0:11:03.54,Default,,0,0,0,,I won't think of him\Nas my big brother.
+Dialogue: 0,0:11:03.58,0:11:05.71,Default,,0,0,0,,I'll look at him\Nsimply as a man...
+Dialogue: 0,0:11:05.75,0:11:06.74,Default,,0,0,0,,{\i1}Kanako!{\i0}
+Dialogue: 0,0:11:06.92,0:11:08.22,Default,,0,0,0,,I won't be denied!
+Dialogue: 0,0:11:08.79,0:11:12.23,Default,,0,0,0,,I'm the promise girl.
+Dialogue: 0,0:11:21.67,0:11:24.66,Default,,0,0,0,,Then we'll have Ms. Shinobu and\NMs. Konno see to the shopping.
+Dialogue: 0,0:11:25.21,0:11:27.73,Default,,0,0,0,,Ms. Sara and Ms. Kaolla\Nwill work on the boiler.
+Dialogue: 0,0:11:28.04,0:11:32.24,Default,,0,0,0,,In light of recent reports of gropers in the\Narea, Ms. Motoko will patrol the grounds.
+Dialogue: 0,0:11:32.78,0:11:36.11,Default,,0,0,0,,And... Ms. Naru, the university\Nwanted you for something.
+Dialogue: 0,0:11:36.15,0:11:37.88,Default,,0,0,0,,Huh? I wonder\Nwhat they want?
+Dialogue: 0,0:11:38.25,0:11:40.65,Default,,0,0,0,,Wow, just look at you getting\Neverything squared away...
+Dialogue: 0,0:11:41.06,0:11:44.86,Default,,0,0,0,,My brother is still tired,\Nso I'd like all of you to pitch in.
+Dialogue: 0,0:11:44.89,0:11:46.12,Default,,0,0,0,,- Okay!\N- Sure!
+Dialogue: 0,0:11:51.63,0:11:54.00,Default,,0,0,0,,Hang 'em up,\Nhang 'em up...
+Dialogue: 0,0:11:54.97,0:11:56.94,Default,,0,0,0,,The gang hasn't\Nchanged one bit...!
+Dialogue: 0,0:11:57.50,0:11:59.50,Default,,0,0,0,,Hang 'em, hang 'em...\NHangem sounds like a foreign name.
+Dialogue: 0,0:12:01.04,0:12:02.37,Default,,0,0,0,,K-Kanako?
+Dialogue: 0,0:12:02.68,0:12:03.87,Default,,0,0,0,,I-I'm sorry!
+Dialogue: 0,0:12:05.35,0:12:08.54,Default,,0,0,0,,Boy, that was a shocker...\NDarn it, Kanako...
+Dialogue: 0,0:12:08.58,0:12:11.61,Default,,0,0,0,,Huh? Normally, I'd be feeling the\NNaru Punch right about now...
+Dialogue: 0,0:12:12.25,0:12:13.74,Default,,0,0,0,,Ms. Naru isn't home right now.
+Dialogue: 0,0:12:15.02,0:12:15.95,Default,,0,0,0,,Narusegawa?!
+Dialogue: 0,0:12:17.56,0:12:18.18,Default,,0,0,0,,Again?!
+Dialogue: 0,0:12:18.93,0:12:19.95,Default,,0,0,0,,Kanako?!
+Dialogue: 0,0:12:20.13,0:12:21.25,Default,,0,0,0,,Why?!
+Dialogue: 0,0:12:21.56,0:12:23.76,Default,,0,0,0,,Why isn't anyone home?!
+Dialogue: 0,0:12:24.06,0:12:27.43,Default,,0,0,0,,We have Hinata Apartments\Nall to ourselves today, big brother.
+Dialogue: 0,0:12:27.67,0:12:29.47,Default,,0,0,0,,In any case, put some\Nclothes on, Kanako!
+Dialogue: 0,0:12:29.97,0:12:32.13,Default,,0,0,0,,Why are you running,\Nbig brother?
+Dialogue: 0,0:12:32.24,0:12:34.21,Default,,0,0,0,,Uh, well, because...
+Dialogue: 0,0:12:34.71,0:12:35.71,Default,,0,0,0,,{\i1}Crap...{\i0}
+Dialogue: 0,0:12:35.71,0:12:39.04,Default,,0,0,0,,{\i1}Younger sister or no, if I'm left alone{\i0}\N{\i1}with her dressed like that, I'd...{\i0}
+Dialogue: 0,0:12:40.21,0:12:42.15,Default,,0,0,0,,{\i1}What am I, an animal?!{\i0}
+Dialogue: 0,0:12:49.32,0:12:51.99,Default,,0,0,0,,K-Kanako, {\i1}why?!{\i0}
+Dialogue: 0,0:12:53.46,0:12:55.93,Default,,0,0,0,,I {\i1}thought{\i0} this was fishy...
+Dialogue: 0,0:12:55.93,0:12:56.06,Default,,0,0,0,,Off Limits
+Dialogue: 0,0:12:56.06,0:12:57.60,Default,,0,0,0,,Off Limits\NWhat the heck is going on?!
+Dialogue: 0,0:12:57.60,0:12:59.59,Default,,0,0,0,,Stay Out
+Dialogue: 0,0:13:01.87,0:13:02.89,Default,,0,0,0,,Keitaro!
+Dialogue: 0,0:13:03.00,0:13:04.06,Default,,0,0,0,,Kanako!
+Dialogue: 0,0:13:06.74,0:13:09.00,Default,,0,0,0,,Where {\i1}is{\i0} everyone?!
+Dialogue: 0,0:13:09.21,0:13:11.58,Default,,0,0,0,,I have no idea.\NTaming chores, possibly.
+Dialogue: 0,0:13:11.71,0:13:13.30,Default,,0,0,0,,Taming?
+Dialogue: 0,0:13:13.78,0:13:14.88,Default,,0,0,0,,{\i1}Taming, not Tama-ing!{\i0}
+Dialogue: 0,0:13:14.88,0:13:16.08,Default,,0,0,0,,Big brother...
+Dialogue: 0,0:13:18.05,0:13:20.08,Default,,0,0,0,,{\i1}If she keeps coming on{\i0}\N{\i1}to me like this...{\i0}
+Dialogue: 0,0:13:20.19,0:13:21.65,Default,,0,0,0,,{\i1}I... I might...{\i0}
+Dialogue: 0,0:13:25.49,0:13:27.82,Default,,0,0,0,,Narusegawa! Thank God!
+Dialogue: 0,0:13:28.23,0:13:30.66,Default,,0,0,0,,Thank God for what?!
+Dialogue: 0,0:13:32.60,0:13:34.76,Default,,0,0,0,,Look, Kanako...
+Dialogue: 0,0:13:48.35,0:13:50.98,Default,,0,0,0,,Oh, brother.\NThat Kanako...
+Dialogue: 0,0:13:51.32,0:13:54.05,Default,,0,0,0,,She was the little girl that\Nhung around me all the time...
+Dialogue: 0,0:13:54.79,0:13:57.45,Default,,0,0,0,,But she sure has filled out\Nhere and there...!
+Dialogue: 0,0:14:00.73,0:14:02.22,Default,,0,0,0,,What am I thinking?!
+Dialogue: 0,0:14:02.76,0:14:04.39,Default,,0,0,0,,She's like a sister to me!
+Dialogue: 0,0:14:04.70,0:14:06.36,Default,,0,0,0,,I've got Narusegawa as my...
+Dialogue: 0,0:14:06.40,0:14:07.99,Default,,0,0,0,,Big brother.
+Dialogue: 0,0:14:13.47,0:14:14.60,Default,,0,0,0,,No, I didn't mean--
+Dialogue: 0,0:14:15.31,0:14:17.28,Default,,0,0,0,,What is it, big brother?
+Dialogue: 0,0:14:17.44,0:14:19.57,Default,,0,0,0,,No, no, it's nothing!\NNothing at all!
+Dialogue: 0,0:14:25.32,0:14:29.55,Default,,0,0,0,,{\i1}S-Something's pressing against me...{\i0}\N{\i1}Something big and soft...{\i0}
+Dialogue: 0,0:14:30.42,0:14:32.19,Default,,0,0,0,,{\i1}Did Kanako have{\i0}\N{\i1}breasts this big...?{\i0}
+Dialogue: 0,0:14:38.50,0:14:40.30,Default,,0,0,0,,What are you doing, Ms. Naru?!
+Dialogue: 0,0:14:40.77,0:14:43.64,Default,,0,0,0,,Oops! I mistook this\Nfor a water slide!
+Dialogue: 0,0:14:43.64,0:14:44.74,Default,,0,0,0,,I doubt that!
+Dialogue: 0,0:14:44.74,0:14:46.97,Default,,0,0,0,,Oh, you've got something\Nstuck to you, Kanako
+Dialogue: 0,0:14:48.44,0:14:50.41,Default,,0,0,0,,A-A makeup prosthetic!
+Dialogue: 0,0:14:50.44,0:14:52.28,Default,,0,0,0,,Kanako, you kidder!
+Dialogue: 0,0:14:52.61,0:14:56.14,Default,,0,0,0,,My appearance is none\Nof your concern!
+Dialogue: 0,0:14:56.55,0:14:59.02,Default,,0,0,0,,Why do you insist on interfering\Nwith me and my brother?!
+Dialogue: 0,0:14:59.32,0:15:03.45,Default,,0,0,0,,Or are you saying that you have\Nsome special relationship with him?!
+Dialogue: 0,0:15:16.27,0:15:17.70,Default,,0,0,0,,D-Don't be ridiculous!
+Dialogue: 0,0:15:17.74,0:15:20.83,Default,,0,0,0,,Just your normal relationship between\Na manager and a tenant, of course.
+Dialogue: 0,0:15:21.51,0:15:22.98,Default,,0,0,0,,That's all?
+Dialogue: 0,0:15:24.71,0:15:25.68,Default,,0,0,0,,Keitaro?!
+Dialogue: 0,0:15:26.58,0:15:27.48,Default,,0,0,0,,Big brother!
+Dialogue: 0,0:15:29.15,0:15:30.48,Default,,0,0,0,,This is all {\i1}your{\i0} fault,\NMs. Naru!
+Dialogue: 0,0:15:33.15,0:15:35.14,Default,,0,0,0,,Why is it {\i1}my{\i0} fault?!
+Dialogue: 0,0:15:36.82,0:15:37.95,Default,,0,0,0,,Why...?
+Dialogue: 0,0:15:41.43,0:15:44.49,Default,,0,0,0,,You just can't manage to be\Nall alone with my brother, huh?
+Dialogue: 0,0:15:45.80,0:15:48.27,Default,,0,0,0,,You may {\i1}say{\i0} that,\NMs. Naru,
+Dialogue: 0,0:15:48.30,0:15:50.83,Default,,0,0,0,,but what you say and what you {\i1}do{\i0}\Nare as different as night and day!
+Dialogue: 0,0:15:51.51,0:15:54.67,Default,,0,0,0,,If you don't stop him,\Nhe'll just keep--
+Dialogue: 0,0:15:55.11,0:15:56.20,Default,,0,0,0,,Excuse me...
+Dialogue: 0,0:15:56.94,0:16:01.44,Default,,0,0,0,,I came across this odd watermelon.\NKanako, would you care for some?
+Dialogue: 0,0:16:01.68,0:16:03.24,Default,,0,0,0,,Ms. Mutsumi...
+Dialogue: 0,0:16:05.65,0:16:06.62,Default,,0,0,0,,Yes?
+Dialogue: 0,0:16:10.66,0:16:12.63,Default,,0,0,0,,{\i1}I'm such an idiot, idiot, idiot...{\i0}
+Dialogue: 0,0:16:13.09,0:16:15.99,Default,,0,0,0,,{\i1}Why can't I be less stubborn{\i0}\N{\i1}in front of Keitaro...?{\i0}
+Dialogue: 0,0:16:17.20,0:16:20.27,Default,,0,0,0,,{\i1}Is it because Kanako is the girl{\i0}\N{\i1}he made the promise to?{\i0}
+Dialogue: 0,0:16:20.27,0:16:21.86,Default,,0,0,0,,{\i1}Is it just because of that...?{\i0}
+Dialogue: 0,0:16:23.27,0:16:25.14,Default,,0,0,0,,What are you doing, Naru?
+Dialogue: 0,0:16:25.34,0:16:28.57,Default,,0,0,0,,Oh, get lost. I was just wallowing\Nin some self-loathing that's all.
+Dialogue: 0,0:16:28.91,0:16:29.93,Default,,0,0,0,,Wha--?
+Dialogue: 0,0:16:29.98,0:16:32.47,Default,,0,0,0,,""Naru""? Does that mean--
+Dialogue: 0,0:16:32.91,0:16:34.44,Default,,0,0,0,,What the hell are you\Ndoing in here?!
+Dialogue: 0,0:16:35.82,0:16:38.72,Default,,0,0,0,,Naru, I have something\Nimportant to tell you.
+Dialogue: 0,0:16:38.85,0:16:40.19,Default,,0,0,0,,S-Stay away from me!
+Dialogue: 0,0:16:40.19,0:16:42.59,Default,,0,0,0,,No, no!\NA-A little farther away than that!
+Dialogue: 0,0:16:42.99,0:16:45.58,Default,,0,0,0,,Narusegawa sure seems to be\Nhaving a ball down there...
+Dialogue: 0,0:16:47.03,0:16:50.99,Default,,0,0,0,,If this keeps up, how long is it\Ngonna be before I can give her--
+Dialogue: 0,0:16:52.07,0:16:56.66,Default,,0,0,0,,D-Don't tell me she's avoiding me\Nbecause she's fallen for another guy?
+Dialogue: 0,0:16:58.14,0:17:00.66,Default,,0,0,0,,Excuse me, Mr. Urashima.
+Dialogue: 0,0:17:02.08,0:17:04.48,Default,,0,0,0,,""Excuse me?""\N""Mr. Urashima?""
+Dialogue: 0,0:17:05.28,0:17:06.30,Default,,0,0,0,,What the--?
+Dialogue: 0,0:17:08.95,0:17:13.32,Default,,0,0,0,,S-Sorry, did I get into the wrong bath\Nby mistake again?! No, this is the right one.
+Dialogue: 0,0:17:13.79,0:17:16.42,Default,,0,0,0,,Hey, I thought you\Nwere down there.
+Dialogue: 0,0:17:16.86,0:17:17.76,Default,,0,0,0,,No.
+Dialogue: 0,0:17:18.26,0:17:23.70,Default,,0,0,0,,I was thinking, we haven't had a chance\Nto have a good talk since you got back...
+Dialogue: 0,0:17:25.23,0:17:27.56,Default,,0,0,0,,...so I thought I'd wash\Nyour back for you.
+Dialogue: 0,0:17:27.77,0:17:29.03,Default,,0,0,0,,Huh? But that's--
+Dialogue: 0,0:17:29.30,0:17:31.63,Default,,0,0,0,,My fantasies haven't come back\Nwith a vengeance, have they?
+Dialogue: 0,0:17:32.54,0:17:33.70,Default,,0,0,0,,Don't be a baby!\NCome out of there!
+Dialogue: 0,0:17:33.74,0:17:35.11,Default,,0,0,0,,Narusegawa, this is a bad idea!
+Dialogue: 0,0:17:35.14,0:17:36.80,Default,,0,0,0,,I'm thankful,\Nbut it's a bad idea!
+Dialogue: 0,0:17:36.98,0:17:39.88,Default,,0,0,0,,Wh-What are you doing?\NGet out, I said...!
+Dialogue: 0,0:17:41.42,0:17:43.68,Default,,0,0,0,,C'mon, don't be angry, Naru.
+Dialogue: 0,0:17:44.62,0:17:45.92,Default,,0,0,0,,I love you.
+Dialogue: 0,0:17:46.12,0:17:47.28,Default,,0,0,0,,Wha--?!
+Dialogue: 0,0:17:51.46,0:17:53.02,Default,,0,0,0,,Wh-What do you\Nthink you're doing?!
+Dialogue: 0,0:17:53.26,0:17:56.63,Default,,0,0,0,,Naru, I was thinking about you\Nthe whole time I was in America.
+Dialogue: 0,0:17:58.20,0:18:00.60,Default,,0,0,0,,Naru, will you tell me?
+Dialogue: 0,0:18:01.27,0:18:03.17,Default,,0,0,0,,How do you feel about me?
+Dialogue: 0,0:18:03.34,0:18:05.43,Default,,0,0,0,,No, I can't...
+Dialogue: 0,0:18:05.81,0:18:07.14,Default,,0,0,0,,Or do you...
+Dialogue: 0,0:18:08.78,0:18:10.28,Default,,0,0,0,,Or do I {\i1}what?{\i0}
+Dialogue: 0,0:18:10.28,0:18:14.58,Default,,0,0,0,,Or do you like your little sister more?\NKanako, I mean.
+Dialogue: 0,0:18:15.92,0:18:17.11,Default,,0,0,0,,Is that it?
+Dialogue: 0,0:18:17.42,0:18:18.61,Default,,0,0,0,,Then I'll just...
+Dialogue: 0,0:18:19.29,0:18:22.59,Default,,0,0,0,,What is this nonsense you're spouting?\NKanako's my {\i1}sister,{\i0} you know?!
+Dialogue: 0,0:18:23.19,0:18:25.42,Default,,0,0,0,,Like I said at the airport,\NI still feel...
+Dialogue: 0,0:18:29.73,0:18:31.36,Default,,0,0,0,,K-{\i1}Kanako?!{\i0}
+Dialogue: 0,0:18:32.30,0:18:33.39,Default,,0,0,0,,Big brother...
+Dialogue: 0,0:18:35.17,0:18:37.53,Default,,0,0,0,,I need to ask you a favor...
+Dialogue: 0,0:18:39.71,0:18:43.30,Default,,0,0,0,,Tell me, Naru...\NHow do you feel?
+Dialogue: 0,0:18:47.98,0:18:48.97,Default,,0,0,0,,Oh, dear.
+Dialogue: 0,0:18:52.59,0:18:53.48,Default,,0,0,0,,Oh, dear!
+Dialogue: 0,0:18:53.52,0:18:54.68,Default,,0,0,0,,Ms. Mutsumi!
+Dialogue: 0,0:18:55.59,0:18:56.61,Default,,0,0,0,,Hey, what's up?
+Dialogue: 0,0:18:56.66,0:18:58.25,Default,,0,0,0,,Whoa, she's naked!
+Dialogue: 0,0:19:02.03,0:19:07.02,Default,,0,0,0,,Kanako said Ms. Naru and Keitaro's\Nrelationship was taking forever to develop...
+Dialogue: 0,0:19:07.47,0:19:09.56,Default,,0,0,0,,So we thought we'd\Nprod it along a little...
+Dialogue: 0,0:19:10.17,0:19:11.43,Default,,0,0,0,,{\i1}What's she up to?!{\i0}
+Dialogue: 0,0:19:11.47,0:19:14.93,Default,,0,0,0,,{\i1}What are you doing with Keitaro while{\i0}\N{\i1}you've kept me occupied like this...?{\i0}
+Dialogue: 0,0:19:15.51,0:19:18.07,Default,,0,0,0,,Keitaro! Kanako!\NWhat are you two--
+Dialogue: 0,0:19:19.11,0:19:20.08,Default,,0,0,0,,Keitaro?!
+Dialogue: 0,0:19:30.19,0:19:33.35,Default,,0,0,0,,Huh? What's up, guys?
+Dialogue: 0,0:19:33.59,0:19:35.65,Default,,0,0,0,,Oh dear, that must feel nice.
+Dialogue: 0,0:19:35.70,0:19:37.99,Default,,0,0,0,,Aw, man... She's just\N{\i1}shampooing{\i0} him.
+Dialogue: 0,0:19:38.20,0:19:41.40,Default,,0,0,0,,Big brother... Are there any\Nspots that are itchy?
+Dialogue: 0,0:19:41.43,0:19:43.23,Default,,0,0,0,,Hm? Nope...
+Dialogue: 0,0:19:43.90,0:19:47.10,Default,,0,0,0,,Say, being like this brings\Nback memories, doesn't it?
+Dialogue: 0,0:19:47.24,0:19:48.87,Default,,0,0,0,,Hm? Of what?
+Dialogue: 0,0:19:51.71,0:19:54.87,Default,,0,0,0,,Remem...ber...
+Dialogue: 0,0:19:57.05,0:19:58.57,Default,,0,0,0,,Huh? Kanako?
+Dialogue: 0,0:20:06.66,0:20:09.36,Default,,0,0,0,,Kanako... Why?
+Dialogue: 0,0:20:10.16,0:20:12.89,Default,,0,0,0,,Kanako? What am I\Nsupposed to do with this?
+Dialogue: 0,0:20:13.67,0:20:14.86,Default,,0,0,0,,Put it away!
+Dialogue: 0,0:20:30.25,0:20:33.42,Default,,0,0,0,,Really? So there haven't\Nbeen any developments?
+Dialogue: 0,0:20:33.42,0:20:36.32,Default,,0,0,0,,Developments?\NMore like {\i1}regression.{\i0}
+Dialogue: 0,0:20:36.36,0:20:40.59,Default,,0,0,0,,These days, it seems like it's\NMs. Naru that's avoiding Urashima.
+Dialogue: 0,0:20:40.79,0:20:42.42,Default,,0,0,0,,I wonder what's\Nwrong with Naru?
+Dialogue: 0,0:20:42.70,0:20:45.10,Default,,0,0,0,,Kanako is Mr. Urashima's\Nyounger sister, right?
+Dialogue: 0,0:20:45.13,0:20:47.93,Default,,0,0,0,,It's only natural that the two\Nof them would be pretty close.
+Dialogue: 0,0:20:47.97,0:20:51.67,Default,,0,0,0,,I knew it, we should've run her and\Nher monster cat out of the building.
+Dialogue: 0,0:20:51.71,0:20:54.14,Default,,0,0,0,,I wanna research\Nthat monster cat!
+Dialogue: 0,0:20:54.41,0:20:56.81,Default,,0,0,0,,Do you really think\Nit's just that?
+Dialogue: 0,0:20:56.84,0:20:57.54,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:57.58,0:21:00.98,Default,,0,0,0,,Ms. Naru has had her heart\Nmade up for a long time.
+Dialogue: 0,0:21:01.01,0:21:04.38,Default,,0,0,0,,I don't think that would change\Njust because Ms. Kanako is here.
+Dialogue: 0,0:21:04.42,0:21:05.88,Default,,0,0,0,,So why is she...?
+Dialogue: 0,0:21:06.22,0:21:09.09,Default,,0,0,0,,That's true. If Ms. Naru would\Njust come out and say it,
+Dialogue: 0,0:21:09.12,0:21:11.56,Default,,0,0,0,,we would all be spared\Na great deal of grief.
+Dialogue: 0,0:21:11.59,0:21:12.89,Default,,0,0,0,,""We""?
+Dialogue: 0,0:21:13.26,0:21:14.73,Default,,0,0,0,,Well, uh...
+Dialogue: 0,0:21:15.00,0:21:17.40,Default,,0,0,0,,Mr. Urashima is partly\Nto blame, too.
+Dialogue: 0,0:21:17.60,0:21:22.47,Default,,0,0,0,,As long as he's up-front about his feelings,\Nit shouldn't matter {\i1}how{\i0} Naru acts.
+Dialogue: 0,0:21:22.60,0:21:24.70,Default,,0,0,0,,Yeah, but this is our dropout\Nthat we're talking about...
+Dialogue: 0,0:21:24.74,0:21:28.27,Default,,0,0,0,,N-No, that can't be the reason...\NI don't think so, anyway...
+Dialogue: 0,0:21:38.99,0:21:39.75,Default,,0,0,0,,Hey!
+Dialogue: 0,0:21:39.79,0:21:40.98,Default,,0,0,0,,Oh. Hey.
+Dialogue: 0,0:21:41.02,0:21:43.18,Default,,0,0,0,,Here you go.\NThis is all you need?
+Dialogue: 0,0:21:43.89,0:21:45.08,Default,,0,0,0,,I appreciate it.
+Dialogue: 0,0:21:45.13,0:21:46.46,Default,,0,0,0,,Finally going to do it, huh?
+Dialogue: 0,0:21:46.59,0:21:47.93,Default,,0,0,0,,D-Do what?
+Dialogue: 0,0:21:47.93,0:21:50.12,Default,,0,0,0,,You're gonna give her\Nwhat's in here, right?
+Dialogue: 0,0:21:50.80,0:21:52.89,Default,,0,0,0,,Um, uh, well...
+Dialogue: 0,0:21:53.20,0:21:56.76,Default,,0,0,0,,Girls may say different,\Nbut they're suckers for formality.
+Dialogue: 0,0:21:57.07,0:21:59.77,Default,,0,0,0,,But what am I gonna do\Nif she turns me down...?
+Dialogue: 0,0:21:59.94,0:22:01.43,Default,,0,0,0,,Can't you come with me?
+Dialogue: 0,0:22:01.47,0:22:02.30,Default,,0,0,0,,You idiot!
+Dialogue: 0,0:22:02.34,0:22:06.64,Default,,0,0,0,,If Haruka finds out I nabbed that for you,\N{\i1}I'm{\i0} the one she's gonna beat to death!
+Dialogue: 0,0:22:08.92,0:22:10.14,Default,,0,0,0,,You can do it.
+Dialogue: 0,0:22:10.52,0:22:11.68,Default,,0,0,0,,Right...
+Dialogue: 0,0:22:13.22,0:22:15.59,Default,,0,0,0,,Annex Key\NNot to Leave Premises
+Dialogue: 0,0:22:17.12,0:22:18.39,Default,,0,0,0,,Really?
+Dialogue: 0,0:22:18.43,0:22:20.05,Default,,0,0,0,,Can't I at least stay here\Nfor one night?
+Dialogue: 0,0:22:20.09,0:22:22.82,Default,,0,0,0,,The fall semester's already\Nstarted for you, right?
+Dialogue: 0,0:22:23.73,0:22:25.29,Default,,0,0,0,,I'll be fine.
+Dialogue: 0,0:22:25.33,0:22:28.96,Default,,0,0,0,,Okay... But you can call\Nme anytime, okay, Naru?
+Dialogue: 0,0:22:37.24,0:22:40.87,Default,,0,0,0,,{\i1}Come to think of it, you could say{\i0}\N{\i1}it was thanks to Keitaro...{\i0}
+Dialogue: 0,0:22:40.91,0:22:43.44,Default,,0,0,0,,{\i1}...that Mei and I have{\i0}\N{\i1}gotten to be so close.{\i0}
+Dialogue: 0,0:22:46.59,0:22:49.89,Default,,0,0,0,,{\i1}Maybe it's my turn to try{\i0}\N{\i1}to do something for{\i0} him.
+Dialogue: 0,0:22:52.53,0:22:53.65,Default,,0,0,0,,Keitaro?
+Dialogue: 0,0:23:00.20,0:23:04.19,Default,,0,0,0,,Meet me at the abandoned annex\Non the mountainside tonight. --K
+Dialogue: 0,0:23:31.13,0:23:32.00,Default,,0,0,0,,Hm?
+Dialogue: 0,0:23:32.03,0:23:38.23,Default,,0,0,0,,Oh, this place isn't used anymore,\Nbut it used to be called the Cupid Inn.
+Dialogue: 0,0:23:39.21,0:23:42.24,Default,,0,0,0,,It's a miraculous place where\Ncouples who profess their love here...
+Dialogue: 0,0:23:42.24,0:23:42.81,Default,,0,0,0,,Keep Out
+Dialogue: 0,0:23:42.81,0:23:44.97,Default,,0,0,0,,Keep Out\N...are bound together,\Nand if they stay the night,
+Dialogue: 0,0:23:45.45,0:23:47.44,Default,,0,0,0,,they'll live happily\Never after.
+Dialogue: 0,0:23:56.06,0:23:58.72,Default,,0,0,0,,If I profess my love\Nto Narusegawa here...
+Dialogue: 0,0:23:59.83,0:24:01.62,Default,,0,0,0,,And then I know we'll...
+Dialogue: 0,0:24:03.86,0:24:06.86,Default,,0,0,0,,Well, it's not like we'll go\Nall the way or anything!
+Dialogue: 0,0:24:14.07,0:24:15.27,Default,,0,0,0,,H-Here she comes!
+Dialogue: 0,0:24:19.25,0:24:20.23,Default,,0,0,0,,Really?
+Dialogue: 0,0:24:20.61,0:24:23.05,Default,,0,0,0,,Urashima didn't ask you\Nto go anywhere?
+Dialogue: 0,0:24:23.55,0:24:25.35,Default,,0,0,0,,Boy, you're persistent.
+Dialogue: 0,0:24:25.92,0:24:27.25,Default,,0,0,0,,{\i1}It's for the best.{\i0}
+Dialogue: 0,0:24:27.29,0:24:31.25,Default,,0,0,0,,{\i1}Unless I set things up, those two will{\i0}\N{\i1}never sit down and talk to one another.{\i0}
+Dialogue: 0,0:24:31.72,0:24:32.95,Default,,0,0,0,,Take a look.
+Dialogue: 0,0:24:33.29,0:24:34.59,Default,,0,0,0,,What're these?
+Dialogue: 0,0:24:34.63,0:24:37.65,Default,,0,0,0,,Oh. They're guest registries\Nfrom the annex.
+Dialogue: 0,0:24:38.10,0:24:39.86,Default,,0,0,0,,You're interested\Nin this stuff?.
+Dialogue: 0,0:24:39.90,0:24:43.96,Default,,0,0,0,,Yeah, a little.\NSo, what kind of a place is it?
+Dialogue: 0,0:24:44.07,0:24:46.16,Default,,0,0,0,,I suppose you could call it\Na sort of magical hot spot.
+Dialogue: 0,0:24:46.47,0:24:48.17,Default,,0,0,0,,- M-Magical hot spot?!\N- M-Magical hot spot?!
+Dialogue: 0,0:24:48.47,0:24:50.50,Default,,0,0,0,,From time immemorial,\Nthousands of couples have...
+Dialogue: 0,0:24:50.54,0:24:53.71,Default,,0,0,0,,...ended up in long, happy relationships\Nthanks to the power of that annex.
+Dialogue: 0,0:24:53.95,0:24:57.14,Default,,0,0,0,,If two men stay the night together,\Nthe power works on them, too,
+Dialogue: 0,0:24:57.18,0:24:59.55,Default,,0,0,0,,and it was naturally used for\Npolitically motivated marriages.
+Dialogue: 0,0:24:59.59,0:25:03.08,Default,,0,0,0,,So two generations ago, it was sealed\Nup to keep it from being used.
+Dialogue: 0,0:25:03.99,0:25:07.32,Default,,0,0,0,,T-That's all just legend, right?
+Dialogue: 0,0:25:08.70,0:25:10.86,Default,,0,0,0,,I'm not so sure.
+Dialogue: 0,0:25:11.13,0:25:16.03,Default,,0,0,0,,Well, the keys to the place are kept\Nhere, so it couldn't be easily...
+Dialogue: 0,0:25:16.14,0:25:18.19,Default,,0,0,0,,Huh? The keys!
+Dialogue: 0,0:25:19.31,0:25:21.77,Default,,0,0,0,,Keitaro... Don't tell me\Nyou were going to--
+Dialogue: 0,0:25:22.18,0:25:24.41,Default,,0,0,0,,Huh? What is it, Naru?
+Dialogue: 0,0:25:32.89,0:25:36.05,Default,,0,0,0,,Thank you for coming.
+Dialogue: 0,0:25:37.52,0:25:41.29,Default,,0,0,0,,I've been in love with you\Nfor a long, long time.
+Dialogue: 0,0:25:42.40,0:25:43.86,Default,,0,0,0,,Really...?
+Dialogue: 0,0:25:43.90,0:25:48.03,Default,,0,0,0,,I'm sorry about all the promises\NI made when I was a kid,
+Dialogue: 0,0:25:48.07,0:25:51.26,Default,,0,0,0,,but it's the promise I made with\N{\i1}you{\i0} that means the most to me.
+Dialogue: 0,0:25:52.67,0:25:55.70,Default,,0,0,0,,I... I want to make good on\Nthat promise I made with you!
+Dialogue: 0,0:25:55.74,0:25:58.27,Default,,0,0,0,,So I want to... ask you to...
+Dialogue: 0,0:26:00.51,0:26:02.04,Default,,0,0,0,,{\i1}Y-Yes!{\i0}
+Dialogue: 0,0:26:02.65,0:26:06.31,Default,,0,0,0,,Um, th-this is for you,\NNarusegawa...
+Dialogue: 0,0:26:06.35,0:26:07.38,Default,,0,0,0,,Big brother...
+Dialogue: 0,0:26:13.53,0:26:14.55,Default,,0,0,0,,Kanako!
+Dialogue: 0,0:26:14.76,0:26:17.16,Default,,0,0,0,,I'm sorry, that letter\Nwas actually for me!
+Dialogue: 0,0:26:51.06,0:26:52.55,Default,,0,0,0,,Keitaro!
+Dialogue: 0,0:26:52.87,0:26:53.99,Default,,0,0,0,,Narusegawa!
+Dialogue: 0,0:26:55.37,0:26:57.86,Default,,0,0,0,,You're too late,\NMs. Naru.
+Dialogue: 0,0:26:58.24,0:27:00.30,Default,,0,0,0,,Big brother has made\Nhis feelings clear.
+Dialogue: 0,0:27:00.77,0:27:04.64,Default,,0,0,0,,He has lived up to the\Npromise he made to me.
+Dialogue: 0,0:27:05.35,0:27:07.64,Default,,0,0,0,,This is the proof.
+Dialogue: 0,0:27:11.42,0:27:13.58,Default,,0,0,0,,No! Kanako, that's for--
+Dialogue: 0,0:27:18.26,0:27:20.69,Default,,0,0,0,,Keitaro... This is a--
+Dialogue: 0,0:27:20.86,0:27:22.76,Default,,0,0,0,,Narusegawa, that's--
+Dialogue: 0,0:27:22.80,0:27:23.99,Default,,0,0,0,,Big brother!
+Dialogue: 0,0:27:24.33,0:27:27.06,Default,,0,0,0,,That's for you.
+Dialogue: 0,0:27:36.08,0:27:37.13,Default,,0,0,0,,Ow!
+Dialogue: 0,0:27:45.22,0:27:47.65,Default,,0,0,0,,I've won.
+Dialogue: 0,0:27:55.26,0:28:00.22,Default,,0,0,0,,Karakara kawaiteiru mune no naka.\NInside of me is dry, bone dry.
+Dialogue: 0,0:28:00.27,0:28:05.93,Default,,0,0,0,,Futo tachidomari ki ga tsuita kara\NI came to a stop and suddenly realized it.
+Dialogue: 0,0:28:06.07,0:28:11.10,Default,,0,0,0,,Daremoga isoideiru machi no naka\NIn this city where everyone is rushing about,
+Dialogue: 0,0:28:11.14,0:28:16.14,Default,,0,0,0,,Sukoshi yukkuri aruite mita\NI tried walking a little more slowly.
+Dialogue: 0,0:28:16.18,0:28:22.18,Default,,0,0,0,,Koe ni dasanai negai,\NWhen there's a wish I can't voice,
+Dialogue: 0,0:28:22.49,0:28:31.50,Default,,0,0,0,,me wo tojite kou omouno, ""Try!""\NI close my eyes and say to myself, ""Try!""
+Dialogue: 0,0:28:31.50,0:28:37.20,Default,,0,0,0,,Dakedo anata ga iru, ai wo motomete iru.\NBut you're here, you're longing for love.
+Dialogue: 0,0:28:37.47,0:28:40.13,Default,,0,0,0,,Futari nara,\NWith the two of us,
+Dialogue: 0,0:28:40.17,0:28:44.97,Default,,0,0,0,,yasashii namida ni kawaru,\NI'm sure it will turn into tears of kindness,
+Dialogue: 0,0:28:46.05,0:28:50.85,Default,,0,0,0,,yume wa kitto kanau.\Nand our dreams will come true.
+ 
