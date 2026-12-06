@@ -1,0 +1,326 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Italics,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Italics Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback Italics,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,75,75,20,1
+Style: Flashback Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+Style: Flashback Italics Top,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,75,75,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:30.00,0:01:33.00,Default,Text,0,0,0,,{\fnGeorgia\b1\blur0.3\an8\fscx90\fs30\bord1\shad0\c&H2C2527&\frz29.8\pos(273,142)\3c&HCDCDCD&}San'yadori \NFestival
+Dialogue: 0,0:01:33.21,0:01:36.01,Default,Text,0,0,0,,{\fad(500,0)\blur0.4\shad0\fs20\bord1\fnTimes New Roman\3c&H606261&\an3\pos(601,270)}Episode 8: C'mere, You Want Some Free Candy?
+Dialogue: 0,0:01:39.09,0:01:42.01,Default,Text,0,0,0,,{\fad(550,0)\b1\blur0.4\bord0\shad0\fnGeorgia\fs20\fscx90\pos(320,68)\c&HE3E6E4&}Muramatsuya
+Dialogue: 0,0:01:43.61,0:01:46.02,Default,Mom,0,0,0,,Right. I understand.
+Dialogue: 0,0:01:47.54,0:01:49.36,Default,Mom,0,0,0,,Yes, please do.
+Dialogue: 0,0:01:50.17,0:01:51.70,Default,Mom,0,0,0,,I'll be waiting.
+Dialogue: 0,0:01:56.33,0:01:58.60,Default,Mom,0,0,0,,I'm sorry you came here \Njust for this to happen.
+Dialogue: 0,0:01:59.06,0:02:01.97,Default,Mom,0,0,0,,The police will be here soon, \Nso perhaps you should...
+Dialogue: 0,0:02:32.49,0:02:34.91,Default,Kobato,0,0,0,,This isn't another riddle for me to solve.
+Dialogue: 0,0:02:35.48,0:02:39.40,Default,Kobato,0,0,0,,Osanai-san's been abducted. \NThe police are getting involved.
+Dialogue: 0,0:02:40.26,0:02:42.32,Default,Kobato,0,0,0,,This isn't one for me.
+Dialogue: 0,0:02:51.59,0:02:52.62,Default,Kobato,0,0,0,,Osanai-san!
+Dialogue: 0,0:02:53.30,0:02:54.64,Italics,Osanai,0,0,0,,"I'm sorry."
+Dialogue: 0,0:02:53.34,0:02:59.84,Default,Osanai,0,0,0,,{\bord0\an1\fs20\shad0\c&HDCDCE0&\pos(52,101)}I'm sorry
+Dialogue: 0,0:02:53.34,0:02:59.84,Default,Osanai,0,0,0,,{\bord0\an1\fs20\shad0\c&HDCDCE0&\pos(52,146)}Please buy four candy apples and a canelé
+Dialogue: 0,0:02:53.34,0:02:59.84,Default,Osanai,0,0,0,,{\bord0\an1\fs20\shad0\c&HDCDCE0&\pos(52,190)}I'm sorry
+Dialogue: 0,0:02:54.64,0:02:58.58,Italics,Osanai,0,0,0,,"Please buy four candy apples and a canelé."
+Dialogue: 0,0:02:58.58,0:02:59.85,Italics,Osanai,0,0,0,,"I'm sorry."
+Dialogue: 0,0:03:05.09,0:03:10.85,Italics,Phone,0,0,0,,The number you have dialed is outside\Nthe service area or is switched off.
+Dialogue: 0,0:03:29.16,0:03:30.00,Italics,Kengo,0,0,0,,What is it?
+Dialogue: 0,0:03:30.00,0:03:32.09,Default,Kobato,0,0,0,,Kengo. Come over right away.
+Dialogue: 0,0:03:32.09,0:03:34.12,Italics,Kengo,0,0,0,,Want another extra spicy tanmen?
+Dialogue: 0,0:03:34.12,0:03:36.15,Default,Kobato,0,0,0,,Osanai-san's been abducted.
+Dialogue: 0,0:03:36.15,0:03:38.79,Default,Kobato,0,0,0,,Her kidnapper's demanding a ransom.
+Dialogue: 0,0:03:38.79,0:03:41.32,Default,Kobato,0,0,0,,And Osanai-san just sent me a message.
+Dialogue: 0,0:03:41.32,0:03:43.80,Default,Kobato,0,0,0,,I'm gonna find out where \Nshe is and call the police.
+Dialogue: 0,0:03:43.80,0:03:45.54,Default,Kobato,0,0,0,,Please, come give me a hand.
+Dialogue: 0,0:03:45.54,0:03:47.98,Italics,Kengo,0,0,0,,Jogoro. That's not funny.
+Dialogue: 0,0:03:47.98,0:03:50.48,Default,Kobato,0,0,0,,I'm not joking. It's true.
+Dialogue: 0,0:03:50.48,0:03:53.15,Default,Kobato,0,0,0,,The police are heading \Nto Osanai-san's place now.
+Dialogue: 0,0:03:53.15,0:03:55.70,Italics,Kengo,0,0,0,,Don't you have anyone else you can ask?
+Dialogue: 0,0:03:55.70,0:03:56.64,Default,Kobato,0,0,0,,No, I don't!
+Dialogue: 0,0:04:01.65,0:04:04.66,Default,Text,0,0,0,,{\an1\bord0\shad0\blur0.4\b1\fs26\fscx90\fnTimes New Roman\pos(296,81.333)}Kobato Japanese Confectionery
+Dialogue: 0,0:04:11.90,0:04:13.04,Default,Kengo,0,0,0,,What's this?
+Dialogue: 0,0:04:13.04,0:04:16.09,Default,Kobato,0,0,0,,Only Osanai-san and I have this map.
+Dialogue: 0,0:04:16.42,0:04:21.25,Default,Kobato,0,0,0,,It's a special map she made\Nlisting all the sweets shops across town.
+Dialogue: 0,0:04:21.63,0:04:24.67,Default,Kobato,0,0,0,,And this is the message she sent me.
+Dialogue: 0,0:04:25.89,0:04:28.06,Default,Kengo,0,0,0,,Just one canelé?
+Dialogue: 0,0:04:28.06,0:04:29.64,Default,Kobato,0,0,0,,Is it odd that it's just one?
+Dialogue: 0,0:04:30.27,0:04:33.01,Default,Kengo,0,0,0,,The canelés I know are tiny.
+Dialogue: 0,0:04:33.01,0:04:34.52,Default,Kengo,0,0,0,,Why would she want just one?
+Dialogue: 0,0:04:35.07,0:04:36.78,Default,Kobato,0,0,0,,I thought so.
+Dialogue: 0,0:04:37.45,0:04:39.68,Default,Kobato,0,0,0,,This isn't just an errand request.
+Dialogue: 0,0:04:40.15,0:04:41.37,Default,Kobato,0,0,0,,Look at this.
+Dialogue: 0,0:04:41.37,0:04:44.36,Default,Kobato,0,0,0,,This is the shop that sells candy apples.
+Dialogue: 0,0:04:43.57,0:04:49.58,Default,Text,0,0,0,,{\bord0\shad0\b1\fs20\c&H4321A6&\pos(342,168.667)\frz20.65}Muramatsuya
+Dialogue: 0,0:04:45.15,0:04:47.23,Default,Kobato,0,0,0,,Muramatsuya's candy apples.
+Dialogue: 0,0:04:47.23,0:04:51.22,Default,Kobato,0,0,0,,The next stop on Osanai's \NSummer Sweets Selection.
+Dialogue: 0,0:04:51.22,0:04:52.41,Default,Kengo,0,0,0,,Say what?
+Dialogue: 0,0:04:54.08,0:04:58.02,Default,Kobato,0,0,0,,And the canelés are listed at...
+Dialogue: 0,0:04:58.34,0:05:00.84,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fax0.01\b1\an1\fs30\pos(131.333,166.667)\frz5.541\c&H404341&}Lemon Seed
+Dialogue: 0,0:04:58.34,0:05:00.84,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fax0.01\b1\an1\fs30\frz5.541\c&H404341&\pos(393.333,142)}Canelés
+Dialogue: 0,0:04:59.13,0:05:00.48,Default,Kobato,0,0,0,,Lemon Seed.
+Dialogue: 0,0:05:05.58,0:05:07.38,Default,Kengo,0,0,0,,Found it. Here.
+Dialogue: 0,0:05:05.59,0:05:07.97,Default,Text,0,0,0,,{\bord0\shad0\b1\fs18\c&H4321A6&\pos(320.667,162)\frz352.1}Lemon Seed
+Dialogue: 0,0:05:08.31,0:05:11.35,Default,Kobato,0,0,0,,Osanai-san gave me a riddle a while back.
+Dialogue: 0,0:05:11.35,0:05:11.81,Default,Text,0,0,0,,{\fad(0,450)\bord0\shad0\b1\fs16\c&H4321A6&\pos(358,150)}Laroche
+Dialogue: 0,0:05:11.77,0:05:15.85,Default,Kobato,0,0,0,,She listed two shops and asked me \Nto meet her between them.
+Dialogue: 0,0:05:12.72,0:05:13.47,Default,Text,0,0,0,,{\fad(450,0)\bord0\shad0\b1\fs16\c&H4321A6&\pos(263.333,202.667)}Ginsendo
+Dialogue: 0,0:05:13.47,0:05:15.85,Default,Text,0,0,0,,{\bord0\shad0\b1\fs16\c&H4321A6&\pos(384,86.667)}Laroche
+Dialogue: 0,0:05:13.47,0:05:15.85,Default,Text,0,0,0,,{\bord0\shad0\b1\fs16\c&H4321A6&\pos(249.333,282.667)}Ginsendo
+Dialogue: 0,0:05:13.47,0:05:15.85,Default,Text,0,0,0,,{\bord0\shad0\b1\fs16\c&H4321A6&\pos(405.333,149.333)}Berry Berry\Nat San'yadori
+Dialogue: 0,0:05:16.58,0:05:19.85,Default,Kengo,0,0,0,,By that logic, she'd be around here.
+Dialogue: 0,0:05:19.86,0:05:22.36,Default,Text,0,0,0,,{\bord0\shad0\b1\fscx90\fs15\c&H767D72&\pos(370.667,156.667)\frz353.1}Remora Akanebe
+Dialogue: 0,0:05:20.70,0:05:22.36,Default,Kengo,0,0,0,,It's a shopping mall.
+Dialogue: 0,0:05:22.85,0:05:24.59,Default,Kengo,0,0,0,,Why? It'd be crowded.
+Dialogue: 0,0:05:26.57,0:05:28.89,Default,Kobato,0,0,0,,That's where the quantities come in.
+Dialogue: 0,0:05:30.88,0:05:32.38,Default,Kobato,0,0,0,,We have to apply what we know.
+Dialogue: 0,0:05:40.86,0:05:42.19,Default,Kobato,0,0,0,,Four to one.
+Dialogue: 0,0:05:42.82,0:05:44.66,Default,Kobato,0,0,0,,Four from Muramatsuya.
+Dialogue: 0,0:05:44.66,0:05:46.69,Default,Kobato,0,0,0,,One from Lemon Seed.
+Dialogue: 0,0:05:47.76,0:05:49.76,Default,Text,0,0,0,,{\bord0\shad0\b1\fscx90\fs15\frz338.9\pos(381.333,180)\c&HB5885E&}Nan{\alpha&HFF&\t(140,141,\alpha&H00&)}bu Gym{\alpha&HFF&\t(270,271,\alpha&H00&)}nasiu{\alpha&HFF&\t(390,391,\alpha&H00&)}m
+Dialogue: 0,0:05:48.51,0:05:49.37,Default,Kobato,0,0,0,,Here.
+Dialogue: 0,0:05:49.75,0:05:51.50,Default,Kengo,0,0,0,,Nanbu Gymnasium?
+Dialogue: 0,0:05:51.82,0:05:54.35,Default,Kobato,0,0,0,,Huh? Was that not it?
+Dialogue: 0,0:05:54.35,0:05:58.14,Default,Kengo,0,0,0,,Jogoro, didn't you know? \NThat place is being rebuilt.
+Dialogue: 0,0:05:58.53,0:06:01.19,Default,Kengo,0,0,0,,It's a giant, locked-down derelict right now.
+Dialogue: 0,0:06:44.74,0:06:46.08,Default,Kobato,0,0,0,,Here, maybe?
+Dialogue: 0,0:07:02.88,0:07:04.15,Default,Kobato,0,0,0,,It's perfectly clean.
+Dialogue: 0,0:07:04.53,0:07:06.72,Default,Kobato,0,0,0,,Someone must have driven it here recently.
+Dialogue: 0,0:07:07.42,0:07:09.98,Default,Kengo,0,0,0,,Maybe the back door's been left open.
+Dialogue: 0,0:07:32.95,0:07:34.49,Default,Kengo,0,0,0,,What's up, Jogoro?
+Dialogue: 0,0:07:34.49,0:07:35.53,Default,Kobato,0,0,0,,Over there.
+Dialogue: 0,0:07:35.53,0:07:38.89,Default,Kobato,0,0,0,,I'm not sure, but it looks \Nlike a lollipop wrapper.
+Dialogue: 0,0:07:39.54,0:07:40.74,Default,Kengo,0,0,0,,A lollipop?
+Dialogue: 0,0:07:41.22,0:07:42.81,Default,Kobato,0,0,0,,Candy on a stick.
+Dialogue: 0,0:07:43.47,0:07:45.76,Default,Kobato,0,0,0,,Osanai-san has them sometimes.
+Dialogue: 0,0:07:46.75,0:07:50.42,Default,Kengo,0,0,0,,She'd better not have gone off\Nwith someone offering her candy.
+Dialogue: 0,0:07:51.35,0:07:53.43,Default,Kobato,0,0,0,,That's not funny, Kengo.
+Dialogue: 0,0:07:53.43,0:07:54.37,Default,Kengo,0,0,0,,Sorry.
+Dialogue: 0,0:07:54.87,0:07:56.38,Default,Kengo,0,0,0,,So are you certain?
+Dialogue: 0,0:07:57.51,0:07:59.23,Default,Kobato,0,0,0,,Not yet.
+Dialogue: 0,0:08:09.31,0:08:11.23,Default,Kobato,0,0,0,,Kengo, what do you think that is?
+Dialogue: 0,0:08:15.29,0:08:17.16,Default,Kengo,0,0,0,,I've seen one somewhere before.
+Dialogue: 0,0:08:18.01,0:08:20.34,Default,Kengo,0,0,0,,I think it's a voice changer.
+Dialogue: 0,0:08:22.34,0:08:27.15,Default,Kobato,0,0,0,,The call Osanai-san's mother \Nreceived was through a machine.
+Dialogue: 0,0:08:27.88,0:08:29.05,Default,Kengo,0,0,0,,Should we call the police?
+Dialogue: 0,0:08:31.28,0:08:33.79,Default,Kobato,0,0,0,,Let's make sure Osanai-san's here first.
+Dialogue: 0,0:08:35.56,0:08:40.32,Default,Kobato,0,0,0,,If the front passenger seat was empty\N and she was in the back,
+Dialogue: 0,0:08:40.32,0:08:41.99,Default,Kobato,0,0,0,,there must've been multiple people.
+Dialogue: 0,0:08:42.56,0:08:45.59,Default,Kobato,0,0,0,,At least two. Probably three.
+Dialogue: 0,0:08:45.59,0:08:46.83,Default,Kobato,0,0,0,,Let's be careful.
+Dialogue: 0,0:08:48.36,0:08:50.67,Default,Kengo,0,0,0,,What now? Smash a window and go inside?
+Dialogue: 0,0:08:50.67,0:08:53.42,Default,Kobato,0,0,0,,No, I don't want them to know we're here.
+Dialogue: 0,0:08:55.94,0:08:57.09,Default,Kobato,0,0,0,,That door.
+Dialogue: 0,0:08:58.53,0:08:59.48,Default,Kengo,0,0,0,,Let's go.
+Dialogue: 0,0:09:26.87,0:09:27.73,Default,Kengo,0,0,0,,What is it?
+Dialogue: 0,0:09:28.35,0:09:29.24,Default,Kobato,0,0,0,,Look.
+Dialogue: 0,0:09:54.29,0:09:56.80,Default,Isawa,0,0,0,,You can't be serious.
+Dialogue: 0,0:09:56.80,0:09:57.44,Default,Kengo,0,0,0,,Jogoro.
+Dialogue: 0,0:09:58.08,0:10:00.81,Default,Isawa,0,0,0,,She's beyond useless. Total trash.
+Dialogue: 0,0:10:00.81,0:10:02.28,Default,Hojo,0,0,0,,I know.
+Dialogue: 0,0:10:02.28,0:10:03.40,Default,Kobato,0,0,0,,Voices.
+Dialogue: 0,0:10:03.40,0:10:05.17,Default,Kengo,0,0,0,,Yeah. What now?
+Dialogue: 0,0:10:05.59,0:10:09.43,Default,Kobato,0,0,0,,We've come this far. Let's get a look \Nat Osanai-san before we call the police.
+Dialogue: 0,0:10:10.28,0:10:14.76,Default,Hojo,0,0,0,,She was the one who was trying to get cozy, \Nand now she wants to bail. What a brat.
+Dialogue: 0,0:10:15.07,0:10:18.46,Default,Isawa,0,0,0,,Gonna kill Sanae the next time I see her.
+Dialogue: 0,0:10:18.46,0:10:21.29,Default,Hojo,0,0,0,,Sweet idea. Bet she's gonna cry again.
+Dialogue: 0,0:10:21.60,0:10:24.95,Default,Hojo,0,0,0,,She was so terrified of that wrench \Nlast time. That was hilarious.
+Dialogue: 0,0:10:24.95,0:10:27.09,Default,Isawa,0,0,0,,It's Sanae's own fault, though.
+Dialogue: 0,0:10:27.09,0:10:30.29,Default,Hojo,0,0,0,,She's stewing in her own jaws.
+Dialogue: 0,0:10:30.76,0:10:31.79,Default,Isawa,0,0,0,,You mean "juices"?
+Dialogue: 0,0:10:31.79,0:10:33.43,Default,Hojo,0,0,0,,Oh, is that the phrase?
+Dialogue: 0,0:10:37.23,0:10:38.77,Default,Isawa,0,0,0,,Seriously?
+Dialogue: 0,0:10:43.18,0:10:48.14,Default,Isawa,0,0,0,,Either way, {\i1}you're{\i0} the worst one.
+Dialogue: 0,0:10:48.14,0:10:53.13,Default,Isawa,0,0,0,,You look so docile, \Nbut you've really done it.
+Dialogue: 0,0:10:53.13,0:10:54.62,Default,Isawa,0,0,0,,It was you, wasn't it?
+Dialogue: 0,0:10:58.37,0:11:00.06,Default,Isawa,0,0,0,,Don't just sit there.
+Dialogue: 0,0:11:00.57,0:11:05.92,Default,Isawa,0,0,0,,I got put on probation \Nbecause you ratted me out.
+Dialogue: 0,0:11:05.92,0:11:09.34,Default,Isawa,0,0,0,,And you're still gonna act \Nlike it's not your problem?
+Dialogue: 0,0:11:09.34,0:11:14.35,Default,Hojo,0,0,0,,Grovel and beg Hasemi for\N forgiveness. Say you did it.
+Dialogue: 0,0:11:14.35,0:11:17.93,Default,Sanada,0,0,0,,Yeah. Hurry up and get down on your knees.
+Dialogue: 0,0:11:17.93,0:11:19.33,Default,Hojo,0,0,0,,Come on.
+Dialogue: 0,0:11:19.67,0:11:22.34,Default,Isawa,0,0,0,,Say something, yeah?
+Dialogue: 0,0:11:26.41,0:11:28.36,Default,Isawa,0,0,0,,You piss me off. You know that?
+Dialogue: 0,0:11:29.78,0:11:32.05,Default,Hojo,0,0,0,,Like, seriously.
+Dialogue: 0,0:11:39.22,0:11:41.46,Italics,Investigator,0,0,0,,Hello, Osanai here.
+Dialogue: 0,0:11:41.46,0:11:44.78,Default,Kobato,0,0,0,,Hello. I'm Kobato. From earlier.
+Dialogue: 0,0:11:44.78,0:11:46.33,Default,Kobato,0,0,0,,We found Yuki-san.
+Dialogue: 0,0:11:47.50,0:11:49.30,Default,Kobato,0,0,0,,She's at the Nanbu Gymnasium.
+Dialogue: 0,0:11:49.30,0:11:52.18,Default,Kobato,0,0,0,,In the martial arts room \Nat the closed Nanbu Gymnasium.
+Dialogue: 0,0:11:52.18,0:11:55.07,Default,Kobato,0,0,0,,The kidnappers are a group \Nof five girls, all high school age.
+Dialogue: 0,0:11:56.11,0:11:57.63,Default,Kobato,0,0,0,,Are the police there?
+Dialogue: 0,0:11:57.63,0:11:59.13,Default,Investigator,0,0,0,,Who are you?
+Dialogue: 0,0:11:59.59,0:12:01.63,Default,Investigator,0,0,0,,Is what you just said true?
+Dialogue: 0,0:12:06.18,0:12:08.81,Default,Kobato,0,0,0,,I'm Kobato Jogoro.
+Dialogue: 0,0:12:08.81,0:12:10.64,Default,Kobato,0,0,0,,I'm Osanai Yuki-san's friend.
+Dialogue: 0,0:12:11.02,0:12:14.43,Default,Kobato,0,0,0,,I had a hunch where she might be\N and went looking for her.
+Dialogue: 0,0:12:14.99,0:12:18.93,Default,Kobato,0,0,0,,Osanai-san's currently tied up \Nand surrounded by her kidnappers.
+Dialogue: 0,0:12:19.48,0:12:20.66,Default,Kobato,0,0,0,,Please come quickly.
+Dialogue: 0,0:12:20.66,0:12:22.44,Italics,Investigator,0,0,0,,Nanbu Gymnasium, correct?
+Dialogue: 0,0:12:22.44,0:12:23.40,Default,Kobato,0,0,0,,Yes.
+Dialogue: 0,0:12:23.71,0:12:26.58,Italics,Investigator,0,0,0,,Understood. We'll be there in five minutes.
+Dialogue: 0,0:12:26.58,0:12:28.04,Default,Kobato,0,0,0,,Thanks.
+Dialogue: 0,0:12:33.81,0:12:35.45,Default,Kobato,0,0,0,,My nerves...
+Dialogue: 0,0:12:36.00,0:12:39.16,Default,Kengo,0,0,0,,Jogoro, did you see the girl \Nwho was interrogating her?
+Dialogue: 0,0:12:39.16,0:12:41.18,Default,Kobato,0,0,0,,Yeah, I did.
+Dialogue: 0,0:12:41.18,0:12:43.30,Default,Kengo,0,0,0,,That was Isawa Hasemi.
+Dialogue: 0,0:12:43.30,0:12:44.35,Default,Kengo,0,0,0,,I'm sure of it.
+Dialogue: 0,0:12:44.94,0:12:46.24,Default,Kobato,0,0,0,,Isn't Isawa...
+Dialogue: 0,0:12:46.24,0:12:48.40,Default,Kengo,0,0,0,,The one who dragged \NKawamata Sanae into their group.
+Dialogue: 0,0:12:48.83,0:12:50.94,Default,Kobato,0,0,0,,The leader of the drug group.
+Dialogue: 0,0:12:52.29,0:12:55.73,Default,Kengo,0,0,0,,From what I've heard, \NIsawa's pretty messed up.
+Dialogue: 0,0:12:55.73,0:12:57.56,Default,Kengo,0,0,0,,We don't know what she might do.
+Dialogue: 0,0:13:00.06,0:13:02.66,Default,Isawa,0,0,0,,I'll spare your face.
+Dialogue: 0,0:13:02.66,0:13:04.81,Default,Isawa,0,0,0,,How about you put your arm out?
+Dialogue: 0,0:13:06.86,0:13:09.96,Default,Hojo,0,0,0,,Aw, Hasemi, you're too kind.
+Dialogue: 0,0:13:10.63,0:13:12.79,Default,Isawa,0,0,0,,Feel like apologizing now?
+Dialogue: 0,0:13:14.28,0:13:15.74,Default,Isawa,0,0,0,,Although...
+Dialogue: 0,0:13:15.74,0:13:18.30,Default,Isawa,0,0,0,,I won't be stopping now, either way.
+Dialogue: 0,0:13:19.74,0:13:20.59,Default,Kengo,0,0,0,,Let's go.
+Dialogue: 0,0:13:21.49,0:13:22.51,Default,Osanai,0,0,0,,Hey!
+Dialogue: 0,0:13:40.73,0:13:42.22,Default,Osanai,0,0,0,,Isawa-san.
+Dialogue: 0,0:13:42.22,0:13:46.63,Default,Osanai,0,0,0,,Five slaps. One punch to \Nthe shoulder. One to the arm.
+Dialogue: 0,0:13:46.63,0:13:49.36,Default,Osanai,0,0,0,,A horrible punch to the stomach.
+Dialogue: 0,0:13:49.36,0:13:51.34,Default,Osanai,0,0,0,,Two kicks to the shin.
+Dialogue: 0,0:13:51.34,0:13:54.36,Default,Osanai,0,0,0,,Another to the knee \Nthat was aimed at the shin.
+Dialogue: 0,0:13:55.01,0:13:56.15,Default,Osanai,0,0,0,,And...
+Dialogue: 0,0:13:56.67,0:14:00.58,Default,Osanai,0,0,0,,Tugging my hair once \Neven after I said it hurt.
+Dialogue: 0,0:14:01.58,0:14:04.29,Default,Osanai,0,0,0,,And the person behind me: Hojo-san.
+Dialogue: 0,0:14:05.16,0:14:09.32,Default,Osanai,0,0,0,,She suggested tying me up\Neven though she knew I couldn't run away.
+Dialogue: 0,0:14:09.32,0:14:14.61,Default,Osanai,0,0,0,,I'm tied up so tight right now, \NI have no sensation in my fingers.
+Dialogue: 0,0:14:15.57,0:14:16.75,Default,Osanai,0,0,0,,But it's fine.
+Dialogue: 0,0:14:17.22,0:14:19.62,Default,Osanai,0,0,0,,It hurt, but it's fine.
+Dialogue: 0,0:14:20.05,0:14:23.79,Default,Osanai,0,0,0,,It hurt inside my mouth \Na little, but it's fine.
+Dialogue: 0,0:14:23.79,0:14:26.44,Default,Osanai,0,0,0,,It doesn't bother me. So don't worry.
+Dialogue: 0,0:14:27.44,0:14:28.44,Default,Osanai,0,0,0,,But...
+Dialogue: 0,0:14:28.70,0:14:32.61,Default,Osanai,0,0,0,,If you hurt me with that, \Nyou'll leave a mark.
+Dialogue: 0,0:14:33.32,0:14:35.92,Default,Osanai,0,0,0,,Think about what happens then.
+Dialogue: 0,0:14:36.40,0:14:38.20,Default,Osanai,0,0,0,,You get it, don't you?
+Dialogue: 0,0:14:40.56,0:14:46.40,Default,Osanai,0,0,0,,If that happens, I'll probably end up \Nbeing reminded every time I see it.
+Dialogue: 0,0:14:46.81,0:14:49.46,Default,Osanai,0,0,0,,About you, Isawa-san.
+Dialogue: 0,0:14:50.04,0:14:52.58,Default,Osanai,0,0,0,,And Hojo-san.
+Dialogue: 0,0:14:53.48,0:14:54.60,Default,Osanai,0,0,0,,Ueno-san.
+Dialogue: 0,0:14:55.06,0:14:56.25,Default,Osanai,0,0,0,,Soda-san.
+Dialogue: 0,0:14:56.77,0:14:57.86,Default,Osanai,0,0,0,,Hayashi-san.
+Dialogue: 0,0:14:59.23,0:15:01.81,Default,Osanai,0,0,0,,I don't think I'll ever \Nbe able to forget you.
+Dialogue: 0,0:15:05.40,0:15:06.48,Default,Isawa,0,0,0,,So?
+Dialogue: 0,0:15:10.21,0:15:13.54,Default,Isawa,0,0,0,,So what if you remember me?
+Dialogue: 0,0:15:13.54,0:15:17.40,Default,Isawa,0,0,0,,Why don't I make it easier \Nfor you to remember?
+Dialogue: 0,0:15:20.22,0:15:21.98,Default,Isawa,0,0,0,,Wanna try the throat?
+Dialogue: 0,0:15:24.08,0:15:26.10,Default,Isawa,0,0,0,,Careful how you move or you'll die.
+Dialogue: 0,0:15:26.10,0:15:27.92,Default,Isawa,0,0,0,,Hah, although...
+Dialogue: 0,0:15:28.26,0:15:31.58,Default,Isawa,0,0,0,,Maybe you're better off dead!
+Dialogue: 0,0:15:32.42,0:15:33.94,Default,Kengo,0,0,0,,That's enough, moron.
+Dialogue: 0,0:15:39.94,0:15:41.39,Default,Kobato,0,0,0,,Um...
+Dialogue: 0,0:15:44.73,0:15:47.22,Default,Kobato,0,0,0,,You don't want any more on your record.
+Dialogue: 0,0:15:51.02,0:15:52.25,Default,Isawa,0,0,0,,Who are you?
+Dialogue: 0,0:15:52.25,0:15:53.75,Default,Kobato,0,0,0,,Strangers.
+Dialogue: 0,0:15:53.75,0:15:55.24,Default,Kobato,0,0,0,,Oh, him, too.
+Dialogue: 0,0:15:55.24,0:15:56.68,Default,Isawa,0,0,0,,Get lost.
+Dialogue: 0,0:15:56.68,0:15:58.74,Default,Isawa,0,0,0,,We're in the middle of a chat.
+Dialogue: 0,0:15:59.40,0:16:01.00,Default,Kengo,0,0,0,,A chat?
+Dialogue: 0,0:16:02.43,0:16:03.61,Default,Kengo,0,0,0,,Try being funnier.
+Dialogue: 0,0:16:10.72,0:16:12.42,Default,Isawa,0,0,0,,Don't touch me!
+Dialogue: 0,0:16:12.42,0:16:15.08,Default,Isawa,0,0,0,,I told you I'm the victim here!
+Dialogue: 0,0:16:23.03,0:16:24.89,Default,Osanai,0,0,0,,Yeah. It's me.
+Dialogue: 0,0:16:25.36,0:16:26.51,Default,Osanai,0,0,0,,I'm not hurt.
+Dialogue: 0,0:16:28.14,0:16:30.59,Default,Osanai,0,0,0,,They want to hear from me tomorrow.
+Dialogue: 0,0:16:32.07,0:16:36.18,Default,Osanai,0,0,0,,Sorry. The police will give me a ride home.
+Dialogue: 0,0:16:40.03,0:16:43.21,Default,Osanai,0,0,0,,Kobato-kun. Does it hurt? Are you all right?
+Dialogue: 0,0:16:44.27,0:16:46.65,Default,Kobato,0,0,0,,It's nothing compared to what Kengo took.
+Dialogue: 0,0:16:48.11,0:16:51.11,Default,Osanai,0,0,0,,I have to thank Dojima-kun, too.
+Dialogue: 0,0:16:51.11,0:16:54.39,Default,Kobato,0,0,0,,He left in an ambulance. \NIt'll have to be another time.
+Dialogue: 0,0:16:57.34,0:16:59.17,Default,Osanai,0,0,0,,I hope he's okay.
+Dialogue: 0,0:16:59.17,0:17:02.12,Default,Kobato,0,0,0,,Ah, it couldn't have been \Nmore than a few scrapes.
+Dialogue: 0,0:17:02.55,0:17:04.20,Default,Kobato,0,0,0,,Are you okay, though?
+Dialogue: 0,0:17:04.20,0:17:06.68,Default,Osanai,0,0,0,,You heard that, huh?
+Dialogue: 0,0:17:08.54,0:17:10.91,Default,Osanai,0,0,0,,I'm actually hurting all over.
+Dialogue: 0,0:17:11.52,0:17:14.83,Default,Osanai,0,0,0,,She doesn't hold back when she hits me.
+Dialogue: 0,0:17:15.98,0:17:16.98,Default,Kobato,0,0,0,,Yeah?
+Dialogue: 0,0:17:17.44,0:17:19.36,Default,Officer,0,0,0,,Shall we be off?
+Dialogue: 0,0:17:19.89,0:17:20.81,Default,Osanai,0,0,0,,Okay.
+Dialogue: 0,0:17:22.79,0:17:25.49,Default,Osanai,0,0,0,,Thanks for coming, Kobato-kun.
+Dialogue: 0,0:17:26.19,0:17:29.49,Default,Osanai,0,0,0,,I had a feeling you'd come.
+Dialogue: 0,0:17:29.95,0:17:34.72,Default,Kobato,0,0,0,,That reckless trash talk was only \Nbecause you knew I was there, wasn't it?
+Dialogue: 0,0:17:35.14,0:17:39.18,Default,Osanai,0,0,0,,I never expected you to \Nburst in like that, though.
+Dialogue: 0,0:17:40.61,0:17:43.12,Default,Osanai,0,0,0,,I thought I was buying time.
+Dialogue: 0,0:17:53.33,0:17:55.66,Default,Osanai,0,0,0,,Thank you very much.
+Dialogue: 0,0:17:55.66,0:17:57.58,Default,Kobato,0,0,0,,Ah, um...
+Dialogue: 0,0:17:58.48,0:18:00.20,Default,Kobato,0,0,0,,You're welcome.
+Dialogue: 0,0:18:04.08,0:18:06.49,Default,Kobato,0,0,0,,What's wrong? Is it where you got hit?
+Dialogue: 0,0:18:06.49,0:18:08.58,Default,Osanai,0,0,0,,That's part of it, but...
+Dialogue: 0,0:18:09.13,0:18:10.80,Default,Osanai,0,0,0,,I'm hungry.
+Dialogue: 0,0:18:14.05,0:18:15.77,Default,Kobato,0,0,0,,Hey, Osanai-san.
+Dialogue: 0,0:18:16.14,0:18:17.86,Default,Kobato,0,0,0,,You've had a rough day.
+Dialogue: 0,0:18:18.38,0:18:22.17,Default,Kobato,0,0,0,,I'll buy something you like \Nand bring it over to your place.
+Dialogue: 0,0:18:24.28,0:18:28.28,Default,Osanai,0,0,0,,It's fine. I should be \Nthe one buying you gifts.
+Dialogue: 0,0:18:28.55,0:18:32.53,Default,Kobato,0,0,0,,Nah, you can do that later. \NThis is something different.
+Dialogue: 0,0:18:32.53,0:18:35.52,Default,Osanai,0,0,0,,Really? In that case...
+Dialogue: 0,0:18:35.52,0:18:39.79,Default,Kobato,0,0,0,,Let's make it the next stop on\NOsanai's Summer Sweets Selection.
+Dialogue: 0,0:18:40.05,0:18:41.32,Default,Kobato,0,0,0,,Your next one was...
+Dialogue: 0,0:18:42.68,0:18:44.54,Default,Osanai,0,0,0,,Tinker Linker's peach pie!
+Dialogue: 0,0:18:45.11,0:18:49.06,Default,Osanai,0,0,0,,They use white peaches.\N It's really, {\i1}really{\i0} delicious.
+Dialogue: 0,0:18:52.34,0:18:55.63,Default,Kobato,0,0,0,,All right. I'll go buy some peach pie.
+Dialogue: 0,0:18:56.02,0:18:57.29,Default,Osanai,0,0,0,,Thanks.
+Dialogue: 0,0:18:57.85,0:19:02.91,Default,Kobato,0,0,0,,All that's left now is \NCecilia's summer tropical parfait.
+Dialogue: 0,0:19:05.31,0:19:08.31,Default,Text,0,0,0,,{\an1\bord0\shad0\fax-0.09\blur0.3\b1\fs20\fscx90\fnTimes New Roman\pos(74.667,172)\frz4.116}Kobato Japanese Confectionery
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs22\an1\c&H5840CA&\frz358\pos(242,81.333)}Osanai's Top 10!
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs16\an1\c&H545754&\frz358\pos(163.333,114)}Cecilia
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs16\an1\c&H545754&\frz358\pos(284.667,114.667)} Summer Tropical Parfait
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs16\an1\c&H545754&\frz358\pos(164,154)}Tinker Linker
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs16\an1\c&H545754&\frz358\pos(313.333,160.667)}Peach Pie
+Dialogue: 1,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\p1\bord0\shad0\fscy2\alpha&H20&\c&H8169B8&\fscx230\frz357.4\pos(270,152)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs16\an1\c&H545754&\frz358\pos(148.667,194.667)}Muramatsuya
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs14\an1\c&H545754&\frz358\pos(262,200)}Candy Apples
+Dialogue: 0,0:19:12.57,0:19:15.57,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs14\an1\c&H5F49BD&\frz358\pos(428,199.333)}*Note sale date!*
+Dialogue: 0,0:19:25.27,0:19:26.63,Default,Staff,0,0,0,,Welcome.
+Dialogue: 0,0:19:27.35,0:19:28.96,Default,Staff,0,0,0,,Table for one?
+Dialogue: 0,0:19:28.96,0:19:31.39,Default,Kobato,0,0,0,,Um... I'm meeting someone inside.
+Dialogue: 0,0:19:42.81,0:19:43.83,Default,Kobato,0,0,0,,Kept you waiting.
+Dialogue: 0,0:19:44.44,0:19:45.40,Default,Osanai,0,0,0,,Nah.
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\fnTimes New Roman\bord1\fs14\shad0\blur0.3\c&H3660A4&\3c&H959CA8&\pos(504.666,114.667)\frz355.7\frx8\fry350}yen
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.19\c&H595757&\pos(262,124)\frz359.1}Cherry
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.23\c&H595757&\pos(482,139)}Banana
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\an8\fax-0.23\c&H474141&\pos(477.333,176)\frz359.1}Pineapple
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.23\c&H474141&\frz359.1\pos(432,240.667)}Kiwi
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.23\c&H474141&\frx0\fry16\pos(399.333,296.667)\frz357.2}Crepe
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.23\c&H474141&\frx0\fry16\pos(258,253.333)\frz355.5}Mango
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.23\c&H474141&\frx0\fry16\frz355.5\pos(249.333,230.667)}Whipped Cream
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.23\c&H474141&\frx0\fry16\frz355.5\pos(253.333,202.667)}Watermelon
+Dialogue: 0,0:19:52.19,0:19:53.69,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs9\fax-0.23\c&H474141&\frx0\fry16\frz355.5\pos(248,179.333)}Melon
+Dialogue: 0,0:19:56.11,0:19:59.35,Default,Osanai,0,0,0,,It's on me today.
+Dialogue: 0,0:20:00.08,0:20:01.95,Default,Osanai,0,0,0,,For helping me out.
+Dialogue: 0,0:20:05.58,0:20:08.74,Default,Osanai,0,0,0,,Two summer tropical parfaits, please.
+Dialogue: 0,0:20:19.33,0:20:21.30,Default,Osanai,0,0,0,,Hey, Kobato-kun.
+Dialogue: 0,0:20:21.72,0:20:23.99,Default,Osanai,0,0,0,,It's no fun if you don't say anything.
+Dialogue: 0,0:20:23.99,0:20:26.46,Default,Osanai,0,0,0,,Talk about something.
+Dialogue: 0,0:20:33.72,0:20:35.06,Default,Kobato,0,0,0,,Okay, then.
+Dialogue: 0,0:20:35.06,0:20:41.11,Default,Kobato,0,0,0,,A word on how fulfilling the summer break\Nof our second year of high school has been.
+Dialogue: 0,0:20:43.39,0:20:44.74,Default,Kobato,0,0,0,,This summer,
+Dialogue: 0,0:20:44.74,0:20:48.19,Default,Kobato,0,0,0,,we got caught up in an extraordinary \Nincident unbefitting of ordinary people.
+Dialogue: 0,0:20:49.69,0:20:53.82,Default,Kobato,0,0,0,,What started off as a summer \Nspent enjoying sweets together
+Dialogue: 0,0:20:53.82,0:20:56.36,Default,Kobato,0,0,0,,became a summer \NI don't think we'll ever forget.
+Dialogue: 0,0:20:57.87,0:20:58.80,Default,Kobato,0,0,0,,But...
+Dialogue: 0,0:21:02.45,0:21:06.73,Default,Kobato,0,0,0,,You knew you were going to be \Nkidnapped, didn't you, Osanai-san?
+
+

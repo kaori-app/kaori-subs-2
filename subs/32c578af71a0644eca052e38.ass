@@ -1,0 +1,496 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H78000000,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H78000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: Overlap/Flashback,Trebuchet MS,24,&H00E5E5EA,&H000000FF,&H00343232,&H783F3F41,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.79,0:00:02.33,Default,Text,0000,0000,0000,,{\an8\fs36\fscx80\shad0\fax-0.4\fay-0.07\bord4.5\3c&HA9BDC8&\c&H293138&\frz344\frx42\fry358\pos(400,94.667)}\h\h\hShuragami\N{\fay-0.09}Kyoushirou
+Dialogue: 0,0:00:02.33,0:00:02.91,Default,Text,0000,0000,0000,,{\an8\fs42\fscx80\shad0\fay0.04\fax0.02\bord4.5\3c&HA9BDC8&\c&H293138&\frz10.84\frx62\fry14\pos(235.334,100.667)}Moriya\N{\fay0.1}Ryuuzou
+Dialogue: 0,0:00:03.00,0:00:05.33,Default,Text,0000,0000,0000,,{\fad(800,0)\an8\fs10\fscx80\shad0\bord2.5\3c&HA9BDC8&\c&H293138&\pos(168,104)}Shuragami\NKyoushirou
+Dialogue: 0,0:00:03.00,0:00:05.33,Default,Text,0000,0000,0000,,{\fad(800,0)\an8\fs10\fscx80\shad0\bord2.5\3c&HA9BDC8&\c&H293138&\pos(458,104)}Moriya\NRyuuzou
+Dialogue: 0,0:00:20.79,0:00:23.02,Default,Moriya,0000,0000,0000,,And now, you are one of us.
+Dialogue: 0,0:00:23.02,0:00:27.72,Default,Kyoushirou,0000,0000,0000,,I shall dedicate flesh and \Nbone to working for you.
+Dialogue: 0,0:00:27.72,0:00:32.19,Default,Moriya,0000,0000,0000,,As it happens, I already have a job for you.
+Dialogue: 0,0:00:34.40,0:00:36.32,Default,Moriya,0000,0000,0000,,The Gekkenkai.
+Dialogue: 0,0:00:38.78,0:00:43.78,Default,Text,0000,0000,0000,,{\an1\fnTimes New Roman\bord1\blur0.4\shad1\b0\fs18\fscx90\c&HC6E3F3&\3c&H030608&\pos(250.666,267.333)}Episode 4
+Dialogue: 0,0:00:38.78,0:00:43.78,Default,Text,0000,0000,0000,,{\an2\fnTimes New Roman\bord1\blur0.4\shad1\b0\fs20\fscx90\c&HC6E3F3&\3c&H030608&\pos(368,267.333)}Gekken
+Dialogue: 0,0:00:43.79,0:00:45.33,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\shad0\c&H33312A&\3c&H2A518F&\pos(51,194)\fax-0.06\fry340}Mightiest\Nof All
+Dialogue: 0,0:00:43.79,0:00:45.33,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&HDEEFFC&\3c&H9D6885&\fax-0.06\fry340\pos(317.333,288)}Moriya\NClan\NEvent
+Dialogue: 0,0:00:43.79,0:00:45.33,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H294C38&\3c&H5ECD97&\fax-0.06\fry340\pos(378,332.667)}Japan \NGekkenkai
+Dialogue: 0,0:00:43.79,0:00:45.33,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\pos(418,438)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:43.79,0:00:45.33,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\pos(464,356.667)}Prize \NMoney:\N{\fs30}5
+Dialogue: 1,0:00:44.55,0:00:47.80,Default,Man,0000,0000,0000,,The Japan Gekkenkai fencing \Ntournament is almost upon us!
+Dialogue: 0,0:00:45.33,0:00:45.87,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\shad0\c&H33312A&\3c&H2A518F&\move(51,194,51,163)\fax-0.06\fry340}Mightiest\Nof All
+Dialogue: 0,0:00:45.33,0:00:45.87,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&HDEEFFC&\3c&H9D6885&\fax-0.06\fry340\move(317.333,288,317.333,257)}Moriya\NClan\NEvent
+Dialogue: 0,0:00:45.33,0:00:45.87,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H294C38&\3c&H5ECD97&\fax-0.06\fry340\move(378,332.667,378,301.667)}Japan \NGekkenkai
+Dialogue: 0,0:00:45.33,0:00:45.87,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\move(418,438,418,407)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:45.33,0:00:45.87,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\move(464,356.667,464,325.667)}Prize \NMoney:\N{\fs30}5
+Dialogue: 0,0:00:45.87,0:00:46.67,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\shad0\c&H33312A&\3c&H2A518F&\move(51,163,51,52)\fax-0.06\fry340}Mightiest\Nof All
+Dialogue: 0,0:00:45.87,0:00:46.67,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&HDEEFFC&\3c&H9D6885&\fax-0.06\fry340\move(317.333,257,317.333,146)}Moriya\NClan\NEvent
+Dialogue: 0,0:00:45.87,0:00:46.67,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H294C38&\3c&H5ECD97&\fax-0.06\fry340\move(378,301.667,378,190.667)}Japan \NGekkenkai
+Dialogue: 0,0:00:45.87,0:00:46.67,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\move(418,407,418,296)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:45.87,0:00:46.67,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\move(464,325.667,464,214.667)}Prize \NMoney:\N{\fs30}5
+Dialogue: 0,0:00:46.67,0:00:47.42,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\shad0\c&H33312A&\3c&H2A518F&\move(51,52,51,-75)\fax-0.06\fry340}Mightiest\Nof All
+Dialogue: 0,0:00:46.67,0:00:47.63,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H294C38&\3c&H5ECD97&\fax-0.06\fry340\move(378,190.667,378,32.667)}Japan \NGekkenkai
+Dialogue: 0,0:00:46.67,0:00:47.63,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\move(418,296,418,138)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:46.67,0:00:47.63,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\move(464,214.667,464,56.667)}Prize \NMoney:\N{\fs30}5
+Dialogue: 0,0:00:46.67,0:00:48.00,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&HDEEFFC&\3c&H9D6885&\fax-0.06\fry340\move(317.333,146,317.333,-69)}Moriya\NClan\NEvent
+Dialogue: 0,0:00:47.63,0:00:48.25,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H294C38&\3c&H5ECD97&\fax-0.06\fry340\move(378,32.667,378,-49.333)}Japan \NGekkenkai
+Dialogue: 0,0:00:47.63,0:00:48.25,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\move(418,138,418,56)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:47.63,0:00:48.25,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\move(464,56.667,464,-25.333)}Prize \NMoney:\N{\fs30}5
+Dialogue: 1,0:00:47.80,0:00:52.59,Default,Man,0000,0000,0000,,Notable martial artists have been \Ninvited from all across the nation
+Dialogue: 0,0:00:48.25,0:00:48.54,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H294C38&\3c&H5ECD97&\fax-0.06\fry340\move(378,-49.333,378,-64.333)}Japan \NGekkenkai
+Dialogue: 0,0:00:48.25,0:00:48.54,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\move(418,56,418,41)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:48.25,0:00:48.54,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\move(464,-25.333,464,-40.333)}Prize \NMoney:\N{\fs30}5
+Dialogue: 0,0:00:48.54,0:00:48.75,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\move(418,41,418,30)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:48.54,0:00:48.75,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\move(464,-40.333,464,-51.333)}Prize \NMoney:\N{\fs30}5
+Dialogue: 0,0:00:48.75,0:00:54.55,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs16\fay-0.05\shad0\c&H9BBCDB&\3c&H4D59C9&\fax-0.06\fry340\pos(418,30)}Steadfast\NHeart\NCalm &\NSerene
+Dialogue: 0,0:00:48.75,0:00:54.55,Default,Text,0000,0000,0000,,{\an8\fscx75\bord3\fs20\fay-0.05\shad0\c&H2C63A2&\3c&H84D8EC&\fax-0.06\fry340\pos(464,-51.333)}Prize \NMoney:\N{\fs30}5
+Dialogue: 1,0:00:52.59,0:00:54.55,Default,Man,0000,0000,0000,,for a grand elimination contest!
+Dialogue: 0,0:00:54.55,0:00:56.51,Default,Text,0000,0000,0000,,{\an7\fnTimes New Roman\shad0\bord4\fscx85\fs36\3c&H9AADB1&\c&H413738&\pos(196,58.667)\frz16.07}Mightiest of All
+Dialogue: 0,0:00:54.55,0:00:56.51,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs15\3c&H2340C7&\c&H262926&\pos(355,162)\frz15.59}Moriya Clan\N Event
+Dialogue: 0,0:00:54.55,0:00:56.51,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs15\pos(342,278)\3c&H2340C7&\c&H262926&\frz16.48}Japan Gekkenkai \NFencing Tournament
+Dialogue: 0,0:00:54.55,0:00:56.51,Default,Text,0000,0000,0000,,{\an7\fnTimes New Roman\shad0\bord2.5\fscx85\fs16\3c&HB8CBD6&\c&H20333C&\pos(231.334,94)\frz17.42}Spectator fee:\N50 sen
+Dialogue: 1,0:00:54.55,0:00:57.91,Default,Man,0000,0000,0000,,Anyone who is confident in \Ntheir sword skills may enter.
+Dialogue: 0,0:00:57.91,0:00:59.70,Default,Man,0000,0000,0000,,Win that prize money!
+Dialogue: 0,0:01:00.34,0:01:04.36,Default,Man,0000,0000,0000,,We start the day off with a special act!
+Dialogue: 0,0:01:07.75,0:01:10.51,Default,Kyoushirou,0000,0000,0000,,Kumoi-sensei, if you please.
+Dialogue: 0,0:01:10.51,0:01:11.31,Default,Kumoi,0000,0000,0000,,Right.
+Dialogue: 0,0:01:11.93,0:01:16.50,Default,Man,0000,0000,0000,,First up, we have the owner of the Kirindou, \Nthe most prestigious dojo in Kamigata:
+Dialogue: 0,0:01:16.79,0:01:19.19,Default,Man,0000,0000,0000,,Kumoi Kirinmaru!
+Dialogue: 0,0:01:32.50,0:01:36.68,Default,Man,0000,0000,0000,,Next, we have the elegant \Nswordswoman, Nakazawa Koto!
+Dialogue: 0,0:01:36.68,0:01:39.69,Default,Kyoushirou,0000,0000,0000,,Nakazawa-sensei, something \Nspectacular, if you would.
+Dialogue: 0,0:01:39.69,0:01:41.68,Default,Koto,0000,0000,0000,,Hm, what should I do?
+Dialogue: 0,0:01:49.37,0:01:51.61,Default,Drunk A,0000,0000,0000,,Check out this fine, fair-skinned man.
+Dialogue: 0,0:01:51.61,0:01:53.70,Default,Drunk B,0000,0000,0000,,He looks like an actor.
+Dialogue: 0,0:01:53.70,0:01:56.35,Default,Drunk C,0000,0000,0000,,You dimwits. That's a woman.
+Dialogue: 0,0:01:57.02,0:01:59.20,Default,Koto,0000,0000,0000,,Would you mind if I borrowed that?
+Dialogue: 0,0:01:59.59,0:02:00.78,Default,Koto,0000,0000,0000,,And...
+Dialogue: 0,0:02:00.78,0:02:03.49,Default,Koto,0000,0000,0000,,Would you men be interested \Nin helping me out?
+Dialogue: 0,0:02:05.15,0:02:07.09,Default,Koto,0000,0000,0000,,Now, all at once, please.
+Dialogue: 0,0:02:23.48,0:02:25.75,Default,Koto,0000,0000,0000,,Oh, you flatter me.
+Dialogue: 0,0:02:25.75,0:02:30.51,Default,Man,0000,0000,0000,,So it's 50 sen if you want to come watch\N the Japan Gekkenkai fencing tournament!
+Dialogue: 0,0:02:30.51,0:02:35.77,Default,Man,0000,0000,0000,,You'd better be standing at this gate.\NPawn your wife if you have to!
+Dialogue: 0,0:02:41.91,0:02:42.88,Default,Shizuma,0000,0000,0000,,I can't.
+Dialogue: 0,0:02:42.88,0:02:46.08,Default,Shizuma,0000,0000,0000,,I can't beat a puppy to death.
+Dialogue: 0,0:02:46.08,0:02:48.48,Default,Kamejirou,0000,0000,0000,,You look like you're \Nhaving fun, Shizuma-san.
+Dialogue: 0,0:02:48.48,0:02:51.43,Default,Shizuma,0000,0000,0000,,Don't be stupid. This is a trial.
+Dialogue: 0,0:02:51.43,0:02:52.61,Default,Kamejirou,0000,0000,0000,,A trial?
+Dialogue: 0,0:02:52.61,0:02:56.79,Default,Shizuma,0000,0000,0000,,I'm being punished for defying orders. \NWork without pay for 20 days.
+Dialogue: 0,0:02:56.79,0:02:59.43,Default,Shizuma,0000,0000,0000,,It's rough for someone on 6 yen a month.
+Dialogue: 0,0:02:59.43,0:03:01.31,Default,Kamejirou,0000,0000,0000,,I heard you did some good work, though.
+Dialogue: 0,0:03:01.31,0:03:03.79,Default,Shizuma,0000,0000,0000,,That's the reason I wasn't fired.
+Dialogue: 0,0:03:03.79,0:03:06.10,Default,Kamejirou,0000,0000,0000,,So now you're stuck \Ndestroying stray dogs?
+Dialogue: 0,0:03:06.37,0:03:09.55,Default,Kamejirou,0000,0000,0000,,I don't envy you. \NHow's the search for your fiancée going?
+Dialogue: 0,0:03:10.76,0:03:13.05,Default,Shizuma,0000,0000,0000,,I ran into a geisha that folds rabbits.
+Dialogue: 0,0:03:13.60,0:03:14.85,Default,Kamejirou,0000,0000,0000,,So then...
+Dialogue: 0,0:03:15.48,0:03:17.01,Default,Shizuma,0000,0000,0000,,It wasn't Sumie.
+Dialogue: 0,0:03:26.86,0:03:28.95,Overlap/Flashback,Shizuma,0000,0000,0000,,Who taught you how to make those?
+Dialogue: 0,0:03:31.13,0:03:34.14,Overlap/Flashback,Koume,0000,0000,0000,,I'm sorry. I don't remember.
+Dialogue: 0,0:03:34.14,0:03:35.91,Overlap/Flashback,Shizuma,0000,0000,0000,,Was it this girl?
+Dialogue: 0,0:03:39.71,0:03:43.02,Overlap/Flashback,Koume,0000,0000,0000,,I don't... think so.
+Dialogue: 0,0:03:43.95,0:03:46.14,Default,Kamejirou,0000,0000,0000,,So back to square one, huh?
+Dialogue: 0,0:03:46.14,0:03:49.65,Default,Shizuma,0000,0000,0000,,No. That geisha, Koume, is hiding something.
+Dialogue: 0,0:03:49.95,0:03:52.55,Default,Shizuma,0000,0000,0000,,She lied because I'm with the police.
+Dialogue: 0,0:03:52.55,0:03:53.86,Default,Shizuma,0000,0000,0000,,Koume's address.
+Dialogue: 0,0:03:54.25,0:03:57.19,Default,Shizuma,0000,0000,0000,,Would you mind trying \Nto get some info out of her?
+Dialogue: 0,0:03:57.19,0:03:58.67,Default,Kamejirou,0000,0000,0000,,Sure thing.
+Dialogue: 0,0:03:58.67,0:03:59.82,Default,Shizuma,0000,0000,0000,,Thanks.
+Dialogue: 0,0:04:00.20,0:04:02.11,Default,Shizuma,0000,0000,0000,,Hey! Hold it!
+Dialogue: 0,0:04:04.79,0:04:06.16,Default,Shizuma,0000,0000,0000,,Where'd it go?
+Dialogue: 0,0:04:06.16,0:04:07.34,Default,Osanai,0000,0000,0000,,Origasa, is that you?
+Dialogue: 0,0:04:07.95,0:04:10.47,Default,Shizuma,0000,0000,0000,,Officer Osanai. Officer Midorikawa.
+Dialogue: 0,0:04:11.09,0:04:13.58,Default,Shizuma,0000,0000,0000,,You two are able to move around already?
+Dialogue: 0,0:04:13.58,0:04:15.88,Default,Midorikawa,0000,0000,0000,,As long as I don't overdo it.
+Dialogue: 0,0:04:15.88,0:04:19.98,Default,Osanai,0000,0000,0000,,And I'm just fine! \NWe Satsuma men are tough!
+Dialogue: 0,0:04:20.39,0:04:22.66,Default,Shizuma,0000,0000,0000,,What are you two doing here?
+Dialogue: 0,0:04:22.66,0:04:25.30,Default,Osanai,0000,0000,0000,,We're investigating \Nlast night's sword attack.
+Dialogue: 0,0:04:25.30,0:04:26.56,Default,Shizuma,0000,0000,0000,,Sword attack?
+Dialogue: 0,0:04:26.56,0:04:29.48,Default,Midorikawa,0000,0000,0000,,If you believe this old man\N who says he saw it.
+Dialogue: 0,0:04:29.48,0:04:32.50,Default,Osanai,0000,0000,0000,,But the victims' bodies \Nare nowhere to be found.
+Dialogue: 0,0:04:32.50,0:04:35.03,Default,Shizuma,0000,0000,0000,,You sure it's not just \Na drunkard's nonsense?
+Dialogue: 0,0:04:35.03,0:04:36.51,Default,Old man,0000,0000,0000,,I remember now!
+Dialogue: 0,0:04:36.51,0:04:38.81,Default,Old man,0000,0000,0000,,The attacker had {\i1}two{\i0} swords!
+Dialogue: 0,0:04:38.81,0:04:42.44,Default,Midorikawa,0000,0000,0000,,Sure, sure. So Miyamoto \NMusashi's our guy, huh?
+Dialogue: 0,0:04:42.44,0:04:44.83,Default,Old man,0000,0000,0000,,Dunno. Too dark to see his face.
+Dialogue: 0,0:04:46.20,0:04:49.17,Default,Osanai,0000,0000,0000,,This is ridiculous. \NLet's head back to the station.
+Dialogue: 0,0:04:50.08,0:04:52.69,Default,Shizuma,0000,0000,0000,,Dog! There you are!
+Dialogue: 0,0:05:05.29,0:05:07.00,Default,Moriya,0000,0000,0000,,This is half, is it?
+Dialogue: 0,0:05:07.00,0:05:09.71,Default,Fujishima,0000,0000,0000,,The rest is scheduled to arrive tomorrow.
+Dialogue: 0,0:05:12.52,0:05:18.30,Default,Fujishima,0000,0000,0000,,Our master will send this opium \Noverseas and earn us untold sums.
+Dialogue: 0,0:05:18.30,0:05:19.99,Default,Fujishima,0000,0000,0000,,It's practically alchemy.
+Dialogue: 0,0:05:19.99,0:05:22.92,Default,Moriya,0000,0000,0000,,We ought to sell it domestically, too.
+Dialogue: 0,0:05:22.92,0:05:26.89,Default,Fujishima,0000,0000,0000,,I suggested that myself, \Nbut I was reprimanded.
+Dialogue: 0,0:05:27.14,0:05:31.45,Default,Fujishima,0000,0000,0000,,The earnings from the opium\Nare for the Great Plan.
+Dialogue: 0,0:05:31.45,0:05:35.80,Default,Moriya,0000,0000,0000,,Ideals are all well and good, \Nbut they don't put food on the table.
+Dialogue: 0,0:05:35.80,0:05:39.72,Default,Moriya,0000,0000,0000,,Why don't the two of us do it ourselves? \NI'll handle the dirty work.
+Dialogue: 0,0:05:40.17,0:05:42.66,Default,Fujishima,0000,0000,0000,,We'd be in grave trouble \Nif the master found out.
+Dialogue: 0,0:05:43.06,0:05:45.30,Default,Fujishima,0000,0000,0000,,We ought not to for now.
+Dialogue: 0,0:05:45.59,0:05:46.94,Default,Fujishima,0000,0000,0000,,For {\i1}now{\i0}.
+Dialogue: 0,0:05:49.20,0:05:52.22,Default,Hinazuru,0000,0000,0000,,For some time now, \Nthere has been a discrepancy
+Dialogue: 0,0:05:52.22,0:05:55.60,Default,Hinazuru,0000,0000,0000,,between the opium in the ledger \Nand the opium we have received.
+Dialogue: 0,0:05:55.60,0:06:01.00,Default,Hiramatsu,0000,0000,0000,,Fujishima must be holding on to some. \NMoriya must also be involved.
+Dialogue: 0,0:06:01.00,0:06:04.77,Default,Hinazuru,0000,0000,0000,,Those two aren't trustworthy. \NWe ought to take action.
+Dialogue: 0,0:06:04.77,0:06:08.57,Default,Hiramatsu,0000,0000,0000,,Leave them be. They will not betray us \Nwhile they still have a use for me.
+Dialogue: 0,0:06:08.57,0:06:10.82,Default,Hiramatsu,0000,0000,0000,,I need them as well.
+Dialogue: 0,0:06:10.82,0:06:15.90,Default,Hinazuru,0000,0000,0000,,But we cannot allow them to get \Nideas and hamper the Great Plan.
+Dialogue: 0,0:06:17.32,0:06:20.71,Default,Hiramatsu,0000,0000,0000,,Then, take them down a notch.
+Dialogue: 0,0:06:20.71,0:06:21.37,Default,Hinazuru,0000,0000,0000,,Sir.
+Dialogue: 0,0:06:21.88,0:06:25.21,Default,Text,0000,0000,0000,,{\bord0.4\xshad3\yshad0.7\p1\an8\fscx110\blur0.5\fscy50\fay-0.248\c&H2E3248&\3c&H161931&\4c&H10131D&\frx0\fry334\pos(400.667,222)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:06:21.88,0:06:25.21,Default,Text,0000,0000,0000,,{\an8\bord0\shad0\fs19\fscx90\fay-0.065\blur0.4\fnTimes New Roman\c&H18161D&\pos(402.667,222.667)}Asakusa \N{\fay-0.05}Police Station
+Dialogue: 0,0:06:22.57,0:06:25.22,Default,Shizuma,0000,0000,0000,,I heard a corpse turned up after that.
+Dialogue: 0,0:06:25.63,0:06:29.97,Default,Osanai,0000,0000,0000,,Thanks to the hand we found, we knew\N he was telling the truth about the attack.
+Dialogue: 0,0:06:30.23,0:06:34.18,Default,Osanai,0000,0000,0000,,We searched the river nearby \Nand found the corpse of a man.
+Dialogue: 0,0:06:34.58,0:06:37.00,Default,Shizuma,0000,0000,0000,,Any clues as to who he was?
+Dialogue: 0,0:06:37.00,0:06:39.15,Default,Midorikawa,0000,0000,0000,,His name was Tachibana Youjirou.
+Dialogue: 0,0:06:39.15,0:06:41.89,Default,Midorikawa,0000,0000,0000,,Seems he was a famous \Ngekken fencer in the Hikone area.
+Dialogue: 0,0:06:41.89,0:06:44.46,Default,Shizuma,0000,0000,0000,,I'm surprised you found \Nall that out so quickly.
+Dialogue: 0,0:06:44.84,0:06:46.00,Default,Mitsu,0000,0000,0000,,Here you are.
+Dialogue: 0,0:06:47.24,0:06:51.85,Default,Mitsu,0000,0000,0000,,He had an invitation to an event \Ncalled the Japan Gekkenkai tournament.
+Dialogue: 0,0:06:51.85,0:06:54.88,Default,Osanai,0000,0000,0000,,It was all smudged, \Nbut we managed to read it.
+Dialogue: 0,0:06:54.88,0:06:58.94,Default,Tanba,0000,0000,0000,,The Gekkenkai is the \Ntalk of the town right now.
+Dialogue: 0,0:06:58.94,0:07:01.55,Default,Shizuma,0000,0000,0000,,I thought it was banned in Tokyo.
+Dialogue: 0,0:07:01.55,0:07:02.84,Default,Osanai,0000,0000,0000,,Last year, yeah.
+Dialogue: 0,0:07:02.84,0:07:07.25,Default,Osanai,0000,0000,0000,,So the Japan Gekkenkai tournament \Nis being advertised as a play instead.
+Dialogue: 0,0:07:07.25,0:07:11.55,Default,Tanba,0000,0000,0000,,Tachibana was a talented swordsman, \Ninvited to the event to give it prestige.
+Dialogue: 0,0:07:11.55,0:07:15.75,Default,Tanba,0000,0000,0000,,He might have been taken out by \Na participant after the prize money.
+Dialogue: 0,0:07:15.75,0:07:17.27,Default,Shizuma,0000,0000,0000,,Sounds plausible.
+Dialogue: 0,0:07:17.27,0:07:23.70,Default,Tanba,0000,0000,0000,,Which is why we want you, Officer Origasa,\N to participate in the tournament undercover.
+Dialogue: 0,0:07:24.10,0:07:25.26,Default,Shizuma,0000,0000,0000,,Got it.
+Dialogue: 0,0:07:26.88,0:07:28.49,Default,Shizuma,0000,0000,0000,,My meal!
+Dialogue: 0,0:07:28.49,0:07:30.89,Default,Osanai,0000,0000,0000,,Origasa! You haven't destroyed it yet?
+Dialogue: 0,0:07:31.70,0:07:34.60,Default,Shizuma,0000,0000,0000,,I can't possibly destroy it \Nafter its help in this case.
+Dialogue: 0,0:07:37.05,0:07:39.76,Default,Brandt,0000,0000,0000,,What brings you here today?
+Dialogue: 0,0:07:39.76,0:07:42.70,Default,Ohkubo,0000,0000,0000,,I wished to reminisce \Nabout the past with you, sir.
+Dialogue: 0,0:07:42.70,0:07:45.17,Default,Brandt,0000,0000,0000,,Oh? The past, huh?
+Dialogue: 0,0:07:45.17,0:07:52.59,Default,Ohkubo,0000,0000,0000,,In 1868, a man from the Shounai Domain, \Nwhich was as much a threat to the Court as Aizu,
+Dialogue: 0,0:07:52.59,0:07:55.19,Default,Ohkubo,0000,0000,0000,,apparently spoke with\N your country in secret
+Dialogue: 0,0:07:55.19,0:07:58.99,Default,Ohkubo,0000,0000,0000,,in an attempt to turn\N the Boshin War in his favor.
+Dialogue: 0,0:07:58.99,0:08:00.44,Default,Ohkubo,0000,0000,0000,,Were you aware of this?
+Dialogue: 0,0:08:00.44,0:08:02.30,Top,Brandt,0000,0000,0000,,Quite impossible.
+Dialogue: 0,0:08:01.56,0:08:05.52,Default,Text,0000,0000,0000,,{\fad(500,500)\an1\fnTimes New Roman\bord0.2\blur0.4\shad1\b0\fs16\fscx85\c&HE3F0FB&\pos(181,290)}General Consul of the North German Federation\N{\fs20} Max von Brandt
+Dialogue: 0,0:08:02.30,0:08:08.89,Top,Brandt,0000,0000,0000,,All foreign nations, including my own, \Nhave declared neutrality in the conflict.
+Dialogue: 0,0:08:08.89,0:08:14.12,Default,Ohkubo,0000,0000,0000,,So you claim you were never aligned with \Neither the imperial army or its opponents.
+Dialogue: 0,0:08:14.46,0:08:16.83,Default,Brandt,0000,0000,0000,,Indeed, indeed.
+Dialogue: 0,0:08:16.83,0:08:21.75,Default,Ohkubo,0000,0000,0000,,Minister Brandt, do you know a yakuza\N by the name of Shuragami Kyoushirou?
+Dialogue: 0,0:08:21.75,0:08:23.18,Default,Brandt,0000,0000,0000,,A yakuza?
+Dialogue: 0,0:08:23.18,0:08:26.41,Default,Brandt,0000,0000,0000,,I have no such acquaintances.
+Dialogue: 0,0:08:26.41,0:08:32.59,Default,Ohkubo,0000,0000,0000,,This Shounai Domain soldier sailed to \Nyour country with a large amount of gold
+Dialogue: 0,0:08:32.59,0:08:35.42,Default,Ohkubo,0000,0000,0000,,to buy cutting-edge weaponry\N during the Boshin War.
+Dialogue: 0,0:08:35.76,0:08:38.23,Default,Ohkubo,0000,0000,0000,,His real name is Ikegami Souichirou.
+Dialogue: 0,0:08:40.72,0:08:42.44,Default,Brandt,0000,0000,0000,,Doesn't ring a bell.
+Dialogue: 0,0:08:42.44,0:08:50.22,Default,Brandt,0000,0000,0000,,You surely do not {\i1}believe{\i0} such \Nnonsense, do you, Mr. Ohkubo?
+Dialogue: 0,0:08:57.35,0:08:59.82,Default,Kawaji,0000,0000,0000,,Mr. Ohkubo, how did it go?
+Dialogue: 0,0:08:59.82,0:09:06.04,Default,Ohkubo,0000,0000,0000,,It seems the rumor about Ikegami Souichirou\N and the gold was not entirely baseless.
+Dialogue: 0,0:09:06.04,0:09:08.86,Default,Kawaji,0000,0000,0000,,We'll investigate further immediately.
+Dialogue: 0,0:09:08.86,0:09:11.04,Default,Ohkubo,0000,0000,0000,,As ever, please be discreet.
+Dialogue: 0,0:09:11.04,0:09:11.79,Default,Kawaji,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:09:12.75,0:09:14.94,Default,Kawaji,0000,0000,0000,,I know just the man for it.
+Dialogue: 0,0:09:18.16,0:09:23.22,Default,Parks,0000,0000,0000,,You look indistinguishable from a\N European dressed like that, Miss Kurogi.
+Dialogue: 0,0:09:23.76,0:09:25.86,Default,Parks,0000,0000,0000,,Is your father's blood to thank for that?
+Dialogue: 0,0:09:28.53,0:09:30.64,Default,Senri,0000,0000,0000,,Not that it makes me happy.
+Dialogue: 0,0:09:30.64,0:09:34.61,Default,Parks,0000,0000,0000,,So what did Ohkubo talk to Brandt about?
+Dialogue: 0,0:09:34.61,0:09:36.53,Default,Senri,0000,0000,0000,,Nothing, really.
+Dialogue: 0,0:09:36.53,0:09:39.62,Default,Senri,0000,0000,0000,,They chatted merrily \Nabout wine the whole time.
+Dialogue: 0,0:09:39.62,0:09:41.74,Default,Parks,0000,0000,0000,,They must have nothing better to do.
+Dialogue: 0,0:09:41.74,0:09:44.33,Default,Senri,0000,0000,0000,,And what about you? \NWhat are you doing, sir?
+Dialogue: 0,0:09:44.33,0:09:48.78,Default,Parks,0000,0000,0000,,A friend back home and I are \Nchallenging each other to riddles.
+Dialogue: 0,0:09:48.78,0:09:51.63,Default,Senri,0000,0000,0000,,Well, well. That {\i1}does{\i0} sound urgent.
+Dialogue: 0,0:09:51.63,0:09:53.56,Default,Parks,0000,0000,0000,,May I pick your brain for a moment?
+Dialogue: 0,0:09:53.56,0:09:56.78,Default,Parks,0000,0000,0000,,Which is heavier: \Nthe rising sun or the setting sun?
+Dialogue: 0,0:09:56.78,0:09:58.46,Default,Senri,0000,0000,0000,,Am I being paid for this?
+Dialogue: 0,0:10:01.51,0:10:02.76,Default,Parks,0000,0000,0000,,The setting sun.
+Dialogue: 0,0:10:03.78,0:10:06.52,Default,Senri,0000,0000,0000,,But why? It is the same sun either way.
+Dialogue: 0,0:10:06.52,0:10:08.48,Default,Parks,0000,0000,0000,,The setting sun sinks.
+Dialogue: 0,0:10:16.55,0:10:19.31,Default,Senri,0000,0000,0000,,Those are beautiful roses, Mr. Miller.
+Dialogue: 0,0:10:19.31,0:10:21.96,Default,Miller,0000,0000,0000,,I do not recall having \Nan appointment with you.
+Dialogue: 0,0:10:22.20,0:10:23.85,Default,Senri,0000,0000,0000,,That's quite the greeting.
+Dialogue: 0,0:10:23.85,0:10:27.05,Default,Senri,0000,0000,0000,,Most men would be ecstatic \Nto have a beautiful woman talk to them.
+Dialogue: 0,0:10:27.05,0:10:29.52,Default,Miller,0000,0000,0000,,That is not in my schedule, either.
+Dialogue: 0,0:10:30.46,0:10:34.34,Default,Senri,0000,0000,0000,,I bet your notebook is full \Nof all kinds of boring plans.
+Dialogue: 0,0:10:34.67,0:10:38.39,Default,Senri,0000,0000,0000,,Why not pencil in something a little \Nriskier and more exciting for once?
+Dialogue: 0,0:10:38.39,0:10:41.78,Default,Miller,0000,0000,0000,,Miss Kurogi, do you have any red paint?
+Dialogue: 0,0:10:41.78,0:10:43.23,Default,Senri,0000,0000,0000,,Of course not.
+Dialogue: 0,0:10:43.22,0:10:43.35,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs13\3c&H2340C7&\c&H262926&\pos(122,240.667)\frz346.3}Japan Gekkenkai \NFencing Tournament
+Dialogue: 0,0:10:43.30,0:10:43.55,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs13\3c&H2340C7&\c&H262926&\move(122,240,115,249)\frz346.3}Japan Gekkenkai \NFencing Tournament
+Dialogue: 0,0:10:43.48,0:10:45.47,Default,Senri,0000,0000,0000,,Why not send someone to buy some more?
+Dialogue: 0,0:10:43.55,0:10:43.76,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs13\3c&H2340C7&\c&H262926&\move(115,249,125,240)\frz346.3\t(\frz354)}Japan Gekkenkai \NFencing Tournament
+Dialogue: 0,0:10:43.76,0:10:46.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs13\3c&H2340C7&\c&H262926&\pos(125,240)\frz354}Japan Gekkenkai \NFencing Tournament
+Dialogue: 0,0:10:45.47,0:10:47.30,Default,Miller,0000,0000,0000,,I do not have the time for that.
+Dialogue: 0,0:10:46.47,0:10:46.85,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs13\3c&H2340C7&\c&H262926&\pos(125,240)\frz354\t(\frz345)}Japan Gekkenkai \NFencing Tournament
+Dialogue: 0,0:10:46.85,0:10:47.31,Default,Text,0000,0000,0000,,{\fnTimes New Roman\shad0\bord3\fscx85\fs13\3c&H2340C7&\c&H262926&\pos(125,240)\frz345}Japan Gekkenkai \NFencing Tournament
+Dialogue: 0,0:10:47.30,0:10:51.14,Default,Miller,0000,0000,0000,,I am scheduled to finish it\N in five more minutes.
+Dialogue: 0,0:10:51.14,0:10:53.52,Default,Senri,0000,0000,0000,,So change your schedule.
+Dialogue: 0,0:10:59.78,0:11:04.09,Default,Miller,0000,0000,0000,,A schedule is a promise to my future self.
+Dialogue: 0,0:11:04.09,0:11:05.41,Default,Miller,0000,0000,0000,,It is absolute.
+Dialogue: 0,0:11:19.08,0:11:21.25,Default,Senri,0000,0000,0000,,What in the world are you doing?
+Dialogue: 0,0:11:32.08,0:11:33.57,Default,Miller,0000,0000,0000,,Done.
+Dialogue: 0,0:11:43.74,0:11:45.43,Default,Miller,0000,0000,0000,,The Gekkenkai.
+Dialogue: 0,0:11:45.93,0:11:48.41,Default,Miller,0000,0000,0000,,I shall add it to my schedule.
+Dialogue: 0,0:12:00.85,0:12:04.10,Default,Koume,0000,0000,0000,,Hinazuru-neesan... Where are you?
+Dialogue: 0,0:12:04.51,0:12:07.06,Default,Koume,0000,0000,0000,,How could you leave without me?
+Dialogue: 0,0:12:10.06,0:12:11.57,Default,Koume,0000,0000,0000,,Kuro!
+Dialogue: 0,0:12:12.27,0:12:14.07,Default,Koume,0000,0000,0000,,Kuro!
+Dialogue: 0,0:12:16.08,0:12:18.32,Default,Kamejirou,0000,0000,0000,,Is this who you're looking for?
+Dialogue: 0,0:12:19.28,0:12:21.99,Default,Koume,0000,0000,0000,,I've met you somewhere before.
+Dialogue: 0,0:12:22.31,0:12:24.43,Default,Kamejirou,0000,0000,0000,,I'm Kamejirou. The rickshaw driver.
+Dialogue: 0,0:12:30.26,0:12:32.79,Default,Midorikawa,0000,0000,0000,,Already practicing for the Gekkenkai, huh?
+Dialogue: 0,0:12:33.04,0:12:36.12,Default,Shizuma,0000,0000,0000,,I don't want to be knocked out \Nin the middle of the investigation.
+Dialogue: 0,0:12:36.12,0:12:37.37,Default,Shizuma,0000,0000,0000,,How is it on your end?
+Dialogue: 0,0:12:37.69,0:12:40.63,Default,Midorikawa,0000,0000,0000,,The victim, Tachibana, \Nwas apparently drinking at a pub
+Dialogue: 0,0:12:40.63,0:12:43.37,Default,Midorikawa,0000,0000,0000,,with a man missing his pinky finger.
+Dialogue: 0,0:12:43.38,0:12:46.68,Default,Text,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\blur0.3\fs28\fax-0.05\pos(216,198)\frz352.1\c&H445860&}Police \NSketch
+Dialogue: 0,0:12:43.66,0:12:46.67,Default,Shizuma,0000,0000,0000,,Doesn't look like an upstanding\N citizen to me. Yakuza, maybe?
+Dialogue: 0,0:12:47.25,0:12:48.73,Default,Midorikawa,0000,0000,0000,,Probably.
+Dialogue: 0,0:12:48.73,0:12:53.42,Default,Midorikawa,0000,0000,0000,,A maid says the man had been paid by him.
+Dialogue: 0,0:12:53.42,0:12:54.82,Default,Shizuma,0000,0000,0000,,What does that mean?
+Dialogue: 0,0:12:54.82,0:12:56.31,Default,Hinazuru,0000,0000,0000,,Beats me.
+Dialogue: 0,0:12:56.31,0:12:57.56,Default,Hinazuru,0000,0000,0000,,Oh, also...
+Dialogue: 0,0:12:57.56,0:13:01.15,Default,Hinazuru,0000,0000,0000,,I'm going to be undercover in \Nthe Gekkenkai preliminaries, too.
+Dialogue: 0,0:13:01.15,0:13:02.81,Default,Hinazuru,0000,0000,0000,,See you there.
+Dialogue: 0,0:13:02.81,0:13:05.25,Default,Hinazuru,0000,0000,0000,,Ow! Ow!
+Dialogue: 0,0:13:05.25,0:13:06.82,Default,Shizuma,0000,0000,0000,,Will you be all right?
+Dialogue: 0,0:13:13.19,0:13:16.33,Default,Moriya,0000,0000,0000,,It seems people are excited \Nabout the Gekkenkai.
+Dialogue: 0,0:13:16.78,0:13:20.32,Default,Moriya,0000,0000,0000,,Looks like I made the right decision\Nputting you in charge.
+Dialogue: 0,0:13:20.32,0:13:21.84,Default,Kyoushirou,0000,0000,0000,,Thank you.
+Dialogue: 0,0:13:21.84,0:13:27.64,Default,Moriya,0000,0000,0000,,Assuming it works out, I will be known \Nall over Japan as the greatest boss around.
+Dialogue: 0,0:13:27.64,0:13:30.26,Default,Moriya,0000,0000,0000,,I can already picture\N the faces of the losers.
+Dialogue: 0,0:13:30.26,0:13:34.38,Default,Moriya,0000,0000,0000,,All those peddlers and gamblers \Nwasting time on an outdated business.
+Dialogue: 0,0:13:34.68,0:13:37.15,Default,Togura,0000,0000,0000,,We do have a bit of a problem, though.
+Dialogue: 0,0:13:37.87,0:13:41.75,Default,Togura,0000,0000,0000,,The flood of swordsmen coming \Nonto our turf for the prize money
+Dialogue: 0,0:13:41.75,0:13:44.53,Default,Togura,0000,0000,0000,,is causing trouble in our inns\N and gambling parlors.
+Dialogue: 0,0:13:44.53,0:13:48.46,Default,Moriya,0000,0000,0000,,It's your job to deal with that.
+Dialogue: 0,0:13:48.46,0:13:51.21,Default,Togura,0000,0000,0000,,They have katanas, though.
+Dialogue: 0,0:13:51.84,0:13:53.04,Default,Moriya,0000,0000,0000,,Kyoushirou.
+Dialogue: 0,0:13:53.79,0:13:55.14,Default,Kyoushirou,0000,0000,0000,,Leave it to me.
+Dialogue: 0,0:13:56.53,0:13:58.21,Default,Dealer,0000,0000,0000,,I will now cover the die.
+Dialogue: 0,0:14:01.61,0:14:02.93,Default,Dealer,0000,0000,0000,,Place your bets.
+Dialogue: 0,0:14:02.93,0:14:04.34,Default,Gamblers,0000,0000,0000,,Odd!
+Dialogue: 0,0:14:02.93,0:14:04.44,Top,Gamblers,0000,0000,0000,,Even!
+Dialogue: 0,0:14:04.34,0:14:06.29,Default,Tamura,0000,0000,0000,,Quite a few new faces today.
+Dialogue: 0,0:14:06.29,0:14:09.69,Default,Murata,0000,0000,0000,,Must be starving former samurai \Nin Tokyo for the Gekkenkai.
+Dialogue: 0,0:14:09.69,0:14:12.05,Default,Murata,0000,0000,0000,,There's 500 yen on the line, after all.
+Dialogue: 0,0:14:12.05,0:14:15.36,Default,Murata,0000,0000,0000,,Man, if only I knew the first thing\N about swordsmanship...
+Dialogue: 0,0:14:15.94,0:14:17.06,Default,Dealer,0000,0000,0000,,Deal.
+Dialogue: 0,0:14:17.75,0:14:19.40,Default,Dealer,0000,0000,0000,,Two fours. Even.
+Dialogue: 0,0:14:20.44,0:14:21.83,Default,Komasa,0000,0000,0000,,This is fraud!
+Dialogue: 0,0:14:22.28,0:14:24.88,Default,Dealer,0000,0000,0000,,You mustn't jest, sir.
+Dialogue: 0,0:14:25.58,0:14:29.12,Default,Komasa,0000,0000,0000,,You might get two, \Nmaybe even three evens in a row.
+Dialogue: 0,0:14:29.12,0:14:32.96,Default,Komasa,0000,0000,0000,,But {\i1}four?{\i0} Something's wrong here.
+Dialogue: 0,0:14:32.96,0:14:34.08,Default,Gotou,0000,0000,0000,,You!
+Dialogue: 0,0:14:34.44,0:14:37.01,Default,Gotou,0000,0000,0000,,Whose turf do you think \Nyou're running your mouth on?
+Dialogue: 0,0:14:37.01,0:14:39.20,Default,Gotou,0000,0000,0000,,Get lost before you get hurt.
+Dialogue: 0,0:14:40.58,0:14:42.37,Default,Komasa,0000,0000,0000,,What do you think you can do?
+Dialogue: 0,0:14:45.65,0:14:47.01,Default,Komasa,0000,0000,0000,,You've drawn.
+Dialogue: 0,0:14:55.51,0:14:56.72,Default,Gotou,0000,0000,0000,,A cane blade?
+Dialogue: 0,0:14:57.76,0:14:59.42,Default,Tamura,0000,0000,0000,,Did you see that?
+Dialogue: 0,0:14:59.42,0:15:01.75,Default,Murata,0000,0000,0000,,That was a lightning fast draw!
+Dialogue: 0,0:15:02.07,0:15:05.01,Default,Gotou,0000,0000,0000,,You're going to pay for this.
+Dialogue: 0,0:15:05.01,0:15:07.01,Default,Komasa,0000,0000,0000,,What, with pocket money?
+Dialogue: 0,0:15:07.01,0:15:08.33,Default,Gotou,0000,0000,0000,,Don't bullshit me!
+Dialogue: 0,0:15:09.42,0:15:11.02,Default,Komasa,0000,0000,0000,,How amusing.
+Dialogue: 0,0:15:22.75,0:15:24.15,Default,Gotou,0000,0000,0000,,Kyoushirou!
+Dialogue: 0,0:15:24.82,0:15:28.84,Default,Kyoushirou,0000,0000,0000,,You must leave your sword with us, sir.
+Dialogue: 0,0:15:28.84,0:15:31.45,Default,Murata,0000,0000,0000,,Did you see {\i1}that?{\i0} He stopped his draw!
+Dialogue: 0,0:15:31.45,0:15:32.47,Default,Tamura,0000,0000,0000,,Obviously!
+Dialogue: 0,0:15:32.67,0:15:36.20,Default,Tamura,0000,0000,0000,,Kyoushirou-san's a yakuza among yakuza!
+Dialogue: 0,0:15:36.54,0:15:39.99,Default,Komasa,0000,0000,0000,,You're the first person \Nwho has ever stopped my dosu blade.
+Dialogue: 0,0:15:39.99,0:15:43.43,Default,Kyoushirou,0000,0000,0000,,In light of that, may I ask you \Nto back down for the time being?
+Dialogue: 0,0:15:43.69,0:15:47.32,Default,Komasa,0000,0000,0000,,Sorry, but you've got me\N {\i1}really{\i0} interested now.
+Dialogue: 0,0:15:47.32,0:15:50.12,Default,Takarai,0000,0000,0000,,Um, are you two done yet?
+Dialogue: 0,0:15:50.12,0:15:50.90,Default,Komasa,0000,0000,0000,,What?
+Dialogue: 0,0:15:50.90,0:15:54.74,Default,Takarai,0000,0000,0000,,My luck's in right now. \NGo practice your swordplay elsewhere.
+Dialogue: 0,0:15:59.75,0:16:02.12,Default,Komasa,0000,0000,0000,,Have you been betting even this whole time?
+Dialogue: 0,0:16:02.12,0:16:04.46,Default,Takarai,0000,0000,0000,,Yup. I'm on a winning streak.
+Dialogue: 0,0:16:06.14,0:16:07.72,Default,Komasa,0000,0000,0000,,I'm no longer in the mood.
+Dialogue: 0,0:16:07.72,0:16:12.17,Default,Komasa,0000,0000,0000,,Let's settle this at the Gekkenkai. \NI'll crush you in front of a full house.
+Dialogue: 0,0:16:12.76,0:16:14.26,Default,Kyoushirou,0000,0000,0000,,I accept.
+Dialogue: 0,0:16:14.65,0:16:17.01,Default,Minagawa,0000,0000,0000,,That one-eyed man is bad news.
+Dialogue: 0,0:16:17.01,0:16:17.72,Default,Hinazuru,0000,0000,0000,,Yes.
+Dialogue: 0,0:16:26.33,0:16:28.99,Default,Kyoushirou,0000,0000,0000,,Who was that man?
+Dialogue: 0,0:16:33.28,0:16:34.95,Default,Komasa,0000,0000,0000,,Shuragami Kyoushirou.
+Dialogue: 0,0:16:35.20,0:16:37.02,Default,Komasa,0000,0000,0000,,He's quite impressive.
+Dialogue: 0,0:16:37.02,0:16:39.54,Default,Rinzou,0000,0000,0000,,I need to send that asshole to hell!
+Dialogue: 0,0:16:39.93,0:16:43.79,Default,Rinzou,0000,0000,0000,,I don't know how else I'm going \Nto face the Douyamas when I pass.
+Dialogue: 0,0:16:43.79,0:16:47.33,Default,Komasa,0000,0000,0000,,You've got nothing to worry about, \Nnow that I'm out of the slammer.
+Dialogue: 0,0:16:47.33,0:16:49.28,Default,Komasa,0000,0000,0000,,I'll settle things.
+Dialogue: 0,0:16:51.52,0:16:53.70,Default,Hiramatsu,0000,0000,0000,,It's a letter from Brandt.
+Dialogue: 0,0:16:53.96,0:16:58.17,Default,Hiramatsu,0000,0000,0000,,Do you know of a Shuragami \NKyoushirou of the Moriya Clan?
+Dialogue: 0,0:16:58.17,0:17:00.81,Default,Hinazuru,0000,0000,0000,,He is one of their new men.
+Dialogue: 0,0:17:00.81,0:17:04.06,Default,Hinazuru,0000,0000,0000,,If we are to reduce the Moriya Clan's \Nforces, we should start with him.
+Dialogue: 0,0:17:04.06,0:17:05.30,Default,Hiramatsu,0000,0000,0000,,What does he look like?
+Dialogue: 0,0:17:05.30,0:17:08.44,Default,Hinazuru,0000,0000,0000,,He sees with his left eye,\N and wears a patch over his right.
+Dialogue: 0,0:17:09.09,0:17:11.50,Default,Hiramatsu,0000,0000,0000,,I did not expect him to still be alive.
+Dialogue: 0,0:17:11.50,0:17:13.40,Default,Hiramatsu,0000,0000,0000,,Ikegami Souichirou.
+Dialogue: 0,0:17:13.40,0:17:14.94,Default,Hinazuru,0000,0000,0000,,You are aware of him?
+Dialogue: 0,0:17:14.94,0:17:16.80,Default,Hiramatsu,0000,0000,0000,,A ghost of the past.
+Dialogue: 0,0:17:16.80,0:17:20.55,Default,Hiramatsu,0000,0000,0000,,I doubt it is a coincidence that \Nhe stumbled into the Moriya Clan.
+Dialogue: 0,0:17:20.55,0:17:22.52,Default,Hiramatsu,0000,0000,0000,,He must be after my head.
+Dialogue: 0,0:17:22.82,0:17:26.02,Default,Hinazuru,0000,0000,0000,,I will quickly dispose of this \None-eyed man who opposes you.
+Dialogue: 0,0:17:29.18,0:17:32.06,Default,Hiramatsu,0000,0000,0000,,If it really is Ikegami, \Nthat will not be easy.
+Dialogue: 0,0:17:32.80,0:17:34.77,Default,Hiramatsu,0000,0000,0000,,Contact the Crow.
+Dialogue: 0,0:17:46.83,0:17:48.02,Default,Shizuma,0000,0000,0000,,There.
+Dialogue: 0,0:18:04.66,0:18:08.93,Default,Tsushima,0000,0000,0000,,What a fantastic gig. We're getting \Npaid just to be rocked in a boat.
+Dialogue: 0,0:18:08.93,0:18:11.01,Default,Shioya,0000,0000,0000,,There has to be a reason it's so good.
+Dialogue: 0,0:18:11.01,0:18:14.20,Default,Shioya,0000,0000,0000,,I bet the cargo's full of contraband.
+Dialogue: 0,0:18:14.20,0:18:18.22,Default,Shioya,0000,0000,0000,,All the other escorts look \Nmore than just a little sketchy.
+Dialogue: 0,0:18:21.76,0:18:23.95,Default,Tsushima,0000,0000,0000,,Look at their goofy outfits.
+Dialogue: 0,0:18:29.65,0:18:31.61,Default,Tsushima,0000,0000,0000,,W-We're under attack!
+Dialogue: 0,0:18:32.57,0:18:34.12,Default,Tsushima,0000,0000,0000,,Show yourself!
+Dialogue: 0,0:18:37.56,0:18:40.40,Default,Gentsugu,0000,0000,0000,,Dario, could you please \Nmake it more entertaining?
+Dialogue: 0,0:18:40.71,0:18:42.25,Default,Dario,0000,0000,0000,,Just keep quiet and watch.
+Dialogue: 0,0:18:49.51,0:18:50.85,Default,Tsushima,0000,0000,0000,,What the hell is this?!
+Dialogue: 0,0:18:50.85,0:18:51.95,Default,Shioya,0000,0000,0000,,Shit!
+Dialogue: 0,0:18:58.59,0:19:00.12,Default,Captain,0000,0000,0000,,Mister Fox!
+Dialogue: 0,0:19:00.12,0:19:01.23,Default,Fox mask,0000,0000,0000,,I'll meet you up ahead.
+Dialogue: 0,0:19:07.29,0:19:08.48,Default,Dario,0000,0000,0000,,Whoops.
+Dialogue: 0,0:19:08.77,0:19:11.50,Default,Gentsugu,0000,0000,0000,,That will do. Let us go.
+Dialogue: 0,0:19:11.50,0:19:12.57,Default,Dario,0000,0000,0000,,Just a sec.
+Dialogue: 0,0:19:16.94,0:19:20.15,Default,Text,0000,0000,0000,,{\bord1\shad0\blur0.3\pos(322,60)\fax-0.25\fs22\frz353.6\c&HB59974&\3c&H4A313C&}Moriya
+Dialogue: 0,0:19:16.94,0:19:20.15,Default,Text,0000,0000,0000,,{\bord1\shad0\blur0.3\an8\fs12\c&H726655&\3c&H4F4226&\pos(282,246.666)\frz86.42}Moriya \NClan
+Dialogue: 0,0:19:20.71,0:19:21.86,Default,Fujishima,0000,0000,0000,,An ambush?
+Dialogue: 0,0:19:21.86,0:19:23.20,Default,Fujishima,0000,0000,0000,,Who was behind it?
+Dialogue: 0,0:19:23.20,0:19:26.00,Default,Captain,0000,0000,0000,,I couldn't see them.
+Dialogue: 0,0:19:26.00,0:19:27.85,Default,Fujishima,0000,0000,0000,,Our precious cargo!
+Dialogue: 0,0:19:34.03,0:19:35.76,Default,Captain,0000,0000,0000,,Mister Fox has a ship!
+Dialogue: 0,0:19:35.76,0:19:36.75,Default,Fujishima,0000,0000,0000,,We're in luck!
+Dialogue: 0,0:19:40.09,0:19:42.05,Default,Text,0000,0000,0000,,{\an8\fs70\shad0\bord5\c&H323471&\fax0.05\fay-0.24\3c&H3946BA&\frx358\fry338\pos(247.333,130)}Soba\N{\fs30\fscx80\3c&H404DC7&}\h\hAll Welcome
+Dialogue: 0,0:19:45.86,0:19:49.13,Default,Makino,0000,0000,0000,,What's wrong? You look like \Nyou're at your mother's funeral.
+Dialogue: 0,0:19:49.67,0:19:51.35,Default,Osanai,0000,0000,0000,,Well...
+Dialogue: 0,0:19:51.35,0:19:53.10,Default,Osanai,0000,0000,0000,,I need money.
+Dialogue: 0,0:19:53.45,0:19:55.48,Default,Makino,0000,0000,0000,,Money, huh?
+Dialogue: 0,0:19:55.48,0:19:58.08,Default,Makino,0000,0000,0000,,I don't have any on me right now, sadly.
+Dialogue: 0,0:19:58.52,0:20:02.60,Default,Osanai,0000,0000,0000,,My sister back home is acutely ill. \NI need a ton of money.
+Dialogue: 0,0:20:02.60,0:20:04.57,Default,Osanai,0000,0000,0000,,Could you introduce me to a lender?
+Dialogue: 0,0:20:04.88,0:20:07.59,Default,Makino,0000,0000,0000,,I wish I could help, but...
+Dialogue: 0,0:20:07.59,0:20:10.79,Default,Makino,0000,0000,0000,,I can't think of anyone who'd lend \Nthat much to a lowly patrolman.
+Dialogue: 0,0:20:12.92,0:20:15.75,Default,Osanai,0000,0000,0000,,I promise I'll pay you back!\N I'll do anything!
+Dialogue: 0,0:20:16.23,0:20:17.31,Default,Osanai,0000,0000,0000,,Please!
+Dialogue: 0,0:20:20.39,0:20:23.58,Default,Makino,0000,0000,0000,,I understand you care about your sister.
+Dialogue: 0,0:20:24.08,0:20:27.28,Default,Makino,0000,0000,0000,,I do know of a way \Nwe can make a lot of money.
+Dialogue: 0,0:20:27.28,0:20:28.74,Default,Osanai,0000,0000,0000,,How?
+Dialogue: 0,0:20:30.34,0:20:31.85,Default,Makino,0000,0000,0000,,By fighting villains.
+Dialogue: 0,0:20:32.30,0:20:34.58,Default,Makino,0000,0000,0000,,Slaying evil that law can't touch.
+Dialogue: 0,0:20:34.58,0:20:36.73,Default,Osanai,0000,0000,0000,,But that's murder!
+Dialogue: 0,0:20:36.73,0:20:40.12,Default,Makino,0000,0000,0000,,For there to be justice, \Nsomeone has to do it.
+Dialogue: 0,0:20:40.66,0:20:42.15,Default,Makino,0000,0000,0000,,Will you lend me a hand?
+Dialogue: 0,0:20:42.57,0:20:43.61,Default,Osanai,0000,0000,0000,,But...
+Dialogue: 0,0:20:43.61,0:20:45.52,Default,Makino,0000,0000,0000,,You want to help your sister, don't you?
+Dialogue: 0,0:20:45.52,0:20:49.44,Default,Makino,0000,0000,0000,,We can earn a lot for the bounty.
+Dialogue: 0,0:20:50.82,0:20:54.07,Default,Makino,0000,0000,0000,,I won't force you.\NJust give it some thought.
+Dialogue: 0,0:21:01.04,0:21:05.38,Default,Tsunekichi,0000,0000,0000,,Gekkenkai competitors, please complete \Nyour registration for the preliminaries.
+Dialogue: 0,0:21:07.35,0:21:11.77,Default,Shizuma,0000,0000,0000,,Pretty big turnout. We could make \Ntsukudani with all these swordsmen.
+Dialogue: 0,0:21:11.77,0:21:15.35,Default,Midorikawa,0000,0000,0000,,No one wielding two swords just yet.
+Dialogue: 0,0:21:19.08,0:21:20.52,Default,Shizuma,0000,0000,0000,,That man...
+Dialogue: 0,0:21:20.87,0:21:21.69,Default,Raigan,0000,0000,0000,,Move it!
+Dialogue: 0,0:21:21.69,0:21:22.87,Default,Raigan,0000,0000,0000,,Make way!
+Dialogue: 0,0:21:24.11,0:21:25.29,Default,Shizuma,0000,0000,0000,,How dare you!
+Dialogue: 0,0:21:26.59,0:21:29.53,Default,Raigan,0000,0000,0000,,What? Don't you know who I am?
+Dialogue: 0,0:21:29.53,0:21:30.30,Default,Shizuma,0000,0000,0000,,No, I don't!
+Dialogue: 0,0:21:30.30,0:21:32.89,Default,Midorikawa,0000,0000,0000,,That's Raigan! Raigan Kajigorou!
+Dialogue: 0,0:21:32.89,0:21:36.25,Default,Midorikawa,0000,0000,0000,,He was forced to retire from sumo\N after killing three opponents.
+Dialogue: 0,0:21:36.50,0:21:39.17,Default,Midorikawa,0000,0000,0000,,The freakishly strong killer wrestler.
+Dialogue: 0,0:21:39.17,0:21:41.85,Default,Raigan,0000,0000,0000,,Want your neck twisted, too?
+Dialogue: 0,0:21:41.85,0:21:43.36,Default,Shizuma,0000,0000,0000,,You wanna go?
+Dialogue: 0,0:21:45.19,0:21:47.75,Default,Koto,0000,0000,0000,,Settle it in the arena.
+Dialogue: 0,0:21:47.75,0:21:49.65,Default,Raigan,0000,0000,0000,,Who the heck are you?
+Dialogue: 0,0:21:49.65,0:21:51.15,Default,Shizuma,0000,0000,0000,,Some chick.
+Dialogue: 0,0:21:51.15,0:21:52.35,Default,Shizuma,0000,0000,0000,,Piss off.
+Dialogue: 0,0:21:58.65,0:22:00.82,Default,Raigan,0000,0000,0000,,Pathetic wimp.
+Dialogue: 0,0:22:01.56,0:22:03.06,Default,Koto,0000,0000,0000,,Raigan Kajigorou.
+Dialogue: 0,0:22:03.06,0:22:06.90,Default,Koto,0000,0000,0000,,The referee called for you. Better hurry \Nif you don't want to lose by default.
+Dialogue: 0,0:22:06.90,0:22:09.19,Default,Raigan,0000,0000,0000,,Guess I'm up.
+Dialogue: 0,0:22:09.92,0:22:11.79,Default,Shizuma,0000,0000,0000,,What do you think you're doing?
+Dialogue: 0,0:22:11.79,0:22:15.04,Default,Koto,0000,0000,0000,,Is that how you talk to your savior?
+Dialogue: 0,0:22:15.04,0:22:17.16,Default,Shizuma,0000,0000,0000,,Who do you think saved whom?
+Dialogue: 0,0:22:25.50,0:22:29.19,Default,Referee,0000,0000,0000,,Winner: Raigan Kajigorou!
+Dialogue: 0,0:22:29.19,0:22:31.40,Default,Shizuma,0000,0000,0000,,He didn't even use his wooden sword?
+Dialogue: 0,0:22:31.40,0:22:35.31,Default,Koto,0000,0000,0000,,That could have been you \Nif I hadn't stopped you.
+Dialogue: 0,0:22:35.31,0:22:36.56,Default,Koto,0000,0000,0000,,You'd better thank me.
+Dialogue: 0,0:22:37.34,0:22:39.51,Default,Shizuma,0000,0000,0000,,What's {\i1}her{\i0} problem?
+Dialogue: 0,0:22:39.51,0:22:42.27,Default,Midorikawa,0000,0000,0000,,She's the Shinchougumi member \Nwho became famous in Edo
+Dialogue: 0,0:22:42.27,0:22:44.67,Default,Midorikawa,0000,0000,0000,,at the end of the Edo shogunate,\N Nakazawa Koto.
+Dialogue: 0,0:22:45.46,0:22:49.06,Default,Midorikawa,0000,0000,0000,,A swordswoman who participated \Nin the razing of the Satsuma mansion,
+Dialogue: 0,0:22:49.06,0:22:50.74,Default,Midorikawa,0000,0000,0000,,which triggered the Boshin War.
+Dialogue: 0,0:22:50.74,0:22:53.05,Default,Midorikawa,0000,0000,0000,,She's one of the tournament favorites.
+Dialogue: 0,0:22:54.57,0:22:56.38,Default,Shizuma,0000,0000,0000,,I'm surprised you know all that.
+Dialogue: 0,0:22:56.38,0:22:58.76,Default,Midorikawa,0000,0000,0000,,I looked up the most notable contestants.
+Dialogue: 0,0:22:59.22,0:23:01.87,Default,Referee,0000,0000,0000,,Oritani! Oritani Shizuya!
+Dialogue: 0,0:23:01.87,0:23:02.67,Default,Midorikawa,0000,0000,0000,,You're up.
+Dialogue: 0,0:23:02.67,0:23:06.00,Default,Shizuma,0000,0000,0000,,Oh, right. I forgot \NI signed up under an alias.
+Dialogue: 0,0:23:06.00,0:23:07.54,Default,Midorikawa,0000,0000,0000,,Remember, you're undercover.
+Dialogue: 0,0:23:07.54,0:23:09.97,Default,Midorikawa,0000,0000,0000,,Got it, Oritani-san?
+Dialogue: 0,0:23:09.97,0:23:10.99,Default,Shizuma,0000,0000,0000,,Yeah!
+Dialogue: 0,0:23:12.06,0:23:13.56,Default,Referee,0000,0000,0000,,May it be a fair fight!
+Dialogue: 0,0:23:13.90,0:23:15.06,Default,Referee,0000,0000,0000,,Begin!
+Dialogue: 0,0:23:23.81,0:23:26.57,Default,Shizuma,0000,0000,0000,,Your gaze is too honest. \NI can see exactly what you're up to.
+Dialogue: 0,0:23:26.87,0:23:29.71,Default,Shizuma,0000,0000,0000,,You've never killed anyone, have you?
+Dialogue: 0,0:23:39.32,0:23:42.34,Default,Referee,0000,0000,0000,,Winner: Oritani Shizuya!
+Dialogue: 0,0:23:48.72,0:23:53.06,Default,Kumoi,0000,0000,0000,,Nakazawa-kun, I was hoping \Nto fight you in the finals.
+Dialogue: 0,0:23:53.06,0:23:55.19,Default,Kumoi,0000,0000,0000,,To think we'd meet in the preliminaries...
+Dialogue: 0,0:23:55.19,0:23:57.82,Default,Koto,0000,0000,0000,,The brackets were chosen by lottery.
+Dialogue: 0,0:23:57.82,0:24:00.44,Default,Kumoi,0000,0000,0000,,It's unfortunate that \Nwe don't have a gallery.
+Dialogue: 0,0:24:00.44,0:24:03.86,Default,Kumoi,0000,0000,0000,,But I'll have you repay me \Nfor the special act now.
+Dialogue: 0,0:24:03.86,0:24:06.30,Default,Koto,0000,0000,0000,,Huh? Did I do something?
+Dialogue: 0,0:24:07.49,0:24:09.04,Default,Referee,0000,0000,0000,,May it be a fair fight!
+Dialogue: 0,0:24:09.04,0:24:10.16,Default,Referee,0000,0000,0000,,Begin!
+Dialogue: 0,0:24:11.39,0:24:15.07,Default,Kumoi,0000,0000,0000,,I'll make sure no one gazes \Nupon your beautiful face again!
+Dialogue: 0,0:24:18.54,0:24:19.92,Default,Kumoi,0000,0000,0000,,I-Impossible!
+Dialogue: 0,0:24:20.40,0:24:22.79,Default,Referee,0000,0000,0000,,Winner: Nakazawa Koto!
+Dialogue: 0,0:24:25.36,0:24:28.24,Default,Referee,0000,0000,0000,,Winner: Oritani Shizuya!
+Dialogue: 0,0:24:28.75,0:24:31.32,Default,Midorikawa,0000,0000,0000,,Impressive. Looks like you're in the finals.
+Dialogue: 0,0:24:31.32,0:24:32.58,Default,Shizuma,0000,0000,0000,,What about you?
+Dialogue: 0,0:24:32.58,0:24:34.13,Default,Midorikawa,0000,0000,0000,,Knocked out immediately.
+Dialogue: 0,0:24:34.13,0:24:34.98,Default,Shizuma,0000,0000,0000,,Oh, come on now.
+Dialogue: 0,0:24:35.26,0:24:38.04,Default,Midorikawa,0000,0000,0000,,I was focused on trying to find our suspect.
+Dialogue: 0,0:24:38.04,0:24:40.51,Default,Midorikawa,0000,0000,0000,,The assailant must \Nhave been quite skilled.
+Dialogue: 0,0:24:40.51,0:24:43.55,Default,Midorikawa,0000,0000,0000,,He should have made it \Nthrough the preliminaries easily.
+Dialogue: 0,0:24:43.91,0:24:45.65,Default,Midorikawa,0000,0000,0000,,The most skilled fighter here is...
+Dialogue: 0,0:24:45.65,0:24:47.56,Default,Midorikawa,0000,0000,0000,,Raigan Kajigorou.
+Dialogue: 0,0:24:47.56,0:24:49.09,Default,Midorikawa,0000,0000,0000,,But he wasn't the assailant.
+Dialogue: 0,0:24:49.09,0:24:54.08,Default,Midorikawa,0000,0000,0000,,If he had been, the witness would've noticed\N how huge he was before the two swords.
+Dialogue: 0,0:24:54.08,0:24:56.64,Default,Referee,0000,0000,0000,,Winner: Blaze Miller!
+Dialogue: 0,0:24:56.64,0:24:58.10,Default,Miller,0000,0000,0000,,Exactly on time.
+Dialogue: 0,0:24:58.10,0:25:03.67,Default,Midorikawa,0000,0000,0000,,Blaze Miller is also quite capable, \Nbut he's a foreigner and fights with a spear.
+Dialogue: 0,0:25:04.01,0:25:09.19,Default,Midorikawa,0000,0000,0000,,The most suspicious is the invitee \Nwho's favorite to win, Nakazawa Koto.
+Dialogue: 0,0:25:09.19,0:25:11.12,Default,Midorikawa,0000,0000,0000,,We don't know she can dual-wield, though.
+Dialogue: 0,0:25:11.43,0:25:15.16,Default,Midorikawa,0000,0000,0000,,The next most suspicious\N is Takarai Koutarou,
+Dialogue: 0,0:25:15.16,0:25:18.11,Default,Midorikawa,0000,0000,0000,,whose opponents all imploded \None way or another.
+Dialogue: 0,0:25:18.11,0:25:19.80,Default,Midorikawa,0000,0000,0000,,He's suspiciously lucky.
+Dialogue: 0,0:25:19.80,0:25:24.85,Default,Midorikawa,0000,0000,0000,,If he's up to something behind the scenes, \Nthe attack may have been part of it.
+Dialogue: 0,0:25:25.10,0:25:27.90,Default,Midorikawa,0000,0000,0000,,We need to keep an eye on \NYoshikawa Fuyukichi, too.
+Dialogue: 0,0:25:27.90,0:25:31.27,Default,Midorikawa,0000,0000,0000,,His strikes are unbelievably fast. \NHe's no ordinary man.
+Dialogue: 0,0:25:31.27,0:25:32.94,Default,Midorikawa,0000,0000,0000,,And there's Fujita Goro.
+Dialogue: 0,0:25:32.94,0:25:36.31,Default,Midorikawa,0000,0000,0000,,He made it through the \Npreliminaries without any fanfare.
+Dialogue: 0,0:25:36.31,0:25:38.91,Default,Midorikawa,0000,0000,0000,,It's like he's hiding his true mettle.
+Dialogue: 0,0:25:39.11,0:25:42.40,Default,Midorikawa,0000,0000,0000,,Lastly, what surprised me most \Nis {\i1}that{\i0} man is in the tournament.
+Dialogue: 0,0:25:42.40,0:25:43.62,Default,Shizuma,0000,0000,0000,,Which man?
+Dialogue: 0,0:25:54.62,0:25:57.74,Default,Referee,0000,0000,0000,,Winner: Shuragami Kyoushirou!
+Dialogue: 0,0:25:59.24,0:26:00.81,Default,Shizuma,0000,0000,0000,,The one-eyed man.
+Dialogue: 0,0:26:12.17,0:26:14.90,Default,Shizuma,0000,0000,0000,,It's been a while, one-eyed sir.
+Dialogue: 0,0:26:14.90,0:26:16.51,Default,Kyoushirou,0000,0000,0000,,You're also looking well.
+Dialogue: 0,0:26:22.79,0:26:25.54,Default,Moriya,0000,0000,0000,,It looks like the cast has arrived.
+Dialogue: 0,0:26:25.85,0:26:30.28,Default,Referee,0000,0000,0000,,Announcing the Gekkenkai finals bracket!
+Dialogue: 0,0:26:30.28,0:26:34.75,Default,Referee,0000,0000,0000,,Match one: Raigan Kajigorou \Nversus Oritani Shizuya!
+Dialogue: 0,0:26:36.71,0:26:40.60,Default,Referee,0000,0000,0000,,Match two: Blaze Miller \Nversus Nakazawa Koto!
+Dialogue: 0,0:26:42.55,0:26:46.89,Default,Referee,0000,0000,0000,,Match three: Takarai Koutarou \Nversus Fujita Goro!
+Dialogue: 0,0:26:48.84,0:26:53.48,Default,Referee,0000,0000,0000,,Match four: Yoshikawa Fuyukichi \Nversus Shuragami Kyoushirou!
+Dialogue: 0,0:26:55.63,0:26:57.23,Default,Referee,0000,0000,0000,,The finals are in two days.
+Dialogue: 0,0:26:57.23,0:27:00.46,Default,Referee,0000,0000,0000,,It will be an elimination contest\Nbetween these eight contestants.
+Dialogue: 0,0:27:00.46,0:27:01.53,Default,Referee,0000,0000,0000,,Dismissed!
+

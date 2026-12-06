@@ -1,0 +1,380 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H78000000,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H78000000,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: Overlap/Flashback,Trebuchet MS,24,&H00E5E5EA,&H000000FF,&H00343232,&H783F3F41,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.04,0:00:13.47,Default,Text,0000,0000,0000,,{\fad(1440,1700)\bord0.5\shad2\b1\blur0.6\fnTimes New Roman\fs40\an7\3c&H2B475D&\pos(230,284)}Month 9
+Dialogue: 0,0:00:02.04,0:00:13.47,Default,Text,0000,0000,0000,,{\fad(1440,1700)\bord0.5\shad2\b1\blur0.6\fnTimes New Roman\fs40\an7\3c&H2B475D&\pos(204,238)}Meiji Year 1
+Dialogue: 0,0:00:02.04,0:00:13.47,Default,Text,0000,0000,0000,,{\fad(1440,1700)\bord0.5\shad2\b1\blur0.6\fnTimes New Roman\fs60\an7\3c&H2B475D&\pos(273.333,58)}Aizu
+Dialogue: 0,0:00:28.11,0:00:29.77,Default,A,0000,0000,0000,,Fire!
+Dialogue: 0,0:00:30.61,0:00:34.15,Italics,Narrator,0000,0000,0000,,The Boshin War, a decisive conflict.
+Dialogue: 0,0:00:37.57,0:00:43.45,Italics,Narrator,0000,0000,0000,,Armed with cutting-edge weaponry, \Nthe new government military based in Satchou
+Dialogue: 0,0:00:43.45,0:00:48.67,Italics,Narrator,0000,0000,0000,,has waged an all-out\N assault on Tsuruga Castle
+Dialogue: 0,0:00:49.63,0:00:52.63,Italics,Narrator,0000,0000,0000,,in a bid to take down the \Npro-shogunate stronghold of Aizu.
+Dialogue: 0,0:01:09.69,0:01:11.07,Default,B,0000,0000,0000,,W-We're under attack!
+Dialogue: 0,0:01:11.07,0:01:11.94,Default,C,0000,0000,0000,,Where is he?
+Dialogue: 0,0:01:14.23,0:01:14.90,Default,C,0000,0000,0000,,What?!
+Dialogue: 0,0:01:14.90,0:01:15.57,Default,D,0000,0000,0000,,Ambush!
+Dialogue: 0,0:01:15.90,0:01:18.03,Default,Shizuma,0000,0000,0000,,Feel Aizu's wrath!
+Dialogue: 0,0:01:22.08,0:01:23.87,Default,E,0000,0000,0000,,Bastards!
+Dialogue: 0,0:01:25.33,0:01:26.33,Default,Gen'nosuke,0000,0000,0000,,Shizuma!
+Dialogue: 0,0:01:38.38,0:01:40.47,Default,Gen'nosuke,0000,0000,0000,,You did it, Shizuma.
+Dialogue: 0,0:01:40.47,0:01:41.26,Default,Shizuma,0000,0000,0000,,Yeah.
+Dialogue: 0,0:01:46.35,0:01:47.52,Default,Shizuma,0000,0000,0000,,Gen'nosuke!
+Dialogue: 0,0:01:48.39,0:01:50.60,Default,Kawaji,0000,0000,0000,,That one is the oni killer of Aizu!
+Dialogue: 0,0:01:50.60,0:01:52.11,Default,Kawaji,0000,0000,0000,,Kill them both!
+Dialogue: 0,0:01:53.11,0:01:54.36,Default,Shizuma,0000,0000,0000,,Let's go.
+Dialogue: 0,0:01:54.36,0:01:56.11,Default,Gen'nosuke,0000,0000,0000,,Leave me.
+Dialogue: 0,0:01:56.11,0:01:57.11,Default,Shizuma,0000,0000,0000,,Shut up!
+Dialogue: 0,0:02:14.25,0:02:18.84,Default,Gen'nosuke,0000,0000,0000,,This is it, isn't it? \NF-For the castle, and for me.
+Dialogue: 0,0:02:19.84,0:02:25.31,Default,Shizuma,0000,0000,0000,,Wait for me on the other side. \NI'll take a few down with me before I join you.
+Dialogue: 0,0:02:25.56,0:02:26.72,Default,Gen'nosuke,0000,0000,0000,,No.
+Dialogue: 0,0:02:27.27,0:02:28.89,Default,Gen'nosuke,0000,0000,0000,,You must live.
+Dialogue: 0,0:02:29.31,0:02:32.56,Default,Gen'nosuke,0000,0000,0000,,Live... and protect Sumie.
+Dialogue: 0,0:02:34.31,0:02:36.36,Default,Gen'nosuke,0000,0000,0000,,My precious little sister.
+Dialogue: 0,0:02:39.57,0:02:41.07,Default,Gen'nosuke,0000,0000,0000,,Please, Shizuma.
+Dialogue: 0,0:02:41.45,0:02:43.07,Default,Gen'nosuke,0000,0000,0000,,Protect Sumie...
+Dialogue: 0,0:02:44.70,0:02:45.78,Default,Shizuma,0000,0000,0000,,All right.
+Dialogue: 0,0:02:46.66,0:02:47.70,Default,Shizuma,0000,0000,0000,,I promise.
+Dialogue: 0,0:02:54.54,0:02:58.92,Italics,Narrator,0000,0000,0000,,Tsuruga Castle soon fell\N to the overwhelming might
+Dialogue: 0,0:02:58.92,0:03:00.88,Italics,Narrator,0000,0000,0000,,of the new government forces.
+Dialogue: 0,0:03:01.97,0:03:06.97,Italics,Narrator,0000,0000,0000,,And with the surrender of Aizu's lord, \NMatsudaira Katamori,
+Dialogue: 0,0:03:06.97,0:03:09.10,Italics,Narrator,0000,0000,0000,,the war came to an end.
+Dialogue: 0,0:03:14.56,0:03:21.24,Default,Text,0000,0000,0000,,{\fad(1440,1)\bord1.2\shad0\b0\blur0.6\fnTimes New Roman\fs60\an7\3c&HC2C7C4&\c&H071100&\pos(15.334,109.333)}Tokyo
+Dialogue: 0,0:03:14.56,0:03:21.24,Default,Text,0000,0000,0000,,{\fad(1440,1)\bord1\shad0\b0\blur0.6\fnTimes New Roman\fs40\an8\3c&HC2C7C4&\c&H071100&\pos(426.667,28.667)}Meiji Year 7\NMonth 1
+Dialogue: 0,0:03:26.74,0:03:30.20,Default,Shizuma,0000,0000,0000,,Have you seen the girl in this photo?
+Dialogue: 0,0:03:30.20,0:03:32.33,Default,Shizuma,0000,0000,0000,,Her name's Kanomata Sumie.
+Dialogue: 0,0:03:32.33,0:03:35.92,Default,Lady,0000,0000,0000,,That's not a face I've seen around here.
+Dialogue: 0,0:03:35.92,0:03:38.75,Default,Shizuma,0000,0000,0000,,I'm sure she's grown since this was taken.
+Dialogue: 0,0:03:39.17,0:03:41.51,Default,Shizuma,0000,0000,0000,,Please, take a good look.
+Dialogue: 0,0:03:41.51,0:03:43.88,Default,Lady,0000,0000,0000,,Sorry, but I don't know her.
+Dialogue: 0,0:03:47.35,0:03:49.81,Default,Text,0000,0000,0000,,{\bord2\shad0\blur0.3\fs12\fscx80\c&H161F27&\3c&HD2DADC&\pos(524,121.333)}Nihonbashi\NSouth
+Dialogue: 0,0:03:47.35,0:03:49.81,Default,Text,0000,0000,0000,,{\bord2\shad0\blur0.3\fs12\fscx80\c&H161F27&\3c&HA6AFB0&\pos(531.334,325.333)}Ginza
+Dialogue: 0,0:03:53.48,0:03:54.85,Default,Kumakichi,0000,0000,0000,,Hey, rickshaw runner.
+Dialogue: 0,0:03:55.10,0:03:56.02,Default,Shizuma,0000,0000,0000,,Hello.
+Dialogue: 0,0:04:02.65,0:04:05.24,Default,Shizuma,0000,0000,0000,,One, two. One, two.
+Dialogue: 0,0:04:05.24,0:04:07.83,Default,Shizuma,0000,0000,0000,,One, two. One, two.
+Dialogue: 0,0:04:07.83,0:04:10.29,Default,Kumakichi,0000,0000,0000,,Rickshaw boy, what's this?
+Dialogue: 0,0:04:10.45,0:04:12.62,Default,Shizuma,0000,0000,0000,,It's a rabbit, my symbol.
+Dialogue: 0,0:04:12.62,0:04:15.71,Default,Shizuma,0000,0000,0000,,I'll take you to the moon, if you so desire.
+Dialogue: 0,0:04:16.71,0:04:18.59,Default,Kumakichi,0000,0000,0000,,I like your spirit.
+Dialogue: 0,0:04:27.93,0:04:29.30,Default,Kumakichi,0000,0000,0000,,What a piteous sight.
+Dialogue: 0,0:04:31.39,0:04:32.52,Default,Shizuma,0000,0000,0000,,What is?
+Dialogue: 0,0:04:33.18,0:04:38.27,Default,Kumakichi,0000,0000,0000,,Many who fought as samurai in the Boshin War, \Nenemy and ally alike, now live hand-to-mouth,
+Dialogue: 0,0:04:38.27,0:04:41.19,Default,Kumakichi,0000,0000,0000,,after being cast off by the government.
+Dialogue: 0,0:04:41.19,0:04:44.65,Default,Kumakichi,0000,0000,0000,,All they've been left with is the\N empty title of "warrior class."
+Dialogue: 0,0:04:44.65,0:04:46.91,Default,Kumakichi,0000,0000,0000,,If that isn't piteous, \NI don't know what it is.
+Dialogue: 0,0:04:47.32,0:04:49.20,Default,Shizuma,0000,0000,0000,,We don't need your pity.
+Dialogue: 0,0:04:49.41,0:04:51.16,Default,Kumakichi,0000,0000,0000,,So you're also one of them?
+Dialogue: 0,0:04:51.58,0:04:54.83,Default,Kumakichi,0000,0000,0000,,Truth be told, so am I.
+Dialogue: 0,0:04:54.83,0:04:57.58,Default,Shizuma,0000,0000,0000,,Please don't toy with me, sir.
+Dialogue: 0,0:04:58.67,0:05:00.54,Default,Kumakichi,0000,0000,0000,,I won't let this end here, though.
+Dialogue: 0,0:05:01.55,0:05:03.55,Default,Kamejirou,0000,0000,0000,,Shizuma-san! See you later!
+Dialogue: 0,0:05:03.55,0:05:05.22,Default,Shizuma,0000,0000,0000,,Kamejirou.
+Dialogue: 0,0:05:11.31,0:05:16.27,Default,Shizuma,0000,0000,0000,,It's only in fables that the\N tortoise beats the hare!
+Dialogue: 0,0:05:11.56,0:05:13.68,Top,Kumakichi,0000,0000,0000,,H-Hey, take it easy!
+Dialogue: 0,0:05:19.15,0:05:20.56,Default,Shizuma,0000,0000,0000,,We've arrived.
+Dialogue: 0,0:05:20.81,0:05:23.53,Default,A,0000,0000,0000,,Welcome back, Takechi-sama.
+Dialogue: 0,0:05:27.53,0:05:28.74,Default,A,0000,0000,0000,,Oh, my.
+Dialogue: 0,0:05:29.07,0:05:33.24,Default,Kumakichi,0000,0000,0000,,Rickshaw boy, could you buy me a new \Npair of sandals from the shop over there?
+Dialogue: 0,0:05:33.24,0:05:35.25,Default,Shizuma,0000,0000,0000,,Sure, right away.
+Dialogue: 0,0:05:43.13,0:05:46.13,Default,Text,0000,0000,0000,,{\an1\fnTimes New Roman\bord0.2\blur0.4\c&HE4E5E5&\shad1\b0\fs16\fscx85\pos(153.333,220.666)}Minister of the Right\N{\fs20}Iwakura Tomomi
+Dialogue: 0,0:06:00.94,0:06:04.23,Default,Kikuma,0000,0000,0000,,Iwakura Tomomi, you traitor!\N Prepare yourself!
+Dialogue: 0,0:06:10.16,0:06:11.45,Default,Kumakichi,0000,0000,0000,,Did we get him?
+Dialogue: 0,0:06:11.45,0:06:12.62,Default,Kikuma,0000,0000,0000,,It felt like it.
+Dialogue: 0,0:06:12.62,0:06:14.87,Default,Kumakichi,0000,0000,0000,,Then we're done here. Let's go.
+Dialogue: 0,0:06:21.33,0:06:23.21,Default,Kawaji,0000,0000,0000,,Unacceptable!
+Dialogue: 0,0:06:23.79,0:06:26.13,Default,Text,0000,0000,0000,,{\an1\fnTimes New Roman\bord0.2\blur0.4\shad1\b0\fs16\fscx85\pos(88,268)\c&HE3F0FB&}Chief Superintendent\N{\fs20}Kawaji Toshiyoshi
+Dialogue: 0,0:06:28.97,0:06:32.47,Default,Text,0000,0000,0000,,{\fad(1,500)\an1\fnTimes New Roman\bord0.2\blur0.4\shad1\b0\fs16\fscx85\c&HE3F0FB&\pos(400,180)}Lord of Home Affairs\N{\fs20}Ohkubo Toshimichi
+Dialogue: 0,0:06:29.26,0:06:32.68,Default,Ohkubo,0000,0000,0000,,For the Minister of the Right \Nto be ambushed...
+Dialogue: 0,0:06:32.68,0:06:35.56,Default,Kawaji,0000,0000,0000,,This is absolutely unforgivable.
+Dialogue: 0,0:06:35.56,0:06:37.60,Default,Ohkubo,0000,0000,0000,,How is Mr. Iwakura?
+Dialogue: 0,0:06:37.60,0:06:41.06,Default,Kawaji,0000,0000,0000,,Fortunately, his injuries were not fatal.
+Dialogue: 0,0:06:42.31,0:06:46.53,Default,Ohkubo,0000,0000,0000,,Listen, Kawaji. The government \Nis still not on solid footing.
+Dialogue: 0,0:06:46.53,0:06:51.49,Default,Ohkubo,0000,0000,0000,,If it is seen to be weak, it will spark \Nunrest throughout the nation.
+Dialogue: 0,0:06:51.49,0:06:53.20,Default,Kawaji,0000,0000,0000,,I understand.
+Dialogue: 0,0:06:53.20,0:06:58.29,Default,Kawaji,0000,0000,0000,,We will be sure to arrest the assailant \Nand demonstrate the government's might.
+Dialogue: 0,0:06:58.83,0:07:00.08,Default,Ohkubo,0000,0000,0000,,We're counting on it.
+Dialogue: 0,0:07:00.08,0:07:00.83,Default,Kawaji,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:07:02.08,0:07:05.71,Default,Kawaji,0000,0000,0000,,Many of you will already have heard.
+Dialogue: 0,0:07:05.71,0:07:10.42,Default,Kawaji,0000,0000,0000,,This is our first and greatest challenge.
+Dialogue: 0,0:07:11.01,0:07:15.22,Default,Kawaji,0000,0000,0000,,All of you, in the name of the police force, \Ngive your all to solving this case!
+Dialogue: 0,0:07:15.51,0:07:16.43,Default,All,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:07:30.11,0:07:32.95,Default,Kamejirou,0000,0000,0000,,The food there smells good, like always.
+Dialogue: 0,0:07:33.61,0:07:36.03,Default,Shizuma,0000,0000,0000,,It would go great with rice balls.
+Dialogue: 0,0:07:36.37,0:07:37.49,Default,Kamejirou,0000,0000,0000,,Man...
+Dialogue: 0,0:07:37.74,0:07:40.79,Default,Kamejirou,0000,0000,0000,,Just once, I'd love to have \Na bellyful of what they serve.
+Dialogue: 0,0:07:40.79,0:07:44.00,Default,Shizuma,0000,0000,0000,,Work your way up the ranks \Nand start making the real money.
+Dialogue: 0,0:07:44.00,0:07:46.29,Default,Shizuma,0000,0000,0000,,When you do, you can treat me to some.
+Dialogue: 0,0:07:46.29,0:07:47.80,Default,Kamejirou,0000,0000,0000,,That won't happen.
+Dialogue: 0,0:07:47.80,0:07:52.01,Default,Kamejirou,0000,0000,0000,,You can't make it in this land if you \Naren't from Satsuma or Choushuu.
+Dialogue: 0,0:07:56.35,0:07:58.43,Default,Kamejirou,0000,0000,0000,,How's the search for your fiancée going?
+Dialogue: 0,0:07:58.43,0:08:02.02,Default,Shizuma,0000,0000,0000,,Getting nowhere. Not a single lead so far.
+Dialogue: 0,0:08:02.02,0:08:04.94,Default,Shizuma,0000,0000,0000,,She may well be dead already.
+Dialogue: 0,0:08:05.73,0:08:07.19,Default,Shizuma,0000,0000,0000,,Still...
+Dialogue: 0,0:08:07.19,0:08:10.69,Default,Shizuma,0000,0000,0000,,Until I know for sure, \NI have to keep looking for her.
+Dialogue: 0,0:08:11.61,0:08:13.20,Default,Shizuma,0000,0000,0000,,I made a promise to my friend.
+Dialogue: 0,0:08:14.32,0:08:17.83,Default,Osanai,0000,0000,0000,,This is definitely it. It's exactly\N as the witness described.
+Dialogue: 0,0:08:18.08,0:08:19.08,Default,Osanai,0000,0000,0000,,Hey, you!
+Dialogue: 0,0:08:19.08,0:08:21.00,Default,Osanai,0000,0000,0000,,Is this rickshaw yours?
+Dialogue: 0,0:08:21.00,0:08:22.83,Default,Shizuma,0000,0000,0000,,Yes, it's mine. Why?
+Dialogue: 0,0:08:22.83,0:08:23.79,Default,Osanai,0000,0000,0000,,What's your name?
+Dialogue: 0,0:08:24.21,0:08:25.50,Default,Shizuma,0000,0000,0000,,Origasa Shizuma.
+Dialogue: 0,0:08:25.79,0:08:26.96,Default,Osanai,0000,0000,0000,,Where are you from?
+Dialogue: 0,0:08:29.00,0:08:30.42,Default,Shizuma,0000,0000,0000,,Aizu, sir.
+Dialogue: 0,0:08:30.67,0:08:32.46,Default,Osanai,0000,0000,0000,,Oh, Aizu, huh?
+Dialogue: 0,0:08:32.46,0:08:36.05,Default,Osanai,0000,0000,0000,,Then it wouldn't surprise me if you \Nheld a grudge against the government.
+Dialogue: 0,0:08:36.05,0:08:37.14,Default,Makino,0000,0000,0000,,Come with us.
+Dialogue: 0,0:08:38.30,0:08:40.43,Default,Kamejirou,0000,0000,0000,,Shizuma-san, what have you done?
+Dialogue: 0,0:08:40.43,0:08:41.89,Default,Shizuma,0000,0000,0000,,I have no idea what's going on.
+Dialogue: 0,0:08:42.31,0:08:44.35,Default,Shizuma,0000,0000,0000,,Could you please explain?
+Dialogue: 0,0:08:44.35,0:08:47.02,Default,Osanai,0000,0000,0000,,You are suspected of the \Nattempted murder of Mr. Iwakura.
+Dialogue: 0,0:08:47.35,0:08:49.94,Default,Shizuma,0000,0000,0000,,This has to be some kind of mistake.
+Dialogue: 0,0:08:49.94,0:08:51.28,Default,Osanai,0000,0000,0000,,Are you saying it wasn't you?
+Dialogue: 0,0:08:51.28,0:08:54.74,Default,Shizuma,0000,0000,0000,,If it {\i1}had{\i0} been me, he would be in his grave now.
+Dialogue: 0,0:08:54.74,0:08:56.86,Default,Makino,0000,0000,0000,,I don't need to listen to this bullshit!
+Dialogue: 0,0:08:56.86,0:09:00.37,Default,Osanai,0000,0000,0000,,The assailant's sandals were\N found at the crime scene!
+Dialogue: 0,0:09:00.37,0:09:04.08,Default,Osanai,0000,0000,0000,,The shop owner stated that a rickshaw runner\N with an origami ornament bought them!
+Dialogue: 0,0:09:04.08,0:09:05.50,Default,Osanai,0000,0000,0000,,So enough bullshit!
+Dialogue: 0,0:09:05.75,0:09:07.08,Default,Kamejirou,0000,0000,0000,,Please stop that!
+Dialogue: 0,0:09:07.08,0:09:10.34,Default,Kamejirou,0000,0000,0000,,Shizuma-san would never do such a thing.
+Dialogue: 0,0:09:10.34,0:09:10.96,Default,Osanai,0000,0000,0000,,Quiet!
+Dialogue: 0,0:09:12.46,0:09:14.97,Default,Shizuma,0000,0000,0000,,What was that for? You dolts!
+Dialogue: 0,0:09:14.97,0:09:18.09,Default,Osanai,0000,0000,0000,,Shut up and stop resisting arrest,\N you enemy of the state!
+Dialogue: 0,0:09:20.55,0:09:22.51,Default,Shizuma,0000,0000,0000,,You bastard!
+Dialogue: 0,0:09:28.19,0:09:28.85,Default,Shizuma,0000,0000,0000,,Let's run!
+Dialogue: 0,0:09:28.85,0:09:30.19,Default,Kamejirou,0000,0000,0000,,R-Right!
+Dialogue: 0,0:09:30.98,0:09:34.15,Default,Shizuma,0000,0000,0000,,Kamejirou, can I leave you \Nwith the cart for a while?
+Dialogue: 0,0:09:34.15,0:09:36.78,Default,Kamejirou,0000,0000,0000,,Sure, I don't mind. But what\N are you planning to do?
+Dialogue: 0,0:09:36.78,0:09:41.58,Default,Shizuma,0000,0000,0000,,The Restoration may have done away with\Nthe samurai, but their code of honor lives on.
+Dialogue: 0,0:09:41.87,0:09:46.04,Default,Shizuma,0000,0000,0000,,I will hunt down the real \Nassailant and clear my name!
+Dialogue: 0,0:09:46.04,0:09:47.58,Default,Kamejirou,0000,0000,0000,,That's insane.
+Dialogue: 0,0:09:47.58,0:09:50.04,Default,Shizuma,0000,0000,0000,,Not really. I think I know who it is.
+Dialogue: 0,0:09:50.54,0:09:52.42,Default,Shizuma,0000,0000,0000,,That customer...
+Dialogue: 0,0:09:53.05,0:09:55.21,Default,Shizuma,0000,0000,0000,,He's the one behind it.
+Dialogue: 0,0:09:56.76,0:09:58.05,Default,Parks,0000,0000,0000,,So...
+Dialogue: 0,0:09:58.63,0:10:02.64,Default,Parks,0000,0000,0000,,Has the Japanese government \Ntaken any action, Ms. Kurogi?
+Dialogue: 0,0:10:03.26,0:10:07.56,Default,Kurogi,0000,0000,0000,,Mr. Iwakura is safe, but it isn't \Ncertain when he'll be back at work.
+Dialogue: 0,0:10:07.56,0:10:10.56,Default,Sign,0000,0000,0000,,{\fad(1,500)\an1\fnTimes New Roman\bord0.2\blur0.4\shad1\b0\fs18\fscx90\c&HD2DCEA&\pos(188.667,176)}Parks\h\h\h\h\hBritish Envoy
+Dialogue: 0,0:10:07.56,0:10:12.52,Default,Parks,0000,0000,0000,,So the man who made himself central \Nto reforming the one-sided treaty
+Dialogue: 0,0:10:12.52,0:10:14.98,Default,Parks,0000,0000,0000,,has now left the stage.
+Dialogue: 0,0:10:16.11,0:10:17.70,Default,Kurogi,0000,0000,0000,,You seem glad.
+Dialogue: 0,0:10:17.70,0:10:20.41,Default,Parks,0000,0000,0000,,England and Japan are friends.
+Dialogue: 0,0:10:20.41,0:10:23.24,Default,Parks,0000,0000,0000,,But even in a friendship, \Nthere is a pecking order.
+Dialogue: 0,0:10:23.24,0:10:28.16,Default,Parks,0000,0000,0000,,The Queen will not be interested \Nin seeing any further development.
+Dialogue: 0,0:10:28.41,0:10:31.29,Default,Kurogi,0000,0000,0000,,So you want Japan to remain \Na convenient trade partner.
+Dialogue: 0,0:10:31.29,0:10:33.67,Default,Parks,0000,0000,0000,,Better than a colony, is it not?
+Dialogue: 0,0:10:35.92,0:10:37.80,Default,Kurogi,0000,0000,0000,,By the way, sir...
+Dialogue: 0,0:10:37.80,0:10:38.59,Default,Kurogi,0000,0000,0000,,Who's this?
+Dialogue: 0,0:10:38.92,0:10:42.64,Default,Parks,0000,0000,0000,,A fool who unwisely decided to put \Nmilitary weapons on the black market.
+Dialogue: 0,0:10:44.39,0:10:47.60,Default,Parks,0000,0000,0000,,I thought I'd punish him myself.
+Dialogue: 0,0:10:47.60,0:10:51.23,Default,Kurogi,0000,0000,0000,,Six chambers and only one bullet.
+Dialogue: 0,0:10:51.23,0:10:53.31,Default,Kurogi,0000,0000,0000,,You're quite generous.
+Dialogue: 0,0:10:53.31,0:10:58.28,Default,Parks,0000,0000,0000,,The goal isn't to execute him. \NIt's to instill fear and remorse.
+Dialogue: 0,0:10:58.82,0:11:00.07,Default,Kurogi,0000,0000,0000,,I see.
+Dialogue: 0,0:11:00.82,0:11:01.78,Default,Kurogi,0000,0000,0000,,Well, anyway...
+Dialogue: 0,0:11:02.20,0:11:05.33,Default,Kurogi,0000,0000,0000,,As I have been loyal, \Nmay I collect my information fee?
+Dialogue: 0,0:11:24.43,0:11:26.85,Default,A,0000,0000,0000,,Oh, rickshaw puller. Taking the day off?
+Dialogue: 0,0:11:27.18,0:11:29.98,Default,Shizuma,0000,0000,0000,,Is that customer I brought\N last time still here?
+Dialogue: 0,0:11:29.98,0:11:32.02,Default,A,0000,0000,0000,,Hm... Who might you be talking about?
+Dialogue: 0,0:11:32.02,0:11:34.23,Default,Shizuma,0000,0000,0000,,Let's see... Was his name Takechi?
+Dialogue: 0,0:11:34.23,0:11:35.44,Default,Shizuma,0000,0000,0000,,Yeah, it was Takechi.
+Dialogue: 0,0:11:35.44,0:11:37.07,Default,A,0000,0000,0000,,Oh, Takechi-sama.
+Dialogue: 0,0:11:37.36,0:11:38.98,Default,A,0000,0000,0000,,I believe he's gambling.
+Dialogue: 0,0:11:51.29,0:11:52.33,Default,Dealer,0000,0000,0000,,Go!
+Dialogue: 0,0:11:53.50,0:11:54.79,Default,Dealer,0000,0000,0000,,2-6, even!
+Dialogue: 0,0:11:59.76,0:12:02.59,Default,Kumakichi,0000,0000,0000,,Damn. Today's not my day.
+Dialogue: 0,0:12:04.68,0:12:06.26,Default,Dealer,0000,0000,0000,,Are we ready?
+Dialogue: 0,0:12:06.76,0:12:07.93,Default,Dealer,0000,0000,0000,,Here we go.
+Dialogue: 0,0:12:09.39,0:12:10.27,Default,Guest,0000,0000,0000,,Even!
+Dialogue: 0,0:12:10.10,0:12:11.10,Top,Guest,0000,0000,0000,,Odd!
+Dialogue: 0,0:12:10.64,0:12:11.35,Default,Guest,0000,0000,0000,,Even!
+Dialogue: 0,0:12:11.60,0:12:12.52,Default,Kyoushirou,0000,0000,0000,,Even.
+Dialogue: 0,0:12:13.89,0:12:16.36,Default,Kumakichi,0000,0000,0000,,All right. I'll go even, too!
+Dialogue: 0,0:12:17.52,0:12:19.65,Default,Dealer,0000,0000,0000,,The bets are in.
+Dialogue: 0,0:12:21.11,0:12:22.74,Default,Dealer,0000,0000,0000,,3-6, odd!
+Dialogue: 0,0:12:22.74,0:12:24.57,Default,Kumakichi,0000,0000,0000,,Dammit!
+Dialogue: 0,0:12:24.57,0:12:25.53,Default,Kyoushirou,0000,0000,0000,,Hold it.
+Dialogue: 0,0:12:26.16,0:12:28.66,Default,Dealer,0000,0000,0000,,Can I help you, sir?
+Dialogue: 0,0:12:28.66,0:12:32.45,Default,Kyoushirou,0000,0000,0000,,Do you use extra dice \Nin this establishment?
+Dialogue: 0,0:12:32.87,0:12:35.62,Default,Dealer,0000,0000,0000,,I'd appreciate you not \Ntalking out of your ass.
+Dialogue: 0,0:12:36.58,0:12:38.00,Default,Kyoushirou,0000,0000,0000,,Talking out of my ass?
+Dialogue: 0,0:12:40.05,0:12:42.84,Default,Kyoushirou,0000,0000,0000,,Then, what do you have behind your ear?
+Dialogue: 0,0:12:47.93,0:12:49.93,Default,Kumakichi,0000,0000,0000,,Bastard! You've been cheating!
+Dialogue: 0,0:12:50.56,0:12:52.18,Default,Guests,0000,0000,0000,,Give me back my money!
+Dialogue: 0,0:12:51.81,0:12:53.43,Top,Guests,0000,0000,0000,,Treachery!
+Dialogue: 0,0:12:53.81,0:12:56.44,Default,Douyama,0000,0000,0000,,Now, now. Everyone, please calm down.
+Dialogue: 0,0:12:56.44,0:13:00.52,Default,Kyoushirou,0000,0000,0000,,Is this how the famous \NDouyama Clan does things?
+Dialogue: 0,0:13:00.52,0:13:03.78,Default,Kyoushirou,0000,0000,0000,,How will you take responsibility for this?
+Dialogue: 0,0:13:04.24,0:13:06.16,Default,Douyama,0000,0000,0000,,What's your name, son?
+Dialogue: 0,0:13:08.53,0:13:10.87,Default,Kyoushirou,0000,0000,0000,,Shuragami Kyoushirou.
+Dialogue: 0,0:13:13.50,0:13:15.12,Default,Lender,0000,0000,0000,,Cut off your finger.
+Dialogue: 0,0:13:15.12,0:13:16.17,Default,Dealer,0000,0000,0000,,Boss...
+Dialogue: 0,0:13:16.17,0:13:17.62,Default,Douyama,0000,0000,0000,,Do it.
+Dialogue: 0,0:13:26.76,0:13:28.59,Default,Lender,0000,0000,0000,,Are you satisfied now?
+Dialogue: 0,0:13:28.59,0:13:33.22,Default,Kyoushirou,0000,0000,0000,,I have yet to see the owner of this \Nestablishment take responsibility.
+Dialogue: 0,0:13:33.22,0:13:35.89,Default,Kyoushirou,0000,0000,0000,,Watch your tongue, rogue!
+Dialogue: 0,0:13:38.27,0:13:41.02,Default,Douyama,0000,0000,0000,,Take this and forget about it for today.
+Dialogue: 0,0:13:41.02,0:13:44.53,Default,Kyoushirou,0000,0000,0000,,It seems the Douyama Clan's \Nreputation can be bought for very little.
+Dialogue: 0,0:13:44.99,0:13:47.57,Default,Kyoushirou,0000,0000,0000,,I won't accept this pittance.
+Dialogue: 0,0:13:48.45,0:13:49.87,Default,Douyama,0000,0000,0000,,You rat...
+Dialogue: 0,0:13:54.08,0:13:56.66,Default,Lender,0000,0000,0000,,You have a lot of nerve, \Nembarrassing me like that.
+Dialogue: 0,0:13:56.66,0:13:58.83,Default,Dealer,0000,0000,0000,,You aren't getting away with this!
+Dialogue: 0,0:13:58.83,0:14:00.17,Default,Dealer,0000,0000,0000,,Take this!
+Dialogue: 0,0:14:03.34,0:14:04.63,Default,Kyoushirou,0000,0000,0000,,Don't bother.
+Dialogue: 0,0:14:05.51,0:14:07.38,Default,Kyoushirou,0000,0000,0000,,You'll only embarrass yourself further.
+Dialogue: 0,0:14:07.38,0:14:09.34,Default,Dealer,0000,0000,0000,,Contemptible wretch!
+Dialogue: 0,0:14:17.69,0:14:19.90,Default,Dealer,0000,0000,0000,,Who are these morons?
+Dialogue: 0,0:14:20.56,0:14:22.27,Default,Kyoushirou,0000,0000,0000,,I don't remember calling for you.
+Dialogue: 0,0:14:22.27,0:14:24.32,Default,Guen,0000,0000,0000,,Let us have some fun.
+Dialogue: 0,0:14:24.32,0:14:26.53,Default,Gentsugu,0000,0000,0000,,We demand entertainment.
+Dialogue: 0,0:14:26.90,0:14:28.28,Default,Kyoushirou,0000,0000,0000,,Suit yourselves.
+Dialogue: 0,0:14:28.28,0:14:29.49,Default,Dealer,0000,0000,0000,,Hey, hold it!
+Dialogue: 0,0:14:35.12,0:14:36.41,Default,Dealer,0000,0000,0000,,That asshole...
+Dialogue: 0,0:14:36.41,0:14:38.00,Default,Dealer,0000,0000,0000,,Kill them all!
+Dialogue: 0,0:14:42.84,0:14:44.13,Default,Dealer,0000,0000,0000,,He vanished?
+Dialogue: 0,0:15:01.31,0:15:03.27,Default,Dealer,0000,0000,0000,,Wh-What's going on?
+Dialogue: 0,0:15:03.56,0:15:05.07,Default,Gentsugu,0000,0000,0000,,Well, now...
+Dialogue: 0,0:15:05.07,0:15:07.69,Default,Gentsugu,0000,0000,0000,,What might they be hallucinating?
+Dialogue: 0,0:15:07.69,0:15:09.99,Default,Gentsugu,0000,0000,0000,,It's a shame I have no way of knowing.
+Dialogue: 0,0:15:10.78,0:15:12.70,Default,Dealer,0000,0000,0000,,You asked for it.
+Dialogue: 0,0:15:21.04,0:15:23.83,Default,Dario,0000,0000,0000,,How dare you point a gun \Nat Kyoushirou-sama...
+Dialogue: 0,0:15:24.34,0:15:26.92,Default,Dario,0000,0000,0000,,Deus may forgive you, but I won't.
+Dialogue: 0,0:15:31.59,0:15:33.76,Default,Dealer,0000,0000,0000,,H-Help me...
+Dialogue: 0,0:15:39.64,0:15:40.64,Default,Dario,0000,0000,0000,,Amen.
+Dialogue: 0,0:15:40.64,0:15:41.69,Default,Gentsugu,0000,0000,0000,,Namas.
+Dialogue: 0,0:15:41.69,0:15:44.44,Default,Guen,0000,0000,0000,,He isn't dead. I just knocked him out.
+Dialogue: 0,0:15:45.98,0:15:47.90,Default,Kumakichi,0000,0000,0000,,What the hell is going on?
+Dialogue: 0,0:16:08.13,0:16:10.46,Default,Kumakichi,0000,0000,0000,,All that money you scammed...
+Dialogue: 0,0:16:10.71,0:16:12.93,Default,Kumakichi,0000,0000,0000,,is mine now.
+Dialogue: 0,0:16:22.39,0:16:23.52,Default,Shizuma,0000,0000,0000,,Takechi.
+Dialogue: 0,0:16:36.37,0:16:40.12,Default,Kikuma,0000,0000,0000,,Poor Iwakura. You must have \Ngiven him quite a scare.
+Dialogue: 0,0:16:40.12,0:16:44.21,Default,A,0000,0000,0000,,I'm told he's been hiding out in his \Nmansion ever since we attacked him.
+Dialogue: 0,0:16:44.21,0:16:45.58,Default,Kikuma,0000,0000,0000,,That coward.
+Dialogue: 0,0:16:45.58,0:16:49.96,Default,Kikuma,0000,0000,0000,,I was going to finish him off, \Nbut he's not even worth killing.
+Dialogue: 0,0:16:51.38,0:16:52.76,Default,Kumakichi,0000,0000,0000,,I'm here, finally.
+Dialogue: 0,0:16:53.88,0:16:56.64,Default,Kikuma,0000,0000,0000,,Ah, brother. Gambling again?
+Dialogue: 0,0:16:56.64,0:16:59.26,Default,Kikuma,0000,0000,0000,,I bet you lost all your money.
+Dialogue: 0,0:16:59.26,0:17:01.93,Default,Kumakichi,0000,0000,0000,,I happened to get lucky today.
+Dialogue: 0,0:17:02.47,0:17:08.73,Default,Hizuru,0000,0000,0000,,Then, why don't you use your \Ngreat luck in the name of justice?
+Dialogue: 0,0:17:09.11,0:17:10.57,Default,Kumakichi,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:17:10.57,0:17:14.65,Default,Hizuru,0000,0000,0000,,Even with the Ministry of the Right defeated, \Nthere are more bad men out there, are there not?
+Dialogue: 0,0:17:14.65,0:17:19.24,Default,Kikuma,0000,0000,0000,,Not to worry. We'll take\N care of all the bad men.
+Dialogue: 0,0:17:20.70,0:17:24.25,Default,Hizuru,0000,0000,0000,,Then, you might as well go after\N the biggest villain of them all.
+Dialogue: 0,0:17:25.25,0:17:28.21,Default,Kumakichi,0000,0000,0000,,The home lord, Ohkubo Toshimichi.
+Dialogue: 0,0:17:28.46,0:17:35.05,Default,Kikuma,0000,0000,0000,,The villain who ousted Saigou Takamori, the hero \Nof the Restoration, to take over the government?
+Dialogue: 0,0:17:35.05,0:17:36.68,Default,Hizuru,0000,0000,0000,,Can you take him down?
+Dialogue: 0,0:17:36.68,0:17:38.14,Default,Both,0000,0000,0000,,Of course we can.
+Dialogue: 0,0:17:38.14,0:17:40.64,Default,Hizuru,0000,0000,0000,,Ah, what promising words.
+Dialogue: 0,0:17:41.10,0:17:46.48,Default,Hizuru,0000,0000,0000,,Well, as you are such righteous men,\N here is a modest gift from me.
+Dialogue: 0,0:17:46.81,0:17:48.85,Default,Kumakichi,0000,0000,0000,,Where did you find such a thing?
+Dialogue: 0,0:17:48.85,0:17:50.56,Default,Hizuru,0000,0000,0000,,Will it be of use to you?
+Dialogue: 0,0:17:50.56,0:17:52.69,Default,Kumakichi,0000,0000,0000,,Yes. I appreciate it.
+Dialogue: 0,0:18:04.41,0:18:05.79,Default,Kawaji,0000,0000,0000,,Mr. Ohkubo.
+Dialogue: 0,0:18:05.79,0:18:09.79,Default,Ohkubo,0000,0000,0000,,Kawaji. Have you captured the men \Nwho attacked Mr. Iwakura?
+Dialogue: 0,0:18:09.79,0:18:11.59,Default,Kawaji,0000,0000,0000,,We're working hard to find them.
+Dialogue: 0,0:18:11.59,0:18:13.46,Default,Ohkubo,0000,0000,0000,,Then, get back to work!
+Dialogue: 0,0:18:13.46,0:18:15.84,Default,Ohkubo,0000,0000,0000,,Only report to me once you've arrested them.
+Dialogue: 0,0:18:15.84,0:18:16.92,Default,Kawaji,0000,0000,0000,,Wait, sir!
+Dialogue: 0,0:18:16.92,0:18:20.51,Default,Kawaji,0000,0000,0000,,Let us assign bodyguards \Nin case of another attack!
+Dialogue: 0,0:18:20.51,0:18:21.60,Default,Ohkubo,0000,0000,0000,,No.
+Dialogue: 0,0:18:21.60,0:18:24.64,Default,Ohkubo,0000,0000,0000,,The people will think the \Ngovernment is full of cowards
+Dialogue: 0,0:18:25.06,0:18:28.94,Default,Ohkubo,0000,0000,0000,,if we walk around with guards\N out of fear of assassination.
+Dialogue: 0,0:18:28.94,0:18:30.10,Default,Kawaji,0000,0000,0000,,Mr. Ohkubo!
+Dialogue: 0,0:18:35.69,0:18:40.61,Default,Kumakichi,0000,0000,0000,,If our information is correct, a carriage\N carrying Ohkubo will pass through here soon.
+Dialogue: 0,0:18:41.03,0:18:43.33,Default,Kikuma,0000,0000,0000,,We'll give him the same\N treatment as Iwakura.
+Dialogue: 0,0:18:43.33,0:18:44.24,Default,All,0000,0000,0000,,Right!
+Dialogue: 0,0:18:44.24,0:18:45.83,Default,Kikuma,0000,0000,0000,,Everyone, stay sharp!
+Dialogue: 0,0:18:52.46,0:18:53.38,Default,Kumakichi,0000,0000,0000,,Who's there?!
+Dialogue: 0,0:18:54.71,0:18:57.63,Default,Shizuma,0000,0000,0000,,You're the ones who attacked the \NMinistry of the Right, aren't you?
+Dialogue: 0,0:18:58.13,0:18:59.51,Default,Kikuma,0000,0000,0000,,Who are you?!
+Dialogue: 0,0:18:59.51,0:19:02.55,Default,Kumakichi,0000,0000,0000,,I've seen your face before. \NYou're the rickshaw runner!
+Dialogue: 0,0:19:02.93,0:19:05.76,Default,Kumakichi,0000,0000,0000,,I have no ill will towards you, \Nbut I cannot let you live!
+Dialogue: 0,0:19:06.22,0:19:07.73,Default,Kikuma,0000,0000,0000,,You have nowhere to run.
+Dialogue: 0,0:19:12.94,0:19:14.57,Default,Kumakichi,0000,0000,0000,,Ohkubo's carriage.
+Dialogue: 0,0:19:14.57,0:19:16.15,Default,Kikuma,0000,0000,0000,,I'll slay this one.
+Dialogue: 0,0:19:16.15,0:19:17.57,Default,Kikuma,0000,0000,0000,,Get Ohkubo, brother!
+Dialogue: 0,0:19:17.57,0:19:18.19,Default,Kumakichi,0000,0000,0000,,Right.
+Dialogue: 0,0:19:18.53,0:19:20.07,Default,Men,0000,0000,0000,,Stop! Stop!
+Dialogue: 0,0:19:20.90,0:19:23.20,Default,A,0000,0000,0000,,Ohkubo! Prepare for punishment!
+Dialogue: 0,0:19:27.12,0:19:30.33,Default,Kawaji,0000,0000,0000,,I came prepared, just in case. \NLooks like it was the right move.
+Dialogue: 0,0:19:30.33,0:19:31.92,Default,Kumakichi,0000,0000,0000,,Where's Ohkubo?!
+Dialogue: 0,0:19:31.92,0:19:36.38,Default,Kawaji,0000,0000,0000,,I got Mr. Ohkubo to take \Na different route home.
+Dialogue: 0,0:19:36.38,0:19:37.76,Default,Kumakichi,0000,0000,0000,,Bastard.
+Dialogue: 0,0:19:37.76,0:19:39.38,Default,Kumakichi,0000,0000,0000,,Cut him down!
+Dialogue: 0,0:19:41.97,0:19:44.30,Default,Kikuma,0000,0000,0000,,He's only one man! Stand firm!
+Dialogue: 0,0:19:47.64,0:19:50.64,Default,Kikuma,0000,0000,0000,,The way you move... Were you a samurai?
+Dialogue: 0,0:19:50.64,0:19:52.10,Default,Shizuma,0000,0000,0000,,Who can say?
+Dialogue: 0,0:19:52.48,0:19:55.69,Default,Kikuma,0000,0000,0000,,A samurai shouldn't be content \Nwith the rot within this government.
+Dialogue: 0,0:19:55.69,0:19:58.28,Default,Kikuma,0000,0000,0000,,Why do you interfere with our vision?!
+Dialogue: 0,0:19:58.28,0:20:00.28,Default,Shizuma,0000,0000,0000,,I don't give a rat's ass about your "vision."
+Dialogue: 0,0:20:00.61,0:20:02.91,Default,Shizuma,0000,0000,0000,,I'm just here to clear my name.
+Dialogue: 0,0:20:08.49,0:20:09.33,Default,Kawaji,0000,0000,0000,,No!
+Dialogue: 0,0:20:21.92,0:20:25.05,Default,Kumakichi,0000,0000,0000,,Know your place, rickshaw boy.
+Dialogue: 0,0:20:25.05,0:20:26.80,Default,Kikuma,0000,0000,0000,,Thanks, brother.
+Dialogue: 0,0:20:26.80,0:20:27.51,Default,Kumakichi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:27.81,0:20:30.60,Default,Kumakichi,0000,0000,0000,,Out of bullets? You should have known better.
+Dialogue: 0,0:20:30.60,0:20:35.06,Default,Kawaji,0000,0000,0000,,I've made enough noise to \Nalert the patrolling officers.
+Dialogue: 0,0:20:35.40,0:20:37.02,Default,Kawaji,0000,0000,0000,,You have nowhere to run.
+Dialogue: 0,0:20:37.02,0:20:39.40,Default,Kumakichi,0000,0000,0000,,You're in way over your head, Ohkubo's dog.
+Dialogue: 0,0:20:39.40,0:20:40.53,Default,Kumakichi,0000,0000,0000,,Die!
+Dialogue: 0,0:20:45.53,0:20:48.24,Default,Kumakichi,0000,0000,0000,,Impossible. I was sure I hit you.
+Dialogue: 0,0:21:00.50,0:21:02.72,Default,Shizuma,0000,0000,0000,,Sorry, but...
+Dialogue: 0,0:21:02.72,0:21:06.68,Default,Shizuma,0000,0000,0000,,Dying is a luxury I can ill afford.
+Dialogue: 0,0:21:07.47,0:21:08.39,Default,Kikuma,0000,0000,0000,,Brother!
+Dialogue: 0,0:21:09.30,0:21:10.31,Default,Kawaji,0000,0000,0000,,Stay where you are.
+Dialogue: 0,0:21:13.85,0:21:16.15,Default,Osanai,0000,0000,0000,,Chief Superintendent Kawaji! Are you hurt?
+Dialogue: 0,0:21:16.15,0:21:17.40,Default,Kawaji,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:21:17.40,0:21:20.61,Default,Osanai,0000,0000,0000,,Rickshaw runner! So you\N {\i1}were{\i0} one of them, after all!
+Dialogue: 0,0:21:20.61,0:21:22.15,Default,Osanai,0000,0000,0000,,I was right all along!
+Dialogue: 0,0:21:22.15,0:21:23.86,Default,Kawaji,0000,0000,0000,,You're wrong.
+Dialogue: 0,0:21:23.86,0:21:26.16,Default,Kawaji,0000,0000,0000,,He assisted in the case.
+Dialogue: 0,0:21:26.86,0:21:30.28,Default,Kawaji,0000,0000,0000,,Young man, how are you \Nso spry after being shot?
+Dialogue: 0,0:21:33.00,0:21:34.71,Default,Kawaji,0000,0000,0000,,Now that is surprising.
+Dialogue: 0,0:21:34.96,0:21:36.62,Default,Kawaji,0000,0000,0000,,You've got some luck.
+Dialogue: 0,0:21:36.96,0:21:38.46,Default,Shizuma,0000,0000,0000,,I'm not so sure.
+Dialogue: 0,0:21:39.79,0:21:41.55,Default,Shizuma,0000,0000,0000,,It may be a curse.
+Dialogue: 0,0:21:45.42,0:21:47.38,Default,Kawaji,0000,0000,0000,,What is that man's name?
+Dialogue: 0,0:21:47.38,0:21:49.55,Default,Osanai,0000,0000,0000,,Origasa Shizuma. He's from Aizu.
+Dialogue: 0,0:21:50.47,0:21:52.85,Default,Kawaji,0000,0000,0000,,Origasa Shizuma.
+Dialogue: 0,0:21:55.02,0:21:58.44,Default,Hizuru,0000,0000,0000,,Thank you for coming tonight.
+Dialogue: 0,0:21:58.44,0:22:01.94,Default,SIGN,0000,0000,0000,,{\fad(1,500)\an1\fnTimes New Roman\bord0.2\blur0.4\c&HE4E5E5&\shad1\b0\fs16\fscx85\pos(150,220.666)}Former Councilor\N{\fs20}Etou Shinpei
+Dialogue: 0,0:21:58.69,0:22:06.15,Default,Hizuru,0000,0000,0000,,Etou-sensei, we would like you to consider \Nheading the anti-government army.
+Dialogue: 0,0:22:06.57,0:22:09.03,Default,Etou,0000,0000,0000,,Forgive me, but I have\N no intention of doing that.
+Dialogue: 0,0:22:09.37,0:22:11.41,Default,Etou,0000,0000,0000,,Military action is a last resort.
+Dialogue: 0,0:22:11.41,0:22:16.21,Default,Etou,0000,0000,0000,,We first need to appeal for change \Nthrough the power of law and reason.
+Dialogue: 0,0:22:16.21,0:22:22.38,Default,Hizuru,0000,0000,0000,,If everyone were as wise as you, \Na method like that could be effective...
+Dialogue: 0,0:22:22.38,0:22:25.09,Default,Etou,0000,0000,0000,,I will continue to do what I feel is right.
+Dialogue: 0,0:22:25.59,0:22:26.42,Default,Etou,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:22:36.89,0:22:38.06,Default,Hizuru,0000,0000,0000,,What a shame.
+Dialogue: 0,0:22:38.52,0:22:40.52,Default,Hizuru,0000,0000,0000,,He turned us down.
+Dialogue: 0,0:22:40.85,0:22:43.52,Default,Masked man,0000,0000,0000,,The curtain has been raised.
+Dialogue: 0,0:22:43.52,0:22:45.73,Default,Masked man,0000,0000,0000,,Whether he likes it or not...
+Dialogue: 0,0:22:46.94,0:22:49.57,Default,Masked man,0000,0000,0000,,he cannot leave his role on the stage.
+Dialogue: 0,0:23:19.98,0:23:21.06,Default,Shizuma,0000,0000,0000,,There you go.
+Dialogue: 0,0:23:23.15,0:23:24.69,Default,Shizuma,0000,0000,0000,,Here. Take it.
+Dialogue: 0,0:23:24.69,0:23:25.98,Default,A,0000,0000,0000,,Thank you!
+Dialogue: 0,0:23:27.99,0:23:29.74,Default,Kawaji,0000,0000,0000,,Hey, rickshaw runner.
+Dialogue: 0,0:23:29.74,0:23:30.65,Default,Shizuma,0000,0000,0000,,Hello!
+Dialogue: 0,0:23:30.65,0:23:32.78,Default,Shizuma,0000,0000,0000,,Where do you want me to take...
+Dialogue: 0,0:23:36.12,0:23:37.58,Default,Shizuma,0000,0000,0000,,It's you.
+Dialogue: 0,0:23:39.50,0:23:42.42,Default,Kawaji,0000,0000,0000,,Young man, would you like \Nto join the police force?
+Dialogue: 0,0:23:46.42,0:23:51.43,Default,Text,0000,0000,0000,,{\an1\fnTimes New Roman\bord1\blur0.4\shad1\b0\fs18\fscx90\c&HC6E3F3&\3c&H030608&\pos(250.666,270.667)}Episode 1
+Dialogue: 0,0:23:46.42,0:23:51.43,Default,Text,0000,0000,0000,,{\an1\fnTimes New Roman\bord1\blur0.4\shad1\b0\fs24\fscx90\c&HC6E3F3&\3c&H030608&\pos(341.334,267.333)}Tokyo
+
