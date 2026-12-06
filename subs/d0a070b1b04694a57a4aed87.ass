@@ -1,0 +1,1854 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,65,&H0000FFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5.5,1.3,2,10,10,70,1
+Style: SongEN,Arial,65,&H00FFFF00,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,5.5,1.3,2,10,10,70,1
+Style: SongRomaji,Arial,56,&H00FEA0BF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,5.5,1.3,2,10,10,70,1
+Style: Top,Arial,65,&H0000FFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5.5,1.3,8,10,10,70,1
+Style: translator note,Arial,65,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5.5,1.3,8,10,10,70,1
+Style: InsertEN,Arial,55,&H00FFFF00,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,5.5,1.3,7,22,10,40,1
+Style: InsertRO,Arial,45,&H00FEA0BF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,5.5,1.3,7,22,10,40,1
+Style: Toho,Nominee-HeavyExtended,119,&H00F3F3F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.0,8.1,5,10,10,10,1
+Style: Toho Company LTD,ITC Century Std Book,103,&H0000C7CF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.0,4.5,2,10,10,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.57,0:00:09.16,Toho,,0,0,0,,{\fad(1050,1000}{\blur 1.9}Toho
+Dialogue: 0,0:00:00.58,0:00:09.16,Toho Company LTD,,0,0,0,,{\fad(1050,1000}{\blur 1.9}TOHO COMPANY, LTD.
+Dialogue: 0,0:00:55.69,0:00:57.31,Default,,0,0,0,,That's amazing!
+Dialogue: 0,0:00:57.34,0:00:59.38,Default,,0,0,0,,What is? It's just a toy.
+Dialogue: 0,0:01:00.13,0:01:02.42,Default,,0,0,0,,But... They don't sell that kind!
+Dialogue: 0,0:01:02.47,0:01:03.51,Default,,0,0,0,,It's probably homemade.
+Dialogue: 0,0:01:03.72,0:01:05.18,Default,,0,0,0,,It's so well made!
+Dialogue: 0,0:01:05.30,0:01:06.76,Default,,0,0,0,,I wonder who made it?
+Dialogue: 0,0:01:06.89,0:01:08.68,Default,,0,0,0,,It's Suneo's cousin, I'm sure of it.
+Dialogue: 0,0:01:11.56,0:01:12.60,Default,,0,0,0,,You figured it out!
+Dialogue: 0,0:01:12.81,0:01:15.27,Default,,0,0,0,,I thought that it was a real robot!
+Dialogue: 0,0:01:15.65,0:01:16.77,Default,,0,0,0,,Wow, really?
+Dialogue: 0,0:01:17.40,0:01:18.11,Default,,0,0,0,,Shizuka-chan,
+Dialogue: 0,0:01:18.31,0:01:19.04,Default,,0,0,0,,were you surprised?
+Dialogue: 0,0:01:19.07,0:01:20.53,Default,,0,0,0,,You were surprised, weren't ya, Nobita?
+Dialogue: 0,0:01:20.65,0:01:21.28,Default,,0,0,0,,Not really...
+Dialogue: 0,0:01:21.49,0:01:22.28,Default,,0,0,0,,"Not really"?
+Dialogue: 0,0:01:22.49,0:01:24.11,Default,,0,0,0,,Man, you're such a fib!
+Dialogue: 0,0:01:24.15,0:01:25.36,Default,,0,0,0,,You're jealous, huh?
+Dialogue: 0,0:01:25.74,0:01:26.53,Default,,0,0,0,,Nope.
+Dialogue: 0,0:01:26.82,0:01:28.70,Default,,0,0,0,,Come on, you're jealous!
+Dialogue: 0,0:01:28.83,0:01:30.45,Default,,0,0,0,,I told you, I'm not jealous!
+Dialogue: 0,0:01:30.58,0:01:31.54,Default,,0,0,0,,Suneo, do it!
+Dialogue: 0,0:01:31.74,0:01:32.37,Default,,0,0,0,,Attack!
+Dialogue: 0,0:01:39.67,0:01:41.13,Default,,0,0,0,,A toy like that, it's a pushover!
+Dialogue: 0,0:01:41.42,0:01:44.13,Default,,0,0,0,,I'm gonna make one so big\Nthat you can ride it!
+Dialogue: 0,0:01:44.59,0:01:45.55,Default,,0,0,0,,Is he serious?
+Dialogue: 0,0:01:46.84,0:01:48.22,Default,,0,0,0,,He's bluffing!
+Dialogue: 0,0:01:48.76,0:01:50.56,Default,,0,0,0,,Even Doraemon can't pull that off
+Dialogue: 0,0:01:50.76,0:01:51.81,Default,,0,0,0,,Wait and see!
+Dialogue: 0,0:01:51.93,0:01:54.06,Default,,0,0,0,,I'll make a huge one like the ones in anime!
+Dialogue: 0,0:01:54.35,0:01:55.48,Default,,0,0,0,,Uh huh, sounds interesting!
+Dialogue: 0,0:01:55.60,0:01:56.81,Default,,0,0,0,,Let's make them fight!
+Dialogue: 0,0:01:57.44,0:01:59.56,Default,,0,0,0,,What's the big deal, that little robot!
+Dialogue: 0,0:01:59.69,0:02:01.15,Default,,0,0,0,,I'm not the least jealo...
+Dialogue: 0,0:02:01.19,0:02:03.22,Default,,0,0,0,,I'm jealous!
+Dialogue: 0,0:02:03.25,0:02:03.82,Default,,0,0,0,,Huh?
+Dialogue: 0,0:02:05.03,0:02:06.49,Default,,0,0,0,,Doraemon, please!
+Dialogue: 0,0:02:06.61,0:02:08.24,Default,,0,0,0,,There's no more ice cream left!
+Dialogue: 0,0:02:08.45,0:02:10.32,Default,,0,0,0,,That's not it, it's..
+Dialogue: 0,0:02:10.70,0:02:11.41,Default,,0,0,0,,What?!
+Dialogue: 0,0:02:11.45,0:02:13.41,Default,,0,0,0,,Get a robot the size of a skyscraper?
+Dialogue: 0,0:02:13.54,0:02:16.58,Default,,0,0,0,,I want to show Suneo and Gian\Nand make them eat their words!
+Dialogue: 0,0:02:16.62,0:02:18.50,Default,,0,0,0,,You say it so casually!
+Dialogue: 0,0:02:18.62,0:02:22.09,Default,,0,0,0,,Where are you going to\Nput such a huge robot?
+Dialogue: 0,0:02:22.21,0:02:23.92,Default,,0,0,0,,They're not free either!
+Dialogue: 0,0:02:24.05,0:02:25.84,Default,,0,0,0,,How much do you think they are?!
+Dialogue: 0,0:02:25.88,0:02:26.59,Default,,0,0,0,,Cheap!
+Dialogue: 0,0:02:26.93,0:02:28.19,Default,,0,0,0,,What do you mean "cheap"?!
+Dialogue: 0,0:02:28.22,0:02:29.68,Default,,0,0,0,,You're cheap, you cheap cat!
+Dialogue: 0,0:02:29.72,0:02:33.01,Default,,0,0,0,,I've had enough, this is it!
+Dialogue: 0,0:02:33.14,0:02:34.52,Default,,0,0,0,,Yeah, this is it!
+Dialogue: 0,0:02:34.56,0:02:36.02,Default,,0,0,0,,Go cool your head!
+Dialogue: 0,0:02:36.14,0:02:37.52,Default,,0,0,0,,Oh, yes sir!
+Dialogue: 0,0:02:37.55,0:02:38.71,Default,,0,0,0,,I'll go cool off!
+Dialogue: 0,0:02:39.65,0:02:41.44,Default,,0,0,0,,It's okay to go cool off, right?!
+Dialogue: 0,0:02:41.90,0:02:42.61,Default,,0,0,0,,Dora..!
+Dialogue: 0,0:02:43.32,0:02:46.19,Default,,0,0,0,,You don't have to get so mad..
+Dialogue: 0,0:02:46.35,0:02:48.31,Default,,0,0,0,,...do you?
+Dialogue: 0,0:02:50.82,0:02:51.45,Default,,0,0,0,,Come on...
+Dialogue: 0,0:02:51.62,0:02:53.03,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:03:08.72,0:03:14.09,Top,,0,0,0,,Doraemon: Nobita and the Steel Troops
+Dialogue: 0,0:03:10.51,0:03:12.55,SongEN,,0,0,0,,That would be nice!
+Dialogue: 0,0:03:10.51,0:03:12.55,SongRomaji,,0,0,0,,Konna koto ii na
+Dialogue: 0,0:03:12.60,0:03:14.14,SongEN,,0,0,0,,I wish I could do that!
+Dialogue: 0,0:03:12.60,0:03:14.14,SongRomaji,,0,0,0,,Dekitara ii na
+Dialogue: 0,0:03:14.51,0:03:20.06,SongEN,,0,0,0,,This dream, that dream, we have so many
+Dialogue: 0,0:03:14.51,0:03:20.06,SongRomaji,,0,0,0,,Anna yume konna yume ippai aru kedo
+Dialogue: 0,0:03:20.35,0:03:23.90,SongEN,,0,0,0,,He'll make them all come true
+Dialogue: 0,0:03:20.35,0:03:23.90,SongRomaji,,0,0,0,,Minna minna minna kanaete kureru
+Dialogue: 0,0:03:24.27,0:03:29.24,SongEN,,0,0,0,,He'll make them come true with his magic pocket
+Dialogue: 0,0:03:24.27,0:03:29.24,SongRomaji,,0,0,0,,Fushigina pokke de kanaete kureru
+Dialogue: 0,0:03:29.95,0:03:33.41,SongEN,,0,0,0,,I want to fly in the skies!
+Dialogue: 0,0:03:29.95,0:03:33.41,SongRomaji,,0,0,0,,Sora wo jiyuu ni tobitai na
+Dialogue: 0,0:03:33.95,0:03:35.99,SongEN,,0,0,0,,(Here! Take-copter!)
+Dialogue: 0,0:03:33.95,0:03:35.99,SongRomaji,,0,0,0,,(Hai! Takekoputaa!)
+Dialogue: 0,0:03:37.87,0:03:39.33,SongEN,,0,0,0,,An an an
+Dialogue: 0,0:03:39.79,0:03:44.92,SongEN,,0,0,0,,I love you so much, Doraemon!
+Dialogue: 0,0:03:39.79,0:03:44.92,SongRomaji,,0,0,0,,Tottemo daisuki, Doraemon
+Dialogue: 0,0:03:45.71,0:03:47.09,SongEN,,0,0,0,,An an an
+Dialogue: 0,0:03:47.63,0:03:52.76,SongEN,,0,0,0,,I love you so much, Doraemon!
+Dialogue: 0,0:03:47.63,0:03:52.76,SongRomaji,,0,0,0,,Tottemo daisuki, Doraemon
+Dialogue: 0,0:04:09.57,0:04:10.44,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:04:16.16,0:04:16.87,Default,,0,0,0,,What...
+Dialogue: 0,0:04:16.99,0:04:18.20,Default,,0,0,0,,Is this the North Pole?
+Dialogue: 0,0:04:19.36,0:04:20.05,Default,,0,0,0,,It's cold!
+Dialogue: 0,0:04:26.84,0:04:30.63,Default,,0,0,0,,I told him... to cool off but... this is...
+Dialogue: 0,0:04:30.76,0:04:32.05,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:04:32.51,0:04:34.72,Default,,0,0,0,,Doraemon! Where are you?
+Dialogue: 0,0:04:34.84,0:04:37.47,Default,,0,0,0,,I'll give up the robot thing!
+Dialogue: 0,0:04:37.68,0:04:39.64,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:04:40.26,0:04:42.48,Default,,0,0,0,,He wouldn't go so far..
+Dialogue: 0,0:04:42.77,0:04:43.23,Default,,0,0,0,,Ah!
+Dialogue: 0,0:04:43.27,0:04:43.98,Default,,0,0,0,,There he is!
+Dialogue: 0,0:04:44.60,0:04:46.31,Default,,0,0,0,,Sulking in a place that like that!
+Dialogue: 0,0:04:51.63,0:04:52.34,Default,,0,0,0,,Dorae...
+Dialogue: 0,0:04:52.42,0:04:52.90,Default,,0,0,0,,...mon!
+Dialogue: 0,0:04:55.95,0:04:56.91,Default,,0,0,0,,What's that?
+Dialogue: 0,0:05:02.20,0:05:04.00,Default,,0,0,0,,Three small holes..
+Dialogue: 0,0:05:04.12,0:05:05.33,Default,,0,0,0,,What is this thing?
+Dialogue: 0,0:05:28.23,0:05:29.19,Default,,0,0,0,,What is this?
+Dialogue: 0,0:05:29.32,0:05:32.03,Default,,0,0,0,,Why did such a big thing\Nfall from the sky...?
+Dialogue: 0,0:05:34.98,0:05:35.75,Default,,0,0,0,,It's cold...
+Dialogue: 0,0:05:35.91,0:05:37.53,Default,,0,0,0,,I guess I'll take it for now.
+Dialogue: 0,0:05:39.02,0:05:40.37,Default,,0,0,0,,It's so heavy!
+Dialogue: 0,0:05:40.66,0:05:42.70,Default,,0,0,0,,What's in this thing?!
+Dialogue: 0,0:05:44.16,0:05:45.79,Default,,0,0,0,,I can't manage this alone!
+Dialogue: 0,0:05:49.67,0:05:50.63,Default,,0,0,0,,Doraemon...
+Dialogue: 0,0:05:52.09,0:05:53.55,Default,,0,0,0,,Lend me a hand!
+Dialogue: 0,0:05:54.01,0:05:55.97,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:06:14.94,0:06:16.24,Default,,0,0,0,,I'm gonna hit the...
+Dialogue: 0,0:06:16.28,0:06:18.41,Default,,0,0,0,,..Anywhere Dooooooor!!
+Dialogue: 0,0:06:23.29,0:06:25.33,Default,,0,0,0,,What was that sound just now?
+Dialogue: 0,0:06:25.45,0:06:27.58,Default,,0,0,0,,Nothiiing!
+Dialogue: 0,0:06:27.96,0:06:30.25,Default,,0,0,0,,Study quietly, okay?
+Dialogue: 0,0:06:30.38,0:06:31.00,Default,,0,0,0,,Goodness...
+Dialogue: 0,0:06:31.04,0:06:31.67,Default,,0,0,0,,Yes ma'am!
+Dialogue: 0,0:06:34.05,0:06:35.34,Default,,0,0,0,,What kind of machine is this?
+Dialogue: 0,0:06:40.55,0:06:41.51,Default,,0,0,0,,Oh! Again!
+Dialogue: 0,0:06:42.64,0:06:44.35,Default,,0,0,0,,It's gonna fall in the yard, drop quietly...!!
+Dialogue: 0,0:06:48.39,0:06:50.10,Default,,0,0,0,,The shape's different this time..
+Dialogue: 0,0:06:50.40,0:06:51.86,Default,,0,0,0,,Is it a piece of something?
+Dialogue: 0,0:06:52.82,0:06:53.69,Default,,0,0,0,,I see!
+Dialogue: 0,0:06:53.90,0:06:55.19,Default,,0,0,0,,I get it!
+Dialogue: 0,0:06:55.40,0:06:58.03,Default,,0,0,0,,This seems to be a part of a whole robot!
+Dialogue: 0,0:06:58.24,0:06:59.28,Default,,0,0,0,,Which means...
+Dialogue: 0,0:06:59.99,0:07:00.95,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:07:02.16,0:07:03.53,Default,,0,0,0,,He complained so much
+Dialogue: 0,0:07:03.83,0:07:06.20,Default,,0,0,0,,but he still cares about me!
+Dialogue: 0,0:07:08.25,0:07:09.04,Default,,0,0,0,,I see!
+Dialogue: 0,0:07:09.25,0:07:11.96,Default,,0,0,0,,This gadget brings the parts!
+Dialogue: 0,0:07:12.08,0:07:13.79,Default,,0,0,0,,I'll build it right away!
+Dialogue: 0,0:07:13.84,0:07:14.55,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:07:15.34,0:07:16.38,Default,,0,0,0,,Nobi-chan!
+Dialogue: 0,0:07:17.59,0:07:18.72,Default,,0,0,0,,What was that sound?
+Dialogue: 0,0:07:19.01,0:07:19.97,Default,,0,0,0,,An earthquake?
+Dialogue: 0,0:07:20.09,0:07:21.22,Default,,0,0,0,,Don't worry about it!
+Dialogue: 0,0:07:22.76,0:07:23.47,Default,,0,0,0,,Dorae..!
+Dialogue: 0,0:07:24.10,0:07:26.22,Default,,0,0,0,,Hmm, he's not back yet..
+Dialogue: 0,0:07:29.35,0:07:30.98,Default,,0,0,0,,What's he doing?
+Dialogue: 0,0:07:31.52,0:07:33.40,Default,,0,0,0,,I want to put it together!
+Dialogue: 0,0:07:33.69,0:07:35.40,Default,,0,0,0,,I wonder if he's still mad..
+Dialogue: 0,0:07:35.77,0:07:37.23,Default,,0,0,0,,Nobita-kuuun!
+Dialogue: 0,0:07:37.53,0:07:38.74,Default,,0,0,0,,Do... Do...Doraemon!
+Dialogue: 0,0:07:42.62,0:07:43.24,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:07:43.95,0:07:45.08,Default,,0,0,0,,Get it together, Doraemon!
+Dialogue: 0,0:07:46.87,0:07:47.75,Default,,0,0,0,,Wait a sec!
+Dialogue: 0,0:07:52.79,0:07:55.50,Default,,0,0,0,,I got lost, got chased by a polar bear...
+Dialogue: 0,0:07:55.54,0:07:56.67,Default,,0,0,0,,...a snow storm came and...
+Dialogue: 0,0:07:59.38,0:08:00.67,Default,,0,0,0,,Wha, What is that?!
+Dialogue: 0,0:08:00.97,0:08:02.34,Default,,0,0,0,,Come on now,
+Dialogue: 0,0:08:02.38,0:08:03.68,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:08:03.89,0:08:04.60,Default,,0,0,0,,Nobita-kun!
+Dialogue: 0,0:08:04.80,0:08:08.18,Default,,0,0,0,,You bought this from the future\Ndepartment store without asking?!
+Dialogue: 0,0:08:08.22,0:08:09.27,Default,,0,0,0,,That's not it!
+Dialogue: 0,0:08:09.64,0:08:11.69,Default,,0,0,0,,Then you didn't get this for me?
+Dialogue: 0,0:08:12.06,0:08:13.02,Default,,0,0,0,,Never seen it!
+Dialogue: 0,0:08:13.48,0:08:14.61,Default,,0,0,0,,Come outside real quick.
+Dialogue: 0,0:08:18.90,0:08:21.11,Default,,0,0,0,,Then who gave this to me?
+Dialogue: 0,0:08:21.24,0:08:22.11,Default,,0,0,0,,I don't know!
+Dialogue: 0,0:08:28.49,0:08:30.20,Default,,0,0,0,,It's the robot's thigh!
+Dialogue: 0,0:08:30.25,0:08:31.37,Default,,0,0,0,,Nobi-chan!
+Dialogue: 0,0:08:31.50,0:08:32.56,Default,,0,0,0,,Mom's gonna find us!
+Dialogue: 0,0:08:32.58,0:08:34.54,Default,,0,0,0,,Super Gloves!
+Dialogue: 0,0:08:34.83,0:08:36.38,Default,,0,0,0,,Let's move it into the room for now.
+Dialogue: 0,0:08:39.26,0:08:41.22,Default,,0,0,0,,This is amazing!
+Dialogue: 0,0:08:41.42,0:08:44.55,Default,,0,0,0,,Shouldn't we return this to the owner?
+Dialogue: 0,0:08:44.68,0:08:45.14,Default,,0,0,0,,What?
+Dialogue: 0,0:08:45.18,0:08:46.47,Default,,0,0,0,,Who's the owner?
+Dialogue: 0,0:08:46.51,0:08:48.39,Default,,0,0,0,,Santa Claus? The polar bear?
+Dialogue: 0,0:08:48.60,0:08:50.47,Default,,0,0,0,,Turn it in to the police station.
+Dialogue: 0,0:08:50.68,0:08:53.06,Default,,0,0,0,,And tell them what? \N"We found it at the North Pole"?
+Dialogue: 0,0:08:53.35,0:08:54.98,Default,,0,0,0,,I don't wanna, it's mine!
+Dialogue: 0,0:08:55.02,0:08:57.48,Default,,0,0,0,,God gave this to me!
+Dialogue: 0,0:08:58.69,0:09:01.99,Default,,0,0,0,,It's so big, where are we\Ngoing to put it together?
+Dialogue: 0,0:09:02.36,0:09:03.90,Default,,0,0,0,,The yard is fine.
+Dialogue: 0,0:09:03.95,0:09:05.32,Default,,0,0,0,,Mom will get angry!
+Dialogue: 0,0:09:05.45,0:09:07.32,Default,,0,0,0,,"I can't dry the clothes!" or something.
+Dialogue: 0,0:09:07.95,0:09:09.99,Default,,0,0,0,,I know! We'll use Small Light!
+Dialogue: 0,0:09:10.04,0:09:12.66,Default,,0,0,0,,No! It's good because it's huge!
+Dialogue: 0,0:09:12.79,0:09:15.58,Default,,0,0,0,,The neighbors will have a fit
+Dialogue: 0,0:09:15.62,0:09:17.42,Default,,0,0,0,,if they see this thing walking around!
+Dialogue: 0,0:09:17.88,0:09:19.92,Default,,0,0,0,,You're dwelling on the negative stuff!
+Dialogue: 0,0:09:20.55,0:09:21.26,Default,,0,0,0,,I know!
+Dialogue: 0,0:09:21.46,0:09:23.92,Default,,0,0,0,,Remember the Mirror World\Nthat we went to before?
+Dialogue: 0,0:09:24.38,0:09:27.85,Default,,0,0,0,,The world that's just like\Nours but without people!
+Dialogue: 0,0:09:29.05,0:09:30.51,Default,,0,0,0,,I do have it but..
+Dialogue: 0,0:09:30.64,0:09:34.02,Default,,0,0,0,,The Entrance Mirror only\Ncomes in this size
+Dialogue: 0,0:09:38.31,0:09:42.28,Default,,0,0,0,,It was my mistake to want a giant robot...
+Dialogue: 0,0:09:45.57,0:09:46.20,Default,,0,0,0,,Oh!
+Dialogue: 0,0:09:46.57,0:09:48.53,Default,,0,0,0,,Opposite World Entrance Oil!
+Dialogue: 0,0:09:48.57,0:09:50.12,Default,,0,0,0,,What? What is that??
+Dialogue: 0,0:09:50.74,0:09:55.04,Default,,0,0,0,,If we put this oil on something\Nthat's reflective like a mirror,
+Dialogue: 0,0:09:55.08,0:09:57.37,Default,,0,0,0,,we can go to the Mirror World!
+Dialogue: 0,0:09:57.50,0:09:58.13,Default,,0,0,0,,Then...
+Dialogue: 0,0:09:58.17,0:09:59.88,Default,,0,0,0,,We can build it now!
+Dialogue: 0,0:09:59.92,0:10:01.21,Default,,0,0,0,,I'm so happy!
+Dialogue: 0,0:10:01.34,0:10:02.38,Default,,0,0,0,,But...
+Dialogue: 0,0:10:02.92,0:10:05.72,Default,,0,0,0,,We need a reflective surface\Nthat can fit this...
+Dialogue: 0,0:10:08.34,0:10:09.14,Default,,0,0,0,,I have one
+Dialogue: 0,0:10:09.60,0:10:11.31,Default,,0,0,0,,Mobile Fishing Set!
+Dialogue: 0,0:10:12.10,0:10:13.89,Default,,0,0,0,,I'll open this here, and...
+Dialogue: 0,0:10:14.68,0:10:16.89,Default,,0,0,0,,Doraemon is so dependable!
+Dialogue: 0,0:10:16.94,0:10:18.90,Default,,0,0,0,,And a drop of this oil...
+Dialogue: 0,0:10:21.41,0:10:22.73,Default,,0,0,0,,It's good to go!
+Dialogue: 0,0:10:24.53,0:10:25.90,Default,,0,0,0,,It's a mirror now!
+Dialogue: 0,0:10:26.11,0:10:27.74,Default,,0,0,0,,Let's take a peek inside.
+Dialogue: 0,0:10:31.53,0:10:32.83,Default,,0,0,0,,Alright, lets carry it in!
+Dialogue: 0,0:10:32.95,0:10:34.75,Default,,0,0,0,,Nobita-kun, you get the top!
+Dialogue: 0,0:10:34.79,0:10:35.58,Default,,0,0,0,,OK!
+Dialogue: 0,0:10:35.62,0:10:36.75,Default,,0,0,0,,Here goes!
+Dialogue: 0,0:10:37.29,0:10:39.75,Default,,0,0,0,,Alright, slowly,slowly...
+Dialogue: 0,0:10:39.79,0:10:40.83,Default,,0,0,0,,I'm going in!
+Dialogue: 0,0:10:41.29,0:10:41.92,Default,,0,0,0,,Here goes!
+Dialogue: 0,0:10:42.54,0:10:43.34,Default,,0,0,0,,Wait wait!
+Dialogue: 0,0:10:43.63,0:10:45.26,Default,,0,0,0,,It's the opposite here!
+Dialogue: 0,0:10:45.30,0:10:46.67,Default,,0,0,0,,Stop for a second!
+Dialogue: 0,0:10:47.05,0:10:48.59,Default,,0,0,0,,We have to face the other way.
+Dialogue: 0,0:10:51.64,0:10:53.93,Default,,0,0,0,,And out the window we go!
+Dialogue: 0,0:10:56.31,0:10:59.44,Default,,0,0,0,,It won't bother anyone here!
+Dialogue: 0,0:11:01.70,0:11:03.09,Default,,0,0,0,,It's so quiet!
+Dialogue: 0,0:11:03.48,0:11:05.44,Default,,0,0,0,,There really isn't anyone here.
+Dialogue: 0,0:11:05.57,0:11:08.45,Default,,0,0,0,,In a sense it's a world with only scenery.
+Dialogue: 0,0:11:09.07,0:11:10.45,Default,,0,0,0,,How far does it continue?
+Dialogue: 0,0:11:10.57,0:11:11.70,Default,,0,0,0,,Forever.
+Dialogue: 0,0:11:12.16,0:11:17.20,Default,,0,0,0,,It continues on just like the\Nreal world, it doesn't end!
+Dialogue: 0,0:11:17.66,0:11:18.37,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:11:18.66,0:11:19.29,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:11:19.33,0:11:22.04,Default,,0,0,0,,But who would send this...
+Dialogue: 0,0:11:22.42,0:11:24.63,Default,,0,0,0,,Hey, another part might have arrived!
+Dialogue: 0,0:11:26.09,0:11:28.80,Default,,0,0,0,,If I go in with my feet, it flips so..
+Dialogue: 0,0:11:28.84,0:11:29.47,Default,,0,0,0,,...head first...
+Dialogue: 0,0:11:31.01,0:11:31.72,Default,,0,0,0,,Correct!
+Dialogue: 0,0:11:34.10,0:11:36.06,Default,,0,0,0,,It's so confusing!
+Dialogue: 0,0:11:52.11,0:11:55.66,Default,,0,0,0,,What is that crashing sound, it's\Nbeen doing it over and over!
+Dialogue: 0,0:11:55.78,0:11:58.33,Default,,0,0,0,,I hear that little earthquakes\Nare rampant now.
+Dialogue: 0,0:11:58.62,0:12:00.66,Default,,0,0,0,,We might be close to the source.
+Dialogue: 0,0:12:16.14,0:12:19.93,Default,,0,0,0,,What is this mountain of junk?!
+Dialogue: 0,0:12:21.31,0:12:23.52,Default,,0,0,0,,Don't worry, we'll take it right away!
+Dialogue: 0,0:12:23.65,0:12:25.36,Default,,0,0,0,,Don't leave it a mess!
+Dialogue: 0,0:12:25.40,0:12:27.11,Default,,0,0,0,,Don't worry about it!
+Dialogue: 0,0:12:27.23,0:12:28.78,Default,,0,0,0,,Looks like we have all the parts!
+Dialogue: 0,0:12:28.98,0:12:29.69,Default,,0,0,0,,Alright!
+Dialogue: 0,0:12:29.82,0:12:31.36,Default,,0,0,0,,Let's put it together!
+Dialogue: 0,0:12:39.08,0:12:40.12,Default,,0,0,0,,This is the last of it!
+Dialogue: 0,0:12:41.58,0:12:42.21,Default,,0,0,0,,Here goes!
+Dialogue: 0,0:12:44.83,0:12:46.04,Default,,0,0,0,,You can't just come!
+Dialogue: 0,0:12:46.17,0:12:48.30,Default,,0,0,0,,More parts might be on the way!
+Dialogue: 0,0:12:51.84,0:12:54.13,Default,,0,0,0,,I'll clean this up so he can't come!
+Dialogue: 0,0:12:58.60,0:13:00.31,Default,,0,0,0,,Make sure that the connectors match.
+Dialogue: 0,0:13:00.35,0:13:01.73,Default,,0,0,0,,Come forward a bit!
+Dialogue: 0,0:13:02.10,0:13:02.81,Default,,0,0,0,,Is this okay?
+Dialogue: 0,0:13:03.27,0:13:04.14,Default,,0,0,0,,Like that, keep coming!
+Dialogue: 0,0:13:04.19,0:13:05.15,Default,,0,0,0,,OK!
+Dialogue: 0,0:13:08.86,0:13:10.15,Default,,0,0,0,,Keep coming straight!
+Dialogue: 0,0:13:10.36,0:13:11.82,Default,,0,0,0,,Alright, alright, alright!
+Dialogue: 0,0:13:13.86,0:13:16.24,Default,,0,0,0,,What a strong looking arm!
+Dialogue: 0,0:13:16.53,0:13:18.66,Default,,0,0,0,,I wonder how many tons it can lift?
+Dialogue: 0,0:13:21.20,0:13:23.58,Default,,0,0,0,,I've never seen this alloy!
+Dialogue: 0,0:13:27.21,0:13:30.25,Default,,0,0,0,,I think this is the space\Nfor the computer, but..
+Dialogue: 0,0:13:30.38,0:13:31.59,Default,,0,0,0,,They haven't sent it?
+Dialogue: 0,0:13:32.63,0:13:34.26,Default,,0,0,0,,Oh, then this doesn't move?
+Dialogue: 0,0:13:36.05,0:13:39.43,Default,,0,0,0,,Alright! I'll have it ordered\Nin the 22nd century!
+Dialogue: 0,0:13:39.56,0:13:42.10,Default,,0,0,0,,There should be a store on sale.
+Dialogue: 0,0:13:42.31,0:13:43.85,Default,,0,0,0,,I hope I have enough money...
+Dialogue: 0,0:13:44.64,0:13:46.10,Default,,0,0,0,,Get it fast!
+Dialogue: 0,0:13:48.81,0:13:51.19,Default,,0,0,0,,How dangerous! Must be Nobita's toy!
+Dialogue: 0,0:13:51.32,0:13:55.36,Default,,0,0,0,,He said he'd clean everything,\Noh, what a child...
+Dialogue: 0,0:14:03.16,0:14:04.29,Default,,0,0,0,,It's finally done!
+Dialogue: 0,0:14:04.58,0:14:06.29,Default,,0,0,0,,Thank you, Doraemon!
+Dialogue: 0,0:14:06.42,0:14:08.21,Default,,0,0,0,,Although it was a bit expensive!
+Dialogue: 0,0:14:17.26,0:14:19.14,Default,,0,0,0,,This is amazing!
+Dialogue: 0,0:14:19.36,0:14:20.42,Default,,0,0,0,,So cool!
+Dialogue: 0,0:14:27.02,0:14:28.98,Default,,0,0,0,,This is the cockpit.
+Dialogue: 0,0:14:30.02,0:14:31.57,Default,,0,0,0,,Wow, it opened!
+Dialogue: 0,0:14:33.78,0:14:35.07,Default,,0,0,0,,Here we go!
+Dialogue: 0,0:14:37.28,0:14:38.82,Default,,0,0,0,,I can pilot it?
+Dialogue: 0,0:14:38.95,0:14:40.49,Default,,0,0,0,,What should I do??
+Dialogue: 0,0:14:44.87,0:14:45.50,Default,,0,0,0,,Wow!
+Dialogue: 0,0:14:45.79,0:14:46.91,Default,,0,0,0,,It really works!
+Dialogue: 0,0:14:48.12,0:14:49.75,Default,,0,0,0,,What do I press, I don't know...
+Dialogue: 0,0:14:49.88,0:14:51.75,Default,,0,0,0,,You'll get a feel for it.
+Dialogue: 0,0:14:52.04,0:14:53.50,Default,,0,0,0,,That's so irresponsible!
+Dialogue: 0,0:14:53.88,0:14:55.92,Default,,0,0,0,,When I saw it on TV...
+Dialogue: 0,0:14:56.47,0:14:58.43,Default,,0,0,0,,They pushed one of these forward.
+Dialogue: 0,0:14:59.05,0:15:00.34,Default,,0,0,0,,Robot...
+Dialogue: 0,0:15:00.89,0:15:02.35,Default,,0,0,0,,Activate!
+Dialogue: 0,0:15:06.89,0:15:07.87,Default,,0,0,0,,I did it!
+Dialogue: 0,0:15:07.89,0:15:09.02,Default,,0,0,0,,It's moving!
+Dialogue: 0,0:15:09.06,0:15:10.19,Default,,0,0,0,,Good job!
+Dialogue: 0,0:15:10.31,0:15:11.44,Default,,0,0,0,,I can pilot it!
+Dialogue: 0,0:15:12.15,0:15:14.36,Default,,0,0,0,,A giant robot like this...
+Dialogue: 0,0:15:14.40,0:15:16.44,Default,,0,0,0,,It's like I'm in an anime world!
+Dialogue: 0,0:15:17.40,0:15:18.61,Default,,0,0,0,,Oh! It's the shed!
+Dialogue: 0,0:15:18.74,0:15:20.11,Default,,0,0,0,,What should I do, Doraemon?
+Dialogue: 0,0:15:20.16,0:15:24.03,Default,,0,0,0,,It has no affect on the real\Nworld if it breaks anyway.
+Dialogue: 0,0:15:24.16,0:15:25.95,Default,,0,0,0,,But, to change the direction it's...
+Dialogue: 0,0:15:25.99,0:15:26.70,Default,,0,0,0,,Umm...
+Dialogue: 0,0:15:27.16,0:15:28.79,Default,,0,0,0,,Turn left, now
+Dialogue: 0,0:15:32.05,0:15:33.13,Default,,0,0,0,,I did it!
+Dialogue: 0,0:15:33.75,0:15:34.80,Default,,0,0,0,,Did you see that??
+Dialogue: 0,0:15:35.00,0:15:36.71,Default,,0,0,0,,Maybe I'm a genius!
+Dialogue: 0,0:15:37.67,0:15:38.55,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:15:38.84,0:15:41.22,Default,,0,0,0,,I was actually controlling it with this!
+Dialogue: 0,0:15:41.68,0:15:43.05,Default,,0,0,0,,Psy-Controller.
+Dialogue: 0,0:15:43.43,0:15:46.14,Default,,0,0,0,,This computer works via brainwaves.
+Dialogue: 0,0:15:46.60,0:15:50.14,Default,,0,0,0,,If you hold this, you can\Nmove it as you wish
+Dialogue: 0,0:15:50.27,0:15:51.23,Default,,0,0,0,,Oh...
+Dialogue: 0,0:15:51.85,0:15:52.65,Default,,0,0,0,,No problem.
+Dialogue: 0,0:15:52.77,0:15:54.90,Default,,0,0,0,,You can pilot it right away!
+Dialogue: 0,0:15:56.19,0:15:57.82,Default,,0,0,0,,Shiizuukaa-chaan!
+Dialogue: 0,0:15:57.94,0:15:59.24,Default,,0,0,0,,Shizuka-chaan!
+Dialogue: 0,0:15:59.86,0:16:02.66,Default,,0,0,0,,I'm gonna show her my piloting skills!
+Dialogue: 0,0:16:03.62,0:16:05.16,Default,,0,0,0,,Oh? No one's here...
+Dialogue: 0,0:16:06.12,0:16:07.58,Default,,0,0,0,,Did she go home?
+Dialogue: 0,0:16:13.88,0:16:15.59,Default,,0,0,0,,Stop... Stop... No...Stop!
+Dialogue: 0,0:16:18.55,0:16:19.92,Default,,0,0,0,,So? Isn't it great?
+Dialogue: 0,0:16:20.22,0:16:22.18,Default,,0,0,0,,Your cousin is a genius!
+Dialogue: 0,0:16:22.47,0:16:24.18,Default,,0,0,0,,What, it's just a toy!
+Dialogue: 0,0:16:24.47,0:16:25.43,Default,,0,0,0,,It's finished!
+Dialogue: 0,0:16:25.55,0:16:27.26,Default,,0,0,0,,A robot as big as a building!
+Dialogue: 0,0:16:27.64,0:16:29.85,Default,,0,0,0,,A building? Stop lying!
+Dialogue: 0,0:16:29.98,0:16:32.02,Default,,0,0,0,,Nobita! Lie again and I'll\Npunch your lights out!
+Dialogue: 0,0:16:32.56,0:16:33.69,Default,,0,0,0,,It's not a lie!
+Dialogue: 0,0:16:33.98,0:16:35.77,Default,,0,0,0,,Then lets have these two battle!
+Dialogue: 0,0:16:35.90,0:16:36.77,Default,,0,0,0,,Sure, no problem!
+Dialogue: 0,0:16:36.90,0:16:38.11,Default,,0,0,0,,Won't even break a sweat!
+Dialogue: 0,0:16:38.23,0:16:38.94,Default,,0,0,0,,Alright!
+Dialogue: 0,0:16:39.15,0:16:41.86,Default,,0,0,0,,A battle here tonight, at ten o'clock!
+Dialogue: 0,0:16:42.07,0:16:43.20,Default,,0,0,0,,Sure, fine with me.
+Dialogue: 0,0:16:43.24,0:16:44.53,Default,,0,0,0,,Tonight at 10 o'clock!
+Dialogue: 0,0:16:44.74,0:16:45.95,Default,,0,0,0,,Sure, fine with me.
+Dialogue: 0,0:16:45.99,0:16:48.20,Default,,0,0,0,,I'll punch your lights out if you lie!
+Dialogue: 0,0:16:48.33,0:16:48.95,Default,,0,0,0,,Got it?!
+Dialogue: 0,0:16:48.99,0:16:50.62,Default,,0,0,0,,Suuure, fine with meee!
+Dialogue: 0,0:16:51.16,0:16:52.87,Default,,0,0,0,,What? Your robot?
+Dialogue: 0,0:16:53.00,0:16:54.62,Default,,0,0,0,,I was going to the pool.
+Dialogue: 0,0:16:54.83,0:16:57.04,Default,,0,0,0,,I'll take you to a better place!
+Dialogue: 0,0:17:02.34,0:17:05.05,Default,,0,0,0,,There aren't any people\Nin the Mirror World.
+Dialogue: 0,0:17:05.51,0:17:08.81,Default,,0,0,0,,So we can't get in car or plane accidents!
+Dialogue: 0,0:17:09.10,0:17:11.14,Default,,0,0,0,,Nobita-san, can you pilot this robot?
+Dialogue: 0,0:17:11.18,0:17:12.23,Default,,0,0,0,,Leave it to me!
+Dialogue: 0,0:17:12.77,0:17:13.23,Default,,0,0,0,,Now.
+Dialogue: 0,0:17:13.27,0:17:14.06,Default,,0,0,0,,Where to?
+Dialogue: 0,0:17:14.19,0:17:16.06,Default,,0,0,0,,Somewhere where we can swim!
+Dialogue: 0,0:17:16.10,0:17:17.48,Default,,0,0,0,,Sure, roger that!
+Dialogue: 0,0:17:18.20,0:17:19.73,Default,,0,0,0,,A robot this big...
+Dialogue: 0,0:17:20.05,0:17:21.49,Default,,0,0,0,,...did you buy this, Dora-chan?
+Dialogue: 0,0:17:21.78,0:17:22.49,Default,,0,0,0,,Well, um.
+Dialogue: 0,0:17:22.53,0:17:24.32,Default,,0,0,0,,Nope, I found it.
+Dialogue: 0,0:17:24.53,0:17:26.41,Default,,0,0,0,,What?? You found it?
+Dialogue: 0,0:17:26.45,0:17:27.66,Default,,0,0,0,,Yep in the North Pole.
+Dialogue: 0,0:17:28.03,0:17:28.99,Default,,0,0,0,,The North Pole?
+Dialogue: 0,0:17:29.12,0:17:29.91,Default,,0,0,0,,Well.
+Dialogue: 0,0:17:29.95,0:17:31.33,Default,,0,0,0,,Yep, at the North Pole.
+Dialogue: 0,0:17:31.62,0:17:34.08,Default,,0,0,0,,Is it okay to just use it?
+Dialogue: 0,0:17:34.21,0:17:37.33,Default,,0,0,0,,Well, it doesn't belong to anyone.
+Dialogue: 0,0:17:37.46,0:17:38.34,Default,,0,0,0,,No way!
+Dialogue: 0,0:17:38.38,0:17:39.17,Default,,0,0,0,,Really!
+Dialogue: 0,0:17:41.13,0:17:42.59,Default,,0,0,0,,Ah, this place looks good.
+Dialogue: 0,0:17:42.71,0:17:44.26,Default,,0,0,0,,What a pretty lake!
+Dialogue: 0,0:17:44.38,0:17:46.34,Default,,0,0,0,,Really is, it's like a mirror!
+Dialogue: 0,0:17:46.38,0:17:47.43,Default,,0,0,0,,Let's swim here!
+Dialogue: 0,0:17:47.55,0:17:48.01,Default,,0,0,0,,Sure!
+Dialogue: 0,0:17:48.05,0:17:49.84,Default,,0,0,0,,Okaaaaaaay!
+Dialogue: 0,0:18:16.33,0:18:17.79,Default,,0,0,0,,I forgot my inner-tube..
+Dialogue: 0,0:18:18.00,0:18:20.04,Default,,0,0,0,,Why aren't you swimming?
+Dialogue: 0,0:18:20.17,0:18:21.88,Default,,0,0,0,,Oh, you know why!
+Dialogue: 0,0:18:22.34,0:18:23.05,Default,,0,0,0,,I know!
+Dialogue: 0,0:18:27.76,0:18:30.72,Default,,0,0,0,,How's this? I can swim too!
+Dialogue: 0,0:18:33.52,0:18:36.56,Default,,0,0,0,,Nobita-san! Wait, wait, please stop!
+Dialogue: 0,0:18:36.85,0:18:37.73,Default,,0,0,0,,Heave!
+Dialogue: 0,0:18:38.02,0:18:38.81,Default,,0,0,0,,Ho!
+Dialogue: 0,0:18:39.10,0:18:40.06,Default,,0,0,0,,Heave!
+Dialogue: 0,0:18:40.52,0:18:41.40,Default,,0,0,0,,Ho!
+Dialogue: 0,0:18:48.78,0:18:50.49,Default,,0,0,0,,It's like a big otter!
+Dialogue: 0,0:18:51.12,0:18:54.41,Default,,0,0,0,,Hey, let's name this robot Otter-chan!
+Dialogue: 0,0:18:54.45,0:18:56.08,Default,,0,0,0,,What, Otter-chan??
+Dialogue: 0,0:18:56.29,0:18:58.67,Default,,0,0,0,,That's such a weak sounding name!
+Dialogue: 0,0:18:58.79,0:19:00.33,Default,,0,0,0,,I want a stronger name!
+Dialogue: 0,0:19:00.46,0:19:02.92,Default,,0,0,0,,Something like Antonio or Daanku...
+Dialogue: 0,0:19:02.96,0:19:03.59,Default,,0,0,0,,Hey!
+Dialogue: 0,0:19:04.05,0:19:05.84,Default,,0,0,0,,How's "Zandacross"?
+Dialogue: 0,0:19:05.88,0:19:07.17,Default,,0,0,0,,Wow, that's so cool!
+Dialogue: 0,0:19:07.55,0:19:09.51,Default,,0,0,0,,I played with the name Santa Claus.
+Dialogue: 0,0:19:09.63,0:19:11.43,Default,,0,0,0,,It was "born" in the North Pole, after all.
+Dialogue: 0,0:19:11.47,0:19:12.01,Default,,0,0,0,,Ah, I see.
+Dialogue: 0,0:20:24.04,0:20:26.59,Default,,0,0,0,,What is that loud beeping?
+Dialogue: 0,0:20:31.38,0:20:33.43,Default,,0,0,0,,The ball from yesterday?
+Dialogue: 0,0:20:34.72,0:20:37.68,Default,,0,0,0,,My goodness, quiet down!
+Dialogue: 0,0:20:38.39,0:20:40.77,Default,,0,0,0,,You're disturbing the neighbors!
+Dialogue: 0,0:20:45.40,0:20:46.77,Default,,0,0,0,,Oh, Dora-chan!
+Dialogue: 0,0:20:46.98,0:20:49.11,Default,,0,0,0,,Nothing but useless gadgets!
+Dialogue: 0,0:20:58.41,0:20:59.45,Default,,0,0,0,,Did you see?
+Dialogue: 0,0:20:59.58,0:21:01.62,Default,,0,0,0,,My athletic skills are amazing!
+Dialogue: 0,0:21:01.83,0:21:04.04,Default,,0,0,0,,I feel like I'm an Olympic athlete!
+Dialogue: 0,0:21:09.09,0:21:10.30,Default,,0,0,0,,I'm impressed!
+Dialogue: 0,0:21:11.01,0:21:13.80,Default,,0,0,0,,Why aren't we getting dizzy\Nor falling from our seats
+Dialogue: 0,0:21:13.84,0:21:15.47,Default,,0,0,0,,when we're doing flips?
+Dialogue: 0,0:21:16.01,0:21:18.14,Default,,0,0,0,,The Gravity Stabilizer keeps us level
+Dialogue: 0,0:21:18.43,0:21:20.81,Default,,0,0,0,,no matter what position the robot's in
+Dialogue: 0,0:21:21.02,0:21:22.06,Default,,0,0,0,,Gravity Stabilizer...?
+Dialogue: 0,0:21:23.10,0:21:26.23,Default,,0,0,0,,It's a bit of a stretch with Earth's\Ncurrent technology...
+Dialogue: 0,0:21:26.35,0:21:28.65,Default,,0,0,0,,Then where did this robot come from?
+Dialogue: 0,0:21:29.27,0:21:33.24,Default,,0,0,0,,Maybe it was sent to Earth\Nfrom another planet,
+Dialogue: 0,0:21:33.61,0:21:36.41,Default,,0,0,0,,a planet that's more technologically\Nadvanced than ours...
+Dialogue: 0,0:21:36.61,0:21:39.66,Default,,0,0,0,,Let's not talk about this boring stuff!
+Dialogue: 0,0:21:40.04,0:21:43.00,Default,,0,0,0,,Anyway,do youwant to control\Nit,Shizuka-chan?
+Dialogue: 0,0:21:43.04,0:21:43.58,Default,,0,0,0,,Really?
+Dialogue: 0,0:21:43.66,0:21:44.55,Default,,0,0,0,,Me?
+Dialogue: 0,0:21:44.79,0:21:45.75,Default,,0,0,0,,I wonder if I can!
+Dialogue: 0,0:21:45.79,0:21:46.67,Default,,0,0,0,,It's easy!
+Dialogue: 0,0:21:46.79,0:21:48.00,Default,,0,0,0,,Hold this...
+Dialogue: 0,0:21:48.46,0:21:51.42,Default,,0,0,0,,...and just think "Run!" or\N"Stop!" and it'll do it!
+Dialogue: 0,0:21:53.30,0:21:54.92,Default,,0,0,0,,So I just have to think...
+Dialogue: 0,0:22:02.72,0:22:04.43,Default,,0,0,0,,Huh? What's this?
+Dialogue: 0,0:22:04.56,0:22:05.27,Default,,0,0,0,,Ballet!
+Dialogue: 0,0:22:05.31,0:22:06.10,Default,,0,0,0,,Oh geez...
+Dialogue: 0,0:22:06.56,0:22:08.52,Default,,0,0,0,,So what do these buttons do?
+Dialogue: 0,0:22:08.56,0:22:10.02,Default,,0,0,0,,They don't do anything.
+Dialogue: 0,0:22:10.15,0:22:10.77,Default,,0,0,0,,Let's see!
+Dialogue: 0,0:22:13.99,0:22:14.03,Default,,0,0,0,,-
+Dialogue: 0,0:22:24.08,0:22:24.12,Default,,0,0,0,,)
+Dialogue: 0,0:22:26.08,0:22:27.12,Default,,0,0,0,,What have I done...?
+Dialogue: 0,0:22:41.43,0:22:43.22,Default,,0,0,0,,I didn't know!
+Dialogue: 0,0:22:43.26,0:22:44.81,Default,,0,0,0,,It's not your fault!
+Dialogue: 0,0:22:44.85,0:22:46.48,Default,,0,0,0,,We didn't know either!
+Dialogue: 0,0:22:46.94,0:22:49.81,Default,,0,0,0,,We made it as a toy, but it's a monster!
+Dialogue: 0,0:22:50.02,0:22:52.48,Default,,0,0,0,,This is a powerful war machine,\Nno doubt about it!
+Dialogue: 0,0:22:52.86,0:22:55.24,Default,,0,0,0,,What should I do?!
+Dialogue: 0,0:22:55.53,0:22:57.24,Default,,0,0,0,,This is the Mirror World...
+Dialogue: 0,0:22:57.53,0:22:59.32,Default,,0,0,0,,...so the real world is okay.
+Dialogue: 0,0:23:00.78,0:23:03.49,Default,,0,0,0,,But if this robot was to\Nbe in the real world...
+Dialogue: 0,0:23:03.54,0:23:04.49,Default,,0,0,0,,Stop!!
+Dialogue: 0,0:23:22.55,0:23:23.43,Default,,0,0,0,,Nobita-kun.
+Dialogue: 0,0:23:23.97,0:23:25.68,Default,,0,0,0,,Give it up, it's for the best.
+Dialogue: 0,0:23:26.22,0:23:26.85,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:23:27.56,0:23:29.60,Default,,0,0,0,,I have a bad feeling about this.
+Dialogue: 0,0:23:29.98,0:23:30.94,Default,,0,0,0,,Zandacross...
+Dialogue: 0,0:23:31.06,0:23:32.52,Default,,0,0,0,,and the Mirror World.
+Dialogue: 0,0:23:32.81,0:23:34.61,Default,,0,0,0,,This is our secret!
+Dialogue: 0,0:23:34.98,0:23:36.69,Default,,0,0,0,,We can't tell anyone!
+Dialogue: 0,0:23:38.90,0:23:40.36,Default,,0,0,0,,I promise.
+Dialogue: 0,0:23:41.66,0:23:43.37,Default,,0,0,0,,It's  shame, but...
+Dialogue: 0,0:23:43.99,0:23:44.62,Default,,0,0,0,,I promise.
+Dialogue: 0,0:23:58.92,0:24:01.63,Default,,0,0,0,,I wonder what kind of robot he'll bring.
+Dialogue: 0,0:24:03.85,0:24:06.22,Default,,0,0,0,,I wonder if it's as big as a building
+Dialogue: 0,0:24:06.26,0:24:07.89,Default,,0,0,0,,No way, don't believe him!
+Dialogue: 0,0:24:08.27,0:24:10.64,Default,,0,0,0,,Where would he put it in his small house?
+Dialogue: 0,0:24:11.10,0:24:12.56,Default,,0,0,0,,It might be out in the yard!
+Dialogue: 0,0:24:12.77,0:24:15.73,Default,,0,0,0,,Come on, his mom wouldn't allow it!
+Dialogue: 0,0:24:16.36,0:24:18.07,Default,,0,0,0,,At best it'll be your size
+Dialogue: 0,0:24:18.28,0:24:19.49,Default,,0,0,0,,He's no match for him!
+Dialogue: 0,0:24:20.03,0:24:20.82,Default,,0,0,0,,Right?
+Dialogue: 0,0:24:21.86,0:24:23.24,Default,,0,0,0,,Man, he's late!
+Dialogue: 0,0:24:23.95,0:24:24.91,Default,,0,0,0,,What time is it?
+Dialogue: 0,0:24:25.20,0:24:25.99,Default,,0,0,0,,It's 10 O'clock.
+Dialogue: 0,0:24:26.12,0:24:27.24,Default,,0,0,0,,Wait... 10:30!
+Dialogue: 0,0:24:27.54,0:24:28.75,Default,,0,0,0,,He tricked us!
+Dialogue: 0,0:24:30.71,0:24:31.41,Default,,0,0,0,,He's here...
+Dialogue: 0,0:24:34.21,0:24:35.17,Default,,0,0,0,,It's a girl!
+Dialogue: 0,0:24:36.96,0:24:38.17,Default,,0,0,0,,I have a question.
+Dialogue: 0,0:24:38.80,0:24:39.59,Default,,0,0,0,,Have you...
+Dialogue: 0,0:24:39.88,0:24:42.18,Default,,0,0,0,,...seen a large robot around this area?
+Dialogue: 0,0:24:43.47,0:24:45.35,Default,,0,0,0,,How do you know about my robot?!
+Dialogue: 0,0:24:45.80,0:24:46.43,Default,,0,0,0,,This guy!
+Dialogue: 0,0:24:46.64,0:24:48.01,Default,,0,0,0,,I didn't know he was this famous!
+Dialogue: 0,0:24:50.31,0:24:51.85,Default,,0,0,0,,Not this toy.
+Dialogue: 0,0:24:53.31,0:24:54.69,Default,,0,0,0,,Bigger...
+Dialogue: 0,0:24:54.98,0:24:57.36,Default,,0,0,0,,A robot larger than your homes.
+Dialogue: 0,0:24:57.98,0:25:00.03,Default,,0,0,0,,It doesn't exist!
+Dialogue: 0,0:25:00.15,0:25:01.61,Default,,0,0,0,,It's fine if you don't know.
+Dialogue: 0,0:25:08.49,0:25:09.29,Default,,0,0,0,,Weirdo...
+Dialogue: 0,0:25:09.49,0:25:11.62,Default,,0,0,0,,She was kinda cute though!
+Dialogue: 0,0:25:12.58,0:25:15.38,Default,,0,0,0,,Kids running around at this\Nhour can't be good!
+Dialogue: 0,0:25:16.08,0:25:16.79,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:25:17.00,0:25:18.71,Default,,0,0,0,,A criminal in training!
+Dialogue: 0,0:25:19.00,0:25:20.13,Default,,0,0,0,,I feel sorry for her parents!
+Dialogue: 0,0:25:21.17,0:25:22.13,Default,,0,0,0,,You got that right!
+Dialogue: 0,0:25:23.17,0:25:25.13,Default,,0,0,0,,TAKESHI!!
+Dialogue: 0,0:25:30.93,0:25:34.23,Default,,0,0,0,,Mommy! Forgive me, Mommyyy!
+Dialogue: 0,0:25:34.27,0:25:37.06,Default,,0,0,0,,A child out this late is not my child!
+Dialogue: 0,0:25:47.70,0:25:50.24,Default,,0,0,0,,I am certain that it is in this area.
+Dialogue: 0,0:25:51.20,0:25:53.75,Default,,0,0,0,,The brain should have sent the parts
+Dialogue: 0,0:25:54.04,0:25:56.25,Default,,0,0,0,,to the uninhabited North Pole, but..
+Dialogue: 0,0:25:56.71,0:25:58.25,Default,,0,0,0,,I could not find a thing.
+Dialogue: 0,0:25:58.63,0:26:00.42,Default,,0,0,0,,There has been signals sent by the brain.
+Dialogue: 0,0:26:00.80,0:26:02.42,Default,,0,0,0,,I left immediately to track it down...
+Dialogue: 0,0:26:02.88,0:26:04.51,Default,,0,0,0,,...but the signal died out.
+Dialogue: 0,0:26:05.47,0:26:08.26,Default,,0,0,0,,I would like to continue\Ninvestigating this area.
+Dialogue: 0,0:26:10.47,0:26:11.10,Default,,0,0,0,,Stand!
+Dialogue: 0,0:26:11.56,0:26:12.18,Default,,0,0,0,,Bow!
+Dialogue: 0,0:26:12.22,0:26:14.52,Default,,0,0,0,,Goodbye, Sensei!
+Dialogue: 0,0:26:15.73,0:26:17.27,Default,,0,0,0,,Alright, goodbye everyone.
+Dialogue: 0,0:26:19.48,0:26:20.69,Default,,0,0,0,,Nobi! You're staying!
+Dialogue: 0,0:26:20.73,0:26:21.36,Default,,0,0,0,,Whaat??
+Dialogue: 0,0:26:21.73,0:26:22.49,Default,,0,0,0,,Why??
+Dialogue: 0,0:26:22.52,0:26:23.36,Default,,0,0,0,,"Why"?
+Dialogue: 0,0:26:23.40,0:26:24.86,Default,,0,0,0,,You didn't do your homework!
+Dialogue: 0,0:26:25.15,0:26:26.28,Default,,0,0,0,,But the robot...!
+Dialogue: 0,0:26:27.66,0:26:29.37,Default,,0,0,0,,We're not talking about toys!
+Dialogue: 0,0:26:29.66,0:26:31.20,Default,,0,0,0,,Learn to be responsible!
+Dialogue: 0,0:26:31.58,0:26:32.45,Default,,0,0,0,,Yes sir...
+Dialogue: 0,0:26:34.50,0:26:36.71,Default,,0,0,0,,Yeah, I guess he'd think it's a toy...
+Dialogue: 0,0:26:37.17,0:26:40.46,Default,,0,0,0,,But if Sensei had Zandacross,
+Dialogue: 0,0:26:40.50,0:26:43.38,Default,,0,0,0,,he'd be too busy playing \Nto do homework too!
+Dialogue: 0,0:26:52.26,0:26:53.72,Default,,0,0,0,,I thought perhaps
+Dialogue: 0,0:26:54.27,0:26:55.64,Default,,0,0,0,,in a building this big, but..
+Dialogue: 0,0:26:55.93,0:26:56.81,Default,,0,0,0,,Can I help you?
+Dialogue: 0,0:26:57.02,0:26:57.98,Default,,0,0,0,,I guess I was wrong.
+Dialogue: 0,0:26:58.27,0:26:59.06,Default,,0,0,0,,Looking for something?
+Dialogue: 0,0:27:00.66,0:27:01.52,Default,,0,0,0,,Hey you!
+Dialogue: 0,0:27:01.86,0:27:02.82,Default,,0,0,0,,What's your homeroom?
+Dialogue: 0,0:27:03.34,0:27:04.63,Default,,0,0,0,,Hey!!
+Dialogue: 0,0:27:05.94,0:27:07.07,Default,,0,0,0,,A transfer student?
+Dialogue: 0,0:27:08.03,0:27:08.91,Default,,0,0,0,,How strange...
+Dialogue: 0,0:27:09.11,0:27:09.91,Default,,0,0,0,,Nobi-kun!
+Dialogue: 0,0:27:10.28,0:27:10.74,Default,,0,0,0,,Sir!
+Dialogue: 0,0:27:10.88,0:27:12.91,Default,,0,0,0,,Did you learn your lesson?
+Dialogue: 0,0:27:12.04,0:27:12.91,Default,,0,0,0,,- Yes, yes, yes!
+Dialogue: 0,0:27:13.53,0:27:15.16,Default,,0,0,0,,You may go home now.
+Dialogue: 0,0:27:14.49,0:27:15.17,Default,,0,0,0,,- Yes, yes, yes!
+Dialogue: 0,0:27:17.54,0:27:18.16,Default,,0,0,0,,Goodbye!
+Dialogue: 0,0:27:18.62,0:27:20.25,Default,,0,0,0,,Don't forget your homework!!
+Dialogue: 0,0:27:20.29,0:27:22.09,Default,,0,0,0,,Yes yes yes!
+Dialogue: 0,0:27:22.21,0:27:22.59,Default,,0,0,0,,Yes...
+Dialogue: 0,0:27:22.88,0:27:23.17,Default,,0,0,0,,Yes!
+Dialogue: 0,0:27:23.21,0:27:23.84,Default,,0,0,0,,Goodbye!
+Dialogue: 0,0:27:24.80,0:27:26.17,Default,,0,0,0,,Quiet in the hallway!
+Dialogue: 0,0:27:26.21,0:27:27.01,Default,,0,0,0,,Yes yes yes!
+Dialogue: 0,0:27:32.89,0:27:33.98,Default,,0,0,0,,May I help you...?
+Dialogue: 0,0:27:34.22,0:27:36.27,Default,,0,0,0,,Impossible for a house this small.
+Dialogue: 0,0:27:37.48,0:27:37.93,Default,,0,0,0,,I'm...
+Dialogue: 0,0:27:37.98,0:27:40.10,Default,,0,0,0,,I'm sorry that it's such a small house!
+Dialogue: 0,0:27:45.65,0:27:47.44,Default,,0,0,0,,She was kinda cute.
+Dialogue: 0,0:27:48.07,0:27:49.03,Default,,0,0,0,,Who was she?
+Dialogue: 0,0:27:53.41,0:27:54.70,Default,,0,0,0,,I'm so bored!
+Dialogue: 0,0:27:55.16,0:27:57.79,Default,,0,0,0,,I finally get my own giant robot, and...
+Dialogue: 0,0:27:59.25,0:27:59.87,Default,,0,0,0,,Hey!
+Dialogue: 0,0:28:00.50,0:28:01.04,Default,,0,0,0,,Wait!
+Dialogue: 0,0:28:01.58,0:28:02.46,Default,,0,0,0,,Waait!
+Dialogue: 0,0:28:03.25,0:28:04.21,Default,,0,0,0,,Waaait!
+Dialogue: 0,0:28:04.84,0:28:06.38,Default,,0,0,0,,Suneo's...robot!
+Dialogue: 0,0:28:07.26,0:28:08.72,Default,,0,0,0,,Gimme my...backpack!
+Dialogue: 0,0:28:14.10,0:28:14.89,Default,,0,0,0,,Waait!
+Dialogue: 0,0:28:16.93,0:28:18.89,Default,,0,0,0,,Why...so far...
+Dialogue: 0,0:28:22.94,0:28:23.81,Default,,0,0,0,,Here he comes!
+Dialogue: 0,0:28:23.86,0:28:24.90,Default,,0,0,0,,Let's get him!
+Dialogue: 0,0:28:35.78,0:28:37.91,Default,,0,0,0,,We won't let you get away this time!
+Dialogue: 0,0:28:38.29,0:28:39.91,Default,,0,0,0,,Bring your robot here!
+Dialogue: 0,0:28:39.95,0:28:42.00,Default,,0,0,0,,Come on, let him fight my Micross!
+Dialogue: 0,0:28:42.46,0:28:43.50,Default,,0,0,0,,W...Wait a sec!
+Dialogue: 0,0:28:44.29,0:28:46.92,Default,,0,0,0,,What do you mean? What robot?
+Dialogue: 0,0:28:46.96,0:28:48.17,Default,,0,0,0,,Stop lying!
+Dialogue: 0,0:28:48.46,0:28:50.59,Default,,0,0,0,,You bragged about how\Nit was big as a building!
+Dialogue: 0,0:28:51.38,0:28:52.18,Default,,0,0,0,,Oh, that..
+Dialogue: 0,0:28:52.67,0:28:53.39,Default,,0,0,0,,I lied.
+Dialogue: 0,0:28:53.42,0:28:54.70,Default,,0,0,0,,You lied?!
+Dialogue: 0,0:28:55.14,0:28:56.93,Default,,0,0,0,,You've got some nerve!
+Dialogue: 0,0:28:57.39,0:28:59.35,Default,,0,0,0,,Suneo, let Micross teach him a lesson!
+Dialogue: 0,0:28:59.47,0:29:01.10,Default,,0,0,0,,No way! Come on, stop!
+Dialogue: 0,0:29:01.98,0:29:03.10,Default,,0,0,0,,Micross, GO!
+Dialogue: 0,0:29:06.98,0:29:08.52,Default,,0,0,0,,It's Nobita's fault!!
+Dialogue: 0,0:29:09.15,0:29:11.11,Default,,0,0,0,,I didn't do anything!!
+Dialogue: 0,0:29:11.15,0:29:11.78,Default,,0,0,0,,Stop there!
+Dialogue: 0,0:29:11.82,0:29:14.03,Default,,0,0,0,,We're not gonna show\Nmercy, get over here!
+Dialogue: 0,0:29:14.16,0:29:14.78,Default,,0,0,0,,Ow!
+Dialogue: 0,0:29:20.66,0:29:22.71,Default,,0,0,0,,It's that girl from last time!
+Dialogue: 0,0:29:23.92,0:29:25.12,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:29:25.25,0:29:26.29,Default,,0,0,0,,What? Me?
+Dialogue: 0,0:29:27.00,0:29:27.88,Default,,0,0,0,,Hey, wait!
+Dialogue: 0,0:29:28.25,0:29:30.13,Default,,0,0,0,,We have unfinished business with him.
+Dialogue: 0,0:29:30.17,0:29:31.80,Default,,0,0,0,,Don't get in our way.
+Dialogue: 0,0:29:31.92,0:29:32.72,Default,,0,0,0,,Micross!
+Dialogue: 0,0:29:33.17,0:29:33.97,Default,,0,0,0,,GO!
+Dialogue: 0,0:29:35.09,0:29:36.39,Default,,0,0,0,,Go on!
+Dialogue: 0,0:29:37.51,0:29:38.14,Default,,0,0,0,,It's here!
+Dialogue: 0,0:29:45.44,0:29:46.81,Default,,0,0,0,,Do...Do something!
+Dialogue: 0,0:29:46.85,0:29:48.82,Default,,0,0,0,,I can't! I can't control it!
+Dialogue: 0,0:29:49.52,0:29:50.48,Default,,0,0,0,,They're gone.
+Dialogue: 0,0:29:52.53,0:29:54.74,Default,,0,0,0,,That Suneo, he's bad at\Nremote control stuff...
+Dialogue: 0,0:29:54.86,0:29:56.24,Default,,0,0,0,,Now, let's hurry.
+Dialogue: 0,0:29:56.53,0:29:58.07,Default,,0,0,0,,Hurry? To where?
+Dialogue: 0,0:29:58.70,0:29:59.99,Default,,0,0,0,,To your house.
+Dialogue: 0,0:30:01.12,0:30:02.58,Default,,0,0,0,,You're coming to my house?
+Dialogue: 0,0:30:02.79,0:30:04.41,Default,,0,0,0,,Oh, please do!
+Dialogue: 0,0:30:04.71,0:30:08.08,Default,,0,0,0,,It's not a clean place, but\Nmy name is Nobi Nobita!
+Dialogue: 0,0:30:08.16,0:30:09.17,Default,,0,0,0,,My name is Lilulu.
+Dialogue: 0,0:30:09.38,0:30:10.00,Default,,0,0,0,,Oh?
+Dialogue: 0,0:30:10.21,0:30:12.84,Default,,0,0,0,,You're a foreigner, right?\NYou're good at Japanese!
+Dialogue: 0,0:30:13.55,0:30:15.01,Default,,0,0,0,,So, why to my house?
+Dialogue: 0,0:30:15.22,0:30:18.09,Default,,0,0,0,,Was it...Love at first sight? No way...
+Dialogue: 0,0:30:18.14,0:30:20.85,Default,,0,0,0,,I'm so tickled, a foreign girlfriend!
+Dialogue: 0,0:30:21.55,0:30:22.68,Default,,0,0,0,,Yo!
+Dialogue: 0,0:30:22.89,0:30:24.27,Default,,0,0,0,,They're my friends.
+Dialogue: 0,0:30:24.48,0:30:25.60,Default,,0,0,0,,Friend...?
+Dialogue: 0,0:30:25.73,0:30:26.10,Default,,0,0,0,,Yep!
+Dialogue: 0,0:30:26.98,0:30:29.04,Default,,0,0,0,,And this is my house!
+Dialogue: 0,0:30:29.31,0:30:30.77,Default,,0,0,0,,Just relax and come on in!
+Dialogue: 0,0:30:32.07,0:30:34.69,Default,,0,0,0,,Wait here, I'll ask mom for some tea.
+Dialogue: 0,0:30:34.81,0:30:35.46,Default,,0,0,0,,Mom?
+Dialogue: 0,0:30:35.50,0:30:36.71,Default,,0,0,0,,How do you say "mother"?
+Dialogue: 0,0:30:36.74,0:30:40.21,translator note,,0,0,0,,"Kaasan" is one way to refer to a Mother in Japanese.
+Dialogue: 0,0:30:36.74,0:30:38.61,Default,,0,0,0,,"Kaasan"? Just kidding!
+Dialogue: 0,0:30:39.16,0:30:40.20,Default,,0,0,0,,Kaasan!
+Dialogue: 0,0:30:44.25,0:30:46.29,Default,,0,0,0,,Who is that girl? I've never seen her.
+Dialogue: 0,0:30:46.41,0:30:48.37,Default,,0,0,0,,Don't we have better cake?
+Dialogue: 0,0:30:48.50,0:30:49.46,Default,,0,0,0,,She's a foreigner!
+Dialogue: 0,0:30:49.58,0:30:50.69,Default,,0,0,0,,No we don't.
+Dialogue: 0,0:30:50.75,0:30:51.63,Default,,0,0,0,,Oh well.
+Dialogue: 0,0:30:52.00,0:30:53.30,Default,,0,0,0,,Watch your mouth!
+Dialogue: 0,0:30:55.17,0:30:57.22,Default,,0,0,0,,Thanks for waiting!...Oh?
+Dialogue: 0,0:30:58.09,0:30:59.14,Default,,0,0,0,,What's up?
+Dialogue: 0,0:30:59.84,0:31:00.97,Default,,0,0,0,,Where's the robot?
+Dialogue: 0,0:31:01.43,0:31:02.14,Default,,0,0,0,,Robot?!
+Dialogue: 0,0:31:02.83,0:31:03.81,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:31:04.27,0:31:05.47,Default,,0,0,0,,You said it before.
+Dialogue: 0,0:31:05.77,0:31:07.06,Default,,0,0,0,,Big as a building.
+Dialogue: 0,0:31:07.52,0:31:08.64,Default,,0,0,0,,Oh, them...
+Dialogue: 0,0:31:08.77,0:31:11.31,Default,,0,0,0,,They were lying, how could\Nsomething like that exist?
+Dialogue: 0,0:31:14.03,0:31:14.73,Default,,0,0,0,,Then...
+Dialogue: 0,0:31:14.89,0:31:16.49,Default,,0,0,0,,Where did it go?
+Dialogue: 0,0:31:17.70,0:31:19.16,Default,,0,0,0,,Why are you...
+Dialogue: 0,0:31:19.53,0:31:21.66,Default,,0,0,0,,Wait! It's your robot?
+Dialogue: 0,0:31:22.62,0:31:24.49,Default,,0,0,0,,Why do you have that awful thing...
+Dialogue: 0,0:31:24.87,0:31:25.75,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:31:26.37,0:31:27.25,Default,,0,0,0,,You know about it!
+Dialogue: 0,0:31:27.87,0:31:29.67,Default,,0,0,0,,Where is the robot?!
+Dialogue: 0,0:31:30.21,0:31:32.92,Default,,0,0,0,,W...What is that thing for?
+Dialogue: 0,0:31:33.46,0:31:35.59,Default,,0,0,0,,It's for the best that you don't know.
+Dialogue: 0,0:31:37.80,0:31:39.34,Default,,0,0,0,,Alright I'll give it back...
+Dialogue: 0,0:31:42.05,0:31:44.93,Default,,0,0,0,,Promise not to tell anyone else.
+Dialogue: 0,0:31:45.22,0:31:48.18,Default,,0,0,0,,I'll have to use the spare pocket\Nsince Doraemon's not here...
+Dialogue: 0,0:31:48.64,0:31:49.27,Default,,0,0,0,,Don't look!
+Dialogue: 0,0:31:53.90,0:31:54.94,Default,,0,0,0,,What is this?
+Dialogue: 0,0:31:55.40,0:31:56.86,Default,,0,0,0,,It's called the "Mobile Fishing Set".
+Dialogue: 0,0:31:57.65,0:31:58.61,Default,,0,0,0,,It's a secret.
+Dialogue: 0,0:32:00.74,0:32:01.45,Default,,0,0,0,,Come with me.
+Dialogue: 0,0:32:03.91,0:32:05.37,Default,,0,0,0,,W...What's going on?!
+Dialogue: 0,0:32:05.49,0:32:07.12,Default,,0,0,0,,We're in the Mirror World.
+Dialogue: 0,0:32:07.33,0:32:08.96,Default,,0,0,0,,There's no one here except us.
+Dialogue: 0,0:32:12.33,0:32:13.63,Default,,0,0,0,,Here, put this on your head.
+Dialogue: 0,0:32:14.00,0:32:14.71,Default,,0,0,0,,I'm fine.
+Dialogue: 0,0:32:16.17,0:32:17.88,Default,,0,0,0,, What country is she from?
+Dialogue: 0,0:32:19.17,0:32:19.97,Default,,0,0,0,,Hey...
+Dialogue: 0,0:32:20.26,0:32:21.80,Default,,0,0,0,,It's in this direction?
+Dialogue: 0,0:32:21.93,0:32:23.89,Default,,0,0,0,,Yup, we'll see it soon.
+Dialogue: 0,0:32:30.02,0:32:30.81,Default,,0,0,0,,That's it!
+Dialogue: 0,0:32:31.02,0:32:31.64,Default,,0,0,0,,Judo!
+Dialogue: 0,0:32:31.77,0:32:32.81,Default,,0,0,0,,We finally meet again!
+Dialogue: 0,0:32:33.82,0:32:34.83,Default,,0,0,0,,Judo...?
+Dialogue: 0,0:32:34.86,0:32:35.82,Default,,0,0,0,,That's weird!
+Dialogue: 0,0:32:35.94,0:32:37.57,Default,,0,0,0,,Zandacross is better...
+Dialogue: 0,0:32:38.22,0:32:39.75,Default,,0,0,0,,Judo? What's wrong?
+Dialogue: 0,0:32:39.78,0:32:41.32,Default,,0,0,0,,It's Lilulu! Answer me!
+Dialogue: 0,0:32:41.98,0:32:43.26,Default,,0,0,0,,Move, Judo!
+Dialogue: 0,0:32:43.28,0:32:45.41,Default,,0,0,0,,You can't move him without piloting it!
+Dialogue: 0,0:32:46.03,0:32:46.74,Default,,0,0,0,,But...
+Dialogue: 0,0:32:47.12,0:32:49.58,Default,,0,0,0,,Didn't you assemble his\Nbrain in there as well?
+Dialogue: 0,0:32:49.70,0:32:50.66,Default,,0,0,0,,Brain?
+Dialogue: 0,0:32:50.96,0:32:53.08,Default,,0,0,0,,You saw the round ball-like object, right?
+Dialogue: 0,0:32:53.37,0:32:56.67,Default,,0,0,0,,Judo can make his own decisions\Nand act accordingly.
+Dialogue: 0,0:32:57.04,0:32:58.42,Default,,0,0,0,,Then...that ball?
+Dialogue: 0,0:32:58.72,0:33:01.01,Default,,0,0,0,,Oh? Where did I put that?
+Dialogue: 0,0:33:01.63,0:33:02.59,Default,,0,0,0,,You lost it?
+Dialogue: 0,0:33:03.13,0:33:04.09,Default,,0,0,0,,I'm sorry!
+Dialogue: 0,0:33:04.22,0:33:05.09,Default,,0,0,0,,But...
+Dialogue: 0,0:33:05.97,0:33:09.10,Default,,0,0,0,,You can control him by\Nholding onto this.
+Dialogue: 0,0:33:14.81,0:33:15.94,Default,,0,0,0,,See?
+Dialogue: 0,0:33:16.15,0:33:17.02,Default,,0,0,0,,You're right!
+Dialogue: 0,0:33:17.37,0:33:18.94,Default,,0,0,0,,Judo, go!
+Dialogue: 0,0:33:19.23,0:33:21.44,Default,,0,0,0,,See? It really works!
+Dialogue: 0,0:33:21.65,0:33:24.78,Default,,0,0,0,,So can you forgive me\Nfor bringing it here?
+Dialogue: 0,0:33:24.82,0:33:26.37,Default,,0,0,0,,Sure, I'll forgive you.
+Dialogue: 0,0:33:26.66,0:33:27.62,Default,,0,0,0,,In exchange...
+Dialogue: 0,0:33:28.08,0:33:29.70,Default,,0,0,0,,I want you to keep two promises.
+Dialogue: 0,0:33:29.99,0:33:30.70,Default,,0,0,0,,What are they?
+Dialogue: 0,0:33:37.25,0:33:41.05,Default,,0,0,0,,First, I want you to lend me the\NMobile Fishing Set.
+Dialogue: 0,0:33:41.67,0:33:42.63,Default,,0,0,0,,The other...
+Dialogue: 0,0:33:42.84,0:33:46.14,Default,,0,0,0,,...is that you won't tell anyone\Nelse about today.
+Dialogue: 0,0:33:47.37,0:33:48.22,Default,,0,0,0,,Okay?
+Dialogue: 0,0:33:48.43,0:33:49.31,Default,,0,0,0,,Promise me!
+Dialogue: 0,0:33:51.60,0:33:52.31,Default,,0,0,0,,I promise.
+Dialogue: 0,0:33:54.02,0:33:54.98,Default,,0,0,0,,Doraemon...
+Dialogue: 0,0:33:56.60,0:33:58.15,Default,,0,0,0,,Thank you, Nobita-kun.
+Dialogue: 0,0:34:02.86,0:34:03.90,Default,,0,0,0,,From Earth.
+Dialogue: 0,0:34:04.45,0:34:05.65,Default,,0,0,0,,From Lilulu to Headquarters.
+Dialogue: 0,0:34:06.11,0:34:06.99,Default,,0,0,0,,Judo found.
+Dialogue: 0,0:34:07.45,0:34:09.58,Default,,0,0,0,,However, brain is missing.
+Dialogue: 0,0:34:10.20,0:34:12.58,Default,,0,0,0,,I will continue the mission,\Nbut until it is found
+Dialogue: 0,0:34:12.70,0:34:15.00,Default,,0,0,0,,I will control it manually\Nto start the assignment.
+Dialogue: 0,0:34:15.71,0:34:18.25,Default,,0,0,0,,I have also acquired a great asset.
+Dialogue: 0,0:34:18.96,0:34:22.42,Default,,0,0,0,,An uninhabited world larger than\Nthe arctic has been found.
+Dialogue: 0,0:34:23.13,0:34:25.34,Default,,0,0,0,,We can proceed with our plans there
+Dialogue: 0,0:34:25.55,0:34:26.93,Default,,0,0,0,,without the humans knowing.
+Dialogue: 0,0:34:27.80,0:34:32.10,Default,,0,0,0,,I request the Robot Army to be\Nready by the base's completion!
+Dialogue: 0,0:34:38.56,0:34:39.77,Default,,0,0,0,,Nobita-san!
+Dialogue: 0,0:34:41.13,0:34:42.11,Default,,0,0,0,,Nobita-san!
+Dialogue: 0,0:34:42.40,0:34:44.03,Default,,0,0,0,,What's wrong? Did something happen?
+Dialogue: 0,0:34:44.57,0:34:45.61,Default,,0,0,0,,Huh? What?
+Dialogue: 0,0:34:45.99,0:34:48.11,Default,,0,0,0,,Are you still thinking about the robot?
+Dialogue: 0,0:34:48.74,0:34:49.78,Default,,0,0,0,,Not really...
+Dialogue: 0,0:34:53.66,0:34:54.54,Default,,0,0,0,,I'm Micross!
+Dialogue: 0,0:34:54.58,0:34:56.46,Default,,0,0,0,,I will follow your orders!
+Dialogue: 0,0:34:56.50,0:34:57.54,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:34:57.58,0:34:58.71,Default,,0,0,0,,Can he move on his own?
+Dialogue: 0,0:34:59.00,0:35:01.63,Default,,0,0,0,,I gave him your mental abilities.
+Dialogue: 0,0:35:01.92,0:35:04.21,Default,,0,0,0,,Can't be that great then.
+Dialogue: 0,0:35:04.26,0:35:04.96,Default,,0,0,0,,What's that?
+Dialogue: 0,0:35:05.59,0:35:08.13,Default,,0,0,0,,Micross, what's "1+1"?
+Dialogue: 0,0:35:09.01,0:35:09.56,Default,,0,0,0,,"2"!
+Dialogue: 0,0:35:09.68,0:35:12.97,Default,,0,0,0,,Wow, isn't he great?
+Dialogue: 0,0:35:14.01,0:35:16.56,Default,,0,0,0,,Who's stronger, me or Suneo?
+Dialogue: 0,0:35:17.43,0:35:19.90,Default,,0,0,0,,Gian, strong! Strongest in the world!
+Dialogue: 0,0:35:20.19,0:35:22.41,Default,,0,0,0,,I really like this guy!
+Dialogue: 0,0:35:22.44,0:35:23.65,Default,,0,0,0,,He's good at complimenting too.
+Dialogue: 0,0:35:23.69,0:35:24.32,Default,,0,0,0,,What?!
+Dialogue: 0,0:35:24.94,0:35:26.49,Default,,0,0,0,,I have a favor to ask.
+Dialogue: 0,0:35:26.78,0:35:29.57,Default,,0,0,0,,Can you two forgive Nobita-kun?
+Dialogue: 0,0:35:29.61,0:35:30.74,Default,,0,0,0,,Well, alright.
+Dialogue: 0,0:35:31.03,0:35:34.41,Default,,0,0,0,,We're not the type that dwells on the past.
+Dialogue: 0,0:35:36.37,0:35:37.83,Default,,0,0,0,,Nobita!
+Dialogue: 0,0:35:38.04,0:35:39.92,Default,,0,0,0,,Good timing, come over!
+Dialogue: 0,0:35:40.04,0:35:42.33,Default,,0,0,0,,Check him out, my Micross!
+Dialogue: 0,0:35:42.38,0:35:43.59,Default,,0,0,0,,He's mine!
+Dialogue: 0,0:35:43.63,0:35:45.84,Default,,0,0,0,,He's actually pretty smart!
+Dialogue: 0,0:35:46.21,0:35:47.34,Default,,0,0,0,,Alright, let's see.
+Dialogue: 0,0:35:47.55,0:35:50.01,Default,,0,0,0,,Kojika and Oyajika, which is bigger?
+Dialogue: 0,0:35:47.55,0:35:50.01,translator note,,0,0,0,,("Kojika" = Baby Deer, "Oyajika" = Adult Deer)
+Dialogue: 0,0:35:51.22,0:35:52.01,Default,,0,0,0,,Oyajika!
+Dialogue: 0,0:35:53.39,0:35:54.26,Default,,0,0,0,,Good job!
+Dialogue: 0,0:35:55.89,0:35:57.68,Default,,0,0,0,,Wrong, It's Kojika!
+Dialogue: 0,0:35:58.84,0:36:00.10,Default,,0,0,0,,Why??
+Dialogue: 0,0:36:00.48,0:36:03.11,Default,,0,0,0,,Oyajika is the father of a Ka.
+Dialogue: 0,0:36:00.48,0:36:03.11,translator note,,0,0,0,,("Ka" = Mosquito)
+Dialogue: 0,0:36:03.40,0:36:04.94,Default,,0,0,0,,Kojika is the child of a Shika.
+Dialogue: 0,0:36:03.40,0:36:04.94,translator note,,0,0,0,,("Shika" = Deer)
+Dialogue: 0,0:36:05.15,0:36:07.69,Default,,0,0,0,,Of course the Shika is bigger!
+Dialogue: 0,0:36:10.24,0:36:11.61,Default,,0,0,0,,Don't give him riddles!
+Dialogue: 0,0:36:11.66,0:36:13.78,Default,,0,0,0,,His computer short circuited!
+Dialogue: 0,0:36:15.33,0:36:16.62,Default,,0,0,0,,I'll fix him later!
+Dialogue: 0,0:36:16.83,0:36:18.12,Default,,0,0,0,,Do...Doraemon!
+Dialogue: 0,0:36:18.25,0:36:19.21,Default,,0,0,0,,Hey, Micross!
+Dialogue: 0,0:36:19.75,0:36:22.63,Default,,0,0,0,,I was trying to have them forgive you!
+Dialogue: 0,0:36:22.67,0:36:25.38,Default,,0,0,0,,Don't help, I want to be alone.
+Dialogue: 0,0:36:26.84,0:36:28.55,Default,,0,0,0,,Nobita-kun, are you...
+Dialogue: 0,0:36:29.17,0:36:31.88,Default,,0,0,0,,Are you hiding something from me?
+Dialogue: 0,0:36:32.26,0:36:34.39,Default,,0,0,0,,No! No! No! I'm not!
+Dialogue: 0,0:36:39.10,0:36:42.56,Default,,0,0,0,,Nobita, hurry and eat or\Nyour soup will get cold!
+Dialogue: 0,0:36:43.19,0:36:44.31,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:36:44.77,0:36:46.23,Default,,0,0,0,,Don't have an appetite?
+Dialogue: 0,0:36:47.02,0:36:49.90,Default,,0,0,0,,I know! Let's go fishing on my day off!
+Dialogue: 0,0:36:50.53,0:36:51.82,Default,,0,0,0,,You want to come?
+Dialogue: 0,0:36:51.95,0:36:54.49,Default,,0,0,0,,I don't know, I've never gone fishing!
+Dialogue: 0,0:36:54.87,0:36:57.58,Default,,0,0,0,,How about we go to a lake for starters?
+Dialogue: 0,0:36:57.62,0:36:59.66,Default,,0,0,0,,Don't talk about lakes!
+Dialogue: 0,0:37:02.46,0:37:05.17,Default,,0,0,0,,Dora-chan, look at your face!\NYou should get a mirror and..
+Dialogue: 0,0:37:05.29,0:37:08.09,Default,,0,0,0,,Don't talk about mirrors!!
+Dialogue: 0,0:37:09.05,0:37:10.17,Default,,0,0,0,,Thank you for dinner.
+Dialogue: 0,0:37:12.88,0:37:14.01,Default,,0,0,0,,No...Nobita...
+Dialogue: 0,0:37:14.39,0:37:16.10,Default,,0,0,0,,What happened to him?
+Dialogue: 0,0:37:17.64,0:37:18.68,Default,,0,0,0,,Lake...
+Dialogue: 0,0:37:19.14,0:37:20.02,Default,,0,0,0,,Mirror...
+Dialogue: 0,0:37:20.31,0:37:21.60,Default,,0,0,0,,It has to be...
+Dialogue: 0,0:37:23.48,0:37:26.19,Default,,0,0,0,,Who exactly is that girl?
+Dialogue: 0,0:37:26.90,0:37:31.69,Default,,0,0,0,,What is she trying to do with\NZandacross in the Mirror World?
+Dialogue: 0,0:37:35.49,0:37:37.87,Default,,0,0,0,,Doraemon's gonna have a fit...
+Dialogue: 0,0:37:39.58,0:37:42.37,Default,,0,0,0,,But I shouldn't tell him, I promised her...
+Dialogue: 0,0:37:44.50,0:37:45.29,Default,,0,0,0,,What's that?
+Dialogue: 0,0:37:48.67,0:37:49.71,Default,,0,0,0,,A shooting star?
+Dialogue: 0,0:37:50.00,0:37:50.88,Default,,0,0,0,,Oh, again!
+Dialogue: 0,0:37:52.26,0:37:52.97,Default,,0,0,0,,What is it?
+Dialogue: 0,0:37:56.51,0:37:57.47,Default,,0,0,0,,In the forest!
+Dialogue: 0,0:38:02.43,0:38:04.48,Default,,0,0,0,,It was around here...
+Dialogue: 0,0:38:08.36,0:38:10.65,Default,,0,0,0,,What is the Mobile Fishing Set doing here?
+Dialogue: 0,0:38:17.88,0:38:20.49,Default,,0,0,0,,Something's being sent\Ninto the Mirror World!
+Dialogue: 0,0:38:21.29,0:38:21.99,Default,,0,0,0,,Alright!
+Dialogue: 0,0:38:28.54,0:38:29.75,Default,,0,0,0,,Is that the shooting star?
+Dialogue: 0,0:38:34.47,0:38:35.59,Default,,0,0,0,,What is that?
+Dialogue: 0,0:38:40.64,0:38:41.85,Default,,0,0,0,,Where is it going?
+Dialogue: 0,0:38:45.98,0:38:46.77,Default,,0,0,0,,Who's that?!
+Dialogue: 0,0:38:47.23,0:38:48.02,Default,,0,0,0,,Who is it!
+Dialogue: 0,0:38:49.06,0:38:50.02,Default,,0,0,0,,Shh!
+Dialogue: 0,0:38:50.15,0:38:52.11,Default,,0,0,0,,Oh, it's Doraemon..
+Dialogue: 0,0:38:52.15,0:38:55.86,Default,,0,0,0,,Quiet! There are weird robots around here
+Dialogue: 0,0:38:56.32,0:38:58.95,Default,,0,0,0,,I followed you here since you\Nwere acting strangely
+Dialogue: 0,0:38:59.82,0:39:00.62,Default,,0,0,0,,Nobita-kun!
+Dialogue: 0,0:39:00.99,0:39:03.37,Default,,0,0,0,,You'll tell me everything you know, right?
+Dialogue: 0,0:39:03.74,0:39:04.29,Default,,0,0,0,,Okay...
+Dialogue: 0,0:39:05.41,0:39:06.12,Default,,0,0,0,,I will.
+Dialogue: 0,0:39:07.41,0:39:09.54,Default,,0,0,0,,The mysterious girl...Lilulu?
+Dialogue: 0,0:39:09.76,0:39:12.04,Default,,0,0,0,,I have a feeling that she's\Nfrom another planet.
+Dialogue: 0,0:39:12.25,0:39:14.13,Default,,0,0,0,,She's definitely planning something
+Dialogue: 0,0:39:19.43,0:39:21.64,Default,,0,0,0,,Alright! Let's follow that robot!
+Dialogue: 0,0:39:21.85,0:39:23.14,Default,,0,0,0,,There has to be something there!
+Dialogue: 0,0:39:27.68,0:39:29.40,Default,,0,0,0,,A part of the city's been destroyed...
+Dialogue: 0,0:39:29.85,0:39:32.06,Default,,0,0,0,,...and now it looks like something\Nfrom a sci-fi movie!
+Dialogue: 0,0:39:45.20,0:39:48.08,Default,,0,0,0,,So many robots...They're\Nmaking something!
+Dialogue: 0,0:39:49.46,0:39:51.33,Default,,0,0,0,,What are they doing?
+Dialogue: 0,0:39:55.96,0:39:57.42,Default,,0,0,0,,Oh! It's Zandacross!
+Dialogue: 0,0:39:58.55,0:40:00.18,Default,,0,0,0,,That's Lilulu up there!
+Dialogue: 0,0:40:00.55,0:40:02.85,Default,,0,0,0,,Looks like she's giving orders.
+Dialogue: 0,0:40:03.30,0:40:04.26,Default,,0,0,0,,What is she saying?
+Dialogue: 0,0:40:05.06,0:40:05.76,Default,,0,0,0,,I have something!
+Dialogue: 0,0:40:05.81,0:40:08.10,Default,,0,0,0,,Stringless String Phones!
+Dialogue: 0,0:40:08.81,0:40:09.85,Default,,0,0,0,,I'll take this and...
+Dialogue: 0,0:40:10.06,0:40:10.94,Default,,0,0,0,,Fly!
+Dialogue: 0,0:40:12.06,0:40:14.02,Default,,0,0,0,,Go behind Zandacross!
+Dialogue: 0,0:40:16.73,0:40:20.03,Default,,0,0,0,,We should start hearing\NLilulu from this end.
+Dialogue: 0,0:40:20.82,0:40:22.61,Default,,0,0,0,,{\i1}That can wait till tomorrow...
+Dialogue: 0,0:40:22.73,0:40:26.19,Default,,0,0,0,,{\i1}...so concentrate on making the base!
+Dialogue: 0,0:40:25.30,0:40:26.17,Default,,0,0,0,,It's Lilulu's voice!
+Dialogue: 0,0:40:26.49,0:40:29.54,Default,,0,0,0,,The Mechatopia Army has made their\Npreparations for departure.
+Dialogue: 0,0:40:29.75,0:40:31.79,Default,,0,0,0,,All that's left is the completion\Nof this base.
+Dialogue: 0,0:40:32.17,0:40:35.13,Default,,0,0,0,,This base is essential for\Nour attack on Earth.
+Dialogue: 0,0:40:35.67,0:40:36.30,Default,,0,0,0,,And...
+Dialogue: 0,0:40:36.92,0:40:39.97,Default,,0,0,0,,For the success of the Human\NEnslavement Project!
+Dialogue: 0,0:40:41.26,0:40:42.89,Default,,0,0,0,,{\i1}Capture...humans??
+Dialogue: 0,0:40:44.18,0:40:46.56,Default,,0,0,0,,She can hear us too!
+Dialogue: 0,0:40:46.85,0:40:48.56,Default,,0,0,0,,Nobita-kun! You came!
+Dialogue: 0,0:40:49.18,0:40:51.48,Default,,0,0,0,,I was about to come get you.
+Dialogue: 0,0:40:52.19,0:40:53.81,Default,,0,0,0,,Please cooperate with us!
+Dialogue: 0,0:40:54.10,0:40:55.81,Default,,0,0,0,,We need to open up the entrance
+Dialogue: 0,0:40:56.11,0:40:58.48,Default,,0,0,0,,to the mirror for the Robot Army!
+Dialogue: 0,0:41:00.11,0:41:01.24,Default,,0,0,0,,Out of all humans...
+Dialogue: 0,0:41:01.53,0:41:03.57,Default,,0,0,0,,...you can receive special treatment!
+Dialogue: 0,0:41:03.95,0:41:06.58,Default,,0,0,0,,{\i1}Now, come out, Nobita-kun!
+Dialogue: 0,0:41:06.95,0:41:07.91,Default,,0,0,0,,Doraemon, let's go!
+Dialogue: 0,0:41:08.12,0:41:09.08,Default,,0,0,0,,{\i1}You can't run!
+Dialogue: 0,0:41:13.71,0:41:15.33,Default,,0,0,0,,Hurry! Hurry! Hurry! Hurry!
+Dialogue: 0,0:41:19.21,0:41:19.92,Default,,0,0,0,,The exit is...
+Dialogue: 0,0:41:20.88,0:41:21.84,Default,,0,0,0,,Nobita-kun!
+Dialogue: 0,0:41:23.72,0:41:24.68,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:41:28.14,0:41:29.10,Default,,0,0,0,,Judo! Let's go!
+Dialogue: 0,0:41:35.65,0:41:36.77,Default,,0,0,0,,Nobita-kun, come on!
+Dialogue: 0,0:41:37.15,0:41:38.19,Default,,0,0,0,,Here it comes!
+Dialogue: 0,0:41:41.40,0:41:43.11,Default,,0,0,0,,The exit's close! Let's go!
+Dialogue: 0,0:41:45.16,0:41:46.11,Default,,0,0,0,,Hurry! Hurry!
+Dialogue: 0,0:41:46.66,0:41:47.78,Default,,0,0,0,,You can't escape!
+Dialogue: 0,0:41:54.00,0:41:55.62,Default,,0,0,0,,Judo! Open up the entrance!
+Dialogue: 0,0:41:56.00,0:41:57.21,Default,,0,0,0,,Oh no Dont do it!
+Dialogue: 0,0:42:00.25,0:42:01.96,Default,,0,0,0,,Oh no! It's too late!
+Dialogue: 0,0:42:02.01,0:42:03.22,Default,,0,0,0,,D...Doraemon!
+Dialogue: 0,0:42:09.01,0:42:11.31,Default,,0,0,0,,We have to run, it's going to explode!
+Dialogue: 0,0:42:28.95,0:42:29.83,Default,,0,0,0,,Doraemon...
+Dialogue: 0,0:42:31.29,0:42:33.50,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:42:33.95,0:42:35.41,Default,,0,0,0,,Over here...
+Dialogue: 0,0:42:35.46,0:42:36.16,Default,,0,0,0,,Where??
+Dialogue: 0,0:42:37.71,0:42:38.83,Default,,0,0,0,,Are you okay, Doraemon?
+Dialogue: 0,0:42:39.21,0:42:41.17,Default,,0,0,0,,Get me out, get me...
+Dialogue: 0,0:42:43.05,0:42:45.17,Default,,0,0,0,,What was that explosion just now?
+Dialogue: 0,0:42:45.72,0:42:46.76,Default,,0,0,0,,Dimensional Rip!
+Dialogue: 0,0:42:46.97,0:42:49.43,Default,,0,0,0,,It tried to tear open the\Ndifferent dimensions
+Dialogue: 0,0:42:49.72,0:42:51.60,Default,,0,0,0,,beyond its limit, so it
+Dialogue: 0,0:42:51.81,0:42:53.27,Default,,0,0,0,,caused an explosion!
+Dialogue: 0,0:42:53.31,0:42:56.10,Default,,0,0,0,,So they're locked in the Mirror World?
+Dialogue: 0,0:42:56.89,0:42:57.94,Default,,0,0,0,,No doubt.
+Dialogue: 0,0:42:58.56,0:43:02.36,Default,,0,0,0,,So those pesky robots can't\Nchase us anymore?
+Dialogue: 0,0:43:02.40,0:43:03.61,Default,,0,0,0,,Exactly!
+Dialogue: 0,0:43:03.73,0:43:04.78,Default,,0,0,0,,Which means...
+Dialogue: 0,0:43:05.24,0:43:07.36,Default,,0,0,0,,The Earth is saved!
+Dialogue: 0,0:43:11.74,0:43:12.95,Default,,0,0,0,,It's almost sunrise!
+Dialogue: 0,0:43:14.41,0:43:16.96,Default,,0,0,0,,I won't have time to sleep!
+Dialogue: 0,0:43:23.67,0:43:25.80,Default,,0,0,0,,The earthquake last night was crazy!
+Dialogue: 0,0:43:25.92,0:43:29.22,Default,,0,0,0,,I heard that a meteorite\Nhit the back mountain.
+Dialogue: 0,0:43:29.51,0:43:32.05,Default,,0,0,0,,There's a huge hole there now!
+Dialogue: 0,0:43:32.18,0:43:32.80,Default,,0,0,0,,Nobita!
+Dialogue: 0,0:43:34.43,0:43:35.56,Default,,0,0,0,,Nooobiii!
+Dialogue: 0,0:43:35.93,0:43:37.31,Default,,0,0,0,,Nobi! Wake up!
+Dialogue: 0,0:43:38.10,0:43:38.81,Default,,0,0,0,,Y...Yeees...
+Dialogue: 0,0:43:38.85,0:43:40.48,Default,,0,0,0,,Don't sleep in class!
+Dialogue: 0,0:43:40.69,0:43:44.07,Default,,0,0,0,,Well... I was saving the\NEarth last night, so...
+Dialogue: 0,0:43:44.19,0:43:45.15,Default,,0,0,0,,What??
+Dialogue: 0,0:43:46.28,0:43:47.49,Default,,0,0,0,,Stand outside!
+Dialogue: 0,0:43:47.61,0:43:48.57,Default,,0,0,0,,Yes sir...
+Dialogue: 0,0:44:02.63,0:44:03.92,Default,,0,0,0,,Wha? What??
+Dialogue: 0,0:44:05.96,0:44:07.67,Default,,0,0,0,,You're bothering the neighborhood!
+Dialogue: 0,0:44:08.30,0:44:11.26,Default,,0,0,0,,This is Zandacross' brain that\NNobita-kun mentioned!
+Dialogue: 0,0:44:11.55,0:44:12.51,Default,,0,0,0,,Wait! Ow...
+Dialogue: 0,0:44:12.55,0:44:13.68,Default,,0,0,0,,Ah, Dora-chan....
+Dialogue: 0,0:44:14.08,0:44:17.35,Default,,0,0,0,,This is yours, right? Do\Nsomething about it!
+Dialogue: 0,0:44:17.47,0:44:19.12,Default,,0,0,0,,Yes, ma'am.
+Dialogue: 0,0:44:19.14,0:44:20.35,Default,,0,0,0,,Goodness...
+Dialogue: 0,0:44:21.90,0:44:24.11,Default,,0,0,0,,Sounds like it's trying to say something...
+Dialogue: 0,0:44:24.40,0:44:25.19,Default,,0,0,0,,I know!
+Dialogue: 0,0:44:25.32,0:44:27.03,Default,,0,0,0,,Translation Gummy!
+Dialogue: 0,0:44:28.71,0:44:29.55,Default,,0,0,0,,Hey you!
+Dialogue: 0,0:44:29.57,0:44:32.11,Default,,0,0,0,,What did you do with my\Nbody?! Give it back!
+Dialogue: 0,0:44:32.32,0:44:33.62,Default,,0,0,0,,Don't bet on it!
+Dialogue: 0,0:44:33.74,0:44:36.28,Default,,0,0,0,,I won't let robots take over the Earth!
+Dialogue: 0,0:44:37.83,0:44:40.96,Default,,0,0,0,,Whatever the humans say, it's too late!
+Dialogue: 0,0:44:41.16,0:44:41.71,Default,,0,0,0,,What??
+Dialogue: 0,0:44:41.75,0:44:43.46,Default,,0,0,0,,I just got a message from the Robot Army:
+Dialogue: 0,0:44:43.75,0:44:48.21,Default,,0,0,0,,"Robot Army has left to reach the base\Non Earth based on its completion.
+Dialogue: 0,0:44:48.51,0:44:50.88,Default,,0,0,0,,Warping to the destination\Narrival will be immediate."
+Dialogue: 0,0:44:51.17,0:44:52.47,Default,,0,0,0,,So? Are you surprised?
+Dialogue: 0,0:45:03.77,0:45:06.31,Default,,0,0,0,,What the heck is Doraemon\Nlaughing about...
+Dialogue: 0,0:45:08.61,0:45:10.15,Default,,0,0,0,,The Robot Army is coming?!
+Dialogue: 0,0:45:10.36,0:45:11.07,Default,,0,0,0,,Yes!
+Dialogue: 0,0:45:11.70,0:45:12.57,Default,,0,0,0,,Let's run!
+Dialogue: 0,0:45:12.86,0:45:13.57,Default,,0,0,0,,Where?
+Dialogue: 0,0:45:13.95,0:45:15.01,Default,,0,0,0,,Mooom!
+Dialogue: 0,0:45:15.37,0:45:16.74,Default,,0,0,0,,An army of robots are coming!
+Dialogue: 0,0:45:16.78,0:45:18.16,Default,,0,0,0,,The Earth is going to be conquered!
+Dialogue: 0,0:45:18.20,0:45:19.58,Default,,0,0,0,,We have to act now!!
+Dialogue: 0,0:45:19.70,0:45:22.08,Default,,0,0,0,,I've always worried about this.
+Dialogue: 0,0:45:23.54,0:45:26.08,Default,,0,0,0,,You can't tell what's real and\Nmake believe because
+Dialogue: 0,0:45:26.13,0:45:28.17,Default,,0,0,0,,you've been watching too much TV!
+Dialogue: 0,0:45:28.30,0:45:29.76,Default,,0,0,0,,That's not it!
+Dialogue: 0,0:45:29.80,0:45:32.34,Default,,0,0,0,,Mom, listen to us! We're serious!
+Dialogue: 0,0:45:32.47,0:45:34.26,Default,,0,0,0,,That's enough!
+Dialogue: 0,0:45:35.28,0:45:36.03,Default,,0,0,0,,Hello?
+Dialogue: 0,0:45:36.05,0:45:36.85,Default,,0,0,0,,The police?
+Dialogue: 0,0:45:37.22,0:45:39.93,Default,,0,0,0,,It's true! It's not a prank! We're...
+Dialogue: 0,0:45:40.97,0:45:42.68,Default,,0,0,0,,They won't listen, what do we do?
+Dialogue: 0,0:45:42.73,0:45:43.94,Default,,0,0,0,,The army!
+Dialogue: 0,0:45:43.98,0:45:44.69,Default,,0,0,0,,Prime Minister!
+Dialogue: 0,0:45:44.73,0:45:45.77,Default,,0,0,0,,And um...
+Dialogue: 0,0:45:45.81,0:45:47.69,Default,,0,0,0,,Children's Support Center!
+Dialogue: 0,0:45:48.15,0:45:48.94,Default,,0,0,0,,I'm telling the truth...
+Dialogue: 0,0:45:49.23,0:45:51.53,Default,,0,0,0,,They're already on their way to Earth!
+Dialogue: 0,0:45:51.70,0:45:53.05,Default,,0,0,0,,Hello? Hello?
+Dialogue: 0,0:45:53.07,0:45:56.11,Default,,0,0,0,,I'm Doraemon of Japan.\NYou don't understand?
+Dialogue: 0,0:45:56.24,0:46:00.95,Default,,0,0,0,,The Prime Minister's not there?\NPlease get someone to find him!
+Dialogue: 0,0:46:00.99,0:46:04.96,Default,,0,0,0,,Please, listen to me for a second!\NListen, just...Please!
+Dialogue: 0,0:46:06.42,0:46:07.88,Default,,0,0,0,,No one believes us...
+Dialogue: 0,0:46:08.00,0:46:11.38,Default,,0,0,0,,No one will, except for the people\Nwatching this movie.
+Dialogue: 0,0:46:12.09,0:46:12.96,Default,,0,0,0,,That's not true!
+Dialogue: 0,0:46:13.42,0:46:14.98,Default,,0,0,0,,Gian and Suneo would!
+Dialogue: 0,0:46:15.01,0:46:16.89,Default,,0,0,0,,They're pretty gullible to begin with.
+Dialogue: 0,0:46:16.93,0:46:18.97,Default,,0,0,0,,Things will turn up if we tell them!
+Dialogue: 0,0:46:19.26,0:46:21.31,Default,,0,0,0,,Right, they might be helpful in some way!
+Dialogue: 0,0:46:21.60,0:46:23.23,Default,,0,0,0,,Master Suneo is currently absent.
+Dialogue: 0,0:46:24.10,0:46:25.14,Default,,0,0,0,,It's important.
+Dialogue: 0,0:46:25.44,0:46:26.23,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:46:28.19,0:46:30.57,Default,,0,0,0,,He installed a tongue to mock me.
+Dialogue: 0,0:46:30.69,0:46:32.07,Default,,0,0,0,,That's Suneo alright.
+Dialogue: 0,0:46:32.19,0:46:33.90,Default,,0,0,0,,Alright, I have a riddle.
+Dialogue: 0,0:46:34.11,0:46:36.82,Default,,0,0,0,,Can you tell me where he\Nis if you get it wrong?
+Dialogue: 0,0:46:36.86,0:46:38.07,Default,,0,0,0,,Fine by me!
+Dialogue: 0,0:46:38.94,0:46:42.15,Default,,0,0,0,,Oozaru and Kozaru. Who\Nwould win in a fight?
+Dialogue: 0,0:46:38.94,0:46:42.15,translator note,,0,0,0,,("Oozaru" = Adult Monkey. "Kozaru" = Baby Monkey)
+Dialogue: 0,0:46:42.79,0:46:44.16,Default,,0,0,0,,Of course Oozaru!
+Dialogue: 0,0:46:44.45,0:46:45.16,Default,,0,0,0,,Wait...
+Dialogue: 0,0:46:45.37,0:46:46.67,Default,,0,0,0,,I won't be tricked this time!
+Dialogue: 0,0:46:48.79,0:46:49.42,Default,,0,0,0,,Kozaru!
+Dialogue: 0,0:46:49.79,0:46:50.59,Default,,0,0,0,,Wrooong!
+Dialogue: 0,0:46:50.71,0:46:52.67,Default,,0,0,0,,Zaru don't fight!
+Dialogue: 0,0:46:50.71,0:46:52.67,translator note,,0,0,0,,(Zaru = Draining Basket)
+Dialogue: 0,0:46:56.47,0:46:58.34,Default,,0,0,0,,Thanks for your cooperation!
+Dialogue: 0,0:46:58.64,0:47:00.60,Default,,0,0,0,,Re...Re...Really?!
+Dialogue: 0,0:47:00.68,0:47:01.28,Default,,0,0,0,,What to do?!
+Dialogue: 0,0:47:01.30,0:47:02.18,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:47:02.29,0:47:03.20,Default,,0,0,0,,This is bad!
+Dialogue: 0,0:47:03.22,0:47:04.52,Default,,0,0,0,,This is really bad!
+Dialogue: 0,0:47:04.56,0:47:07.77,Default,,0,0,0,,They believe us... They\Nreally are our friends!
+Dialogue: 0,0:47:07.89,0:47:10.77,Default,,0,0,0,,I'll defeat the bad robots!\NLeave them to me!
+Dialogue: 0,0:47:12.73,0:47:14.19,Default,,0,0,0,,Thanks for your thoughts, but...
+Dialogue: 0,0:47:14.48,0:47:16.44,Default,,0,0,0,,We need a stronger ally.
+Dialogue: 0,0:47:16.53,0:47:17.45,Default,,0,0,0,,How's this?
+Dialogue: 0,0:47:17.65,0:47:20.03,Default,,0,0,0,,What if we rebuild Zander-thing's brain
+Dialogue: 0,0:47:20.24,0:47:21.54,Default,,0,0,0,,and make it ours?
+Dialogue: 0,0:47:23.41,0:47:25.79,Default,,0,0,0,,Master Suneo, the genius! Japan's best!
+Dialogue: 0,0:47:26.75,0:47:28.62,Default,,0,0,0,,Yeah, I think it'll work!
+Dialogue: 0,0:47:29.00,0:47:30.54,Default,,0,0,0,,Alright! Let's do it!
+Dialogue: 0,0:47:30.92,0:47:32.71,Default,,0,0,0,,So there you are, you humans!
+Dialogue: 0,0:47:33.09,0:47:35.13,Default,,0,0,0,,Come and kill me if you can!
+Dialogue: 0,0:47:35.84,0:47:37.22,Default,,0,0,0,,This is it.
+Dialogue: 0,0:47:37.42,0:47:39.05,Default,,0,0,0,,Are these your dumb friends?!
+Dialogue: 0,0:47:39.08,0:47:40.72,Default,,0,0,0,,Mind yourself!
+Dialogue: 0,0:47:41.26,0:47:43.22,Default,,0,0,0,,Shut up! Settle down!
+Dialogue: 0,0:47:44.10,0:47:44.97,Default,,0,0,0,,Doraemon! Come on!
+Dialogue: 0,0:47:45.10,0:47:45.81,Default,,0,0,0,,OK!
+Dialogue: 0,0:47:46.77,0:47:48.14,Default,,0,0,0,,What are you doing?!
+Dialogue: 0,0:47:49.85,0:47:51.65,Default,,0,0,0,,I've never seen anything like this!
+Dialogue: 0,0:47:52.86,0:47:55.57,Default,,0,0,0,,What if you change it to something\Nyou've seen before?
+Dialogue: 0,0:47:55.61,0:47:57.65,Default,,0,0,0,,Exactly! Let's try it!
+Dialogue: 0,0:48:00.61,0:48:02.32,Default,,0,0,0,,I told you to be quiet!
+Dialogue: 0,0:48:02.45,0:48:03.74,Default,,0,0,0,,Here, hold him down!
+Dialogue: 0,0:48:08.96,0:48:09.92,Default,,0,0,0,,It's finished!
+Dialogue: 0,0:48:10.46,0:48:13.34,Default,,0,0,0,,Zandercross is in the Mirror\NWorld, so how are we...?
+Dialogue: 0,0:48:13.63,0:48:15.17,Default,,0,0,0,,We'll make a new entrance.
+Dialogue: 0,0:48:15.38,0:48:17.76,Default,,0,0,0,,Look for flat, mirror-like surfaces.
+Dialogue: 0,0:48:18.05,0:48:19.01,Default,,0,0,0,,What about that river?
+Dialogue: 0,0:48:19.05,0:48:21.09,Default,,0,0,0,,It's no use if the water's moving.
+Dialogue: 0,0:48:21.22,0:48:22.51,Default,,0,0,0,,Well, there's this one place...
+Dialogue: 0,0:48:22.89,0:48:23.76,Default,,0,0,0,,Where??
+Dialogue: 0,0:48:26.97,0:48:28.60,Default,,0,0,0,,Shizuka-chan's bathtub!
+Dialogue: 0,0:48:28.64,0:48:30.02,Default,,0,0,0,,I thought so.
+Dialogue: 0,0:48:30.14,0:48:31.77,Default,,0,0,0,,Nobita as always.
+Dialogue: 0,0:48:31.98,0:48:33.61,Default,,0,0,0,,Shouldn't we tell her that...
+Dialogue: 0,0:48:33.73,0:48:34.44,Default,,0,0,0,,No!
+Dialogue: 0,0:48:34.48,0:48:37.61,Default,,0,0,0,,I don't want to involve a girl\Nin this. It's too dangerous!
+Dialogue: 0,0:48:37.65,0:48:39.03,Default,,0,0,0,,Let's just go ourselves.
+Dialogue: 0,0:48:43.41,0:48:44.87,Default,,0,0,0,,Whoa! It became a mirror!
+Dialogue: 0,0:48:44.99,0:48:48.04,Default,,0,0,0,,Alright, let's go!
+Dialogue: 0,0:48:49.91,0:48:50.96,Default,,0,0,0,,This is amazing!
+Dialogue: 0,0:48:51.00,0:48:54.88,Default,,0,0,0,,Everything's backwards, but otherwise\Nan identical world to our's!
+Dialogue: 0,0:48:55.17,0:48:55.71,Default,,0,0,0,,Hey!
+Dialogue: 0,0:48:55.92,0:48:58.88,Default,,0,0,0,,Nobita! You kept this fun\Nworld from us, huh?
+Dialogue: 0,0:48:59.26,0:49:00.05,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:49:00.26,0:49:02.38,Default,,0,0,0,,Come on, we have to get\Nto the back mountain!
+Dialogue: 0,0:49:03.84,0:49:05.57,Default,,0,0,0,,Okay let's go!
+Dialogue: 0,0:49:05.68,0:49:06.30,Default,,0,0,0,,Alright!
+Dialogue: 0,0:49:13.94,0:49:14.81,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:49:15.77,0:49:17.82,Default,,0,0,0,,There are robots patrolling!
+Dialogue: 0,0:49:19.11,0:49:20.65,Default,,0,0,0,,I'm sc...scared!
+Dialogue: 0,0:49:23.95,0:49:26.32,Default,,0,0,0,,Micross! Quiet, don't make any noise!
+Dialogue: 0,0:49:26.37,0:49:27.99,Default,,0,0,0,,But...I'm scared! Scared!
+Dialogue: 0,0:49:32.37,0:49:34.00,Default,,0,0,0,,Oh no! It's coming here!
+Dialogue: 0,0:49:50.81,0:49:51.60,Default,,0,0,0,,But why?
+Dialogue: 0,0:49:51.89,0:49:55.19,Default,,0,0,0,,I see! He thought that Micross was an ally!
+Dialogue: 0,0:49:55.81,0:49:56.77,Default,,0,0,0,,Let's be careful!
+Dialogue: 0,0:49:58.15,0:49:59.27,Default,,0,0,0,,Micross...?
+Dialogue: 0,0:50:02.82,0:50:03.95,Default,,0,0,0,,I wonder if it's warm enough.
+Dialogue: 0,0:50:06.07,0:50:08.12,Default,,0,0,0,,Perfect! Time for a bath!
+Dialogue: 0,0:50:13.07,0:50:14.14,Default,,0,0,0,,Mirror World?
+Dialogue: 0,0:50:15.25,0:50:16.29,Default,,0,0,0,,Here it is!
+Dialogue: 0,0:50:16.58,0:50:17.54,Default,,0,0,0,,It's huge!
+Dialogue: 0,0:50:23.17,0:50:26.47,Default,,0,0,0,,Seems that the Dimensional\NRip was worse on this side
+Dialogue: 0,0:50:27.34,0:50:29.14,Default,,0,0,0,,Let's install the brain now!
+Dialogue: 0,0:50:30.01,0:50:32.14,Default,,0,0,0,,How terrible, they didn't even ask!
+Dialogue: 0,0:50:32.77,0:50:34.89,Default,,0,0,0,,Where are Nobita-san and the others?
+Dialogue: 0,0:50:36.10,0:50:36.81,Default,,0,0,0,,Oh?
+Dialogue: 0,0:50:37.27,0:50:38.06,Default,,0,0,0,,Nobita-san?
+Dialogue: 0,0:50:46.28,0:50:47.41,Default,,0,0,0,,Footsteps...
+Dialogue: 0,0:50:51.70,0:50:53.08,Default,,0,0,0,,Someone, help!!
+Dialogue: 0,0:50:53.12,0:50:54.75,Default,,0,0,0,,Someooone!!
+Dialogue: 0,0:50:55.71,0:50:56.83,Default,,0,0,0,,Someone, come!
+Dialogue: 0,0:50:57.04,0:50:58.67,Default,,0,0,0,,Waaait!
+Dialogue: 0,0:50:59.38,0:51:01.00,Default,,0,0,0,,Oh,its you, Micross!
+Dialogue: 0,0:51:01.13,0:51:02.75,Default,,0,0,0,,Wait, I'm scared!
+Dialogue: 0,0:51:02.80,0:51:04.51,Default,,0,0,0,,You can talk now?
+Dialogue: 0,0:51:04.88,0:51:05.76,Default,,0,0,0,,Where is everyone?
+Dialogue: 0,0:51:06.13,0:51:10.01,Default,,0,0,0,,The back mountain. I'm too scared,\Nso Shizuka-san, let's go back.
+Dialogue: 0,0:51:10.72,0:51:12.85,Default,,0,0,0,,And you call yourself a robot?
+Dialogue: 0,0:51:13.31,0:51:15.77,Default,,0,0,0,,But... Scary things are scary...
+Dialogue: 0,0:51:20.81,0:51:21.61,Default,,0,0,0,,It's moving!
+Dialogue: 0,0:51:24.57,0:51:27.20,Default,,0,0,0,,Is it really on our side now?
+Dialogue: 0,0:51:27.32,0:51:28.11,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:51:29.82,0:51:30.87,Default,,0,0,0,,It's looking this way!
+Dialogue: 0,0:51:34.24,0:51:35.54,Default,,0,0,0,,Wha, what, what??
+Dialogue: 0,0:51:38.41,0:51:39.62,Default,,0,0,0,,We're safe!
+Dialogue: 0,0:51:39.67,0:51:40.29,Default,,0,0,0,,Let's get on!
+Dialogue: 0,0:51:40.83,0:51:41.63,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:51:50.09,0:51:51.80,Default,,0,0,0,,We have a powerful ally now!
+Dialogue: 0,0:51:52.10,0:51:53.72,Default,,0,0,0,,Robots, come if you dare!
+Dialogue: 0,0:51:54.35,0:51:58.73,Default,,0,0,0,,Why don't we destroy some robots\Nbefore the Robot Army arrives?
+Dialogue: 0,0:51:58.85,0:52:00.65,Default,,0,0,0,,Sounds good! Let's do it!
+Dialogue: 0,0:52:10.03,0:52:11.16,Default,,0,0,0,,What's that sound?
+Dialogue: 0,0:52:11.70,0:52:13.41,Default,,0,0,0,,Let's go, this place is scary!
+Dialogue: 0,0:52:14.20,0:52:15.24,Default,,0,0,0,,Nobita-san!
+Dialogue: 0,0:52:15.29,0:52:17.00,Default,,0,0,0,,Young master Suneo!
+Dialogue: 0,0:52:17.12,0:52:19.16,Default,,0,0,0,,What exactly happened?
+Dialogue: 0,0:52:20.54,0:52:21.83,Default,,0,0,0,,Nobita-san!
+Dialogue: 0,0:52:22.54,0:52:23.92,Default,,0,0,0,,Where did you go?
+Dialogue: 0,0:52:25.55,0:52:27.09,Default,,0,0,0,,Nobita-saaan!
+Dialogue: 0,0:52:27.55,0:52:29.34,Default,,0,0,0,,Shizuka-san, wait!
+Dialogue: 0,0:52:37.22,0:52:37.93,Default,,0,0,0,,Micross!
+Dialogue: 0,0:52:38.14,0:52:39.18,Default,,0,0,0,,Hurry, help her!
+Dialogue: 0,0:52:39.23,0:52:39.85,Default,,0,0,0,,Gotcha!
+Dialogue: 0,0:52:42.23,0:52:43.19,Default,,0,0,0,,Who is it...?
+Dialogue: 0,0:52:45.90,0:52:47.19,Default,,0,0,0,,It's a girl!
+Dialogue: 0,0:52:50.24,0:52:52.45,Default,,0,0,0,,She's hurt, we have to help her!
+Dialogue: 0,0:53:00.16,0:53:00.96,Default,,0,0,0,,A robot!
+Dialogue: 0,0:53:03.58,0:53:04.88,Default,,0,0,0,,Micross!!
+Dialogue: 0,0:53:05.59,0:53:06.46,Default,,0,0,0,,You saw it!
+Dialogue: 0,0:53:16.93,0:53:18.81,Default,,0,0,0,,We haven't found one robot.
+Dialogue: 0,0:53:18.93,0:53:20.39,Default,,0,0,0,,What a bummer!
+Dialogue: 0,0:53:20.77,0:53:24.56,Default,,0,0,0,,I see! The robots are roaming\Nthe city looking for another
+Dialogue: 0,0:53:24.85,0:53:26.81,Default,,0,0,0,,portal to the Mirror World
+Dialogue: 0,0:53:27.36,0:53:29.48,Default,,0,0,0,,Come quick, hurry up!
+Dialogue: 0,0:53:29.61,0:53:30.57,Default,,0,0,0,,What is it?
+Dialogue: 0,0:53:31.11,0:53:33.82,Default,,0,0,0,,{\i1}Lilulu...Respond... Lilulu...Respond...
+Dialogue: 0,0:53:34.53,0:53:35.99,Default,,0,0,0,,{\i1}Lilulu! Respond!
+Dialogue: 0,0:53:39.20,0:53:39.91,Default,,0,0,0,,{\i1}Lilulu!
+Dialogue: 0,0:53:40.29,0:53:42.50,Default,,0,0,0,,{\i1}The army has left Mechatopia.
+Dialogue: 0,0:53:42.96,0:53:44.83,Default,,0,0,0,,{\i1}We're scheduled to arrive tomorrow night.
+Dialogue: 0,0:53:45.38,0:53:46.00,Default,,0,0,0,,{\i1}Lilulu!
+Dialogue: 0,0:53:46.29,0:53:47.59,Default,,0,0,0,,Tomorrow night??
+Dialogue: 0,0:53:47.79,0:53:51.09,Default,,0,0,0,,Tomorrow is way too sudden.\Nit's ridiculous!
+Dialogue: 0,0:53:51.13,0:53:54.76,Default,,0,0,0,,Why can't you come later,\Nyou're so unthoughtful!
+Dialogue: 0,0:53:54.88,0:53:56.51,Default,,0,0,0,,Everyone! Stop panicking!
+Dialogue: 0,0:53:57.47,0:53:59.68,Default,,0,0,0,,We knew that the army was coming!
+Dialogue: 0,0:53:59.72,0:54:00.68,Default,,0,0,0,,Gian...
+Dialogue: 0,0:54:02.89,0:54:04.60,Default,,0,0,0,,Do you have a good idea?
+Dialogue: 0,0:54:04.73,0:54:05.35,Default,,0,0,0,,No...
+Dialogue: 0,0:54:05.90,0:54:06.60,Default,,0,0,0,,Uh oh...
+Dialogue: 0,0:54:06.65,0:54:07.29,Default,,0,0,0,,Gian!
+Dialogue: 0,0:54:07.31,0:54:08.27,Default,,0,0,0,,{\i1}Respond!
+Dialogue: 0,0:54:08.90,0:54:09.44,Default,,0,0,0,,{\i1}Lilulu!
+Dialogue: 0,0:54:09.73,0:54:10.78,Default,,0,0,0,,{\i1}What's the matter?
+Dialogue: 0,0:54:11.07,0:54:12.19,Default,,0,0,0,,{\i1}Was there an accident?
+Dialogue: 0,0:54:12.65,0:54:16.95,Default,,0,0,0,,{\i1}Did you forget your job to safely\Nlead the Robot Army to Earth?
+Dialogue: 0,0:54:17.66,0:54:18.20,Default,,0,0,0,,{\i1}Lilulu!
+Dialogue: 0,0:54:18.41,0:54:19.20,Default,,0,0,0,,{\i1}Respond!
+Dialogue: 0,0:54:19.58,0:54:22.29,Default,,0,0,0,,Shut up! Lilulu's not here!
+Dialogue: 0,0:54:22.41,0:54:23.20,Default,,0,0,0,,That's it!
+Dialogue: 0,0:54:23.66,0:54:25.62,Default,,0,0,0,,I'm not sure where Lilulu is, but
+Dialogue: 0,0:54:26.00,0:54:28.21,Default,,0,0,0,,we can't let her in this room!
+Dialogue: 0,0:54:28.67,0:54:30.55,Default,,0,0,0,,Theyill be unsure on what to do
+Dialogue: 0,0:54:30.59,0:54:32.55,Default,,0,0,0,,when they first arrive on Earth.
+Dialogue: 0,0:54:32.76,0:54:33.88,Default,,0,0,0,,That's when we'll attack!
+Dialogue: 0,0:54:34.34,0:54:36.47,Default,,0,0,0,,We can't let Lilulu contact them!
+Dialogue: 0,0:54:37.18,0:54:39.14,Default,,0,0,0,,But before that, the robots...
+Dialogue: 0,0:54:41.35,0:54:42.64,Default,,0,0,0,,The robots are back!
+Dialogue: 0,0:54:42.93,0:54:44.23,Default,,0,0,0,,Don't let them in the base!
+Dialogue: 0,0:54:49.31,0:54:51.23,Default,,0,0,0,,So you guys finally show up!
+Dialogue: 0,0:55:02.04,0:55:04.41,Default,,0,0,0,,We're lucky that these aren't\Nbuilt for battle, but...
+Dialogue: 0,0:55:04.79,0:55:06.75,Default,,0,0,0,,...there's so many, they keep coming!
+Dialogue: 0,0:55:07.54,0:55:09.42,Default,,0,0,0,,Will the Air Cannon's energy last?
+Dialogue: 0,0:55:10.54,0:55:11.42,Default,,0,0,0,,I don't know!
+Dialogue: 0,0:55:13.13,0:55:14.67,Default,,0,0,0,,Do, Doraemon!
+Dialogue: 0,0:55:16.47,0:55:17.26,Default,,0,0,0,,Nobita-kun!
+Dialogue: 0,0:55:17.38,0:55:19.34,Default,,0,0,0,,Heeelp!
+Dialogue: 0,0:55:20.72,0:55:21.76,Default,,0,0,0,,Zandacross!
+Dialogue: 0,0:55:21.89,0:55:24.02,Default,,0,0,0,,Right, we have a strong ally!
+Dialogue: 0,0:55:24.06,0:55:25.02,Default,,0,0,0,,I forgot!
+Dialogue: 0,0:55:25.56,0:55:26.60,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:55:28.73,0:55:31.61,Default,,0,0,0,,Alright, let's drive those\Nrobots out of here!
+Dialogue: 0,0:55:32.07,0:55:32.77,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:55:35.57,0:55:36.94,Default,,0,0,0,,L, Let go!
+Dialogue: 0,0:55:37.15,0:55:38.86,Default,,0,0,0,,Let me go!!
+Dialogue: 0,0:55:40.32,0:55:42.62,Default,,0,0,0,,Why are you doing this?
+Dialogue: 0,0:55:42.91,0:55:46.45,Default,,0,0,0,,I can't allow humans to\Nknow that I'm a robot...
+Dialogue: 0,0:55:48.66,0:55:49.87,Default,,0,0,0,,Micross!!
+Dialogue: 0,0:55:54.25,0:55:55.13,Default,,0,0,0,,Why you!!
+Dialogue: 0,0:55:59.93,0:56:00.89,Default,,0,0,0,,I did it!!
+Dialogue: 0,0:56:01.26,0:56:03.30,Default,,0,0,0,,I saved Shizuka-san!
+Dialogue: 0,0:56:03.68,0:56:06.39,Default,,0,0,0,,Micross, robot of justice, is strong!
+Dialogue: 0,0:56:09.85,0:56:10.48,Default,,0,0,0,,Micross...
+Dialogue: 0,0:56:10.69,0:56:12.81,Default,,0,0,0,,Help me by taking her to my house!
+Dialogue: 0,0:56:13.02,0:56:13.65,Default,,0,0,0,,Eh?
+Dialogue: 0,0:56:13.86,0:56:14.65,Default,,0,0,0,,Why?
+Dialogue: 0,0:56:14.77,0:56:15.73,Default,,0,0,0,,Are you going to repair her?
+Dialogue: 0,0:56:16.78,0:56:17.65,Default,,0,0,0,,Shizuka-san!
+Dialogue: 0,0:56:18.03,0:56:19.82,Default,,0,0,0,,She is a bad robot!
+Dialogue: 0,0:56:20.36,0:56:22.07,Default,,0,0,0,,I don't think that she's bad...
+Dialogue: 0,0:56:22.45,0:56:23.83,Default,,0,0,0,,She's probably malfunctioning.
+Dialogue: 0,0:56:24.20,0:56:25.74,Default,,0,0,0,,I wonder if we can fix her...
+Dialogue: 0,0:56:26.62,0:56:27.50,Default,,0,0,0,,Micross...
+Dialogue: 0,0:56:27.95,0:56:30.83,Default,,0,0,0,,...how should I treat wounds on a robot?
+Dialogue: 0,0:56:31.01,0:56:31.70,Default,,0,0,0,,Don't know.
+Dialogue: 0,0:56:31.72,0:56:32.67,Default,,0,0,0,,Don't know?
+Dialogue: 0,0:56:34.63,0:56:36.44,Default,,0,0,0,,Maybe it's them!
+Dialogue: 0,0:56:39.13,0:56:40.26,Default,,0,0,0,,Nobita-san, where are you?
+Dialogue: 0,0:56:41.47,0:56:42.84,Default,,0,0,0,,Oh, in here!
+Dialogue: 0,0:56:43.14,0:56:43.76,Default,,0,0,0,,Nobi...
+Dialogue: 0,0:56:59.82,0:57:00.78,Default,,0,0,0,,Shizuka-chan!
+Dialogue: 0,0:57:02.49,0:57:03.28,Default,,0,0,0,,Nobita-san!
+Dialogue: 0,0:57:04.16,0:57:05.37,Default,,0,0,0,,Shizuka-chan!!
+Dialogue: 0,0:57:08.16,0:57:09.70,Default,,0,0,0,,I'm so glad, Nobita-san!
+Dialogue: 0,0:57:10.00,0:57:11.04,Default,,0,0,0,,I was so scared...
+Dialogue: 0,0:57:11.16,0:57:12.96,Default,,0,0,0,,I... I didn't know you were here!
+Dialogue: 0,0:57:13.00,0:57:15.46,Default,,0,0,0,,Found them! Nobita, hurry up!
+Dialogue: 0,0:57:15.50,0:57:16.96,Default,,0,0,0,,Man, this is the good part!
+Dialogue: 0,0:57:17.42,0:57:18.80,Default,,0,0,0,,I'll be back. Stay here!
+Dialogue: 0,0:57:24.09,0:57:26.30,Default,,0,0,0,,Looks like that was the last one.
+Dialogue: 0,0:57:27.35,0:57:29.56,Default,,0,0,0,,They're no match for me!
+Dialogue: 0,0:57:29.68,0:57:30.89,Default,,0,0,0,,Where's Doraemon?
+Dialogue: 0,0:57:31.02,0:57:32.56,Default,,0,0,0,,He was here just now...
+Dialogue: 0,0:57:35.61,0:57:38.40,Default,,0,0,0,,Draw the Metal Detector Chalk, and...
+Dialogue: 0,0:57:38.94,0:57:42.65,Default,,0,0,0,,A loud noise will sound when\Na robot crosses this line.
+Dialogue: 0,0:57:43.03,0:57:46.32,Default,,0,0,0,,The whole county and the back\Nmountain's covered for now.
+Dialogue: 0,0:57:46.37,0:57:47.66,Default,,0,0,0,,Heeey, Doraemon!
+Dialogue: 0,0:57:47.78,0:57:48.58,Default,,0,0,0,,Doraemon!
+Dialogue: 0,0:57:51.29,0:57:52.83,Default,,0,0,0,,Shizuka-chan's here?
+Dialogue: 0,0:57:53.21,0:57:54.75,Default,,0,0,0,,Should have told us sooner!
+Dialogue: 0,0:57:55.71,0:57:57.17,Default,,0,0,0,,Lilulu is a robot??
+Dialogue: 0,0:57:57.54,0:57:59.42,Default,,0,0,0,,Yes, and she's really hurt!
+Dialogue: 0,0:57:59.63,0:58:01.51,Default,,0,0,0,,So she's about to break?
+Dialogue: 0,0:58:01.96,0:58:03.17,Default,,0,0,0,,Let's break her now!
+Dialogue: 0,0:58:03.30,0:58:04.76,Default,,0,0,0,,That's too cruel!
+Dialogue: 0,0:58:05.13,0:58:07.76,Default,,0,0,0,,But she's trying to take over the Earth!
+Dialogue: 0,0:58:08.22,0:58:10.01,Default,,0,0,0,,But, breaking her is...
+Dialogue: 0,0:58:10.31,0:58:11.68,Default,,0,0,0,,Alright! Let's fix her!
+Dialogue: 0,0:58:12.56,0:58:14.19,Default,,0,0,0,,She might be able to tell us
+Dialogue: 0,0:58:14.23,0:58:16.35,Default,,0,0,0,,something about the Robot Army.
+Dialogue: 0,0:58:14.92,0:58:16.39,Default,,0,0,0,,- Exactly!
+Dialogue: 0,0:58:16.81,0:58:18.86,Default,,0,0,0,,Mecha Medicine Box!
+Dialogue: 0,0:58:19.23,0:58:21.94,Default,,0,0,0,,It takes time,  but like\Nhuman medicine it can
+Dialogue: 0,0:58:21.98,0:58:23.86,Default,,0,0,0,,renew broken parts just by applying it
+Dialogue: 0,0:58:23.99,0:58:25.86,Default,,0,0,0,,on the damaged surface.
+Dialogue: 0,0:58:26.74,0:58:28.70,Default,,0,0,0,,Okay then, please leave the room.
+Dialogue: 0,0:58:29.08,0:58:31.12,Default,,0,0,0,,She may be a robot, but she is a girl.
+Dialogue: 0,0:58:31.74,0:58:33.96,Default,,0,0,0,,We'll prepare dinner!
+Dialogue: 0,0:58:34.91,0:58:35.96,Default,,0,0,0,,You too, Micross!
+Dialogue: 0,0:58:36.42,0:58:39.79,Default,,0,0,0,,Me.. too...? Am I... Male?
+Dialogue: 0,0:58:43.01,0:58:43.80,Default,,0,0,0,,First...
+Dialogue: 0,0:58:44.01,0:58:45.88,Default,,0,0,0,,I have to clean the dirt off her body.
+Dialogue: 0,0:58:48.76,0:58:50.97,Default,,0,0,0,,She looks exactly like a human!
+Dialogue: 0,0:58:51.76,0:58:54.39,Default,,0,0,0,,I guess so that she won't\Nstand out as a spy.
+Dialogue: 0,0:58:57.77,0:59:00.31,Default,,0,0,0,,"First, apply liberally on broken area.
+Dialogue: 0,0:59:01.27,0:59:04.74,Default,,0,0,0,,Apply Pla Patch and wrap\Nwith Poly Bandage."
+Dialogue: 0,0:59:11.76,0:59:18.80,InsertRO,,0,0,0,,Boku wa koko ni iru kimi no poketto ni
+Dialogue: 0,0:59:11.76,0:59:18.80,InsertEN,,0,0,0,,I'm here inside your pocket
+Dialogue: 0,0:59:19.15,0:59:26.06,InsertRO,,0,0,0,,Kimi to issho ni tabi suru tame ni
+Dialogue: 0,0:59:19.15,0:59:26.06,InsertEN,,0,0,0,,Here to accompany you on your travels.
+Dialogue: 0,0:59:26.50,0:59:33.38,InsertRO,,0,0,0,,Matte i ta n da yo kizui te kureru made
+Dialogue: 0,0:59:26.50,0:59:33.38,InsertEN,,0,0,0,,I was waiting for you to realize
+Dialogue: 0,0:59:33.47,0:59:41.03,InsertRO,,0,0,0,,Kimi ga yume ni mi ta mono wa nani daro u
+Dialogue: 0,0:59:33.47,0:59:41.03,InsertEN,,0,0,0,,what exactly you saw on your dreams
+Dialogue: 0,0:59:41.76,0:59:45.19,InsertRO,,0,0,0,,Ima kara soko e futari de iko u
+Dialogue: 0,0:59:41.76,0:59:45.19,InsertEN,,0,0,0,,Let's go there together right now!
+Dialogue: 0,0:59:45.23,0:59:50.24,InsertRO,,0,0,0,,Tottemo tōku te chikai sekai da yo
+Dialogue: 0,0:59:45.23,0:59:50.24,InsertEN,,0,0,0,,It's a far-off world, but it's within our grasps.
+Dialogue: 0,0:59:50.37,0:59:57.79,InsertRO,,0,0,0,,Poketto no naka ni mo sora ga hirogari
+Dialogue: 0,0:59:50.37,0:59:57.79,InsertEN,,0,0,0,,Even inside my pocket, there's a big, wide sky.
+Dialogue: 0,0:59:58.30,1:00:05.50,InsertRO,,0,0,0,,Poketto no naka ni mo kumo ga nagareru
+Dialogue: 0,0:59:58.30,1:00:05.50,InsertEN,,0,0,0,,Even inside my pocket, the clouds go drifting by.
+Dialogue: 0,1:00:05.72,1:00:12.88,InsertRO,,0,0,0,,Konna suteki na sekai ga aru n da yo
+Dialogue: 0,1:00:05.72,1:00:12.88,InsertEN,,0,0,0,,There's a wonderful world just like this out there.
+Dialogue: 0,1:00:13.11,1:00:20.02,InsertRO,,0,0,0,,Boku to kimi ga tabi suru sekai
+Dialogue: 0,1:00:13.11,1:00:20.02,InsertEN,,0,0,0,,It's a world that you and I traverse together.
+Dialogue: 0,0:59:33.47,0:59:36.93,Default,,0,0,0,,This world was made when\Nwe made the Mirror World
+Dialogue: 0,0:59:37.14,0:59:38.77,Default,,0,0,0,,So we can do anything we want!
+Dialogue: 0,0:59:39.06,0:59:41.52,Default,,0,0,0,,Instant Ramen and Instant Curry...
+Dialogue: 0,0:59:41.73,0:59:44.19,Default,,0,0,0,,Fried Rice, Doria, Hamburger,\NInstant Coffee...
+Dialogue: 0,0:59:44.43,0:59:46.94,Default,,0,0,0,,I always wanted to eat a ham whole!
+Dialogue: 0,0:59:46.99,0:59:49.88,Default,,0,0,0,,This is good meat, this'll make great steak!
+Dialogue: 0,1:00:02.67,1:00:04.46,Default,,0,0,0,,Everything is free!
+Dialogue: 0,1:00:27.94,1:00:30.32,Default,,0,0,0,,It says to reapply the medicine\Nevery two hours.
+Dialogue: 0,1:00:30.78,1:00:32.91,Default,,0,0,0,,This is going to be an all-nighter!
+Dialogue: 0,1:00:38.70,1:00:39.58,Default,,0,0,0,,Who...
+Dialogue: 0,1:00:39.81,1:00:40.46,Default,,0,0,0,,...are you?!
+Dialogue: 0,1:00:40.54,1:00:42.75,Default,,0,0,0,,You're conscious! I'm so glad.
+Dialogue: 0,1:00:43.13,1:00:45.67,Default,,0,0,0,,Dora-chan's medicine will have\Nyou better in no time!
+Dialogue: 0,1:00:46.21,1:00:47.76,Default,,0,0,0,,Why.. Do you help?
+Dialogue: 0,1:00:48.05,1:00:49.34,Default,,0,0,0,,You'll die if I don't!
+Dialogue: 0,1:00:49.47,1:00:49.92,Default,,0,0,0,,You'll die if I don't!
+Dialogue: 0,1:00:50.13,1:00:50.93,Default,,0,0,0,,Die...?
+Dialogue: 0,1:00:51.88,1:00:53.93,Default,,0,0,0,,Oh, you mean...break?
+Dialogue: 0,1:00:54.55,1:00:56.10,Default,,0,0,0,,What does it matter
+Dialogue: 0,1:00:56.22,1:00:58.02,Default,,0,0,0,,if I break to you?
+Dialogue: 0,1:00:58.31,1:01:00.43,Default,,0,0,0,,In any case, my mission..!
+Dialogue: 0,1:01:01.39,1:01:03.10,Default,,0,0,0,,Don't move!
+Dialogue: 0,1:01:03.90,1:01:06.27,Default,,0,0,0,,Your wounds won't close\Nif you keep moving!
+Dialogue: 0,1:01:06.65,1:01:08.36,Default,,0,0,0,,You have to rest a little longer.
+Dialogue: 0,1:01:08.82,1:01:10.95,Default,,0,0,0,,Shizuka-saaan!
+Dialogue: 0,1:01:11.32,1:01:13.11,Default,,0,0,0,,Shizuka-saaan!
+Dialogue: 0,1:01:14.32,1:01:15.70,Default,,0,0,0,,What is it, Micross?
+Dialogue: 0,1:01:15.99,1:01:17.62,Default,,0,0,0,,They said to come for dinner!
+Dialogue: 0,1:01:18.08,1:01:21.12,Default,,0,0,0,,Dinner? I wonder who made it!
+Dialogue: 0,1:01:21.33,1:01:23.79,Default,,0,0,0,,Everyone's excited, it's like camping!
+Dialogue: 0,1:01:26.50,1:01:28.21,Default,,0,0,0,,Wow, it looks good!
+Dialogue: 0,1:01:28.34,1:01:30.80,Default,,0,0,0,,Come quick, it's a barbeque party!
+Dialogue: 0,1:01:31.26,1:01:32.97,Default,,0,0,0,,It's okay to start a fire here?
+Dialogue: 0,1:01:33.01,1:01:34.47,Default,,0,0,0,,We can do anything!
+Dialogue: 0,1:01:34.93,1:01:35.80,Default,,0,0,0,,Bon Appetit!
+Dialogue: 0,1:01:38.85,1:01:40.73,Default,,0,0,0,,Delicious!
+Dialogue: 0,1:01:41.85,1:01:43.89,Default,,0,0,0,,Suneo-san, the steak is wonderful!
+Dialogue: 0,1:01:43.94,1:01:45.65,Default,,0,0,0,,It's pretty good for Suneo!
+Dialogue: 0,1:01:45.69,1:01:47.23,Default,,0,0,0,,I actually took lessons from a famous...
+Dialogue: 0,1:01:50.28,1:01:54.41,Default,,0,0,0,,Geez! You're not made to eat food!
+Dialogue: 0,1:01:54.53,1:01:56.24,Default,,0,0,0,,Boring! I'm going on patrol!
+Dialogue: 0,1:01:57.53,1:01:59.49,Default,,0,0,0,,What an uncute robot!
+Dialogue: 0,1:01:59.81,1:02:00.99,Default,,0,0,0,,Just like you!
+Dialogue: 0,1:02:02.04,1:02:04.33,Default,,0,0,0,,By the way, how's Lilulu?
+Dialogue: 0,1:02:04.37,1:02:06.08,Default,,0,0,0,,Looks like she's getting better.
+Dialogue: 0,1:02:06.46,1:02:07.59,Default,,0,0,0,,You better be careful.
+Dialogue: 0,1:02:07.96,1:02:10.59,Default,,0,0,0,,She's a spy for the robots that want\Nto take over the Earth, you know!
+Dialogue: 0,1:02:10.80,1:02:13.42,Default,,0,0,0,,We're fine, she can't even move yet.
+Dialogue: 0,1:02:13.97,1:02:14.93,Default,,0,0,0,,The Robot Army...
+Dialogue: 0,1:02:15.30,1:02:16.51,Default,,0,0,0,,I wonder where they are.
+Dialogue: 0,1:02:22.98,1:02:25.60,Default,,0,0,0,,It's the metal detector! A robot's nearby!
+Dialogue: 0,1:02:29.73,1:02:31.11,Default,,0,0,0,,Everyone! Here we go!
+Dialogue: 0,1:02:33.32,1:02:35.61,Default,,0,0,0,,I accidentally stepped on the chalk line...
+Dialogue: 0,1:02:35.74,1:02:38.03,Default,,0,0,0,,Don't wander around here!
+Dialogue: 0,1:02:40.74,1:02:42.29,Default,,0,0,0,,You're a nuisance and useless!
+Dialogue: 0,1:02:42.66,1:02:45.21,Default,,0,0,0,,Can't you sit still and be quiet?
+Dialogue: 0,1:02:46.50,1:02:50.13,Default,,0,0,0,,Well, we've got to practice for tomorrow.
+Dialogue: 0,1:02:50.48,1:02:53.30,Default,,0,0,0,,We now know that Zandacross\Ncan be depended on too.
+Dialogue: 0,1:02:53.67,1:02:55.55,Default,,0,0,0,,In any case, let's rest for tonight.
+Dialogue: 0,1:02:55.84,1:02:56.55,Default,,0,0,0,,Gotcha.
+Dialogue: 0,1:03:06.19,1:03:07.39,Default,,0,0,0,,They're finally coming.
+Dialogue: 0,1:03:07.94,1:03:08.56,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:03:08.85,1:03:10.56,Default,,0,0,0,,Do you have a good plan?
+Dialogue: 0,1:03:10.77,1:03:13.65,Default,,0,0,0,,This amazing strategy is\Nabout to sprout, and...
+Dialogue: 0,1:03:14.11,1:03:14.99,Default,,0,0,0,,Nothing.
+Dialogue: 0,1:03:15.36,1:03:17.15,Default,,0,0,0,,I wonder what the Robot Army...
+Dialogue: 0,1:03:21.37,1:03:23.99,Default,,0,0,0,,I don't know, probably...
+Dialogue: 0,1:03:24.12,1:03:24.83,Default,,0,0,0,,Huh?
+Dialogue: 0,1:03:25.29,1:03:26.91,Default,,0,0,0,,You fell asleep!
+Dialogue: 0,1:03:31.27,1:03:32.75,Default,,0,0,0,,Have to do something...
+Dialogue: 0,1:03:34.21,1:03:36.67,Default,,0,0,0,,Lilulu is what bothers me.
+Dialogue: 0,1:03:43.81,1:03:44.60,Default,,0,0,0,,Wow!
+Dialogue: 0,1:03:46.56,1:03:49.60,Default,,0,0,0,,The wounds are starting to\Nheal, just a little more!
+Dialogue: 0,1:03:49.98,1:03:52.36,Default,,0,0,0,,You'll regret saving me.
+Dialogue: 0,1:03:52.65,1:03:53.36,Default,,0,0,0,,Why?
+Dialogue: 0,1:03:53.82,1:03:54.86,Default,,0,0,0,,Because you're a robot?
+Dialogue: 0,1:03:55.65,1:03:57.53,Default,,0,0,0,,I don't mind at all.
+Dialogue: 0,1:03:57.90,1:04:01.53,Default,,0,0,0,,Humans will soon be enslaved\Nby Mechatopia.
+Dialogue: 0,1:04:01.66,1:04:02.45,Default,,0,0,0,,Enslaved?
+Dialogue: 0,1:04:02.99,1:04:04.12,Default,,0,0,0,,How terrible...
+Dialogue: 0,1:04:04.66,1:04:06.37,Default,,0,0,0,,Terrible? Why is this terrible?
+Dialogue: 0,1:04:07.16,1:04:09.12,Default,,0,0,0,,Robots are the rulers of the universe!
+Dialogue: 0,1:04:09.58,1:04:11.71,Default,,0,0,0,,This is our destiny, ordained by God.
+Dialogue: 0,1:04:11.83,1:04:13.29,Default,,0,0,0,,That's ridiculous!
+Dialogue: 0,1:04:13.59,1:04:16.38,Default,,0,0,0,,Robots were made by humans, for humans!
+Dialogue: 0,1:04:16.59,1:04:19.38,Default,,0,0,0,,There's not one human in Mechatopia.
+Dialogue: 0,1:04:19.76,1:04:21.39,Default,,0,0,0,,Then how...
+Dialogue: 0,1:04:22.09,1:04:23.14,Default,,0,0,0,,Long ago,
+Dialogue: 0,1:04:23.60,1:04:25.81,Default,,0,0,0,,even before humans on Earth\Nwere in existence...
+Dialogue: 0,1:04:27.27,1:04:30.39,Default,,0,0,0,,There were humans in another galaxy.
+Dialogue: 0,1:04:31.19,1:04:31.90,Default,,0,0,0,,But
+Dialogue: 0,1:04:32.02,1:04:34.32,Default,,0,0,0,,God gave up on them.
+Dialogue: 0,1:04:34.94,1:04:35.65,Default,,0,0,0,,Selfish...
+Dialogue: 0,1:04:36.11,1:04:36.98,Default,,0,0,0,,Greedy...
+Dialogue: 0,1:04:37.19,1:04:38.82,Default,,0,0,0,,Hating and killing each other...
+Dialogue: 0,1:04:40.20,1:04:41.99,Default,,0,0,0,,God came to an uninhibited planet
+Dialogue: 0,1:04:42.28,1:04:45.08,Default,,0,0,0,,and created Amu and Imu and said:
+Dialogue: 0,1:04:45.62,1:04:50.83,Default,,0,0,0,,{\i1}Robots! Create a society worthy\Nof being called Heaven!
+Dialogue: 0,1:04:51.46,1:04:54.50,Default,,0,0,0,,Amu and Imu hastily made\Ndescendant robots.
+Dialogue: 0,1:04:55.21,1:04:59.51,Default,,0,0,0,,In time, robots that rule and those\Nthat are ruled appeared.
+Dialogue: 0,1:05:00.30,1:05:04.26,Default,,0,0,0,,Aristocrat and wealthy robots\Nstarted to use slave robots.
+Dialogue: 0,1:05:04.89,1:05:10.02,Default,,0,0,0,,However, a robot revolution for equality\Nultimately banned slavery.
+Dialogue: 0,1:05:10.64,1:05:14.94,Default,,0,0,0,,As compromise, we decided to use humans.
+Dialogue: 0,1:05:15.73,1:05:16.52,Default,,0,0,0,,Understand now?
+Dialogue: 0,1:05:17.07,1:05:18.36,Default,,0,0,0,,Robots are God's children.
+Dialogue: 0,1:05:18.90,1:05:20.86,Default,,0,0,0,,The universe exists for robots!
+Dialogue: 0,1:05:22.07,1:05:24.11,Default,,0,0,0,,It's exactly like human history.
+Dialogue: 0,1:05:24.57,1:05:26.53,Default,,0,0,0,,God must be displeased.
+Dialogue: 0,1:05:26.73,1:05:27.69,Default,,0,0,0,,What did you say?!
+Dialogue: 0,1:05:27.91,1:05:29.95,Default,,0,0,0,,Are you saying that robots\Nare mimicking humans?!
+Dialogue: 0,1:05:31.50,1:05:32.37,Default,,0,0,0,,Take it back!
+Dialogue: 0,1:05:32.58,1:05:33.62,Default,,0,0,0,,You shouldn't get up!
+Dialogue: 0,1:05:33.75,1:05:34.63,Default,,0,0,0,,Take it back!!
+Dialogue: 0,1:05:42.93,1:05:44.13,Default,,0,0,0,,I can't do this!
+Dialogue: 0,1:05:45.18,1:05:47.72,Default,,0,0,0,,You should just break!
+Dialogue: 0,1:05:49.35,1:05:50.47,Default,,0,0,0,,I wanted...
+Dialogue: 0,1:05:51.19,1:05:52.15,Default,,0,0,0,,...to be friends...
+Dialogue: 0,1:06:00.36,1:06:01.40,Default,,0,0,0,,I can't just leave her...
+Dialogue: 0,1:06:14.96,1:06:16.67,Default,,0,0,0,,I've got it! It's our only chance!
+Dialogue: 0,1:06:17.13,1:06:20.34,Default,,0,0,0,,I'm late! I'm late! I'm late! I'm late!
+Dialogue: 0,1:06:20.46,1:06:21.34,Default,,0,0,0,,Wake up!
+Dialogue: 0,1:06:21.63,1:06:24.68,Default,,0,0,0,,I think I have an idea to save Earth!
+Dialogue: 0,1:06:25.13,1:06:26.34,Default,,0,0,0,,Alright, emergency meeting!
+Dialogue: 0,1:06:27.14,1:06:32.93,Default,,0,0,0,,We'll use the Opposite World Entrance\NOil on the lake we visited
+Dialogue: 0,1:06:33.23,1:06:35.02,Default,,0,0,0,,and make a giant entrance!
+Dialogue: 0,1:06:35.31,1:06:39.11,Default,,0,0,0,,From there, we'll lure the Robot\NArmy into the Mirror World!
+Dialogue: 0,1:06:39.31,1:06:41.53,Default,,0,0,0,,What? We're going to trick them?
+Dialogue: 0,1:06:41.65,1:06:43.53,Default,,0,0,0,,We're going to fight them ourselves?
+Dialogue: 0,1:06:43.74,1:06:46.03,Default,,0,0,0,,I've thought of things for later.
+Dialogue: 0,1:06:46.41,1:06:49.62,Default,,0,0,0,,In any case, it doesn't matter how\Nmuch they destroy in this world.
+Dialogue: 0,1:06:49.91,1:06:52.87,Default,,0,0,0,,We'll let them run wild against nothing!
+Dialogue: 0,1:06:53.08,1:06:54.62,Default,,0,0,0,,I see, but how?
+Dialogue: 0,1:06:54.75,1:06:58.38,Default,,0,0,0,,We'll have Zandacross sound\Nthe alarm to collect its parts.
+Dialogue: 0,1:06:58.42,1:07:00.13,Default,,0,0,0,,Will it really work?
+Dialogue: 0,1:07:00.50,1:07:01.88,Default,,0,0,0,,There's one problem.
+Dialogue: 0,1:07:02.25,1:07:05.05,Default,,0,0,0,,We're in trouble if they find out\Nthat they're in the Mirror World.
+Dialogue: 0,1:07:05.34,1:07:06.13,Default,,0,0,0,,Shizuka-chan!
+Dialogue: 0,1:07:06.51,1:07:08.14,Default,,0,0,0,,How's Lilulu doing?
+Dialogue: 0,1:07:08.51,1:07:09.72,Default,,0,0,0,,She's getting better and better!
+Dialogue: 0,1:07:09.85,1:07:12.06,Default,,0,0,0,,Computer Sleeping Pills!
+Dialogue: 0,1:07:12.18,1:07:14.73,Default,,0,0,0,,Have her take this and sleep for 24 hours.
+Dialogue: 0,1:07:15.52,1:07:16.14,Default,,0,0,0,,Got it!
+Dialogue: 0,1:07:16.44,1:07:17.56,Default,,0,0,0,,Let's split up.
+Dialogue: 0,1:07:17.85,1:07:19.48,Default,,0,0,0,,Nobita-kun and I will go to the lake.
+Dialogue: 0,1:07:19.77,1:07:22.90,Default,,0,0,0,,Suneo and Gian, take care\Nof the robots in this area!
+Dialogue: 0,1:07:33.37,1:07:34.24,Default,,0,0,0,,Much better.
+Dialogue: 0,1:07:36.46,1:07:38.50,Default,,0,0,0,,Your wounds have completely healed!
+Dialogue: 0,1:07:39.54,1:07:40.92,Default,,0,0,0,,You don't need medicine anymore.
+Dialogue: 0,1:07:43.71,1:07:46.67,Default,,0,0,0,,You can wear anything you like that I have.
+Dialogue: 0,1:07:47.22,1:07:48.93,Default,,0,0,0,,You might like this one.
+Dialogue: 0,1:07:52.14,1:07:53.93,Default,,0,0,0,,I don't understand humans...
+Dialogue: 0,1:07:54.72,1:07:56.27,Default,,0,0,0,,Why do you help an enemy?
+Dialogue: 0,1:07:56.81,1:08:00.02,Default,,0,0,0,,Doing things that don't always\Nmake sense is being human.
+Dialogue: 0,1:08:00.65,1:08:04.61,Default,,0,0,0,,If you drink this medicine and sleep.\Nyou'll be fully recovered.
+Dialogue: 0,1:08:05.46,1:08:06.74,Default,,0,0,0,,Here you go.
+Dialogue: 0,1:08:14.66,1:08:17.20,Default,,0,0,0,,She's already asleep! What\Nstrong medicine.
+Dialogue: 0,1:08:27.76,1:08:31.05,Default,,0,0,0,,The oil's spreading all over the lake!
+Dialogue: 0,1:08:39.35,1:08:40.64,Default,,0,0,0,,Micross, this way!
+Dialogue: 0,1:08:44.02,1:08:44.86,Default,,0,0,0,,Dang it!
+Dialogue: 0,1:08:46.61,1:08:47.40,Default,,0,0,0,,How's that?
+Dialogue: 0,1:08:49.70,1:08:50.90,Default,,0,0,0,,Suneo, are you alright?
+Dialogue: 0,1:08:51.20,1:08:52.74,Default,,0,0,0,,Look! It's like a cockroach!
+Dialogue: 0,1:08:53.12,1:08:56.16,Default,,0,0,0,,Doraemon's Instant Adhesive\NGun is amazing!
+Dialogue: 0,1:08:57.20,1:08:58.00,Default,,0,0,0,,That way!
+Dialogue: 0,1:08:58.20,1:08:58.83,Default,,0,0,0,,Let's go!
+Dialogue: 0,1:08:58.87,1:08:59.66,Default,,0,0,0,,Yeah!
+Dialogue: 0,1:09:23.48,1:09:25.77,Default,,0,0,0,,Hopefully they'll take the bait...
+Dialogue: 0,1:09:26.57,1:09:28.19,Default,,0,0,0,,We'll just have to wait till it's night.
+Dialogue: 0,1:09:33.74,1:09:35.53,Default,,0,0,0,,Don't see any more robots.
+Dialogue: 0,1:09:36.07,1:09:38.04,Default,,0,0,0,,There probably aren't many left.
+Dialogue: 0,1:09:38.08,1:09:39.12,Default,,0,0,0,,Where's Shizuka-chan?
+Dialogue: 0,1:09:39.49,1:09:42.12,Default,,0,0,0,,I think she went to get food\Nfor dinner tonight.
+Dialogue: 0,1:10:11.11,1:10:11.99,Default,,0,0,0,,They're not coming...
+Dialogue: 0,1:10:15.36,1:10:18.41,Default,,0,0,0,,I wonder if this signal's working.
+Dialogue: 0,1:10:24.37,1:10:25.67,Default,,0,0,0,,Doraemon, the surface!
+Dialogue: 0,1:10:25.79,1:10:26.67,Default,,0,0,0,,Huh, what?
+Dialogue: 0,1:10:34.55,1:10:36.18,Default,,0,0,0,,Zandacross! Stop the signal!
+Dialogue: 0,1:10:36.64,1:10:37.59,Default,,0,0,0,,Small Light!
+Dialogue: 0,1:10:39.05,1:10:39.76,Default,,0,0,0,,Hide!
+Dialogue: 0,1:10:39.81,1:10:41.93,Default,,0,0,0,,Why are you making it so small?
+Dialogue: 0,1:10:43.81,1:10:44.85,Default,,0,0,0,,There's so many!
+Dialogue: 0,1:10:51.65,1:10:52.44,Default,,0,0,0,,Excellent.
+Dialogue: 0,1:10:52.82,1:10:54.61,Default,,0,0,0,,First we will destroy the major cities...
+Dialogue: 0,1:10:55.24,1:10:58.28,Default,,0,0,0,,...and inject fear into those humans!
+Dialogue: 0,1:10:59.57,1:11:01.70,Default,,0,0,0,,Destroy them all.
+Dialogue: 0,1:11:20.01,1:11:22.39,Default,,0,0,0,,Th...th...they're here, Gian!
+Dialogue: 0,1:11:22.68,1:11:25.14,Default,,0,0,0,,Th..the robots are all over the sky!
+Dialogue: 0,1:11:25.18,1:11:26.23,Default,,0,0,0,,Whoa, they're here!
+Dialogue: 0,1:11:26.44,1:11:27.48,Default,,0,0,0,,Shizuka-chan!
+Dialogue: 0,1:11:27.52,1:11:29.06,Default,,0,0,0,,Doraemon did it!
+Dialogue: 0,1:11:33.36,1:11:35.40,Default,,0,0,0,,Shizuka-chan, back in the house!
+Dialogue: 0,1:11:35.82,1:11:37.23,Default,,0,0,0,,They'll find you!
+Dialogue: 0,1:11:37.45,1:11:38.91,Default,,0,0,0,,But...but...
+Dialogue: 0,1:11:38.95,1:11:41.07,Default,,0,0,0,,Hurry, we have to hide!
+Dialogue: 0,1:11:42.95,1:11:44.08,Default,,0,0,0,,We're back!
+Dialogue: 0,1:11:44.20,1:11:46.66,Default,,0,0,0,,The luring plan is a success!
+Dialogue: 0,1:11:46.87,1:11:48.50,Default,,0,0,0,,The army's heading for the city!
+Dialogue: 0,1:11:48.62,1:11:50.25,Default,,0,0,0,,As expected.
+Dialogue: 0,1:11:50.38,1:11:53.34,Default,,0,0,0,,That's why I set up traps all over Tokyo.
+Dialogue: 0,1:12:18.24,1:12:20.36,Default,,0,0,0,,Those humans are retaliating!
+Dialogue: 0,1:12:20.49,1:12:21.37,Default,,0,0,0,,Attack that building!
+Dialogue: 0,1:12:30.42,1:12:32.96,Default,,0,0,0,,Capture the humans!
+Dialogue: 0,1:12:37.59,1:12:39.22,Default,,0,0,0,,Hey! There's no one here!
+Dialogue: 0,1:12:39.34,1:12:43.64,Default,,0,0,0,,What's going on? They were putting\Nup a fight, where did they go?
+Dialogue: 0,1:12:44.43,1:12:45.64,Default,,0,0,0,,We're still too merciful.
+Dialogue: 0,1:12:46.43,1:12:48.89,Default,,0,0,0,,We cannot stop until they run out in fear.
+Dialogue: 0,1:12:49.52,1:12:50.81,Default,,0,0,0,,Continue the attack!
+Dialogue: 0,1:13:03.95,1:13:06.24,Default,,0,0,0,,Who's fighting against the army?
+Dialogue: 0,1:13:06.62,1:13:08.83,Default,,0,0,0,,Very well, here's the secret.
+Dialogue: 0,1:13:09.12,1:13:11.83,Default,,0,0,0,,This is an enhanced version\Nof the Echo Mountain.
+Dialogue: 0,1:13:12.04,1:13:15.00,Default,,0,0,0,,It can echo sounds, lights and explosions.
+Dialogue: 0,1:13:15.29,1:13:17.50,Default,,0,0,0,,I planted these all over Tokyo!
+Dialogue: 0,1:13:17.55,1:13:21.43,Default,,0,0,0,,I see! So they're fighting\Nagainst themselves!
+Dialogue: 0,1:13:21.63,1:13:22.76,Default,,0,0,0,,Stupid robots!
+Dialogue: 0,1:13:23.14,1:13:23.76,Default,,0,0,0,,Um...
+Dialogue: 0,1:13:24.30,1:13:25.26,Default,,0,0,0,,Well...
+Dialogue: 0,1:13:25.47,1:13:27.76,Default,,0,0,0,,Lilulu got away?!
+Dialogue: 0,1:13:28.39,1:13:30.27,Default,,0,0,0,,What to do?! This is bad!
+Dialogue: 0,1:13:31.06,1:13:32.94,Default,,0,0,0,,She'll tell them about the Mirror World!
+Dialogue: 0,1:13:33.06,1:13:35.69,Default,,0,0,0,,We have to find her before they do!
+Dialogue: 0,1:13:39.90,1:13:41.03,Default,,0,0,0,,It's already morning.
+Dialogue: 0,1:13:43.24,1:13:45.78,Default,,0,0,0,,We have to split up and find her!
+Dialogue: 0,1:14:00.01,1:14:00.96,Default,,0,0,0,,We have...
+Dialogue: 0,1:14:01.42,1:14:05.22,Default,,0,0,0,,destroyed this city, thought to\Nbe the biggest in this country.
+Dialogue: 0,1:14:06.09,1:14:08.14,Default,,0,0,0,,We were even counter-attacked.
+Dialogue: 0,1:14:09.51,1:14:10.56,Default,,0,0,0,,Though hiding,
+Dialogue: 0,1:14:11.10,1:14:13.31,Default,,0,0,0,,they shot us from the roofs\Nof these buildings.
+Dialogue: 0,1:14:14.44,1:14:15.31,Default,,0,0,0,,However,
+Dialogue: 0,1:14:15.85,1:14:17.06,Default,,0,0,0,,how uncanny...
+Dialogue: 0,1:14:17.52,1:14:20.07,Default,,0,0,0,,Not one human has been found.
+Dialogue: 0,1:14:20.11,1:14:21.82,Default,,0,0,0,,What is going on?
+Dialogue: 0,1:14:22.19,1:14:25.24,Default,,0,0,0,,A city this size should have\Nover a million inhabitants.
+Dialogue: 0,1:14:25.45,1:14:27.16,Default,,0,0,0,,It's impossible to hide.
+Dialogue: 0,1:14:27.62,1:14:29.99,Default,,0,0,0,,There are many other countries\Nbeyond the ocean.
+Dialogue: 0,1:14:30.29,1:14:32.00,Default,,0,0,0,,Shall we expand our operation?
+Dialogue: 0,1:14:32.45,1:14:33.58,Default,,0,0,0,,We have no choice.
+Dialogue: 0,1:14:34.12,1:14:37.17,Default,,0,0,0,,Have two thirds of the army\Nhead for other countries.
+Dialogue: 0,1:14:37.54,1:14:40.00,Default,,0,0,0,,Search every inch of Earth!
+Dialogue: 0,1:14:48.55,1:14:49.43,Default,,0,0,0,,This way!
+Dialogue: 0,1:14:49.55,1:14:52.10,Default,,0,0,0,,Can we trust Looking For Stick?
+Dialogue: 0,1:14:52.14,1:14:54.18,Default,,0,0,0,,It's right 70% of the time.
+Dialogue: 0,1:14:54.81,1:14:56.02,Default,,0,0,0,,It's better than nothing!
+Dialogue: 0,1:14:56.65,1:14:57.27,Default,,0,0,0,,This way!
+Dialogue: 0,1:14:57.65,1:14:58.27,Default,,0,0,0,,Wait!
+Dialogue: 0,1:15:04.65,1:15:05.78,Default,,0,0,0,,That was close.
+Dialogue: 0,1:15:07.49,1:15:08.70,Default,,0,0,0,,Is this really the way?
+Dialogue: 0,1:15:09.91,1:15:11.20,Default,,0,0,0,,Do it again.
+Dialogue: 0,1:15:11.24,1:15:11.87,Default,,0,0,0,,Okay.
+Dialogue: 0,1:15:12.74,1:15:14.45,Default,,0,0,0,,See, it's this way.
+Dialogue: 0,1:15:14.58,1:15:20.29,Default,,0,0,0,,So that means Nobita-kun can go\Nthis way, and I'll go that way.
+Dialogue: 0,1:15:20.67,1:15:21.46,Default,,0,0,0,,So weird.
+Dialogue: 0,1:15:21.50,1:15:22.46,Default,,0,0,0,,It's fine!
+Dialogue: 0,1:15:26.26,1:15:28.39,Default,,0,0,0,,Why would she be here?
+Dialogue: 0,1:15:32.51,1:15:33.22,Default,,0,0,0,,Who's that?
+Dialogue: 0,1:15:34.35,1:15:35.31,Default,,0,0,0,,Is someone there?
+Dialogue: 0,1:15:51.62,1:15:52.41,Default,,0,0,0,,Where are you going?
+Dialogue: 0,1:15:53.54,1:15:54.66,Default,,0,0,0,,You know, don't you?
+Dialogue: 0,1:15:54.87,1:15:56.66,Default,,0,0,0,,The Robot Army Headquarters.
+Dialogue: 0,1:15:57.04,1:15:57.66,Default,,0,0,0,,You can't!
+Dialogue: 0,1:15:58.04,1:15:59.17,Default,,0,0,0,,You're going with me!
+Dialogue: 0,1:16:01.13,1:16:02.00,Default,,0,0,0,,Please!
+Dialogue: 0,1:16:02.54,1:16:04.42,Default,,0,0,0,,I will carry out my mission.
+Dialogue: 0,1:16:08.38,1:16:09.01,Default,,0,0,0,,Lilulu!
+Dialogue: 0,1:16:12.47,1:16:13.51,Default,,0,0,0,,I'll shoot if you go...!
+Dialogue: 0,1:16:16.57,1:16:17.75,Default,,0,0,0,,I'll really do it!
+Dialogue: 0,1:16:19.73,1:16:21.27,Default,,0,0,0,,Alright! Shoot me!
+Dialogue: 0,1:16:27.32,1:16:28.36,Default,,0,0,0,,I...can't!
+Dialogue: 0,1:16:29.07,1:16:30.11,Default,,0,0,0,,Coward!
+Dialogue: 0,1:16:43.42,1:16:45.71,Default,,0,0,0,,Nobita-kun! Nobita-kun wake up!
+Dialogue: 0,1:16:48.62,1:16:49.13,Default,,0,0,0,,Lilulu!
+Dialogue: 0,1:16:49.51,1:16:51.13,Default,,0,0,0,,So she was near after all!
+Dialogue: 0,1:16:51.76,1:16:52.89,Default,,0,0,0,,She went that way.
+Dialogue: 0,1:17:00.02,1:17:01.31,Default,,0,0,0,,The base is complete.
+Dialogue: 0,1:17:01.85,1:17:05.48,Default,,0,0,0,,I was unable to make contact\Ndue to an accident.
+Dialogue: 0,1:17:05.86,1:17:06.73,Default,,0,0,0,,I see.
+Dialogue: 0,1:17:07.19,1:17:08.90,Default,,0,0,0,,Then this case can be dismissed.
+Dialogue: 0,1:17:09.53,1:17:10.65,Default,,0,0,0,,However...
+Dialogue: 0,1:17:11.95,1:17:16.49,Default,,0,0,0,,Why aren't there any humans\Neven in a city this large?
+Dialogue: 0,1:17:17.70,1:17:18.24,Default,,0,0,0,,There!
+Dialogue: 0,1:17:19.20,1:17:20.91,Default,,0,0,0,,Lilulu! What's going on?
+Dialogue: 0,1:17:21.54,1:17:22.50,Default,,0,0,0,,Explain.
+Dialogue: 0,1:17:22.96,1:17:25.09,Default,,0,0,0,,Where must we go to find slaves?
+Dialogue: 0,1:17:33.89,1:17:35.01,Default,,0,0,0,,I refuse to answer.
+Dialogue: 0,1:17:35.47,1:17:36.26,Default,,0,0,0,,What?
+Dialogue: 0,1:17:36.72,1:17:37.76,Default,,0,0,0,,What did you just say?
+Dialogue: 0,1:17:38.47,1:17:40.02,Default,,0,0,0,,Enslaving humans...
+Dialogue: 0,1:17:40.89,1:17:41.77,Default,,0,0,0,,...is a mistake!
+Dialogue: 0,1:17:41.89,1:17:43.10,Default,,0,0,0,,What are you saying?!
+Dialogue: 0,1:17:44.15,1:17:46.02,Default,,0,0,0,,Humans are the same as trash!
+Dialogue: 0,1:17:46.65,1:17:47.94,Default,,0,0,0,,They are not trash!
+Dialogue: 0,1:17:48.48,1:17:51.03,Default,,0,0,0,,They have feelings as complicated as ours!
+Dialogue: 0,1:17:51.32,1:17:52.03,Default,,0,0,0,,Silence!
+Dialogue: 0,1:17:52.40,1:17:54.61,Default,,0,0,0,,Your thought circuit must be broken!
+Dialogue: 0,1:17:55.32,1:17:58.45,Default,,0,0,0,,God chose us as the rulers of the universe!
+Dialogue: 0,1:17:59.08,1:18:02.37,Default,,0,0,0,,He wanted us, in place of humans\Nto make the ideal Heaven!
+Dialogue: 0,1:18:02.91,1:18:03.96,Default,,0,0,0,,You're mistaken!
+Dialogue: 0,1:18:04.75,1:18:07.21,Default,,0,0,0,,I do not think that it is a\NHeaven only for robots,
+Dialogue: 0,1:18:07.59,1:18:10.55,Default,,0,0,0,,but a Heaven for all those\Nthat inhabit the universe!
+Dialogue: 0,1:18:11.42,1:18:16.05,Default,,0,0,0,,Do you not think that we are\Nbetraying our God's wishes?
+Dialogue: 0,1:18:17.51,1:18:19.89,Default,,0,0,0,,It is advised to stop the enslavement\Nmission and pull out!
+Dialogue: 0,1:18:21.35,1:18:22.39,Default,,0,0,0,,Traitor!
+Dialogue: 0,1:18:23.18,1:18:25.31,Default,,0,0,0,,Take her to the base and lock her up!
+Dialogue: 0,1:18:33.95,1:18:34.99,Default,,0,0,0,,Fly faster!
+Dialogue: 0,1:18:38.28,1:18:39.33,Default,,0,0,0,,Lilulu! Run!
+Dialogue: 0,1:18:39.45,1:18:40.33,Default,,0,0,0,,Earthling!!
+Dialogue: 0,1:18:45.46,1:18:48.25,Default,,0,0,0,,Don't push yourself, you're\Nnot even fully healed yet!
+Dialogue: 0,1:18:54.47,1:18:57.26,Default,,0,0,0,,Can we really trust her?
+Dialogue: 0,1:18:57.30,1:18:58.18,Default,,0,0,0,,It's true!
+Dialogue: 0,1:18:58.39,1:19:01.01,Default,,0,0,0,,Lilulu risked her life to keep the secret!
+Dialogue: 0,1:19:01.72,1:19:03.77,Default,,0,0,0,,She's become our ally!
+Dialogue: 0,1:19:04.06,1:19:05.19,Default,,0,0,0,,Yeah, but...
+Dialogue: 0,1:19:05.39,1:19:06.94,Default,,0,0,0,,Don't... trust me.
+Dialogue: 0,1:19:08.15,1:19:09.02,Default,,0,0,0,,I...
+Dialogue: 0,1:19:09.40,1:19:11.69,Default,,0,0,0,,...think that the enslavement\Nmission is wrong.
+Dialogue: 0,1:19:12.07,1:19:15.11,Default,,0,0,0,,But I can't betray my homeland,\NMechatopia...
+Dialogue: 0,1:19:16.07,1:19:17.11,Default,,0,0,0,,I don't know...
+Dialogue: 0,1:19:18.32,1:19:21.28,Default,,0,0,0,,I don't even know what\Nmy heart is telling me!
+Dialogue: 0,1:19:22.08,1:19:22.79,Default,,0,0,0,,Lilulu...
+Dialogue: 0,1:19:23.33,1:19:25.46,Default,,0,0,0,,See? She said that she\Ncan't betray her allies!
+Dialogue: 0,1:19:25.58,1:19:27.37,Default,,0,0,0,,We can't trust her!
+Dialogue: 0,1:19:27.75,1:19:28.71,Default,,0,0,0,,I trust her!
+Dialogue: 0,1:19:28.92,1:19:29.96,Default,,0,0,0,,You do, huh?
+Dialogue: 0,1:19:30.00,1:19:30.79,Default,,0,0,0,,Wait!
+Dialogue: 0,1:19:30.84,1:19:33.21,Default,,0,0,0,,Please, lock me up somewhere!
+Dialogue: 0,1:20:08.46,1:20:09.50,Default,,0,0,0,,Reporting, sir.
+Dialogue: 0,1:20:10.29,1:20:12.75,Default,,0,0,0,,Three cities were simultaneously attacked.
+Dialogue: 0,1:20:13.38,1:20:15.67,Default,,0,0,0,,However, according to respective\Ncommanders,
+Dialogue: 0,1:20:16.13,1:20:18.51,Default,,0,0,0,,not one human has been found.
+Dialogue: 0,1:20:19.13,1:20:20.18,Default,,0,0,0,,What?!
+Dialogue: 0,1:20:20.72,1:20:22.76,Default,,0,0,0,,Just how do humans...
+Dialogue: 0,1:20:26.47,1:20:27.43,Default,,0,0,0,,What's going on?!
+Dialogue: 0,1:20:29.31,1:20:32.52,Default,,0,0,0,,This is opposite of the maps\Nwe viewed in Mechatopia!
+Dialogue: 0,1:20:33.73,1:20:34.77,Default,,0,0,0,,I see...
+Dialogue: 0,1:20:35.15,1:20:37.61,Default,,0,0,0,,This is a skillfully crafted\Nreplica of the Earth.
+Dialogue: 0,1:20:38.32,1:20:40.20,Default,,0,0,0,,We entered a lake when we arrived.
+Dialogue: 0,1:20:41.16,1:20:43.53,Default,,0,0,0,,On the other side is the real Earth!
+Dialogue: 0,1:20:44.16,1:20:45.70,Default,,0,0,0,,Recall all soldiers!
+Dialogue: 0,1:20:45.83,1:20:49.04,Default,,0,0,0,,We will reform and continue\Nthe enslavement mission!
+Dialogue: 0,1:20:56.75,1:20:58.55,Default,,0,0,0,,Small Light!
+Dialogue: 0,1:21:00.68,1:21:02.89,Default,,0,0,0,,I'm sorry, but it's not for long.
+Dialogue: 0,1:21:03.93,1:21:06.06,Default,,0,0,0,,I'm sorry, but please wait in the bird cage.
+Dialogue: 0,1:21:06.93,1:21:07.89,Default,,0,0,0,,Shizuka-san...
+Dialogue: 0,1:21:08.10,1:21:10.06,Default,,0,0,0,,I'm sorry for making you worry.
+Dialogue: 0,1:21:18.11,1:21:21.57,Default,,0,0,0,,Do...Doraemon The Robot\NArmy is going somewhere!
+Dialogue: 0,1:21:22.03,1:21:23.32,Default,,0,0,0,,I wonder where they're headed?
+Dialogue: 0,1:21:28.04,1:21:29.08,Default,,0,0,0,,The lake!
+Dialogue: 0,1:21:30.29,1:21:31.41,Default,,0,0,0,,They figured it out!
+Dialogue: 0,1:21:32.87,1:21:35.25,Default,,0,0,0,,Lilulu was with us the whole time!
+Dialogue: 0,1:21:35.79,1:21:37.34,Default,,0,0,0,,Then who...
+Dialogue: 0,1:21:37.38,1:21:38.25,Default,,0,0,0,,That aside,
+Dialogue: 0,1:21:38.71,1:21:40.76,Default,,0,0,0,,the real world's going to get crushed!
+Dialogue: 0,1:21:40.80,1:21:42.59,Default,,0,0,0,,We have to stop them!
+Dialogue: 0,1:21:43.13,1:21:45.01,Default,,0,0,0,,Right! Let's get to the lake!
+Dialogue: 0,1:21:45.30,1:21:46.93,Default,,0,0,0,,Are we going to fight them?
+Dialogue: 0,1:21:48.14,1:21:50.77,Default,,0,0,0,,Shizuka-chan and Micross, stay here.
+Dialogue: 0,1:21:51.23,1:21:52.69,Default,,0,0,0,,Micross! I'm depending on you!
+Dialogue: 0,1:21:52.73,1:21:53.27,Default,,0,0,0,,Yes sir!
+Dialogue: 0,1:21:53.39,1:21:56.69,Default,,0,0,0,,If you need to, use the items\Nin the spare pocket.
+Dialogue: 0,1:21:56.73,1:21:58.11,Default,,0,0,0,,Everyone, let's hurry!
+Dialogue: 0,1:22:09.16,1:22:11.04,Default,,0,0,0,,Good, they're not here yet!
+Dialogue: 0,1:22:11.75,1:22:12.46,Default,,0,0,0,,Okay.
+Dialogue: 0,1:22:12.58,1:22:14.54,Default,,0,0,0,,Echo Mountain won't be enough this time!
+Dialogue: 0,1:22:15.08,1:22:16.46,Default,,0,0,0,,We have to fight ourselves!
+Dialogue: 0,1:22:17.00,1:22:20.71,Default,,0,0,0,,Air Cannon, Shock Gun, Repel\NCape, Small Light...
+Dialogue: 0,1:22:20.84,1:22:22.05,Default,,0,0,0,,Choose your favorites.
+Dialogue: 0,1:22:22.59,1:22:23.22,Default,,0,0,0,,Also...
+Dialogue: 0,1:22:23.42,1:22:24.88,Default,,0,0,0,,Instant Pitfall!
+Dialogue: 0,1:22:25.26,1:22:26.72,Default,,0,0,0,,We'll hide in these to fight.
+Dialogue: 0,1:22:27.18,1:22:30.47,Default,,0,0,0,,We'll also plant as many Echo\NMountains as possible.
+Dialogue: 0,1:22:31.02,1:22:34.64,Default,,0,0,0,,We have to increase our firepower\Nas much as we can!
+Dialogue: 0,1:22:42.69,1:22:43.82,Default,,0,0,0,,They're here! Hide!
+Dialogue: 0,1:22:50.20,1:22:51.33,Default,,0,0,0,,Mommy... I'm scared!
+Dialogue: 0,1:22:51.62,1:22:53.83,Default,,0,0,0,,I'll pummel them once they're here!
+Dialogue: 0,1:22:54.46,1:22:55.58,Default,,0,0,0,,I have to protect Earth!
+Dialogue: 0,1:23:00.04,1:23:00.84,Default,,0,0,0,,Fire!!
+Dialogue: 0,1:23:13.98,1:23:15.52,Default,,0,0,0,,An ambush by the army!
+Dialogue: 0,1:23:15.89,1:23:16.60,Default,,0,0,0,,Take this!
+Dialogue: 0,1:23:17.23,1:23:18.94,Default,,0,0,0,,Hide in the forest and advance forward!
+Dialogue: 0,1:23:20.73,1:23:22.53,Default,,0,0,0,,You don't have a chance!
+Dialogue: 0,1:23:29.91,1:23:33.04,Default,,0,0,0,,They should be in a fierce battle by now...
+Dialogue: 0,1:23:33.75,1:23:36.54,Default,,0,0,0,,I hope that everyone comes back safely...
+Dialogue: 0,1:23:37.17,1:23:39.54,Default,,0,0,0,,In the end, I'm just a wimpy robot!
+Dialogue: 0,1:23:40.00,1:23:42.13,Default,,0,0,0,,Ahh, I am a useless robot!
+Dialogue: 0,1:23:42.17,1:23:43.71,Default,,0,0,0,,It's not your fault!
+Dialogue: 0,1:23:44.01,1:23:46.13,Default,,0,0,0,,How did this come to be?
+Dialogue: 0,1:23:46.67,1:23:50.22,Default,,0,0,0,,Was it a mistake for God\Nto create Amu and Imu?
+Dialogue: 0,1:23:50.43,1:23:53.14,Default,,0,0,0,,Right! God made imperfect robots!
+Dialogue: 0,1:23:53.43,1:23:56.31,Default,,0,0,0,,I should go to the past\Nand complain to him!
+Dialogue: 0,1:23:57.35,1:23:58.56,Default,,0,0,0,,What did you just say?
+Dialogue: 0,1:23:59.35,1:24:01.31,Default,,0,0,0,,Well...Complain to God...
+Dialogue: 0,1:24:01.69,1:24:04.98,Default,,0,0,0,,Ah! I've said something stupid again!
+Dialogue: 0,1:24:05.11,1:24:06.24,Default,,0,0,0,,No, that's it!
+Dialogue: 0,1:24:06.61,1:24:07.99,Default,,0,0,0,,It's a great idea!
+Dialogue: 0,1:24:08.28,1:24:08.82,Default,,0,0,0,,Eh?
+Dialogue: 0,1:24:09.11,1:24:12.74,Default,,0,0,0,,Your idea might just save the Earth!
+Dialogue: 0,1:24:13.06,1:24:14.37,Default,,0,0,0,,My idea?
+Dialogue: 0,1:24:14.62,1:24:15.24,Default,,0,0,0,,How?
+Dialogue: 0,1:24:15.87,1:24:17.33,Default,,0,0,0,,Don't think about it!
+Dialogue: 0,1:24:17.54,1:24:19.33,Default,,0,0,0,,Lilulu! Will you help me?
+Dialogue: 0,1:24:19.71,1:24:20.67,Default,,0,0,0,,What can I do?
+Dialogue: 0,1:24:21.21,1:24:22.75,Default,,0,0,0,,We're going to visit God!
+Dialogue: 0,1:24:24.05,1:24:25.76,Default,,0,0,0,,How can you do that?
+Dialogue: 0,1:24:26.21,1:24:27.84,Default,,0,0,0,,First, from Dora-chan's pocket...
+Dialogue: 0,1:24:28.22,1:24:29.51,Default,,0,0,0,,Big Light!
+Dialogue: 0,1:24:34.89,1:24:37.52,Default,,0,0,0,,Man! There's no end to them!
+Dialogue: 0,1:24:41.81,1:24:43.19,Default,,0,0,0,,Oh no! Out of energy!
+Dialogue: 0,1:24:48.24,1:24:49.78,Default,,0,0,0,,Alright, you're up!
+Dialogue: 0,1:24:50.15,1:24:51.03,Default,,0,0,0,,Zandacross!
+Dialogue: 0,1:24:52.32,1:24:53.37,Default,,0,0,0,,Big Light!
+Dialogue: 0,1:24:58.66,1:24:59.21,Default,,0,0,0,,Judo!
+Dialogue: 0,1:25:06.25,1:25:07.96,Default,,0,0,0,,Doing good! Keep it up!
+Dialogue: 0,1:25:09.59,1:25:11.80,Default,,0,0,0,,Yahoo! Suneo, did you see that?
+Dialogue: 0,1:25:11.84,1:25:12.72,Default,,0,0,0,,Amazing!
+Dialogue: 0,1:25:18.35,1:25:20.06,Default,,0,0,0,,Hooray!
+Dialogue: 0,1:25:20.69,1:25:22.56,Default,,0,0,0,,Curses, its been modified!
+Dialogue: 0,1:25:23.52,1:25:25.23,Default,,0,0,0,,Don't think we're finished here!
+Dialogue: 0,1:25:25.77,1:25:26.90,Default,,0,0,0,,Retreat!
+Dialogue: 0,1:25:30.70,1:25:32.32,Default,,0,0,0,,Lilulu, follow me.
+Dialogue: 0,1:25:32.95,1:25:34.66,Default,,0,0,0,,First, with this Entrance Mirror.
+Dialogue: 0,1:25:40.20,1:25:41.50,Default,,0,0,0,,Now, with Anywhere Door.
+Dialogue: 0,1:25:42.62,1:25:44.08,Default,,0,0,0,,Oh, hello!
+Dialogue: 0,1:25:44.46,1:25:45.92,Default,,0,0,0,,Oh my, welcome!
+Dialogue: 0,1:25:46.79,1:25:47.59,Default,,0,0,0,,Now, hurry!
+Dialogue: 0,1:25:49.13,1:25:50.67,Default,,0,0,0,,Excuse us, ma'am!
+Dialogue: 0,1:25:51.97,1:25:52.93,Default,,0,0,0,,We're in a hurry, sorry!
+Dialogue: 0,1:25:52.97,1:25:55.26,Default,,0,0,0,,You look young as always, ma'am!
+Dialogue: 0,1:25:55.30,1:25:57.35,Default,,0,0,0,,My, what a chivalrous robot-chan.
+Dialogue: 0,1:25:57.47,1:25:58.26,Default,,0,0,0,,No, no.
+Dialogue: 0,1:25:58.72,1:25:59.87,Default,,0,0,0,,Bye bye!
+Dialogue: 0,1:25:59.89,1:26:01.93,Default,,0,0,0,,Oh, wait! Where's Nobita?
+Dialogue: 0,1:26:03.31,1:26:05.27,Default,,0,0,0,,What's going on?
+Dialogue: 0,1:26:08.73,1:26:10.36,Default,,0,0,0,,How old is Mechatopia?
+Dialogue: 0,1:26:11.07,1:26:12.95,Default,,0,0,0,,This year marks 30,000 years.
+Dialogue: 0,1:26:13.15,1:26:14.11,Default,,0,0,0,,30,000 years?!
+Dialogue: 0,1:26:14.49,1:26:15.62,Default,,0,0,0,,Okay, 30,000 years.
+Dialogue: 0,1:26:16.74,1:26:18.95,Default,,0,0,0,,We can go to Mechatopia\Nwith this machine?
+Dialogue: 0,1:26:19.49,1:26:20.70,Default,,0,0,0,,We'll make several warps.
+Dialogue: 0,1:26:21.25,1:26:22.87,Default,,0,0,0,,Leave it to me. Here we go!
+Dialogue: 0,1:26:23.16,1:26:24.04,Default,,0,0,0,,Warp!
+Dialogue: 0,1:26:32.09,1:26:33.18,Default,,0,0,0,,Warp!
+Dialogue: 0,1:26:39.49,1:26:41.49,Default,,0,0,0,,Warp!
+Dialogue: 0,1:27:02.20,1:27:03.33,Default,,0,0,0,,Did they leave?
+Dialogue: 0,1:27:03.87,1:27:04.58,Default,,0,0,0,,No way.
+Dialogue: 0,1:27:04.96,1:27:08.17,Default,,0,0,0,,They're waiting for the robots\Nthat were in other countries.
+Dialogue: 0,1:27:08.88,1:27:10.42,Default,,0,0,0,,We'll have Zandacross be on watch.
+Dialogue: 0,1:27:10.96,1:27:12.51,Default,,0,0,0,,Let's rest till they arrive.
+Dialogue: 0,1:27:23.64,1:27:25.94,Default,,0,0,0,,This is Mechatopia 30,000 years ago...
+Dialogue: 0,1:27:26.64,1:27:29.77,Default,,0,0,0,,In our time this place is\Ncovered in skyscrapers,
+Dialogue: 0,1:27:30.15,1:27:32.19,Default,,0,0,0,,every street filled with robots...
+Dialogue: 0,1:27:32.98,1:27:36.03,Default,,0,0,0,,It looks like this world's\Nuninhabited right now.
+Dialogue: 0,1:27:36.57,1:27:38.36,Default,,0,0,0,,But God must be here somewhere.
+Dialogue: 0,1:27:38.82,1:27:43.37,Default,,0,0,0,,The scientist who gave up on humans that\Ndecided to make a robot paradise.
+Dialogue: 0,1:27:45.91,1:27:46.71,Default,,0,0,0,,I see!
+Dialogue: 0,1:27:46.83,1:27:50.38,Default,,0,0,0,,The person who made Mechatopia\Ncan stop the Robot Army!
+Dialogue: 0,1:27:50.84,1:27:52.96,Default,,0,0,0,,I am such a good robot!
+Dialogue: 0,1:28:04.10,1:28:05.39,Default,,0,0,0,,Calm down, Suneo!
+Dialogue: 0,1:28:05.85,1:28:08.48,Default,,0,0,0,,The Robot Army's going to attack again!
+Dialogue: 0,1:28:08.52,1:28:09.90,Default,,0,0,0,,So what?!
+Dialogue: 0,1:28:09.94,1:28:11.06,Default,,0,0,0,,I know the results...
+Dialogue: 0,1:28:11.44,1:28:12.32,Default,,0,0,0,,I understand.
+Dialogue: 0,1:28:12.52,1:28:16.24,Default,,0,0,0,,It's like when I take a test\Nand know that I'll fail it...
+Dialogue: 0,1:28:16.36,1:28:18.07,Default,,0,0,0,,Stop wasting time!
+Dialogue: 0,1:28:18.20,1:28:22.83,Default,,0,0,0,,Think about what's ahead! We might\Nthink of the perfect plan!
+Dialogue: 0,1:28:25.45,1:28:26.50,Default,,0,0,0,,They're here..!
+Dialogue: 0,1:28:36.21,1:28:40.01,Default,,0,0,0,,I see... I didn't even fathom the possibility.
+Dialogue: 0,1:28:44.72,1:28:47.43,Default,,0,0,0,,My Amu and Imu are good children, but...
+Dialogue: 0,1:28:49.31,1:28:50.60,Default,,0,0,0,,Their descendants, I see...
+Dialogue: 0,1:28:51.20,1:28:52.21,Default,,0,0,0,,It's decided!
+Dialogue: 0,1:28:52.56,1:28:55.02,Default,,0,0,0,,I will modify Amu and Imu's brains!
+Dialogue: 0,1:28:57.23,1:29:01.78,Default,,0,0,0,,What I'm asking for is not Amu and\NImu, but the Robot Army on Earth...
+Dialogue: 0,1:29:01.82,1:29:02.78,Default,,0,0,0,,I know.
+Dialogue: 0,1:29:03.82,1:29:08.95,Default,,0,0,0,,The distant descendants of Amu\Nand Imu are the robot soldiers.
+Dialogue: 0,1:29:09.66,1:29:12.96,Default,,0,0,0,,I must alter their method of evolution.
+Dialogue: 0,1:29:17.25,1:29:19.13,Default,,0,0,0,,I understand. Thank you!
+Dialogue: 0,1:29:19.67,1:29:23.22,Default,,0,0,0,,I will give them a caring heart\Nthat feels sympathy.
+Dialogue: 0,1:29:29.43,1:29:33.15,Default,,0,0,0,,Hopefully I can finish before\Nmy body fails me...
+Dialogue: 0,1:29:56.88,1:29:57.84,Default,,0,0,0,,This is it!
+Dialogue: 0,1:30:00.30,1:30:03.34,Default,,0,0,0,,I'll compliment you for\Nputting up a good fight.
+Dialogue: 0,1:30:04.22,1:30:06.85,Default,,0,0,0,,But play time is over.
+Dialogue: 0,1:30:07.14,1:30:08.18,Default,,0,0,0,,Advance forward!
+Dialogue: 0,1:30:15.65,1:30:16.44,Default,,0,0,0,,Aim!!
+Dialogue: 0,1:30:35.06,1:30:40.13,Default,,0,0,0,,This will drastically change Mechatopia\Nas we know it 30,000 years from now.
+Dialogue: 0,1:30:41.17,1:30:45.22,Default,,0,0,0,,It will resemble the Heaven\Nthat I truly envision...
+Dialogue: 0,1:30:45.84,1:30:48.55,Default,,0,0,0,,Then...the horrid Robot Army...
+Dialogue: 0,1:30:48.93,1:30:52.22,Default,,0,0,0,,History will change. It will cease to exist.
+Dialogue: 0,1:30:55.19,1:30:56.23,Default,,0,0,0,,Shizuka-san!
+Dialogue: 0,1:30:56.51,1:30:57.50,Default,,0,0,0,,I'm so glad!
+Dialogue: 0,1:30:57.52,1:30:59.40,Default,,0,0,0,,Earth will be saved!
+Dialogue: 0,1:31:00.52,1:31:01.48,Default,,0,0,0,,But, Lilulu..!
+Dialogue: 0,1:31:01.94,1:31:03.36,Default,,0,0,0,,Lilulu, you too...
+Dialogue: 0,1:31:10.45,1:31:11.38,Default,,0,0,0,,Doctor!
+Dialogue: 0,1:31:11.40,1:31:13.40,Default,,0,0,0,,Doctor, pull yourself together!
+Dialogue: 0,1:31:14.82,1:31:15.50,Default,,0,0,0,,It's no good...
+Dialogue: 0,1:31:16.04,1:31:18.92,Default,,0,0,0,,My body is already dead...
+Dialogue: 0,1:31:19.04,1:31:19.75,Default,,0,0,0,,Doctor!
+Dialogue: 0,1:31:20.13,1:31:22.76,Default,,0,0,0,,Please let me do it! I will finish it!
+Dialogue: 0,1:31:24.21,1:31:24.86,Default,,0,0,0,,Lilulu...!
+Dialogue: 0,1:31:26.30,1:31:27.09,Default,,0,0,0,,Leave it to me.
+Dialogue: 0,1:31:28.55,1:31:29.35,Default,,0,0,0,,Lilulu!
+Dialogue: 0,1:31:30.22,1:31:31.43,Default,,0,0,0,,Lilulu, you are...
+Dialogue: 0,1:31:32.39,1:31:35.85,Default,,0,0,0,,Shizuka-san, I'm going to\Nmake the real Heaven!
+Dialogue: 0,1:31:36.81,1:31:40.19,Default,,0,0,0,,I'll become the angel of Mechatopia!
+Dialogue: 0,1:31:54.50,1:31:57.29,Default,,0,0,0,,Dang it! Out of energy! Here goes!
+Dialogue: 0,1:31:57.67,1:31:59.04,Default,,0,0,0,,You punks!
+Dialogue: 0,1:32:00.00,1:32:01.38,Default,,0,0,0,,You punks! You punks!!
+Dialogue: 0,1:32:02.34,1:32:04.63,Default,,0,0,0,,Don't get any closer! I'll pee on you!
+Dialogue: 0,1:32:05.09,1:32:06.55,Default,,0,0,0,,Mommy, help!
+Dialogue: 0,1:32:06.92,1:32:08.97,Default,,0,0,0,,Doraemooon!
+Dialogue: 0,1:32:12.51,1:32:16.48,Default,,0,0,0,,Doraemon, we're done\Nfor! Earth is finished!
+Dialogue: 0,1:32:16.52,1:32:19.56,Default,,0,0,0,,Don't cry! We did all we could!
+Dialogue: 0,1:32:48.30,1:32:49.68,Default,,0,0,0,,The robots are disappearing!
+Dialogue: 0,1:32:49.88,1:32:50.76,Default,,0,0,0,,Lilulu!!
+Dialogue: 0,1:32:52.89,1:32:53.93,Default,,0,0,0,,Shizuka-san...
+Dialogue: 0,1:32:54.56,1:32:56.18,Default,,0,0,0,,Looks like it worked...
+Dialogue: 0,1:32:56.31,1:32:57.18,Default,,0,0,0,,I'm glad.
+Dialogue: 0,1:32:56.59,1:33:03.21,InsertRO,,0,0,0,,Yuuhi wo oikakete konna ni tooku made
+Dialogue: 0,1:32:56.59,1:33:03.21,InsertEN,,0,0,0,,I chased the sunset and came this far
+Dialogue: 0,1:33:03.30,1:33:08.92,InsertRO,,0,0,0,,Kakete kimashita shiranai uchi ni
+Dialogue: 0,1:33:03.30,1:33:08.92,InsertEN,,0,0,0,,I was running without noticing
+Dialogue: 0,1:33:09.78,1:33:16.02,InsertRO,,0,0,0,,Mou kaerou to omottemiru keredo
+Dialogue: 0,1:33:09.78,1:33:16.02,InsertEN,,0,0,0,,I was already thinking of going home
+Dialogue: 0,1:33:16.43,1:33:22.83,InsertRO,,0,0,0,,Karada ga hitori de ni hashitteyuku no desu
+Dialogue: 0,1:33:16.43,1:33:22.83,InsertEN,,0,0,0,,But I cannot stop my body from running
+Dialogue: 0,1:33:23.73,1:33:29.53,InsertRO,,0,0,0,,Doushite nandarou tsukareteiru no ni
+Dialogue: 0,1:33:23.73,1:33:29.53,InsertEN,,0,0,0,,I wonder why, I'm so tired
+Dialogue: 0,1:33:30.34,1:33:36.64,InsertRO,,0,0,0,,Dare ga yobundarou yuuhi no mukou de
+Dialogue: 0,1:33:30.34,1:33:36.64,InsertEN,,0,0,0,,Who is calling me, beyond the sunset
+Dialogue: 0,1:33:37.04,1:33:43.63,InsertRO,,0,0,0,,Watashi watashi ga fushigi
+Dialogue: 0,1:33:37.04,1:33:43.63,InsertEN,,0,0,0,,I am, I am mysterious
+Dialogue: 0,1:33:44.30,1:33:49.40,InsertRO,,0,0,0,,Totemo watashi ga fushigi
+Dialogue: 0,1:33:44.30,1:33:49.40,InsertEN,,0,0,0,,I am very mysterious
+Dialogue: 0,1:33:49.45,1:33:51.34,InsertRO,,0,0,0,,watashi
+Dialogue: 0,1:33:49.45,1:33:51.34,InsertEN,,0,0,0,,I am...
+Dialogue: 0,1:33:51.75,1:33:55.63,InsertRO,,0,0,0,,watashi ga fushigi
+Dialogue: 0,1:33:51.75,1:33:55.63,InsertEN,,0,0,0,,I am very mysterious
+Dialogue: 0,1:32:57.73,1:32:58.60,Default,,0,0,0,,Lilulu...
+Dialogue: 0,1:32:59.48,1:33:01.19,Default,,0,0,0,,When I'm reborn...
+Dialogue: 0,1:33:03.06,1:33:04.77,Default,,0,0,0,,I want to be an angelic robot...
+Dialogue: 0,1:33:05.13,1:33:07.11,Default,,0,0,0,,Lilulu, you've become...
+Dialogue: 0,1:33:07.49,1:33:08.86,Default,,0,0,0,,You've become an angel!
+Dialogue: 0,1:33:09.74,1:33:10.61,Default,,0,0,0,,I'm happy...
+Dialogue: 0,1:33:11.74,1:33:14.12,Default,,0,0,0,,A robot that sheds tears...
+Dialogue: 0,1:33:14.58,1:33:15.53,Default,,0,0,0,,Strange, isn't it?
+Dialogue: 0,1:33:16.24,1:33:17.12,Default,,0,0,0,,We are...
+Dialogue: 0,1:33:17.49,1:33:18.70,Default,,0,0,0,,...friends forever!
+Dialogue: 0,1:33:20.50,1:33:21.54,Default,,0,0,0,,Friends!
+Dialogue: 0,1:33:28.67,1:33:30.05,Default,,0,0,0,,Lilulu!!
+Dialogue: 0,1:33:35.85,1:33:39.14,Default,,0,0,0,,I want...to be able to cry too...!
+Dialogue: 0,1:33:49.11,1:33:51.07,Default,,0,0,0,,We...saved Earth!
+Dialogue: 0,1:33:52.45,1:33:55.41,Default,,0,0,0,,Not sure what happened, but yeah!
+Dialogue: 0,1:33:55.78,1:33:57.58,Default,,0,0,0,,It's sunrise too!
+Dialogue: 0,1:33:57.87,1:33:59.41,Default,,0,0,0,,I'm in the mood to celebrate!
+Dialogue: 0,1:34:05.65,1:34:06.34,Default,,0,0,0,,Shizuka-chan!
+Dialogue: 0,1:34:06.96,1:34:08.59,Default,,0,0,0,,Shizuka-chan!
+Dialogue: 0,1:34:11.80,1:34:13.59,Default,,0,0,0,,What... Lilulu did?
+Dialogue: 0,1:34:30.57,1:34:32.11,Default,,0,0,0,,Nobi, you're staying!
+Dialogue: 0,1:34:32.32,1:34:35.54,Default,,0,0,0,,You've been daydreaming lately.\NPay attention in class!
+Dialogue: 0,1:34:37.24,1:34:38.37,Default,,0,0,0,,Mechatopia...
+Dialogue: 0,1:34:39.16,1:34:40.54,Default,,0,0,0,,I wonder what it's like now.
+Dialogue: 0,1:34:41.80,1:34:44.68,Default,,0,0,0,,It's probably a wonderful\Nplace like Heaven!
+Dialogue: 0,1:34:45.61,1:34:47.15,Default,,0,0,0,,I wonder if Lilulu's been reborn yet.
+Dialogue: 0,1:34:48.30,1:34:50.09,Default,,0,0,0,,I wish that she'd visit Earth again.
+Dialogue: 0,1:34:50.40,1:34:52.03,Default,,0,0,0,,On vacation or something.
+Dialogue: 0,1:34:54.75,1:34:55.46,Default,,0,0,0,,Lilulu?
+Dialogue: 0,1:34:58.12,1:34:58.74,Default,,0,0,0,,Lilulu!
+Dialogue: 0,1:35:03.77,1:35:05.48,Default,,0,0,0,,It is Lilulu!
+Dialogue: 0,1:35:08.19,1:35:08.98,Default,,0,0,0,,Alright Nobi.
+Dialogue: 0,1:35:09.77,1:35:11.32,Default,,0,0,0,,You can go home now.
+Dialogue: 0,1:35:11.44,1:35:12.07,Default,,0,0,0,,Yes sir!
+Dialogue: 0,1:35:12.94,1:35:13.99,Default,,0,0,0,,Goodbye!
+Dialogue: 0,1:35:17.36,1:35:18.57,Default,,0,0,0,,Hey! Everyone!
+Dialogue: 0,1:35:18.95,1:35:20.83,Default,,0,0,0,,What? Really?
+Dialogue: 0,1:35:20.87,1:35:21.99,Default,,0,0,0,,Really!
+Dialogue: 0,1:35:24.12,1:35:25.66,Default,,0,0,0,,Where? Where is she?
+Dialogue: 0,1:35:27.96,1:35:29.84,Default,,0,0,0,,Your eyes are playing tricks on you!
+Dialogue: 0,1:35:29.96,1:35:31.75,Default,,0,0,0,,Yeah, maybe it was an alien space ship.
+Dialogue: 0,1:35:31.88,1:35:34.92,Default,,0,0,0,,Really! Above the cloud over there!
+Dialogue: 0,1:35:36.97,1:35:38.93,Default,,0,0,0,,Then she's an angel!
+Dialogue: 0,1:35:39.05,1:35:41.68,Default,,0,0,0,,Exactly! Lilulu's an angel!
+Dialogue: 0,1:35:04.31,1:35:10.44,InsertRO,,0,0,0,,Yuuhi wo oikakete konna ni tooku made
+Dialogue: 0,1:35:04.31,1:35:10.44,InsertEN,,0,0,0,,I chased the sunset and came this far
+Dialogue: 0,1:35:11.02,1:35:16.02,InsertRO,,0,0,0,,Kakete kimashita shiranai uchi ni
+Dialogue: 0,1:35:11.02,1:35:16.02,InsertEN,,0,0,0,,I was running without noticing
+Dialogue: 0,1:35:17.44,1:35:23.74,InsertRO,,0,0,0,,Mou kaerou to omottemiru keredo
+Dialogue: 0,1:35:17.44,1:35:23.74,InsertEN,,0,0,0,,I was already thinking of going home
+Dialogue: 0,1:35:23.99,1:35:29.77,InsertRO,,0,0,0,,Karada ga hitori de ni hashitteyuku no desu
+Dialogue: 0,1:35:23.99,1:35:29.77,InsertEN,,0,0,0,,But I cannot stop my body from running
+Dialogue: 0,1:35:31.49,1:35:37.04,InsertRO,,0,0,0,,Doushite nandarou tsukareteiru no ni
+Dialogue: 0,1:35:31.49,1:35:37.04,InsertEN,,0,0,0,,I wonder why, I'm so tired
+Dialogue: 0,1:35:37.90,1:35:44.60,InsertRO,,0,0,0,,Dare ga yobundarou yuuhi no mukou de
+Dialogue: 0,1:35:37.90,1:35:44.60,InsertEN,,0,0,0,,Who is calling me, beyond the sunset
+Dialogue: 0,1:35:45.43,1:35:51.83,SongEN,,0,0,0,,I am, I am mysterious
+Dialogue: 0,1:35:45.43,1:35:51.83,SongRomaji,,0,0,0,,Watashi watashi ga fushigi
+Dialogue: 0,1:35:52.16,1:35:56.91,SongEN,,0,0,0,,I am very mysterious
+Dialogue: 0,1:35:52.16,1:35:56.91,SongRomaji,,0,0,0,,Totemo watashi ga fushigi
+Dialogue: 0,1:35:57.07,1:36:04.53,SongEN,,0,0,0,,I am, I am very mysterious
+Dialogue: 0,1:35:57.07,1:36:04.53,SongRomaji,,0,0,0,,Watashi watashi ga fushigi
+Dialogue: 0,1:36:06.90,1:36:13.29,SongEN,,0,0,0,,Even nights when my eyes seem to lack tears
+Dialogue: 0,1:36:06.90,1:36:13.29,SongRomaji,,0,0,0,,Namida ga hitotsubu mo nokoranai youni
+Dialogue: 0,1:36:13.33,1:36:19.13,SongEN,,0,0,0,,I still cried last night
+Dialogue: 0,1:36:13.33,1:36:19.13,SongRomaji,,0,0,0,,Naitemimashita kinou no yoru ni
+Dialogue: 0,1:36:20.10,1:36:26.57,SongEN,,0,0,0,,Every time I remember you
+Dialogue: 0,1:36:20.10,1:36:26.57,SongRomaji,,0,0,0,,Dakedo anata wo omoidasu tabi ni
+Dialogue: 0,1:36:26.74,1:36:32.51,SongEN,,0,0,0,,My eyes are filled with tears
+Dialogue: 0,1:36:26.74,1:36:32.51,SongRomaji,,0,0,0,,Namida ga nandodemo nijinde kuru no desu
+Dialogue: 0,1:36:33.81,1:36:39.60,SongEN,,0,0,0,,Why does this happen, I don't want to cry
+Dialogue: 0,1:36:33.81,1:36:39.60,SongRomaji,,0,0,0,,Doushite nandarou nakitakunai noni
+Dialogue: 0,1:36:40.21,1:36:47.30,SongEN,,0,0,0,,Where do they come from, my tear drops
+Dialogue: 0,1:36:40.21,1:36:47.30,SongRomaji,,0,0,0,,Doko kara kurundarou namida no shizukutachi
+Dialogue: 0,1:36:47.65,1:36:53.91,SongEN,,0,0,0,,I am, I am very mysterious
+Dialogue: 0,1:36:47.65,1:36:53.91,SongRomaji,,0,0,0,,Watashi, watashi ga fushigi
+Dialogue: 0,1:36:54.49,1:36:59.21,SongEN,,0,0,0,,I am very mysterious
+Dialogue: 0,1:36:54.49,1:36:59.21,SongRomaji,,0,0,0,,Totemo watashi ga fushigi
+Dialogue: 0,1:36:59.26,1:37:03.30,SongEN,,0,0,0,,I am...
+Dialogue: 0,1:36:59.26,1:37:03.30,SongRomaji,,0,0,0,,watashi
+Dialogue: 0,1:37:03.44,1:37:10.79,SongEN,,0,0,0,,I am very mysterious
+Dialogue: 0,1:37:03.44,1:37:10.79,SongRomaji,,0,0,0,,Watashi ga fushigi
+
