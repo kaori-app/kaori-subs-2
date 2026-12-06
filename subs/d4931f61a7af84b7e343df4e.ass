@@ -1,0 +1,384 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q1,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q2,Tempus Sans ITC,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q3,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q4,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q5,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:02:03.60,0:02:04.81,Q1,,0,0,0,,I've found it!
+Dialogue: 1,0:02:26.94,0:02:30.98,Q1,,0,0,0,,The rise and fall of mankind throughout history\Nhas been dictated by the laws of Heaven.
+Dialogue: 1,0:02:32.40,0:02:35.10,Q1,,0,0,0,,On Planet Earst, the peace of a\Nthousand years has been shattered.
+Dialogue: 1,0:02:35.73,0:02:38.65,Q1,,0,0,0,,Wicked spirits run rampant across the lands,
+Dialogue: 1,0:02:39.35,0:02:42.60,Q1,,0,0,0,,while warlords and thieves assert\Ndominance over the country,
+Dialogue: 1,0:02:43.02,0:02:45.65,Q1,,0,0,0,,leaving the world in utter turmoil.
+Dialogue: 1,0:02:48.10,0:02:52.19,Q1,,0,0,0,,However, a courageous man by the name\Nof Mardoul has risen to the occasion,
+Dialogue: 1,0:02:52.19,0:02:55.60,Q1,,0,0,0,,setting out on a campaign to end the chaos\Nand unite all of Earst
+Dialogue: 1,0:02:55.60,0:02:59.90,Q1,,0,0,0,,by reviving mechanical Panzers that\Nsleep deep below the surface.
+Dialogue: 1,0:03:16.44,0:03:18.69,Q1,,0,0,0,,Now that we've completely driven them\Nfrom the Triad Valley,
+Dialogue: 1,0:03:18.69,0:03:21.02,Q1,,0,0,0,,the Fowl Tribe's assault has come to a standstill.
+Dialogue: 1,0:03:21.31,0:03:25.19,Q1,,0,0,0,,That being said, the Fowl Tribe can control the wind\Nand launch attacks with lightning speed,
+Dialogue: 1,0:03:25.19,0:03:28.02,Q1,,0,0,0,,so we must remain vigilant\Nagainst another offensive.
+Dialogue: 1,0:03:29.02,0:03:31.69,Q1,,0,0,0,,I have no doubt they will defend their\Nstronghold to the last man.
+Dialogue: 1,0:03:32.23,0:03:35.44,Q1,,0,0,0,,Any strategy that we employ will\Nsurely be met with resistance.
+Dialogue: 1,0:03:35.94,0:03:38.02,Q1,,0,0,0,,Therefore, we shall split our army\Ninto three battalions
+Dialogue: 1,0:03:38.02,0:03:39.31,Q1,,0,0,0,,and lay siege to the enemy stronghold.
+Dialogue: 1,0:03:39.73,0:03:40.94,Q1,,0,0,0,,High Schultatte...
+Dialogue: 1,0:03:40.94,0:03:42.15,Q1,,0,0,0,,Sir!
+Dialogue: 1,0:03:42.15,0:03:44.56,Q1,,0,0,0,,Prepare your Panzer squadron for\Na direct frontal assault.
+Dialogue: 1,0:03:44.56,0:03:45.56,Q1,,0,0,0,,Yes, sir!
+Dialogue: 1,0:03:45.69,0:03:46.69,Q1,,0,0,0,,Joldy!
+Dialogue: 1,0:03:46.69,0:03:47.69,Q1,,0,0,0,,Sir!
+Dialogue: 1,0:03:47.69,0:03:50.85,Q1,,0,0,0,,Your Panzer squadron shall climb the cliffs\Non the valley's left side.
+Dialogue: 1,0:03:50.85,0:03:52.77,Q1,,0,0,0,,Then prepare for an aerial assault.
+Dialogue: 1,0:03:52.77,0:03:53.77,Q1,,0,0,0,,Yessir!
+Dialogue: 1,0:03:54.23,0:03:57.69,Q1,,0,0,0,,I shall take command of a bombardment squadron\Nfrom the cliffs that lay behind the frontlines.
+Dialogue: 1,0:03:57.69,0:03:58.69,Q1,,0,0,0,,High Schultatte!
+Dialogue: 1,0:03:58.69,0:04:01.35,Q1,,0,0,0,,Do not underestimate the resilience\Nof their stronghold.
+Dialogue: 1,0:04:01.56,0:04:03.44,Q1,,0,0,0,,My attack shall be swift and merciless.
+Dialogue: 1,0:04:03.44,0:04:05.35,Q1,,0,0,0,,It won't take long for the Fowl Tribe to lose heart.
+Dialogue: 1,0:04:05.98,0:04:07.52,Q1,,0,0,0,,For I will be the first of our forces to strike!
+Dialogue: 1,0:04:07.52,0:04:08.77,Q1,,0,0,0,,Oh, that sounds promising.
+Dialogue: 1,0:04:09.19,0:04:10.85,Q1,,0,0,0,,And what strategy do you have in mind, Joldy?
+Dialogue: 1,0:04:11.35,0:04:15.23,Q1,,0,0,0,,I will observe the enemy's actions and\Nthen adapt my plans to counter them accordingly.
+Dialogue: 1,0:04:15.65,0:04:17.27,Q1,,0,0,0,,You're being sloppy, Joldy!
+Dialogue: 1,0:04:17.27,0:04:20.23,Q1,,0,0,0,,Giving the Fowl Tribe time to act\Nwill only put us at a disadvantage!
+Dialogue: 1,0:04:20.23,0:04:21.52,Q1,,0,0,0,,But, Elder Brother...
+Dialogue: 1,0:04:21.52,0:04:23.69,Q1,,0,0,0,,At each other's throats before\Nthe battle has even begun.
+Dialogue: 1,0:04:23.69,0:04:24.90,Q1,,0,0,0,,Just relax.
+Dialogue: 1,0:04:24.90,0:04:27.19,Q1,,0,0,0,,Let us look forward to seeing how\Nthe events of tomorrow turn out.
+Dialogue: 1,0:04:27.19,0:04:28.19,Q1,,0,0,0,,Right.
+Dialogue: 1,0:04:28.60,0:04:29.60,Q1,,0,0,0,,Sir.
+Dialogue: 1,0:04:30.48,0:04:32.85,Q1,,0,0,0,,Very good, this brings an end to the war council.
+Dialogue: 1,0:04:32.85,0:04:34.77,Q1,,0,0,0,,Spend the evening at your leisure, everyone.
+Dialogue: 1,0:04:34.94,0:04:37.10,Q1,,0,0,0,,Let us celebrate our impending victory!
+Dialogue: 1,0:04:37.10,0:04:38.31,Q1,,0,0,0,,Bring out the drinks!
+Dialogue: 1,0:04:43.44,0:04:45.81,Q1,,0,0,0,,It's already been three months\Nsince we launched this campaign.
+Dialogue: 1,0:04:45.81,0:04:48.19,Q1,,0,0,0,,We'll soon return to the castle\Nwith our heads held high.
+Dialogue: 1,0:05:12.35,0:05:16.65,Q1,,0,0,0,,The fraught and cursed history of Earst\Nis about to come to a close.
+Dialogue: 1,0:05:17.06,0:05:20.35,Q1,,0,0,0,,We have the revival of the Panzers\Nto thank for that.
+Dialogue: 1,0:05:21.52,0:05:24.73,Q1,,0,0,0,,But I am condemned for defying\NHeaven and Earth.
+Dialogue: 1,0:05:24.73,0:05:27.31,Q1,,0,0,0,,The day will come when I must\Ngive myself to divine wrath.
+Dialogue: 1,0:05:32.44,0:05:33.65,Q1,,0,0,0,,Heed my words.
+Dialogue: 1,0:05:35.23,0:05:38.65,Q1,,0,0,0,,For the fate of Earst has been written in stone\Nand passed down through the ages.
+Dialogue: 1,0:05:38.90,0:05:41.40,Q1,,0,0,0,,Father, do you speak of the legendary iron giant?
+Dialogue: 1,0:05:41.40,0:05:42.40,Q1,,0,0,0,,Yes.
+Dialogue: 1,0:05:43.90,0:05:47.23,Q1,,0,0,0,,Legend says the one who revives\Nthe Panzers from below the surface,
+Dialogue: 1,0:05:47.23,0:05:50.90,Q1,,0,0,0,,shall ultimately meet their end\Nwhen the iron giant appears.
+Dialogue: 1,0:05:51.85,0:05:56.77,Q1,,0,0,0,,Then the Panzers shall once again sink deep\Ninto the ground and sleep for many ages.
+Dialogue: 1,0:05:57.48,0:05:58.73,Q1,,0,0,0,,It's just a fairy tale.
+Dialogue: 1,0:05:58.73,0:06:01.23,Q1,,0,0,0,,Your exploits will surely bring\Ngreat prosperity to Earst, Father!
+Dialogue: 1,0:06:01.52,0:06:02.81,Q1,,0,0,0,,High Schultatte!
+Dialogue: 1,0:06:02.81,0:06:04.44,Q1,,0,0,0,,All has been ordained by God.
+Dialogue: 1,0:06:04.44,0:06:06.23,Q1,,0,0,0,,There is no way for us to oppose it.
+Dialogue: 1,0:06:12.40,0:06:13.85,Q1,,0,0,0,,Everything is impermanent.
+Dialogue: 1,0:06:14.69,0:06:16.44,Q1,,0,0,0,,Nothing remains the same.
+Dialogue: 1,0:06:16.77,0:06:19.27,Q1,,0,0,0,,You must realize that is also true\Nof the human heart.
+Dialogue: 1,0:06:22.19,0:06:23.44,Q1,,0,0,0,,It's begun to rain.
+Dialogue: 1,0:06:26.44,0:06:27.85,Q1,,0,0,0,,Where are you going, Joldy?
+Dialogue: 1,0:06:28.40,0:06:32.85,Q1,,0,0,0,,Well, I figured I would go give the soldiers\Nstuck in the rain a bit of booze to lift their spirits.
+Dialogue: 1,0:06:32.85,0:06:34.81,Q1,,0,0,0,,Ah, excellent idea.
+Dialogue: 1,0:06:35.10,0:06:38.35,Q1,,0,0,0,,The day when can all drink to\Nour heart's content draws close!
+Dialogue: 1,0:06:38.35,0:06:39.35,Q1,,0,0,0,,Right.
+Dialogue: 1,0:08:01.06,0:08:03.52,Q1,,0,0,0,,Hey, what are you standing around for?!\NHurry and put out the fire!
+Dialogue: 1,0:08:03.52,0:08:05.10,Q1,,0,0,0,,Bring water!\NRight now!
+Dialogue: 1,0:08:05.10,0:08:06.10,Q1,,0,0,0,,Yessir!
+Dialogue: 1,0:08:18.40,0:08:19.81,Q1,,0,0,0,,Father! Brother!
+Dialogue: 1,0:08:20.98,0:08:22.27,Q1,,0,0,0,,Hurry up!
+Dialogue: 1,0:08:22.27,0:08:23.27,Q1,,0,0,0,,There!
+Dialogue: 1,0:08:29.02,0:08:30.23,Q1,,0,0,0,,Are you okay?
+Dialogue: 1,0:08:30.98,0:08:31.98,Q1,,0,0,0,,Yes.
+Dialogue: 1,0:08:41.94,0:08:43.15,Q1,,0,0,0,,Brother?
+Dialogue: 1,0:08:44.90,0:08:46.44,Q1,,0,0,0,,You look awfully pale.
+Dialogue: 1,0:08:50.02,0:08:52.35,Q1,,0,0,0,,It's nothing.\NI'm just a little tired.
+Dialogue: 1,0:09:01.27,0:09:03.85,Q1,,0,0,0,,It wasn't just His Majesty and\NPrince High Schultatte who witnessed it.
+Dialogue: 1,0:09:03.85,0:09:06.65,Q1,,0,0,0,,Everyone who was there attests to seeing it!
+Dialogue: 1,0:09:07.02,0:09:09.10,Q1,,0,0,0,,It was a horrific illusion, indeed.
+Dialogue: 1,0:09:09.40,0:09:11.31,Q1,,0,0,0,,Was that an ominous sign of things to come?
+Dialogue: 1,0:09:11.31,0:09:13.81,Q1,,0,0,0,,Just the thought of it gives me chills.
+Dialogue: 1,0:09:25.60,0:09:26.98,Q3,,0,0,0,,What was that?
+Dialogue: 1,0:09:28.06,0:09:30.10,Q3,,0,0,0,,My eyes playing a foul trick on me?
+Dialogue: 1,0:09:31.10,0:09:32.69,Q3,,0,0,0,,There's no way I would ever...
+Dialogue: 1,0:09:39.31,0:09:41.19,Q1,,0,0,0,,Everything is impermanent.
+Dialogue: 1,0:09:41.65,0:09:43.31,Q1,,0,0,0,,Nothing remains the same.
+Dialogue: 1,0:09:44.10,0:09:47.19,Q1,,0,0,0,,We must realize that is\Nalso true of the human heart.
+Dialogue: 1,0:10:11.52,0:10:13.81,Q1,,0,0,0,,Mardoul is attacking!\NFifty Panzer units approach!
+Dialogue: 1,0:10:44.81,0:10:47.77,Q1,,0,0,0,,Grand Elder, you must hurry inside!\NIt's dangerous to be out here!
+Dialogue: 1,0:11:05.06,0:11:06.27,Q1,,0,0,0,,Grand Elder?!
+Dialogue: 1,0:11:06.56,0:11:07.77,Q1,,0,0,0,,Grand Elder!
+Dialogue: 1,0:11:12.77,0:11:14.77,Q1,,0,0,0,,Attention everyone!\NHeed me!
+Dialogue: 1,0:11:23.27,0:11:24.94,Q1,,0,0,0,,The war is now over!
+Dialogue: 1,0:11:24.94,0:11:28.35,Q1,,0,0,0,,You must cast all your weapons aside\Nfor the future of our tribe!
+Dialogue: 1,0:11:43.81,0:11:45.60,Q1,,0,0,0,,Have no fear,
+Dialogue: 1,0:11:45.60,0:11:48.48,Q1,,0,0,0,,for I shall protect the lives of everyone here\Nby putting my own on the line!
+Dialogue: 1,0:12:01.40,0:12:02.40,Q1,,0,0,0,,Aw, hell.
+Dialogue: 1,0:12:02.40,0:12:05.06,Q1,,0,0,0,,I can't believe that King Mardoul ordered us\Nto climb this damn thing.
+Dialogue: 1,0:12:05.06,0:12:08.19,Q1,,0,0,0,,Just goes to show you that he\Ntrusts us to get the job done.
+Dialogue: 1,0:12:08.19,0:12:09.23,Q1,,0,0,0,,Hup!
+Dialogue: 1,0:12:09.23,0:12:10.98,Q1,,0,0,0,,It's a straight shot to\Nthe enemy's fortress from here!
+Dialogue: 1,0:12:10.98,0:12:12.40,Q1,,0,0,0,,Standby until we receive orders!
+Dialogue: 1,0:12:19.44,0:12:21.02,Q1,,0,0,0,,All troops, cease advance!
+Dialogue: 1,0:12:37.31,0:12:39.23,Q1,,0,0,0,,I am leader of the Fowl Tribe, Otevi!
+Dialogue: 1,0:12:40.02,0:12:43.27,Q1,,0,0,0,,I am now laying down my weapon\Nand agree to submit to you!
+Dialogue: 1,0:12:43.27,0:12:44.90,Q1,,0,0,0,,Is that a declaration of surrender?
+Dialogue: 1,0:12:45.35,0:12:47.27,Q1,,0,0,0,,I am aware that is futile\Nto resist any further!
+Dialogue: 1,0:12:47.27,0:12:49.90,Q1,,0,0,0,,Therefore, I willingly put my life in your hands!
+Dialogue: 1,0:12:52.48,0:12:57.23,Q1,,0,0,0,,In all sincerity, we can no longer bear to see\Nour women and children slaughtered.
+Dialogue: 1,0:12:57.23,0:13:00.06,Q1,,0,0,0,,I beseech you for an audience with your king!
+Dialogue: 1,0:13:01.81,0:13:04.27,Q1,,0,0,0,,Please! Ask your king for mercy!
+Dialogue: 1,0:13:05.06,0:13:06.27,Q1,,0,0,0,,Silence!
+Dialogue: 1,0:13:06.27,0:13:08.31,Q1,,0,0,0,,Letting your people live will only bring trouble!
+Dialogue: 1,0:13:08.31,0:13:11.31,Q1,,0,0,0,,I offer my life to you\Nso that the Fowl Tribe may live on!
+Dialogue: 1,0:13:12.81,0:13:14.02,Q1,,0,0,0,,Enough prattle!
+Dialogue: 1,0:13:22.65,0:13:23.85,Q1,,0,0,0,,Grand Elder!
+Dialogue: 1,0:13:24.56,0:13:25.98,Q1,,0,0,0,,Kill every last one!
+Dialogue: 1,0:14:07.27,0:14:08.65,Q1,,0,0,0,,You won't get far.
+Dialogue: 1,0:14:16.98,0:14:18.52,Q1,,0,0,0,,Start evacuating the upper levels!
+Dialogue: 1,0:14:18.52,0:14:19.73,Q1,,0,0,0,,Okay!
+Dialogue: 1,0:14:27.94,0:14:29.40,Q1,,0,0,0,,Counterattack!
+Dialogue: 1,0:14:40.06,0:14:42.02,Q1,,0,0,0,,Artillery units!\NBlast them to bits!
+Dialogue: 1,0:15:48.77,0:15:49.98,Q1,,0,0,0,,No one escapes!
+Dialogue: 1,0:16:37.60,0:16:38.81,Q1,,0,0,0,,What?!
+Dialogue: 1,0:16:52.06,0:16:53.27,Q1,,0,0,0,,Enemy spotted!\NHurry!
+Dialogue: 1,0:16:53.85,0:16:55.06,Q1,,0,0,0,,Heave-ho!
+Dialogue: 1,0:17:04.27,0:17:06.02,Q1,,0,0,0,,This is the last of the injured\Nand the children.
+Dialogue: 1,0:17:06.02,0:17:07.02,Q1,,0,0,0,,Great!
+Dialogue: 1,0:17:09.56,0:17:11.02,Q1,,0,0,0,,You impudent little...
+Dialogue: 1,0:17:22.98,0:17:24.19,Q1,,0,0,0,,Who dares?!
+Dialogue: 1,0:17:28.73,0:17:29.94,Q1,,0,0,0,,Joldy!
+Dialogue: 1,0:17:33.40,0:17:34.65,Q1,,0,0,0,,Why did you stop me, Joldy?
+Dialogue: 1,0:17:34.65,0:17:37.31,Q1,,0,0,0,,Listen to me, Brother!\NAny more killing is meaningless!
+Dialogue: 1,0:17:37.31,0:17:38.31,Q1,,0,0,0,,Don't be a fool!
+Dialogue: 1,0:17:38.31,0:17:40.52,Q1,,0,0,0,,We can't afford to let even one of\Nthe Fowl Tribe escape alive.
+Dialogue: 1,0:17:40.52,0:17:42.06,Q1,,0,0,0,,That's why we launched a full offensive!
+Dialogue: 1,0:17:42.06,0:17:45.56,Q1,,0,0,0,,It looks to me like the Fowl Tribe was ready to\Ngive up on this fight from the beginning.
+Dialogue: 1,0:17:46.23,0:17:49.06,Q1,,0,0,0,,This has done nothing but spilled blood\Nthat didn't have to be.
+Dialogue: 1,0:17:49.44,0:17:50.98,Q1,,0,0,0,,Quit being so damn gullible!
+Dialogue: 1,0:17:51.60,0:17:53.94,Q1,,0,0,0,,Just look at how much damage\Nthey were capable of!
+Dialogue: 1,0:17:54.85,0:17:57.73,Q1,,0,0,0,,Who's to say they won't turn around and\Nrebel against father the first chance they got?
+Dialogue: 1,0:17:58.73,0:18:00.15,Q1,,0,0,0,,That's why I crushed them!
+Dialogue: 1,0:18:28.35,0:18:32.23,Q1,,0,0,0,,Father, please allow me to hunt down the\Nsurviving members of the Fowl Tribe!
+Dialogue: 1,0:18:34.65,0:18:38.77,Q1,,0,0,0,,I am positive they will plot a rebellion\Nagainst your rule if we let any escape alive!
+Dialogue: 1,0:18:40.35,0:18:43.69,Q1,,0,0,0,,I've heard talk that the Fowl Tribe\Nsought mercy from me.
+Dialogue: 1,0:18:44.40,0:18:46.31,Q1,,0,0,0,,It was just a scheme to try and buy time!
+Dialogue: 1,0:18:47.19,0:18:49.10,Q1,,0,0,0,,Yet I hear they threw down their weapons.
+Dialogue: 1,0:18:49.48,0:18:51.56,Q1,,0,0,0,,But Father, I foresaw them causing us trouble!
+Dialogue: 1,0:18:52.06,0:18:53.27,Q1,,0,0,0,,Enough excuses.
+Dialogue: 1,0:18:53.27,0:18:56.73,Q1,,0,0,0,,There was absolutely no need for you to murder\Nthose who had relinquished their weapons.
+Dialogue: 1,0:18:57.98,0:18:59.19,Q1,,0,0,0,,Pitiful souls...
+Dialogue: 1,0:19:08.56,0:19:12.65,Q1,,0,0,0,,High Schultatte, you shall round up\Nall of our Panzer forces
+Dialogue: 1,0:19:12.65,0:19:15.98,Q1,,0,0,0,,and encourage the war-weary people of the land\Nto return to their homes.
+Dialogue: 1,0:19:15.98,0:19:17.19,Q1,,0,0,0,,Father!
+Dialogue: 1,0:19:17.19,0:19:19.27,Q1,,0,0,0,,Allow me to join my brother and\Naide him with that task.
+Dialogue: 1,0:19:19.27,0:19:21.19,Q1,,0,0,0,,High Schultatte can handle it on his own.
+Dialogue: 1,0:19:21.56,0:19:23.56,Q1,,0,0,0,,Are you trying to make my return trip feel lonely?
+Dialogue: 1,0:19:24.94,0:19:26.15,Q1,,0,0,0,,Come now, Joldy!
+Dialogue: 1,0:19:26.65,0:19:28.52,Q1,,0,0,0,,I want to see Churull as soon as possible.
+Dialogue: 1,0:19:29.60,0:19:30.94,Q1,,0,0,0,,Okay, I shall accompany you.
+Dialogue: 1,0:20:14.52,0:20:18.77,Q1,,0,0,0,,It is only a matter of time until the survivors\Nof the Fowl Tribe come to seek revenge.
+Dialogue: 1,0:20:19.06,0:20:20.77,Q1,,0,0,0,,We should have killed the lot of them.
+Dialogue: 1,0:20:21.02,0:20:24.15,Q1,,0,0,0,,I am in full agreement with your\Nline of thinking, Prince High.
+Dialogue: 1,0:20:24.15,0:20:26.06,Q1,,0,0,0,,His Majesty is tainted by bias.
+Dialogue: 1,0:20:26.06,0:20:29.06,Q1,,0,0,0,,It seems to me that he favors\NPrince Joldy too much.
+Dialogue: 1,0:20:30.19,0:20:32.44,Q1,,0,0,0,,Indeed, I think the same.
+Dialogue: 1,0:20:32.44,0:20:35.69,Q1,,0,0,0,,Prince Joldy should be following the\Nexample that his elder brother has set.
+Dialogue: 1,0:20:35.69,0:20:38.48,Q1,,0,0,0,,Forget him, the heir to the throne\Nis obviously going to be Prince High.
+Dialogue: 1,0:20:38.48,0:20:40.02,Q1,,0,0,0,,Even His Majesty knows that much.
+Dialogue: 1,0:20:40.02,0:20:41.56,Q1,,0,0,0,,Yes, I'm well aware.
+Dialogue: 1,0:20:46.90,0:20:49.02,Q1,,0,0,0,,Where are you going?\NAllow us to accompany you.
+Dialogue: 1,0:20:49.44,0:20:52.77,Q1,,0,0,0,,I'd like to get some air.\NPlease just leave me be.
+Dialogue: 1,0:20:54.81,0:20:58.23,Q1,,0,0,0,,King Mardoul's grand undertaking to\Nreunite the shattered world
+Dialogue: 1,0:20:58.23,0:21:00.31,Q1,,0,0,0,,was now on the verge of becoming reality.
+Dialogue: 1,0:21:01.44,0:21:06.06,Q1,,0,0,0,,However, his adopted son who had\Ngrown up in the fires of war
+Dialogue: 1,0:21:06.06,0:21:10.02,Q1,,0,0,0,,was harboring questionable thoughts that\Ncast a grim outlook on the future.
+Dialogue: 1,0:21:40.10,0:21:41.31,Q1,,0,0,0,,No!
+Dialogue: 1,0:21:45.35,0:21:46.73,Q1,,0,0,0,,Th-this can't be...
+Dialogue: 1,0:21:46.73,0:21:47.94,Q1,,0,0,0,,Please stop it!
+Dialogue: 1,0:22:19.81,0:22:21.98,Q1,,0,0,0,,He's definitely become tougher.
+Dialogue: 1,0:22:21.98,0:22:24.56,Q1,,0,0,0,,Indeed, he's a match for Prince High now.
+Dialogue: 1,0:22:25.40,0:22:26.73,Q1,,0,0,0,,A rival for his brother, eh?
+Dialogue: 1,0:22:27.35,0:22:30.56,Q1,,0,0,0,,But y'know, he's still got a soft spot\Non top of it all.
+Dialogue: 1,0:22:32.40,0:22:34.56,Q1,,0,0,0,,He's grown into quite the young man.
+Dialogue: 1,0:22:37.44,0:22:38.65,Q1,,0,0,0,,Big Brother!
+Dialogue: 1,0:22:40.02,0:22:42.02,Q1,,0,0,0,,Girls have no business being around here!
+Dialogue: 1,0:22:44.69,0:22:46.31,Q1,,0,0,0,,Come on, don't be a meanie!
+Dialogue: 1,0:22:46.31,0:22:48.10,Q1,,0,0,0,,Say, will you give me a ride?
+Dialogue: 1,0:22:48.10,0:22:49.31,Q1,,0,0,0,,A ride?
+Dialogue: 1,0:22:49.77,0:22:51.23,Q1,,0,0,0,,Rolopples move fast, y'know!
+Dialogue: 1,0:22:51.23,0:22:52.44,Q1,,0,0,0,,Whoa, whoa!
+Dialogue: 1,0:22:53.19,0:22:55.35,Q1,,0,0,0,,I'm not scared,\Nbecause you'll be with me!
+Dialogue: 1,0:22:56.77,0:22:58.02,Q1,,0,0,0,,Okay, hop on.
+Dialogue: 1,0:22:58.27,0:22:59.27,Q1,,0,0,0,,Yay!
+Dialogue: 1,0:22:59.48,0:23:00.48,Q1,,0,0,0,,Go!
+Dialogue: 1,0:23:09.10,0:23:11.06,Q1,,0,0,0,,Ever since Prince Joldy returned\Nfrom the battlefield,
+Dialogue: 1,0:23:11.06,0:23:13.52,Q1,,0,0,0,,Princess Churull has become\Na real ray of sunshine.
+Dialogue: 1,0:23:13.52,0:23:16.44,Q1,,0,0,0,,Yeah, it's great to see siblings\Nwho get along so well.
+Dialogue: 1,0:23:16.44,0:23:19.65,Q1,,0,0,0,,But the three of them were adopted,\Nso they're not actually related, right?
+Dialogue: 1,0:23:19.65,0:23:22.15,Q1,,0,0,0,,They grew up together,\Nwhich makes 'em siblings in my book!
+Dialogue: 1,0:23:24.52,0:23:26.48,Q1,,0,0,0,,Oh, jeez!\NDon't goof around, brother!
+Dialogue: 1,0:23:26.90,0:23:28.40,Q1,,0,0,0,,Okay! Let's go for another run!
+Dialogue: 1,0:23:30.19,0:23:31.40,Q1,,0,0,0,,Your Majesty!
+Dialogue: 1,0:23:31.98,0:23:36.27,Q1,,0,0,0,,Prince High has arrived at the outskirts of the\Ncastle with all of our army in tow.
+Dialogue: 1,0:23:36.60,0:23:38.15,Q1,,0,0,0,,Oh! He's returned!
+Dialogue: 1,0:23:38.15,0:23:40.31,Q1,,0,0,0,,Let's give him a warm welcome.\NGather everyone!
+Dialogue: 1,0:23:40.31,0:23:41.31,Q1,,0,0,0,,Yessir!
+Dialogue: 1,0:24:12.23,0:24:14.27,Q1,,0,0,0,,Big Brother High!
+Dialogue: 1,0:24:22.81,0:24:25.44,Q1,,0,0,0,,Per Your Majesty's order,\Nall postwar operations have been settled.
+Dialogue: 1,0:24:25.44,0:24:28.15,Q1,,0,0,0,,With my duties fulfilled, I now make my return.
+Dialogue: 1,0:24:28.52,0:24:30.40,Q1,,0,0,0,,I applaud your efforts, High Schultatte.
+Dialogue: 1,0:24:30.73,0:24:33.94,Q1,,0,0,0,,But I must say that you look rather unwell.\NAre you feeling sick?
+Dialogue: 1,0:24:35.73,0:24:37.15,Q1,,0,0,0,,No, not at all.
+Dialogue: 1,0:24:37.77,0:24:39.81,Q1,,0,0,0,,Then it must be the fatigue.
+Dialogue: 1,0:24:39.81,0:24:42.44,Q1,,0,0,0,,You are free to rest as much as you wish.
+Dialogue: 1,0:24:42.44,0:24:43.44,Q1,,0,0,0,,Yes, sir.
+Dialogue: 1,0:24:44.98,0:24:48.15,Q1,,0,0,0,,Wonderful, all is well and good now!\NLet us celebrate!
+Dialogue: 1,0:24:48.15,0:24:49.81,Q1,,0,0,0,,Make preparations for a banquet!
+Dialogue: 1,0:24:58.60,0:25:01.19,Q1,,0,0,0,,After thirteen long years of waging war,
+Dialogue: 1,0:25:01.19,0:25:04.40,Q1,,0,0,0,,peace has finally returned to\Nour great land of Earst.
+Dialogue: 1,0:25:04.40,0:25:07.15,Q1,,0,0,0,,And it is all thanks to the power\Nand influence of Your Majesty.
+Dialogue: 1,0:25:07.69,0:25:09.52,Q1,,0,0,0,,As your loyal subjects,
+Dialogue: 1,0:25:09.52,0:25:13.10,Q1,,0,0,0,,we offer our sincerest congratulations\Non the safe return of your son.
+Dialogue: 1,0:25:13.52,0:25:17.10,Q1,,0,0,0,,Thank you, this victory would not have been\Npossible without all of your faithful service.
+Dialogue: 1,0:25:17.10,0:25:19.06,Q1,,0,0,0,,As your king,\NI cannot express my gratitude enough.
+Dialogue: 1,0:25:19.06,0:25:23.19,Q1,,0,0,0,,On behalf of all your subjects, I deeply appreciate\Ngetting such high praise from Your Majesty.
+Dialogue: 1,0:25:23.69,0:25:25.56,Q1,,0,0,0,,You may all be carefree tonight!
+Dialogue: 1,0:25:25.56,0:25:27.94,Q1,,0,0,0,,Drink! Sing! Dance!
+Dialogue: 1,0:25:29.23,0:25:31.15,Q1,,0,0,0,,It's nice to see Father so happy!
+Dialogue: 1,0:25:31.48,0:25:34.15,Q1,,0,0,0,,Yeah, I haven't seen him like\Nthat in many moons.
+Dialogue: 1,0:25:35.19,0:25:36.48,Q1,,0,0,0,,Oh, you flatter me!
+Dialogue: 1,0:25:48.31,0:25:51.19,Q1,,0,0,0,,Big Brother, let's go talk with Father!\NC'mon!
+Dialogue: 1,0:25:51.19,0:25:52.40,Q1,,0,0,0,,S-sure.
+Dialogue: 1,0:25:52.77,0:25:54.56,Q1,,0,0,0,,I wanna dance with you ladies!
+Dialogue: 1,0:25:55.98,0:25:57.56,Q1,,0,0,0,,Are you okay, Sir Yoda?
+Dialogue: 1,0:25:57.56,0:25:59.48,Q1,,0,0,0,,Are you kidding me?
+Dialogue: 1,0:25:59.48,0:26:02.48,Q1,,0,0,0,,I've never felt more alive\Nin all sixty-six years of my life!
+Dialogue: 1,0:26:03.31,0:26:07.23,Q1,,0,0,0,,His Majesty is the luckiest man I've ever met to be\Nruling over such a wonderful kingdom!
+Dialogue: 1,0:26:07.90,0:26:11.06,Q1,,0,0,0,,And with three treasured children,\Nall of whom have matured splendidly!
+Dialogue: 1,0:26:12.10,0:26:15.06,Q1,,0,0,0,,Three children that I was able to raise\Nwithout ever needing to marry a wife.
+Dialogue: 1,0:26:15.06,0:26:16.27,Q1,,0,0,0,,Remarkable, isn't it?
+Dialogue: 1,0:26:16.69,0:26:18.94,Q1,,0,0,0,,It sure is!\NYou got me beat!
+Dialogue: 1,0:26:19.98,0:26:21.90,Q1,,0,0,0,,They're amazing kids in their own right!
+Dialogue: 1,0:26:21.90,0:26:25.69,Q1,,0,0,0,,Prince High and Prince Joldy!\NBoth of them are strapping young fellas!
+Dialogue: 1,0:26:25.69,0:26:29.90,Q1,,0,0,0,,Trust me when I say, there's no doubt this kingdom\Nwill prosper for many ages to come!
+Dialogue: 1,0:26:33.85,0:26:36.06,Q1,,0,0,0,,Oh! If it isn't the lovely Princess Churull!
+Dialogue: 1,0:26:36.06,0:26:38.85,Q1,,0,0,0,,You've become even more beautiful\Nthan the last time I saw you!
+Dialogue: 1,0:26:38.85,0:26:40.48,Q1,,0,0,0,,Oh, you silly old man.
+Dialogue: 1,0:26:42.35,0:26:45.31,Q1,,0,0,0,,I dare say that she's even more adorable\Nwhen she gets all shy!
+Dialogue: 1,0:26:45.31,0:26:48.06,Q1,,0,0,0,,Help, Brother!\NGramps is teasing me.
+Dialogue: 1,0:26:48.06,0:26:51.31,Q1,,0,0,0,,Oh-ho? Princess Churull,\Nare you after Prince Joldy's attention?
+Dialogue: 1,0:26:53.73,0:26:56.44,Q1,,0,0,0,,Or maybe you prefer Prince High Schultatte?
+Dialogue: 1,0:26:56.44,0:26:57.81,Q1,,0,0,0,,That's enough out of you!
+Dialogue: 1,0:26:57.81,0:26:59.65,Q1,,0,0,0,,Yikes!
+Dialogue: 1,0:27:00.19,0:27:01.40,Q1,,0,0,0,,Sir Yoda!
+Dialogue: 1,0:27:01.60,0:27:05.02,Q1,,0,0,0,,In any case, one of those two will be\Nthe next to inherit the throne.
+Dialogue: 1,0:27:05.02,0:27:07.65,Q1,,0,0,0,,And Princess Churull shall be their Queen!
+Dialogue: 1,0:27:18.60,0:27:22.56,Q1,,0,0,0,,Enough, Gramps, you should focus more on\Nyour health than the future of the kingdom.
+Dialogue: 1,0:27:22.56,0:27:24.06,Q1,,0,0,0,,R-rightly so!
+Dialogue: 1,0:27:24.06,0:27:25.65,Q1,,0,0,0,,Indeed!
+Dialogue: 1,0:28:28.81,0:28:30.02,Q1,,0,0,0,,Not again.
+Dialogue: 1,0:28:55.52,0:28:57.06,Q1,,0,0,0,,Prince High Schultatte!
+Dialogue: 1,0:28:57.06,0:28:59.31,Q1,,0,0,0,,Sir, you know this is the chamber\Nof the Panzer Fiend!
+Dialogue: 1,0:28:59.31,0:29:01.69,Q1,,0,0,0,,Only his Royal Majesty is\Nallowed to enter here!
+Dialogue: 1,0:29:01.69,0:29:03.77,Q1,,0,0,0,,I'm sorry, we can't allow you to pass.
+Dialogue: 1,0:29:07.85,0:29:09.06,Q1,,0,0,0,,Pr-Prince High?!
+Dialogue: 1,0:30:02.77,0:30:04.27,Q1,,0,0,0,,So, this is your doing.
+Dialogue: 1,0:30:11.90,0:30:13.85,Q1,,0,0,0,,It's all mine for the taking, eh?
+Dialogue: 1,0:30:40.85,0:30:43.35,Q1,,0,0,0,,High Schultatte, I figured I'd find you here!
+Dialogue: 1,0:30:52.73,0:30:54.60,Q1,,0,0,0,,It's such a repulsive thing.
+Dialogue: 1,0:31:00.73,0:31:02.27,Q1,,0,0,0,,Listen, High Schultatte.
+Dialogue: 1,0:31:02.81,0:31:06.15,Q1,,0,0,0,,I am planning to send all of the\NPanzers back underground.
+Dialogue: 1,0:31:10.73,0:31:14.15,Q1,,0,0,0,,As it stands now,\NEarst no longer has a need for them.
+Dialogue: 1,0:31:15.44,0:31:18.27,Q1,,0,0,0,,I don't believe in the legends of old,
+Dialogue: 1,0:31:18.27,0:31:20.73,Q1,,0,0,0,,but I know these machines will\Nundoubtedly cause more bloodshed.
+Dialogue: 1,0:31:21.40,0:31:24.90,Q1,,0,0,0,,That's why I want to ensure they return to\Nthe ground from whence they came.
+Dialogue: 1,0:31:25.90,0:31:29.23,Q1,,0,0,0,,I get the feeling even the Panzers\Nthemselves desire that.
+Dialogue: 1,0:31:29.69,0:31:30.90,Q1,,0,0,0,,You're wrong!
+Dialogue: 1,0:31:31.52,0:31:34.31,Q1,,0,0,0,,What this one desires is a new master!
+Dialogue: 1,0:31:35.52,0:31:37.60,Q1,,0,0,0,,That's nothing more than an ugly delusion!
+Dialogue: 1,0:31:39.56,0:31:42.06,Q1,,0,0,0,,Delusions can sometimes give birth to reality.
+Dialogue: 1,0:31:48.98,0:31:50.44,Q1,,0,0,0,,Come now, High Schultatte...
+Dialogue: 1,0:31:51.10,0:31:53.94,Q1,,0,0,0,,you are being haunted by a bad dream.
+Dialogue: 1,0:31:54.98,0:31:56.19,Q1,,0,0,0,,A dream?
+Dialogue: 1,0:31:57.19,0:31:59.48,Q1,,0,0,0,,It seems you'll never be able to understand.
+Dialogue: 1,0:32:00.15,0:32:02.23,Q1,,0,0,0,,Even if it is just a nightmare...
+Dialogue: 1,0:32:34.85,0:32:36.73,Q1,,0,0,0,,H-High Schultatte...
+Dialogue: 1,0:32:37.40,0:32:39.69,Q1,,0,0,0,,listen to your father's dying wish...
+Dialogue: 1,0:32:40.15,0:32:42.52,Q1,,0,0,0,,Send the Panzers back underground!
+Dialogue: 1,0:32:52.23,0:32:54.77,Q1,,0,0,0,,You must avoid inheriting my fate.
+Dialogue: 1,0:32:55.10,0:32:58.77,Q1,,0,0,0,,Do not provoke and awaken the iron giant!
+Dialogue: 1,0:32:59.94,0:33:01.90,Q1,,0,0,0,,Farewell, High...
+Dialogue: 1,0:33:44.48,0:33:45.48,Q1,,0,0,0,,Big Brother?
+Dialogue: 1,0:33:53.10,0:33:54.31,Q1,,0,0,0,,Prince Joldy!
+Dialogue: 1,0:33:54.77,0:33:58.23,Q1,,0,0,0,,We must not go any further!\NI'm afraid we don't have permission to enter here!
+Dialogue: 1,0:33:58.69,0:33:59.73,Q1,,0,0,0,,Prince Joldy!
+Dialogue: 1,0:33:59.73,0:34:00.73,Q1,,0,0,0,,Stand aside!
+Dialogue: 1,0:34:00.73,0:34:01.73,Q1,,0,0,0,,Please wait!
+Dialogue: 1,0:34:01.73,0:34:02.56,Q1,,0,0,0,,Let me go!
+Dialogue: 1,0:34:02.56,0:34:03.77,Q1,,0,0,0,,Princess Churull!
+Dialogue: 1,0:34:27.69,0:34:28.90,Q3,,0,0,0,,It's him!
+Dialogue: 1,0:34:29.69,0:34:30.69,Q1,,0,0,0,,Father!
+Dialogue: 1,0:34:32.60,0:34:33.60,Q1,,0,0,0,,Father!
+Dialogue: 1,0:34:42.35,0:34:43.56,Q1,,0,0,0,,Brother?!
+Dialogue: 1,0:34:50.06,0:34:51.40,Q1,,0,0,0,,How could you?!
+Dialogue: 1,0:35:17.69,0:35:18.69,Q1,,0,0,0,,What?!
+Dialogue: 1,0:35:19.15,0:35:21.10,Q1,,0,0,0,,I need you to die, Joldy.
+Dialogue: 1,0:35:48.19,0:35:49.52,Q1,,0,0,0,,Big Brother!
+Dialogue: 1,0:35:51.48,0:35:52.69,Q1,,0,0,0,,Wh-what is that?!
+Dialogue: 1,0:35:59.69,0:36:00.90,Q1,,0,0,0,,Churull, run away!
+Dialogue: 1,0:36:00.90,0:36:02.10,Q1,,0,0,0,,Big Brother!
+Dialogue: 1,0:36:13.10,0:36:14.10,Q1,,0,0,0,,Churull!
+Dialogue: 1,0:36:21.40,0:36:22.98,Q1,,0,0,0,,Churull! Churull!
+Dialogue: 1,0:36:26.69,0:36:27.94,Q1,,0,0,0,,Damn you, Brother!
+Dialogue: 1,0:36:29.48,0:36:32.23,Q1,,0,0,0,,People driven by pure emotion\Nare quite beautiful!
+Dialogue: 1,0:36:48.65,0:36:49.85,Q1,,0,0,0,,Obnoxious wench!
+Dialogue: 1,0:36:52.69,0:36:54.02,Q1,,0,0,0,,You bastard!
+Dialogue: 1,0:38:55.85,0:38:57.06,Q1,,0,0,0,,What is this?
+Dialogue: 1,0:39:16.19,0:39:18.40,Q1,,0,0,0,,All Tranple units!\NPrepare to fire!
+Dialogue: 1,0:39:41.77,0:39:42.98,Q1,,0,0,0,,Fire!
+Dialogue: 1,0:40:30.65,0:40:31.85,Q1,,0,0,0,,It's the iron giant!
+Dialogue: 1,0:41:16.31,0:41:18.15,Q1,,0,0,0,,Sh-shoot it down!
+Dialogue: 1,0:47:46.48,0:47:47.69,Q1,,0,0,0,,Joldy?!
+Dialogue: 1,0:48:16.85,0:48:18.90,Q1,,0,0,0,,Nobody can defy my power!
+Dialogue: 1,0:48:18.90,0:48:20.15,Q1,,0,0,0,,NOT EVEN YOU!
+Dialogue: 1,0:49:25.77,0:49:28.27,Q1,,0,0,0,,Jo... Joldy!
+Dialogue: 1,0:50:06.90,0:50:08.10,Q1,,0,0,0,,My dear brother...
+Dialogue: 1,0:51:51.44,0:51:53.40,Q1,,0,0,0,,The stars that populate outer space
+Dialogue: 1,0:51:53.40,0:51:57.40,Q1,,0,0,0,,are filled with an abundance of mysteries\Nand an eternity of life.
+Dialogue: 1,0:51:58.77,0:52:01.15,Q1,,0,0,0,,In just the fraction of one star's lifespan,
+Dialogue: 1,0:52:01.73,0:52:07.35,Q1,,0,0,0,,all living creatures in the universe rise and fall\Nas part of a never-ending cycle.
+Dialogue: 1,0:52:12.15,0:52:14.06,Q1,,0,0,0,,One of those iterations has ended.
+Dialogue: 1,0:52:14.98,0:52:17.02,Q1,,0,0,0,,Now another begins.
+Dialogue: 0,0:02:08.85,0:02:18.65,Q2,,0,0,0,,{\pos(486.4,460.8)}{\an7}THE IRON CREST
+Dialogue: 0,0:52:33.98,0:52:38.81,Q4,,0,0,0,,{\pos(409.6,561.6)}{\an7}One second of a twinkling star
+Dialogue: 0,0:52:33.98,0:52:38.81,Q5,,0,0,0,,{\pos(422.4,612)}{\an7}Matataku hoshi no ichibyou
+Dialogue: 0,0:52:40.35,0:52:43.81,Q4,,0,0,0,,{\pos(448,561.6)}{\an7}Tonight there is a search
+Dialogue: 0,0:52:40.35,0:52:43.81,Q5,,0,0,0,,{\pos(486.4,612)}{\an7}Kakusareta yume o
+Dialogue: 0,0:52:45.52,0:52:51.44,Q4,,0,0,0,,{\pos(396.8,561.6)}{\an7}For the dream that was hidden
+Dialogue: 0,0:52:45.52,0:52:51.44,Q5,,0,0,0,,{\pos(486.4,612)}{\an7}Konya wa sagashite
+Dialogue: 0,0:52:53.06,0:52:58.06,Q4,,0,0,0,,{\pos(332.8,561.6)}{\an7}Falling into deep slumber only happens
+Dialogue: 0,0:52:53.06,0:52:58.06,Q5,,0,0,0,,{\pos(422.4,612)}{\an7}Fukai nemuri ni tsuku no wa
+Dialogue: 0,0:52:59.23,0:53:04.19,Q4,,0,0,0,,{\pos(307.2,561.6)}{\an7}In the moment you've lived a wonderful life
+Dialogue: 0,0:52:59.23,0:53:04.19,Q5,,0,0,0,,{\pos(460.8,612)}{\an7}Suteki ni ikita toki dake
+Dialogue: 0,0:53:04.69,0:53:08.23,Q4,,0,0,0,,{\pos(435.2,612)}{\an7}But I know, I know for sure
+Dialogue: 0,0:53:08.73,0:53:11.10,Q4,,0,0,0,,{\pos(409.6,612)}{\an7}It's no use crying all day long
+Dialogue: 0,0:53:11.10,0:53:14.40,Q4,,0,0,0,,{\pos(435.2,612)}{\an7}So I dream a happy dream
+Dialogue: 0,0:53:14.40,0:53:21.10,Q4,,0,0,0,,{\pos(384,612)}{\an7}And dry all the tears that I shed...
+Dialogue: 0,0:53:24.73,0:53:30.27,Q4,,0,0,0,,{\pos(371.2,612)}{\an7}If I were to sacrifice my life to God
+Dialogue: 0,0:53:31.35,0:53:36.27,Q4,,0,0,0,,{\pos(371.2,612)}{\an7}I would tell Him that I'm really glad
+Dialogue: 0,0:53:36.27,0:53:39.65,Q4,,0,0,0,,{\pos(409.6,612)}{\an7}Cause I know, I know for sure
+Dialogue: 0,0:53:40.40,0:53:42.73,Q4,,0,0,0,,{\pos(371.2,612)}{\an7}He and I have got the same design
+Dialogue: 0,0:53:42.73,0:53:48.15,Q4,,0,0,0,,{\pos(384,612)}{\an7}So I'll always be a happy dreamer
+Dialogue: 0,0:53:48.73,0:53:53.69,Q4,,0,0,0,,{\pos(460.8,612)}{\an7}No matter what it costs
+
