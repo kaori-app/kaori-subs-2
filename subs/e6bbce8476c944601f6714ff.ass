@@ -1,0 +1,474 @@
+[Script Info]
+Title: English (US)
+Original Script: yostarjp  [http://www.crunchyroll.com/user/yostarjp]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: OS,Arial,15,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+Style: DefaultLow,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.50,0:00:04.21,Default,,0000,0000,0000,,{\i1}...up... Wake up.{\i}
+Dialogue: 0,0:00:05.73,0:00:07.65,Default,,0000,0000,0000,,{\i1}You've finally come to.{\i}
+Dialogue: 0,0:00:09.08,0:00:11.15,Default,,0000,0000,0000,,{\i1}Thank goodness you woke up.{\i}
+Dialogue: 0,0:00:12.65,0:00:14.60,Default,,0000,0000,0000,,{\i1}Can you talk?{\i}
+Dialogue: 0,0:00:15.20,0:00:17.43,Default,,0000,0000,0000,,{\i1}Do you know who you are?{\i}
+Dialogue: 0,0:00:17.43,0:00:19.65,Default,,0000,0000,0000,,{\i1}Do you remember your name?{\i}
+Dialogue: 0,0:00:19.97,0:00:23.57,Default,,0000,0000,0000,,Why are you carrying W's gun?
+Dialogue: 0,0:00:23.57,0:00:26.62,Default,,0000,0000,0000,,Hey, that belonged to our fallen comrade.
+Dialogue: 0,0:00:26.62,0:00:27.91,Default,,0000,0000,0000,,Put that down, will you?
+Dialogue: 0,0:00:27.91,0:00:29.29,Default,,0000,0000,0000,,Beastshit.\NDo that, and you can—
+Dialogue: 0,0:00:29.60,0:00:31.67,Default,,0000,0000,0000,,You've been waiting for me to turn my back.
+Dialogue: 0,0:00:32.16,0:00:34.01,Default,,0000,0000,0000,,Not a bad answer.
+Dialogue: 0,0:00:34.57,0:00:38.31,Default,,0000,0000,0000,,Very well. I'll let you join our squad.
+Dialogue: 0,0:00:38.31,0:00:39.07,Default,,0000,0000,0000,,Hold on, Hoederer!
+Dialogue: 0,0:00:39.07,0:00:39.73,Default,,0000,0000,0000,,According to the old ways, we'll give her a chance.\NHold on, Hoederer!
+Dialogue: 0,0:00:39.73,0:00:42.72,Default,,0000,0000,0000,,According to the old ways, \Nwe'll give her a chance.
+Dialogue: 0,0:00:43.00,0:00:45.30,Default,,0000,0000,0000,,Now follow me, nameless Sarkaz.
+Dialogue: 0,0:00:45.30,0:00:50.06,Default,,0000,0000,0000,,You understand what it means to take \Nup the weapons of the fallen, yes?
+Dialogue: 0,0:00:50.36,0:00:51.25,Default,,0000,0000,0000,,Of course.
+Dialogue: 0,0:00:51.25,0:00:51.94,Default,,0000,0000,0000,,Good.
+Dialogue: 0,0:00:52.55,0:00:53.77,Default,,0000,0000,0000,,From today on, you'll be—
+Dialogue: 0,0:00:54.46,0:00:56.07,Default,,0000,0000,0000,,"W".
+Dialogue: 0,0:02:28.34,0:02:29.20,Default,,0000,0000,0000,,What's that?
+Dialogue: 0,0:02:29.54,0:02:31.60,Default,,0000,0000,0000,,A bounty list.
+Dialogue: 0,0:02:31.60,0:02:33.12,Default,,0000,0000,0000,,Your name's here, too.
+Dialogue: 0,0:02:33.12,0:02:36.59,Default,,0000,0000,0000,,"W, the old one..."
+Dialogue: 0,0:02:36.59,0:02:37.92,Default,,0000,0000,0000,,"Taken care of."
+Dialogue: 0,0:02:38.27,0:02:40.54,Default,,0000,0000,0000,,"New one is a problem. \N10 candies, maybe more."
+Dialogue: 0,0:02:40.84,0:02:42.73,Default,,0000,0000,0000,,The candy's a codeword for payout.
+Dialogue: 0,0:02:42.73,0:02:46.84,Default,,0000,0000,0000,,That's the kinda price they \Nput on our heads, huh?
+Dialogue: 0,0:02:46.84,0:02:49.19,Default,,0000,0000,0000,,The bigger your name is, \Nthe bigger the price...
+Dialogue: 0,0:02:49.19,0:02:53.41,Default,,0000,0000,0000,,This war gives us worth, and it \Nshowed us a path of survival.
+Dialogue: 0,0:02:53.41,0:02:54.60,Default,,0000,0000,0000,,How sentimental.
+Dialogue: 0,0:02:54.60,0:02:56.24,Default,,0000,0000,0000,,You know this guy?
+Dialogue: 0,0:02:56.24,0:03:00.02,Default,,0000,0000,0000,,Yeah, sometimes you have to \Ntake out a familiar face.
+Dialogue: 0,0:03:00.65,0:03:03.78,Default,,0000,0000,0000,,That's what it means to have \Nmore candies on your head.
+Dialogue: 0,0:03:03.78,0:03:06.77,Default,,0000,0000,0000,,Hey, who's stronger? Me or the old one?
+Dialogue: 0,0:03:06.77,0:03:07.45,Default,,0000,0000,0000,,What?
+Dialogue: 0,0:03:08.65,0:03:11.30,Default,,0000,0000,0000,,Are you enjoying this? The war?
+Dialogue: 0,0:03:11.30,0:03:11.91,Default,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:03:12.71,0:03:15.12,Default,,0000,0000,0000,,She's just like the old W.
+Dialogue: 0,0:03:15.12,0:03:17.30,Default,,0000,0000,0000,,That's quite the compliment.
+Dialogue: 0,0:03:17.30,0:03:18.92,Default,,0000,0000,0000,,The truth is she's doing pretty well.
+Dialogue: 0,0:03:18.92,0:03:21.58,Default,,0000,0000,0000,,But I'm not babysitting her.
+Dialogue: 0,0:03:21.58,0:03:23.21,Default,,0000,0000,0000,,You don't trust her?
+Dialogue: 0,0:03:23.57,0:03:25.77,Default,,0000,0000,0000,,There's nothing on her mind.
+Dialogue: 0,0:03:25.77,0:03:28.06,Default,,0000,0000,0000,,Not when she's lying, not when she's killing.
+Dialogue: 0,0:03:28.06,0:03:28.82,Default,,0000,0000,0000,,As a mercenary, she's—
+Dialogue: 0,0:03:28.82,0:03:29.71,Default,,0000,0000,0000,,Overqualified?\NAs a mercenary, she's—
+Dialogue: 0,0:03:29.71,0:03:30.80,Default,,0000,0000,0000,,Overqualified?
+Dialogue: 0,0:03:30.80,0:03:34.60,Default,,0000,0000,0000,,If this is a big mission, all \Nthe more reason not to use her.
+Dialogue: 0,0:03:34.60,0:03:38.36,Default,,0000,0000,0000,,I'm working with the tools \NI've got. That's all.
+Dialogue: 0,0:03:38.36,0:03:40.19,Default,,0000,0000,0000,,Us mercs have no home to return to.
+Dialogue: 0,0:03:40.50,0:03:44.82,Default,,0000,0000,0000,,We have to do whatever it takes to stand out \Nfrom the crowd and stake out our own position.
+Dialogue: 0,0:03:45.10,0:03:47.65,Default,,0000,0000,0000,,Maybe calm down a little. \NYour shadow is trembling.
+Dialogue: 0,0:03:47.65,0:03:49.68,Default,,0000,0000,0000,,That's just the campfire flickering.
+Dialogue: 0,0:03:49.68,0:03:52.70,Default,,0000,0000,0000,,All you Sarkaz are like this... \Nalways dodging the subject.
+Dialogue: 0,0:03:53.68,0:03:54.73,Default,,0000,0000,0000,,Alright, fine.
+Dialogue: 0,0:03:54.73,0:03:56.91,Default,,0000,0000,0000,,So? Who's our client?
+Dialogue: 0,0:03:56.91,0:03:58.36,Default,,0000,0000,0000,,I can't tell you.
+Dialogue: 0,0:03:58.36,0:04:01.24,Default,,0000,0000,0000,,Maybe you should try trusting your own team?
+Dialogue: 0,0:04:01.24,0:04:03.85,Default,,0000,0000,0000,,If you knew, you'd have to \Ncarry the responsibility.
+Dialogue: 0,0:04:03.85,0:04:04.59,Default,,0000,0000,0000,,Hoederer,\NIf you knew, you'd have to carry the responsibility.
+Dialogue: 0,0:04:04.59,0:04:07.10,Default,,0000,0000,0000,,don't try to shoulder everything yourself.
+Dialogue: 0,0:04:07.10,0:04:09.27,Default,,0000,0000,0000,,In the end, we're all just mercenaries.
+Dialogue: 0,0:04:09.27,0:04:10.45,Default,,0000,0000,0000,,I'll keep that in mind.
+Dialogue: 0,0:04:10.45,0:04:12.50,Default,,0000,0000,0000,,I mean it. So?
+Dialogue: 0,0:04:13.19,0:04:14.14,Default,,0000,0000,0000,,The client's—
+Dialogue: 0,0:04:14.14,0:04:15.26,Default,,0000,0000,0000,,Babel.
+Dialogue: 0,0:04:15.26,0:04:16.68,Default,,0000,0000,0000,,The heck's this? A company?
+Dialogue: 0,0:04:16.68,0:04:17.90,Default,,0000,0000,0000,,Who knows.
+Dialogue: 0,0:04:17.90,0:04:21.25,Default,,0000,0000,0000,,I see. So he doesn't trust you either, huh?
+Dialogue: 0,0:04:21.25,0:04:23.03,Default,,0000,0000,0000,,Hmph. Trust, huh?
+Dialogue: 0,0:04:23.03,0:04:26.62,Default,,0000,0000,0000,,Just so you know, I've \Nnever trusted you either.
+Dialogue: 0,0:04:29.15,0:04:31.80,Default,,0000,0000,0000,,You're after the candies on \NHoederer's head, aren't you?
+Dialogue: 0,0:04:31.80,0:04:32.66,Default,,0000,0000,0000,,Maybe.
+Dialogue: 0,0:04:32.66,0:04:35.91,Default,,0000,0000,0000,,His head's still attached \Nthough. Had a change of heart?
+Dialogue: 0,0:04:35.91,0:04:37.04,Default,,0000,0000,0000,,I wonder.
+Dialogue: 0,0:04:37.04,0:04:38.54,Default,,0000,0000,0000,,So there's something you want.
+Dialogue: 0,0:04:38.54,0:04:40.60,Default,,0000,0000,0000,,No, it might not be a thing.
+Dialogue: 0,0:04:40.60,0:04:41.75,Default,,0000,0000,0000,,Stop.
+Dialogue: 0,0:04:41.75,0:04:42.83,Default,,0000,0000,0000,,You're shook.
+Dialogue: 0,0:04:43.23,0:04:44.92,Default,,0000,0000,0000,,Turns out you're actually quite honest.
+Dialogue: 0,0:04:44.92,0:04:47.92,Default,,0000,0000,0000,,None of your business. Now leave me—
+Dialogue: 0,0:04:49.18,0:04:50.30,Default,,0000,0000,0000,,That's Babel's...
+Dialogue: 0,0:04:50.30,0:04:52.13,Default,,0000,0000,0000,,What a bunch of high rollers.
+Dialogue: 0,0:04:52.13,0:04:55.01,Default,,0000,0000,0000,,Most of the convoy are dummies.\NThe main squad's not here, either.
+Dialogue: 0,0:04:55.01,0:04:56.85,Default,,0000,0000,0000,,So what? We're bait?
+Dialogue: 0,0:04:56.85,0:04:58.26,Default,,0000,0000,0000,,If that's how they use us.
+Dialogue: 0,0:04:59.62,0:05:01.51,Default,,0000,0000,0000,,Our mission's to guard the convoy!
+Dialogue: 0,0:05:01.51,0:05:03.44,Default,,0000,0000,0000,,We'll reach our destination in three days.
+Dialogue: 0,0:05:03.44,0:05:06.94,Default,,0000,0000,0000,,If you see anyone you can't identify, kill them on the spot!\NNo need for warnings!
+Dialogue: 0,0:05:06.94,0:05:08.52,Default,,0000,0000,0000,,That's all. Return to your positions!
+Dialogue: 0,0:05:08.52,0:05:09.40,Default,,0000,0000,0000,,That's harsh.
+Dialogue: 0,0:05:09.87,0:05:11.70,Default,,0000,0000,0000,,Who's going to attack us?
+Dialogue: 0,0:05:12.36,0:05:13.31,Default,,0000,0000,0000,,You scared?
+Dialogue: 0,0:05:13.31,0:05:14.49,Default,,0000,0000,0000,,Not a chance.
+Dialogue: 0,0:05:14.94,0:05:16.62,Default,,0000,0000,0000,,I'll be operating separately.
+Dialogue: 0,0:05:16.62,0:05:19.41,Default,,0000,0000,0000,,You two, get your act \Ntogether during the mission.
+Dialogue: 0,0:05:19.41,0:05:21.82,Default,,0000,0000,0000,,Ines, that's a breach of contract. Stop it.
+Dialogue: 0,0:05:21.82,0:05:23.17,Default,,0000,0000,0000,,The thing they're transporting...
+Dialogue: 0,0:05:23.17,0:05:23.86,Default,,0000,0000,0000,,That's a...
+Dialogue: 0,0:05:23.86,0:05:24.63,Default,,0000,0000,0000,,Ines.
+Dialogue: 0,0:05:24.63,0:05:26.25,Default,,0000,0000,0000,,How should I put it...
+Dialogue: 0,0:05:28.09,0:05:29.21,Default,,0000,0000,0000,,How are the comms?
+Dialogue: 0,0:05:29.21,0:05:31.19,Default,,0000,0000,0000,,No good. They're jammed.
+Dialogue: 0,0:05:31.19,0:05:34.00,Default,,0000,0000,0000,,Looks like we're the only ones who survived.
+Dialogue: 0,0:05:34.00,0:05:38.00,Default,,0000,0000,0000,,Well, thanks to that, it doesn't look \Nlike the enemy's reached the main convoy.
+Dialogue: 0,0:05:38.00,0:05:40.81,Default,,0000,0000,0000,,I guess that was the extent of their intel.
+Dialogue: 0,0:05:41.21,0:05:43.73,Default,,0000,0000,0000,,We need to regroup with Hoederer's squad.
+Dialogue: 0,0:05:44.04,0:05:47.65,Default,,0000,0000,0000,,Our enemies are not your average mercs.\NThey're probably Kazdel's...
+Dialogue: 0,0:05:47.65,0:05:49.57,Default,,0000,0000,0000,,You were way overusing your Arts.
+Dialogue: 0,0:05:49.84,0:05:51.06,Default,,0000,0000,0000,,What does it matter?
+Dialogue: 0,0:05:51.06,0:05:54.28,Default,,0000,0000,0000,,With the way things are \Ngoing, we're boned anyway.
+Dialogue: 0,0:05:54.59,0:05:55.51,Default,,0000,0000,0000,,Choose.
+Dialogue: 0,0:05:55.51,0:05:58.62,Default,,0000,0000,0000,,The main convoy's location \Nor Hoederer's head.
+Dialogue: 0,0:05:59.01,0:06:02.04,Default,,0000,0000,0000,,Give me either of them, and I'll \Ngive you a perfect stage to shine.
+Dialogue: 0,0:06:02.04,0:06:03.67,Default,,0000,0000,0000,,Well, that's kind of you.
+Dialogue: 0,0:06:03.67,0:06:05.80,Default,,0000,0000,0000,,The more tools we have on hand, the better.
+Dialogue: 0,0:06:05.80,0:06:06.63,Default,,0000,0000,0000,,Tools?
+Dialogue: 0,0:06:06.63,0:06:08.59,Default,,0000,0000,0000,,You mean disposable goods?
+Dialogue: 0,0:06:09.14,0:06:10.67,Default,,0000,0000,0000,,No thanks!
+Dialogue: 0,0:06:11.12,0:06:12.17,Default,,0000,0000,0000,,Don't let them get away!
+Dialogue: 0,0:06:13.21,0:06:14.76,Default,,0000,0000,0000,,Ines!
+Dialogue: 0,0:06:17.26,0:06:19.70,Default,,0000,0000,0000,,How foolish. Finish her.
+Dialogue: 0,0:06:34.66,0:06:36.95,Default,,0000,0000,0000,,There's no need to stand \Non ceremony like that.
+Dialogue: 0,0:06:36.95,0:06:39.69,Default,,0000,0000,0000,,While you're on the landship, \Nyou aren't in Kazdel.
+Dialogue: 0,0:06:39.69,0:06:41.03,Default,,0000,0000,0000,,Your Highness...
+Dialogue: 0,0:06:41.03,0:06:44.41,Default,,0000,0000,0000,,Come, let's sit down and talk, Hoederer.
+Dialogue: 0,0:06:44.41,0:06:46.55,Default,,0000,0000,0000,,I feel bad for him.
+Dialogue: 0,0:06:46.55,0:06:49.42,Default,,0000,0000,0000,,There are only monsters \Nin that room with him.
+Dialogue: 0,0:06:50.03,0:06:54.13,Default,,0000,0000,0000,,To think our clients are the ones at the \Nvery center of Kazdel's succession conflict...
+Dialogue: 0,0:06:54.67,0:06:57.18,Default,,0000,0000,0000,,Her Highness Theresa and \Nher private organization.
+Dialogue: 0,0:06:57.18,0:07:02.88,Default,,0000,0000,0000,,So? We were carrying parts to their \Nunder-construction base and got ambushed by an opposing group?
+Dialogue: 0,0:07:02.88,0:07:04.18,Default,,0000,0000,0000,,What's with this place?
+Dialogue: 0,0:07:04.18,0:07:07.90,Default,,0000,0000,0000,,It's not a normal ship.\NI've never seen a structure like this before.
+Dialogue: 0,0:07:07.90,0:07:10.44,Default,,0000,0000,0000,,Hmm... The place looks \Nlike it's falling apart.
+Dialogue: 0,0:07:10.44,0:07:12.74,Default,,0000,0000,0000,,Well, it doesn't matter to... ugh... me.
+Dialogue: 0,0:07:12.74,0:07:14.74,Default,,0000,0000,0000,,Stop it.
+Dialogue: 0,0:07:14.74,0:07:17.96,Default,,0000,0000,0000,,Heh, I gotta at least \Nlook for an escape route.
+Dialogue: 0,0:07:22.57,0:07:24.87,Default,,0000,0000,0000,,You're awake. What a relief.
+Dialogue: 0,0:07:25.75,0:07:29.59,Default,,0000,0000,0000,,It's my fault that there were \Nmore casualties than anticipated.
+Dialogue: 0,0:07:29.59,0:07:30.50,Default,,0000,0000,0000,,I apologize.
+Dialogue: 0,0:07:31.56,0:07:35.26,Default,,0000,0000,0000,,But the operation was a success. \NYou are an excellent mercenary.
+Dialogue: 0,0:07:35.61,0:07:37.97,Default,,0000,0000,0000,,We'll be counting on your help in the future.
+Dialogue: 0,0:07:37.97,0:07:39.93,Default,,0000,0000,0000,,For now, rest up and get better.
+Dialogue: 0,0:07:40.47,0:07:42.26,Default,,0000,0000,0000,,Now please excuse me.
+Dialogue: 0,0:07:44.94,0:07:46.64,Default,,0000,0000,0000,,Scary.
+Dialogue: 0,0:07:48.77,0:07:51.90,Default,,0000,0000,0000,,Come on! It'd save us lots of \Ntime if we'd just buy new doors!
+Dialogue: 0,0:07:51.90,0:07:55.11,Default,,0000,0000,0000,,But we have so many wounded.\NWe don't have the manpower or budg—
+Dialogue: 0,0:07:55.11,0:07:57.81,Default,,0000,0000,0000,,Then give me three days! I'll \Nreassemble the whole system!
+Dialogue: 0,0:07:57.81,0:07:58.61,Default,,0000,0000,0000,,Can you do it?
+Dialogue: 0,0:07:58.61,0:08:00.03,Default,,0000,0000,0000,,'Course I can! Hell, I {\i1}will{\i} !
+Dialogue: 0,0:08:00.33,0:08:04.26,Default,,0000,0000,0000,,If we have no clue how to use it, we just have to replace it\Nwith something we {\i1}can{\i} ! Easy peasy!
+Dialogue: 0,0:08:04.26,0:08:06.04,Default,,0000,0000,0000,,Well... I'll leave you to it then.
+Dialogue: 0,0:08:06.04,0:08:08.46,Default,,0000,0000,0000,,Roger that!
+Dialogue: 0,0:08:09.08,0:08:12.04,Default,,0000,0000,0000,,You were... W, right?
+Dialogue: 0,0:08:12.63,0:08:14.25,Default,,0000,0000,0000,,Your... Highness...
+Dialogue: 0,0:08:14.55,0:08:16.57,Default,,0000,0000,0000,,You may call me Theresa.
+Dialogue: 0,0:08:16.57,0:08:18.97,Default,,0000,0000,0000,,Your Highness... Theresa?
+Dialogue: 0,0:08:19.77,0:08:22.87,Default,,0000,0000,0000,,Um... Thanks for saving us.
+Dialogue: 0,0:08:22.87,0:08:24.41,Default,,0000,0000,0000,,I was so worried.
+Dialogue: 0,0:08:24.41,0:08:26.06,Default,,0000,0000,0000,,It's such a relief you came to.
+Dialogue: 0,0:08:26.06,0:08:29.16,Default,,0000,0000,0000,,Is the construction of \Nthe ship not going well?
+Dialogue: 0,0:08:29.16,0:08:31.02,Default,,0000,0000,0000,,No, that's not quite it.
+Dialogue: 0,0:08:31.63,0:08:34.37,Default,,0000,0000,0000,,You see, this ship was actually \Nlying dormant underground.
+Dialogue: 0,0:08:34.37,0:08:37.82,Default,,0000,0000,0000,,We excavated all its parts and \Nare working on repairing it.
+Dialogue: 0,0:08:38.83,0:08:40.61,Default,,0000,0000,0000,,Rhodes Island.
+Dialogue: 0,0:08:40.61,0:08:43.74,Default,,0000,0000,0000,,That's this vessel's name, \Nhidden deep in the records.
+Dialogue: 0,0:08:44.15,0:08:47.36,Default,,0000,0000,0000,,I don't know what the Doctor \Nand Kal'tsit will think of it,
+Dialogue: 0,0:08:47.36,0:08:50.50,Default,,0000,0000,0000,,but I want to call it by \Nthe name it already had.
+Dialogue: 0,0:08:50.50,0:08:54.17,Default,,0000,0000,0000,,People forget names all the \Ntime... There's no point.
+Dialogue: 0,0:08:54.93,0:08:57.97,Default,,0000,0000,0000,,You don't have a true name, do you?
+Dialogue: 0,0:08:57.97,0:09:02.26,Default,,0000,0000,0000,,It's pretty common for \NSarkaz born in Kazdel—
+Dialogue: 0,0:09:02.26,0:09:06.41,Default,,0000,0000,0000,,I don't want to forget. Not you, not anyone.
+Dialogue: 0,0:09:06.41,0:09:08.72,Default,,0000,0000,0000,,No, I mustn't forget them.
+Dialogue: 0,0:09:09.04,0:09:12.19,Default,,0000,0000,0000,,In due course, when you \Nno longer need to be "W",
+Dialogue: 0,0:09:12.58,0:09:14.25,Default,,0000,0000,0000,,you'll definitely want one.
+Dialogue: 0,0:09:14.25,0:09:16.11,Default,,0000,0000,0000,,A name belonging to you and no one else.
+Dialogue: 0,0:09:16.51,0:09:20.08,Default,,0000,0000,0000,,Until then, you can stay \Nhere as long as you want.
+Dialogue: 0,0:09:20.08,0:09:21.78,Default,,0000,0000,0000,,We will welcome you.
+Dialogue: 0,0:09:25.06,0:09:30.58,Default,,0000,0000,0000,,Um... Dr. Kal'tsit said it's \Ndangerous to go in there...
+Dialogue: 0,0:09:30.58,0:09:32.70,Default,,0000,0000,0000,,I'll be leaving soon.
+Dialogue: 0,0:09:32.70,0:09:34.88,Default,,0000,0000,0000,,Okay! Be careful.
+Dialogue: 0,0:09:39.25,0:09:41.19,Default,,0000,0000,0000,,What about the other Sarkaz?
+Dialogue: 0,0:09:41.19,0:09:43.75,Default,,0000,0000,0000,,Apparently, she's found what she wants to do.
+Dialogue: 0,0:09:43.75,0:09:44.64,Default,,0000,0000,0000,,I see.
+Dialogue: 0,0:09:45.18,0:09:49.84,Default,,0000,0000,0000,,Mercenaries who seek to be free spirits \Nalways advocate for freedom and independence.
+Dialogue: 0,0:09:49.84,0:09:51.37,Default,,0000,0000,0000,,It's a shame.
+Dialogue: 0,0:09:51.37,0:09:55.02,Default,,0000,0000,0000,,You have done excellent work \Nover the past few months.
+Dialogue: 0,0:09:55.51,0:10:01.03,Default,,0000,0000,0000,,Undoubtedly, that which you seek is\Nwhat those Sarkaz warriors who lost their way yearn for.
+Dialogue: 0,0:10:01.63,0:10:04.95,Default,,0000,0000,0000,,It is a path you've chosen for yourself.\NYou must walk it to the very end.
+Dialogue: 0,0:10:06.09,0:10:07.85,Default,,0000,0000,0000,,I hope that works out for you.
+Dialogue: 0,0:10:08.90,0:10:10.08,Default,,0000,0000,0000,,Hey, Scout.
+Dialogue: 0,0:10:10.08,0:10:10.79,Default,,0000,0000,0000,,Hm?
+Dialogue: 0,0:10:10.79,0:10:12.26,Default,,0000,0000,0000,,Where's Theresa?
+Dialogue: 0,0:10:12.26,0:10:14.97,Default,,0000,0000,0000,,Running after Her Highness again, are you?
+Dialogue: 0,0:10:14.97,0:10:15.54,Default,,0000,0000,0000,,Hm?
+Dialogue: 0,0:10:15.54,0:10:16.52,Default,,0000,0000,0000,,What's that?
+Dialogue: 0,0:10:16.52,0:10:19.92,Default,,0000,0000,0000,,A little camera I yoinked \Nfrom the spies we caught.
+Dialogue: 0,0:10:19.92,0:10:23.34,Default,,0000,0000,0000,,Her face lit up when I \Ntold her she could stay.
+Dialogue: 0,0:10:23.65,0:10:25.01,Default,,0000,0000,0000,,What an ingrate.
+Dialogue: 0,0:10:27.08,0:10:27.64,Default,,0000,0000,0000,,Say,
+Dialogue: 0,0:10:28.10,0:10:30.43,Default,,0000,0000,0000,,did you feel anything from the people there?
+Dialogue: 0,0:10:30.88,0:10:36.06,Default,,0000,0000,0000,,Well, Her Highness is sorrowful, \Nbut she's a very warm person.
+Dialogue: 0,0:10:36.72,0:10:40.32,Default,,0000,0000,0000,,So much so that it's hard to believe she's \Nat the center of this cruel civil war.
+Dialogue: 0,0:10:40.68,0:10:44.55,Default,,0000,0000,0000,,Dr. Kal'tsit had a cold, mechanical \Nfeel to her, like a machine...
+Dialogue: 0,0:10:44.55,0:10:47.53,Default,,0000,0000,0000,,but she never once called us Sarkaz "devils".
+Dialogue: 0,0:10:47.53,0:10:49.62,Default,,0000,0000,0000,,She sees us all as equals.
+Dialogue: 0,0:10:50.24,0:10:52.49,Default,,0000,0000,0000,,As for the Doctor... Right.
+Dialogue: 0,0:10:52.99,0:10:55.39,Default,,0000,0000,0000,,To draw an analogy, like a chess player.
+Dialogue: 0,0:10:55.39,0:10:58.33,Default,,0000,0000,0000,,All the soldiers are nothing but pawns.
+Dialogue: 0,0:10:59.04,0:11:03.54,Default,,0000,0000,0000,,And it seemed like Her Highness and the others\Nwere turning a blind eye to that.
+Dialogue: 0,0:11:03.54,0:11:08.01,Default,,0000,0000,0000,,The Doctor practically runs the whole war.
+Dialogue: 0,0:11:08.01,0:11:13.10,Default,,0000,0000,0000,,I said this to W too, but things may \Nbe starting to change within Babel.
+Dialogue: 0,0:11:13.83,0:11:17.33,Default,,0000,0000,0000,,Leaving might be the right call.
+Dialogue: 0,0:11:24.93,0:11:29.87,Default,,0000,0000,0000,,We all made the right call, \Nincluding that Babel commander.
+Dialogue: 0,0:11:30.58,0:11:33.54,Default,,0000,0000,0000,,Her head alone ended the war.
+Dialogue: 0,0:11:33.54,0:11:37.87,Default,,0000,0000,0000,,You hunted my entire team \Ndown and silenced us forever.
+Dialogue: 0,0:11:37.87,0:11:40.32,Default,,0000,0000,0000,,Just as His Highness Theresis wanted.
+Dialogue: 0,0:11:40.32,0:11:43.13,Default,,0000,0000,0000,,Theresa is the only one who \Ndeserve to be called "Highness".
+Dialogue: 0,0:11:43.67,0:11:45.33,Default,,0000,0000,0000,,Theresa...
+Dialogue: 0,0:11:45.33,0:11:49.36,Default,,0000,0000,0000,,We stained our hands with her blood...
+Dialogue: 0,0:11:49.36,0:11:53.51,Default,,0000,0000,0000,,But even then... Up until \Nthe very end, she...
+Dialogue: 0,0:11:54.56,0:11:57.33,Default,,0000,0000,0000,,I... I...
+Dialogue: 0,0:12:07.64,0:12:09.23,Default,,0000,0000,0000,,Long time no see.
+Dialogue: 0,0:12:09.23,0:12:11.91,Default,,0000,0000,0000,,Yeah, it's been almost half a year.
+Dialogue: 0,0:12:12.41,0:12:15.08,Default,,0000,0000,0000,,This is where we first met.
+Dialogue: 0,0:12:15.37,0:12:17.34,Default,,0000,0000,0000,,Were you feeling nostalgic?
+Dialogue: 0,0:12:17.34,0:12:20.71,Default,,0000,0000,0000,,Hell no. My last target \Njust happened to be here.
+Dialogue: 0,0:12:21.06,0:12:22.51,Default,,0000,0000,0000,,What's this about?
+Dialogue: 0,0:12:22.51,0:12:26.63,Default,,0000,0000,0000,,The Regent Theresis has called \Nup all the remaining mercenaries.
+Dialogue: 0,0:12:26.95,0:12:29.42,Default,,0000,0000,0000,,They'll probably be joined \Ninto a standing army soon.
+Dialogue: 0,0:12:29.79,0:12:32.59,Default,,0000,0000,0000,,So everyone's gonna buddy up \Nto Theresis and follow him?
+Dialogue: 0,0:12:32.59,0:12:36.35,Default,,0000,0000,0000,,Most Sarkaz have given up on even thinking.
+Dialogue: 0,0:12:36.35,0:12:38.61,Default,,0000,0000,0000,,So how was it, with those horns of yours?
+Dialogue: 0,0:12:38.61,0:12:39.14,Default,,0000,0000,0000,,What?
+Dialogue: 0,0:12:39.14,0:12:43.70,Default,,0000,0000,0000,,I'm asking how it felt when you carved \Nyour horns to look all Sarkazy.
+Dialogue: 0,0:12:43.70,0:12:46.11,Default,,0000,0000,0000,,Did it hurt? Was there any blood?
+Dialogue: 0,0:12:46.11,0:12:47.03,Default,,0000,0000,0000,,No.
+Dialogue: 0,0:12:47.03,0:12:49.32,Default,,0000,0000,0000,,Right, you're different.
+Dialogue: 0,0:12:49.32,0:12:51.78,Default,,0000,0000,0000,,Keep playing the Sarkaz and \Nyou'll get yourself killed.
+Dialogue: 0,0:12:52.25,0:12:56.45,Default,,0000,0000,0000,,I decided to go down this path, and it's \Nthe only one I can follow at this point.
+Dialogue: 0,0:12:57.31,0:13:01.33,Default,,0000,0000,0000,,W, standing up against the \NRegent is a death sentence.
+Dialogue: 0,0:13:01.33,0:13:04.44,Default,,0000,0000,0000,,Just do what you gotta do, then. \NYou came here for that, didn't you?
+Dialogue: 0,0:13:04.44,0:13:05.59,Default,,0000,0000,0000,,Slow down.
+Dialogue: 0,0:13:05.59,0:13:08.00,Default,,0000,0000,0000,,We're headed to Ursus.
+Dialogue: 0,0:13:08.00,0:13:08.71,Default,,0000,0000,0000,,Oh?
+Dialogue: 0,0:13:09.06,0:13:15.60,Default,,0000,0000,0000,,There's an Infected group in Northern Ursus,\Nand they're paying top dollar for Kazdelian mercs.
+Dialogue: 0,0:13:16.04,0:13:18.51,Default,,0000,0000,0000,,Sounds like the Regent is \Ntrying to make use of them.
+Dialogue: 0,0:13:18.51,0:13:22.02,Default,,0000,0000,0000,,So you're saying we can slip out of Kazdel \Nby claiming to join that organization?
+Dialogue: 0,0:13:22.02,0:13:25.68,Default,,0000,0000,0000,,And they're a gathering of the oppressed.
+Dialogue: 0,0:13:25.68,0:13:27.82,Default,,0000,0000,0000,,Could even serve as a good \Nroadmap for the Sarkaz.
+Dialogue: 0,0:13:28.21,0:13:31.01,Default,,0000,0000,0000,,What do you say? Are you coming, too?
+Dialogue: 0,0:13:31.01,0:13:34.91,Default,,0000,0000,0000,,Right... both the monster with the \Nmask and the old hag are gone.
+Dialogue: 0,0:13:34.91,0:13:37.40,Default,,0000,0000,0000,,There's jack shit keeping me in Kazdel.
+Dialogue: 0,0:13:37.40,0:13:38.12,Default,,0000,0000,0000,,Alright.
+Dialogue: 0,0:13:38.43,0:13:40.35,Default,,0000,0000,0000,,But I'm gonna do what I wanna do.
+Dialogue: 0,0:13:40.35,0:13:42.16,Default,,0000,0000,0000,,I'll make my own choices.
+Dialogue: 0,0:13:42.51,0:13:44.96,Default,,0000,0000,0000,,As long as you follow your minders' orders.
+Dialogue: 0,0:13:45.33,0:13:48.42,Default,,0000,0000,0000,,Welcome back, "W".
+Dialogue: 0,0:13:49.71,0:13:52.21,Default,,0000,0000,0000,,What are you doing out here?!
+Dialogue: 0,0:13:52.21,0:13:54.18,Default,,0000,0000,0000,,I'm enjoying the Catastrophe!
+Dialogue: 0,0:13:54.18,0:13:55.37,Default,,0000,0000,0000,,Get your ass back here right now!
+Dialogue: 0,0:13:55.37,0:13:56.68,Default,,0000,0000,0000,,I can't hear you!\NGet your ass back here right now!
+Dialogue: 0,0:13:57.76,0:14:00.06,Default,,0000,0000,0000,,I'm not upset.
+Dialogue: 0,0:14:00.52,0:14:02.73,Default,,0000,0000,0000,,She's always been a lunatic,
+Dialogue: 0,0:14:02.73,0:14:05.65,Default,,0000,0000,0000,,but now she's practically a \NCatastrophe in human form.
+Dialogue: 0,0:14:05.65,0:14:08.19,Default,,0000,0000,0000,,She also seems calmer than before.
+Dialogue: 0,0:14:08.19,0:14:10.37,Default,,0000,0000,0000,,I'm really not sure anymore.
+Dialogue: 0,0:14:10.37,0:14:12.86,Default,,0000,0000,0000,,I didn't know you were that fond of her.
+Dialogue: 0,0:14:12.86,0:14:16.20,Default,,0000,0000,0000,,It doesn't look like she wants to talk \Nabout what happened at Babel, either.
+Dialogue: 0,0:14:16.20,0:14:18.07,Default,,0000,0000,0000,,So you won't force it out of her, then?
+Dialogue: 0,0:14:18.07,0:14:20.41,Default,,0000,0000,0000,,That's for the better.
+Dialogue: 0,0:14:20.41,0:14:22.58,Default,,0000,0000,0000,,Yeah, we'll keep things the way they are.
+Dialogue: 0,0:14:22.58,0:14:24.21,Default,,0000,0000,0000,,Well, aren't you in a good mood.
+Dialogue: 0,0:14:24.21,0:14:27.13,Default,,0000,0000,0000,,You almost got us killed in that Catastrophe.
+Dialogue: 0,0:14:27.46,0:14:29.97,Default,,0000,0000,0000,,Do you know what the biggest \Nperk of being a lunatic is?
+Dialogue: 0,0:14:29.97,0:14:30.55,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:30.55,0:14:33.51,Default,,0000,0000,0000,,You can do all kinds of crazy shit \Nand no one will question you.
+Dialogue: 0,0:14:33.51,0:14:37.43,Default,,0000,0000,0000,,Heh, we're just following you, Boss.
+Dialogue: 0,0:14:37.77,0:14:41.68,Default,,0000,0000,0000,,So, that "Rhodes Island" ship's \Nalready left Kazdel, right?
+Dialogue: 0,0:14:41.68,0:14:45.20,Default,,0000,0000,0000,,All we know is that there's no \Nsign it's been taken by Theresis.
+Dialogue: 0,0:14:45.20,0:14:46.60,Default,,0000,0000,0000,,Good enough for me.
+Dialogue: 0,0:14:48.52,0:14:51.98,Default,,0000,0000,0000,,Welcome, warriors from afar.
+Dialogue: 0,0:14:52.50,0:14:54.49,Default,,0000,0000,0000,,We're honored to have you here.
+Dialogue: 0,0:14:54.49,0:14:56.49,Default,,0000,0000,0000,,What? She reminds you of Theresa?
+Dialogue: 0,0:14:56.49,0:14:57.95,Default,,0000,0000,0000,,In terms of emotions.
+Dialogue: 0,0:14:58.33,0:15:02.00,Default,,0000,0000,0000,,Although unlike Her Highness's deep sorrow, \Nhers feels more like a fierce wrath...
+Dialogue: 0,0:15:02.00,0:15:03.79,Default,,0000,0000,0000,,Pardon... my intrusion.
+Dialogue: 0,0:15:05.52,0:15:08.08,Default,,0000,0000,0000,,I would like to, ask you.
+Dialogue: 0,0:15:08.08,0:15:10.09,Default,,0000,0000,0000,,About what has become of Kazdel.
+Dialogue: 0,0:15:10.09,0:15:12.22,Default,,0000,0000,0000,,You're a Sarkaz, too.
+Dialogue: 0,0:15:12.22,0:15:12.88,Default,,0000,0000,0000,,Not only that...
+Dialogue: 0,0:15:13.18,0:15:15.23,Default,,0000,0000,0000,,A Wendigo, if I'm not mistaken.
+Dialogue: 0,0:15:15.23,0:15:16.75,Default,,0000,0000,0000,,That ancient race...
+Dialogue: 0,0:15:16.75,0:15:17.51,Default,,0000,0000,0000,,Correct.
+Dialogue: 0,0:15:17.51,0:15:19.87,Default,,0000,0000,0000,,Well, who gives a crap \Nabout Kazdel at this poi—
+Dialogue: 0,0:15:19.87,0:15:21.93,Default,,0000,0000,0000,,Theresa...
+Dialogue: 0,0:15:21.93,0:15:27.31,Default,,0000,0000,0000,,She left with you, proof, that she lived.
+Dialogue: 0,0:15:27.72,0:15:32.27,Default,,0000,0000,0000,,In the past, my race, exiled \Nourselves from Kazdel.
+Dialogue: 0,0:15:32.86,0:15:35.23,Default,,0000,0000,0000,,But I, am still Sarkaz.
+Dialogue: 0,0:15:35.23,0:15:38.07,Default,,0000,0000,0000,,That has not changed, even now.
+Dialogue: 0,0:15:38.07,0:15:41.41,Default,,0000,0000,0000,,I want to know, the truth.
+Dialogue: 0,0:15:41.41,0:15:45.52,Default,,0000,0000,0000,,What happened to my people, my homeland.
+Dialogue: 0,0:15:49.41,0:15:52.79,Default,,0000,0000,0000,,We'll go check on Amiya and Dobermann.
+Dialogue: 0,0:15:52.79,0:15:53.97,Default,,0000,0000,0000,,Got it.
+Dialogue: 0,0:15:53.97,0:15:55.05,Default,,0000,0000,0000,,Let's go.
+Dialogue: 0,0:15:56.88,0:15:57.92,Default,,0000,0000,0000,,You can come out now.
+Dialogue: 0,0:15:58.36,0:16:01.86,Default,,0000,0000,0000,,How cruel. I haven't seen Ace for \Nthree years either, you know.
+Dialogue: 0,0:16:01.86,0:16:02.85,Default,,0000,0000,0000,,Sorry.
+Dialogue: 0,0:16:02.85,0:16:04.99,Default,,0000,0000,0000,,So? What's this about a deal?
+Dialogue: 0,0:16:04.99,0:16:07.95,Default,,0000,0000,0000,,I want you to let the Doctor get out safely.
+Dialogue: 0,0:16:07.95,0:16:08.81,Default,,0000,0000,0000,,The Doctor?
+Dialogue: 0,0:16:09.18,0:16:10.73,Default,,0000,0000,0000,,You'll owe me big time.
+Dialogue: 0,0:16:11.06,0:16:13.69,Default,,0000,0000,0000,,What did you give up other than my life?
+Dialogue: 0,0:16:13.69,0:16:14.79,Default,,0000,0000,0000,,Whatever.
+Dialogue: 0,0:16:14.79,0:16:18.61,Default,,0000,0000,0000,,Tell me your real name \Nbefore you go, comrade.
+Dialogue: 0,0:16:18.91,0:16:20.72,Default,,0000,0000,0000,,It's Scout.
+Dialogue: 0,0:16:20.72,0:16:22.41,Default,,0000,0000,0000,,All mercs use codenames, don't they?
+Dialogue: 0,0:16:22.73,0:16:24.33,Default,,0000,0000,0000,,Right, Garcin?
+Dialogue: 0,0:16:24.63,0:16:26.16,Default,,0000,0000,0000,,Warrior of Rhodes Island!
+Dialogue: 0,0:16:26.59,0:16:27.95,Default,,0000,0000,0000,,Name yourself!
+Dialogue: 0,0:16:28.68,0:16:30.33,Default,,0000,0000,0000,,The name's Ace!
+Dialogue: 0,0:16:30.33,0:16:33.13,Default,,0000,0000,0000,,Rhodes Island Elite Operator Ace!
+Dialogue: 0,0:16:33.13,0:16:36.79,Default,,0000,0000,0000,,Garcin was the minder sent by Theresis.
+Dialogue: 0,0:16:36.79,0:16:38.91,Default,,0000,0000,0000,,Now W's the leader of the mercenaries.
+Dialogue: 0,0:16:38.91,0:16:40.01,Default,,0000,0000,0000,,Well, isn't that swell.
+Dialogue: 0,0:16:40.01,0:16:43.82,Default,,0000,0000,0000,,Your team has been eliminated. \NDown to the last man.
+Dialogue: 0,0:16:43.82,0:16:46.35,Default,,0000,0000,0000,,That's all the time you're \Nbuying for the Doctor's rescue.
+Dialogue: 0,0:16:46.74,0:16:49.27,Default,,0000,0000,0000,,So you knew my entire team, huh?
+Dialogue: 0,0:16:49.27,0:16:53.29,Default,,0000,0000,0000,,"It'd be a pain if you killed the \Nwrong person." That's what she said.
+Dialogue: 0,0:16:53.29,0:16:55.94,Default,,0000,0000,0000,,Never thought W would \Ncare about others' names.
+Dialogue: 0,0:16:56.29,0:16:58.75,Default,,0000,0000,0000,,I thought she would finish me herself.
+Dialogue: 0,0:16:58.75,0:17:00.87,Default,,0000,0000,0000,,She might not have the \Nheart to do it herself.
+Dialogue: 0,0:17:00.87,0:17:02.70,Default,,0000,0000,0000,,Either way, though—
+Dialogue: 0,0:17:03.51,0:17:05.08,Default,,0000,0000,0000,,A Sarkaz?
+Dialogue: 0,0:17:05.08,0:17:06.49,Default,,0000,0000,0000,,Talulah?!
+Dialogue: 0,0:17:06.98,0:17:09.87,Default,,0000,0000,0000,,There are... two shadows?
+Dialogue: 0,0:17:10.20,0:17:13.50,Default,,0000,0000,0000,,Ah, so your name's Amiya. Well, whatever.
+Dialogue: 0,0:17:13.90,0:17:15.88,Default,,0000,0000,0000,,I got what I came for.
+Dialogue: 0,0:17:18.09,0:17:21.55,Default,,0000,0000,0000,,I never cared about the \Nlittle bunny's name before.
+Dialogue: 0,0:17:21.55,0:17:24.34,Default,,0000,0000,0000,,I wanted to let you go, too.
+Dialogue: 0,0:17:24.34,0:17:27.62,Default,,0000,0000,0000,,I'm sorry. Sleep now, old friend.
+Dialogue: 0,0:17:27.62,0:17:28.26,Default,,0000,0000,0000,,Hoederer.
+Dialogue: 0,0:17:28.61,0:17:31.18,Default,,0000,0000,0000,,We Sarkaz shouldn't be letting \Nothers to continue to use us.
+Dialogue: 0,0:17:31.79,0:17:34.56,Default,,0000,0000,0000,,You shouldn't stay here.
+Dialogue: 0,0:17:34.91,0:17:38.48,Default,,0000,0000,0000,,Use those eyes of yours to see the truth,\Nand don't die in vain before you do.
+Dialogue: 0,0:17:38.80,0:17:40.90,Default,,0000,0000,0000,,Tell W that, too.
+Dialogue: 0,0:17:40.90,0:17:42.45,Default,,0000,0000,0000,,Got it.
+Dialogue: 0,0:17:43.83,0:17:44.91,Default,,0000,0000,0000,,Why?!
+Dialogue: 0,0:17:44.91,0:17:46.83,Default,,0000,0000,0000,,Scout!
+Dialogue: 0,0:17:46.83,0:17:48.83,Default,,0000,0000,0000,,Warrior of Rhodes Island!
+Dialogue: 0,0:17:48.83,0:17:50.92,Default,,0000,0000,0000,,Do you hear me?!
+Dialogue: 0,0:17:51.79,0:17:54.13,Default,,0000,0000,0000,,{\i1}It's just like three years ago, you say?!{\i}
+Dialogue: 0,0:17:54.13,0:17:56.06,Default,,0000,0000,0000,,{\i1}But it's nothing like Theresa.{\i}
+Dialogue: 0,0:17:56.06,0:17:59.50,Default,,0000,0000,0000,,{\i1}Talulah is trying to dismantle \Nthe very tower she built!{\i}
+Dialogue: 0,0:17:59.50,0:18:01.21,Default,,0000,0000,0000,,{\i1}You used your Arts on Talulah?!{\i}
+Dialogue: 0,0:18:01.21,0:18:02.38,Default,,0000,0000,0000,,{\i1}We have to tell W!{\i}
+Dialogue: 0,0:18:02.38,0:18:03.59,Default,,0000,0000,0000,,{\i1}Wait, Ines!{\i}
+Dialogue: 0,0:18:08.57,0:18:11.85,Default,,0000,0000,0000,,You let the deserters escape, didn't you?
+Dialogue: 0,0:18:11.85,0:18:12.93,Default,,0000,0000,0000,,Who knows?
+Dialogue: 0,0:18:12.93,0:18:15.45,Default,,0000,0000,0000,,Reunion is keeping a closer eye on us now.
+Dialogue: 0,0:18:15.45,0:18:18.62,Default,,0000,0000,0000,,I'll go before the Regent and \Nreport what happened to Garcin.
+Dialogue: 0,0:18:18.62,0:18:20.86,Default,,0000,0000,0000,,Are you that eager to \Nreunite with Ines in death?
+Dialogue: 0,0:18:20.86,0:18:22.35,Default,,0000,0000,0000,,Of course not.
+Dialogue: 0,0:18:22.88,0:18:25.70,Default,,0000,0000,0000,,She wanted to warn you about something.
+Dialogue: 0,0:18:26.04,0:18:27.62,Default,,0000,0000,0000,,{\i1}There were two shadows.{\i}
+Dialogue: 0,0:18:28.08,0:18:30.37,Default,,0000,0000,0000,,{\i1}And something's wrong with Talulah.{\i}
+Dialogue: 0,0:18:30.84,0:18:34.21,Default,,0000,0000,0000,,So you didn't need Misha to \Nactivate the city after all.
+Dialogue: 0,0:18:34.52,0:18:37.58,Default,,0000,0000,0000,,I can activate it easily, but \Nstopping it is a different matter.
+Dialogue: 0,0:18:37.98,0:18:42.59,Default,,0000,0000,0000,,Misha's father, Sergei, gave \Nher the key needed to stop it.
+Dialogue: 0,0:18:42.59,0:18:44.13,Default,,0000,0000,0000,,And without her ever knowing.
+Dialogue: 0,0:18:44.63,0:18:48.68,Default,,0000,0000,0000,,The key was a means to ensure our success.
+Dialogue: 0,0:18:48.68,0:18:50.56,Default,,0000,0000,0000,,Until I screwed up and lost it, right?
+Dialogue: 0,0:18:50.56,0:18:52.41,Default,,0000,0000,0000,,It's not your fault.
+Dialogue: 0,0:18:52.41,0:18:53.83,Default,,0000,0000,0000,,Oh, how kind of you.
+Dialogue: 0,0:18:53.83,0:18:55.69,Default,,0000,0000,0000,,So was that the only key, then?
+Dialogue: 0,0:18:55.69,0:18:59.59,Default,,0000,0000,0000,,Not quite. The mayor of Chernobog, \NCount Boris, also held one.
+Dialogue: 0,0:18:59.59,0:19:02.98,Default,,0000,0000,0000,,Oh, that geezer Mephisto burned to \Na crisp back at the abandoned city.
+Dialogue: 0,0:19:02.98,0:19:04.47,Default,,0000,0000,0000,,Did the key go up in flames, too?
+Dialogue: 0,0:19:04.47,0:19:06.82,Default,,0000,0000,0000,,It's been recovered and safekept by Patriot.
+Dialogue: 0,0:19:06.82,0:19:10.34,Default,,0000,0000,0000,,Have I earned at least a modicum \Nof your trust with this?
+Dialogue: 0,0:19:10.34,0:19:12.33,Default,,0000,0000,0000,,After all, we must support each other.
+Dialogue: 0,0:19:12.77,0:19:13.96,Default,,0000,0000,0000,,Really now?
+Dialogue: 0,0:19:13.96,0:19:15.50,Default,,0000,0000,0000,,Of course. I mean it.
+Dialogue: 0,0:19:21.19,0:19:21.84,Default,,0000,0000,0000,,W...
+Dialogue: 0,0:19:22.20,0:19:24.76,Default,,0000,0000,0000,,You pitiful, treacherous insect.
+Dialogue: 0,0:19:25.05,0:19:28.84,Default,,0000,0000,0000,,My flames have already found your wings.
+Dialogue: 0,0:19:28.84,0:19:31.98,Default,,0000,0000,0000,,You will pay for your betrayal.
+Dialogue: 0,0:19:31.98,0:19:33.31,Default,,0000,0000,0000,,What's with that tone of voice?
+Dialogue: 0,0:19:33.31,0:19:35.06,Default,,0000,0000,0000,,Are you really Talulah?
+Dialogue: 0,0:19:35.06,0:19:35.89,Default,,0000,0000,0000,,Creepy.
+Dialogue: 0,0:19:38.14,0:19:38.90,Default,,0000,0000,0000,,No way...
+Dialogue: 0,0:19:39.46,0:19:44.19,Default,,0000,0000,0000,,Were the toys you hid under \Nthe floor your trump card?
+Dialogue: 0,0:19:47.45,0:19:48.66,Default,,0000,0000,0000,,Where did she...
+Dialogue: 0,0:19:49.08,0:19:52.45,Default,,0000,0000,0000,,You want to stop the collision with \NLungmen, don't you, Sarkaz girl?
+Dialogue: 0,0:19:52.45,0:19:54.03,Default,,0000,0000,0000,,Try "devil".
+Dialogue: 0,0:19:54.03,0:19:56.75,Default,,0000,0000,0000,,You wish to be called a racial slur?
+Dialogue: 0,0:19:56.75,0:20:00.67,Default,,0000,0000,0000,,Everyone calls us that 'cause \Nwe scare you, so I welcome it.
+Dialogue: 0,0:20:01.41,0:20:04.24,Default,,0000,0000,0000,,You wanted to save your fellow Sarkaz.
+Dialogue: 0,0:20:04.24,0:20:06.55,Default,,0000,0000,0000,,What a lovely little devil you are.
+Dialogue: 0,0:20:06.55,0:20:10.18,Default,,0000,0000,0000,,Will I be the first one you \Nskewer alive with that sword?
+Dialogue: 0,0:20:10.48,0:20:11.51,Default,,0000,0000,0000,,You're the second.
+Dialogue: 0,0:20:11.97,0:20:13.89,Default,,0000,0000,0000,,Well, that sucks.
+Dialogue: 0,0:20:13.89,0:20:17.68,Default,,0000,0000,0000,,I ain't got a clue what number you would be.
+Dialogue: 0,0:20:19.46,0:20:21.09,Default,,0000,0000,0000,,Yelena...
+Dialogue: 0,0:20:27.53,0:20:31.03,Default,,0000,0000,0000,,Do you know what it means to take \Nup the blade of a fallen Sarkaz?
+Dialogue: 0,0:20:31.03,0:20:32.23,Default,,0000,0000,0000,,Shut up, you devil!
+Dialogue: 0,0:20:32.23,0:20:33.75,Default,,0000,0000,0000,,You tricked him, didn't you?!
+Dialogue: 0,0:20:33.75,0:20:37.44,Default,,0000,0000,0000,,That hospital's the only place with drugs \Nthat can stop the onset of Oripathy.
+Dialogue: 0,0:20:37.44,0:20:39.91,Default,,0000,0000,0000,,Then what's taking... so long...?
+Dialogue: 0,0:20:40.35,0:20:42.75,Default,,0000,0000,0000,,I dug him out of the rubble and saved him.
+Dialogue: 0,0:20:43.51,0:20:45.35,Default,,0000,0000,0000,,If I'm not there for him, he...
+Dialogue: 0,0:20:45.35,0:20:47.30,Default,,0000,0000,0000,,He... Did he run away?
+Dialogue: 0,0:20:47.30,0:20:52.30,Default,,0000,0000,0000,,You won't know for sure until he gets back.\NNot like you ever trusted him, though.
+Dialogue: 0,0:20:52.30,0:20:53.06,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:53.06,0:20:55.26,Default,,0000,0000,0000,,Seems to me you looked \Ndown on him quite a bit.
+Dialogue: 0,0:20:55.26,0:20:56.11,Default,,0000,0000,0000,,That's not—
+Dialogue: 0,0:20:56.11,0:20:58.18,Default,,0000,0000,0000,,You don't even know his name.
+Dialogue: 0,0:20:59.89,0:21:02.41,Default,,0000,0000,0000,,Let me know if you can't deal with the pain.
+Dialogue: 0,0:21:02.41,0:21:04.01,Default,,0000,0000,0000,,I'll give you an easy way out.
+Dialogue: 0,0:21:04.01,0:21:05.86,Default,,0000,0000,0000,,If you don't want that, endure it.
+Dialogue: 0,0:21:06.28,0:21:09.58,Default,,0000,0000,0000,,You saved him, so he wants to \Nsave you. It's that simple.
+Dialogue: 0,0:21:09.58,0:21:11.90,Default,,0000,0000,0000,,It's got nothing to do \Nwith status or lineage.
+Dialogue: 0,0:21:12.25,0:21:16.16,Default,,0000,0000,0000,,Keep that blade. I'll stand in \Nfor its owner and say it's yours.
+Dialogue: 0,0:21:17.02,0:21:18.08,Default,,0000,0000,0000,,Rublev!
+Dialogue: 0,0:21:18.41,0:21:21.00,Default,,0000,0000,0000,,I did it! Look, a medical kit!
+Dialogue: 0,0:21:21.00,0:21:22.44,Default,,0000,0000,0000,,You got hurt...
+Dialogue: 0,0:21:22.44,0:21:24.88,Default,,0000,0000,0000,,I'm okay! Here, let me bandage your wound...
+Dialogue: 0,0:21:25.22,0:21:27.80,Default,,0000,0000,0000,,Say, um... What's... your name?
+Dialogue: 0,0:21:28.32,0:21:29.38,Default,,0000,0000,0000,,What are you laughing at?
+Dialogue: 0,0:21:29.38,0:21:30.72,Default,,0000,0000,0000,,You finally asked.
+Dialogue: 0,0:21:30.72,0:21:32.43,Default,,0000,0000,0000,,My name's Andrey.
+Dialogue: 0,0:21:32.43,0:21:34.46,Default,,0000,0000,0000,,Thanks, Andrey.
+Dialogue: 0,0:21:35.43,0:21:36.60,Default,,0000,0000,0000,,Huh?
+Dialogue: 0,0:21:37.00,0:21:38.60,Default,,0000,0000,0000,,Where's that Sarkaz?
+Dialogue: 0,0:21:39.57,0:21:43.10,Default,,0000,0000,0000,,You had some potential... as \Nthe opening act of a farce.
+Dialogue: 0,0:21:45.01,0:21:46.51,Default,,0000,0000,0000,,Hey, Hoederer.
+Dialogue: 0,0:21:46.51,0:21:49.73,Default,,0000,0000,0000,,You said this war is what gives us worth...
+Dialogue: 0,0:21:49.73,0:21:52.20,Default,,0000,0000,0000,,W, you want to...
+Dialogue: 0,0:21:52.20,0:21:56.20,Default,,0000,0000,0000,,But from now on, we're going to \Ndecide our worth for ourselves.
+Dialogue: 0,0:21:56.20,0:21:59.16,Default,,0000,0000,0000,,...liberate the Sarkaz?
+Dialogue: 0,0:22:00.18,0:22:02.29,Default,,0000,0000,0000,,Is that so weird?
+Dialogue: 0,0:22:03.80,0:22:06.18,Default,,0000,0000,0000,,It's not weird, is it?
+

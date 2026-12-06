@@ -1,0 +1,317 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,0
+Style: DefaultTop,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,10,10,20,0
+Style: DefaultOverlap,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00666666,&HA0666666,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,0
+Style: DefaultOverlapTop,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00666666,&HA0666666,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,10,10,20,0
+Style: Flashback,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00400000,&HA0400000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,1
+Style: FlashbackItalics,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00400000,&HA0400000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,1
+Style: FlashbackTop,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00400000,&HA0400000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,20,20,20,0
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,30,30,10,0
+Style: Signs_WText,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,30,30,10,0
+Style: Signs_EpTitle,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,30,30,10,0
+Style: Signs_NextEp,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,30,30,10,0
+Style: Credits,Times New Roman,12,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:25.27,0:00:32.23,Signs,SIGN,0,0,0,,{\fad(1528,188)\blur0.25\fs33\fnGeorgia\fsp3.0\c&HF8CC9E&\t(2529,5824,\c&HFAFBFA&)\pos(326,245)}Beyond Journey's End
+Dialogue: 0,0:01:29.99,0:01:33.99,Signs_WText,SIGN,0,0,0,,{\blur0.2\pos(588.5,16)}29 years after the death of Himmel the Hero,\Nin the Bier region, located on the Northern Plateau
+Dialogue: 0,0:01:40.06,0:01:43.13,Default,STARK,0,0,0,,I guess there are cities \Non the Northern Plateau.
+Dialogue: 0,0:01:43.13,0:01:45.03,Default,FERN,0,0,0,,There are a lot of bars here.
+Dialogue: 0,0:01:45.47,0:01:49.59,Default,FRIEREN,0,0,0,,This area's the only grain-producing \Nregion on the Northern Plateau.
+Dialogue: 0,0:01:49.95,0:01:52.42,Default,FRIEREN,0,0,0,,It's always had plenty of breweries.
+Dialogue: 0,0:01:52.94,0:01:54.69,Default,STARK,0,0,0,,Huh.
+Dialogue: 0,0:01:54.69,0:01:56.82,Default,CUSTOMER A,0,0,0,,I was talking to Old Man Fass.
+Dialogue: 0,0:01:57.12,0:01:59.62,Default,CUSTOMER A,0,0,0,,He said he's almost found Boshaft.
+Dialogue: 0,0:02:00.08,0:02:01.44,Default,CUSTOMER B,0,0,0,,Really?
+Dialogue: 0,0:02:01.44,0:02:04.40,DefaultTop,CUSTOMER B,0,0,0,,He's been talking about that \Nsince my grandpa was a kid.
+Dialogue: 0,0:02:02.28,0:02:04.78,Default,STARK,0,0,0,,What's Boshaft?
+Dialogue: 0,0:02:04.78,0:02:07.25,Default,FERN,0,0,0,,I've heard about it from Mr. Heiter.
+Dialogue: 0,0:02:07.48,0:02:11.89,Default,FERN,0,0,0,,Long ago, most of the continent was \Nruled by a single great empire.
+Dialogue: 0,0:02:11.89,0:02:15.55,Default,FERN,0,0,0,,It was an exquisite liquor \Noffered to the emperor.
+Dialogue: 0,0:02:15.55,0:02:16.76,Default,STARK,0,0,0,,Huh.
+Dialogue: 0,0:02:17.07,0:02:20.65,Default,FERN,0,0,0,,He would lament about how, because of \NMs. Frieren, he never got to drink it.
+Dialogue: 0,0:02:23.72,0:02:25.65,Default,FRIEREN,0,0,0,,There was a reason for that.
+Dialogue: 0,0:02:31.26,0:02:33.72,Default,FRIEREN,0,0,0,,I don't want to stay here for long.
+Dialogue: 0,0:02:33.72,0:02:34.88,Default,FRIEREN,0,0,0,,Once we're finished shopping—
+Dialogue: 0,0:02:34.88,0:02:35.66,Default,FASS,0,0,0,,Frieren!
+Dialogue: 0,0:02:36.38,0:02:38.77,Default,FASS,0,0,0,,It's you, Frieren!
+Dialogue: 0,0:02:42.00,0:02:44.10,Default,FASS,0,0,0,,I haven't seen you in a century.
+Dialogue: 0,0:02:44.10,0:02:46.55,Default,FRIEREN,0,0,0,,It's been eighty years, Fass.
+Dialogue: 0,0:02:46.55,0:02:50.25,Default,FASS,0,0,0,,You're a stickler for details now? \NHow unlike you.
+Dialogue: 0,0:02:52.22,0:02:54.29,Default,FASS,0,0,0,,Your roster's changed.
+Dialogue: 0,0:02:54.29,0:02:57.64,Default,FASS,0,0,0,,That young guy who liked \Nto drink isn't with you?
+Dialogue: 0,0:02:57.94,0:02:59.73,Default,FRIEREN,0,0,0,,Heiter's dead.
+Dialogue: 0,0:03:00.31,0:03:01.88,Default,FRIEREN,0,0,0,,He went peacefully.
+Dialogue: 0,0:03:04.18,0:03:07.35,Default,FASS,0,0,0,,I see. I was too late.
+Dialogue: 0,0:03:10.00,0:03:13.75,Default,FASS,0,0,0,,I've located Boshaft, \Nthe Emperor's Spirits.
+Dialogue: 0,0:03:13.75,0:03:15.30,Default,FASS,0,0,0,,Will you help me?
+Dialogue: 0,0:03:15.30,0:03:17.75,Default,FASS,0,0,0,,You can use magic, right?
+Dialogue: 0,0:03:18.45,0:03:21.86,Default,FRIEREN,0,0,0,,What does magic have to do with Boshaft?
+Dialogue: 0,0:03:22.38,0:03:24.05,Default,FASS,0,0,0,,Come with me, and you'll see.
+Dialogue: 0,0:03:31.58,0:03:33.09,Default,FASS,0,0,0,,It's in here.
+Dialogue: 0,0:03:33.09,0:03:36.20,Default,FERN,0,0,0,,Is this... a mine?
+Dialogue: 0,0:03:36.20,0:03:38.95,Default,FASS,0,0,0,,I dug it all by myself.
+Dialogue: 0,0:03:40.73,0:03:45.33,Default,FASS,0,0,0,,Most people think all dwarves are miners,
+Dialogue: 0,0:03:45.85,0:03:48.35,Default,FASS,0,0,0,,but I grew up in the city.
+Dialogue: 0,0:03:48.35,0:03:50.30,Default,FASS,0,0,0,,I had to study mining from scratch.
+Dialogue: 0,0:03:52.10,0:03:55.36,Default,FASS,0,0,0,,I did it for that legendary liquor.
+Dialogue: 0,0:03:56.34,0:03:58.85,Default,STARK,0,0,0,,Who is this old guy?
+Dialogue: 0,0:03:58.85,0:04:01.74,Default,FRIEREN,0,0,0,,Fass. No one loves liquor as much as him.
+Dialogue: 0,0:04:02.24,0:04:06.25,Default,FRIEREN,0,0,0,,He's spent over two hundred years \Nlooking for Boshaft.
+Dialogue: 0,0:04:06.79,0:04:10.11,Default,FRIEREN,0,0,0,,He asked us for help \Nthe last time we met,
+Dialogue: 0,0:04:10.49,0:04:15.37,Default,FRIEREN,0,0,0,,but we had a Demon King to defeat \Nat the time, so we said no.
+Dialogue: 0,0:04:15.37,0:04:18.38,Flashback,HEITER,0,0,0,,But Boshaft!
+Dialogue: 0,0:04:16.71,0:04:18.38,FlashbackTop,HIMMEL,0,0,0,,Let go!
+Dialogue: 0,0:04:21.87,0:04:24.97,Default,FRIEREN,0,0,0,,Pulling Heiter away was no mean feat.
+Dialogue: 0,0:04:25.84,0:04:29.69,Default,FERN,0,0,0,,Why are you digging a mine \Nto find liquor?
+Dialogue: 0,0:04:30.25,0:04:36.40,Default,FASS,0,0,0,,According to legend, there's Boshaft \Nstored in the ruins underground here.
+Dialogue: 0,0:04:39.07,0:04:41.40,Default,FASS,0,0,0,,And two hundred years ago,
+Dialogue: 0,0:04:41.40,0:04:46.16,Default,FASS,0,0,0,,when I found this stone monument, \NI knew it was true.
+Dialogue: 0,0:04:46.85,0:04:48.78,Default,FERN,0,0,0,,This is ancient elvish.
+Dialogue: 0,0:04:49.76,0:04:53.60,Default,FERN,0,0,0,,The inscription proclaims that Boshaft is \Nthe greatest liquor to have ever existed.
+Dialogue: 0,0:04:55.03,0:04:56.29,Default,FERN,0,0,0,,"Milliarde."
+Dialogue: 0,0:04:57.46,0:05:00.01,Default,FERN,0,0,0,,Perhaps that's who wrote \Nthis inscription.
+Dialogue: 0,0:05:01.57,0:05:06.50,Default,FASS,0,0,0,,You're well-educated if you can \Nread ancient elvish at your age.
+Dialogue: 0,0:05:07.27,0:05:11.01,Default,FERN,0,0,0,,Ms. Frieren drilled it into me \Nwhen I was young.
+Dialogue: 0,0:05:11.52,0:05:15.15,Flashback,FRIEREN,0,0,0,,Most grimoires are written \Nin ancient elvish.
+Dialogue: 0,0:05:15.15,0:05:17.40,Flashback,FRIEREN,0,0,0,,You'll have to learn to read it.
+Dialogue: 0,0:05:22.36,0:05:24.43,Default,FRIEREN,0,0,0,,So it was Milliarde.
+Dialogue: 0,0:05:25.78,0:05:31.28,Default,FASS,0,0,0,,Ever since discovering this inscription, \NI've dedicated my life to finding Boshaft.
+Dialogue: 0,0:05:31.66,0:05:35.28,Default,FASS,0,0,0,,And now, it's almost within my grasp.
+Dialogue: 0,0:05:35.86,0:05:37.73,Default,FRIEREN,0,0,0,,You found the ruins?
+Dialogue: 0,0:05:38.18,0:05:41.64,Default,FASS,0,0,0,,The ruins themselves, yes.
+Dialogue: 0,0:05:43.35,0:05:47.16,Default,FASS,0,0,0,,But as you can see, the doors to \Nthis stone chamber won't open.
+Dialogue: 0,0:05:47.16,0:05:51.30,Default,FASS,0,0,0,,A powerful barrier was erected \Nto preserve the liquor.
+Dialogue: 0,0:05:51.61,0:05:54.87,Default,FASS,0,0,0,,You should be able to break it, though.
+Dialogue: 0,0:05:58.28,0:05:59.60,Default,FRIEREN,0,0,0,,I can't.
+Dialogue: 0,0:05:59.60,0:06:01.91,Default,FASS,0,0,0,,Surely you can.
+Dialogue: 0,0:06:01.91,0:06:04.24,Default,FRIEREN,0,0,0,,It'll take time to remove.
+Dialogue: 0,0:06:04.77,0:06:06.95,Default,FRIEREN,0,0,0,,Those kids wouldn't be happy about that.
+Dialogue: 0,0:06:06.95,0:06:09.27,Default,FASS,0,0,0,,I'll make it worth your while.
+Dialogue: 0,0:06:09.71,0:06:10.81,Default,FRIEREN,0,0,0,,With a grimoire?
+Dialogue: 0,0:06:10.81,0:06:14.20,Default,FASS,0,0,0,,Money! I'll pay you twenty \NReich gold coins.
+Dialogue: 0,0:06:16.67,0:06:18.50,Default,FRIEREN,0,0,0,,That's not even worth considering.
+Dialogue: 0,0:06:19.04,0:06:20.71,Default,FASS,0,0,0,,Please, Frieren!
+Dialogue: 0,0:06:20.99,0:06:24.22,Default,FASS,0,0,0,,It's my dream to drink Boshaft!
+Dialogue: 0,0:06:24.22,0:06:26.72,Default,FASS,0,0,0,,I've been searching for \Nover two hundred years!
+Dialogue: 0,0:06:29.52,0:06:30.72,Default,FRIEREN,0,0,0,,No.
+Dialogue: 0,0:06:34.38,0:06:37.72,Default,FERN,0,0,0,,Ms. Frieren, perhaps we could help him.
+Dialogue: 0,0:06:37.72,0:06:40.86,Default,STARK,0,0,0,,Yeah. I feel sorry for Old Man Fass.
+Dialogue: 0,0:06:41.15,0:06:43.45,Default,FRIEREN,0,0,0,,What's this about? \NYou're giving me the creeps.
+Dialogue: 0,0:06:43.45,0:06:45.61,Default,FRIEREN,0,0,0,,Normally, you'd be opposed \Nto this sort of thing.
+Dialogue: 0,0:06:45.61,0:06:49.36,Default,FERN,0,0,0,,Ms. Frieren, he's offering twenty gold \Ncoins. We can use that on our journey.
+Dialogue: 0,0:06:49.36,0:06:50.33,Default,STARK,0,0,0,,That's a ton of money.
+Dialogue: 0,0:06:50.33,0:06:52.75,Default,STARK,0,0,0,,We won't have to worry about \Nliving expenses for a while.
+Dialogue: 0,0:06:52.75,0:06:54.24,Default,FRIEREN,0,0,0,,What?
+Dialogue: 0,0:06:54.24,0:06:57.99,Default,FRIEREN,0,0,0,,But the barrier will take \Nthree months to remove.
+Dialogue: 0,0:06:57.99,0:06:59.33,Default,FERN,0,0,0,,That's hardly any time at all.
+Dialogue: 0,0:06:59.33,0:07:00.25,Default,FRIEREN,0,0,0,,What?
+Dialogue: 0,0:07:01.67,0:07:03.25,Default,STARK,0,0,0,,We'll do it.
+Dialogue: 0,0:07:03.99,0:07:06.37,Default,FRIEREN,0,0,0,,Don't come crying to me later.
+Dialogue: 0,0:07:24.67,0:07:27.19,Default,FERN,0,0,0,,We're in the final stages \Nof removing the barrier.
+Dialogue: 0,0:07:27.64,0:07:30.15,Default,FRIEREN,0,0,0,,We should be able to finish tomorrow.
+Dialogue: 0,0:07:34.17,0:07:35.69,Default,FERN,0,0,0,,You don't look very pleased.
+Dialogue: 0,0:07:41.16,0:07:42.62,Default,FRIEREN,0,0,0,,I guess not.
+Dialogue: 0,0:07:43.48,0:07:46.54,Default,FRIEREN,0,0,0,,Boshaft doesn't taste good.
+Dialogue: 0,0:07:47.04,0:07:50.08,Default,FRIEREN,0,0,0,,It's not worth devoting your life to.
+Dialogue: 0,0:07:50.08,0:07:52.06,Default,FERN,0,0,0,,But the inscription said...
+Dialogue: 0,0:07:53.97,0:07:59.96,Default,FRIEREN,0,0,0,,Some elves pass the time \Nin ways you wouldn't believe.
+Dialogue: 0,0:08:13.84,0:08:17.87,Flashback,FRIEREN,0,0,0,,Milliarde, you never do anything. \NYou just gaze off into space.
+Dialogue: 0,0:08:18.33,0:08:24.52,Flashback,MILLIARDE,0,0,0,,Many of our fellow elves spend their \Nlong lives searching for something.
+Dialogue: 0,0:08:24.52,0:08:26.08,Flashback,MILLIARDE,0,0,0,,Why do you think that is?
+Dialogue: 0,0:08:26.52,0:08:27.60,Flashback,FRIEREN,0,0,0,,Why?
+Dialogue: 0,0:08:28.36,0:08:30.87,Flashback,MILLIARDE,0,0,0,,So that they don't end up like me.
+Dialogue: 0,0:08:32.34,0:08:36.66,Flashback,MILLIARDE,0,0,0,,Frieren, could you imagine the thing \Nyou spent your life searching for
+Dialogue: 0,0:08:36.66,0:08:40.35,Flashback,MILLIARDE,0,0,0,,turning out to be worthless garbage?
+Dialogue: 0,0:08:40.84,0:08:43.85,Flashback,FRIEREN,0,0,0,,Not at all. What are you talking about?
+Dialogue: 0,0:08:44.22,0:08:48.11,Flashback,MILLIARDE,0,0,0,,My distant past.
+Dialogue: 0,0:08:51.93,0:08:55.11,Flashback,MILLIARDE,0,0,0,,This liquor really is terrible.
+Dialogue: 0,0:08:55.63,0:08:57.34,Flashback,FRIEREN,0,0,0,,Boshaft.
+Dialogue: 0,0:08:57.34,0:09:01.11,Flashback,FRIEREN,0,0,0,,That's the awful, cheap liquor \Nthey served at the coronation.
+Dialogue: 0,0:09:01.82,0:09:07.13,Flashback,MILLIARDE,0,0,0,,Before coming to this village, \NI carved an inscription to pass the time.
+Dialogue: 0,0:09:07.54,0:09:11.28,Flashback,MILLIARDE,0,0,0,,It says, "Boshaft is the greatest \Nliquor to have ever existed."
+Dialogue: 0,0:09:12.18,0:09:14.25,Flashback,FRIEREN,0,0,0,,What was the point of that?
+Dialogue: 0,0:09:15.99,0:09:18.19,Flashback,MILLIARDE,0,0,0,,There was no point at all.
+Dialogue: 0,0:09:22.73,0:09:24.37,Default,FASS,0,0,0,,It's finally time.
+Dialogue: 0,0:09:45.31,0:09:47.51,Default,FASS,0,0,0,,It's well-preserved.
+Dialogue: 0,0:09:47.51,0:09:51.51,Default,FASS,0,0,0,,I never thought I'd get to taste this.
+Dialogue: 0,0:09:51.74,0:09:55.16,Default,FASS,0,0,0,,Let's toast. Drink with me.
+Dialogue: 0,0:10:05.79,0:10:07.22,Default,FASS,0,0,0,,This is...
+Dialogue: 0,0:10:11.04,0:10:16.02,FlashbackItalics,HEITER,0,0,0,,Frieren, why did you decline \Nto search for Boshaft?
+Dialogue: 0,0:10:18.61,0:10:21.04,Flashback,FRIEREN,0,0,0,,Heiter, you like liquor, right?
+Dialogue: 0,0:10:21.04,0:10:22.53,Flashback,HEITER,0,0,0,,Of course I do.
+Dialogue: 0,0:10:22.53,0:10:24.96,Flashback,HIMMEL,0,0,0,,Listen to this corrupt priest.
+Dialogue: 0,0:10:25.52,0:10:28.80,Flashback,FRIEREN,0,0,0,,What would you do if the liquor \Nyou spent your life searching for
+Dialogue: 0,0:10:28.80,0:10:31.26,Flashback,FRIEREN,0,0,0,,turned out to be unbelievably terrible?
+Dialogue: 0,0:10:34.89,0:10:37.45,Flashback,HEITER,0,0,0,,Well...
+Dialogue: 0,0:10:37.93,0:10:39.38,Flashback,HEITER,0,0,0,,I think I'd laugh it off.
+Dialogue: 0,0:10:39.76,0:10:44.25,Flashback,HEITER,0,0,0,,It tastes bad, right? Then it's \Nbest enjoyed with friends.
+Dialogue: 0,0:10:48.89,0:10:50.74,Default,FASS,0,0,0,,It's so...
+Dialogue: 0,0:10:52.85,0:10:54.10,Default,FRIEREN,0,0,0,,It's terrible.
+Dialogue: 0,0:10:54.73,0:10:57.77,Default,FRIEREN,0,0,0,,It's the worst-tasting drink \NI've ever had.
+Dialogue: 0,0:11:00.68,0:11:04.10,Default,FRIEREN,0,0,0,,Why are you just watching? Try it, Stark.
+Dialogue: 0,0:11:04.10,0:11:07.21,Default,STARK,0,0,0,,What? No way. It's terrible, right?
+Dialogue: 0,0:11:07.21,0:11:08.71,Default,FRIEREN,0,0,0,,Just try it.
+Dialogue: 0,0:11:12.74,0:11:14.88,Default,STARK,0,0,0,,It's freaking gross!
+Dialogue: 0,0:11:17.88,0:11:20.52,Default,STARK,0,0,0,,Why is it so gross?
+Dialogue: 0,0:11:21.22,0:11:23.17,Default,FASS,0,0,0,,It really is terrible.
+Dialogue: 0,0:11:23.17,0:11:24.16,Default,STARK,0,0,0,,Try it.
+Dialogue: 0,0:11:26.30,0:11:28.22,Default,FASS,0,0,0,,There's plenty to go around!
+Dialogue: 0,0:11:28.22,0:11:30.88,Default,FASS,0,0,0,,I'll make the whole city suffer with me!
+Dialogue: 0,0:11:34.65,0:11:35.89,Default,FASS,0,0,0,,Frieren.
+Dialogue: 0,0:11:35.89,0:11:41.28,Default,FASS,0,0,0,,My search ended in disappointment, \Nbut I've never had such a fun night.
+Dialogue: 0,0:11:41.54,0:11:44.65,Default,FASS,0,0,0,,I'm glad you guys were here.
+Dialogue: 0,0:11:47.23,0:11:50.58,Default,FASS,0,0,0,,Liquor's meant to be \Nenjoyed with good times.
+Dialogue: 0,0:12:03.04,0:12:06.05,Signs_EpTitle,EPTITLE,0,0,0,,{\blur0.2\c&HFAFFF7&\pos(344,269.5)}Episode 33: Logistics in the Northern Plateau
+Dialogue: 0,0:12:06.05,0:12:10.05,Signs_WText,SIGN,0,0,0,,{\blur0.2\pos(588.5,16)}30 years after the death of Himmel the Hero,\Nin Norm Company territory, located on the Northern Plateau
+Dialogue: 0,0:12:12.74,0:12:15.69,Default,FERN,0,0,0,,Here's your share of bread, Mr. Stark.
+Dialogue: 0,0:12:18.99,0:12:23.06,Default,STARK,0,0,0,,Did you hear that? \NThis bread just went "clunk."
+Dialogue: 0,0:12:23.64,0:12:26.07,Default,STARK,0,0,0,,That's not a sound food should make.
+Dialogue: 0,0:12:26.33,0:12:30.30,Default,FERN,0,0,0,,We've been eating rock-hard \Nbread this whole week.
+Dialogue: 0,0:12:30.87,0:12:32.82,Default,FRIEREN,0,0,0,,Don't complain.
+Dialogue: 0,0:12:33.39,0:12:38.34,Default,FRIEREN,0,0,0,,The Northern Plateau is barren outside \Nof the grain-producing Bier region,
+Dialogue: 0,0:12:39.22,0:12:42.12,Default,FRIEREN,0,0,0,,and goods aren't even circulating now.
+Dialogue: 0,0:12:42.69,0:12:46.08,Default,FRIEREN,0,0,0,,We'll be eating mostly this while \Nwe camp, at the very least.
+Dialogue: 0,0:12:47.14,0:12:48.64,Default,STARK,0,0,0,,That's so sad.
+Dialogue: 0,0:12:48.64,0:12:53.54,Default,FRIEREN,0,0,0,,If we walk another half day, \Nwe should be able to get a decent meal.
+Dialogue: 0,0:13:07.23,0:13:09.66,Default,STARK,0,0,0,,That's an impressive fortress city.
+Dialogue: 0,0:13:10.25,0:13:12.56,Default,FRIEREN,0,0,0,,That's the Norm Company's estate.
+Dialogue: 0,0:13:12.56,0:13:14.79,Default,FRIEREN,0,0,0,,That structure in the center \Nis their headquarters.
+Dialogue: 0,0:13:15.86,0:13:20.34,Default,FRIEREN,0,0,0,,They deal in various goods, \Nprimarily wheat from the Bier region.
+Dialogue: 0,0:13:20.77,0:13:23.60,Default,FRIEREN,0,0,0,,They're an armed trading company \Nwith the logistics network
+Dialogue: 0,0:13:23.60,0:13:28.78,Default,FRIEREN,0,0,0,,and military force to supply the villages \Ndotted across the Northern Plateau.
+Dialogue: 0,0:13:29.59,0:13:31.71,Default,FRIEREN,0,0,0,,Not even the state can touch them.
+Dialogue: 0,0:13:31.71,0:13:36.10,Default,FRIEREN,0,0,0,,For all intents and purposes, they rule \Nhumanity on the Northern Plateau.
+Dialogue: 0,0:13:36.10,0:13:40.34,Default,FERN,0,0,0,,But Ms. Frieren, you said earlier \Nthat goods aren't circulating.
+Dialogue: 0,0:13:40.89,0:13:42.56,Default,FRIEREN,0,0,0,,That's the problem.
+Dialogue: 0,0:13:42.97,0:13:46.82,Default,FRIEREN,0,0,0,,I don't know the specific cause, \Nbut things change over time.
+Dialogue: 0,0:13:47.43,0:13:51.10,Default,FRIEREN,0,0,0,,Maybe the Norm Company \Nisn't as strong as it once was.
+Dialogue: 0,0:13:51.96,0:13:57.71,Default,FRIEREN,0,0,0,,But it's likely that they still have a lot\Nof influence on the Northern Plateau.
+Dialogue: 0,0:13:57.71,0:14:00.42,Default,FRIEREN,0,0,0,,We should avoid making waves.
+Dialogue: 0,0:14:09.11,0:14:10.11,Default,RECEPTIONIST,0,0,0,,I see.
+Dialogue: 0,0:14:10.83,0:14:13.35,Default,RECEPTIONIST,0,0,0,,So you're Ms. Fern, a first-class mage.
+Dialogue: 0,0:14:13.96,0:14:15.61,Default,RECEPTIONIST,0,0,0,,You may pass.
+Dialogue: 0,0:14:17.84,0:14:19.15,Default,RECEPTIONIST,0,0,0,,That person...
+Dialogue: 0,0:14:28.88,0:14:30.51,Default,RECEPTIONIST,0,0,0,,One moment, please.
+Dialogue: 0,0:14:32.26,0:14:33.94,Default,FERN,0,0,0,,I wonder what's going on.
+Dialogue: 0,0:14:40.12,0:14:42.58,Default,NORM,0,0,0,,I am Norm, the company president.
+Dialogue: 0,0:14:43.02,0:14:46.19,Default,NORM,0,0,0,,Ms. Frieren, mage of the party of heroes,
+Dialogue: 0,0:14:46.19,0:14:51.65,Default,NORM,0,0,0,,you will be paying off the debt \Nyou've owed for eighty years in full.
+Dialogue: 0,0:14:52.46,0:14:55.97,Default,FERN,0,0,0,,Ms. Frieren, you've been carrying debt?
+Dialogue: 0,0:14:56.29,0:14:57.49,Default,FRIEREN,0,0,0,,Just a little.
+Dialogue: 0,0:14:57.49,0:14:58.72,Default,STARK,0,0,0,,Seriously?
+Dialogue: 0,0:14:58.72,0:15:01.98,Default,FRIEREN,0,0,0,,But I was told I could \Npay it back anytime.
+Dialogue: 0,0:15:02.19,0:15:04.80,Default,NORM,0,0,0,,That's not what the documents say.
+Dialogue: 0,0:15:05.48,0:15:07.78,Default,NORM,0,0,0,,Verbal agreements are no good.
+Dialogue: 0,0:15:07.78,0:15:14.02,Default,NORM,0,0,0,,It seems my predecessor's predecessor \Nwas lax in that area, but I am not.
+Dialogue: 0,0:15:16.18,0:15:22.32,Default,NORM,0,0,0,,Three Strahl gold, twenty Reich gold, \Nand various silvers and coppers.
+Dialogue: 0,0:15:23.17,0:15:25.74,Default,NORM,0,0,0,,You're as wealthy as a minor noble.
+Dialogue: 0,0:15:25.74,0:15:26.58,Default,FRIEREN,0,0,0,,Right?
+Dialogue: 0,0:15:26.58,0:15:32.34,Default,FRIEREN,0,0,0,,Your grandfather did us a favor, \Nso you can keep the change.
+Dialogue: 0,0:15:34.56,0:15:35.34,Default,NORM,0,0,0,,I see.
+Dialogue: 0,0:15:37.12,0:15:39.15,Default,NORM,0,0,0,,This isn't nearly enough.
+Dialogue: 0,0:15:41.03,0:15:44.96,Default,FRIEREN,0,0,0,,Anyway, I have to work in the mines \Nfor three hundred years.
+Dialogue: 0,0:15:44.96,0:15:48.10,Default,FRIEREN,0,0,0,,My journey ends here.
+Dialogue: 0,0:15:50.57,0:15:53.86,Default,FERN,0,0,0,,What are you talking about, Ms. Frieren?
+Dialogue: 0,0:15:53.86,0:15:56.61,Default,FERN,0,0,0,,Why are you dressed like that? \NWhere's your bag?
+Dialogue: 0,0:15:57.05,0:16:00.12,Default,FRIEREN,0,0,0,,They took everything as collateral.
+Dialogue: 0,0:16:17.57,0:16:20.25,Default,FRIEREN,0,0,0,,Bye, Fern and Stark.
+Dialogue: 0,0:16:20.51,0:16:21.76,Default,FRIEREN,0,0,0,,Take care.
+Dialogue: 0,0:16:24.63,0:16:25.77,Default,STARK,0,0,0,,What?
+Dialogue: 0,0:16:27.01,0:16:28.70,Default,STARK,0,0,0,,What are we going to do?
+Dialogue: 0,0:16:29.69,0:16:32.73,Default,FERN,0,0,0,,All we can do is buy back Ms. Frieren.
+Dialogue: 0,0:16:32.73,0:16:34.88,Default,STARK,0,0,0,,She's not a thing, you know.
+Dialogue: 0,0:16:35.40,0:16:39.40,Default,NORM,0,0,0,,Unfortunately, there's nothing \Nyou can do about it.
+Dialogue: 0,0:16:39.69,0:16:40.86,Default,NORM,0,0,0,,Take a look.
+Dialogue: 0,0:16:43.91,0:16:46.39,Default,FERN,0,0,0,,According to the documents,
+Dialogue: 0,0:16:46.39,0:16:48.91,Default,FERN,0,0,0,,she owes over five hundred Strahl \Ngold coins including interest.
+Dialogue: 0,0:16:48.91,0:16:51.28,Default,NORM,0,0,0,,Even when converted to Reich gold coins,
+Dialogue: 0,0:16:51.28,0:16:54.42,Default,NORM,0,0,0,,the most trusted currency on the Northern \NPlateau, she owes over three hundred.
+Dialogue: 0,0:16:54.42,0:16:57.92,Default,NORM,0,0,0,,Do you think you can procure such a sum?
+Dialogue: 0,0:16:58.63,0:17:00.44,Default,FERN,0,0,0,,No, that would be impossible.
+Dialogue: 0,0:17:00.44,0:17:02.39,Default,STARK,0,0,0,,Seriously, what are we going to do?
+Dialogue: 0,0:17:03.07,0:17:05.82,Default,STARK,0,0,0,,We can't wait three hundred years.
+Dialogue: 0,0:17:11.63,0:17:14.93,Default,FRIEREN,0,0,0,,I don't really like mines.
+Dialogue: 0,0:17:14.93,0:17:17.28,Default,FRIEREN,0,0,0,,They're hot and dusty.
+Dialogue: 0,0:17:27.40,0:17:31.42,Default,MINER,0,0,0,,The president told us \Nabout you, Ms. Frieren.
+Dialogue: 0,0:17:33.31,0:17:34.41,Default,FRIEREN,0,0,0,,I see.
+Dialogue: 0,0:17:34.79,0:17:36.75,Default,FRIEREN,0,0,0,,Shall we get started, then?
+Dialogue: 0,0:18:28.41,0:18:30.30,Default,FRIEREN,0,0,0,,We'll go straight through here.
+Dialogue: 0,0:18:31.05,0:18:32.68,Default,MINER,0,0,0,,You're certain?
+Dialogue: 0,0:18:33.23,0:18:35.56,Default,FRIEREN,0,0,0,,Who do you think I am?
+Dialogue: 0,0:18:37.37,0:18:40.75,Default,MINER,0,0,0,,All right, boys! Start digging!
+Dialogue: 0,0:18:40.75,0:18:41.96,Default,ALL,0,0,0,,Yeah!
+Dialogue: 0,0:18:56.41,0:18:58.58,Default,FRIEREN,0,0,0,,The Norm Company president \Nof two generations ago
+Dialogue: 0,0:18:58.94,0:19:02.60,Default,FRIEREN,0,0,0,,started out as a backwater noble \Ncast out to the Northern Plateau.
+Dialogue: 0,0:19:03.22,0:19:09.79,Default,FRIEREN,0,0,0,,He was a great man who invested in this \Nbarren land and built a logistics network,
+Dialogue: 0,0:19:09.79,0:19:13.40,Default,FRIEREN,0,0,0,,bringing stability to people's lives.
+Dialogue: 0,0:19:14.92,0:19:19.36,Default,FRIEREN,0,0,0,,At the time, nobody expected \Nmuch from our party of heroes,
+Dialogue: 0,0:19:19.36,0:19:22.62,Default,FRIEREN,0,0,0,,but he provided us with funds \Nwith no repayment deadline.
+Dialogue: 0,0:19:25.37,0:19:30.10,Default,FRIEREN,0,0,0,,I never thought I'd be treated \Nlike this by his grandson.
+Dialogue: 0,0:19:31.25,0:19:37.21,Default,FRIEREN,0,0,0,,But there must be a reason you came \Nall the way to this mine, right?
+Dialogue: 0,0:19:38.47,0:19:42.28,Default,NORM,0,0,0,,Logistics in the Northern Plateau \Nare in a terrible state, aren't they?
+Dialogue: 0,0:19:42.71,0:19:44.09,Default,FRIEREN,0,0,0,,I suppose.
+Dialogue: 0,0:19:44.09,0:19:48.59,Default,FRIEREN,0,0,0,,Even my companions complained that \Nthey'd never eaten such hard bread.
+Dialogue: 0,0:19:48.59,0:19:51.97,Default,NORM,0,0,0,,I'm sure they hadn't. \NI'm not fond of it either.
+Dialogue: 0,0:19:52.99,0:19:55.72,Default,NORM,0,0,0,,Since conditions have worsened here,
+Dialogue: 0,0:19:56.31,0:20:01.98,Default,NORM,0,0,0,,we've lost a third of our armed \Ncaravans and army fighting demons.
+Dialogue: 0,0:20:05.38,0:20:07.99,Default,NORM,0,0,0,,Our logistics network is in ruins, too.
+Dialogue: 0,0:20:08.68,0:20:12.82,Default,NORM,0,0,0,,If the Norm Company were a nation, \Nwe'd have fallen already.
+Dialogue: 0,0:20:17.38,0:20:20.61,Default,NORM,0,0,0,,However, we are a trading company.
+Dialogue: 0,0:20:21.56,0:20:26.20,Default,NORM,0,0,0,,As long as we have the funds, \Nwe can always rebuild.
+Dialogue: 0,0:20:27.56,0:20:32.76,Default,NORM,0,0,0,,When you arrived in this region, I felt \Nthe Goddess must've brought you here.
+Dialogue: 0,0:20:33.51,0:20:39.34,Default,NORM,0,0,0,,That scrap of paper representing your \Nparty's debt gained tremendous value.
+Dialogue: 0,0:20:40.41,0:20:43.59,Default,NORM,0,0,0,,This mine is still under development.
+Dialogue: 0,0:20:43.59,0:20:46.64,Default,NORM,0,0,0,,If we strike silver ore, \Nwe'll turn a huge profit.
+Dialogue: 0,0:20:46.64,0:20:50.76,Default,NORM,0,0,0,,Enough to forgive the party \Nof heroes' debt and more.
+Dialogue: 0,0:20:52.20,0:20:55.78,Default,NROM,0,0,0,,It should be easy for you \Nto find, Ms. Frieren.
+Dialogue: 0,0:20:56.34,0:21:01.95,Default,FRIEREN,0,0,0,,I see. So you're using that \Nscrap of paper to coerce me.
+Dialogue: 0,0:21:02.98,0:21:07.83,Default,NORM,0,0,0,,If our logistics network falls apart \Nentirely, many people will starve and die.
+Dialogue: 0,0:21:08.28,0:21:13.15,Default,NORM,0,0,0,,Please save the people of the \NNorthern Plateau, Ms. Frieren.
+Dialogue: 0,0:21:15.90,0:21:18.96,Default,NORM,0,0,0,,Also, if you help us, you'll \Nhave soft bread to eat
+Dialogue: 0,0:21:18.96,0:21:22.98,Default,NORM,0,0,0,,even in the farthest reaches \Nof the Northern Plateau.
+Dialogue: 0,0:21:23.83,0:21:27.12,Default,FRIEREN,0,0,0,,You're as shrewd as your grandfather.
+Dialogue: 0,0:21:27.52,0:21:30.20,Default,FRIEREN,0,0,0,,This is why I can't stand merchants.
+Dialogue: 0,0:21:30.79,0:21:33.59,Default,FRIEREN,0,0,0,,Fine. You have a deal.
+Dialogue: 0,0:21:34.18,0:21:38.28,Default,FRIEREN,0,0,0,,Either way, I intended to repay \Nthe debt I owed your grandfather.
+Dialogue: 0,0:21:43.30,0:21:47.64,Default,MINER,0,0,0,,I can't believe we \Nactually struck silver.
+Dialogue: 0,0:21:55.64,0:21:58.22,Default,FRIEREN,0,0,0,,I'm back. Shall we go?
+Dialogue: 0,0:21:59.01,0:22:03.68,Default,STARK,0,0,0,,Oh, good. We were discussing \Nhow to save you.
+Dialogue: 0,0:22:03.68,0:22:06.62,Default,FERN,0,0,0,,We were planning to raid the mine tonight.
+Dialogue: 0,0:22:07.14,0:22:10.17,Default,FRIEREN,0,0,0,,Sheesh. You're so hot-headed.
+Dialogue: 0,0:22:10.84,0:22:15.61,Default,FRIEREN,0,0,0,,More importantly, from now on, \Nwe'll get to eat soft bread.
+Dialogue: 0,0:22:16.40,0:22:19.23,Default,STARK,0,0,0,,Huh? What does that mean?
+Dialogue: 0,0:22:21.00,0:22:25.13,Credits,CREDITS,0,0,0,,{\fad(526,517)\fs10\pos(525,120)}Translation\N{\fs12}Sho Stifler\N\N{\fs10}Editing & Typesetting\N{\fs12}Geoff Mazzolini\N\N{\fs10}Subtitle Timing\N{\fs12}Edgar Cruz\N\N{\fs10}Quality Check\N{\fs12}Alicia Ashby\N\N{\fs10}Translation Check\N{\fs12}Elizabeth Ellis
+Dialogue: 0,0:23:50.09,0:23:52.55,Default,METHODE,0,0,0,,I was worried to death.
+Dialogue: 0,0:23:50.64,0:23:52.54,DefaultOverlap,STARK,0,0,0,,I'll help you bury them.
+Dialogue: 0,0:23:51.70,0:23:53.33,DefaultTop,CAPTAIN,0,0,0,,Protect the villagers!
+Dialogue: 0,0:23:52.57,0:23:54.83,Default,GENAU,0,0,0,,Someone like that can't be saved.
+Dialogue: 0,0:23:53.11,0:23:55.43,DefaultOverlap,FRIEREN,0,0,0,,We were a bit too late.
+Dialogue: 0,0:23:53.52,0:23:55.53,DefaultTop,CHILDHOOD FRIEND,0,0,0,,Demons destroyed the village...
+Dialogue: 0,0:23:54.99,0:23:57.25,DefaultOverlapTop,FERN,0,0,0,,There are so few of them.
+Dialogue: 0,0:23:55.82,0:23:57.14,DefaultTop,GENAU,0,0,0,,Are you praying?
+Dialogue: 0,0:23:56.42,0:24:00.13,Default,METHODE,0,0,0,,So Ms. Fern also received \Na demon-slaying request.
+Dialogue: 0,0:23:57.68,0:24:00.09,Signs_NextEp,SIGN,0,0,0,,{\fad(229,1)\blur3\t(20,312,\blur0.2)\pos(320,113.5)\c&H000000&\t(312,646,\c&HF6F6F6&)\fsp1.6\t(\fsp1)}Episode 34\N\N\N\N\N\N\N\NA Demon-Slaying Request
+
