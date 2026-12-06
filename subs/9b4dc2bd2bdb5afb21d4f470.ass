@@ -1,0 +1,275 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Internal,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H004D0701,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,13,13,20,0
+Style: Ep Title,Open Sans Semibold,38,&H0000FFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,8,40,40,20,0
+Style: Caption Top,Open Sans Semibold,35,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,27,1
+Style: Caption Bottom,Open Sans Semibold,35,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,27,1
+Style: CaptionB Gold,Open Sans Semibold,35,&H0087F3EE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,27,1
+Style: CaptionB Blue,Open Sans Semibold,35,&H00F0F7F4,&H000000FF,&H009A4803,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,27,1
+Style: Kagura1,Open Sans Semibold,26,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,92,0,71,1
+Style: Shin1,Open Sans Semibold,26,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,1,60,0,167,1
+Style: Gin1,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,0,97,127,1
+Style: Kagura2,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,273,0,40,1
+Style: Shin2,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0,123,176,1
+Style: Shin3,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0,167,167,1
+Style: Shin4,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,0,156,187,1
+Style: Gin2,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,6,0,327,0,1
+Style: Kagura3,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,0,283,53,1
+Style: Shin5,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,57,0,133,1
+Style: Gin3,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,0,113,167,1
+Style: Shin6,Open Sans Semibold,29,&H00171A18,&H000000FF,&H00FEFFFC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,97,0,173,1
+Style: GinFancy,Open Sans Semibold,38,&H001A1B1C,&H000000FF,&H00FEFEFE,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,0,0,20,0
+Style: Assass,Open Sans Semibold,32,&H00000E6A,&H000000FF,&H00FEFEFE,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,0,0,20,0
+Style: Assass2,Open Sans Semibold,29,&H001A1B1C,&H000000FF,&H00E4EBE6,&H00000000,1,0,0,0,100,100,0,0,1,1,0,8,0,0,20,0
+Style: Assass3,Open Sans Semibold,41,&H0003008B,&H000000FF,&H00000100,&H00000000,1,0,0,0,100,100,0,0,1,0,0,2,0,0,20,0
+Style: Oni,Open Sans Semibold,38,&H00F1F1F1,&H000000FF,&H00000100,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,0,233,167,0
+Style: Director,Open Sans Semibold,29,&H00090604,&H000000FF,&H00F1F1F1,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,0,0,40,0
+Style: Secret,Open Sans Semibold,35,&H00000085,&H000000FF,&H00F1F1F1,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,0,0,40,0
+Style: Enemy,Open Sans Semibold,38,&H00090299,&H000000FF,&H000D1523,&H00000000,1,0,0,0,100,100,0,0,1,1,0,9,0,160,27,0
+Style: Pirate,Open Sans Semibold,29,&H00090604,&H000000FF,&H00F1F1F1,&H00000000,1,0,0,0,100,100,0,0,1,2,0,9,0,40,40,0
+Style: Taka,Open Sans Semibold,29,&H00090604,&H000000FF,&H00F1F1F1,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,40,0,40,0
+Style: Traitor,Open Sans Semibold,38,&H00090299,&H000000FF,&H000D1523,&H00000000,1,0,0,0,100,100,0,0,1,1,0,8,0,0,27,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:34.69,0:01:42.57,Caption Top,Sign,0000,0000,0000,,{\fad(800,1)}Since the anime adaptation of\NGintama was announced,
+Dialogue: 0,0:01:38.61,0:01:42.57,Caption Bottom,Sign,0000,0000,0000,,{\fad(850,1)}10 years have already passed.
+Dialogue: 0,0:01:42.70,0:01:47.50,Caption Top,Sign,0000,0000,0000,,{\fad(381,457)}September 2005, Jump Anime Tour
+Dialogue: 0,0:01:42.70,0:01:47.50,CaptionB Gold,Sign,0000,0000,0000,,{\fad(381,457)}First Ever Screening
+Dialogue: 0,0:01:47.62,0:01:52.50,Caption Top,Sign,0000,0000,0000,,{\fad(341,452)}April 4th, 2006
+Dialogue: 0,0:01:47.62,0:01:52.50,Caption Bottom,Sign,0000,0000,0000,,{\fad(341,452)}The Gintama TV Series begins airing.
+Dialogue: 0,0:01:52.63,0:01:57.46,Caption Top,Sign,0000,0000,0000,,{\fad(420,450)}April 24th, 2010
+Dialogue: 0,0:01:52.63,0:01:57.46,CaptionB Blue,Sign,0000,0000,0000,,{\fad(420,450)\i1}Gintama: The Movie: Benizakura\NArc Retelling{\i0} opens in theaters.
+Dialogue: 0,0:01:57.59,0:02:02.51,Caption Top,Sign,0000,0000,0000,,{\fad(422,452)}April 4th, 2011
+Dialogue: 0,0:01:57.59,0:02:02.51,Caption Bottom,Sign,0000,0000,0000,,{\fad(422,452)}Season 2 of the Gintama TV Series begins airing.
+Dialogue: 0,0:02:02.64,0:02:07.52,Caption Top,Sign,0000,0000,0000,,{\fad(420,457)}July 6th, 2013
+Dialogue: 0,0:02:02.64,0:02:07.52,Caption Bottom,Sign,0000,0000,0000,,{\fad(420,457)\i1}Gintama The Movie: The Final Chapter: \NBe Forever Odd Jobs{\i0} opens in theaters.
+Dialogue: 0,0:02:07.64,0:02:12.52,Caption Top,Sign,0000,0000,0000,,{\fad(377,452)}April 8th, 2015
+Dialogue: 0,0:02:07.64,0:02:12.52,Caption Bottom,Sign,0000,0000,0000,,{\fad(377,452)}Season 3 of the Gintama TV Series begins airing.
+Dialogue: 0,0:02:12.90,0:02:15.90,Caption Top,Sign,0000,0000,0000,,{\fad(950,454)}And now, this winter,
+Dialogue: 0,0:02:16.15,0:02:18.94,Caption Top,Sign,0000,0000,0000,,{\fad(881,491)}the Gintama anime faces up to
+Dialogue: 0,0:02:19.15,0:02:22.07,Caption Top,Sign,0000,0000,0000,,{\fad(968,993)}its biggest incident ever.
+Dialogue: 0,0:02:41.65,0:02:42.21,Main,Shin,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:42.58,0:02:45.27,Main,Shin,0000,0000,0000,,Uh, excuse me. What the heck is this?
+Dialogue: 0,0:02:45.27,0:02:47.38,Main,Shin,0000,0000,0000,,Nothing's happening.
+Dialogue: 0,0:02:47.38,0:02:49.87,Main,Shin,0000,0000,0000,,The incident called "Nothing's \NHappening" is happening right now.
+Dialogue: 0,0:02:50.33,0:02:51.56,Main,Shin,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:02:51.56,0:02:53.49,Main,Shin,0000,0000,0000,,Is the equipment malfunctioning?
+Dialogue: 0,0:02:54.09,0:02:56.51,Main,Shin,0000,0000,0000,,Should I make an announcement or something?
+Dialogue: 0,0:02:56.51,0:02:58.21,Main,Gin,0000,0000,0000,,Hey, Kagura. Light it up already.
+Dialogue: 0,0:02:58.21,0:03:01.16,Main,Kag,0000,0000,0000,,I'm trying, but the lighter isn't working.
+Dialogue: 0,0:03:02.30,0:03:04.39,Main,Shin,0000,0000,0000,,Hey, what the hell are you guys doing?!
+Dialogue: 0,0:03:04.39,0:03:06.35,Main,Shin,0000,0000,0000,,The screen's been pitch \Nblack for a while now!
+Dialogue: 0,0:03:06.35,0:03:09.46,Main,Gin,0000,0000,0000,,You make the room pitch black before lighting the candles on a cake, right?
+Dialogue: 0,0:03:09.46,0:03:11.11,Main,Shin,0000,0000,0000,,Huh? Wait, what?
+Dialogue: 0,0:03:11.11,0:03:12.31,Main,Shin,0000,0000,0000,,The room's lights have been switched off?
+Dialogue: 0,0:03:12.31,0:03:14.27,Main,Shin,0000,0000,0000,,It's not a black screen for \Nvisual effect or anything?
+Dialogue: 0,0:03:15.42,0:03:17.41,Main,Kag,0000,0000,0000,,Yeah, this lighter isn't working.
+Dialogue: 0,0:03:17.41,0:03:20.41,Main,Gin,0000,0000,0000,,Man, and here I thought we \Ncould make things exciting.
+Dialogue: 0,0:03:20.41,0:03:22.01,Main,Gin,0000,0000,0000,,Way to rain on my parade.
+Dialogue: 0,0:03:22.01,0:03:24.61,Main,Shin,0000,0000,0000,,We're the ones raining on the parade \Nof the Anime Festa visitors!
+Dialogue: 0,0:03:24.61,0:03:26.46,Main,Shin,0000,0000,0000,,How long are you gonna \Nshow them a black screen?!
+Dialogue: 0,0:03:26.46,0:03:28.25,Main,Kag,0000,0000,0000,,Don't worry, Shinpachi.
+Dialogue: 0,0:03:28.25,0:03:30.77,Main,Kag,0000,0000,0000,,This cake is a rip-off of the \None that a certain guy,
+Dialogue: 0,0:03:30.77,0:03:35.00,Main,Kag,0000,0000,0000,,wearing nothing but an apron, tried to give a \Ndelinquent who sounds just like Gin-chan.
+Dialogue: 0,0:03:35.00,0:03:37.17,Main,Kag,0000,0000,0000,,Once we turn on the lights, there'll \Nbe a colorful cake right here!
+Dialogue: 0,0:03:36.65,0:03:37.61,Kagura1,Sign,0000,0000,0000,,{\fad(169,1)}Kagura
+Dialogue: 0,0:03:37.47,0:03:39.69,Main,Shin,0000,0000,0000,,It's completely white!
+Dialogue: 0,0:03:37.61,0:03:40.40,Shin1,Sign,0000,0000,0000,,Shinpachi
+Dialogue: 0,0:03:40.53,0:03:42.65,Gin1,Sign,0000,0000,0000,,Gintoki
+Dialogue: 0,0:03:40.53,0:03:42.90,Main,Gin,0000,0000,0000,,For real? It wasn't decorated yet, huh?
+Dialogue: 0,0:03:42.90,0:03:45.28,Kagura2,Sign,0000,0000,0000,,Kagura
+Dialogue: 0,0:03:42.90,0:03:45.62,Main,Kag,0000,0000,0000,,We couldn't tell 'cause it was inside a box.
+Dialogue: 0,0:03:45.28,0:03:46.95,Shin2,Sign,0000,0000,0000,,Shinpachi
+Dialogue: 0,0:03:45.62,0:03:47.18,Main,Shin,0000,0000,0000,,You guys are completely white, too!
+Dialogue: 0,0:03:47.82,0:03:49.62,Shin3,Sign,0000,0000,0000,,Shinpachi
+Dialogue: 0,0:03:47.82,0:03:49.74,Main,Shin,0000,0000,0000,,Wait, so am I!
+Dialogue: 0,0:03:49.74,0:03:50.66,Main,Shin,0000,0000,0000,,What the hell?!
+Dialogue: 0,0:03:49.87,0:03:54.72,Shin4,Sign,0000,0000,0000,,Shinpachi
+Dialogue: 0,0:03:50.66,0:03:53.40,Main,Shin,0000,0000,0000,,Putting out such crude visuals for \Nthe Anime Festa is unheard of!
+Dialogue: 0,0:03:53.40,0:03:54.83,Main,Shin,0000,0000,0000,,Shueisha's gonna kill us!
+Dialogue: 0,0:03:54.96,0:03:59.50,Gin2,Sign,0000,0000,0000,,Gintoki
+Dialogue: 0,0:03:55.13,0:03:59.64,Main,Gin,0000,0000,0000,,This is what happens when you try to animate \Nsomething new mid-season with no money.
+Dialogue: 0,0:03:59.64,0:04:03.68,Main,Kag,0000,0000,0000,,We're nothing like high-quality \Nanime such as {\i1}Haikyu!!{\i0}
+Dialogue: 0,0:03:59.75,0:04:05.82,Kagura3,Sign,0000,0000,0000,,Kagura
+Dialogue: 0,0:04:03.68,0:04:05.82,Main,Kag,0000,0000,0000,,Don't underestimate our \Nsuffering, you useless hack!
+Dialogue: 0,0:04:05.82,0:04:07.20,Main,Shin,0000,0000,0000,,I seriously was underestimating it.
+Dialogue: 0,0:04:05.97,0:04:08.74,Shin5,Sign,0000,0000,0000,,Shinpachi
+Dialogue: 0,0:04:07.20,0:04:08.85,Main,Shin,0000,0000,0000,,I thought they'd at least add the colors.
+Dialogue: 0,0:04:09.01,0:04:13.18,Gin3,Sign,0000,0000,0000,,Gintoki
+Dialogue: 0,0:04:09.34,0:04:11.38,Main,Gin,0000,0000,0000,,How can you expect the \Nstaff to add colors to us
+Dialogue: 0,0:04:11.38,0:04:13.06,Main,Gin,0000,0000,0000,,when nothing gets added to their pay?
+Dialogue: 0,0:04:13.06,0:04:14.43,Main,Shin,0000,0000,0000,,Quit with the clever wordplay.
+Dialogue: 0,0:04:13.18,0:04:16.44,Shin6,Sign,0000,0000,0000,,Shinpachi
+Dialogue: 0,0:04:14.43,0:04:16.69,Main,Shin,0000,0000,0000,,What are we gonna do about this disaster?
+Dialogue: 0,0:04:16.69,0:04:18.65,Gin3,Sign,0000,0000,0000,,Gintoki
+Dialogue: 0,0:04:16.69,0:04:18.81,Main,Gin,0000,0000,0000,,What, you ask?
+Dialogue: 0,0:04:21.39,0:04:24.30,Main,Gin,0000,0000,0000,,This is
+Dialogue: 0,0:04:24.30,0:04:26.22,Main,Gin,0000,0000,0000,,sugar content!
+Dialogue: 0,0:04:26.22,0:04:27.30,Main,Shin,0000,0000,0000,,What?!
+Dialogue: 0,0:04:27.30,0:04:28.86,Main,Shin,0000,0000,0000,,What is wrong with you?!
+Dialogue: 0,0:04:28.86,0:04:31.28,Main,Shin,0000,0000,0000,,And hey, they could color us just fine!
+Dialogue: 0,0:04:31.28,0:04:32.24,Main,Gin,0000,0000,0000,,Well...
+Dialogue: 0,0:04:32.24,0:04:36.15,Main,Gin,0000,0000,0000,,The taste of this being turned into \Nthat is, like, something else!
+Dialogue: 0,0:04:36.15,0:04:38.31,Main,Shin,0000,0000,0000,,Keep your mouth shut if you can't explain it!
+Dialogue: 0,0:04:38.70,0:04:41.99,Main,Gin,0000,0000,0000,,So, as you can see, it'll be fine \Nif we send our clothes flying.
+Dialogue: 0,0:04:41.99,0:04:44.38,Main,Shin,0000,0000,0000,,No, it's not fine! I hope \Nyou get sent flying!
+Dialogue: 0,0:04:44.38,0:04:47.25,Main,Gin,0000,0000,0000,,Anyway, this is seriously delicious. \NI can't get enough of it.
+Dialogue: 0,0:04:47.25,0:04:50.13,Main,Kag,0000,0000,0000,,No fair, Gin-chan. I want a bite, too.
+Dialogue: 0,0:04:50.71,0:04:52.08,Main,Gin,0000,0000,0000,,Hey, wait—
+Dialogue: 0,0:04:52.86,0:04:54.02,Main,Gin,0000,0000,0000,,Oh, crap.
+Dialogue: 0,0:04:54.02,0:04:55.50,Main,Gin,0000,0000,0000,,This is gonna turn into that!
+Dialogue: 0,0:04:57.10,0:04:58.26,Main,Gin,0000,0000,0000,,Oh, like hell!
+Dialogue: 0,0:04:58.26,0:04:59.60,Main,Shin,0000,0000,0000,,What's with that silhouette?!
+Dialogue: 0,0:05:00.59,0:05:04.20,Main,Kag,0000,0000,0000,,You may not have realized, \Nbut I look thinner in clothes.
+Dialogue: 0,0:05:04.20,0:05:06.13,Main,Kag,0000,0000,0000,,Inside, I have a dynamite body.
+Dialogue: 0,0:05:06.13,0:05:09.18,Main,Gin,0000,0000,0000,,Your "dynamite body" is sticking \Nout of the silhouette, you know.
+Dialogue: 0,0:05:09.95,0:05:12.40,Main,Shin,0000,0000,0000,,Anyway, is the cake that delicious?
+Dialogue: 0,0:05:12.40,0:05:13.98,Main,Shin,0000,0000,0000,,Let me have a bite, too.
+Dialogue: 0,0:05:13.98,0:05:15.94,Main,Gin,0000,0000,0000,,You get it, don't you, Pachi-boy?
+Dialogue: 0,0:05:15.94,0:05:17.16,Main,Shin,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:05:17.16,0:05:19.51,Main,Shin,0000,0000,0000,,I'm not gonna get disrobed by cake—
+Dialogue: 0,0:05:21.44,0:05:22.88,Main,Shin,0000,0000,0000,,My lenses!
+Dialogue: 0,0:05:22.88,0:05:25.86,Main,Shin,0000,0000,0000,,And my frames are melting away!
+Dialogue: 0,0:05:32.60,0:05:34.45,Main,Oki,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:05:35.59,0:05:37.45,Main,Oki,0000,0000,0000,,There's a volunteer who wants \Nto represent the Shinsengumi
+Dialogue: 0,0:05:37.45,0:05:42.27,Main,Oki,0000,0000,0000,,and have his clothes sent flying in \Nfront of everyone in the audience,
+Dialogue: 0,0:05:42.27,0:05:44.11,Main,Oki,0000,0000,0000,,so could you let him eat some of that?
+Dialogue: 0,0:05:44.11,0:05:46.51,Main,Hij,0000,0000,0000,,Untie me, Sogo!
+Dialogue: 0,0:05:46.51,0:05:47.80,Main,Gin,0000,0000,0000,,Hijikata-kun!
+Dialogue: 0,0:05:47.80,0:05:50.78,Main,Gin,0000,0000,0000,,I can't believe you're \Nvolunteering. I'm impressed.
+Dialogue: 0,0:05:50.78,0:05:52.51,Main,Hij,0000,0000,0000,,What part of this looks \Nlike volunteering to you?!
+Dialogue: 0,0:05:52.78,0:05:54.75,Main,Hij,0000,0000,0000,,I've clearly been brought \Nhere against my will!
+Dialogue: 0,0:05:54.75,0:05:55.91,Main,Bo,0000,0000,0000,,Say "ahh."
+Dialogue: 0,0:05:55.91,0:05:57.89,Main,Hij,0000,0000,0000,,Listen to me, you pair of sadists!
+Dialogue: 0,0:05:57.89,0:05:58.77,Main,Hij,0000,0000,0000,,No!
+Dialogue: 0,0:05:58.77,0:06:01.41,Main,Hij,0000,0000,0000,,Who'd want to eat this crap? \NIt doesn't even have mayonnaise on it!
+Dialogue: 0,0:06:01.41,0:06:03.63,Main,Shin,0000,0000,0000,,So you'd eat it if it did?!
+Dialogue: 0,0:06:06.24,0:06:09.86,Main,Mad,0000,0000,0000,,Ah, this is tastier than dog food!
+Dialogue: 0,0:06:09.86,0:06:12.12,Main,Gin,0000,0000,0000,,There's the poor sod, \Nin every sense of the word!
+Dialogue: 0,0:06:12.12,0:06:14.51,Main,Gin,0000,0000,0000,,What are you doing here, Hasegawa-san?!
+Dialogue: 0,0:06:14.51,0:06:16.93,Main,Mad,0000,0000,0000,,I've been in your closet for a month now.
+Dialogue: 0,0:06:16.93,0:06:19.21,Main,Gin,0000,0000,0000,,You were freeloading again?!
+Dialogue: 0,0:06:19.50,0:06:22.41,Main,Sac,0000,0000,0000,,Don't worry, Gin-san. \NI've been here for two months now!
+Dialogue: 0,0:06:22.41,0:06:24.81,Main,Gin,0000,0000,0000,,You guys pay the rent for this place!
+Dialogue: 0,0:06:24.81,0:06:26.83,Main,Gin,0000,0000,0000,,{\an8}My fist is served!
+Dialogue: 0,0:06:24.81,0:06:28.47,Main,Oki,0000,0000,0000,,Sheesh. I'm not in the mood anymore.
+Dialogue: 0,0:06:26.83,0:06:31.64,Main,Gin,0000,0000,0000,,{\an8}Served! Served! Served!
+Dialogue: 0,0:06:28.48,0:06:29.77,Main,Oki,0000,0000,0000,,Or so I say, and then...
+Dialogue: 0,0:06:29.77,0:06:31.92,Main,Oki,0000,0000,0000,,Eat the rest and the plate, Hijikata!
+Dialogue: 0,0:06:31.92,0:06:32.97,Main,Hij,0000,0000,0000,,Wait—
+Dialogue: 0,0:06:34.93,0:06:37.13,Main,Hij,0000,0000,0000,,K-Kondo-san.
+Dialogue: 0,0:06:37.13,0:06:39.14,Main,Kon,0000,0000,0000,,Would you guys give it a rest?
+Dialogue: 0,0:06:39.59,0:06:40.60,Main,Kon,0000,0000,0000,,You too, Odd Jobs.
+Dialogue: 0,0:06:41.22,0:06:45.98,Main,Kon,0000,0000,0000,,Didn't we come to make an important \Nannouncement to the audience here?
+Dialogue: 0,0:06:45.98,0:06:47.80,Main,Shin,0000,0000,0000,,Oh, yeah.
+Dialogue: 0,0:06:47.80,0:06:50.54,Main,Shin,0000,0000,0000,,I nearly forgot about the intro at the start.
+Dialogue: 0,0:06:50.95,0:06:52.85,Main,Hij,0000,0000,0000,,That's Kondo-san for you.
+Dialogue: 0,0:06:52.85,0:06:55.27,Main,Hij,0000,0000,0000,,Even after getting hit with \Nthat cake, you didn't flinch,
+Dialogue: 0,0:06:55.27,0:06:57.24,Main,Hij,0000,0000,0000,,and took charge of the situation.
+Dialogue: 0,0:06:57.24,0:06:59.54,Main,Kon,0000,0000,0000,,Oh, it's no big deal.
+Dialogue: 0,0:07:00.40,0:07:03.45,Main,Kon,0000,0000,0000,,I wasn't wearing any clothes to begin with!
+Dialogue: 0,0:07:03.45,0:07:04.51,Main,Hij,0000,0000,0000,,That's right!
+Dialogue: 0,0:07:04.51,0:07:07.30,Main,Hij,0000,0000,0000,,Our chief was just a naked gorilla!
+Dialogue: 0,0:07:07.60,0:07:10.09,Main,Gin,0000,0000,0000,,So on that note, ladies and gentlemen...
+Dialogue: 0,0:07:10.09,0:07:15.64,Main,Gin,0000,0000,0000,,We now present to you a preview of \Nthe Gintama anime's biggest arc.
+Dialogue: 0,0:07:15.64,0:07:17.31,Main,Shin,0000,0000,0000,,Huh? Are we really gonna do it?
+Dialogue: 0,0:07:17.31,0:07:18.67,Main,Shin,0000,0000,0000,,Is this how we're gonna do it?
+Dialogue: 0,0:07:18.67,0:07:21.98,Main,Kag,0000,0000,0000,,It's too late to get our act together.
+Dialogue: 0,0:07:21.98,0:07:23.08,Main,Gin,0000,0000,0000,,Exactly!
+Dialogue: 0,0:07:23.08,0:07:25.05,Main,Gin,0000,0000,0000,,So, roll...
+Dialogue: 0,0:07:25.82,0:07:26.95,Main,Gin,0000,0000,0000,,...the tape!
+Dialogue: 0,0:07:39.04,0:07:40.33,Main,Tak,0000,0000,0000,,Took you long enough.
+Dialogue: 0,0:07:41.51,0:07:43.07,Main,Tak,0000,0000,0000,,I got sick of waiting for you,
+Dialogue: 0,0:07:45.21,0:07:45.96,Main,Tak,0000,0000,0000,,Gintoki.
+Dialogue: 0,0:07:47.96,0:07:51.97,GinFancy,Sign,0000,0000,0000,,{\fad(528,1)}Gintama
+Dialogue: 0,0:07:47.96,0:07:51.97,Assass,Sign,0000,0000,0000,,{\fad(528,1)}Shogun Assassination Arc\NPreview
+Dialogue: 0,0:07:56.59,0:07:58.01,Main,Soyo,0000,0000,0000,,Brother?
+Dialogue: 0,0:07:58.73,0:07:59.96,Main,Soyo,0000,0000,0000,,Brother.
+Dialogue: 0,0:08:00.70,0:08:02.37,Main,Soyo,0000,0000,0000,,Brother.
+Dialogue: 0,0:08:02.37,0:08:05.08,Main,Soyo,0000,0000,0000,,Jeez, Brother!
+Dialogue: 0,0:08:05.89,0:08:08.07,Main,Sho,0000,0000,0000,,Oh, Soyo.
+Dialogue: 0,0:08:08.07,0:08:10.19,Main,Sho,0000,0000,0000,,Forgive me. I was lost in thought.
+Dialogue: 0,0:08:10.56,0:08:11.64,Main,Sho,0000,0000,0000,,I heard that
+Dialogue: 0,0:08:12.05,0:08:15.99,Main,Sho,0000,0000,0000,,another one of your allies left your side.
+Dialogue: 0,0:08:18.38,0:08:20.64,Main,Sho,0000,0000,0000,,The blame lies with me,
+Dialogue: 0,0:08:20.64,0:08:23.91,Main,Sho,0000,0000,0000,,the gutless master who can't \Nprotect any of his men or friends.
+Dialogue: 0,0:08:24.49,0:08:28.38,Main,Sho,0000,0000,0000,,Does a pathetic man like me really \Nhave the right to rule over a nation?
+Dialogue: 0,0:08:29.67,0:08:31.15,Main,Sho,0000,0000,0000,,I hope that one day,
+Dialogue: 0,0:08:31.74,0:08:34.01,Main,Sho,0000,0000,0000,,our country will be so peaceful,
+Dialogue: 0,0:08:34.42,0:08:37.33,Main,Sho,0000,0000,0000,,there will be no need for a shogun \Nor to worry about the future,
+Dialogue: 0,0:08:38.18,0:08:42.19,Main,Sho,0000,0000,0000,,and I will be just an older brother drinking \Nthe tea his little sister made for him.
+Dialogue: 0,0:08:45.95,0:08:47.10,Main,Soyo,0000,0000,0000,,Brother!
+Dialogue: 0,0:08:47.36,0:08:49.26,Main,Sac,0000,0000,0000,,I apologize for my insolence.
+Dialogue: 0,0:08:50.98,0:08:54.57,Main,Sac,0000,0000,0000,,But I daresay you'd be better \Noff not drinking that.
+Dialogue: 0,0:08:54.97,0:08:56.94,Main,Sho,0000,0000,0000,,Don't tell me, it was poisoned?
+Dialogue: 0,0:08:57.05,0:09:00.49,Assass2,Sign,0000,0000,0000,,The Shogun Assassination Plot
+Dialogue: 0,0:08:58.55,0:09:00.49,Assass3,Sign,0000,0000,0000,,is finally put into motion.
+Dialogue: 0,0:09:00.49,0:09:03.62,Main,Zen,0000,0000,0000,,Shogun assassination plot, eh?
+Dialogue: 0,0:09:03.77,0:09:04.62,Oni,Sign,0000,0000,0000,,The Oniwaban
+Dialogue: 0,0:09:04.62,0:09:06.62,Main,Sac,0000,0000,0000,,We're the only ones who can keep him safe.
+Dialogue: 0,0:09:06.62,0:09:07.00,Oni,Sign,0000,0000,0000,,The Oniwaban
+Dialogue: 0,0:09:07.02,0:09:08.13,Oni,Sign,0000,0000,0000,,The Oniwaban\Nreunite.
+Dialogue: 0,0:09:08.13,0:09:10.88,Director,Sign,0000,0000,0000,,Shinsengumi Director \N{\fs24}Matsudaira Katakuriko
+Dialogue: 0,0:09:08.13,0:09:11.41,Main,Mat,0000,0000,0000,,Escort the shogun out of Edo!
+Dialogue: 0,0:09:10.88,0:09:13.38,Secret,Sign,0000,0000,0000,,{\fad(273,1)}Top Secret Mission
+Dialogue: 0,0:09:11.41,0:09:13.38,Main,Hij,0000,0000,0000,,Aren't you yelling the top \Nsecret mission out too loud?!
+Dialogue: 0,0:09:13.38,0:09:14.88,Director,Sign,0000,0000,0000,,Shinsengumi Chief\N{\fs24}Kondo Isao
+Dialogue: 0,0:09:13.76,0:09:16.98,Main,Mat,0000,0000,0000,,Forget about lords and retainers!
+Dialogue: 0,0:09:14.88,0:09:16.38,Director,Sign,0000,0000,0000,,Oniwaban Ninja\N{\fs24}Sarutobi Ayame
+Dialogue: 0,0:09:16.38,0:09:17.88,Director,Sign,0000,0000,0000,,Shinsengumi Vice Chief\N{\fs24} Hijikata Toshiro
+Dialogue: 0,0:09:16.98,0:09:20.89,Main,Mat,0000,0000,0000,,Let's fight together for a buddy!
+Dialogue: 0,0:09:17.88,0:09:19.39,Director,Sign,0000,0000,0000,,Odd Jobs\N{\fs24}Kagura
+Dialogue: 0,0:09:19.39,0:09:20.89,Director,Sign,0000,0000,0000,,Odd Jobs\N{\fs24}Shimura Shinpachi
+Dialogue: 0,0:09:20.89,0:09:22.43,Main,Mat,0000,0000,0000,,I'm counting on you, buddies.
+Dialogue: 0,0:09:22.43,0:09:24.09,Main,Mat,0000,0000,0000,,And you too,
+Dialogue: 0,0:09:24.09,0:09:26.40,Main,Mat,0000,0000,0000,,double.
+Dialogue: 0,0:09:26.40,0:09:29.60,Main,Gin,0000,0000,0000,,Uh, not that I care, but \Ncould you hurry it up?
+Dialogue: 0,0:09:26.87,0:09:31.65,Director,Sign,0000,0000,0000,,{\fad(466,1)}Odd Jobs\N{\fs24}Sakata Gintoki
+Dialogue: 0,0:09:29.60,0:09:31.65,Main,Gin,0000,0000,0000,,It's seriously hot in here.
+Dialogue: 0,0:09:33.15,0:09:35.86,Main,Bo,0000,0000,0000,,Why are you the double?!
+Dialogue: 0,0:09:35.86,0:09:36.99,Enemy,Sign,0000,0000,0000,,{\fad(200,1)}Enemy...
+Dialogue: 0,0:09:36.99,0:09:39.07,Director,Sign,0000,0000,0000,,Shogun-in-Waiting\N{\fs24}Hitotsubashi Nobunobu
+Dialogue: 0,0:09:38.41,0:09:40.59,Main,Kam,0000,0000,0000,,I mean, we just gotta kill the shogun, right?
+Dialogue: 0,0:09:39.07,0:09:41.07,Pirate,Sign,0000,0000,0000,,Harusame Space Pirates\NSeventh Division Commander\N {\fs24}Kamui
+Dialogue: 0,0:09:41.07,0:09:45.20,Main,Tak,0000,0000,0000,,You're free to force a checkmate \Nor knock over the board itself.
+Dialogue: 0,0:09:42.60,0:09:45.20,Taka,Sign,0000,0000,0000,,{\fad(502,1)}Kiheitai Commander\N{\fs24}Takasugi Shinsuke
+Dialogue: 0,0:09:45.20,0:09:46.20,Enemy,Sign,0000,0000,0000,,{\fad(200,1)}Ally...
+Dialogue: 0,0:09:46.20,0:09:50.38,Pirate,Sign,0000,0000,0000,,Shinsengumi\N First Squad Captain\N {\fs24}Okita Sogo
+Dialogue: 0,0:09:47.32,0:09:50.38,Main,Oki,0000,0000,0000,,Don't give me that look, Princess.
+Dialogue: 0,0:09:50.38,0:09:52.38,Director,Sign,0000,0000,0000,,Fujibayashi Clan Head \N{\fs24}Fujibayashi Gaimon
+Dialogue: 0,0:09:50.74,0:09:54.38,Main,Oki,0000,0000,0000,,I'm on your side, you know.
+Dialogue: 0,0:09:52.38,0:09:54.38,Director,Sign,0000,0000,0000,,Momochi Clan Head \N{\fs24}Momochi Rappa
+Dialogue: 0,0:09:54.38,0:09:56.38,Traitor,Sign,0000,0000,0000,,{\fad(200,1)}Or Traitor?
+Dialogue: 0,0:09:55.44,0:09:56.38,Main,Zen,0000,0000,0000,,I'm sorry to say,
+Dialogue: 0,0:09:57.17,0:10:02.64,Main,Zen,0000,0000,0000,,but you can't protect this \Nnation as its shogun.
+Dialogue: 0,0:09:58.70,0:10:02.64,Pirate,Sign,0000,0000,0000,,{\fad(500,1)}Leader of the Oniwaban\NMarici\N{\fs24}Hattori Zenzo
+Dialogue: 0,0:10:03.01,0:10:06.37,Director,Sign,0000,0000,0000,,{\fad(530,1037)}Shogun\N{\fs24}Tokugawa Shigeshige
+Dialogue: 0,0:10:03.10,0:10:05.19,Main,Sho,0000,0000,0000,,Yes, Zenzo...
+Dialogue: 0,0:10:07.89,0:10:09.98,Main,Sho,0000,0000,0000,,I leave the rest to you.
+Dialogue: 0,0:10:09.98,0:10:11.98,Enemy,Sign,0000,0000,0000,,{\fad(200,1)}The childhood
+Dialogue: 0,0:10:14.23,0:10:16.23,Traitor,Sign,0000,0000,0000,,{\fad(200,1)}promise
+Dialogue: 0,0:10:18.24,0:10:19.24,Traitor,Sign,0000,0000,0000,,{\fad(200,1)}and the truth
+Dialogue: 0,0:10:24.74,0:10:26.75,Traitor,Sign,0000,0000,0000,,{\fad(200,1)}will now...
+Dialogue: 0,0:10:33.55,0:10:35.55,Main,Kon,0000,0000,0000,,You're the only ones who can.
+Dialogue: 0,0:10:36.95,0:10:39.48,Main,Kag,0000,0000,0000,,What are you so afraid of?
+Dialogue: 0,0:10:41.26,0:10:42.37,Main,Shin,0000,0000,0000,,Gin-san...
+Dialogue: 0,0:10:42.37,0:10:45.22,Main,Shin,0000,0000,0000,,Just what's going to happen to the world now?
+Dialogue: 0,0:10:46.25,0:10:47.47,Main,Gin,0000,0000,0000,,Before dawn.
+Dialogue: 0,0:10:48.06,0:10:50.23,Main,Gin,0000,0000,0000,,The night is darkest just before the dawn.
+Dialogue: 0,0:10:51.27,0:10:54.23,Main,Gin,0000,0000,0000,,But keep your eyes open.
+Dialogue: 0,0:10:56.78,0:11:02.04,Main,Gin,0000,0000,0000,,I'm Sakata Gintoki, \Ndisciple of Yoshida Shoyo!
+Dialogue: 0,0:11:04.24,0:11:09.25,GinFancy,Sign,0000,0000,0000,,{\fad(1,150)}Gintama
+Dialogue: 0,0:11:04.24,0:11:09.25,Assass,Sign,0000,0000,0000,,{\fad(1,150)}Shogun Assassination Arc
+
