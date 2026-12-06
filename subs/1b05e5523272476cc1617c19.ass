@@ -1,0 +1,357 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.49,0:00:09.05,Main,BELLE,0000,0000,0000,,I appeared from one \Nof these rocks as a child.
+Dialogue: 0,0:00:09.94,0:00:14.19,Main,BELLE,0000,0000,0000,,Stone eggs, huh? I wonder \Nwhere they came from.
+Dialogue: 0,0:00:21.81,0:00:25.20,Main - Italics,BELLE,0000,0000,0000,,Is my homeland in the sky or what?
+Dialogue: 0,0:00:26.80,0:00:28.67,Main - Italics,BELLE,0000,0000,0000,,That wouldn't be funny.
+Dialogue: 0,0:00:33.53,0:00:34.88,Main - Italics,BELLE,0000,0000,0000,,But I want to find it...
+Dialogue: 0,0:00:35.29,0:00:40.80,Main - Italics,BELLE,0000,0000,0000,,I long for a world that will \Nallow me to blend in.
+Dialogue: 0,0:00:46.58,0:00:49.74,Main,KITTY,0000,0000,0000,,I've found you. I've finally found you,
+Dialogue: 0,0:00:50.37,0:00:53.13,Main,KITTY,0000,0000,0000,,girl of reason.
+Dialogue: 0,0:01:13.11,0:01:16.49,Main,TEXT,0000,0000,0000,,{\fad(2360,1)\an8\fnGeorgia\b1\fs30\c&HFCFFFC&\bord4\shad0\blur4\shad0\3c&HFCFFFC&}Bye Bye, Earth
+Dialogue: 0,0:01:16.49,0:01:18.41,Main,TEXT,0000,0000,0000,,{\fad(310,1)\an8\fnGeorgia\b1\fs30\c&HFCFFFC&\bord4\shad0\blur4\3c&HFDFDFD&\t(330,370,\c&H020000&)}Bye Bye, Earth
+Dialogue: 1,0:02:32.02,0:02:35.38,Main,BELLE,0000,0000,0000,,The o'crock is already blue.
+Dialogue: 0,0:02:32.15,0:02:35.40,Main,TEXT,0000,0000,0000,,{\fad(520,1)\shad0\fnGeorgia\fs14\blur1\bord1.5\c&H101210&\3c&HF0F0F0&\pos(550.333,294)}Timekeeping Stone\N{\fs20}O'crock
+Dialogue: 0,0:02:35.65,0:02:39.11,Main,TEXT,0000,0000,0000,,{\fad(480,1)\shad0\fnGeorgia\fs22\pos(322,308.667)\blur2\c&HF9F4E5&\3c&H886F4D&}Quartz Forest
+Dialogue: 0,0:02:39.60,0:02:42.79,Main,BELLE,0000,0000,0000,,I haven't been back to the \NQuartz Forest in ages,
+Dialogue: 0,0:02:43.23,0:02:45.53,Main,BELLE,0000,0000,0000,,but I haven't missed this place at all.
+Dialogue: 0,0:02:53.18,0:02:54.79,Main,BELLE,0000,0000,0000,,A rabbit?!
+Dialogue: 1,0:02:54.79,0:02:57.35,Main,BELLE,0000,0000,0000,,You're a young Rabbitia, aren't you?
+Dialogue: 0,0:02:54.88,0:02:57.63,Main,TEXT,0000,0000,0000,,{\fad(380,1)\shad0\fnGeorgia\fs20\blur1\bord1.5\c&H101210&\3c&HDFDFDF&\pos(94.866,294)}Rabbitia
+Dialogue: 0,0:02:57.87,0:02:59.86,Main - Italics,BELLE,0000,0000,0000,,How pretty. Like a little doll.
+Dialogue: 0,0:03:02.45,0:03:04.18,Main,BELLE,0000,0000,0000,,Here. Want a drink?
+Dialogue: 0,0:03:07.34,0:03:11.79,Main - Italics,BELLE,0000,0000,0000,,They say crossing a traveling \NRabbitia is a sign of good luck.
+Dialogue: 0,0:03:15.35,0:03:17.08,Main,BELLE,0000,0000,0000,,H-Hey!
+Dialogue: 0,0:03:20.31,0:03:22.98,Main,BELLE,0000,0000,0000,,You look ridiculous, you know that?
+Dialogue: 0,0:03:23.73,0:03:26.21,Main - Italics,BELLE,0000,0000,0000,,Getting mixed up with this \Nkid seems like a bad idea.
+Dialogue: 0,0:03:27.01,0:03:29.93,Main,BELLE,0000,0000,0000,,You can keep the cup. I've got spares.
+Dialogue: 0,0:03:39.66,0:03:42.01,Main - Italics,BELLE,0000,0000,0000,,What a strange child.
+Dialogue: 0,0:03:48.26,0:03:51.10,Main,TEXT,0000,0000,0000,,{\shad0\fnGeorgia\fs20\blur2\c&HF9F4E5&\3c&H618751&\pos(322.571,291.524)}Park City, Schwert Land
+Dialogue: 0,0:03:54.60,0:03:56.76,Main,CROWD,0000,0000,0000,,What is {\i1}she{\i0}?
+Dialogue: 0,0:03:56.76,0:03:59.40,Main,CROWD,0000,0000,0000,,What an unusual tribe!
+Dialogue: 0,0:04:06.24,0:04:09.91,Main,TEXT,0000,0000,0000,,{\fad(480,480)\shad0\fnGeorgia\fs20\blur2\c&HF9F4E5&\3c&H798751&\pos(322.571,291.524)}Under West
+Dialogue: 0,0:04:12.58,0:04:15.09,Main,BELLE,0000,0000,0000,,This place sure hasn't gotten any quieter.
+Dialogue: 0,0:04:16.52,0:04:18.99,Main,BELLE,0000,0000,0000,,Might as well start by filling my stomach.
+Dialogue: 0,0:04:21.46,0:04:22.27,Main,CROWD,0000,0000,0000,,What's with her?
+Dialogue: 0,0:04:22.27,0:04:23.93,Main,CROWD,0000,0000,0000,,She's a strange one.
+Dialogue: 0,0:04:23.93,0:04:25.31,Main,CROWD,0000,0000,0000,,Totally featureless...
+Dialogue: 0,0:04:28.56,0:04:31.40,Main,HAGGIS,0000,0000,0000,,You're on the outside here, missy.
+Dialogue: 0,0:04:32.30,0:04:34.35,Main,HAGGIS,0000,0000,0000,,Guess looks can be deceiving.
+Dialogue: 0,0:04:34.35,0:04:38.08,Main,HAGGIS,0000,0000,0000,,I thought a mermaid from \Nthe castle had wandered in.
+Dialogue: 0,0:04:38.08,0:04:41.32,Main,BELLE,0000,0000,0000,,Inside, outside... It's all the same to me.
+Dialogue: 0,0:04:41.32,0:04:42.49,Main,HAGGIS,0000,0000,0000,,What?
+Dialogue: 0,0:04:42.49,0:04:44.53,Main,BELLE,0000,0000,0000,,Bring me something to eat.
+Dialogue: 0,0:04:44.53,0:04:46.71,Main,BELLE,0000,0000,0000,,That and some cold flower tea.
+Dialogue: 0,0:04:46.71,0:04:49.23,Main,HAGGIS,0000,0000,0000,,Listen up, country lass.
+Dialogue: 1,0:04:49.23,0:04:52.50,Main,HAGGIS,0000,0000,0000,,We live by the Law of Theme in Park City.
+Dialogue: 0,0:04:51.20,0:04:54.62,Main,TEXT,0000,0000,0000,,{\fad(380,420)\shad0\fnGeorgia\fs18\blur1\bord1.5\c&H101210&\3c&HC1C1C7&\pos(570.295,292.857)}Law of Theme
+Dialogue: 1,0:04:52.78,0:04:58.54,Main,HAGGIS,0000,0000,0000,,Everyone here's destined for good \Nor evil the moment they're born.
+Dialogue: 0,0:04:59.02,0:05:02.41,Main,HAGGIS,0000,0000,0000,,Defy that order, and you might wind up dead.
+Dialogue: 0,0:05:02.41,0:05:05.13,Main,BELLE,0000,0000,0000,,I get the feeling you're mocking me.
+Dialogue: 0,0:05:05.13,0:05:07.00,Main,BELLE,0000,0000,0000,,And don't call me "lass."
+Dialogue: 0,0:05:07.28,0:05:10.22,Main,BELLE,0000,0000,0000,,I have a name. It's Belle Lablac.
+Dialogue: 0,0:05:10.51,0:05:13.20,Main,HAGGIS,0000,0000,0000,,Well, excuse me, Lablac.
+Dialogue: 0,0:05:13.20,0:05:16.30,Main,HAGGIS,0000,0000,0000,,I'm Haggis, owner of the Amaretto.
+Dialogue: 0,0:05:16.67,0:05:19.51,Main,HAGGIS,0000,0000,0000,,How much do you know about Schwert Land?
+Dialogue: 0,0:05:19.83,0:05:22.49,Main,BELLE,0000,0000,0000,,Just about everything, I reckon.
+Dialogue: 0,0:05:22.49,0:05:28.65,Main,BELLE,0000,0000,0000,,Park City's divided between the good \NTopdogs and the evil Underdogs,
+Dialogue: 0,0:05:23.78,0:05:36.96,Main,TEXT; right,0000,0000,0000,,{\3c&HDBE4E6&\fad(890,1)\shad0\fnGeorgia\fs36\blur1\bord2\c&H363636&\t(5002,5810,\3c&HD9E762&)\pos(481.333,91)}Good
+Dialogue: 0,0:05:23.78,0:05:36.96,Main,TEXT; right,0000,0000,0000,,{\3c&HDBE4E6&\fad(890,1)\shad0\fnGeorgia\blur1\bord2\c&H363636&\t(5002,5810,\3c&HD9E762&)\pos(483.179,215.923)}Topdogs\N{\alpha&FF&}Castle Dwellers
+Dialogue: 0,0:05:23.78,0:05:36.96,Main,TEXT; left,0000,0000,0000,,{\3c&HDBE4E6&\fad(890,1)\shad0\fnGeorgia\fs36\blur1\bord2\c&H2A2A2D&\t(5002,5810,\3c&H255BD5&)\pos(161.333,91)}Evil
+Dialogue: 0,0:05:23.78,0:05:36.96,Main,TEXT; left,0000,0000,0000,,{\3c&HDBE4E6&\fad(890,1)\shad0\fnGeorgia\blur1\bord2\c&H2A2A2D&\t(5002,5810,\3c&H255BD5&)\pos(161.333,215)}Underdogs\N{\alpha&FF&}Outside the Walls
+Dialogue: 0,0:05:28.65,0:05:32.13,Main,BELLE,0000,0000,0000,,effectively the people inside\N and outside the castle, right?
+Dialogue: 1,0:05:28.78,0:05:36.96,Main,TEXT; right,0000,0000,0000,,{\3c&HD9E762&\fad(890,1)\alpha&FF&\shad0\fnGeorgia\blur1\bord2\c&H363636&\t(5002,5810,\3c&HD9E762&)\pos(483.179,215.923)}Topdogs\N{\alpha&00&}Castle Dwellers
+Dialogue: 1,0:05:28.78,0:05:36.96,Main,TEXT; left,0000,0000,0000,,{\3c&H255BD5&\fad(890,1)\alpha&FF&\shad0\fnGeorgia\blur1\bord2\c&H2A2A2D&\pos(161.333,215)}Underdogs\N{\alpha&00&}Outside the Walls
+Dialogue: 0,0:05:32.13,0:05:36.96,Main,HAGGIS,0000,0000,0000,,Precisely! The Law of Theme wouldn't \Nhold without that divide.
+Dialogue: 0,0:05:36.96,0:05:40.29,Main,HAGGIS,0000,0000,0000,,No one upsets the balance \Nand gets away with it.
+Dialogue: 0,0:05:40.29,0:05:45.17,Main,HAGGIS,0000,0000,0000,,You'd better hurry up and figure \Nout which side you're on.
+Dialogue: 0,0:05:46.88,0:05:48.64,Main,BELLE,0000,0000,0000,,Why bother?
+Dialogue: 0,0:05:48.64,0:05:51.75,Main,BELLE,0000,0000,0000,,I'll be leaving the country soon enough.
+Dialogue: 0,0:05:51.75,0:05:53.75,Main,HAGGIS,0000,0000,0000,,What? You don't mean...
+Dialogue: 1,0:05:55.05,0:05:56.75,Main,BELLE,0000,0000,0000,,I'm gonna become a nomad.
+Dialogue: 0,0:05:55.18,0:05:59.35,Main,TEXT,0000,0000,0000,,{\fad(380,1)\shad0\fnGeorgia\fs16\blur1\bord1.5\c&H101210&\3c&HD3D3DC&\pos(95.437,290.572)}Nomad\N{\fs20}One Who Travels
+Dialogue: 1,0:05:56.75,0:05:59.35,Main,BELLE,0000,0000,0000,,That's why I came to Park City.
+Dialogue: 0,0:06:01.06,0:06:02.51,Main,HAGGIS,0000,0000,0000,,Don't waste your time.
+Dialogue: 0,0:06:02.51,0:06:04.77,Main,HAGGIS,0000,0000,0000,,God will never allow it.
+Dialogue: 0,0:06:04.77,0:06:05.73,Main,BELLE,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:06.10,0:06:08.16,Main,HAGGIS,0000,0000,0000,,Country folk, I swear...
+Dialogue: 0,0:06:08.67,0:06:10.36,Main,HAGGIS,0000,0000,0000,,Listen here, Lablac.
+Dialogue: 0,0:06:10.36,0:06:14.07,Main,HAGGIS,0000,0000,0000,,The king up in the castle doesn't \Nreally rule this country.
+Dialogue: 0,0:06:14.07,0:06:16.29,Main,HAGGIS,0000,0000,0000,,God does. Got that?
+Dialogue: 0,0:06:20.18,0:06:21.54,Main,HAGGIS,0000,0000,0000,,Hey, what's the matter?
+Dialogue: 0,0:06:21.54,0:06:25.75,Main,BELLE,0000,0000,0000,,I just remembered. The god's called...
+Dialogue: 0,0:06:26.24,0:06:28.64,Main,BELLE,0000,0000,0000,,Deus Ex Machina.
+Dialogue: 0,0:06:29.21,0:06:31.47,Main,HAGGIS,0000,0000,0000,,"Deus"... What?
+Dialogue: 0,0:06:31.47,0:06:33.97,Main,BELLE,0000,0000,0000,,I don't really understand it myself.
+Dialogue: 0,0:06:34.26,0:06:38.33,Main,BELLE,0000,0000,0000,,Just something I heard \Nfrom a heartless jerk a long time ago.
+Dialogue: 0,0:06:38.99,0:06:43.44,Main - Italics,BELLE,0000,0000,0000,,That's right... I killed someone.
+Dialogue: 0,0:06:43.44,0:06:45.76,Main - Italics,BELLE,0000,0000,0000,,But who? And why?
+Dialogue: 0,0:06:49.81,0:06:52.24,Main,YOUNG MAN A,0000,0000,0000,,Damn brat! You've been \Nnothing but trouble!
+Dialogue: 0,0:06:52.24,0:06:53.46,Main - Italics,BELLE,0000,0000,0000,,It's that kid!
+Dialogue: 0,0:06:53.46,0:06:56.41,Main,HAGGIS,0000,0000,0000,,What're you lot planning \Nto do with the child?
+Dialogue: 0,0:06:56.41,0:06:59.26,Main,YOUNG MAN B,0000,0000,0000,,You're not gonna believe this, Haggis!
+Dialogue: 0,0:06:59.26,0:07:02.39,Main,YOUNG MAN A,0000,0000,0000,,The brat vanished into thin air,\N gnawed on my sword...
+Dialogue: 0,0:07:02.39,0:07:04.53,Main,YOUNG MAN A,0000,0000,0000,,We went through hell to get\Nthe little shit here!
+Dialogue: 0,0:07:04.53,0:07:06.17,Main,BELLE,0000,0000,0000,,Evil solists, huh?
+Dialogue: 0,0:07:06.17,0:07:08.62,Main,YOUNG MAN D,0000,0000,0000,,But this is our big chance.
+Dialogue: 0,0:07:08.62,0:07:10.22,Main,HAGGIS,0000,0000,0000,,You'd better not mean—
+Dialogue: 0,0:07:10.22,0:07:12.63,Main,YOUNG MAN C,0000,0000,0000,,We caught ourselves a Rabbitia!
+Dialogue: 0,0:07:12.63,0:07:14.71,Main,YOUNG MAN A,0000,0000,0000,,Killing one will make names for us!
+Dialogue: 0,0:07:14.71,0:07:18.64,Main,YOUNG MAN A,0000,0000,0000,,And drinking Rabbitia blood will \Nmake our swords unbeatable!
+Dialogue: 0,0:07:18.64,0:07:19.53,Main,HAGGIS,0000,0000,0000,,Idiots!
+Dialogue: 0,0:07:19.53,0:07:22.51,Main,YOUNG MAN A,0000,0000,0000,,Rabbitia are all freaks anyway!
+Dialogue: 0,0:07:26.15,0:07:27.86,Main,HAGGIS,0000,0000,0000,,Lablac, wait!
+Dialogue: 0,0:07:27.86,0:07:32.38,Main,BELLE,0000,0000,0000,,You're supposed to raise your sword \Nto the music of clashing steel.
+Dialogue: 0,0:07:32.38,0:07:36.21,Main,BELLE,0000,0000,0000,,I see evil solists aren't \Nwhat they used to be.
+Dialogue: 0,0:07:38.14,0:07:42.88,Main,BELLE & SIAN,0000,0000,0000,,If you can't tell the difference \Nbetween being evil and doing evil,
+Dialogue: 0,0:07:42.88,0:07:44.32,Main,BELLE & SIAN,0000,0000,0000,,you don't deserve a sword.
+Dialogue: 0,0:07:44.32,0:07:45.90,Main,YOUNG MAN,0000,0000,0000,,You bitch!
+Dialogue: 0,0:07:49.30,0:07:50.25,Main - Italics,BELLE,0000,0000,0000,,What?
+Dialogue: 0,0:07:51.21,0:07:52.38,Main - Italics,BELLE,0000,0000,0000,,What was that?
+Dialogue: 0,0:07:58.64,0:07:59.74,Main - Italics,BELLE,0000,0000,0000,,There it is again.
+Dialogue: 0,0:08:00.08,0:08:02.15,Main - Italics,BELLE,0000,0000,0000,,Something's holding me back.
+Dialogue: 0,0:08:02.44,0:08:04.95,Main,HAGGIS,0000,0000,0000,,You fool! Who goes around smashing swords?!
+Dialogue: 0,0:08:04.95,0:08:06.55,Main,YOUNG MAN D,0000,0000,0000,,You'll pay for that!
+Dialogue: 0,0:08:08.88,0:08:10.26,Main,YOUNG MAN C,0000,0000,0000,,That does it!
+Dialogue: 0,0:08:14.69,0:08:16.48,Main - Italics,BELLE,0000,0000,0000,,What's going on?
+Dialogue: 0,0:08:16.48,0:08:19.16,Main - Italics,BELLE,0000,0000,0000,,I might as well be swinging a hunk of iron.
+Dialogue: 0,0:08:19.16,0:08:23.23,Flashback - Italics,SIAN,0000,0000,0000,,You can't become a nomad \Nunless you take on a curse.
+Dialogue: 0,0:08:23.23,0:08:25.19,Main - Italics,BELLE,0000,0000,0000,,Is this my curse?
+Dialogue: 0,0:08:25.19,0:08:28.97,Main - Italics,BELLE,0000,0000,0000,,Can I not cut anything anymore?
+Dialogue: 0,0:08:28.97,0:08:30.09,Main,YOUNG MAN E,0000,0000,0000,,No...
+Dialogue: 0,0:08:30.09,0:08:31.41,Main,HAGGIS,0000,0000,0000,,Hey! That's enough!
+Dialogue: 0,0:08:49.38,0:08:53.02,Main,HAGGIS,0000,0000,0000,,You've made your point. \NWe can all see how skilled you are.
+Dialogue: 0,0:08:53.02,0:08:56.01,Main,HAGGIS,0000,0000,0000,,And how beastly, too.
+Dialogue: 0,0:08:56.01,0:08:57.75,Main,BELLE,0000,0000,0000,,I just...
+Dialogue: 0,0:08:57.75,0:09:00.32,Main,HAGGIS,0000,0000,0000,,There's no coming back from this.
+Dialogue: 0,0:09:00.72,0:09:03.53,Main,HAGGIS,0000,0000,0000,,They worked hard to grow those swords.
+Dialogue: 0,0:09:00.99,0:09:02.38,Main - Top,YOUNG MEN,0000,0000,0000,,My sword...
+Dialogue: 0,0:09:02.38,0:09:03.55,Main - Top,YOUNG MEN,0000,0000,0000,,No way.
+Dialogue: 0,0:09:03.88,0:09:05.99,Main,HAGGIS,0000,0000,0000,,They'll never revive.
+Dialogue: 0,0:09:06.34,0:09:08.43,Main,HAGGIS,0000,0000,0000,,They'll just wither away.
+Dialogue: 0,0:09:08.95,0:09:10.33,Main,YOUNG MEN,0000,0000,0000,,Oh, there they are!
+Dialogue: 0,0:09:10.33,0:09:11.80,Main,YOUNG MEN,0000,0000,0000,,Topdog solists!
+Dialogue: 0,0:09:11.80,0:09:13.68,Main,HAGGIS,0000,0000,0000,,Good solists!
+Dialogue: 1,0:09:14.03,0:09:16.15,Main,HAGGIS,0000,0000,0000,,Have you got a dog tag?
+Dialogue: 0,0:09:14.17,0:09:18.68,Main,TEXT,0000,0000,0000,,{\fad(380,480)\shad0\fnGeorgia\fs16\blur1\bord1.5\c&H101210&\3c&HD3D3DC&\pos(127.437,290.572)}Dog Tag\N{\fs20}License to Duel
+Dialogue: 1,0:09:16.15,0:09:17.46,Main,BELLE,0000,0000,0000,,Of course not.
+Dialogue: 1,0:09:17.46,0:09:18.79,Main,HAGGIS,0000,0000,0000,,Then get going.
+Dialogue: 0,0:09:18.79,0:09:22.43,Main,HAGGIS,0000,0000,0000,,You used a sword without a dog tag.\N They won't let you off easy.
+Dialogue: 0,0:09:22.87,0:09:23.97,Main,BELLE,0000,0000,0000,,What about the kid?
+Dialogue: 0,0:09:24.61,0:09:25.97,Main,HAGGIS,0000,0000,0000,,Must've run off.
+Dialogue: 0,0:09:28.53,0:09:29.85,Main,HAGGIS,0000,0000,0000,,H-Hey.
+Dialogue: 0,0:09:48.50,0:09:51.42,Main,TEXT,0000,0000,0000,,{\fad(480,1)\shad0\fnGeorgia\fs20\blur2\c&HF9F4E5&\3c&H798751&\pos(320,291.524)}The Castle
+Dialogue: 0,0:09:51.41,0:09:55.14,Main,BELLE,0000,0000,0000,,Have you missed being on the inside?
+Dialogue: 0,0:09:56.27,0:10:01.60,Main,BELLE,0000,0000,0000,,I don't remember anything \Nabout this place except meeting you,
+Dialogue: 0,0:10:02.23,0:10:03.57,Main,BELLE,0000,0000,0000,,Runding.
+Dialogue: 0,0:10:07.28,0:10:11.72,Main,JAILER,0000,0000,0000,,When that candle burns out, \Nwe'll begin our investigation.
+Dialogue: 0,0:10:11.72,0:10:14.08,Main,JAILER,0000,0000,0000,,Wait here until then.
+Dialogue: 0,0:10:20.74,0:10:23.89,Main - Italics,BELLE,0000,0000,0000,,It was in a room like this.
+Dialogue: 0,0:10:23.89,0:10:27.34,Main - Italics,BELLE,0000,0000,0000,,I found you, then waited and waited.
+Dialogue: 0,0:10:28.32,0:10:31.66,Main,BELLE,0000,0000,0000,,Can I really not cut anything anymore?
+Dialogue: 0,0:10:32.58,0:10:35.68,Main,BELLE,0000,0000,0000,,This is the form my curse took,
+Dialogue: 0,0:10:36.25,0:10:38.13,Main,BELLE,0000,0000,0000,,the first trial on my way...
+Dialogue: 0,0:10:38.13,0:10:39.59,Main,BELLE & SIAN,0000,0000,0000,,to becoming a nomad.
+Dialogue: 0,0:10:40.75,0:10:44.75,Main,BELLE,0000,0000,0000,,That's right. I waited and waited.
+Dialogue: 0,0:10:44.75,0:10:46.03,Main,BELLE,0000,0000,0000,,And then...
+Dialogue: 0,0:10:46.03,0:10:46.99,Main,BELLE,0000,0000,0000,,someone came.
+Dialogue: 0,0:10:47.48,0:10:48.32,Main,BELLE,0000,0000,0000,,But who?
+Dialogue: 0,0:10:54.43,0:10:56.51,Main,BELLE,0000,0000,0000,,What's wrong with you, Belle Lablac?
+Dialogue: 0,0:10:56.51,0:10:59.06,Main,BELLE,0000,0000,0000,,Nobody's coming to get you out of here!
+Dialogue: 0,0:10:59.06,0:11:01.74,Main,BELLE,0000,0000,0000,,Staring at the door won't \Nmake it open any sooner!
+Dialogue: 0,0:11:02.66,0:11:03.85,Main,BELLE,0000,0000,0000,,Runding!
+Dialogue: 0,0:11:12.14,0:11:14.41,Main,BELLE,0000,0000,0000,,The candle's out.
+Dialogue: 0,0:11:15.04,0:11:19.76,Main,BELLE,0000,0000,0000,,Oh, right. Could you call a \Nsolist named Gaff for me?
+Dialogue: 0,0:11:19.76,0:11:23.56,Main,BELLE,0000,0000,0000,,I guess you could say we \Nhad the same teacher.
+Dialogue: 0,0:11:24.67,0:11:26.71,Main,BELLE,0000,0000,0000,,Had completely slipped my mind.
+Dialogue: 0,0:11:28.12,0:11:29.45,Main,BELLE,0000,0000,0000,,Did you get that?
+Dialogue: 0,0:11:34.43,0:11:37.68,Main,ADONIS,0000,0000,0000,,Someone broke your sword, old man?
+Dialogue: 0,0:11:37.68,0:11:41.97,Main,HAGGIS,0000,0000,0000,,No, not mine. Mine wilted a long time ago.
+Dialogue: 0,0:11:42.69,0:11:45.02,Main,ADONIS,0000,0000,0000,,It's been a while, Haggis.
+Dialogue: 0,0:11:45.36,0:11:47.04,Main,HAGGIS,0000,0000,0000,,Adonis!
+Dialogue: 0,0:11:47.04,0:11:48.68,Main,HAGGIS,0000,0000,0000,,What are you doing outside?
+Dialogue: 0,0:11:49.00,0:11:51.71,Main,ADONIS,0000,0000,0000,,If it wasn't yours that broke, whose was it?
+Dialogue: 0,0:11:51.71,0:11:54.93,Main,HAGGIS,0000,0000,0000,,Oh, you know. Some young guys.
+Dialogue: 0,0:11:54.93,0:11:56.55,Main,HAGGIS,0000,0000,0000,,They're a mess.
+Dialogue: 0,0:11:56.55,0:11:58.49,Main,HAGGIS,0000,0000,0000,,I put 'em in a guest room upstairs.
+Dialogue: 0,0:11:59.21,0:12:00.99,Main,ADONIS,0000,0000,0000,,Can I talk to them?
+Dialogue: 0,0:12:02.34,0:12:04.25,Main,HAGGIS,0000,0000,0000,,Ask them for the whole story.
+Dialogue: 0,0:12:07.62,0:12:10.48,Main,HAGGIS,0000,0000,0000,,Adonis, have you seen your family?
+Dialogue: 0,0:12:10.48,0:12:12.17,Main,ADONIS,0000,0000,0000,,I don't plan to.
+Dialogue: 0,0:12:13.77,0:12:17.16,Main,CUSTOMER,0000,0000,0000,,What do you think he's back here for?
+Dialogue: 0,0:12:17.16,0:12:18.40,Main,HAGGIS,0000,0000,0000,,Who knows?
+Dialogue: 0,0:12:18.40,0:12:20.82,Main,HAGGIS,0000,0000,0000,,Lots of problem customers today.
+Dialogue: 0,0:12:22.32,0:12:24.53,Main,CROWD,0000,0000,0000,,I-It's the Army of Insatiable Emptiness!
+Dialogue: 0,0:12:22.52,0:12:23.95,Main - Top,CROWD,0000,0000,0000,,They're coming!
+Dialogue: 0,0:12:23.95,0:12:24.98,Main - Top,CROWD,0000,0000,0000,,Hurry! This way!
+Dialogue: 0,0:12:24.53,0:12:28.12,Main,TEXT,0000,0000,0000,,{\fad(1,480)\shad0\fnGeorgia\fs18\blur1\bord1.5\c&H101210&\3c&HDADADA&\pos(115,307.715)}The Army of\NInsatiable Emptiness
+Dialogue: 0,0:12:24.98,0:12:26.31,Main - Top,CROWD,0000,0000,0000,,You're done for if they get you!
+Dialogue: 0,0:12:26.31,0:12:27.45,Main - Top,CROWD,0000,0000,0000,,I don't want to be a shadow!
+Dialogue: 0,0:12:27.45,0:12:28.74,Main - Top,CROWD,0000,0000,0000,,Take shelter indoors!
+Dialogue: 0,0:12:34.93,0:12:38.41,Main,CUSTOMER,0000,0000,0000,,I don't believe it! They showed \Nup smack dab in the middle of the city!
+Dialogue: 0,0:12:38.41,0:12:42.19,Main,HAGGIS,0000,0000,0000,,They've sniffed out one of their own kind.
+Dialogue: 0,0:12:42.19,0:12:47.93,Main,HAGGIS,0000,0000,0000,,Someone in Park City'll join the \NArmy of Insatiable Emptiness today.
+Dialogue: 0,0:12:47.93,0:12:51.26,Main,HAGGIS,0000,0000,0000,,Someone who can't enjoy anything anymore.
+Dialogue: 0,0:12:57.91,0:13:00.60,Main,BELLE,0000,0000,0000,,I really owe you one, Gaff.
+Dialogue: 0,0:13:00.60,0:13:03.70,Main,GAFF,0000,0000,0000,,You're my guest now, remember?
+Dialogue: 0,0:13:03.70,0:13:07.57,Main,BELLE,0000,0000,0000,,Still, I sure am glad I called you for help.
+Dialogue: 0,0:13:07.57,0:13:12.28,Main,BELLE,0000,0000,0000,,I can't believe you found me this place \Nto stay, on top of getting me acquitted.
+Dialogue: 0,0:13:12.28,0:13:16.07,Main,GAFF,0000,0000,0000,,You should have come to me from the start.
+Dialogue: 0,0:13:17.52,0:13:21.87,Main,GAFF,0000,0000,0000,,Your master asked me to look out for you.
+Dialogue: 0,0:13:23.45,0:13:24.93,Main,GAFF,0000,0000,0000,,Here's a dog tag.
+Dialogue: 0,0:13:24.93,0:13:28.75,Main,GAFF,0000,0000,0000,,Just carve your personal spell onto it.
+Dialogue: 0,0:13:29.15,0:13:30.65,Main,BELLE,0000,0000,0000,,Shandy Gaff,
+Dialogue: 0,0:13:30.65,0:13:35.13,Main,BELLE,0000,0000,0000,,why would a top solist like you drop \Neverything to do my master a favor?
+Dialogue: 0,0:13:35.13,0:13:38.34,Main,BELLE,0000,0000,0000,,Was he that big of a deal?
+Dialogue: 0,0:13:38.34,0:13:41.41,Main,GAFF,0000,0000,0000,,I don't hold a candle to him.
+Dialogue: 0,0:13:41.89,0:13:43.25,Main,BELLE,0000,0000,0000,,Oh yeah?
+Dialogue: 0,0:13:44.02,0:13:46.21,Main,GAFF,0000,0000,0000,,Do you resent him?
+Dialogue: 0,0:13:46.49,0:13:52.15,Main,BELLE,0000,0000,0000,,How could I? He made me forget \Neverything about him.
+Dialogue: 0,0:13:52.15,0:13:56.62,Main,BELLE,0000,0000,0000,,Anyway, sorry, but I can't accept this.
+Dialogue: 0,0:13:57.25,0:13:59.55,Main,BELLE,0000,0000,0000,,I'm going to become a nomad.
+Dialogue: 0,0:13:59.55,0:14:00.91,Main,GAFF,0000,0000,0000,,I know.
+Dialogue: 0,0:14:01.25,0:14:07.50,Main,GAFF,0000,0000,0000,,But you can't start your journey until \Nyou fulfill a contract with the king.
+Dialogue: 0,0:14:07.85,0:14:12.20,Main,GAFF,0000,0000,0000,,You must serve this land \Nas a solist for a time.
+Dialogue: 0,0:14:14.21,0:14:17.71,Main,BELLE,0000,0000,0000,,I'm under a curse.
+Dialogue: 0,0:14:17.71,0:14:24.06,Main,BELLE,0000,0000,0000,,I think it might've made my sword picky.
+Dialogue: 0,0:14:24.91,0:14:28.61,Main,BELLE,0000,0000,0000,,I used to be able to cut \Ndown people of any tribe
+Dialogue: 0,0:14:28.61,0:14:31.24,Main,BELLE,0000,0000,0000,,just like I slice through \Nflowers, stone, or wood.
+Dialogue: 0,0:14:33.24,0:14:35.03,Main,GAFF,0000,0000,0000,,What a thing to say.
+Dialogue: 0,0:14:35.03,0:14:35.82,Main,BELLE,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:36.18,0:14:42.28,Main,GAFF,0000,0000,0000,,Seeing no difference between \Nfelling people and flowers
+Dialogue: 0,0:14:42.28,0:14:45.48,Main,GAFF,0000,0000,0000,,sounds like the real curse to me.
+Dialogue: 0,0:14:46.52,0:14:48.25,Main,BELLE,0000,0000,0000,,Are you saying I'm beastly?
+Dialogue: 0,0:14:48.72,0:14:53.73,Main,BELLE,0000,0000,0000,,My sword is like a glove \NI wear when I touch things.
+Dialogue: 0,0:14:54.06,0:14:57.42,Main,BELLE,0000,0000,0000,,Something tells me it \Nshouldn't play favorites.
+Dialogue: 0,0:14:58.63,0:15:04.08,Main,GAFF,0000,0000,0000,,This will assist you in solving the mystery\Nof your curse as well as in your travels.
+Dialogue: 0,0:15:04.08,0:15:05.65,Main,GAFF,0000,0000,0000,,Why not accept it?
+Dialogue: 0,0:15:06.65,0:15:08.50,Main,BELLE,0000,0000,0000,,You got me there.
+Dialogue: 0,0:15:09.38,0:15:11.52,Main,BELLE,0000,0000,0000,,My spell, huh?
+Dialogue: 0,0:15:11.52,0:15:13.50,Main,BELLE,0000,0000,0000,,Maybe I'll write "beastly."
+Dialogue: 0,0:15:13.50,0:15:14.44,Main,GAFF,0000,0000,0000,,Belle...
+Dialogue: 0,0:15:15.00,0:15:17.73,Main,BELLE,0000,0000,0000,,Thanks for everything, Gaff.
+Dialogue: 0,0:15:17.73,0:15:21.16,Main,BELLE,0000,0000,0000,,To be honest, I didn't want lean on anyone.
+Dialogue: 0,0:15:21.69,0:15:25.70,Main,BELLE,0000,0000,0000,,But since you offered, \NI'll take all the help I can get.
+Dialogue: 0,0:15:25.70,0:15:27.43,Main,BELLE,0000,0000,0000,,You'd better not get cold feet!
+Dialogue: 0,0:15:29.63,0:15:32.68,Main,BELLE,0000,0000,0000,,Hey, you! Where did {\i1}you{\i0} come from?!
+Dialogue: 0,0:15:33.10,0:15:36.83,Main,BELLE,0000,0000,0000,,What are you doing here? \NDid you come to thank me?
+Dialogue: 0,0:15:36.83,0:15:41.31,Main,BELLE,0000,0000,0000,,Don't sweat it. I decided \Nfor myself to butt in back there.
+Dialogue: 0,0:15:41.31,0:15:44.75,Main,GAFF,0000,0000,0000,,That's the child all the fuss was about?
+Dialogue: 0,0:15:44.75,0:15:46.28,Main,BELLE,0000,0000,0000,,Well, yeah.
+Dialogue: 0,0:15:46.65,0:15:51.81,Main,GAFF,0000,0000,0000,,You should be honored to have \Na traveling Rabbitia for a guest.
+Dialogue: 0,0:15:51.81,0:15:53.73,Main,BELLE,0000,0000,0000,,Some guest.
+Dialogue: 0,0:15:55.60,0:15:58.11,Main,GAFF,0000,0000,0000,,I'll arrange an audience with \Nthe king for you at once.
+Dialogue: 0,0:15:58.11,0:16:01.11,Main,BELLE,0000,0000,0000,,You really are some big shot, huh?
+Dialogue: 0,0:16:04.23,0:16:05.96,Main - Top,GAFF,0000,0000,0000,,That's the farm-players' music.
+Dialogue: 0,0:16:04.29,0:16:08.84,Main,TEXT,0000,0000,0000,,{\fad(520,480)\shad0\fnGeorgia\fs20\blur1\bord1.5\c&H101210&\3c&HDBE4E6&\pos(320,305)}Farm-players
+Dialogue: 0,0:16:06.45,0:16:10.42,Main - Top,BELLE,0000,0000,0000,,Takes me back. \NI used to practice it all the time.
+Dialogue: 0,0:16:10.91,0:16:15.63,Main,BELLE,0000,0000,0000,,Not that my playing ever \Nmade much of anything grow.
+Dialogue: 0,0:16:16.47,0:16:18.93,Main,GAFF,0000,0000,0000,,You're not going to visit your parents?
+Dialogue: 0,0:16:18.93,0:16:20.69,Main,BELLE,0000,0000,0000,,I will, when it's convenient.
+Dialogue: 0,0:16:21.38,0:16:25.71,Main,GAFF,0000,0000,0000,,Shouldn't you at least drop in to say hello?
+Dialogue: 0,0:16:28.33,0:16:30.92,Main,BELLE,0000,0000,0000,,I can't see them yet.
+Dialogue: 0,0:16:32.79,0:16:33.94,Main,GAFF,0000,0000,0000,,I see.
+Dialogue: 0,0:16:37.99,0:16:40.92,Main,BELLE,0000,0000,0000,,I haven't had a fancy bath in ages!
+Dialogue: 0,0:16:44.41,0:16:48.17,Main,BELLE,0000,0000,0000,,Don't like baths? Well, too bad.
+Dialogue: 0,0:16:50.88,0:16:53.36,Main,BELLE,0000,0000,0000,,Wait, you're a boy?
+Dialogue: 0,0:16:54.68,0:16:57.64,Main,BELLE,0000,0000,0000,,Where were you trying to go, anyway?
+Dialogue: 0,0:17:00.45,0:17:03.53,Main,BELLE,0000,0000,0000,,Don't tell me you can't speak...
+Dialogue: 0,0:17:10.47,0:17:13.74,Main,BELLE,0000,0000,0000,,It's tough having people be so nice to me.
+Dialogue: 0,0:17:19.93,0:17:21.62,Main - Top,GAFF,0000,0000,0000,,"Lablac," huh?
+Dialogue: 0,0:17:20.16,0:17:26.08,Main,TEXT,0000,0000,0000,,{\fad(520,480)\shad0\fnGeorgia\fs16\blur1\bord1.5\c&H101210&\3c&HDBE4E6&\pos(320,290)}Lablac\N{\fs20}"A Rarity"
+Dialogue: 0,0:17:22.32,0:17:25.51,Main - Top,GAFF,0000,0000,0000,,You're the second person \Nto carve that name.
+Dialogue: 0,0:17:25.51,0:17:27.99,Main - Top,BELLE,0000,0000,0000,,Really? I'm not the only one?
+Dialogue: 0,0:17:27.99,0:17:29.43,Main,GAFF,0000,0000,0000,,You and your master.
+Dialogue: 0,0:17:29.43,0:17:31.73,Main,BELLE,0000,0000,0000,,That really rubs me the wrong way.
+Dialogue: 0,0:17:31.73,0:17:32.83,Main,GAFF,0000,0000,0000,,Sorry.
+Dialogue: 0,0:17:32.83,0:17:36.91,Main - Italics,BELLE,0000,0000,0000,,Now, why does he want me to see the king?
+Dialogue: 0,0:17:36.91,0:17:43.35,Main - Top + Italics,GUIDANCE,0000,0000,0000,,As a Schwert Musikerin, you must entertain \Ngod to complete the right of contracts.
+Dialogue: 0,0:17:39.43,0:17:44.06,Main,TEXT,0000,0000,0000,,{\fad(480,480)\shad0\fnGeorgia\fs18\blur1\bord1.5\c&H101210&\3c&HDADADA&\pos(95,307.715)}Schwert Musikerin
+Dialogue: 0,0:17:43.35,0:17:44.75,Main - Top + Italics,BELLE,0000,0000,0000,,This voice...
+Dialogue: 0,0:17:44.75,0:17:48.63,Main - Italics,BELLE,0000,0000,0000,,What now? Is it trying to guide me?
+Dialogue: 0,0:17:48.63,0:17:50.55,Main - Italics,GUIDANCE,0000,0000,0000,,The king carries out god's will.
+Dialogue: 0,0:17:50.55,0:17:56.52,Main - Italics,GUIDANCE,0000,0000,0000,,And the doors to a journey will \Nonly open in the presence of royalty.
+Dialogue: 0,0:17:58.20,0:18:03.62,Main,TEXT,0000,0000,0000,,{\fad(480,1)\shad0\fnGeorgia\fs16\blur2\c&HF9F4E5&\3c&H8D8057&\pos(320,290)}The Public of Justice\N{\fs20}Hall of Swords and Scales
+Dialogue: 0,0:18:03.62,0:18:07.83,Main,TEXT,0000,0000,0000,,{\fad(480,1)\shad0\fnGeorgia\fs20\blur2\c&HF9F4E5&\3c&H8D8057&\pos(322,300)}Throne Room
+Dialogue: 0,0:18:09.11,0:18:16.21,Main - Italics,GUIDANCE,0000,0000,0000,,The Public of Justice consists of three \Ntheaters forming the crest of Schwert Land.
+Dialogue: 1,0:18:17.12,0:18:21.89,Main - Top + Italics,GUIDANCE,0000,0000,0000,,Surrounding god with stages on three sides
+Dialogue: 0,0:18:19.01,0:18:25.89,Main,TEXT; purple,0000,0000,0000,,{\fad(440,1)\shad0\fnGeorgia\fs24\blur1\bord2\c&H5A4946&\3c&HDBE4E6&\pos(164,113.429)}Dance Hall
+Dialogue: 0,0:18:19.01,0:18:25.89,Main,TEXT; blue,0000,0000,0000,,{\fad(440,1)\shad0\fnGeorgia\fs24\blur1\bord2\c&H5A4946&\3c&HDBE4E6&\pos(508,227.429)}Throne Room
+Dialogue: 0,0:18:19.01,0:18:25.89,Main,TEXT; yellow,0000,0000,0000,,{\fad(440,1)\shad0\fnGeorgia\fs24\blur1\bord2\c&H5A4946&\3c&HDBE4E6&\pos(273.333,284.762)}Arena of Blades
+Dialogue: 1,0:18:21.89,0:18:25.53,Main - Top + Italics,GUIDANCE,0000,0000,0000,,renders the very space itself \Nsacred to the nation.
+Dialogue: 0,0:18:30.82,0:18:34.04,Main,BELLE,0000,0000,0000,,It looks like a grave marker.
+Dialogue: 0,0:18:39.99,0:18:44.91,Main,TEXT,0000,0000,0000,,{\fad(380,480)\shad0\fnGeorgia\fs16\blur1\bord1.5\c&H101210&\3c&HD3D3DC&\pos(320,290.572)}Yggdrasil\N{\fs20}The Sword-Tree God
+Dialogue: 0,0:18:40.15,0:18:44.46,Main - Top + Italics,GUIDANCE,0000,0000,0000,,Behold Yggdrasil, the throne of the \Ngod who dwells in this land.
+Dialogue: 0,0:18:44.88,0:18:49.16,Main - Top + Italics,GUIDANCE,0000,0000,0000,,A cancerous sword that has been \Ngrowing since the dawn of history.
+Dialogue: 0,0:18:47.66,0:18:51.75,Main,TEXT,0000,0000,0000,,{\fad(650,600)\shad0\fnGeorgia\fs20\blur1\bord1.5\c&H101210&\3c&HDEDEDE&\pos(320,305)}Cancerous Sword
+Dialogue: 0,0:18:50.40,0:18:52.29,Main - Top,BELLE,0000,0000,0000,,A god lives in this tree?
+Dialogue: 0,0:18:56.19,0:18:57.98,Main - Italics,BELLE,0000,0000,0000,,Hey, what gives?
+Dialogue: 0,0:18:59.28,0:19:02.55,Main - Italics,BELLE,0000,0000,0000,,The tree isn't looking at me.
+Dialogue: 0,0:19:07.59,0:19:13.41,Main - Italics,GUIDANCE,0000,0000,0000,,The priestess-king resides with the god,\N their body lost to the tree.
+Dialogue: 0,0:19:15.60,0:19:18.78,Main - Italics,GUIDANCE,0000,0000,0000,,Two faces: Topdog and Underdog.
+Dialogue: 0,0:19:18.78,0:19:23.57,Main - Italics,GUIDANCE,0000,0000,0000,,The world reveals its dual nature \Nthrough the king's form.
+Dialogue: 0,0:19:23.57,0:19:29.54,Main - Top,GOOD KING,0000,0000,0000,,We welcome you into our presence and god's.
+Dialogue: 0,0:19:23.70,0:19:28.29,Main,TEXT,0000,0000,0000,,{\fad(390,480)\shad0\fnGeorgia\fs20\blur1\bord1.5\c&H101210&\3c&HD1D7D9&\pos(135,307.715)}King Rawhide
+Dialogue: 0,0:19:31.51,0:19:36.89,Main,GOOD KING,0000,0000,0000,,If our form offends you, \Nwe will happily return to god's bosom.
+Dialogue: 0,0:19:36.89,0:19:42.08,Main,EVIL KING,0000,0000,0000,,We see. You don't belong to any tribe.
+Dialogue: 0,0:19:42.08,0:19:46.48,Main,EVIL KING,0000,0000,0000,,Maybe that explains your lack of manners.
+Dialogue: 0,0:19:46.48,0:19:47.42,Main,GAFF,0000,0000,0000,,Belle.
+Dialogue: 0,0:19:52.23,0:19:54.45,Main - Italics,BELLE,0000,0000,0000,,The king is looking at me.
+Dialogue: 0,0:19:55.10,0:19:56.63,Main - Italics,BELLE,0000,0000,0000,,So what about the god?!
+Dialogue: 0,0:20:05.25,0:20:06.44,Main - Italics,BELLE,0000,0000,0000,,I knew it.
+Dialogue: 0,0:20:06.44,0:20:08.91,Main - Italics,BELLE,0000,0000,0000,,The tree still won't look at me.
+Dialogue: 0,0:20:20.87,0:20:25.22,Main,KINGS,0000,0000,0000,,Who would partake in the rite of contracts?
+Dialogue: 0,0:20:25.22,0:20:27.07,Main,KINGS,0000,0000,0000,,Answer us, Gaff.
+Dialogue: 0,0:20:27.96,0:20:32.38,Main,GAFF,0000,0000,0000,,A student of the renowned Enola, Sian Lablac,
+Dialogue: 0,0:20:32.38,0:20:36.51,Main,GAFF,0000,0000,0000,,has completed her final lesson \Nand come to Park City.
+Dialogue: 0,0:20:36.51,0:20:41.19,Main,GAFF,0000,0000,0000,,My fellow disciple, Belle Lablac by name.
+Dialogue: 0,0:20:41.42,0:20:45.24,Main,GOOD KING,0000,0000,0000,,And why would you partake in the rite?
+Dialogue: 0,0:20:45.55,0:20:46.90,Main,BELLE,0000,0000,0000,,To become a nomad!
+Dialogue: 0,0:20:46.90,0:20:49.67,Main,EVIL KING,0000,0000,0000,,To what end?
+Dialogue: 0,0:20:49.67,0:20:52.38,Main,BELLE,0000,0000,0000,,So I can find my roots.
+Dialogue: 0,0:20:52.85,0:20:58.26,Main,BELLE,0000,0000,0000,,I want to know who I am, where I \Ncame from, and where I should go!
+Dialogue: 0,0:20:58.70,0:21:01.09,Main,BELLE,0000,0000,0000,,I want to find people like me!
+Dialogue: 0,0:21:01.62,0:21:03.25,Main,BELLE,0000,0000,0000,,Otherwise, I...
+Dialogue: 0,0:21:04.40,0:21:07.81,Main,BELLE,0000,0000,0000,,I'll be alone forever.
+Dialogue: 0,0:21:09.67,0:21:15.32,Main,KINGS,0000,0000,0000,,Very well. We shall grant you a trial \Nthat you might forge a contract.
+Dialogue: 0,0:21:15.76,0:21:20.92,Main,KINGS,0000,0000,0000,,Sing the name of your instrument, little one.
+Dialogue: 0,0:21:24.28,0:21:29.40,Main,BELLE,0000,0000,0000,,Runding, work of the famed \Nswordwright called Dram!
+Dialogue: 0,0:21:29.78,0:21:35.24,Main,GOOD KING,0000,0000,0000,,Your skill as a Schwert Musikerin \Nshall be tested.
+Dialogue: 0,0:21:35.58,0:21:40.02,Main,GOOD KING,0000,0000,0000,,A solist shall be chosen to challenge you.
+Dialogue: 0,0:21:40.02,0:21:41.05,Main,BELLE,0000,0000,0000,,Whom will I fight?
+Dialogue: 0,0:21:41.05,0:21:45.38,Main,EVIL KING,0000,0000,0000,,One with whom you share a past.
+Dialogue: 0,0:21:45.38,0:21:49.97,Main,EVIL KING,0000,0000,0000,,Kir Royale, one of our four champions.
+Dialogue: 0,0:21:49.97,0:21:54.70,Main,EVIL KING,0000,0000,0000,,You once shattered his sword.
+Dialogue: 0,0:21:55.02,0:22:00.02,Main,TEXT; title,0000,0000,0000,,{\fnGeorgia\fs12\shad2\bord1\pos(198.667,108)\c&H0C0B0D&\3c&HFFFCFF&\4c&HE6E5F0&}Second Movement
+Dialogue: 0,0:21:55.02,0:22:00.02,Main,TEXT; title,0000,0000,0000,,{\fnGeorgia\fs20\an8\c&H0C0B0D&\3c&HFFFCFF&\4c&HE6E5F0&\b1\pos(320,235)}Wherefore {\b0}in the Earthshine
+Dialogue: 0,0:23:30.29,0:23:33.27,Main,KIR,0000,0000,0000,,Everything we are hangs on this duel.
+Dialogue: 0,0:23:33.27,0:23:34.65,Main,BELLE,0000,0000,0000,,I'm out of step with everyone.
+Dialogue: 0,0:23:34.65,0:23:36.25,Main,KITTY,0000,0000,0000,,Go forth and spread word.
+Dialogue: 0,0:23:36.25,0:23:38.12,Main,GOOD KING,0000,0000,0000,,We bid you encounter chance.
+Dialogue: 0,0:23:37.61,0:23:39.51,Main - Top,BELLE,0000,0000,0000,,Dad! Mom!
+Dialogue: 0,0:23:38.29,0:23:39.99,Main,TEXT,0000,0000,0000,,{\fnGeorgia\fs12\shad2\bord1\pos(198.667,108)\c&H0C0B0D&\3c&HFFFCFF&\4c&HF1DAEE&}Third Movement
+Dialogue: 0,0:23:38.29,0:23:39.99,Main,TEXT,0000,0000,0000,,{\fnGeorgia\fs20\an8\c&H0C0B0D&\3c&HFFFCFF&\4c&HF1DAEE&\b1\pos(320,235)}Farewell {\b0}to Those Who Play the Land
+

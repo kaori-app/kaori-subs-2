@@ -1,0 +1,292 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.06,0:00:03.76,Main - Top,Sherry,0000,0000,0000,,I have committed my voice \Nto this messenger bird
+Dialogue: 0,0:00:03.76,0:00:07.15,Main - Top,Sherry,0000,0000,0000,,to express my gratitude for the other day
+Dialogue: 0,0:00:06.83,0:00:10.34,Main,Sign,0000,0000,0000,,{\fad(520,440)\shad0\fnGeorgia\fs20\blur1\bord1.5\c&H101210&\3c&HE6E6E7&\pos(111,310)}Messenger Bird
+Dialogue: 0,0:00:07.15,0:00:10.01,Main - Top,Sherry,0000,0000,0000,,by inviting you all to the \Ncoming ball at the castle.
+Dialogue: 0,0:00:10.46,0:00:11.77,Main,Belle,0000,0000,0000,,Sherry...
+Dialogue: 0,0:00:13.90,0:00:16.59,Main,Belle,0000,0000,0000,,Wh-What is this thing?
+Dialogue: 0,0:00:16.59,0:00:20.05,Main,Sherry,0000,0000,0000,,One of my favorite dresses!
+Dialogue: 0,0:00:20.05,0:00:21.58,Main,Sherry,0000,0000,0000,,It suits you to a T.
+Dialogue: 0,0:00:22.26,0:00:23.57,Main,Belle,0000,0000,0000,,Thanks...
+Dialogue: 0,0:00:23.57,0:00:25.77,Main,Sherry,0000,0000,0000,,Look! Isn't this lovely?
+Dialogue: 0,0:00:25.77,0:00:28.06,Main,Sherry,0000,0000,0000,,This ring goes perfectly.
+Dialogue: 0,0:00:28.77,0:00:31.14,Main,Sherry,0000,0000,0000,,You have such pretty hair.
+Dialogue: 0,0:00:31.14,0:00:34.23,Main,Sherry,0000,0000,0000,,A little silver would really give it some pop.
+Dialogue: 0,0:00:34.49,0:00:36.04,Main,Belle,0000,0000,0000,,O-Okay.
+Dialogue: 0,0:00:57.05,0:01:00.49,Main,Sign,0000,0000,0000,,{\fad(2360,1)\an8\fnGeorgia\b1\fs30\c&HFCFFFC&\bord4\shad0\blur4\shad0\3c&HFCFFFC&}Bye Bye, Earth
+Dialogue: 0,0:01:00.49,0:01:02.39,Main,Sign,0000,0000,0000,,{\fad(310,1)\an8\fnGeorgia\b1\fs30\c&HFCFFFC&\bord4\shad0\blur4\3c&HFDFDFD&\t(330,370,\c&H020000&)}Bye Bye, Earth
+Dialogue: 0,0:02:08.08,0:02:11.96,Main,Sign,0000,0000,0000,,{\fad(480,480)\shad0\fnGeorgia\fs20\blur2\c&HF9F4E5&\3c&H8A8264&\pos(320,310)}Ballroom
+Dialogue: 0,0:02:12.88,0:02:14.91,Main,Guest 1,0000,0000,0000,,My, so that's the hero of the Katakombe.
+Dialogue: 0,0:02:14.91,0:02:17.45,Main,Guest 2,0000,0000,0000,,I had heard she was positively beastly...
+Dialogue: 0,0:02:17.45,0:02:19.84,Main,Guest 3,0000,0000,0000,,Why, she's such a little thing!
+Dialogue: 0,0:02:20.77,0:02:23.36,Main - Italics,Belle,0000,0000,0000,,Adonis and the guys {\i0}are{\i1} here too, right?
+Dialogue: 0,0:02:25.74,0:02:29.05,Main,Minotaur,0000,0000,0000,,You must be the mighty solist \NI've heard so much about.
+Dialogue: 0,0:02:29.05,0:02:31.25,Main,Minotaur,0000,0000,0000,,You look scrawnier than they say.
+Dialogue: 0,0:02:36.51,0:02:40.78,Main,Belle,0000,0000,0000,,If you touch me, you'd best\N be prepared to lose an arm.
+Dialogue: 0,0:02:40.78,0:02:42.62,Main,Bennett,0000,0000,0000,,Oh, Belle!
+Dialogue: 0,0:02:42.62,0:02:45.91,Main,Bennett,0000,0000,0000,,What beastly manners, and in \Nsuch a beautiful dress, no less!
+Dialogue: 0,0:02:45.91,0:02:49.50,Main,Gwyn,0000,0000,0000,,Who cares? The hero of the Katakombe\Nshouldn't take any guff.
+Dialogue: 0,0:02:49.78,0:02:52.00,Main,Belle,0000,0000,0000,,Bennett, Gwyn!
+Dialogue: 0,0:02:52.00,0:02:55.59,Main,Belle,0000,0000,0000,,You seriously came in your \Nuniforms from the Katakombe?
+Dialogue: 0,0:02:55.59,0:02:59.70,Main,Gwyn,0000,0000,0000,,We'd stand out like sore \Nthumbs at a ball anyway.
+Dialogue: 0,0:02:59.70,0:03:02.04,Main,Bennett,0000,0000,0000,,So we decided to make a joke of it.
+Dialogue: 0,0:03:02.04,0:03:06.97,Main,Adonis,0000,0000,0000,,We figured we'd let people treat us like brutes \Nand get a taste of what you go through.
+Dialogue: 0,0:03:07.81,0:03:09.24,Main,Belle,0000,0000,0000,,Adonis...
+Dialogue: 0,0:03:09.24,0:03:10.44,Main,Belle,0000,0000,0000,,Are you drunk?
+Dialogue: 0,0:03:11.47,0:03:13.93,Main,Adonis,0000,0000,0000,,Mmm. Looks delicious.
+Dialogue: 0,0:03:16.68,0:03:17.90,Main,Gaff,0000,0000,0000,,Adonis.
+Dialogue: 0,0:03:27.90,0:03:30.05,Main,Gaff,0000,0000,0000,,Well, now. Not half bad.
+Dialogue: 0,0:03:30.30,0:03:31.09,Main,Belle,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:34.69,0:03:36.96,Main,Belle,0000,0000,0000,,Ugh! What was {\i1}that{\i0} about?
+Dialogue: 0,0:03:43.20,0:03:44.74,Main,Sherry,0000,0000,0000,,Glory be!
+Dialogue: 0,0:03:45.34,0:03:52.84,Main,Sherry,0000,0000,0000,,May this exalted sword and scales enjoy \Neternal glory at our god's hand!
+Dialogue: 0,0:04:46.00,0:04:49.68,Main - Italics,Belle,0000,0000,0000,,So this is what you wanted to show me...
+Dialogue: 0,0:04:50.30,0:04:54.76,Flashback,Belle,0000,0000,0000,,I bet you won't stay that \Nway anymore, though.
+Dialogue: 0,0:04:56.96,0:04:59.90,Main - Italics,Belle,0000,0000,0000,,You've changed since then.
+Dialogue: 0,0:05:01.28,0:05:06.50,Main - Italics,Belle,0000,0000,0000,,You sound happy, sublime, and fulfilled.
+Dialogue: 0,0:05:07.66,0:05:10.07,Main - Italics,Belle,0000,0000,0000,,You've done great, Sherry.
+Dialogue: 0,0:05:11.97,0:05:13.88,Main - Italics,Belle,0000,0000,0000,,I guess I'd better step up...
+Dialogue: 0,0:05:16.06,0:05:21.76,Main - Italics,Belle,0000,0000,0000,,so we can stay on equal footing, \Neven if we stand in different places.
+Dialogue: 0,0:05:31.28,0:05:34.78,Main,Kitty,0000,0000,0000,,You look ready to leave, my dear.
+Dialogue: 0,0:05:35.40,0:05:39.09,Main,Belle,0000,0000,0000,,You always pop up without \Nwarning, Kitty the All.
+Dialogue: 0,0:05:39.09,0:05:41.55,Main,Kitty,0000,0000,0000,,Good evening, Belle Lablac.
+Dialogue: 0,0:05:41.55,0:05:44.16,Main,Kitty,0000,0000,0000,,You look simply radiant.
+Dialogue: 0,0:05:45.00,0:05:50.21,Main,Kitty,0000,0000,0000,,In Denari Land, we call \Nones such as you "empty."
+Dialogue: 0,0:05:48.72,0:05:51.72,Main,Sign,0000,0000,0000,,{\fad(520,440)\shad0\fnGeorgia\fs18\blur1\bord1.5\c&H101210&\3c&HC8C9CD&\pos(66.2,292.4)}Empty
+Dialogue: 0,0:05:50.21,0:05:51.71,Main,Belle,0000,0000,0000,,What's that supposed to mean?
+Dialogue: 0,0:05:51.71,0:05:58.32,Main,Kitty,0000,0000,0000,,If you wish to know, may I \Nsuggest you join me in a dance?
+Dialogue: 0,0:05:58.65,0:06:00.21,Main,Belle,0000,0000,0000,,Me?
+Dialogue: 0,0:06:00.21,0:06:03.66,Main,Kitty,0000,0000,0000,,Even flowers dance. \NSurely beasts do as well.
+Dialogue: 0,0:06:03.96,0:06:07.38,Main,Kitty,0000,0000,0000,,So why should my beloved \Ndeny herself the pleasure?
+Dialogue: 0,0:06:12.66,0:06:14.56,Main,Belle,0000,0000,0000,,So, what did you mean by "empty"?
+Dialogue: 0,0:06:14.56,0:06:16.32,Main,Kitty,0000,0000,0000,,Free as the air.
+Dialogue: 0,0:06:16.32,0:06:21.15,Main,Kitty,0000,0000,0000,,To know one's roots and one's place\N but not be bound by them.
+Dialogue: 0,0:06:21.15,0:06:25.95,Main,Kitty,0000,0000,0000,,It refers to those who \Nseek to escape all bonds
+Dialogue: 0,0:06:25.95,0:06:30.83,Main,Kitty,0000,0000,0000,,and ultimately transcend escape itself.
+Dialogue: 0,0:06:30.83,0:06:32.77,Main,Belle,0000,0000,0000,,{\i1}That's{\i0} "empty"?
+Dialogue: 0,0:06:33.02,0:06:34.52,Main,Kitty,0000,0000,0000,,The steps are fortuitous
+Dialogue: 0,0:06:34.79,0:06:36.25,Main,Kitty,0000,0000,0000,,and yet inevitable.
+Dialogue: 0,0:06:36.63,0:06:38.76,Main,Kitty,0000,0000,0000,,Put no foot forward,\N and naught will come of it.
+Dialogue: 0,0:06:39.07,0:06:41.11,Main,Kitty,0000,0000,0000,,Step forward, and you step toward death.
+Dialogue: 0,0:06:41.11,0:06:43.18,Main,Kitty,0000,0000,0000,,All is empty.
+Dialogue: 0,0:06:43.18,0:06:48.65,Main,Kitty,0000,0000,0000,,All things will be set free \Nto simply move and flow.
+Dialogue: 0,0:06:53.97,0:06:58.35,Main,Adonis,0000,0000,0000,,You broke Tiziano's sword in \Nthe first place, didn't you?
+Dialogue: 0,0:06:58.35,0:07:00.29,Main,Gaff,0000,0000,0000,,They looked like they wanted me to.
+Dialogue: 0,0:07:00.70,0:07:03.15,Main,Adonis,0000,0000,0000,,Because you wouldn't take them to bed?
+Dialogue: 0,0:07:03.15,0:07:04.08,Main,Gaff,0000,0000,0000,,That's right.
+Dialogue: 0,0:07:04.45,0:07:08.18,Main,Gaff,0000,0000,0000,,Although rumor painted the two \Nof you rather close as well.
+Dialogue: 0,0:07:09.43,0:07:12.11,Main,Adonis,0000,0000,0000,,Tiz was just lonely.
+Dialogue: 0,0:07:12.86,0:07:16.18,Main,Gaff,0000,0000,0000,,We could never comprehend their sorrow.
+Dialogue: 0,0:07:16.60,0:07:19.11,Main,Adonis,0000,0000,0000,,Is that what you wanted to talk about?
+Dialogue: 0,0:07:19.51,0:07:21.91,Main,Gaff,0000,0000,0000,,No, but it is related.
+Dialogue: 0,0:07:22.66,0:07:28.37,Main,Gaff,0000,0000,0000,,In the Katakombe, I crossed swords \Nwith your father, Tom Collins,
+Dialogue: 0,0:07:28.78,0:07:29.89,Main,Gaff,0000,0000,0000,,and slew him.
+Dialogue: 0,0:07:29.89,0:07:31.23,Main,Adonis,0000,0000,0000,,I know.
+Dialogue: 0,0:07:31.54,0:07:33.78,Main,Adonis,0000,0000,0000,,A raven brought me the news.
+Dialogue: 0,0:07:34.40,0:07:35.37,Main,Gaff,0000,0000,0000,,I see.
+Dialogue: 0,0:07:36.01,0:07:40.35,Main,Adonis,0000,0000,0000,,That's the way he would've wanted to go,\N defending the Katakombe.
+Dialogue: 0,0:07:42.11,0:07:43.54,Main,Adonis,0000,0000,0000,,What's this really about?
+Dialogue: 0,0:07:44.50,0:07:47.38,Main,Gaff,0000,0000,0000,,Your father's sword is in my care.
+Dialogue: 0,0:07:48.84,0:07:51.47,Main,Adonis,0000,0000,0000,,What do you want from me?
+Dialogue: 0,0:07:51.75,0:07:53.99,Main,Gaff,0000,0000,0000,,If you want his sword,
+Dialogue: 0,0:07:53.99,0:07:59.55,Main,Gaff,0000,0000,0000,,return all the blades you've \Nstolen from the fallen.
+Dialogue: 0,0:07:59.55,0:08:02.70,Main,Adonis,0000,0000,0000,,That's your judgment as lead solist?
+Dialogue: 0,0:08:03.08,0:08:04.05,Main,Gaff,0000,0000,0000,,It is.
+Dialogue: 0,0:08:04.83,0:08:05.93,Main,Adonis,0000,0000,0000,,In that case...
+Dialogue: 0,0:08:08.47,0:08:11.73,Main,Adonis,0000,0000,0000,,As a solist, I challenge you to a duel!
+Dialogue: 0,0:08:11.73,0:08:13.79,Main,Gaff,0000,0000,0000,,Why, Adonis?
+Dialogue: 0,0:08:13.79,0:08:14.74,Main,Adonis,0000,0000,0000,,Bamboo!
+Dialogue: 0,0:08:17.29,0:08:19.24,Main,Adonis,0000,0000,0000,,Let's keep the guests entertained.
+Dialogue: 0,0:08:19.24,0:08:24.49,Main,Adonis,0000,0000,0000,,Lead solist, I want you to take up \Nyour sword like the rest of us.
+Dialogue: 0,0:08:24.49,0:08:26.93,Main,Gaff,0000,0000,0000,,I will not grant you battle here and now.
+Dialogue: 0,0:08:39.82,0:08:42.89,Main,Kir,0000,0000,0000,,What's this, gentlemen? A duel?
+Dialogue: 0,0:08:43.16,0:08:44.93,Main,Kir,0000,0000,0000,,You would fight {\i1}here{\i0}?
+Dialogue: 0,0:08:44.93,0:08:48.80,Main,Kir,0000,0000,0000,,You have no audience. No witnesses.
+Dialogue: 0,0:08:48.80,0:08:50.00,Main,Kir,0000,0000,0000,,What a waste.
+Dialogue: 0,0:08:50.41,0:08:51.61,Main,Adonis,0000,0000,0000,,Kir...
+Dialogue: 0,0:08:51.61,0:08:53.79,Main,Gaff,0000,0000,0000,,It's nothing like that, Kir.
+Dialogue: 0,0:08:53.79,0:08:56.13,Main,Kir,0000,0000,0000,,But Adonis holds his sword drawn.
+Dialogue: 0,0:08:56.13,0:08:58.41,Main,Gaff,0000,0000,0000,,That doesn't mean I'll draw mine!
+Dialogue: 0,0:08:58.41,0:09:00.41,Main,Kir,0000,0000,0000,,You won't draw your sword?
+Dialogue: 0,0:09:01.27,0:09:02.57,Main,Kir,0000,0000,0000,,Then die.
+Dialogue: 0,0:09:07.04,0:09:08.18,Main,Priest,0000,0000,0000,,Lord Gaff!
+Dialogue: 0,0:09:13.30,0:09:15.08,Main - Italics,Adonis,0000,0000,0000,,Their chains came undone?!
+Dialogue: 0,0:09:15.44,0:09:17.80,Main - Italics,Gaff,0000,0000,0000,,So our god commands us...
+Dialogue: 0,0:09:18.29,0:09:20.07,Main - Italics,Gaff,0000,0000,0000,,to strike him down!
+Dialogue: 0,0:09:30.27,0:09:31.81,Main,Kir,0000,0000,0000,,Pathetic.
+Dialogue: 0,0:09:31.81,0:09:34.59,Main,Kir,0000,0000,0000,,A magnificent sword, is it not?
+Dialogue: 0,0:09:34.59,0:09:38.53,Main,Kir,0000,0000,0000,,It was rather a struggle to master it so well.
+Dialogue: 0,0:09:38.53,0:09:40.28,Main,Adonis,0000,0000,0000,,Oh, Kir...
+Dialogue: 0,0:09:40.75,0:09:42.08,Main,Adonis,0000,0000,0000,,What have you done?!
+Dialogue: 0,0:09:42.49,0:09:44.69,Main,Kir,0000,0000,0000,,The rest, I leave to you.
+Dialogue: 0,0:09:45.04,0:09:47.91,Main,Kir,0000,0000,0000,,Kill him however you please.
+Dialogue: 0,0:09:54.96,0:09:56.34,Main,Kir,0000,0000,0000,,Child's play.
+Dialogue: 0,0:09:57.41,0:09:58.97,Main,Adonis,0000,0000,0000,,W-Wait!
+Dialogue: 0,0:09:59.32,0:10:02.43,Main,Kir,0000,0000,0000,,Belle Lablac awaits me.
+Dialogue: 0,0:10:03.18,0:10:06.00,Main,Kir,0000,0000,0000,,I couldn't have done this \Nwithout you, Adonis.
+Dialogue: 0,0:10:07.03,0:10:10.71,Main,Kir,0000,0000,0000,,Without you, this sword \Nwould never have been.
+Dialogue: 0,0:10:28.58,0:10:29.85,Main,Sherry,0000,0000,0000,,No...
+Dialogue: 0,0:10:32.92,0:10:37.60,Main,Sherry,0000,0000,0000,,Let my voice relay a message from our god.
+Dialogue: 0,0:10:38.39,0:10:43.54,Main,Sherry,0000,0000,0000,,Heed well. A Nidhogg, one who \Ngnaws at the divine tree's roots,
+Dialogue: 0,0:10:43.54,0:10:46.65,Main,Sherry,0000,0000,0000,,came into this world with a fiendish sword.
+Dialogue: 0,0:10:47.27,0:10:51.22,Main,Sherry,0000,0000,0000,,His identity: solist Kir Royale.
+Dialogue: 0,0:10:52.27,0:10:55.70,Main,Sherry,0000,0000,0000,,I hereby order battle.
+Dialogue: 0,0:10:55.70,0:10:59.57,Main,Sherry,0000,0000,0000,,Vanquish Kir Royale and bring him death.
+Dialogue: 0,0:11:00.40,0:11:03.80,Main,Sherry,0000,0000,0000,,To take up arms in this fight, I name...
+Dialogue: 0,0:11:07.66,0:11:12.00,Main,Sherry,0000,0000,0000,,Belle Lablac, she who knocks \Non the door of journeys,
+Dialogue: 0,0:11:12.00,0:11:13.78,Main,Sherry,0000,0000,0000,,and none other!
+Dialogue: 0,0:11:16.18,0:11:17.33,Main,Priestess,0000,0000,0000,,Princess!
+Dialogue: 0,0:11:17.33,0:11:18.21,Main,Belle,0000,0000,0000,,Sherry!
+Dialogue: 0,0:11:18.48,0:11:19.40,Main,Sherry,0000,0000,0000,,Run!
+Dialogue: 0,0:11:19.40,0:11:21.05,Main,Sherry,0000,0000,0000,,Run, Belle!
+Dialogue: 0,0:11:29.65,0:11:32.30,Main,Kir,0000,0000,0000,,Where are you, Belle Lablac?!
+Dialogue: 0,0:11:35.12,0:11:36.36,Main,Kir,0000,0000,0000,,Lablac!
+Dialogue: 0,0:11:41.60,0:11:43.00,Main,Gwyn,0000,0000,0000,,The way our god tells it,
+Dialogue: 0,0:11:43.00,0:11:45.82,Main,Gwyn,0000,0000,0000,,I don't get to fight you.
+Dialogue: 0,0:11:50.89,0:11:52.40,Main,Kir,0000,0000,0000,,Whelps.
+Dialogue: 0,0:11:52.40,0:11:56.31,Main,Gwyn,0000,0000,0000,,This must be the "Nidhogg" \Nmentioned in the divine summons.
+Dialogue: 0,0:11:56.31,0:11:59.56,Main,Bennett,0000,0000,0000,,Yeah. That sword is trying to consume Kir.
+Dialogue: 0,0:11:59.92,0:12:01.46,Main,Bennett,0000,0000,0000,,It's just like...
+Dialogue: 0,0:12:11.36,0:12:12.46,Main,Belle,0000,0000,0000,,Kir!
+Dialogue: 0,0:12:12.46,0:12:14.15,Main,Belle,0000,0000,0000,,I'm right here!
+Dialogue: 0,0:12:15.87,0:12:16.73,Main,Kitty,0000,0000,0000,,Come, my formulae!
+Dialogue: 0,0:12:19.73,0:12:21.66,Main,Kir,0000,0000,0000,,Lablac!
+Dialogue: 0,0:12:24.63,0:12:27.16,Main,Kitty,0000,0000,0000,,Astounding! He cut my calculations.
+Dialogue: 0,0:12:27.16,0:12:28.98,Main,Kir,0000,0000,0000,,Where is your sword?!
+Dialogue: 0,0:12:29.29,0:12:32.39,Main,Kir,0000,0000,0000,,Do you expect me to kill you unarmed?!
+Dialogue: 0,0:12:32.39,0:12:34.79,Main,Belle,0000,0000,0000,,Look at his arm...
+Dialogue: 0,0:12:35.59,0:12:38.70,Flashback - Italics,Belle,0000,0000,0000,,Is that sword consuming its wielder?
+Dialogue: 0,0:12:39.01,0:12:42.37,Flashback - Italics,Adonis,0000,0000,0000,,I've made my peace \Nwith what happened to Tiz.
+Dialogue: 0,0:12:43.29,0:12:44.63,Main - Italics,Belle,0000,0000,0000,,What gives?
+Dialogue: 0,0:12:45.76,0:12:48.43,Main,Kitty,0000,0000,0000,,Belle! The divine summons called upon {\i1}you{\i0}!
+Dialogue: 0,0:12:48.77,0:12:52.77,Main,Kitty,0000,0000,0000,,This is your last duty before \Nyou can go journeying!
+Dialogue: 0,0:12:58.10,0:13:01.60,Main,Belle,0000,0000,0000,,Runding, this is our final trial!
+Dialogue: 0,0:13:04.02,0:13:05.10,Main,Belle,0000,0000,0000,,What?
+Dialogue: 0,0:13:06.44,0:13:10.40,Main,Belle,0000,0000,0000,,I feel like I'm meeting \Nyou for the first time.
+Dialogue: 0,0:13:11.57,0:13:12.92,Flashback - Italics,Belle,0000,0000,0000,,My friend...
+Dialogue: 0,0:13:16.72,0:13:17.85,Main - Italics,Belle,0000,0000,0000,,I get it now.
+Dialogue: 0,0:13:18.30,0:13:21.06,Main - Italics,Belle,0000,0000,0000,,I'm the one who's changed.
+Dialogue: 0,0:13:36.39,0:13:38.51,Main,Belle,0000,0000,0000,,Let's do this, partner.
+Dialogue: 0,0:13:39.23,0:13:43.40,Main,Belle,0000,0000,0000,,Our audience is waiting \Non the edge of their seats.
+Dialogue: 0,0:13:50.33,0:13:52.66,Main,Belle,0000,0000,0000,,Get back, Kitty the All!
+Dialogue: 0,0:13:52.66,0:13:54.98,Main,Belle,0000,0000,0000,,He's mine to fight!
+Dialogue: 0,0:13:55.54,0:13:59.20,Main,Kir,0000,0000,0000,,So you finally take up your sword, Lablac.
+Dialogue: 0,0:14:00.82,0:14:02.86,Main,Kitty,0000,0000,0000,,Belle! Beware his fang!
+Dialogue: 0,0:14:07.29,0:14:08.33,Main,Belle,0000,0000,0000,,What?!
+Dialogue: 0,0:14:08.77,0:14:11.30,Main,Kitty,0000,0000,0000,,His sword is imbued with \Nthe power of Restau Rant.
+Dialogue: 0,0:14:11.30,0:14:14.26,Main,Kitty,0000,0000,0000,,No shield can block a blade \Nthat cuts through dimensions!
+Dialogue: 0,0:14:14.26,0:14:16.09,Main,Belle,0000,0000,0000,,Thanks, Kitty.
+Dialogue: 0,0:14:18.57,0:14:22.13,Main,Kir,0000,0000,0000,,This is a duel. I trust you understand that.
+Dialogue: 0,0:14:22.69,0:14:23.72,Main - Italics,Belle,0000,0000,0000,,Kir.
+Dialogue: 0,0:14:24.54,0:14:30.92,Main - Italics,Belle,0000,0000,0000,,We clashed, and I broke your \Nsword. If we'd never met...
+Dialogue: 0,0:14:31.80,0:14:35.97,Main - Italics,Guidance,0000,0000,0000,,The rain of sorrow will \Nfreeze and starve you.
+Dialogue: 0,0:14:36.41,0:14:37.78,Main,Belle,0000,0000,0000,,I understand, all right!
+Dialogue: 0,0:14:57.30,0:14:58.39,Main,Kitty,0000,0000,0000,,Incredible!
+Dialogue: 0,0:14:58.67,0:15:04.32,Main,Kitty,0000,0000,0000,,My beloved can cleave even\Nthe dimension-tearing of that blade!
+Dialogue: 0,0:15:05.59,0:15:08.43,Main,Belle,0000,0000,0000,,{\i1}This{\i0} is the sword you're so proud of?!
+Dialogue: 0,0:15:08.43,0:15:12.65,Main,Belle,0000,0000,0000,,I liked your old one a hell of a lot better!
+Dialogue: 0,0:15:14.82,0:15:16.86,Main,Belle,0000,0000,0000,,Look at what you've become!
+Dialogue: 0,0:15:17.18,0:15:20.32,Main,Belle,0000,0000,0000,,Did you feed that thing \Nyour solist spirit, too?!
+Dialogue: 0,0:15:26.81,0:15:28.26,Main,Belle,0000,0000,0000,,That does it!
+Dialogue: 0,0:15:34.24,0:15:38.70,Main,Belle,0000,0000,0000,,Solists aren't for you to feed on!
+Dialogue: 0,0:15:44.43,0:15:47.56,Main,Belle,0000,0000,0000,,Looks like I {\i1}can{\i0} cut you.
+Dialogue: 0,0:15:55.77,0:15:58.40,Main,Kir,0000,0000,0000,,Lablac!
+Dialogue: 0,0:16:06.68,0:16:08.51,Main,Sherry,0000,0000,0000,,Someone save her!
+Dialogue: 0,0:16:08.88,0:16:10.24,Main,Sherry,0000,0000,0000,,Please!
+Dialogue: 0,0:16:10.24,0:16:12.24,Main,Sherry,0000,0000,0000,,Save Belle!
+Dialogue: 0,0:16:13.23,0:16:15.52,Main,Kir,0000,0000,0000,,You, a priestess, would flaunt a divine order
+Dialogue: 0,0:16:15.52,0:16:19.01,Main,Kir,0000,0000,0000,,and sully our battle by begging for her life?!
+Dialogue: 0,0:16:19.01,0:16:20.32,Main,Belle,0000,0000,0000,,Sherry!
+Dialogue: 0,0:16:24.18,0:16:25.16,Main,Sherry,0000,0000,0000,,Belle!
+Dialogue: 0,0:16:27.72,0:16:29.00,Main,Sherry,0000,0000,0000,,Goodness.
+Dialogue: 0,0:16:29.51,0:16:32.53,Main,Belle,0000,0000,0000,,I'm fine, Sherry.
+Dialogue: 0,0:16:34.39,0:16:37.66,Main,Belle,0000,0000,0000,,You sang like you were having a blast.
+Dialogue: 0,0:16:50.71,0:16:52.15,Main,Belle,0000,0000,0000,,It's not the sword...
+Dialogue: 0,0:16:52.64,0:16:55.95,Main,Belle,0000,0000,0000,,The divine tree is eating solists.
+Dialogue: 0,0:16:57.14,0:16:59.13,Main,Belle,0000,0000,0000,,{\i1}This{\i0} is a god?
+Dialogue: 0,0:16:59.51,0:17:03.27,Main,Belle,0000,0000,0000,,{\i1}This{\i0} is the god of Schwert Land?
+Dialogue: 0,0:17:09.69,0:17:14.07,Main - Italics,Belle,0000,0000,0000,,The divine tree still won't look at me.
+Dialogue: 0,0:17:19.86,0:17:23.77,Main - Italics,Belle,0000,0000,0000,,Birds bring messages of death...
+Dialogue: 0,0:17:25.79,0:17:30.44,Main - Italics,Belle,0000,0000,0000,,Are Nidhoggs just the divine \Ntree's messenger birds?
+Dialogue: 0,0:17:34.81,0:17:39.03,Main - Italics,Belle,0000,0000,0000,,If so, then what is it saying? And to who?
+Dialogue: 0,0:17:40.80,0:17:44.61,Main,Belle,0000,0000,0000,,Maybe Nidhoggs gnaw at the divine tree...
+Dialogue: 0,0:17:46.94,0:17:50.71,Main,Belle,0000,0000,0000,,because it has no one to talk to but itself!
+Dialogue: 0,0:18:06.38,0:18:09.32,Main,Kir,0000,0000,0000,,You... are strong.
+Dialogue: 0,0:18:10.34,0:18:11.67,Main,Kir,0000,0000,0000,,Have no regrets.
+Dialogue: 0,0:18:18.59,0:18:24.97,Main - Italics,Belle,0000,0000,0000,,This tree doesn't look \Nat anyone except itself.
+Dialogue: 0,0:18:32.01,0:18:36.22,Main,Belle,0000,0000,0000,,How long are you gonna stay \Ncooped up in Bamboo, Adonis?
+Dialogue: 0,0:18:37.12,0:18:39.50,Main,Belle,0000,0000,0000,,What happened to you?
+Dialogue: 0,0:18:39.50,0:18:42.06,Main,Belle,0000,0000,0000,,I have so much to talk about with you.
+Dialogue: 0,0:18:42.90,0:18:45.75,Main,Belle,0000,0000,0000,,You must have heard the news from Gaff.
+Dialogue: 0,0:18:45.75,0:18:47.26,Main,Belle,0000,0000,0000,,Tomorrow's the day.
+Dialogue: 0,0:18:47.91,0:18:51.89,Main,Belle,0000,0000,0000,,The king will prepare the key \Nto the door of journeys.
+Dialogue: 0,0:18:52.49,0:18:56.35,Main,Belle,0000,0000,0000,,That'll start the final trial.
+Dialogue: 0,0:18:56.91,0:18:58.10,Main,Belle,0000,0000,0000,,And then...
+Dialogue: 0,0:18:59.01,0:19:02.08,Main,Belle,0000,0000,0000,,we can go journeying together.
+Dialogue: 0,0:19:04.87,0:19:09.04,Main,Belle,0000,0000,0000,,I won't begin the trial until \Nyou show yourself, got that?
+Dialogue: 0,0:19:09.04,0:19:10.77,Main,Belle,0000,0000,0000,,Serves you right, you oaf.
+Dialogue: 0,0:19:19.77,0:19:22.38,Main,Belle,0000,0000,0000,,I'll hack you to pieces if you peek!
+Dialogue: 0,0:19:25.45,0:19:28.57,Main,Belle,0000,0000,0000,,You said you wanted to sleep\N with me, remember?
+Dialogue: 0,0:19:52.85,0:19:54.95,Main,Belle,0000,0000,0000,,You haven't even fallen for me.
+Dialogue: 0,0:20:05.59,0:20:06.75,Main,Belle,0000,0000,0000,,Adonis.
+Dialogue: 0,0:20:08.97,0:20:11.29,Main,Adonis,0000,0000,0000,,I'm a partial corpse.
+Dialogue: 0,0:20:12.05,0:20:15.86,Main,Adonis,0000,0000,0000,,I live with these hands that spread rot,
+Dialogue: 0,0:20:15.86,0:20:23.37,Main,Adonis,0000,0000,0000,,only living because I'm not yet dead, \Nwaiting until total death sets me free.
+Dialogue: 0,0:20:24.19,0:20:29.03,Main,Adonis,0000,0000,0000,,I wonder what I'd have to do \Nto be as alive as you are.
+Dialogue: 0,0:20:29.03,0:20:32.47,Main,Belle,0000,0000,0000,,Then be reborn.
+Dialogue: 0,0:20:33.31,0:20:37.26,Main,Belle,0000,0000,0000,,I'll give birth to you myself \Nif that's what it takes.
+Dialogue: 0,0:20:37.70,0:20:38.86,Main,Belle,0000,0000,0000,,So...
+Dialogue: 0,0:20:39.69,0:20:42.34,Main,Belle,0000,0000,0000,,let's set out on a journey together.
+Dialogue: 0,0:20:45.65,0:20:48.74,Main,Adonis,0000,0000,0000,,I still need to figure some things out.
+Dialogue: 0,0:20:49.36,0:20:52.49,Main,Adonis,0000,0000,0000,,I can't make any promises until I do.
+Dialogue: 0,0:20:52.85,0:20:54.64,Main,Belle,0000,0000,0000,,You'll come tomorrow, right?
+Dialogue: 0,0:20:57.83,0:21:02.24,Main,Belle,0000,0000,0000,,Aren't you going to ask what I'm doing here?
+Dialogue: 0,0:21:02.87,0:21:07.52,Main,Adonis,0000,0000,0000,,You seem more at home in any room than I do.
+Dialogue: 0,0:21:08.34,0:21:09.72,Main,Belle,0000,0000,0000,,Yeah?
+Dialogue: 0,0:21:10.21,0:21:13.13,Main,Belle,0000,0000,0000,,You really are an idiot.
+Dialogue: 0,0:21:13.13,0:21:15.96,Main,Adonis,0000,0000,0000,,If you say so, then I guess I must be.
+Dialogue: 0,0:21:16.39,0:21:20.39,Main,Belle,0000,0000,0000,,At least come tomorrow. No matter what.
+Dialogue: 0,0:21:20.39,0:21:21.75,Main,Adonis,0000,0000,0000,,I'll be there.
+Dialogue: 0,0:21:21.75,0:21:25.73,Main,Adonis,0000,0000,0000,,But don't wait for me. Just go.
+Dialogue: 0,0:21:25.73,0:21:27.38,Main,Belle,0000,0000,0000,,Dumbass!
+Dialogue: 0,0:21:27.38,0:21:29.39,Main,Belle,0000,0000,0000,,I don't need you to tell me that.
+Dialogue: 0,0:21:29.39,0:21:31.09,Main,Belle,0000,0000,0000,,Don't get full of yourself.
+Dialogue: 0,0:21:33.96,0:21:35.93,Main,Adonis,0000,0000,0000,,Sorry, Belle.
+Dialogue: 0,0:21:45.46,0:21:47.66,Main,Belle,0000,0000,0000,,I'm so stupid.
+Dialogue: 0,0:21:50.95,0:21:53.17,Main,Belle,0000,0000,0000,,A total fool.
+Dialogue: 0,0:21:55.02,0:22:00.02,Main,Sign,0000,0000,0000,,{\fnGeorgia\fs12\shad2\bord1\pos(198.667,108)\c&H0C0B0D&\3c&HFFFCFF&\4c&HE7E5E3&\t(1006,2006,\4c&HDDE9DE&)}Eighth Movement
+Dialogue: 0,0:21:55.02,0:22:00.02,Main,Sign,0000,0000,0000,,{\fnGeorgia\fs20\an8\c&H0C0B0D&\3c&HFFFCFF&\4c&HE7E5E3&\b1\pos(320,235)\t(1006,2006,\4c&HDDE9DE&)}A Ball{\b0} Shaking Before the Fiend Flower
+Dialogue: 0,0:23:30.38,0:23:32.28,Main,Belle,0000,0000,0000,,I'll become a nomad.
+Dialogue: 0,0:23:31.74,0:23:33.28,Main - Top,Adonis,0000,0000,0000,,What are sacred ashes?
+Dialogue: 0,0:23:33.28,0:23:34.24,Main,Belle,0000,0000,0000,,I'll go on a journey.
+Dialogue: 0,0:23:34.24,0:23:35.28,Main,Adonis,0000,0000,0000,,What do you die for?
+Dialogue: 0,0:23:35.28,0:23:36.46,Main,Belle,0000,0000,0000,,I wasn't wrong.
+Dialogue: 0,0:23:36.46,0:23:38.29,Main,Adonis,0000,0000,0000,,I knew things would turn out this way.
+Dialogue: 0,0:23:37.54,0:23:39.62,Main - Top,Belle,0000,0000,0000,,I'll be waiting in your room.
+Dialogue: 0,0:23:38.29,0:23:39.99,Main,Sign,0000,0000,0000,,{\fnGeorgia\fs12\shad2\bord1\pos(198.667,108)\c&H0C0B0D&\3c&HFFFCFF&\4c&HDDE9DE&}Ninth Movement
+Dialogue: 0,0:23:38.29,0:23:39.99,Main,Sign,0000,0000,0000,,{\fnGeorgia\fs20\an8\c&H0C0B0D&\3c&HFFFCFF&\4c&HDDE9DE&\b1\pos(320,235)}Silence{\b0} of Keys Unplayed
+

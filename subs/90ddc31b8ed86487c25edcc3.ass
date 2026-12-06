@@ -1,0 +1,233 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Top Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Top Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.97,0:00:13.28,Italics,Narrator,0,0,0,,A fallbeast descends upon the divine palace.
+Dialogue: 0,0:00:17.09,0:00:21.67,Default,Text,0,0,0,,{\fad(1500,1)\an8\fnTimes New Roman\bord5\blur6\shad0\b1\fscx90\fs50\c&H5297F1&\3c&HEEF0FF&\pos(321.333,228.667)\t(4480,4580,\blur10\alpha&HFF&)}The Fire Hunter
+Dialogue: 0,0:00:17.09,0:00:21.67,Default,Text,0,0,0,,{\fad(500,1)\an8\fnTimes New Roman\bord0\shad0\b1\fscx90\fs50\3c&HE4E4E4&\c&H272FD7&\pos(324.667,230.667)\t(4480,4580,\blur10\alpha&HFF&)}The Fire Hunter
+Dialogue: 1,0:00:17.09,0:00:21.84,Default,Text,0,0,0,,{\fad(600,0)\an8\fnTimes New Roman\shad0\b1\fscx90\fs50\c&HFCFDFC&\3c&HE4E4E4&\c&H010019&\bord1\pos(321.333,228.667)\t(4430,4480,\bord0)\t(4480,4730,\blur10\alpha&HFF&)}The Fire Hunter
+Dialogue: 0,0:01:44.56,0:01:48.02,Default,Text,0,0,0,,{\fad(270,800)\bord1.5\shad0\b1\blur3\fscx95\fnTimes New Roman\an8\1c&H232325&\3c&H232325&\pos(542.667,197.333)}Lady\NGoddess
+Dialogue: 1,0:01:44.56,0:01:48.02,Default,Text,0,0,0,,{\fad(270,800)\bord0.3\shad0\b1\blur0.3\fscx95\fnTimes New Roman\an8\c&HEDF5EA&\pos(542.667,197.333)}Lady\NGoddess
+Dialogue: 0,0:01:52.97,0:01:56.92,Italics,Touko,0,0,0,,But what is a fallbeast doing here?
+Dialogue: 0,0:01:58.64,0:02:03.82,Italics,Touko,0,0,0,,Oh. Maybe it's because \Nso much skyfire burned here.
+Dialogue: 0,0:02:04.67,0:02:07.71,Italics,Touko,0,0,0,,It came to see what was happening.
+Dialogue: 0,0:02:16.26,0:02:17.36,Default,Koushi,0,0,0,,What's going on?
+Dialogue: 0,0:02:18.19,0:02:22.04,Default,Akira,0,0,0,,I can't help her anymore.
+Dialogue: 0,0:02:23.33,0:02:29.00,Italics,Akira,0,0,0,,But fallbeasts live in the mountains. \NWhy would one appear in the capital now?
+Dialogue: 0,0:02:29.89,0:02:32.75,Default,Koushi,0,0,0,,Why isn't the fallbeast moving?
+Dialogue: 0,0:02:33.72,0:02:34.80,Default,Akira,0,0,0,,It's almost like...
+Dialogue: 0,0:02:36.70,0:02:40.15,Default,Akira,0,0,0,,it's waiting for Touko to hunt it.
+Dialogue: 0,0:02:42.37,0:02:43.75,Default,Koushi,0,0,0,,My father mentioned that.
+Dialogue: 0,0:02:44.36,0:02:49.87,Default,Koushi,0,0,0,,Fallbeasts grow docile in front of fire \Nhunters, like they're asking to be hunted.
+Dialogue: 0,0:02:50.29,0:02:54.21,Default,Akira,0,0,0,,Yeah. In front of {\i1}true{\i0} fire hunters.
+Dialogue: 0,0:02:56.52,0:03:02.60,Italics,Akira,0,0,0,,I get it now. This fallbeast must have \Ncome to put an end to everything itself.
+Dialogue: 0,0:03:04.12,0:03:05.31,Italics,Akira,0,0,0,,Everything.
+Dialogue: 0,0:03:11.82,0:03:12.56,Default,Koushi,0,0,0,,Temari!
+Dialogue: 0,0:03:16.83,0:03:20.99,Default,Akira,0,0,0,,No fire hunter's hound would \Never turn its back on a fallbeast.
+Dialogue: 0,0:03:21.56,0:03:26.41,Default,Akira,0,0,0,,They're trained, maybe even\N destined, to act that way.
+Dialogue: 0,0:03:29.99,0:03:30.92,Default,Koushi,0,0,0,,Mizore!
+Dialogue: 0,0:04:24.72,0:04:25.84,Default,Koushi,0,0,0,,Touko.
+Dialogue: 0,0:04:27.27,0:04:28.47,Default,Akira,0,0,0,,Touko.
+Dialogue: 0,0:04:34.48,0:04:37.48,Default,Hibari,0,0,0,,I knew it. She...
+Dialogue: 0,0:04:43.15,0:04:45.90,Default,FF/Kira,0,0,0,,Will you hunt me?
+Dialogue: 0,0:04:48.57,0:04:49.83,Default,Koushi,0,0,0,,The Flickering Flame.
+Dialogue: 0,0:04:51.49,0:04:55.25,Default,FF/Kira,0,0,0,,Will you hunt me now? With that sickle?
+Dialogue: 0,0:04:55.68,0:04:56.75,Default,Hibari,0,0,0,,Sister!
+Dialogue: 0,0:04:57.76,0:04:58.95,Default,Akira,0,0,0,,Not now.
+Dialogue: 0,0:04:59.35,0:05:03.87,Default,Akira,0,0,0,,I can't hunt you unless \Nyou leave that girl's body.
+Dialogue: 0,0:05:05.52,0:05:08.57,Default,FF/Kira,0,0,0,,I can't leave on my own.
+Dialogue: 0,0:05:09.72,0:05:14.57,Default,FF/Kira,0,0,0,,But if you hunt this, that will be the end.
+Dialogue: 0,0:05:17.60,0:05:18.81,Default,Koushi,0,0,0,,Kira.
+Dialogue: 0,0:05:18.81,0:05:19.94,Default,Koushi,0,0,0,,Kira, is that you?
+Dialogue: 0,0:05:21.03,0:05:23.32,Default,FF/Kira,0,0,0,,I was a fool.
+Dialogue: 0,0:05:24.01,0:05:30.57,Default,FF/Kira,0,0,0,,This country under divine rule \Nsurvived even after the world fell apart.
+Dialogue: 0,0:05:31.03,0:05:34.12,Default,FF/Kira,0,0,0,,I believed it was a good place.
+Dialogue: 0,0:05:35.24,0:05:37.02,Default,FF/Kira,0,0,0,,But I was wrong.
+Dialogue: 0,0:05:38.19,0:05:42.53,Default,FF/Kira,0,0,0,,There's... There's an enormous flame here.
+Dialogue: 0,0:05:43.39,0:05:48.33,Default,FF/Kira,0,0,0,,Somehow, I know how to use it, too.
+Dialogue: 0,0:05:49.07,0:05:51.90,Default,FF/Kira,0,0,0,,Because there's someone else inside me.
+Dialogue: 0,0:05:52.60,0:05:55.36,Default,FF/Kira,0,0,0,,This flame belongs to her.
+Dialogue: 0,0:05:59.65,0:06:05.87,Default,FF/Kira,0,0,0,,She longs to be free, \Nbut no one wants her to be.
+Dialogue: 0,0:06:06.79,0:06:14.85,Default,FF/Kira,0,0,0,,Not even she knows what choice \Nwill avoid a second devastation.
+Dialogue: 0,0:06:16.45,0:06:23.89,Default,FF/Kira,0,0,0,,If nothing changes, I'll end up using\N this flame to bring it all to an end.
+Dialogue: 0,0:06:24.69,0:06:28.32,Default,FF/Kira,0,0,0,,Even though I know it's wrong\N to think such things.
+Dialogue: 0,0:06:30.24,0:06:35.81,Default,FF/Kira,0,0,0,,To wish that everyone... \Nthat everyone would just disappear.
+Dialogue: 0,0:06:44.15,0:06:46.07,Default,Hibari,0,0,0,,It's Touko, isn't it?
+Dialogue: 0,0:06:46.07,0:06:50.39,Default,Hibari,0,0,0,,Follow me. Tayurahime summons you.
+Dialogue: 0,0:06:50.39,0:06:53.49,Default,Akira,0,0,0,,Wait a minute. \NYuoshichi grabbed the Lady Goddess and...
+Dialogue: 0,0:06:54.99,0:06:59.96,Default,Hibari,0,0,0,,That was a substitute. \NA mere pitiable shadow.
+Dialogue: 0,0:07:00.39,0:07:04.17,Default,Hibari,0,0,0,,The Lady Goddess resides \Nwithin the palace shrine.
+Dialogue: 0,0:07:04.92,0:07:07.00,Default,Koushi,0,0,0,,Then, Yuoshichi...
+Dialogue: 0,0:07:07.00,0:07:11.93,Default,Hibari,0,0,0,,Yes. He died without achieving\N any of his ambitions.
+Dialogue: 0,0:07:59.67,0:08:01.14,Default,Grandmother,0,0,0,,Touko.
+Dialogue: 0,0:08:01.14,0:08:05.29,Default,Grandmother,0,0,0,,Are you all ready to go to the capital?
+Dialogue: 0,0:08:08.94,0:08:12.40,Default,Akari,0,0,0,,Grandmother asked you\N a question. Speak up.
+Dialogue: 0,0:08:14.67,0:08:17.37,Default,Akari,0,0,0,,And explain why that dog's here.
+Dialogue: 0,0:08:17.79,0:08:18.54,Default,Touko,0,0,0,,Huh?
+Dialogue: 0,0:08:19.51,0:08:23.79,Default,Rin,0,0,0,,You'd better not have brought \Na hunting hound home {\i1}again{\i0}.
+Dialogue: 0,0:08:29.02,0:08:30.19,Default,Touko,0,0,0,,Temari?
+Dialogue: 0,0:08:45.01,0:08:46.28,Default,Touko,0,0,0,,Temari.
+Dialogue: 0,0:08:47.11,0:08:48.22,Default,Touko,0,0,0,,Kanata?
+Dialogue: 0,0:08:52.70,0:08:54.19,Default,Touko,0,0,0,,What about Mizore?
+Dialogue: 0,0:08:54.19,0:08:58.91,Default,Hibari,0,0,0,,That hound went to join its fire hunter.
+Dialogue: 0,0:08:59.55,0:09:02.70,Default,Hibari,0,0,0,,Or so a human might put it.
+Dialogue: 0,0:09:04.08,0:09:07.11,Default,Touko,0,0,0,,Mr. Hibari?
+Dialogue: 0,0:09:09.73,0:09:12.88,Default,Hibari,0,0,0,,That sickle looks newly made.
+Dialogue: 0,0:09:13.68,0:09:17.20,Default,Hibari,0,0,0,,Like Tokohanahime only just forged it.
+Dialogue: 0,0:09:23.76,0:09:26.48,Default,Touko,0,0,0,,What about Mr. Koushi and Ms. Akira?
+Dialogue: 0,0:09:27.53,0:09:30.36,Default,Touko,0,0,0,,Where are Hinako and Kun?
+Dialogue: 0,0:09:31.63,0:09:37.41,Default,Hibari,0,0,0,,You have more important \Nthings to worry about.
+Dialogue: 0,0:09:41.60,0:09:47.12,Default,Hibari,0,0,0,,Rest easy. No doubt Ruri-Matsuri \Ndid something for them.
+Dialogue: 0,0:10:06.08,0:10:07.96,Default,Touko,0,0,0,,Are they alive?
+Dialogue: 0,0:10:09.13,0:10:11.12,Default,Hibari,0,0,0,,Alive and dreaming.
+Dialogue: 0,0:10:11.51,0:10:12.57,Default,Touko,0,0,0,,Dreaming?
+Dialogue: 0,0:10:13.59,0:10:18.83,Default,Hibari,0,0,0,,They dream of slitting open their bellies\N and planting bits of nature inside.
+Dialogue: 0,0:10:18.83,0:10:21.45,Default,Hibari,0,0,0,,Of becoming trees and water and stones.
+Dialogue: 0,0:10:21.76,0:10:27.79,Default,Hibari,0,0,0,,They dream of becoming part of this planet.
+Dialogue: 0,0:10:28.12,0:10:30.85,Default,Hibari,0,0,0,,No one here has a spine.
+Dialogue: 0,0:10:31.76,0:10:35.25,Default,Hibari,0,0,0,,They couldn't stop the old world's ruin,
+Dialogue: 0,0:10:35.69,0:10:39.07,Default,Hibari,0,0,0,,and they failed to revitalize it.
+Dialogue: 0,0:10:39.51,0:10:47.83,Default,Hibari,0,0,0,,Many such gods chose to dwell in \Ndreams of the old world they yearn for.
+Dialogue: 0,0:10:49.93,0:10:54.84,Default,Hibari,0,0,0,,While they gorge themselves \Non peace and dreams here,
+Dialogue: 0,0:10:54.84,0:10:58.43,Default,Hibari,0,0,0,,Tayurahime focuses the divine clans' power.
+Dialogue: 0,0:10:58.82,0:11:03.35,Default,Hibari,0,0,0,,Even now, she serves as \Nthe pillar propping up this world.
+Dialogue: 0,0:11:04.51,0:11:06.44,Default,Touko,0,0,0,,Tayurahime?
+Dialogue: 0,0:11:07.98,0:11:13.37,Default,Hibari,0,0,0,,Tayurahime is the elder sister \Nof the Flickering Flame.
+Dialogue: 0,0:11:14.78,0:11:19.20,Default,Hibari,0,0,0,,Tayurahime desires words \Nto console the Flickering Flame,
+Dialogue: 0,0:11:19.65,0:11:25.68,Default,Hibari,0,0,0,,and as such, she wishes to \Nlearn more about the outside world.
+Dialogue: 0,0:11:26.39,0:11:28.99,Default,Touko,0,0,0,,What does that have to do with me?
+Dialogue: 0,0:11:29.65,0:11:33.41,Default,Hibari,0,0,0,,She says that she wishes to question you.
+Dialogue: 0,0:11:34.32,0:11:39.86,Default,Hibari,0,0,0,,Tayurahime knows you well \Nthrough the Flickering Flame.
+Dialogue: 0,0:11:40.44,0:11:43.88,Default,Hibari,0,0,0,,You have been chosen.
+Dialogue: 0,0:12:12.63,0:12:13.96,Default,Kun,0,0,0,,Lady!
+Dialogue: 0,0:12:13.96,0:12:14.96,Default,Koushi,0,0,0,,Touko!
+Dialogue: 0,0:12:23.93,0:12:27.12,Default,Kiri,0,0,0,,So you hunted a fallbeast.
+Dialogue: 0,0:12:27.96,0:12:30.48,Default,Kiri,0,0,0,,You're a full-fledged fire hunter now.
+Dialogue: 0,0:12:31.64,0:12:32.79,Default,Touko,0,0,0,,Ms. Kiri!
+Dialogue: 0,0:12:35.66,0:12:38.23,Default,Touko,0,0,0,,You're alive, too.
+Dialogue: 0,0:12:38.23,0:12:44.13,Default,Kiri,0,0,0,,Yeah. That goddess, \NRuri-Matsuri, brought me here.
+Dialogue: 0,0:12:45.45,0:12:48.30,Default,Kiri,0,0,0,,She even patched up my wounds.
+Dialogue: 0,0:12:48.72,0:12:54.52,Default,Akira,0,0,0,,That god called Hibari decided \Nto heal me once before, too.
+Dialogue: 0,0:12:55.59,0:13:00.78,Default,Akira,0,0,0,,One moment, they seem all-powerful, \Nthen blood makes them recoil in fear the next.
+Dialogue: 0,0:13:01.44,0:13:05.87,Default,Akira,0,0,0,,Are they strong or weak?\N I can't tell anymore.
+Dialogue: 0,0:13:05.87,0:13:06.99,Default,Koushi,0,0,0,,True.
+Dialogue: 0,0:13:08.94,0:13:10.43,Default,Touko,0,0,0,,And Hinako?
+Dialogue: 0,0:13:10.43,0:13:11.32,Default,Kun,0,0,0,,She's sleeping.
+Dialogue: 0,0:13:12.30,0:13:16.80,Italics,Akira,0,0,0,,Touko just hunted her fourth fiend.\NA fallbeast this time.
+Dialogue: 0,0:13:17.24,0:13:23.03,Italics,Akira,0,0,0,,And she used all three hounds to do it:\NKanata, Temari, and Mizore.
+Dialogue: 0,0:13:24.51,0:13:27.12,Default,Touko,0,0,0,,What is this?
+Dialogue: 0,0:13:27.80,0:13:33.21,Default,Kiri,0,0,0,,A failed experiment from the past, \Nwhen the gods implanted fire.
+Dialogue: 0,0:13:33.80,0:13:36.35,Default,Kiri,0,0,0,,They've been hiding it here.
+Dialogue: 0,0:13:37.26,0:13:38.85,Default,Touko,0,0,0,,An experiment?
+Dialogue: 0,0:13:48.95,0:13:50.70,Default,Touko,0,0,0,,What do you mean, they "implanted" fire?
+Dialogue: 0,0:13:51.23,0:13:55.63,Default,Koushi,0,0,0,,One of the treefolk, Yanagi, told us about it\Nwhen we visited the forbidden quarter.
+Dialogue: 0,0:13:56.18,0:13:56.95,Default,Touko,0,0,0,,Oh.
+Dialogue: 0,0:13:57.59,0:14:01.50,Default,Touko,0,0,0,,She said the beasts \Nheld fire in their bodies
+Dialogue: 0,0:14:02.13,0:14:04.95,Default,Touko,0,0,0,,so that it would never \Ncome near the gods again.
+Dialogue: 0,0:14:05.72,0:14:10.39,Default,Koushi,0,0,0,,Yes. And so, the flame fiends were born.
+Dialogue: 0,0:14:11.09,0:14:14.11,Default,Touko,0,0,0,,They failed back then and...
+Dialogue: 0,0:14:15.45,0:14:23.32,Default,Kiri,0,0,0,,It's just like how they locked failed treefolk\Nlike Yanagi, Kunugi, and me underground.
+Dialogue: 0,0:14:34.76,0:14:42.16,Default,Koushi,0,0,0,,Did the goddess who brought us her, \NRuri-Matsuri, want to show us this?
+Dialogue: 0,0:14:43.74,0:14:47.95,Default,Kiri,0,0,0,,I bet she's enjoying your reactions.
+Dialogue: 0,0:14:50.17,0:14:52.41,Default,Touko,0,0,0,,These tubes look different.
+Dialogue: 0,0:14:53.11,0:14:55.14,Default,Koushi,0,0,0,,Touko, don't touch them.
+Dialogue: 0,0:14:58.47,0:15:00.98,Default,Akira,0,0,0,,What is it? What's in there?
+Dialogue: 0,0:15:07.75,0:15:08.94,Default,Koushi,0,0,0,,A human.
+Dialogue: 0,0:15:09.34,0:15:10.49,Default,Akira,0,0,0,,A human?
+Dialogue: 0,0:15:17.04,0:15:19.84,Default,Akira,0,0,0,,You're right. They're all human babies.
+Dialogue: 0,0:15:20.43,0:15:22.75,Default,Akira,0,0,0,,But what does this mean?
+Dialogue: 0,0:15:23.21,0:15:27.36,Default,Touko,0,0,0,,Did they try to put fire inside humans, too?
+Dialogue: 0,0:15:28.17,0:15:30.67,Default,Kiri,0,0,0,,They're failed treefolk.
+Dialogue: 0,0:15:31.37,0:15:34.19,Default,Koushi,0,0,0,,No, that's not it.
+Dialogue: 0,0:15:37.71,0:15:41.24,Default,Koushi,0,0,0,,They look like they're meant\N to become something.
+Dialogue: 0,0:15:42.09,0:15:44.44,Default,Akira,0,0,0,,Become something?
+Dialogue: 0,0:15:47.31,0:15:50.07,Default,Akira,0,0,0,,You mean, like...
+Dialogue: 0,0:15:54.87,0:15:56.31,Default,Akira,0,0,0,,...gods?
+Dialogue: 0,0:15:57.23,0:15:59.66,Default,Kiri,0,0,0,,Enough of this crazy talk, mole.
+Dialogue: 0,0:16:00.75,0:16:07.84,Default,Kiri,0,0,0,,What would baby gods be doing \Nstashed away with these prototype fiends?
+Dialogue: 0,0:16:10.95,0:16:16.30,Default,Kun,0,0,0,,My dad told me the divine clans \Naren't really what they look like.
+Dialogue: 0,0:16:17.01,0:16:24.44,Default,Kun,0,0,0,,They're not real, so why should they act \Nlike gods and boss humans around?
+Dialogue: 0,0:16:29.18,0:16:33.47,Default,Koushi,0,0,0,,The divine clans are hiding something huge.
+Dialogue: 0,0:16:34.67,0:16:39.96,Default,Koushi,0,0,0,,Maybe the entities we call "gods"\Nare made by altering humans.
+Dialogue: 0,0:16:40.44,0:16:44.55,Default,Koushi,0,0,0,,They could be artificial beings \Nthat humans created.
+Dialogue: 0,0:16:45.76,0:16:51.52,Default,Koushi,0,0,0,,Like the treefolk and \Nthe people the Water Clan injected.
+Dialogue: 0,0:16:52.50,0:16:57.95,Default,Koushi,0,0,0,,I'm certain the divine clans can't be \Na completely different species from us.
+Dialogue: 0,0:16:58.58,0:16:59.68,Default,Koushi,0,0,0,,That's...
+Dialogue: 0,0:16:59.68,0:17:07.15,Default,Koushi,0,0,0,,That's why the pathogen that causes\Nhuman combustion affects them, too.
+Dialogue: 0,0:17:08.03,0:17:10.51,Default,Koushi,0,0,0,,The legend of Tokohanahime is true.
+Dialogue: 0,0:17:10.51,0:17:16.11,Default,Koushi,0,0,0,,She forged the hunters' sickles \Nwhile she herself burned.
+Dialogue: 0,0:17:18.55,0:17:27.45,Default,Kiri,0,0,0,,Seriously, humans, spiders, \Nand gods are all birds of a feather.
+Dialogue: 0,0:17:28.07,0:17:34.40,Default,Kiri,0,0,0,,That goddess, Ruri-Matsuri, might've gotten\N fed up with what they've been doing.
+Dialogue: 0,0:17:35.95,0:17:37.87,Default,Kiri,0,0,0,,But it's a little late for regrets.
+Dialogue: 0,0:17:39.79,0:17:40.77,Default,Koushi,0,0,0,,Akira?
+Dialogue: 0,0:17:41.51,0:17:42.72,Default,Touko,0,0,0,,Akira?
+Dialogue: 0,0:17:43.20,0:17:44.99,Default,Koushi,0,0,0,,Kiri, where's Akira?
+Dialogue: 0,0:17:45.37,0:17:47.76,Default,Kiri,0,0,0,,The fire hunter left.
+Dialogue: 0,0:17:49.95,0:17:52.91,Default,Touko,0,0,0,,Ms. Akira went off all alone?
+Dialogue: 0,0:17:52.91,0:17:54.28,Default,Koushi,0,0,0,,Why didn't you say something?
+Dialogue: 0,0:17:54.57,0:17:59.41,Default,Kiri,0,0,0,,Why do I have to \Ntell you every little thing?
+Dialogue: 0,0:17:59.84,0:18:03.19,Default,Kiri,0,0,0,,Though I don't mind giving you advice.
+Dialogue: 0,0:18:03.75,0:18:07.54,Default,Kiri,0,0,0,,Why don't you go chasing after her?
+Dialogue: 0,0:18:12.22,0:18:15.90,Default,Kiri,0,0,0,,You came all this way\Nbut you're leaving the rest to her?
+Dialogue: 0,0:18:16.36,0:18:21.23,Default,Kiri,0,0,0,,That hardheaded hunter \Ndoesn't care if she dies.
+Dialogue: 0,0:18:21.93,0:18:23.76,Default,Kiri,0,0,0,,Just like the Flickering Flame.
+Dialogue: 0,0:18:24.83,0:18:28.00,Default,Kiri,0,0,0,,I'll keep an eye on \Nthe kid and the sick girl.
+Dialogue: 0,0:18:28.56,0:18:32.52,Default,Kiri,0,0,0,,You've got business with the \NLady Goddess and the vessel girl, right?
+Dialogue: 0,0:18:34.06,0:18:37.18,Default,Kiri,0,0,0,,How long are you going\N to drag your feet for, mole?
+Dialogue: 0,0:18:37.18,0:18:40.75,Default,Kiri,0,0,0,,You're using your brain \Nfor all the wrong things.
+Dialogue: 0,0:18:41.64,0:18:43.60,Default,Touko,0,0,0,,But where...
+Dialogue: 0,0:18:43.60,0:18:46.15,Default,Koushi,0,0,0,,See those pipes with the glowing fish?
+Dialogue: 0,0:18:46.97,0:18:53.55,Default,Koushi,0,0,0,,Akira reckoned she could follow them \Nto the real palace where Tayurahime is.
+Dialogue: 0,0:19:07.17,0:19:09.56,Default,Koushi,0,0,0,,Kiri's right. I need to go.
+Dialogue: 0,0:19:09.56,0:19:13.25,Default,Koushi,0,0,0,,The Flickering Flame... \NKira must be near the Lady Goddess.
+Dialogue: 0,0:19:16.93,0:19:19.31,Default,Koushi,0,0,0,,Touko, come on.
+Dialogue: 0,0:19:22.16,0:19:22.84,Default,Touko,0,0,0,,Right.
+Dialogue: 0,0:19:50.70,0:19:54.21,Default,Kun,0,0,0,,That guy and the small lady left.
+Dialogue: 0,0:19:54.21,0:19:58.68,Default,Kiri,0,0,0,,Without saying a word \Nto you or that sick girl.
+Dialogue: 0,0:20:00.08,0:20:05.03,Default,Kiri,0,0,0,,Those moles plan on coming \Nback here, no matter what.
+Dialogue: 0,0:20:06.12,0:20:07.01,Default,Kun,0,0,0,,In that case...
+Dialogue: 0,0:20:08.04,0:20:10.31,Default,Kun,0,0,0,,I've gotta keep us safe until they do.
+Dialogue: 0,0:20:14.46,0:20:16.12,Default,Hinako,0,0,0,,Kanata...
+Dialogue: 0,0:20:18.16,0:20:21.34,Default,Kun,0,0,0,,After all, she's family.
+Dialogue: 0,0:20:49.18,0:20:55.08,Default,Kiri,0,0,0,,How will this world end?\NAnd what kind of world will follow it?
+Dialogue: 0,0:20:55.56,0:20:57.61,Default,Kiri,0,0,0,,You'll never get another chance to see.
+Dialogue: 0,0:20:58.24,0:21:03.81,Default,Kiri,0,0,0,,Me and the others from the forbidden \Nquarter never got to witness anything.
+Dialogue: 0,0:21:04.54,0:21:08.52,Default,Kiri,0,0,0,,But you still have a chance.
+Dialogue: 0,0:21:10.57,0:21:12.97,Default,Koushi,0,0,0,,You know that goddess, Ruri-Matsuri?
+Dialogue: 0,0:21:14.03,0:21:15.91,Default,Koushi,0,0,0,,I wonder if she wants to see...
+Dialogue: 0,0:21:17.26,0:21:21.02,Default,Koushi,0,0,0,,what humans who know the truth will do.
+Dialogue: 0,0:21:28.28,0:21:33.25,Default,Koushi,0,0,0,,I see now. The divine clans can't \Nsustain themselves without humans.
+Dialogue: 0,0:21:35.08,0:21:40.07,Default,Koushi,0,0,0,,They aren't ruling to preserve the world.
+Dialogue: 0,0:21:41.94,0:21:46.04,Default,Koushi,0,0,0,,It's all to ensure their own survival.
+Dialogue: 0,0:21:47.17,0:21:54.43,Default,Koushi,0,0,0,,Those fish—or what look \Nlike fish—are organic machines.
+Dialogue: 0,0:21:54.43,0:22:00.68,Default,Koushi,0,0,0,,After factories use fiendfire, they carry \Nthe purified residue to the palace basement.
+Dialogue: 0,0:22:01.32,0:22:08.70,Default,Koushi,0,0,0,,Burning that purified fire lets the \NLady Goddess exceed her natural lifespan.
+Dialogue: 0,0:22:09.99,0:22:16.05,Default,Koushi,0,0,0,,The factory district \Nreally exists to purify fiendfire.
+Dialogue: 0,0:23:50.01,0:23:53.01,Default,Text,0,0,0,,{\fad(0,450)\bord2\shad0\b1\blur3\fscx95\fnTimes New Roman\an8\3c&H3A3A3C&\pos(548,264)}Next Episode
+Dialogue: 1,0:23:50.01,0:23:53.01,Default,Text,0,0,0,,{\fad(0,450)\bord0.3\shad0\b1\blur0.3\fscx95\fnTimes New Roman\an8\pos(548,264)}Next Episode
+Dialogue: 0,0:23:57.01,0:24:00.02,Default,Text,0,0,0,,{\bord2\shad0\b1\blur3\fscx95\fs32\fnTimes New Roman\an8\3c&H3A3A3C&\1c&H3A3A3C&\pos(320,120)}Lamplight
+Dialogue: 1,0:23:57.01,0:24:00.02,Default,Text,0,0,0,,{\bord0.3\shad0\b1\blur0.3\fs32\fscx95\fnTimes New Roman\an8\pos(320,120)}Lamplight
+

@@ -1,0 +1,185 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Top Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Top Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.09,0:00:11.47,Italics,Narrator,0,0,0,,The giant treefolk, Kunugi, gives his life to \Ncarry Koushi and Hinako to the divine palace.
+Dialogue: 0,0:00:12.61,0:00:17.26,Italics,Narrator,0,0,0,,Awaiting them is the man \Nwhose experiments changed Hinako:
+Dialogue: 0,0:00:17.26,0:00:26.20,Italics,Narrator,0,0,0,,the Okibis' family physician, Takimi,\Nwho is revealed to be a god.
+Dialogue: 0,0:00:31.11,0:00:35.69,Default,Text,0,0,0,,{\fad(1500,1)\an8\fnTimes New Roman\bord5\blur6\shad0\b1\fscx90\fs50\c&H5297F1&\3c&HEEF0FF&\pos(321.333,228.667)\t(4480,4580,\blur10\alpha&HFF&)}The Fire Hunter
+Dialogue: 0,0:00:31.11,0:00:35.69,Default,Text,0,0,0,,{\fad(500,1)\an8\fnTimes New Roman\bord0\shad0\b1\fscx90\fs50\3c&HE4E4E4&\c&H272FD7&\pos(324.667,230.667)\t(4480,4580,\blur10\alpha&HFF&)}The Fire Hunter
+Dialogue: 1,0:00:31.11,0:00:35.86,Default,Text,0,0,0,,{\fad(600,0)\an8\fnTimes New Roman\shad0\b1\fscx90\fs50\c&HFCFDFC&\3c&HE4E4E4&\c&H010019&\bord1\pos(321.333,228.667)\t(4430,4480,\bord0)\t(4480,4730,\blur10\alpha&HFF&)}The Fire Hunter
+Dialogue: 0,0:01:58.53,0:02:02.08,Default,Text,0,0,0,,{\fad(270,800)\bord1.5\shad0\b1\blur3\fscx95\fnTimes New Roman\an8\1c&H232325&\3c&H232325&\pos(508,224)}The Empty Girl
+Dialogue: 1,0:01:58.53,0:02:02.08,Default,Text,0,0,0,,{\fad(270,800)\bord0.3\shad0\b1\blur0.3\fscx95\fnTimes New Roman\an8\c&HEDF5EA&\pos(508,224)}The Empty Girl
+Dialogue: 0,0:02:05.01,0:02:06.20,Default,Koushi,0,0,0,,You...
+Dialogue: 0,0:02:07.84,0:02:13.80,Default,Takimi,0,0,0,,I realize this outfit doesn't suit me, \Nbut it is customary in the palace.
+Dialogue: 0,0:02:15.08,0:02:20.22,Default,Takimi,0,0,0,,Don't worry. The test subject\N will soon recover.
+Dialogue: 0,0:02:22.09,0:02:23.28,Default,Koushi,0,0,0,,Takimi!
+Dialogue: 0,0:02:24.99,0:02:28.08,Default,Takimi,0,0,0,,Please give the subject to me.
+Dialogue: 0,0:02:34.00,0:02:38.74,Default,Takimi,0,0,0,,You can't defy us gods with a toy like that.
+Dialogue: 0,0:02:39.91,0:02:43.20,Default,Koushi,0,0,0,,Don't do anything else to Hinako.
+Dialogue: 0,0:02:43.97,0:02:48.70,Default,Takimi,0,0,0,,That child escaped the death \Nthat was staring her in the face.
+Dialogue: 0,0:02:49.37,0:02:53.74,Default,Takimi,0,0,0,,She's currently experiencing \Nan adverse reaction to her mutation.
+Dialogue: 0,0:02:53.74,0:02:57.09,Default,Takimi,0,0,0,,I need to administer \Nmedication for her pain.
+Dialogue: 0,0:02:57.89,0:02:59.05,Default,Koushi,0,0,0,,Don't give me that!
+Dialogue: 0,0:03:00.11,0:03:02.79,Default,Takimi,0,0,0,,I shall inject you, too.
+Dialogue: 0,0:03:03.80,0:03:10.73,Default,Takimi,0,0,0,,Although born from the same womb, \Nyou seem to have avoided fetal contamination.
+Dialogue: 0,0:03:11.44,0:03:16.41,Default,Takimi,0,0,0,,But from now on, \Nyou can share your sister's pain.
+Dialogue: 0,0:03:17.82,0:03:21.59,Default,Koushi,0,0,0,,And Kira? What about Kira?
+Dialogue: 0,0:03:21.98,0:03:24.41,Default,Takimi,0,0,0,,Oh, the Okibis' daughter?
+Dialogue: 0,0:03:24.92,0:03:28.19,Default,Takimi,0,0,0,,I would have loved to \Nexperiment on her, too,
+Dialogue: 0,0:03:28.19,0:03:33.20,Default,Takimi,0,0,0,,but the Earth Clan set \Ntheir sights on her first.
+Dialogue: 0,0:03:33.95,0:03:39.92,Default,Takimi,0,0,0,,I could've perfected my drug\N much sooner with her as a subject.
+Dialogue: 0,0:03:42.24,0:03:47.88,Default,Takimi,0,0,0,,Research never proceeds smoothly \Nwhen too many groups get involved.
+Dialogue: 0,0:03:48.71,0:03:51.68,Default,Takimi,0,0,0,,I'm sure you can relate.
+Dialogue: 0,0:03:53.66,0:04:00.23,Default,Takimi,0,0,0,,If I can't have the capital, \NI'll experiment on a whole village somewhere.
+Dialogue: 0,0:04:01.79,0:04:07.23,Default,Takimi,0,0,0,,If I can prove the viability \Nof life without fiendfire,
+Dialogue: 0,0:04:08.28,0:04:13.32,Default,Takimi,0,0,0,,I'll be able to save every human \Nin this country one day.
+Dialogue: 0,0:04:33.99,0:04:34.94,Default,Koushi,0,0,0,,Mizore!
+Dialogue: 0,0:04:38.06,0:04:39.90,Default,Takimi,0,0,0,,Inferior creature!
+Dialogue: 0,0:04:52.96,0:04:54.19,Default,Koushi,0,0,0,,What about Roroku?
+Dialogue: 0,0:04:55.53,0:04:59.25,Default,Koushi,0,0,0,,Mizore, where's Roroku? Where is Roroku now?
+Dialogue: 0,0:04:59.93,0:05:05.51,Default,Takimi,0,0,0,,Oh, yes. That roaming fire hunter \Nkept this hound with him.
+Dialogue: 0,0:06:00.30,0:06:01.15,Default,Koushi,0,0,0,,Kira!
+Dialogue: 0,0:06:02.88,0:06:05.40,Default,Flickering Flame,0,0,0,,Is that this girl's name?
+Dialogue: 0,0:06:06.93,0:06:11.28,Default,Flickering Flame,0,0,0,,Ah. You must be friends.
+Dialogue: 0,0:06:12.49,0:06:14.36,Default,Flickering Flame,0,0,0,,But forgive me.
+Dialogue: 0,0:06:15.35,0:06:17.96,Default,Flickering Flame,0,0,0,,I'm not Kira.
+Dialogue: 0,0:06:19.31,0:06:23.96,Default,Flickering Flame,0,0,0,,I'm just inside her right now.
+Dialogue: 0,0:06:26.52,0:06:27.84,Default,Koushi,0,0,0,,The Flickering Flame?
+Dialogue: 0,0:06:56.03,0:06:59.20,Default,Touko,0,0,0,,Is this... Mr. Kunugi?
+Dialogue: 0,0:07:00.72,0:07:03.60,Default,Akira,0,0,0,,You mean {\i1}this{\i0} is a treefolk?
+Dialogue: 0,0:07:19.41,0:07:20.48,Default,Touko,0,0,0,,Ms. Kiri.
+Dialogue: 0,0:07:21.73,0:07:23.07,Default,Kun,0,0,0,,Be careful!
+Dialogue: 0,0:07:23.07,0:07:24.20,Default,Touko,0,0,0,,Ms. Kiri!
+Dialogue: 0,0:07:34.60,0:07:36.37,Default,Touko,0,0,0,,Ms. Kiri!
+Dialogue: 0,0:07:40.77,0:07:42.04,Default,Kiri,0,0,0,,Up there.
+Dialogue: 0,0:07:42.44,0:07:47.00,Default,Touko,0,0,0,,Ms. Kiri, I can't... I can't hear you!
+Dialogue: 0,0:07:49.37,0:07:56.31,Default,Akira,0,0,0,,Koushi's group crossed this treefolk's body\N to the palace on the far side?
+Dialogue: 0,0:07:57.74,0:07:59.25,Default,Akira,0,0,0,,Touko. Kun.
+Dialogue: 0,0:08:00.11,0:08:02.54,Default,Akira,0,0,0,,We're going to the palace, too.
+Dialogue: 0,0:08:09.77,0:08:13.33,Default,Kunugi,0,0,0,,Your friends went on ahead.
+Dialogue: 0,0:08:15.24,0:08:19.24,Default,Kunugi,0,0,0,,Will you birth the lord of the fire hunters?
+Dialogue: 0,0:08:19.79,0:08:25.85,Default,Kunugi,0,0,0,,Then beg forgiveness. The Flickering Flame\N will soon scorch this planet.
+Dialogue: 0,0:08:25.85,0:08:30.36,Default,Kunugi,0,0,0,,Become the lord and beg \Nfor the star child's forgiveness.
+Dialogue: 0,0:08:35.41,0:08:36.93,Default,Flickering Flame,0,0,0,,She's angry.
+Dialogue: 0,0:08:37.50,0:08:40.15,Default,Flickering Flame,0,0,0,,This girl is absolutely furious.
+Dialogue: 0,0:08:41.19,0:08:45.44,Default,Flickering Flame,0,0,0,,So enraged, she can't keep still.
+Dialogue: 0,0:08:46.56,0:08:49.79,Default,Flickering Flame,0,0,0,,Put me back in my old body.
+Dialogue: 0,0:08:51.27,0:08:54.40,Default,Flickering Flame,0,0,0,,Being in this one feels miserable.
+Dialogue: 0,0:08:56.04,0:09:02.73,Default,Flickering Flame,0,0,0,,And if this keeps up, \Nthis girl's body won't last, either.
+Dialogue: 0,0:09:06.94,0:09:10.53,Default,Koushi,0,0,0,,Is that Kira? I mean, the "vessel"?
+Dialogue: 0,0:09:10.53,0:09:16.61,Default,Takimi,0,0,0,,Five incisions were made to \Ninsert the soul, then tied shut.
+Dialogue: 0,0:09:17.49,0:09:19.43,Default,Takimi,0,0,0,,The Earth Clan's handiwork.
+Dialogue: 0,0:09:20.13,0:09:22.06,Default,Koushi,0,0,0,,They trapped her soul inside Kira?
+Dialogue: 0,0:09:22.44,0:09:27.25,Default,Takimi,0,0,0,,The Flickering Flame resides inside \Nthe girl that was made into her container.
+Dialogue: 0,0:09:28.62,0:09:30.56,Default,Takimi,0,0,0,,That is the Flickering Flame.
+Dialogue: 0,0:09:31.64,0:09:38.51,Default,Takimi,0,0,0,,She may still be able to escape her vessel \Nand return to the Millennial Comet.
+Dialogue: 0,0:09:39.40,0:09:44.51,Default,Takimi,0,0,0,,But she would need the \NEarth Clan's help for that.
+Dialogue: 0,0:09:44.51,0:09:45.37,Default,Koushi,0,0,0,,Kira...
+Dialogue: 0,0:09:46.91,0:09:50.40,Default,Takimi,0,0,0,,Flickering Flame,\Nyou should make the choice.
+Dialogue: 0,0:09:50.93,0:09:56.92,Default,Takimi,0,0,0,,No one has the power to stop\N your decision, in any case.
+Dialogue: 0,0:09:59.32,0:10:00.52,Default,Flickering Flame,0,0,0,,Choose?
+Dialogue: 0,0:10:02.14,0:10:04.48,Default,Flickering Flame,0,0,0,,I chose a long time ago.
+Dialogue: 0,0:10:06.33,0:10:14.37,Default,Flickering Flame,0,0,0,,When I left the ground, I chose never \Nto return until I crumble to dust alone.
+Dialogue: 0,0:10:15.58,0:10:19.53,Default,Takimi,0,0,0,,Regardless, you mustn't come out here.
+Dialogue: 0,0:10:20.01,0:10:22.95,Default,Takimi,0,0,0,,Your vessel hasn't stabilized yet.
+Dialogue: 0,0:10:23.82,0:10:27.45,Default,Takimi,0,0,0,,If you push yourself too hard, \Nyou'll die along with her.
+Dialogue: 0,0:10:27.98,0:10:30.42,Default,Takimi,0,0,0,,Go inside the palace for now.
+Dialogue: 0,0:10:30.84,0:10:32.93,Default,Hibari,0,0,0,,That's enough out of you.
+Dialogue: 0,0:10:38.71,0:10:39.63,Default,Koushi,0,0,0,,Hibari!
+Dialogue: 0,0:10:40.70,0:10:45.76,Default,Takimi,0,0,0,,Oh? I thought you had \Nyour hands full with human rebels.
+Dialogue: 0,0:10:46.80,0:10:49.88,Default,Hibari,0,0,0,,And what of you?
+Dialogue: 0,0:10:50.54,0:10:55.48,Default,Hibari,0,0,0,,How dare you spill blood fighting \Nan animal before the Lady Goddess?
+Dialogue: 0,0:10:56.94,0:11:00.06,Default,Hibari,0,0,0,,Don't set foot in the palace \Nuntil that blood is cleansed.
+Dialogue: 0,0:11:01.19,0:11:02.93,Default,Takimi,0,0,0,,I could say the same to you.
+Dialogue: 0,0:11:03.37,0:11:09.35,Default,Takimi,0,0,0,,I hear that Okibi and his servant, \Ntraitors coated in impure filth,
+Dialogue: 0,0:11:09.35,0:11:12.11,Default,Takimi,0,0,0,,have made it into the palace.
+Dialogue: 0,0:11:12.75,0:11:17.59,Default,Takimi,0,0,0,,Surely the Wind Clan bears the blame \Nfor overlooking such trespassers?
+Dialogue: 0,0:11:18.25,0:11:26.81,Default,Hibari,0,0,0,,The {\i1}Water{\i0} Clan kept human "test subjects" \Nin the palace and lost control of them.
+Dialogue: 0,0:11:27.21,0:11:29.88,Default,Hibari,0,0,0,,Throw them out at once.
+Dialogue: 0,0:11:30.46,0:11:36.77,Default,Hibari,0,0,0,,Otherwise, I'll annihilate them down to \Nthe last drop of blood and flake of bone.
+Dialogue: 0,0:11:37.92,0:11:42.32,Default,Flickering Flame,0,0,0,,Stop toying with humans.
+Dialogue: 0,0:11:43.13,0:11:46.24,Default,Flickering Flame,0,0,0,,I'm fed up with all this.
+Dialogue: 0,0:11:47.47,0:11:48.70,Default,Hibari,0,0,0,,Sister.
+Dialogue: 0,0:11:49.60,0:11:54.17,Default,Hibari,0,0,0,,We're out of time. \NPlease return to Lady Tayurahime.
+Dialogue: 0,0:11:55.20,0:12:02.38,Default,Flickering Flame,0,0,0,,Inside that palace, they're preparing \Nto install me on the Lady Goddess's throne.
+Dialogue: 0,0:12:03.07,0:12:06.64,Default,Flickering Flame,0,0,0,,And give me commands that I can't overwrite.
+Dialogue: 0,0:12:07.92,0:12:13.56,Default,Flickering Flame,0,0,0,,I know they have a place \Nto write orders into my head.
+Dialogue: 0,0:12:13.96,0:12:18.72,Default,Hibari,0,0,0,,I don't want any of you to become \Npuppets of the divine clans, sister.
+Dialogue: 0,0:12:19.28,0:12:21.55,Default,Hibari,0,0,0,,I want you to be free.
+Dialogue: 0,0:12:22.01,0:12:26.07,Default,Hibari,0,0,0,,I won't let anyone criticize \Nyour choice, no matter what it is.
+Dialogue: 0,0:12:27.81,0:12:35.09,Default,Flickering Flame,0,0,0,,Then return this girl vessel \Nand those two to their city.
+Dialogue: 0,0:12:36.33,0:12:38.29,Default,Flickering Flame,0,0,0,,I'll decide after that.
+Dialogue: 0,0:12:39.35,0:12:42.63,Default,Hibari,0,0,0,,Please discard needless \Nattachments to humans for now.
+Dialogue: 0,0:12:43.16,0:12:48.05,Default,Hibari,0,0,0,,Some of them are trying to hunt you, sister.
+Dialogue: 0,0:13:04.33,0:13:06.24,Default,Flickering Flame,0,0,0,,Leave them out of this.
+Dialogue: 0,0:13:07.61,0:13:14.63,Default,Flickering Flame,0,0,0,,Stop getting Koushi and Hinako involved.
+Dialogue: 0,0:13:24.87,0:13:25.55,Default,Koushi,0,0,0,,Hinako!
+Dialogue: 0,0:13:35.77,0:13:37.73,Default,Koushi,0,0,0,,Hinako. Hinako!
+Dialogue: 0,0:13:47.47,0:13:50.45,Default,Takimi,0,0,0,,Test subject, hold still!
+Dialogue: 0,0:13:50.78,0:13:52.52,Default,Koushi,0,0,0,,Get your hands off Hinako!
+Dialogue: 0,0:13:52.52,0:13:54.45,Default,Koushi,0,0,0,,Stop!
+Dialogue: 0,0:13:59.63,0:14:00.29,Default,Roroku,0,0,0,,Mizore!
+Dialogue: 0,0:14:41.49,0:14:42.21,Default,Koushi,0,0,0,,Hinako!
+Dialogue: 0,0:15:31.05,0:15:32.14,Default,Koushi,0,0,0,,Roroku!
+Dialogue: 0,0:15:37.52,0:15:38.69,Default,Roroku,0,0,0,,Damn.
+Dialogue: 0,0:15:55.02,0:15:56.45,Default,Takimi,0,0,0,,I see.
+Dialogue: 0,0:15:56.95,0:16:03.44,Default,Takimi,0,0,0,,You aren't... compatible.
+Dialogue: 0,0:16:03.96,0:16:06.00,Default,Takimi,0,0,0,,What a shame.
+Dialogue: 0,0:16:10.27,0:16:12.86,Default,Roroku,0,0,0,,These guys just don't know\N when to stay dead.
+Dialogue: 0,0:16:13.50,0:16:15.74,Default,Roroku,0,0,0,,I'd rather fight a pack of fiends.
+Dialogue: 0,0:16:17.26,0:16:18.60,Default,Roroku,0,0,0,,Sorry I'm late.
+Dialogue: 0,0:16:19.25,0:16:22.60,Default,Roroku,0,0,0,,I tussled with spider \Nremnants on the old road,
+Dialogue: 0,0:16:23.11,0:16:24.65,Default,Roroku,0,0,0,,and that ate up time.
+Dialogue: 0,0:16:36.63,0:16:38.41,Default,Roroku,0,0,0,,I don't believe it.
+Dialogue: 0,0:16:39.02,0:16:41.63,Default,Roroku,0,0,0,,So they made the girl\N into their vessel, huh?
+Dialogue: 0,0:16:44.54,0:16:45.37,Default,Roroku,0,0,0,,Koushi.
+Dialogue: 0,0:16:46.05,0:16:50.21,Default,Roroku,0,0,0,,I'll deliver the petition\N to the Lady Goddess.
+Dialogue: 0,0:16:50.84,0:16:56.55,Default,Roroku,0,0,0,,You need to take your sister \Nand the girl home. Got that?
+Dialogue: 0,0:17:36.65,0:17:37.87,Default,Roroku,0,0,0,,Akira.
+Dialogue: 0,0:17:38.59,0:17:41.48,Default,Roroku,0,0,0,,This was supposed to be your job.
+Dialogue: 0,0:17:42.29,0:17:45.17,Default,Roroku,0,0,0,,Akira, where are you?
+Dialogue: 0,0:18:46.71,0:18:55.42,Default,Kouhachi,0,0,0,,To think the Water and Wind Clans would \Nlet a filthy human get this far. Deplorable.
+Dialogue: 0,0:19:03.34,0:19:09.85,Default,Kouhachi,0,0,0,,No human may approach the palace, \Nlet alone the Lady Goddess.
+Dialogue: 0,0:19:11.23,0:19:12.52,Default,Koushi,0,0,0,,No...
+Dialogue: 0,0:19:26.46,0:19:31.32,Default,Kouhachi,0,0,0,,What can a wounded lesser animal do?
+Dialogue: 0,0:19:52.01,0:19:55.40,Default,Kouhachi,0,0,0,,Lady Goddess... Tayurahime...
+Dialogue: 0,0:20:24.93,0:20:29.68,Default,Yuoshichi,0,0,0,,At last. I finally managed it.
+Dialogue: 0,0:20:30.46,0:20:32.23,Default,Kouhachi,0,0,0,,Filthy human.
+Dialogue: 0,0:20:32.69,0:20:37.19,Default,Kouhachi,0,0,0,,Have you any notion what you've done?
+Dialogue: 0,0:20:37.19,0:20:39.68,Default,Kouhachi,0,0,0,,Curse you!
+Dialogue: 0,0:20:39.68,0:20:41.62,Default,Kouhachi,0,0,0,,I'll rip you apart!
+Dialogue: 0,0:20:55.24,0:20:56.79,Default,Butler,0,0,0,,Master Yuoshichi!
+Dialogue: 0,0:20:57.29,0:20:59.79,Default,Kouhachi,0,0,0,,This can't be. But...
+Dialogue: 0,0:21:00.92,0:21:03.35,Default,Kouhachi,0,0,0,,{\i1}That{\i0} Lady Goddess is...
+Dialogue: 0,0:22:02.67,0:22:04.70,Default,Yuoshichi,0,0,0,,One more.
+Dialogue: 0,0:22:04.99,0:22:09.53,Default,Yuoshichi,0,0,0,,If I crush one more, \Nthe divine clans' rule will end.
+Dialogue: 0,0:22:10.70,0:22:15.80,Default,Yuoshichi,0,0,0,,And that last one must be in there.
+Dialogue: 0,0:23:50.01,0:23:52.26,Default,Text,0,0,0,,{\bord2\shad0\b1\blur3\fscx95\fnTimes New Roman\an8\3c&H3A3A3C&\pos(548,264)}Next Episode
+Dialogue: 1,0:23:50.01,0:23:52.26,Default,Text,0,0,0,,{\bord0.3\shad0\b1\blur0.3\fscx95\fnTimes New Roman\an8\pos(548,264)}Next Episode
+Dialogue: 0,0:23:56.85,0:24:00.02,Default,Text,0,0,0,,{\bord2\shad0\b1\blur3\fscx95\fs32\fnTimes New Roman\an8\3c&H3A3A3C&\1c&H3A3A3C&\pos(320,120)}Heavenly Beast
+Dialogue: 1,0:23:56.85,0:24:00.02,Default,Text,0,0,0,,{\bord0.3\shad0\b1\blur0.3\fs32\fscx95\fnTimes New Roman\an8\pos(320,120)}Heavenly Beast
+

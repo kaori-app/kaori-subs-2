@@ -1,0 +1,300 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.30,0:00:04.53,Main,BELLE,0000,0000,0000,,Why...?
+Dialogue: 0,0:00:10.13,0:00:14.21,Main,SIAN,0000,0000,0000,,This is my final responsibility \Nas your Enola.
+Dialogue: 0,0:00:14.21,0:00:15.48,Main,SIAN,0000,0000,0000,,What're you waiting for, Belle?!
+Dialogue: 0,0:00:18.34,0:00:19.84,Main,BELLE,0000,0000,0000,,Why?!
+Dialogue: 0,0:00:21.47,0:00:27.02,Main,Text,0000,0000,0000,,{\fad(780,1)\an8\fnGeorgia\b1\shad0\c&HF4FDFD&\3c&HB28258&\blur4}Bye Bye,
+Dialogue: 1,0:00:22.93,0:00:27.02,Main,Text,0000,0000,0000,,{\fad(360,1)\an8\fnGeorgia\b1\shad0\c&HF4FDFD&\3c&HB28258&\t(860,1360,\c&H030301&\3c&HD7C4A3&)\blur4}Bye Bye,\NEarth
+Dialogue: 0,0:00:29.48,0:00:32.36,Main,Text,0000,0000,0000,,{\fad(360,1)\shad0\fnGeorgia\fs20\pos(322,308.667)\blur2\c&HF9F4E5&\3c&H70704E&}Lake Chaser
+Dialogue: 0,0:00:36.35,0:00:39.05,Main,MERCHANT,0000,0000,0000,,What's all the fuss about?
+Dialogue: 0,0:00:39.58,0:00:46.01,Main,MERCHANT,0000,0000,0000,,There's no festival, and they're \Nnot trying a criminal either.
+Dialogue: 0,0:00:46.01,0:00:50.79,Main,FIREFLY A,0000,0000,0000,,See, the river rose and a seed\Nfrom the sea washed in.
+Dialogue: 0,0:00:51.12,0:00:52.28,Main,MERCHANT,0000,0000,0000,,Oh yeah?
+Dialogue: 0,0:00:52.28,0:00:56.30,Main,FIREFLY B,0000,0000,0000,,Now it's bloomin' in the lake \Nand spreadin' poison everywhere.
+Dialogue: 0,0:00:56.30,0:00:58.18,Main,MERCHANT,0000,0000,0000,,A fish flower is poisoning the lake?
+Dialogue: 0,0:00:58.18,0:00:59.63,Main,FIREFLY C,0000,0000,0000,,With salt. Salt water.
+Dialogue: 0,0:00:59.63,0:01:03.09,Main,FIREFLY C,0000,0000,0000,,Must be tryin' to convert the fresh water.
+Dialogue: 0,0:01:03.09,0:01:05.86,Main,FIREFLY B,0000,0000,0000,,Just look at the young bulls.
+Dialogue: 0,0:01:05.86,0:01:07.86,Main,FIREFLY B,0000,0000,0000,,It already got one of 'em.
+Dialogue: 0,0:01:08.16,0:01:12.81,Main,FIREFLY A,0000,0000,0000,,So the mice decided to ask a nomad for help.
+Dialogue: 0,0:01:13.85,0:01:16.12,Main - Top,MERCHANTS,0000,0000,0000,,A nomad, eh? Then your worries are over!
+Dialogue: 0,0:01:14.07,0:01:17.99,Main,Text,0000,0000,0000,,{\fad(520,1)\shad0\fnGeorgia\fs14\pos(320,290)\blur1\bord2\c&H101210&\3c&HD4DCDA&}Nomad\N{\fs20}One who travels
+Dialogue: 0,0:01:16.12,0:01:21.80,Main - Top,FIREFLY A,0000,0000,0000,,Except the nomad's got this girl \Nwho lives with him, and he sent {\i1}her{\i0}.
+Dialogue: 0,0:01:22.49,0:01:23.45,Main,MERCHANT,0000,0000,0000,,A girl?
+Dialogue: 0,0:01:23.74,0:01:26.71,Main,FIREFLY B,0000,0000,0000,,I hear strange rumors about her.
+Dialogue: 0,0:01:26.71,0:01:32.38,Main,FIREFLY B,0000,0000,0000,,They say she got herself kicked out \Nof Park City for stirrin' up trouble.
+Dialogue: 0,0:01:32.38,0:01:36.52,Main,FIREFLY B,0000,0000,0000,,And that's not all. \NNo one can take their eyes off her.
+Dialogue: 0,0:01:36.52,0:01:38.13,Main,FIREFLY B,0000,0000,0000,,After all...
+Dialogue: 0,0:01:38.42,0:01:39.64,Main,CROWD,0000,0000,0000,,Never seen that before.
+Dialogue: 0,0:01:39.64,0:01:40.71,Main,CROWD,0000,0000,0000,,Where's she from?
+Dialogue: 0,0:01:40.71,0:01:42.46,Main,BELLE,0000,0000,0000,,Looks like a full house.
+Dialogue: 0,0:01:42.46,0:01:43.51,Main,CROWD,0000,0000,0000,,What is {\i1}that{\i0}?
+Dialogue: 0,0:01:42.46,0:01:43.82,Main - Top,CROWD,0000,0000,0000,,Gives me the creeps.
+Dialogue: 0,0:01:43.51,0:01:45.59,Main,CROWD,0000,0000,0000,,No ears, no horns...
+Dialogue: 0,0:01:45.59,0:01:46.91,Main,CROWD,0000,0000,0000,,What is she?
+Dialogue: 0,0:01:46.91,0:01:48.63,Main,CROWD,0000,0000,0000,,I've never heard of such a tribe.
+Dialogue: 0,0:01:48.63,0:01:51.18,Main,CROWD,0000,0000,0000,,She doesn't have a hair on her body!
+Dialogue: 0,0:01:51.18,0:01:52.90,Main,CROWD,0000,0000,0000,,She doesn't have {\i1}anything{\i0}.
+Dialogue: 0,0:01:52.90,0:01:53.93,Main,CROWD,0000,0000,0000,,What a weirdo.
+Dialogue: 0,0:01:53.93,0:01:55.24,Main,MERCHANT,0000,0000,0000,,She's featureless...
+Dialogue: 0,0:01:56.90,0:01:59.43,Main,BELLE,0000,0000,0000,,The same old thing, huh?
+Dialogue: 0,0:01:59.43,0:02:01.08,Main,CROWD,0000,0000,0000,,What a strange species.
+Dialogue: 0,0:02:01.08,0:02:02.54,Main,CROWD,0000,0000,0000,,Where did she come from?
+Dialogue: 0,0:02:02.54,0:02:03.52,Main,BELLE,0000,0000,0000,,One day...
+Dialogue: 0,0:02:04.07,0:02:07.48,Main,BELLE,0000,0000,0000,,Belle Lablac! That's my name.
+Dialogue: 0,0:02:07.89,0:02:12.04,Main,BELLE,0000,0000,0000,,I'm here on orders\Nfrom my master, Sian Lablac.
+Dialogue: 0,0:02:12.43,0:02:15.51,Main,JA,0000,0000,0000,,Thank you for coming, Lady Belle.
+Dialogue: 0,0:02:15.85,0:02:19.64,Main,JA,0000,0000,0000,,I am the arbiter of Weather Wheel Tower.
+Dialogue: 0,0:02:19.64,0:02:21.02,Main,BELLE,0000,0000,0000,,Nice to meet you.
+Dialogue: 0,0:02:21.02,0:02:23.79,Main,BELLE,0000,0000,0000,,So, where's my opponent?
+Dialogue: 0,0:02:23.79,0:02:25.09,Main,JA,0000,0000,0000,,Over there.
+Dialogue: 0,0:02:25.50,0:02:28.00,Main,JA,0000,0000,0000,,Its many arms are thicker than tree trunks.
+Dialogue: 0,0:02:28.00,0:02:31.21,Main,JA,0000,0000,0000,,Its bright red body deflects \Nswords and spears.
+Dialogue: 0,0:02:31.21,0:02:34.47,Main,JA,0000,0000,0000,,Its mouth breathes inky poison.
+Dialogue: 0,0:02:34.47,0:02:38.15,Main,BELLE,0000,0000,0000,,My master said it was probably a negroni.
+Dialogue: 0,0:02:38.53,0:02:42.49,Main,BELLE,0000,0000,0000,,Granted, I won't know \Nfor sure till I see it for myself.
+Dialogue: 0,0:02:43.12,0:02:44.98,Main,JA,0000,0000,0000,,So you'll slay it?
+Dialogue: 0,0:02:44.98,0:02:48.97,Main,BELLE,0000,0000,0000,,Flower flesh is my favorite food.\NI don't care what kind.
+Dialogue: 0,0:02:50.06,0:02:53.22,Main,BELLE,0000,0000,0000,,Relax. I promise I'll take it down.
+Dialogue: 0,0:02:54.32,0:02:56.01,Main,CROWD,0000,0000,0000,,How beastly...
+Dialogue: 0,0:02:56.62,0:03:01.13,Main,BELLE,0000,0000,0000,,Tch. So I'm a barbarian just \N'cause I only eat grass and fruit?
+Dialogue: 0,0:03:05.52,0:03:07.72,Main,JA,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:03:07.72,0:03:09.83,Main,BELLE,0000,0000,0000,,Making myself lighter.
+Dialogue: 0,0:03:09.83,0:03:10.68,Main,CROWD,0000,0000,0000,,I don't believe it!
+Dialogue: 0,0:03:11.19,0:03:12.69,Main,CROWD,0000,0000,0000,,She's totally featureless!
+Dialogue: 0,0:03:48.71,0:03:50.75,Main,BELLE,0000,0000,0000,,Move it. Coming through.
+Dialogue: 0,0:03:51.65,0:03:53.81,Main,BELLE,0000,0000,0000,,The water's still cold.
+Dialogue: 0,0:03:56.96,0:03:59.15,Main,BELLE,0000,0000,0000,,It's a negroni all right.
+Dialogue: 0,0:03:59.89,0:04:02.01,Main,BELLE,0000,0000,0000,,Though it's awfully big for one.
+Dialogue: 0,0:04:04.06,0:04:06.16,Main,BELLE,0000,0000,0000,,You're up, partner.
+Dialogue: 0,0:04:33.36,0:04:35.19,Main,BELLE,0000,0000,0000,,Sing, Runding!
+Dialogue: 0,0:05:19.60,0:05:20.50,Main,CROWD,0000,0000,0000,,Run!
+Dialogue: 0,0:05:45.87,0:05:47.49,Main - Italics,BELLE,0000,0000,0000,,I smell salt water.
+Dialogue: 0,0:05:53.43,0:05:54.40,Main,BELLE,0000,0000,0000,,Crap!
+Dialogue: 0,0:05:54.40,0:05:55.37,Main,CROWD,0000,0000,0000,,Salt water!
+Dialogue: 0,0:05:55.37,0:05:56.42,Main,CROWD,0000,0000,0000,,Oh no!
+Dialogue: 0,0:05:55.52,0:05:56.58,Main - Top,CROWD,0000,0000,0000,,Save the food!
+Dialogue: 0,0:05:56.58,0:05:57.30,Main,CROWD,0000,0000,0000,,This is so bad!
+Dialogue: 0,0:05:57.30,0:05:58.19,Main,CROWD,0000,0000,0000,,Get it out of here!
+Dialogue: 0,0:05:58.19,0:05:59.31,Main,CROWD,0000,0000,0000,,What a disaster!
+Dialogue: 0,0:05:58.19,0:05:59.31,Main - Top,CROWD,0000,0000,0000,,It'll all be ruined!
+Dialogue: 0,0:05:59.63,0:06:00.83,Main,BELLE,0000,0000,0000,,If this keeps up...
+Dialogue: 0,0:06:09.54,0:06:14.09,Main,BELLE,0000,0000,0000,,Hey, why did you come here?
+Dialogue: 0,0:06:14.09,0:06:17.08,Main,BELLE,0000,0000,0000,,Don't you have a home?
+Dialogue: 0,0:06:25.69,0:06:28.72,Main - Italics,NEGRONI,0000,0000,0000,,Want go home... The sea...
+Dialogue: 0,0:06:28.72,0:06:30.53,Main,BELLE,0000,0000,0000,,Why don't you?
+Dialogue: 0,0:06:31.09,0:06:33.30,Main - Italics,NEGRONI,0000,0000,0000,,Can't get back now...
+Dialogue: 0,0:06:34.64,0:06:36.63,Main - Italics,NEGRONI,0000,0000,0000,,Die here...
+Dialogue: 0,0:06:37.24,0:06:40.01,Main - Italics,NEGRONI,0000,0000,0000,,Spread seeds...
+Dialogue: 0,0:06:44.44,0:06:45.83,Main,BELLE,0000,0000,0000,,Sorry.
+Dialogue: 0,0:07:24.48,0:07:27.81,Main,JA,0000,0000,0000,,Th-Thank you so much!
+Dialogue: 0,0:07:27.81,0:07:32.33,Main,JA,0000,0000,0000,,We'll deliver your reward\N to your house later.
+Dialogue: 0,0:07:32.89,0:07:37.71,Main,BELLE,0000,0000,0000,,Mind if I take this seed and that arm?
+Dialogue: 0,0:07:37.71,0:07:40.86,Main,JA,0000,0000,0000,,What do you want them for?
+Dialogue: 0,0:07:40.86,0:07:45.33,Main,BELLE,0000,0000,0000,,Like I said, flower flesh is my favorite.
+Dialogue: 0,0:07:46.62,0:07:47.67,Main,CROWD,0000,0000,0000,,I don't believe it...
+Dialogue: 0,0:07:48.84,0:07:50.43,Main,CROWD,0000,0000,0000,,How beastly.
+Dialogue: 0,0:08:05.75,0:08:10.30,Main,BELLE,0000,0000,0000,,They'll probably smash every last seed.
+Dialogue: 0,0:08:16.73,0:08:21.14,Main,BELLE,0000,0000,0000,,If I ever have to fight on that side,
+Dialogue: 0,0:08:22.89,0:08:24.19,Main,BELLE,0000,0000,0000,,then...
+Dialogue: 0,0:08:41.88,0:08:43.55,Main,BELLE,0000,0000,0000,,I'm home, Master.
+Dialogue: 0,0:08:44.10,0:08:45.51,Main,SIAN,0000,0000,0000,,Good work.
+Dialogue: 0,0:08:47.81,0:08:48.98,Main,BELLE,0000,0000,0000,,Sian...
+Dialogue: 0,0:08:54.31,0:08:56.64,Main - Italics,BELLE,0000,0000,0000,,Why does he bother doing that?
+Dialogue: 0,0:08:56.64,0:08:58.87,Main - Italics,BELLE,0000,0000,0000,,He could just use magic.
+Dialogue: 0,0:08:58.87,0:09:00.79,Main - Italics,BELLE,0000,0000,0000,,Same goes for that tussle today.
+Dialogue: 0,0:09:00.79,0:09:05.70,Main - Italics,BELLE,0000,0000,0000,,I didn't have to do it. \NSian would've done a better job.
+Dialogue: 0,0:09:07.77,0:09:09.20,Main,BELLE,0000,0000,0000,,There we are.
+Dialogue: 0,0:09:13.05,0:09:14.49,Main,SIAN,0000,0000,0000,,What is that?
+Dialogue: 0,0:09:14.49,0:09:15.95,Main,BELLE,0000,0000,0000,,Spoils of war!
+Dialogue: 0,0:09:16.71,0:09:20.21,Main,SIAN,0000,0000,0000,,Well struck. You cleaved it cleanly.
+Dialogue: 0,0:09:21.24,0:09:24.12,Main,SIAN,0000,0000,0000,,But you could still bring out a sharper edge.
+Dialogue: 0,0:09:24.12,0:09:26.12,Main,BELLE,0000,0000,0000,,I wanted to see what this thing could do.
+Dialogue: 0,0:09:26.12,0:09:28.68,Main,SIAN,0000,0000,0000,,Learn to unleash your sword's \Nbest in a single strike.
+Dialogue: 0,0:09:29.07,0:09:31.39,Main,SIAN,0000,0000,0000,,Now then, what will you do with this?
+Dialogue: 0,0:09:31.39,0:09:34.63,Main,BELLE,0000,0000,0000,,Eat it, just like any other fish flower.
+Dialogue: 0,0:09:35.69,0:09:38.92,Main,SIAN,0000,0000,0000,,I suppose eating is the best way \Nto mourn the dead.
+Dialogue: 0,0:09:42.17,0:09:45.83,Main,SIAN,0000,0000,0000,,There's more to negronis than their flesh.\NTheir leather is tough, too.
+Dialogue: 0,0:09:46.22,0:09:48.79,Main,BELLE,0000,0000,0000,,Maybe I'll try making shoes, then.
+Dialogue: 0,0:09:51.97,0:09:53.43,Main,BELLE,0000,0000,0000,,There you go again.
+Dialogue: 0,0:09:55.35,0:09:56.38,Main,SIAN,0000,0000,0000,,Delicious.
+Dialogue: 0,0:09:56.38,0:09:58.06,Main,BELLE,0000,0000,0000,,You're ruining it.
+Dialogue: 0,0:09:58.06,0:10:00.12,Main,SIAN,0000,0000,0000,,It's called being a connoisseur.
+Dialogue: 0,0:10:00.12,0:10:03.84,Main,BELLE,0000,0000,0000,,If you care that much about flavor,\N why don't you cook for yourself?
+Dialogue: 0,0:10:04.75,0:10:07.09,Main,BELLE,0000,0000,0000,,Come on, that was a joke!
+Dialogue: 0,0:10:08.85,0:10:09.82,Main,SIAN,0000,0000,0000,,Delicious.
+Dialogue: 0,0:10:12.49,0:10:13.94,Main,BELLE,0000,0000,0000,,Hey, Master.
+Dialogue: 0,0:10:13.94,0:10:17.02,Main,BELLE,0000,0000,0000,,Why do you think this negroni left the sea?
+Dialogue: 0,0:10:17.02,0:10:20.44,Main,SIAN,0000,0000,0000,,Who knows? Perhaps it grew \Nunhappy with life there.
+Dialogue: 0,0:10:20.79,0:10:23.46,Main,BELLE,0000,0000,0000,,It wanted to go back.
+Dialogue: 0,0:10:23.46,0:10:27.21,Main,SIAN,0000,0000,0000,,It was trying to do its duty as a flower.
+Dialogue: 0,0:10:27.21,0:10:30.02,Main,SIAN,0000,0000,0000,,The duty of one who spreads seeds.
+Dialogue: 0,0:10:30.02,0:10:31.17,Main,BELLE,0000,0000,0000,,Duty?
+Dialogue: 0,0:10:31.56,0:10:33.26,Main,SIAN,0000,0000,0000,,Flowers aren't alone.
+Dialogue: 0,0:10:33.26,0:10:38.13,Main,SIAN,0000,0000,0000,,Everything in this world tries \Nto intermingle with everything else.
+Dialogue: 0,0:11:12.81,0:11:16.21,Main,BELLE,0000,0000,0000,,They were all afraid of me.
+Dialogue: 0,0:11:16.56,0:11:19.85,Main,BELLE,0000,0000,0000,,You'd have done a better job\N if you'd gone instead.
+Dialogue: 0,0:11:19.85,0:11:23.18,Main,SIAN,0000,0000,0000,,What could I teach a fish?
+Dialogue: 0,0:11:23.56,0:11:28.15,Main,BELLE,0000,0000,0000,,You're so narrow-minded. Why won't you use \Nyour skills for anything but teaching?
+Dialogue: 0,0:11:28.15,0:11:31.57,Main - Top,SIAN,0000,0000,0000,,That is my role as an Enola.
+Dialogue: 0,0:11:28.74,0:11:32.50,Main,Text,0000,0000,0000,,{\fad(380,420)\shad0\fnGeorgia\fs14\blur1\bord2\c&H101210&\3c&HC6CDCF&\pos(520.667,292)}Enola\N{\fs20}An instructor
+Dialogue: 0,0:11:32.06,0:11:35.38,Main - Top,BELLE,0000,0000,0000,,We won't be able to stay here long either.
+Dialogue: 0,0:11:35.75,0:11:38.05,Main,SIAN,0000,0000,0000,,Shall we go ahead and move, then?
+Dialogue: 0,0:11:38.05,0:11:42.70,Main,SIAN,0000,0000,0000,,There are still plenty of places \Nin this country you haven't seen.
+Dialogue: 0,0:11:43.37,0:11:46.53,Main,BELLE,0000,0000,0000,,Will we find people like me there?
+Dialogue: 0,0:11:46.90,0:11:47.49,Main,SIAN,0000,0000,0000,,No.
+Dialogue: 0,0:11:48.73,0:11:53.67,Main,SIAN,0000,0000,0000,,I've never met anyone like you\N on my previous visits.
+Dialogue: 0,0:11:54.12,0:11:56.15,Main - Top,BELLE,0000,0000,0000,,If we keep going on like this,
+Dialogue: 0,0:11:56.15,0:11:59.63,Main - Top,BELLE,0000,0000,0000,,the Army of Insatiable Emptiness \Nwill take me sooner or later.
+Dialogue: 0,0:11:57.25,0:12:01.80,Main,Text,0000,0000,0000,,{\fad(400,440)\shad0\fnGeorgia\fs16\blur1\bord2\c&H101210&\3c&HC6CDCF&\pos(514.667,305)}Army of Insatiable Emptiness
+Dialogue: 0,0:11:59.63,0:12:03.14,Main - Top,SIAN,0000,0000,0000,,Do not speak of them.\NYou have no idea what they're like.
+Dialogue: 0,0:12:03.44,0:12:06.33,Main,BELLE,0000,0000,0000,,I know what you've taught me.
+Dialogue: 0,0:12:06.33,0:12:09.59,Main,BELLE,0000,0000,0000,,They're people who can't enjoy \Nthe world anymore, right?
+Dialogue: 0,0:12:09.93,0:12:14.05,Main,BELLE,0000,0000,0000,,I'll be done for if they ever \Ncatch me. I'm sure of it.
+Dialogue: 0,0:12:14.44,0:12:19.04,Main,BELLE,0000,0000,0000,,Where can I go to meet people like me?
+Dialogue: 0,0:12:19.04,0:12:22.04,Main,BELLE,0000,0000,0000,,I want to intermingle with the world too.
+Dialogue: 0,0:12:22.04,0:12:24.54,Main,BELLE,0000,0000,0000,,Living like this hurts.
+Dialogue: 0,0:12:25.06,0:12:30.00,Main,SIAN,0000,0000,0000,,I'd call that feeling inside you homesickness.
+Dialogue: 0,0:12:30.36,0:12:33.13,Main,BELLE,0000,0000,0000,,Homesickness? What's that?
+Dialogue: 0,0:12:33.13,0:12:34.78,Main,SIAN,0000,0000,0000,,Well...
+Dialogue: 0,0:12:35.17,0:12:39.66,Main,SIAN,0000,0000,0000,,It can be love of your hometown, \Nlonging for utopia,
+Dialogue: 0,0:12:39.66,0:12:46.73,Main,SIAN,0000,0000,0000,,or the painful inability to love \Nyourself and where you are.
+Dialogue: 0,0:12:46.73,0:12:50.96,Main,BELLE,0000,0000,0000,,Then teach me how to cure my homesickness.
+Dialogue: 0,0:12:50.96,0:12:53.56,Main,BELLE,0000,0000,0000,,I don't have a home.
+Dialogue: 0,0:12:53.56,0:12:55.68,Main,SIAN,0000,0000,0000,,In that case, why not go on a journey?
+Dialogue: 0,0:13:01.57,0:13:02.86,Main,SIAN,0000,0000,0000,,Listen to me, Belle.
+Dialogue: 0,0:13:03.67,0:13:08.59,Main,Text,0000,0000,0000,,{\fad(380,420)\shad0\fnGeorgia\fs14\blur1\bord2\c&H101210&\3c&HC6CDCF&\pos(193.667,292)}Schwert Land\N{\fs20}Country of Swords
+Dialogue: 0,0:13:03.80,0:13:07.88,Main - Top,SIAN,0000,0000,0000,,There isn't a soul like you in Schwert Land.
+Dialogue: 0,0:13:07.88,0:13:11.21,Main - Top,SIAN,0000,0000,0000,,But if you journey forth \Nand travel the world,
+Dialogue: 0,0:13:11.21,0:13:15.50,Main - Top,SIAN,0000,0000,0000,,you may be able to find \Na world that's truly yours.
+Dialogue: 0,0:13:15.62,0:13:19.88,Main - Top,Text,0000,0000,0000,,{\fad(400,480)\shad0\fnGeorgia\fs18\blur1\bord2\c&H101210&\3c&HC6CDCF&\pos(150,273)}Park City
+Dialogue: 0,0:13:15.83,0:13:19.31,Main - Top,SIAN,0000,0000,0000,,Go to Park City and undergo \Nthe trials to become a nomad.
+Dialogue: 0,0:13:20.02,0:13:22.95,Main,SIAN,0000,0000,0000,,I know you can do it.
+Dialogue: 0,0:13:23.30,0:13:27.04,Main,SIAN,0000,0000,0000,,After all, you are {\i1}my{\i0} student.
+Dialogue: 0,0:13:39.30,0:13:42.90,Main,BELLE,0000,0000,0000,,Where did that come from?
+Dialogue: 0,0:13:43.54,0:13:47.88,Flashback,SIAN,0000,0000,0000,,Traveling means putting your \Nentire being on the line.
+Dialogue: 0,0:13:47.88,0:13:50.28,Flashback,SIAN,0000,0000,0000,,No one can help you.
+Dialogue: 0,0:13:50.62,0:13:54.77,Flashback,SIAN,0000,0000,0000,,I may be your Enola, but I cannot become you,
+Dialogue: 0,0:13:54.77,0:13:57.80,Flashback,SIAN,0000,0000,0000,,just like you cannot become me.
+Dialogue: 0,0:13:58.38,0:14:03.34,Main,BELLE,0000,0000,0000,,I know. Our life together\N has to an end someday,
+Dialogue: 0,0:14:03.73,0:14:07.29,Main,BELLE,0000,0000,0000,,and that will be the beginning...
+Dialogue: 0,0:14:07.64,0:14:11.62,Flashback,SIAN,0000,0000,0000,,It's your decision to make. Don't rush it.
+Dialogue: 0,0:14:17.11,0:14:18.98,Main,BELLE,0000,0000,0000,,A world of my own...
+Dialogue: 0,0:14:25.32,0:14:26.71,Main,BELLE,0000,0000,0000,,Runding?
+Dialogue: 0,0:14:37.74,0:14:39.71,Flashback,BEASTS,0000,0000,0000,,Who's that girl?
+Dialogue: 0,0:14:39.71,0:14:41.72,Flashback,BEASTS,0000,0000,0000,,They say she was born from a stone.
+Dialogue: 0,0:14:41.72,0:14:43.30,Flashback,BEASTS,0000,0000,0000,,Seriously?
+Dialogue: 0,0:14:43.30,0:14:45.13,Flashback,BEASTS,0000,0000,0000,,She gives me the creeps.
+Dialogue: 0,0:14:45.13,0:14:47.02,Flashback,BEASTS,0000,0000,0000,,She really is awful!
+Dialogue: 0,0:14:46.18,0:14:48.34,Flashback - Top,BEASTS,0000,0000,0000,,She doesn't even have ears or a tail.
+Dialogue: 0,0:14:48.34,0:14:49.62,Flashback,BEASTS,0000,0000,0000,,She's featureless.
+Dialogue: 0,0:14:49.62,0:14:50.67,Flashback,BEASTS,0000,0000,0000,,Featureless!
+Dialogue: 0,0:14:50.67,0:14:52.68,Flashback,BEASTS,0000,0000,0000,,Did you hear someone took her in?
+Dialogue: 0,0:14:52.53,0:14:54.70,Flashback - Top,BEASTS,0000,0000,0000,,There must be something wrong with her.
+Dialogue: 0,0:14:52.68,0:14:53.59,Flashback,BEASTS,0000,0000,0000,,The stonecutter did.
+Dialogue: 0,0:14:53.59,0:14:54.70,Flashback,BEASTS,0000,0000,0000,,Who'd want a kid like her?
+Dialogue: 0,0:14:54.70,0:14:55.29,Flashback,BEASTS,0000,0000,0000,,Beats me.
+Dialogue: 0,0:14:59.69,0:15:00.54,Flashback,BEASTS,0000,0000,0000,,You okay?
+Dialogue: 0,0:15:00.24,0:15:01.55,Flashback - Top,BEASTS,0000,0000,0000,,Why's she so strong?
+Dialogue: 0,0:15:55.74,0:15:59.25,Flashback,BELLE,0000,0000,0000,,I found a friend...
+Dialogue: 0,0:16:08.57,0:16:09.40,Flashback,GUARD A,0000,0000,0000,,Who's there?!
+Dialogue: 0,0:16:09.40,0:16:10.25,Flashback,GUARD B,0000,0000,0000,,Hey, wait!
+Dialogue: 0,0:16:10.25,0:16:11.06,Flashback,GUARDS,0000,0000,0000,,Halt!
+Dialogue: 0,0:16:11.06,0:16:12.31,Flashback,GUARDS,0000,0000,0000,,To arms!
+Dialogue: 0,0:16:25.15,0:16:27.32,Flashback - Top + Italics,RUNDING,0000,0000,0000,,Durchbohren Sie die Welt.
+Dialogue: 0,0:16:28.46,0:16:29.68,Flashback,KIR,0000,0000,0000,,You won't escape!
+Dialogue: 0,0:16:31.07,0:16:33.55,Flashback - Top + Italics,RUNDING,0000,0000,0000,,Pierce the world!
+Dialogue: 0,0:16:31.40,0:16:33.57,Main,Text,0000,0000,0000,,{\fad(310,1)\shad0\fnGeorgia\fs12\bord1\c&H101210&\3c&HFFFFFF&\pos(446,292.333)}Durchbohren Sie die Welt\N{\fs22\bord1\shad2\c&H8380DD&\3c&HFAF5FE&\4c&H6260AC&}P{\c&H7F7ADD&}i{\c&H5A4EC0&}e{\c&H5048A8&}r{\c&H3B3A72&}c{\c&H272861&}e {\c&H02090F&}the {\c&H272861&}W{\c&H5048A8&}or{\c&HA7A3DD&}l{\c&H5048A8&}d
+Dialogue: 0,0:16:50.06,0:16:51.71,Flashback,GAFF,0000,0000,0000,,Why did you do this?
+Dialogue: 0,0:16:53.39,0:16:54.97,Flashback,BELLE,0000,0000,0000,,My friend...
+Dialogue: 0,0:16:54.97,0:16:57.40,Flashback,GAFF,0000,0000,0000,,Is it because you wanted that sword?
+Dialogue: 0,0:17:24.58,0:17:28.10,Main,BELLE,0000,0000,0000,,Oh, so you understand.
+Dialogue: 0,0:17:38.59,0:17:40.74,Main,JA,0000,0000,0000,,Well, if you'll excuse us...
+Dialogue: 0,0:17:43.55,0:17:45.21,Main - Italics,BELLE,0000,0000,0000,,It's fine.
+Dialogue: 0,0:17:45.21,0:17:49.61,Main - Italics,BELLE,0000,0000,0000,,I won't blame anyone for my loneliness.
+Dialogue: 0,0:17:50.86,0:17:54.12,Main,SIAN,0000,0000,0000,,We won't have to worry \Nabout food for a while.
+Dialogue: 0,0:17:55.26,0:17:57.58,Main,BELLE,0000,0000,0000,,We need to talk, Sian.
+Dialogue: 0,0:17:57.58,0:17:59.96,Main,SIAN,0000,0000,0000,,What's this about?
+Dialogue: 0,0:17:59.96,0:18:03.42,Main,BELLE,0000,0000,0000,,I'm going to undertake\N the trials so I can travel.
+Dialogue: 0,0:18:04.58,0:18:06.37,Main,SIAN,0000,0000,0000,,I can see you're serious.
+Dialogue: 0,0:18:06.90,0:18:09.71,Main,SIAN,0000,0000,0000,,You made up your mind awfully fast.
+Dialogue: 0,0:18:11.81,0:18:14.29,Main,SIAN,0000,0000,0000,,Go and get our sword.
+Dialogue: 0,0:18:17.42,0:18:21.68,Main,SIAN,0000,0000,0000,,Now then, this will be my last lesson to you.
+Dialogue: 0,0:18:22.09,0:18:25.73,Main,SIAN,0000,0000,0000,,You can't become a nomad \Nunless you take on a curse.
+Dialogue: 0,0:18:26.21,0:18:31.65,Main,SIAN,0000,0000,0000,,A curse can take many forms\N depending on the life of its bearer.
+Dialogue: 0,0:18:32.01,0:18:36.53,Main,SIAN,0000,0000,0000,,This curse is the first trial \Non your path to becoming a nomad.
+Dialogue: 0,0:18:36.53,0:18:39.61,Main,SIAN,0000,0000,0000,,It will continue to haunt you\N as you journey forth.
+Dialogue: 0,0:18:39.98,0:18:45.57,Main,SIAN,0000,0000,0000,,In my case, I can't use my power \Nto do anything except teach.
+Dialogue: 0,0:18:46.01,0:18:49.79,Main,SIAN,0000,0000,0000,,Curses are passed down through nomad blood.
+Dialogue: 0,0:18:49.79,0:18:51.21,Main,SIAN,0000,0000,0000,,Are you ready?
+Dialogue: 0,0:19:10.35,0:19:14.14,Main,SIAN,0000,0000,0000,,What is the goal of your journey, child?
+Dialogue: 0,0:19:14.14,0:19:15.56,Main,SIAN,0000,0000,0000,,Sing it loud and clear!
+Dialogue: 0,0:19:15.56,0:19:19.78,Main,BELLE,0000,0000,0000,,I... I want to know my roots!
+Dialogue: 0,0:19:19.78,0:19:22.56,Main,BELLE,0000,0000,0000,,I want to meet other people like me!
+Dialogue: 0,0:19:22.56,0:19:28.65,Main,BELLE,0000,0000,0000,,I want... I want to intermingle \Nwith this world, too!
+Dialogue: 0,0:19:32.40,0:19:37.55,Main,SIAN,0000,0000,0000,,Trust that this curse will one day \Nbecome a blessing and accept it.
+Dialogue: 0,0:19:39.23,0:19:40.50,Main,BELLE,0000,0000,0000,,Something's not right.
+Dialogue: 0,0:19:40.86,0:19:44.35,Main,BELLE,0000,0000,0000,,Sian, your face looks like...
+Dialogue: 0,0:19:44.35,0:19:46.26,Main,SIAN,0000,0000,0000,,Like you've never seen it before?
+Dialogue: 0,0:19:46.70,0:19:50.22,Main,SIAN,0000,0000,0000,,That means you're about \Nto finish your final lesson.
+Dialogue: 0,0:19:52.23,0:19:55.94,Main,BELLE,0000,0000,0000,,No, Sian... You're disappearing!
+Dialogue: 0,0:19:55.94,0:20:00.77,Main,SIAN,0000,0000,0000,,A graduate no longer needs \Nmemories of her master.
+Dialogue: 0,0:20:00.77,0:20:03.44,Main,SIAN,0000,0000,0000,,Only his teachings need live on.
+Dialogue: 0,0:20:04.02,0:20:07.80,Main,SIAN,0000,0000,0000,,And that way, you'll never \Nrealize my ulterior motive.
+Dialogue: 0,0:20:07.80,0:20:09.17,Main,BELLE,0000,0000,0000,,Your what?
+Dialogue: 0,0:20:09.17,0:20:14.38,Main,SIAN,0000,0000,0000,,I'm entrusting it to you so that you'll \Nvisit places I couldn't reach.
+Dialogue: 0,0:20:15.40,0:20:18.05,Main,BELLE,0000,0000,0000,,I figured it would be something like this.
+Dialogue: 0,0:20:18.05,0:20:22.22,Main,BELLE,0000,0000,0000,,Damn you for toying with my mind!
+Dialogue: 0,0:20:22.22,0:20:23.55,Main,BELLE,0000,0000,0000,,Enola, my ass!
+Dialogue: 0,0:20:23.55,0:20:24.89,Main,BELLE,0000,0000,0000,,Damn it!
+Dialogue: 0,0:20:24.89,0:20:26.22,Main,SIAN,0000,0000,0000,,I'm sorry, Belle.
+Dialogue: 0,0:20:26.75,0:20:30.22,Main,SIAN,0000,0000,0000,,Cutting me down will free \Nyou from that pain.
+Dialogue: 0,0:20:30.22,0:20:36.07,Main,BELLE,0000,0000,0000,,You're always doing this!\NAlways trying to make sure no one needs you!
+Dialogue: 0,0:20:36.07,0:20:40.56,Main,SIAN,0000,0000,0000,,That is my destiny as one who teaches.
+Dialogue: 0,0:20:41.00,0:20:42.40,Main,BELLE,0000,0000,0000,,Why...?
+Dialogue: 0,0:20:44.81,0:20:47.20,Flashback,SIAN,0000,0000,0000,,Your parents won't be coming for you.
+Dialogue: 0,0:20:48.03,0:20:52.34,Flashback,SIAN,0000,0000,0000,,Why? Because from now on, \NI shall be your parent.
+Dialogue: 0,0:20:53.19,0:20:54.67,Flashback,SIAN,0000,0000,0000,,Come with me.
+Dialogue: 0,0:20:55.08,0:20:57.78,Flashback,SIAN,0000,0000,0000,,I'll teach you how to use that sword.
+Dialogue: 0,0:21:00.25,0:21:01.71,Main,BELLE,0000,0000,0000,,Why?!
+Dialogue: 0,0:21:02.21,0:21:09.09,Main,SIAN,0000,0000,0000,,Someday you'll learn the meaning\N of "Erehwon," the spell upon your sword.
+Dialogue: 0,0:21:10.18,0:21:16.48,Main,Text,0000,0000,0000,,{\fad(400,1)\shad0\fnGeorgia\fs20\blur1\bord2\c&H101210&\3c&HD1CED6&\pos(320,290)}Utopia
+Dialogue: 0,0:21:10.21,0:21:16.48,Main - Top,SIAN,0000,0000,0000,,The true, long-lost meaning \Nof the word we know as "utopia."
+Dialogue: 0,0:21:17.99,0:21:20.54,Main,BELLE,0000,0000,0000,,I love you, Sian.
+Dialogue: 0,0:21:20.94,0:21:25.39,Main,SIAN,0000,0000,0000,,You'll find a better man, my daughter.
+Dialogue: 0,0:21:35.46,0:21:39.59,Main,SIAN,0000,0000,0000,,This is my final responsibility \Nas your Enola.
+Dialogue: 0,0:21:39.59,0:21:40.83,Main,SIAN,0000,0000,0000,,What are you waiting for, Belle?!
+Dialogue: 0,0:21:55.02,0:22:00.02,Main,Text; title,0000,0000,0000,,{\fad(770,1)\fnGeorgia\fs12\shad2\bord1\pos(198.667,108)\c&H0C0B0D&\3c&HFFFCFF&\4c&HE6E5F0&}First Movement
+Dialogue: 0,0:21:55.02,0:22:00.02,Main,Text; title,0000,0000,0000,,{\fad(770,1)\fnGeorgia\fs20\an8\c&H0C0B0D&\3c&HFFFCFF&\4c&HE6E5F0&\b1\pos(320,235)}Departure{\b0} at the Red Hour
+Dialogue: 0,0:22:22.61,0:22:24.51,Main,Text,0000,0000,0000,,{\an8\fnGeorgia\b1\fs30\c&HFCFFFC&\bord4\shad0\blur4\shad0\3c&HFCFFFC&\t(330,370,\c&H020000&)}Bye Bye, Earth
+Dialogue: 0,0:23:30.36,0:23:33.32,Main,GAFF,0000,0000,0000,,You must serve this land \Nas a solist for a time.
+Dialogue: 0,0:23:33.32,0:23:34.67,Main,HAGGIS,0000,0000,0000,,God will never allow it.
+Dialogue: 0,0:23:34.67,0:23:37.08,Main,BELLE,0000,0000,0000,,Don't tell me I can't cut anything anymore?
+Dialogue: 0,0:23:37.08,0:23:39.79,Main,KITTY,0000,0000,0000,,The girl of reason.
+Dialogue: 0,0:23:38.29,0:23:39.99,Main,Text,0000,0000,0000,,{\fnGeorgia\fs12\shad2\bord1\pos(198.667,108)\c&H0C0B0D&\3c&HFFFCFF&\4c&HE6E5F0&}Second Movement
+Dialogue: 0,0:23:38.29,0:23:39.99,Main,Text,0000,0000,0000,,{\fnGeorgia\fs20\an8\c&H0C0B0D&\3c&HFFFCFF&\4c&HE6E5F0&\b1\pos(320,235)}Wherefore {\b0}in the Earthshine
+
