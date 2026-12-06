@@ -1,0 +1,353 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: sign_1634_2_Mugyutto__Black_,Verdana,20,&H00D3AFEF,&H000000FF,&H00FFFFFF,&H009FAAB7,-1,0,0,0,100,100,0,0,1,3,2,2,0119,0119,0135,1
+Style: sign_23016_223_Noble_Realm,Times New Roman,15,&H000D1417,&H000000FF,&H00AEC5CE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0250,0250,0098,1
+Style: sign_23016_222_Common_Realm,Times New Roman,15,&H000D1417,&H000000FF,&H00AEC5CE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0255,0255,0165,1
+Style: sign_23016_221_Forsaken_Realm,Times New Roman,15,&H000D1417,&H000000FF,&H00AEC5CE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0075,1
+Style: sign_23132_228_Spade_Kingdom,Times New Roman,18,&H000D1417,&H000000FF,&H00AEC5CE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0250,0250,0020,1
+Style: sign_23016_224_Diamond__Kingdom,Times New Roman,18,&H000D1417,&H000000FF,&H00AEC5CE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,6,0370,0070,0000,1
+Style: sign_23016_225_Heart__Kingdom_,Times New Roman,18,&H000D1417,&H000000FF,&H00AEC5CE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,4,0070,0370,0000,1
+Style: sign_1734_5_Heart_Kingdom_,Times New Roman,12,&H0000324E,&H000000FF,&H007ABCDB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0455,0105,1
+Style: sign_1734_6_Diamond_Kingdom_,Times New Roman,12,&H0000324E,&H000000FF,&H007ABCDB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0450,0030,0105,1
+Style: sign_1734_4_Witch_s_Forest_,Times New Roman,12,&H0000324E,&H000000FF,&H007ABCDB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0370,0030,0080,1
+Style: sign_1734_7_Noble_Realm,Times New Roman,14,&H000C313F,&H000000FF,&H006FB1CE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0040,0030,0125,1
+Style: sign_1734_8_Common_Realm,Times New Roman,14,&H000C313F,&H000000FF,&H0069A4BF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0205,1
+Style: sign_1734_9_Forsaken_Realm,Times New Roman,14,&H000C313F,&H000000FF,&H005A8DA4,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0035,0260,1
+Style: sign_1734_3_Map_of_the_Clove,Times New Roman,14,&H0086CCEA,&H000000FF,&H00377F9E,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0290,0070,1
+Style: sign_1926_13_The_Hideout_of_t,Trebuchet MS,20,&H00242237,&H000000FF,&H00FFFFFF,&H00001511,-1,0,0,0,100,100,0,0,1,3,2,8,0030,0030,0020,1
+Style: sign_2129_15_Boy_with__0__Mag,Comic Sans MS,18,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0400,0020,1
+Style: sign_2129_16_Asta,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0410,0250,1
+Style: sign_2321_20_Wizard_King,Comic Sans MS,20,&H001F7974,&H000000FF,&H00FBFFFF,&H0089FBF2,-1,0,0,0,100,100,0,0,1,4,3,8,0410,0030,0060,1
+Style: sign_2321_21_Grand_Magic_Knig,Comic Sans MS,18,&H000224F0,&H000000FF,&H00FBFFFF,&H007BC2F6,-1,0,0,0,100,100,0,0,1,4,3,2,0410,0030,0200,1
+Style: sign_2321_22_Basically_Every_,Comic Sans MS,18,&H0020192C,&H000000FF,&H00FBFFFF,&H008699F0,-1,0,0,0,100,100,0,0,1,4,3,2,0410,0030,0115,1
+Style: sign_2321_23_He_s_Here,Comic Sans MS,14,&H000000CF,&H000000FF,&H00FBFFFF,&H008699F0,-1,0,0,0,100,100,0,0,1,4,3,2,0490,0030,0045,1
+Style: sign_2575_30_Tsundere_Heroine,Comic Sans MS,20,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0400,0025,1
+Style: sign_2575_31_Noelle_Silva,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0410,0225,1
+Style: sign_2631_33_Fireball_Delinqu,Comic Sans MS,20,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0375,0030,0020,1
+Style: sign_2631_34_Magna_Swing,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0350,0030,0230,1
+Style: sign_2695_36_Crazy_Battle_Fre,Comic Sans MS,19,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0400,0030,0175,1
+Style: sign_2695_37_Luck_Voltia,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0390,0030,0080,1
+Style: sign_2745_39_Gluttonous_Maide,Comic Sans MS,18,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0390,0185,1
+Style: sign_2745_40_Charmy_Pappitson,Comic Sans MS,28,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0395,0090,1
+Style: sign_2816_42_Drunken_Witch,Comic Sans MS,24,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0410,0030,0020,1
+Style: sign_2816_43_Vanessa_Enoteca,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0400,0030,0240,1
+Style: sign_2828_44_Whew,Comic Sans MS,18,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,8,0125,0030,0020,1
+Style: sign_2886_46_Womanizing_Wheel,Comic Sans MS,18,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0365,0185,1
+Style: sign_2886_47_Finral_Roulacase,Comic Sans MS,28,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0380,0090,1
+Style: sign_2978_50_So_Embarrassing_,Comic Sans MS,18,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0426,0030,0175,1
+Style: sign_2978_51_Grey,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0400,0030,0080,1
+Style: sign_3121_57_Mumble_Mumble_Mu,Comic Sans MS,20,&H00F7F5FF,&H000000FF,&H321D1662,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0300,0020,1
+Style: sign_3121_58_Can_He_Make_100_,Comic Sans MS,13,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0405,0030,0020,1
+Style: sign_3121_59_Gordon_Agrippa,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0390,0030,0230,1
+Style: sign_3121_60__Let_s_all_becom,Times New Roman,28,&H00FEFFFF,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0055,0055,0060,1
+Style: sign_3780_82_Marie,Comic Sans MS,10,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0065,0030,0185,1
+Style: sign_4148_91_Cafeteria_Wizard,Times New Roman,30,&H00939AA4,&H000000FF,&H00C5DDE7,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0220,0020,1
+Style: sign_4148_93_Wizard_SnacKing,Times New Roman,10,&H00787878,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0370,0030,0250,1
+Style: sign_4148_92_Wiz,Times New Roman,20,&H00FFFFF8,&H000000FF,&H00E4D0BA,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0105,0165,1
+Style: sign_4312_98_STARS,Times New Roman,30,&H0004ABD3,&H000000FF,&H000F1732,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0345,0240,1
+Style: sign_5185_114_Meow,Trebuchet MS,26,&H005B65E0,&H000000FF,&H00161D43,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0095,0030,0020,1
+Style: sign_5365_116_Meow,Trebuchet MS,26,&H005B65E0,&H000000FF,&H00161D43,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,7,0080,0030,0020,1
+Style: sign_5365_117_Meow,Trebuchet MS,26,&H005B65E0,&H000000FF,&H00161D43,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0080,0020,1
+Style: sign_5410_119_Straight_through,Comic Sans MS,30,&H002000D3,&H000000FF,&H009FEDFF,&H00AF7DE2,-1,0,0,0,100,100,0,0,1,2,2,8,0030,0030,0020,1
+Style: sign_6079_133_Gulp___,Comic Sans MS,30,&H00FFFFFF,&H000000FF,&H32502210,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0160,0030,0020,1
+Style: sign_6190_136_Clench_Clench_Cl,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H32251D31,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0355,0020,1
+Style: sign_6514_141_Hi,Comic Sans MS,22,&H00D0FFAF,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0535,0201,1
+Style: sign_6597_143_Wizard_King_s_Ro,Comic Sans MS,28,&H00567089,&H000000FF,&H00B1D8ED,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0235,1
+Style: sign_6597_144_Please_Knock,Comic Sans MS,20,&H00567089,&H000000FF,&H00B1D8ED,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0243,0243,0110,1
+Style: sign_6661_146_Wizard_King,Comic Sans MS,24,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0350,0030,0175,1
+Style: sign_6661_147_Julius_Novachron,Comic Sans MS,26,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0330,0030,0080,1
+Style: sign_6714_149_Asta_s_Childhood,Comic Sans MS,15,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0375,0025,1
+Style: sign_6714_150_Yuno,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0380,0230,1
+Style: sign_7029_159_Fidget,Comic Sans MS,20,&H00221A2E,&H000000FF,&H00FEFEFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0435,0305,1
+Style: sign_7029_160_Fidget,Comic Sans MS,20,&H00221A2E,&H000000FF,&H00FEFEFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0515,0030,0145,1
+Style: sign_7083_161_Squee,Comic Sans MS,14,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0290,0030,0195,1
+Style: sign_7083_163_So_jelly____,Comic Sans MS,12,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0450,0140,1
+Style: sign_7176_164_Oh__he_actually_,Comic Sans MS,10,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0350,0030,0130,1
+Style: sign_7686_173_Merit,Comic Sans MS,30,&H00FFFFFE,&H000000FF,&H320B98C4,&H0001628E,-1,0,0,0,100,100,0,0,1,3,1,8,0030,0030,0020,1
+Style: sign_7862_177_Pick__Tsumu_,Comic Sans MS,24,&H0059E33E,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0450,0030,0285,1
+Style: sign_7893_179_Checkmate__Tsumu,Comic Sans MS,20,&H00DFA708,&H000000FF,&H00FCFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0450,0020,1
+Style: sign_7893_180_Test_Name__Asta,Comic Sans MS,8,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0061,0519,0257,1
+Style: sign_7893_181_I_don_t_understa,Comic Sans MS,8,&H001C1B2A,&H000000FF,&H00ACD3E1,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0039,0497,0257,1
+Style: sign_7939_184_Stack__Tsumu_,Comic Sans MS,20,&H003259F2,&H000000FF,&H00F2FAFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0410,0175,1
+Style: sign_8601_198_I_wonder_what_ki,Comic Sans MS,18,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0014,0434,0140,1
+Style: sign_8839_205_Merits,Times New Roman,24,&H003E2CCD,&H000000FF,&H00F1DEFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0395,0030,0020,1
+Style: sign_8959_209_Merits,Times New Roman,30,&H00705BF2,&H000000FF,&H00F0FEFF,&H000021E7,-1,0,0,0,100,100,0,0,1,2,3,8,0030,0030,0020,1
+Style: sign_8980_211_Merits,Comic Sans MS,30,&H00479286,&H000000FF,&H00EFEFEF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0282,0282,0020,1
+Style: sign_9026_212_Merits,Verdana,30,&H00787683,&H000000FF,&H00000004,&H00E9EAEE,0,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_9128_213_Merits,Comic Sans MS,14,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0270,0175,1
+Style: sign_9236_215_Merits,Comic Sans MS,30,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,9,0090,0030,0020,1
+Style: sign_9764_227_Marie,Comic Sans MS,30,&H001C1B2A,&H000000FF,&H00FFF7FF,&H008699F0,-1,0,0,0,100,100,0,0,1,3,0,2,0168,0448,0118,1
+Style: sign_10788_248_Next_Time_The_St,Times New Roman,22,&H00FFFEFC,&H000000FF,&H32280003,&H002D0005,-1,0,0,0,100,100,0,0,1,3,2,2,0030,0030,0240,1
+Style: sign_3348_71_It_is_I___,Times New Roman,12,&H00FEFFFF,&H000000FF,&H7D20221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0534,0066,0181,1
+Style: sign_8218_191_I_can_feel_every,Times New Roman,28,&H00FEFFFF,&H000000FF,&H6420221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: sign_2744_30_I_m_here__too,Times New Roman,28,&H00FEFFFF,&H000000FF,&H7D20221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0060,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:08.17,0:01:11.90,sign_1634_2_Mugyutto__Black_,Sign,0000,0000,0000,,{\fad(293,1)}S{\c&H61CDF7&}qu{\c&H89DAA2&}i{\c&HD3A9F1&}sh{\c&H65CEF3&}y{\c&H78D79B&}!
+Dialogue: 0,0:01:08.28,0:01:11.21,top,Both,0000,0000,0000,,Squishy! Black Clover!
+Dialogue: 0,0:01:12.34,0:01:20.99,sign_1734_3_Map_of_the_Clove,Sign,0000,0000,0000,,{\fad(1,890)}Map of the Clover Kingdom\Nand Surrounding Areas
+Dialogue: 0,0:01:12.34,0:01:20.99,sign_1734_5_Heart_Kingdom_,Sign,0000,0000,0000,,{\fad(1,890)}Heart\N Kingdom
+Dialogue: 0,0:01:12.34,0:01:20.99,sign_1734_7_Noble_Realm,Sign,0000,0000,0000,,{\fad(1,890)}Noble Realm
+Dialogue: 0,0:01:12.34,0:01:20.99,sign_1734_8_Common_Realm,Sign,0000,0000,0000,,{\fad(1,890)}Common\N Realm
+Dialogue: 0,0:01:12.34,0:01:20.99,sign_1734_9_Forsaken_Realm,Sign,0000,0000,0000,,{\fad(1,890)}Forsaken\NRealm
+Dialogue: 0,0:01:12.36,0:01:20.99,sign_1734_4_Witch_s_Forest_,Sign,0000,0000,0000,,{\fad(1,890)}Witch's Forest
+Dialogue: 0,0:01:12.40,0:01:20.99,sign_1734_6_Diamond_Kingdom_,Sign,0000,0000,0000,,{\fad(1,890)}Diamond\NKingdom
+Dialogue: 0,0:01:13.35,0:01:16.07,italics,Nar,0000,0000,0000,,This is the Clover Kingdom.
+Dialogue: 0,0:01:16.07,0:01:21.02,italics,Nar,0000,0000,0000,,In this country where everyone can \Nuse magic and magic means everything,
+Dialogue: 0,0:01:20.32,0:01:25.62,sign_1926_13_The_Hideout_of_t,Sign,0000,0000,0000,,{\fad(739,1)}The Hideout of the Magic Knights Squad {\fs30}"The Black Bulls"
+Dialogue: 0,0:01:21.02,0:01:24.26,italics,Nar,0000,0000,0000,,there is just one boy \Nwho can not use magic.
+Dialogue: 0,0:01:24.26,0:01:25.62,italics,Nar,0000,0000,0000,,And his name is...
+Dialogue: 0,0:01:28.68,0:01:29.53,italics,Nar,0000,0000,0000,,Asta!
+Dialogue: 0,0:01:28.81,0:01:31.88,sign_2129_15_Boy_with__0__Mag,Sign,0000,0000,0000,,Boy with "0" Magic
+Dialogue: 0,0:01:28.81,0:01:31.88,sign_2129_16_Asta,Sign,0000,0000,0000,,Asta
+Dialogue: 0,0:01:29.53,0:01:31.88,main,Asta,0000,0000,0000,,I'm gonna be the Wizard King!
+Dialogue: 0,0:01:33.27,0:01:34.71,italics,Nar,0000,0000,0000,,Asta was all fired up.
+Dialogue: 0,0:01:35.16,0:01:39.85,italics,Nar,0000,0000,0000,,Asta's dream is to reach the top\N of the top of Magic Knights,
+Dialogue: 0,0:01:35.52,0:01:37.81,top,Asta,0000,0000,0000,,You can do anything if you try!
+Dialogue: 0,0:01:36.82,0:01:41.55,sign_2321_20_Wizard_King,Sign,0000,0000,0000,,Wizard\NKing
+Dialogue: 0,0:01:36.82,0:01:41.55,sign_2321_21_Grand_Magic_Knig,Sign,0000,0000,0000,,Grand Magic Knight
+Dialogue: 0,0:01:36.82,0:01:41.55,sign_2321_22_Basically_Every_,Sign,0000,0000,0000,,Every Other Magic Knight
+Dialogue: 0,0:01:36.82,0:01:41.55,sign_2321_23_He_s_Here,Sign,0000,0000,0000,,He's Here
+Dialogue: 0,0:01:39.85,0:01:41.55,italics,Nar,0000,0000,0000,,the Wizard King.
+Dialogue: 0,0:01:41.55,0:01:45.86,italicstop,Nar,0000,0000,0000,,Let's go, Wizard King! Let's go, Asta!
+Dialogue: 0,0:01:43.31,0:01:45.86,main,Asta,0000,0000,0000,,I'm gonna be the Wizard King!
+Dialogue: 0,0:01:45.86,0:01:47.39,main,Noelle,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:01:47.39,0:01:49.62,sign_2575_30_Tsundere_Heroine,Sign,0000,0000,0000,,Tsundere Heroine
+Dialogue: 0,0:01:47.39,0:01:49.62,sign_2575_31_Noelle_Silva,Sign,0000,0000,0000,,Noelle Silva
+Dialogue: 0,0:01:47.39,0:01:49.62,main,Noelle,0000,0000,0000,,I'm the one who's going to be Wizard King.
+Dialogue: 0,0:01:49.62,0:01:52.57,main,Magna,0000,0000,0000,,Nope, I'm gonna be the Wizard King!
+Dialogue: 0,0:01:49.75,0:01:52.42,sign_2631_33_Fireball_Delinqu,Sign,0000,0000,0000,,Fireball Delinquent
+Dialogue: 0,0:01:49.75,0:01:52.42,sign_2631_34_Magna_Swing,Sign,0000,0000,0000,,Magna Swing
+Dialogue: 0,0:01:52.42,0:01:54.48,sign_2695_36_Crazy_Battle_Fre,Sign,0000,0000,0000,,Crazy Battle Freak
+Dialogue: 0,0:01:52.42,0:01:54.48,sign_2695_37_Luck_Voltia,Sign,0000,0000,0000,,Luck Voltia
+Dialogue: 0,0:01:52.57,0:01:54.48,main,Luck,0000,0000,0000,,I'm gonna be the Wizard King!
+Dialogue: 0,0:01:54.48,0:01:57.32,main,Charmy,0000,0000,0000,,I'm going to be the Wizard King, la.
+Dialogue: 0,0:01:54.48,0:01:57.46,sign_2745_39_Gluttonous_Maide,Sign,0000,0000,0000,,Gluttonous Maiden
+Dialogue: 0,0:01:54.48,0:01:57.46,sign_2745_40_Charmy_Pappitson,Sign,0000,0000,0000,,Charmy Pappitson
+Dialogue: 0,0:01:57.46,0:01:59.86,sign_2816_42_Drunken_Witch,Sign,0000,0000,0000,,Drunken Witch
+Dialogue: 0,0:01:57.46,0:01:59.86,sign_2816_43_Vanessa_Enoteca,Sign,0000,0000,0000,,Vanessa Enoteca
+Dialogue: 0,0:01:57.64,0:01:59.86,main,Vanessa,0000,0000,0000,,I'm going to be the Wizard King.
+Dialogue: 0,0:01:57.97,0:01:58.55,sign_2828_44_Whew,Sfx,0000,0000,0000,,Whew
+Dialogue: 0,0:02:00.17,0:02:03.06,main,Finral,0000,0000,0000,,Let's just go with me being the one \Nwho's going to be Wizard King.
+Dialogue: 0,0:02:00.38,0:02:03.85,sign_2886_46_Womanizing_Wheel,Sign,0000,0000,0000,,Womanizing Wheels
+Dialogue: 0,0:02:00.38,0:02:03.85,sign_2886_47_Finral_Roulacase,Sign,0000,0000,0000,,Finral Roulacase
+Dialogue: 0,0:02:03.06,0:02:04.05,main,Finral,0000,0000,0000,,Yup.
+Dialogue: 0,0:02:04.05,0:02:06.91,main,Grey,0000,0000,0000,,I-I'll become the Wizard King...
+Dialogue: 0,0:02:04.22,0:02:06.60,sign_2978_50_So_Embarrassing_,Sign,0000,0000,0000,,So Embarrassing...
+Dialogue: 0,0:02:04.22,0:02:06.60,sign_2978_51_Grey,Sign,0000,0000,0000,,Grey
+Dialogue: 0,0:02:06.91,0:02:08.73,main,Gauche,0000,0000,0000,,The one who'll be the \NWizard King is my goddess,
+Dialogue: 0,0:02:08.31,0:02:10.12,sign_2129_15_Boy_with__0__Mag,Sign,0000,0000,0000,,Stupidly Obsessed\N with His Sister
+Dialogue: 0,0:02:08.31,0:02:10.12,sign_2129_16_Asta,Sign,0000,0000,0000,,Gauche Adlai
+Dialogue: 0,0:02:08.73,0:02:10.17,main,Gauche,0000,0000,0000,,my little sister Marie.
+Dialogue: 0,0:02:10.17,0:02:12.02,sign_3121_57_Mumble_Mumble_Mu,Sfx,0000,0000,0000,,Mumble Mumble Mumble Mumble
+Dialogue: 0,0:02:10.17,0:02:12.02,sign_3121_58_Can_He_Make_100_,Sign,0000,0000,0000,,Can He Make 100 Friends?
+Dialogue: 0,0:02:10.17,0:02:12.02,sign_3121_59_Gordon_Agrippa,Sign,0000,0000,0000,,Gordon Agrippa
+Dialogue: 0,0:02:10.17,0:02:12.02,sign_2744_30_I_m_here__too,Gordon/Sign,0000,0000,0000,,"Let's all become the Wizard King."
+Dialogue: 0,0:02:12.02,0:02:14.23,main,Asta,0000,0000,0000,,I'm telling you that {\i1}I'm{\i0} going to \Nbe the Wizard King, dang it!
+Dialogue: 0,0:02:14.23,0:02:15.31,main,Noelle,0000,0000,0000,,Nope, it's me!
+Dialogue: 0,0:02:15.31,0:02:15.68,main,Magna,0000,0000,0000,,Me!
+Dialogue: 0,0:02:15.68,0:02:16.10,main,Luck,0000,0000,0000,,Me!
+Dialogue: 0,0:02:16.10,0:02:16.71,main,Charmy,0000,0000,0000,,It's me!
+Dialogue: 0,0:02:16.71,0:02:17.30,main,Vanessa,0000,0000,0000,,Me!
+Dialogue: 0,0:02:17.30,0:02:18.06,main,Finral,0000,0000,0000,,It's me!
+Dialogue: 0,0:02:18.06,0:02:19.30,main,Grey,0000,0000,0000,,A-Aye!
+Dialogue: 0,0:02:19.30,0:02:19.65,main,Gauche,0000,0000,0000,,Me!
+Dialogue: 0,0:02:19.65,0:02:20.60,main,Gordon/subs,0000,0000,0000,,It is I...
+Dialogue: 0,0:02:19.65,0:02:22.82,sign_3348_71_It_is_I___,Gordon/subs,0000,0000,0000,,{\blur1}It is I...
+Dialogue: 0,0:02:20.60,0:02:22.82,main,Asta,0000,0000,0000,,{\i1}I'm{\i0} going to be the Wizard King!
+Dialogue: 0,0:02:22.82,0:02:24.15,main,All,0000,0000,0000,,Sure, go right ahead.
+Dialogue: 0,0:02:24.15,0:02:26.12,main,Asta,0000,0000,0000,,Wait, didn't it take too \Nlong to get to that joke?!
+Dialogue: 0,0:02:26.12,0:02:26.70,main,Noelle,0000,0000,0000,,We were just...
+Dialogue: 0,0:02:26.70,0:02:27.40,main,Magna,0000,0000,0000,,...going with the flow.
+Dialogue: 0,0:02:27.40,0:02:27.98,main,Luck,0000,0000,0000,,Yeah!
+Dialogue: 0,0:02:27.98,0:02:32.26,main,Luck,0000,0000,0000,,None of us actually want to become \Nthe Wizard King other than you, Asta.
+Dialogue: 0,0:02:32.26,0:02:36.35,main,Finral,0000,0000,0000,,Being popular with girls is way more \Nimportant than becoming the Wizard King.
+Dialogue: 0,0:02:36.35,0:02:37.67,main,Vanessa,0000,0000,0000,,Let's just drink!
+Dialogue: 0,0:02:37.67,0:02:38.47,main,Gauche,0000,0000,0000,,Marie...
+Dialogue: 0,0:02:37.67,0:02:38.94,sign_3780_82_Marie,Sign,0000,0000,0000,,{\pos(337,176)\frz23.32}Marie
+Dialogue: 0,0:02:38.47,0:02:40.48,main,Asta,0000,0000,0000,,Uh, hello?!
+Dialogue: 0,0:02:40.48,0:02:43.42,main,Asta,0000,0000,0000,,Also, it got really weird \Nsomewhere in the middle there!
+Dialogue: 0,0:02:43.42,0:02:45.60,main,Grey,0000,0000,0000,,Wh-What couldst thou possibly mean?
+Dialogue: 0,0:02:45.60,0:02:46.66,main,Asta,0000,0000,0000,,{\i1}That's{\i0} what I mean!
+Dialogue: 0,0:02:46.66,0:02:47.87,main,Noelle,0000,0000,0000,,More importantly,
+Dialogue: 0,0:02:47.87,0:02:50.29,main,Noelle,0000,0000,0000,,how do you even become the Wizard King?
+Dialogue: 0,0:02:50.29,0:02:53.02,main,Asta,0000,0000,0000,,How? Well, I mean...
+Dialogue: 0,0:02:53.02,0:02:54.48,main,Asta,0000,0000,0000,,Heya!
+Dialogue: 0,0:02:53.02,0:02:56.98,sign_4148_91_Cafeteria_Wizard,Sign,0000,0000,0000,,Cafeteria\NWizard SnacKing
+Dialogue: 0,0:02:53.02,0:02:56.98,sign_4148_92_Wiz,Curtains,0000,0000,0000,,Wiz
+Dialogue: 0,0:02:53.02,0:02:56.98,sign_4148_93_Wizard_SnacKing,Hat,0000,0000,0000,,{\frz336.9}Wizard SnacKing
+Dialogue: 0,0:02:54.48,0:02:57.36,main,Asta,0000,0000,0000,,Welcome to... Wizard... SnacKing!
+Dialogue: 0,0:02:57.36,0:02:58.49,main,Asta,0000,0000,0000,,Something like that?
+Dialogue: 0,0:02:58.49,0:03:02.82,main,Finral,0000,0000,0000,,In order to become Wizard King... \NSparkle! I think you need a bunch of stars.
+Dialogue: 0,0:02:59.86,0:03:04.20,sign_4312_98_STARS,Sign,0000,0000,0000,,STARS
+Dialogue: 0,0:03:02.82,0:03:04.20,main,Asta,0000,0000,0000,,You totally ignored me!
+Dialogue: 0,0:03:04.20,0:03:06.28,main,Asta,0000,0000,0000,,You all killed my stupid joke!
+Dialogue: 0,0:03:06.28,0:03:08.14,main,Gauche,0000,0000,0000,,Just go get those stars already.
+Dialogue: 0,0:03:08.14,0:03:09.54,main,Asta,0000,0000,0000,,Okay, fine.
+Dialogue: 0,0:03:09.54,0:03:11.24,main,Gauche,0000,0000,0000,,Just go get those stars already.
+Dialogue: 0,0:03:11.24,0:03:12.92,main,Asta,0000,0000,0000,,I said okay!
+Dialogue: 0,0:03:12.92,0:03:14.72,main,Gauche,0000,0000,0000,,Just go get those stars already.
+Dialogue: 0,0:03:14.72,0:03:16.68,main,Asta,0000,0000,0000,,I got it, I said!
+Dialogue: 0,0:03:21.96,0:03:24.57,main,Asta,0000,0000,0000,,I can't get them! I can't reach!
+Dialogue: 0,0:03:24.57,0:03:27.79,main,Asta,0000,0000,0000,,Damn it! Not yet! I'm not done yet!
+Dialogue: 0,0:03:24.57,0:03:27.79,sign_3780_82_Marie,Sign,0000,0000,0000,,{\pos(380,139)\frz8.852}Marie
+Dialogue: 0,0:03:30.57,0:03:31.50,main,Vanessa,0000,0000,0000,,Oh, you silly boy.
+Dialogue: 0,0:03:31.84,0:03:34.25,main,Vanessa,0000,0000,0000,,Of course you can't reach those stars.
+Dialogue: 0,0:03:34.25,0:03:36.24,main,Vanessa,0000,0000,0000,,In order to become the Wizard King,
+Dialogue: 0,0:03:36.24,0:03:39.58,main,Vanessa,0000,0000,0000,,you have to be able to \Nimitate a cat perfectly.
+Dialogue: 0,0:03:36.24,0:03:41.67,sign_5185_114_Meow,Sign,0000,0000,0000,,Meow
+Dialogue: 0,0:03:39.58,0:03:41.67,main,Asta,0000,0000,0000,,Sound like a cat! Got it!
+Dialogue: 0,0:03:43.78,0:03:45.64,sign_5365_116_Meow,Sign,0000,0000,0000,,Meow
+Dialogue: 0,0:03:43.78,0:03:45.64,sign_5365_117_Meow,Sign,0000,0000,0000,,Meow
+Dialogue: 0,0:03:44.19,0:03:45.64,main,Asta,0000,0000,0000,,Meow.
+Dialogue: 0,0:03:45.64,0:03:48.97,sign_5410_119_Straight_through,Sign,0000,0000,0000,,Straight through the heart
+Dialogue: 0,0:03:46.87,0:03:50.87,main,Noelle,0000,0000,0000,,So cute! Or not at all!
+Dialogue: 0,0:03:50.87,0:03:53.32,main,Asta,0000,0000,0000,,Mrowr!
+Dialogue: 0,0:03:53.32,0:03:55.69,main,Yami,0000,0000,0000,,Shut it! What the hell \Nare you yelling about?!
+Dialogue: 0,0:03:55.69,0:03:57.48,main,Yami,0000,0000,0000,,You're keeping me from taking a dump!
+Dialogue: 0,0:03:55.69,0:03:58.44,sign_2695_36_Crazy_Battle_Fre,Sign,0000,0000,0000,,Captain of the Black Bulls
+Dialogue: 0,0:03:55.69,0:03:58.44,sign_2695_37_Luck_Voltia,Sign,0000,0000,0000,,Yami Sukehiro
+Dialogue: 0,0:03:57.48,0:03:58.44,main,Asta,0000,0000,0000,,Captain Yami!
+Dialogue: 0,0:03:58.81,0:04:01.56,main,Asta,0000,0000,0000,,Well, this and that happened,\Nand here we are!
+Dialogue: 0,0:04:01.56,0:04:03.96,main,Asta,0000,0000,0000,,How can I become the Wizard King?
+Dialogue: 0,0:04:03.96,0:04:06.95,main,Yami,0000,0000,0000,,What? Tch. You don't even know that?
+Dialogue: 0,0:04:06.95,0:04:09.11,main,Yami,0000,0000,0000,,Fine, I'll tell you.
+Dialogue: 0,0:04:10.27,0:04:12.12,main,Yami,0000,0000,0000,,In order to become the Wizard King...
+Dialogue: 0,0:04:12.44,0:04:13.55,main,Asta,0000,0000,0000,,Yes?
+Dialogue: 0,0:04:13.55,0:04:14.83,main,All,0000,0000,0000,,Gulp...
+Dialogue: 0,0:04:13.55,0:04:16.08,sign_6079_133_Gulp___,Sign,0000,0000,0000,,Gulp...
+Dialogue: 0,0:04:14.83,0:04:18.17,main,Yami,0000,0000,0000,,Who the hell cares?! Let me take a dump first!
+Dialogue: 0,0:04:18.17,0:04:21.63,sign_6190_136_Clench_Clench_Cl,Sfx,0000,0000,0000,,Clench Clench Clench
+Dialogue: 0,0:04:18.59,0:04:21.63,main,Yami,0000,0000,0000,,I'm fighting to my limit here!
+Dialogue: 0,0:04:21.63,0:04:23.56,main,Yami,0000,0000,0000,,If you want to become the damn Wizard King,
+Dialogue: 0,0:04:23.56,0:04:25.05,main,Yami,0000,0000,0000,,just ask the Wizard King yourself!
+Dialogue: 0,0:04:25.05,0:04:29.60,main,Asta,0000,0000,0000,,Ask the Wizard King? Of course! \NI'll go do that right now!
+Dialogue: 0,0:04:30.03,0:04:35.14,main,Yami,0000,0000,0000,,Now... My hot, thick battle is about to start.
+Dialogue: 0,0:04:31.70,0:04:35.14,sign_6514_141_Hi,Sign,0000,0000,0000,,Hi
+Dialogue: 0,0:04:35.14,0:04:37.83,sign_6597_143_Wizard_King_s_Ro,Sign,0000,0000,0000,,{\frz355\frx8\fry10}Wizard King's Room
+Dialogue: 0,0:04:35.14,0:04:37.83,sign_6597_144_Please_Knock,Sign,0000,0000,0000,,{\pos(294,241)\frz357.5}Please Knock
+Dialogue: 0,0:04:36.45,0:04:37.83,main,Julius,0000,0000,0000,,Hey there.
+Dialogue: 0,0:04:37.83,0:04:40.02,sign_6661_146_Wizard_King,Sign,0000,0000,0000,,Wizard King
+Dialogue: 0,0:04:37.83,0:04:40.02,sign_6661_147_Julius_Novachron,Sign,0000,0000,0000,,Julius Novachrono
+Dialogue: 0,0:04:37.83,0:04:40.37,main,Julius,0000,0000,0000,,So what did you want to ask me, Yuno?
+Dialogue: 0,0:04:40.02,0:04:43.49,sign_6714_149_Asta_s_Childhood,Sign,0000,0000,0000,,Asta's Childhood Friend
+Dialogue: 0,0:04:40.02,0:04:43.49,sign_6714_150_Yuno,Sign,0000,0000,0000,,Yuno
+Dialogue: 0,0:04:40.37,0:04:42.27,main,Yuno,0000,0000,0000,,Well, how do you...
+Dialogue: 0,0:04:42.27,0:04:44.91,main,Asta,0000,0000,0000,,How do you become the Wizard King?!
+Dialogue: 0,0:04:44.91,0:04:45.55,main,Yuno,0000,0000,0000,,Asta...
+Dialogue: 0,0:04:45.55,0:04:47.62,main,Asta,0000,0000,0000,,Yuno! You were here, too?
+Dialogue: 0,0:04:47.62,0:04:48.91,main,Vanessa,0000,0000,0000,,He's so hot!
+Dialogue: 0,0:04:48.91,0:04:51.70,sign_5410_119_Straight_through,Sign,0000,0000,0000,,Straight through the heart
+Dialogue: 0,0:04:48.91,0:04:51.70,main,Charmy,0000,0000,0000,,It's my meal-saving prince, la!
+Dialogue: 0,0:04:51.70,0:04:55.43,main,Charmy,0000,0000,0000,,Um... would you like to eat this?
+Dialogue: 0,0:04:53.16,0:04:55.43,sign_7029_159_Fidget,Sfx,0000,0000,0000,,Fidget
+Dialogue: 0,0:04:53.16,0:04:55.43,sign_7029_160_Fidget,Sfx,0000,0000,0000,,Fidget
+Dialogue: 0,0:04:55.43,0:04:56.91,main,Charmy,0000,0000,0000,,Well? Do you want it?
+Dialogue: 0,0:04:55.43,0:05:01.21,sign_7083_161_Squee,Sfx,0000,0000,0000,,Squee
+Dialogue: 0,0:04:55.43,0:05:01.21,sign_7083_163_So_jelly____,Sfx,0000,0000,0000,,So jelly...
+Dialogue: 0,0:04:59.31,0:05:01.21,sign_7176_164_Oh__he_actually_,Sfx,0000,0000,0000,,{\frz355.3}He actually ate it!
+Dialogue: 0,0:04:59.73,0:05:01.21,main,Yuno,0000,0000,0000,,So, Wizard King...
+Dialogue: 0,0:05:01.59,0:05:05.32,main,Yuno,0000,0000,0000,,What do I have to do... \Nto become the Wizard King?
+Dialogue: 0,0:05:04.27,0:05:06.98,top,Asta,0000,0000,0000,,I'm the one who's going \Nto be the Wizard King!
+Dialogue: 0,0:05:06.98,0:05:07.77,main,Yuno,0000,0000,0000,,Shut up.
+Dialogue: 0,0:05:10.89,0:05:12.11,main,Asta,0000,0000,0000,,It's so good!
+Dialogue: 0,0:05:12.11,0:05:13.52,main,Charmy,0000,0000,0000,,I have plenty more, la!
+Dialogue: 0,0:05:14.91,0:05:16.97,main,Julius,0000,0000,0000,,To become the Wizard King...
+Dialogue: 0,0:05:19.19,0:05:20.56,main,Julius,0000,0000,0000,,You need merit.
+Dialogue: 0,0:05:20.56,0:05:22.27,sign_7686_173_Merit,Sign,0000,0000,0000,,Merit
+Dialogue: 0,0:05:20.56,0:05:22.27,main,All,0000,0000,0000,,Merit?
+Dialogue: 0,0:05:22.27,0:05:25.67,main,Julius,0000,0000,0000,,The most important thing is to \Ncontinue stacking up (tsumu) merit.
+Dialogue: 0,0:05:25.67,0:05:27.74,main,Asta,0000,0000,0000,,Stacking up (tsumu) merit...
+Dialogue: 0,0:05:27.74,0:05:29.22,main,asta,0000,0000,0000,,Tsumu...
+Dialogue: 0,0:05:27.92,0:05:32.35,sign_7862_177_Pick__Tsumu_,Sign,0000,0000,0000,,Pick (Tsumu)
+Dialogue: 0,0:05:29.22,0:05:30.92,main,asta,0000,0000,0000,,Tsumu...
+Dialogue: 0,0:05:29.22,0:05:32.35,sign_7893_179_Checkmate__Tsumu,sign,0000,0000,0000,,Checkmate (Tsumu)
+Dialogue: 0,0:05:29.22,0:05:32.35,sign_7893_180_Test_Name__Asta,sign,0000,0000,0000,,{\frz20.06\pos(87,102)}Test Name: Asta
+Dialogue: 0,0:05:29.22,0:05:32.35,sign_7893_181_I_don_t_understa,sign,0000,0000,0000,,{\frz299.4\pos(159,108)}I don't understand this at all
+Dialogue: 0,0:05:30.92,0:05:32.35,main,asta,0000,0000,0000,,{\pos(297,338)}Tsumu!
+Dialogue: 0,0:05:31.14,0:05:32.35,sign_7939_184_Stack__Tsumu_,Sign,0000,0000,0000,,Stack (Tsumu)
+Dialogue: 0,0:05:32.35,0:05:34.10,main,Asta,0000,0000,0000,,Get all the Ts*ms!
+Dialogue: 0,0:05:34.10,0:05:35.45,main,Asta,0000,0000,0000,,Ts*m Ts*ms!
+Dialogue: 0,0:05:35.45,0:05:36.93,main,Asta,0000,0000,0000,,More, more!
+Dialogue: 0,0:05:36.93,0:05:39.96,main,Asta,0000,0000,0000,,Not yet! I'm not done stacking yet!
+Dialogue: 0,0:05:39.96,0:05:42.77,main,Noelle,0000,0000,0000,,Ts*m, Ts*m, Ts*m... Hey, where are you touching?!
+Dialogue: 0,0:05:42.77,0:05:44.82,sign_2744_30_I_m_here__too,Gordon/subs,0000,0000,0000,,"I can feel everyone's warmth..."
+Dialogue: 0,0:05:44.82,0:05:47.80,main,Vanessa,0000,0000,0000,,What are you getting all \Nred for, virgin delinquent?
+Dialogue: 0,0:05:47.80,0:05:49.74,main,Magna,0000,0000,0000,,Wh-Wh-Who are you calling a delinquent?!
+Dialogue: 0,0:05:49.74,0:05:50.55,main,Finral,0000,0000,0000,,So... heavy...
+Dialogue: 0,0:05:50.55,0:05:51.85,main,Grey,0000,0000,0000,,I-I'm sorry!
+Dialogue: 0,0:05:51.85,0:05:56.60,top,Charmy,0000,0000,0000,,La, la, la, la...
+Dialogue: 0,0:05:54.43,0:05:56.60,main,Gauche,0000,0000,0000,,If only a bunch of Maries \Nwould come raining down...
+Dialogue: 0,0:05:56.60,0:05:58.73,main,Asta,0000,0000,0000,,Not yet! We need to stack even more!
+Dialogue: 0,0:05:58.73,0:06:01.46,sign_8601_198_I_wonder_what_ki,Sign,0000,0000,0000,,{\pos(246,172)\frz280}I wonder what kind of magic this is!!
+Dialogue: 0,0:05:58.73,0:06:01.46,main,Asta,0000,0000,0000,,More, and more, and more, and more!
+Dialogue: 0,0:06:00.00,0:06:01.46,main,Yuno,0000,0000,0000,,You can't be serious.
+Dialogue: 0,0:06:01.46,0:06:03.32,main,Yuno,0000,0000,0000,,That's not what he's talking about.
+Dialogue: 0,0:06:03.69,0:06:05.44,main,Yuno,0000,0000,0000,,You're supposed to be stacking up merit.
+Dialogue: 0,0:06:05.44,0:06:08.57,main,Asta,0000,0000,0000,,Stack up merit...
+Dialogue: 0,0:06:06.67,0:06:08.57,sign_8601_198_I_wonder_what_ki,Sfx,0000,0000,0000,,{\pos(163,241)\frz275.2}All gone!
+Dialogue: 0,0:06:08.57,0:06:12.16,main,Asta,0000,0000,0000,,Stack up merit... Stack up merit...
+Dialogue: 0,0:06:08.67,0:06:13.68,sign_8839_205_Merits,Sign,0000,0000,0000,,Merit
+Dialogue: 0,0:06:12.16,0:06:14.81,main,Asta,0000,0000,0000,,Stack up merit...
+Dialogue: 0,0:06:13.68,0:06:14.55,sign_8959_209_Merits,Sign,0000,0000,0000,,Merit
+Dialogue: 0,0:06:14.55,0:06:16.47,sign_8980_211_Merits,Sign,0000,0000,0000,,Merit
+Dialogue: 0,0:06:14.81,0:06:20.71,main,Asta,0000,0000,0000,,Merit, merit, merit, merit...
+Dialogue: 0,0:06:16.47,0:06:20.71,sign_9026_212_Merits,Sign,0000,0000,0000,,Merit
+Dialogue: 0,0:06:20.71,0:06:25.21,sign_9128_213_Merits,Sfx,0000,0000,0000,,Merit
+Dialogue: 0,0:06:21.10,0:06:25.21,top,Asta,0000,0000,0000,,Merit, merit, merit, merit...
+Dialogue: 0,0:06:21.10,0:06:25.21,main,Julius,0000,0000,0000,,Ah, it looks like Asta is \Nexperiencing Gestaltzerfall!
+Dialogue: 0,0:06:25.21,0:06:25.65,sign_8980_211_Merits,Sign,0000,0000,0000,,Merit
+Dialogue: 0,0:06:25.21,0:06:25.65,sign_9236_215_Merits,Sign,0000,0000,0000,,Merit
+Dialogue: 0,0:06:25.65,0:06:27.80,main,Yuno,0000,0000,0000,,To earn merit, you need to take action.
+Dialogue: 0,0:06:27.05,0:06:31.26,sign_8601_198_I_wonder_what_ki,Sfx,0000,0000,0000,,{\frz279\pos(172,233)}Aw, he's back
+Dialogue: 0,0:06:27.80,0:06:31.26,main,Asta,0000,0000,0000,,I see! Take action! Got it!
+Dialogue: 0,0:06:31.26,0:06:33.18,main,Asta,0000,0000,0000,,All right, Yuno!
+Dialogue: 0,0:06:36.89,0:06:40.19,main,Both,0000,0000,0000,,Let's see who can become the Wizard King!
+Dialogue: 0,0:06:41.24,0:06:43.27,main,Julius,0000,0000,0000,,We got to experience that iconic scene!
+Dialogue: 0,0:06:43.27,0:06:44.69,main,asta,0000,0000,0000,,All right, let's go!
+Dialogue: 0,0:06:44.69,0:06:46.36,main,Noelle,0000,0000,0000,,Go? Go where?
+Dialogue: 0,0:06:46.36,0:06:47.26,main,Charmy,0000,0000,0000,,The cafeteria?
+Dialogue: 0,0:06:47.26,0:06:48.28,sign_9764_227_Marie,Sign,0000,0000,0000,,{\frz10.06\pos(184,242)}Marie
+Dialogue: 0,0:06:47.26,0:06:48.28,main,Gauche,0000,0000,0000,,To see Marie.
+Dialogue: 0,0:06:48.28,0:06:49.15,main,Finral,0000,0000,0000,,To hit on some girls.
+Dialogue: 0,0:06:49.15,0:06:50.45,main,Vanessa,0000,0000,0000,,Let's go drinking!
+Dialogue: 0,0:06:50.52,0:06:51.91,main,Grey,0000,0000,0000,,U-Um, I...
+Dialogue: 0,0:06:51.91,0:06:53.74,sign_2744_30_I_m_here__too,Gordon/subs,0000,0000,0000,,"A picnic would be nice, too."
+Dialogue: 0,0:06:53.18,0:06:55.28,main,Yuno,0000,0000,0000,,No. We're going to the royal capital.
+Dialogue: 0,0:06:55.28,0:06:56.21,main,Magna,0000,0000,0000,,The royal capital?
+Dialogue: 0,0:06:56.21,0:06:57.19,main,Luck,0000,0000,0000,,Why, though?
+Dialogue: 0,0:06:57.19,0:06:59.10,main,Yuno,0000,0000,0000,,To take action.
+Dialogue: 0,0:06:59.10,0:07:02.42,main,Asta,0000,0000,0000,,And for us to do that, we're going \Nto patrol the royal capital.
+Dialogue: 0,0:07:02.42,0:07:04.75,main,Both,0000,0000,0000,,Let's do this! Yeah!
+Dialogue: 0,0:07:04.75,0:07:07.43,italics,Nar,0000,0000,0000,,And so, Asta, Yuno, and the rest
+Dialogue: 0,0:07:07.43,0:07:12.00,italics,Nar,0000,0000,0000,,of their merry little Black Bull friends \Nbegan patrolling the royal capital.
+Dialogue: 0,0:07:12.00,0:07:15.39,italics,Nar,0000,0000,0000,,Keep on going, Asta! Just keep going!
+Dialogue: 0,0:07:16.16,0:07:19.57,main,Sally,0000,0000,0000,,Ooh, this looks like the perfect opportunity!
+Dialogue: 0,0:07:22.45,0:07:24.43,italics,Nar,0000,0000,0000,,The Wizard King has been kidnapped!
+Dialogue: 0,0:07:24.43,0:07:26.83,italics,Nar,0000,0000,0000,,Move out, great detectives Asta and Yuno!
+Dialogue: 0,0:07:26.83,0:07:29.27,italics,Nar,0000,0000,0000,,You have 23 minutes to save him.
+Dialogue: 0,0:07:29.27,0:07:32.52,italics,Nar,0000,0000,0000,,Don't miss the last nail-biting 178 minutes!
+Dialogue: 0,0:07:29.96,0:07:36.02,sign_10788_248_Next_Time_The_St,Sign,0000,0000,0000,,Next Time\N{\fs28}The Star on the Shooting Star
+Dialogue: 0,0:07:32.52,0:07:35.08,italics,Nar,0000,0000,0000,,Wait, they didn't seem to care \Nabout the time limit at all!
+

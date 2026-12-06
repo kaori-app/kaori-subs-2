@@ -1,0 +1,228 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: sign_1634_2_Mugyutto__Black_,Verdana,20,&H00D3AFEF,&H000000FF,&H00FFFFFF,&H009FAAB7,-1,0,0,0,100,100,0,0,1,3,2,2,0119,0119,0135,1
+Style: sign_1724_3_Previously_on__M,Verdana,11,&H00105DE5,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,7,0050,0024,0010,1
+Style: sign_1734_5_Heart_Kingdom_,Times New Roman,12,&H0000324E,&H000000FF,&H007ABCDB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0455,0105,1
+Style: sign_1734_6_Diamond_Kingdom_,Times New Roman,12,&H0000324E,&H000000FF,&H007ABCDB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0450,0030,0105,1
+Style: sign_1734_4_Witch_s_Forest_,Times New Roman,12,&H0000324E,&H000000FF,&H007ABCDB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0370,0030,0080,1
+Style: sign_1974_9_Ignore,Comic Sans MS,30,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0455,0030,0020,1
+Style: sign_2269_12_Wizzy,Trebuchet MS,30,&H0009A398,&H000000FF,&H00FFFFFF,&H006E7C7B,-1,0,0,0,100,100,0,0,1,4,2,7,0370,0030,0020,1
+Style: sign_2308_13_Wizard_King,Times New Roman,30,&H0009A398,&H000000FF,&H00FFFFFF,&H006E7C7B,-1,0,0,0,100,100,0,0,1,4,2,7,0370,0090,0100,1
+Style: sign_2308_14_Hahaha__aw__shuc,Comic Sans MS,18,&H00151131,&H000000FF,&H00F2FFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,9,0291,0246,0211,1
+Style: sign_2321_20_Wizard_King,Comic Sans MS,20,&H001F7974,&H000000FF,&H00FBFFFF,&H0089FBF2,-1,0,0,0,100,100,0,0,1,4,3,8,0410,0030,0060,1
+Style: sign_2435_18_Ignore,Comic Sans MS,30,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0120,0305,1
+Style: sign_2604_26_It_s_merit_,Comic Sans MS,22,&H001D1730,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0455,0030,0283,1
+Style: sign_2604_27_Wait____is_this_,Comic Sans MS,14,&H00FFFFF5,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,2,0323,0000,0175,1
+Style: sign_2631_33_Fireball_Delinqu,Comic Sans MS,20,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0375,0030,0020,1
+Style: sign_2631_34_Magna_Swing,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0350,0030,0230,1
+Style: sign_2684_24_Ignore,Comic Sans MS,30,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0060,0030,0020,1
+Style: sign_2949_37_Silence,Comic Sans MS,30,&H00151131,&H000000FF,&H00F2FFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: sign_3121_58_Can_He_Make_100_,Comic Sans MS,13,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0405,0030,0020,1
+Style: sign_3121_59_Gordon_Agrippa,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0390,0030,0230,1
+Style: sign_3121_60__Let_s_all_becom,Times New Roman,28,&H00FEFFFF,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0055,0055,0060,1
+Style: sign_3214_29_Ignore,Comic Sans MS,30,&H00151131,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: sign_3357_49_Fireball_Delinqu,Comic Sans MS,16,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0410,0020,1
+Style: sign_9355_141_Next_Time_Marie_,Times New Roman,22,&H00FFFEFC,&H000000FF,&H32280003,&H002D0005,-1,0,0,0,100,100,0,0,1,3,2,2,0030,0030,0235,1
+Style: sign_10341_153_A_Thousand_Leave,Times New Roman,28,&H001109BD,&H000000FF,&H007CD8FE,&H0062AFD2,-1,0,0,0,100,100,0,0,1,2,2,2,0300,0030,0075,1
+Style: sign_10399_208_Next_Time_We_Nee,Times New Roman,22,&H00FFFEFC,&H000000FF,&H32280003,&H002D0005,-1,0,0,0,100,100,0,0,1,3,2,2,0030,0030,0255,1
+Style: sign_2070_7_6th_victim,Comic Sans MS,22,&H00151131,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0230,0030,0020,1
+Style: sign_3115_25_Fizzy_Water_With,Times New Roman,16,&H00FFFFFF,&H000000FF,&H00150404,&H00554FC6,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0370,0105,1
+Style: sign_3375_30_Bartender_s_Whim,Times New Roman,21,&H00FFFFFF,&H000000FF,&H00150404,&H00554FC6,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0355,0123,1
+Style: sign_4049_44_Tsundere_Heroine,Comic Sans MS,17,&H00FFFFFC,&H000000FF,&H007F8875,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0085,0030,0155,1
+Style: sign_4049_45_Noelle_Silva,Comic Sans MS,30,&H00171B2B,&H000000FF,&H00E3F2F5,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,2,0075,0030,0075,1
+Style: sign_4927_54_Heh___,Comic Sans MS,30,&H00242234,&H000000FF,&H00F5FFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0135,0030,0020,1
+Style: sign_5094_57_Ignore,Comic Sans MS,30,&H00151131,&H000000FF,&H00F3FBFD,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0535,0030,0170,1
+Style: sign_5399_64_Gulp__,Comic Sans MS,30,&H009D57FF,&H000000FF,&H00CDB5FD,&H00F7FFFF,-1,0,0,0,100,100,0,0,1,2,2,8,0030,0300,0020,1
+Style: sign_5450_67_Aah__aah,Comic Sans MS,22,&H00242234,&H000000FF,&H00F5FFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0540,0275,1
+Style: sign_5773_72_Ignore,Comic Sans MS,30,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0490,0030,0275,1
+Style: sign_7313_96_Fortunetelling,Comic Sans MS,30,&H00E1C0A7,&H000000FF,&H00773827,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,4,0,7,0030,0030,0020,1
+Style: sign_7759_105__I_want_to_apolo,Times New Roman,18,&H00FEFFFF,&H000000FF,&H641D1418,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0090,1
+Style: sign_7991_106_What_a_terrifyin,Comic Sans MS,20,&H00000000,&H000000FF,&H00FFFFFF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0400,0020,1
+Style: sign_8661_114_Palm_Reading,Comic Sans MS,20,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0365,0125,1
+Style: sign_8723_116_Elbow_Reading,Comic Sans MS,20,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0425,0205,1
+Style: sign_8749_117_Underarm_Reading,Comic Sans MS,20,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0245,0055,1
+Style: sign_8790_119_Feet_Reading,Comic Sans MS,20,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0465,0235,1
+Style: sign_8800_120_Knee_Reading,Comic Sans MS,20,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0235,0180,1
+Style: sign_8814_121_Butt_Reading,Comic Sans MS,20,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0480,0095,1
+Style: sign_8826_122_Bellybutton_Read,Comic Sans MS,20,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0240,0045,1
+Style: sign_9066_127_Shine,Comic Sans MS,30,&H0008D9FC,&H000000FF,&H00F7FDFF,&H00555FD2,-1,0,0,0,100,100,0,0,1,2,2,8,0030,0030,0020,1
+Style: sign_10224_146_I____I_m_so_emba,Comic Sans MS,30,&H00151131,&H000000FF,&H00FFFFFC,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0350,0020,1
+Style: sign_10316_149_Heh_heh_heh___,Verdana,16,&H00161118,&H000000FF,&H00B2AAAF,&H009FAAB7,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0100,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:08.15,0:01:11.90,sign_1634_2_Mugyutto__Black_,Sign,0000,0000,0000,,{\fad(293,1)}S{\c&H61CDF7&}qu{\c&H89DAA2&}i{\c&HD3A9F1&}sh{\c&H65CEF3&}y{\c&H78D79B&}!
+Dialogue: 0,0:01:08.23,0:01:11.24,top,Both,0000,0000,0000,,Squishy! Black Clover!
+Dialogue: 0,0:01:14.78,0:01:17.13,italics,Nar,0000,0000,0000,,Previously on "Squishy! Black Clover"...
+Dialogue: 0,0:01:17.13,0:01:19.62,main,Yuno,0000,0000,0000,,I think someone's after you guys.
+Dialogue: 0,0:01:21.24,0:01:24.70,italics,Nar,0000,0000,0000,,The dark shadow of the culprit \Nis creeping up on the Black Bulls...
+Dialogue: 0,0:01:24.70,0:01:28.16,italics,Nar,0000,0000,0000,,And we now have a sixth victim.
+Dialogue: 0,0:01:26.33,0:01:33.00,sign_2070_7_6th_victim,Sign,0000,0000,0000,,6th Victim
+Dialogue: 0,0:01:28.16,0:01:33.00,italics,Nar,0000,0000,0000,,Will another be turned \Ninto a machine this episode?
+Dialogue: 0,0:01:34.46,0:01:37.18,main,Asta,0000,0000,0000,,I can't move at all!
+Dialogue: 0,0:01:37.18,0:01:41.55,main,Asta,0000,0000,0000,,Where the heck did you go, Yuno?!
+Dialogue: 0,0:01:41.55,0:01:42.93,main,Yuno,0000,0000,0000,,Jeez, you're loud.
+Dialogue: 0,0:01:42.93,0:01:43.85,main,Asta,0000,0000,0000,,Yuno!
+Dialogue: 0,0:01:43.85,0:01:46.04,main,Asta,0000,0000,0000,,You finally came back!
+Dialogue: 0,0:01:46.04,0:01:48.49,main,Yuno,0000,0000,0000,,Why are you dressed like that? \NYou can't be serious.
+Dialogue: 0,0:01:48.49,0:01:50.02,main,Asta,0000,0000,0000,,Hey!
+Dialogue: 0,0:01:50.02,0:01:53.70,main,Asta,0000,0000,0000,,You're the one who dressed me up \Nlike this to draw out the culprit!
+Dialogue: 0,0:01:53.70,0:01:55.78,main,Yuno,0000,0000,0000,,I've already forgotten about the past.
+Dialogue: 0,0:01:55.78,0:01:57.88,main,Yuno,0000,0000,0000,,Seriously, I forgot what happened in episode 5.
+Dialogue: 0,0:01:57.88,0:01:59.27,main,Asta,0000,0000,0000,,Of course you did.
+Dialogue: 0,0:01:59.27,0:02:02.02,main,Asta,0000,0000,0000,,I had a feeling that was the case, \Nsince you never came back.
+Dialogue: 0,0:02:02.02,0:02:04.41,main,Asta,0000,0000,0000,,Actually, where the heck did you go?
+Dialogue: 0,0:02:04.77,0:02:06.15,main,Yuno,0000,0000,0000,,Well...
+Dialogue: 0,0:02:08.78,0:02:09.65,flashback,Yuno,0000,0000,0000,,Bartender...
+Dialogue: 0,0:02:09.92,0:02:13.79,sign_3115_25_Fizzy_Water_With,Sign,0000,0000,0000,,Fizzy Water Without the Fizz
+Dialogue: 0,0:02:10.23,0:02:13.79,flashback,Yuno,0000,0000,0000,,Do you have fizzy water without the fizz?
+Dialogue: 0,0:02:15.85,0:02:16.87,flashback,Bar,0000,0000,0000,,Yup.
+Dialogue: 0,0:02:19.63,0:02:20.76,flashback,Yuno,0000,0000,0000,,Also...
+Dialogue: 0,0:02:20.76,0:02:22.71,flashback,Yuno,0000,0000,0000,,Do you have something like the
+Dialogue: 0,0:02:20.76,0:02:27.10,sign_3375_30_Bartender_s_Whim,Sign,0000,0000,0000,,Bartender's Whimsical Pasta \N{\fs11}~With Seasonal Vegetables from a Contracted Farm~
+Dialogue: 0,0:02:22.71,0:02:27.10,flashback,Yuno,0000,0000,0000,,Bartender's Whimsical Pasta with Seasonal \NVegetables from a Contracted Farm?
+Dialogue: 0,0:02:27.10,0:02:28.29,flashback,Bar,0000,0000,0000,,Yup.
+Dialogue: 0,0:02:28.72,0:02:30.16,flashback,Bar,0000,0000,0000,,It even comes with dessert.
+Dialogue: 0,0:02:31.04,0:02:32.94,flashback,Yuno,0000,0000,0000,,Also, do you have any info on the culprit—
+Dialogue: 0,0:02:32.94,0:02:33.84,flashback,Bar,0000,0000,0000,,Nope.
+Dialogue: 0,0:02:34.59,0:02:36.38,main,Yuno,0000,0000,0000,,That's what happened.
+Dialogue: 0,0:02:36.38,0:02:40.43,main,Yuno,0000,0000,0000,,So the pasta gets three stars!
+Dialogue: 0,0:02:40.43,0:02:43.77,main,Yuno,0000,0000,0000,,That bartender has a ton of merit\N stacked up when it comes to cooking.
+Dialogue: 0,0:02:43.77,0:02:46.58,main,Asta,0000,0000,0000,,I want some, too!
+Dialogue: 0,0:02:47.37,0:02:51.70,top,Yuno,0000,0000,0000,,There might be another victim as we speak!
+Dialogue: 0,0:02:48.87,0:02:54.54,sign_4049_44_Tsundere_Heroine,Sign,0000,0000,0000,,Tsundere Heroine
+Dialogue: 0,0:02:48.87,0:02:54.54,sign_4049_45_Noelle_Silva,Sign,0000,0000,0000,,Noelle Silva
+Dialogue: 0,0:02:48.91,0:02:51.37,main,Noelle,0000,0000,0000,,I wonder what they're talking about.
+Dialogue: 0,0:02:51.37,0:02:54.54,main,Noelle,0000,0000,0000,,And the way Asta's dressed...
+Dialogue: 0,0:02:51.70,0:02:52.70,top,Yuno,0000,0000,0000,,Be serious about this!
+Dialogue: 0,0:02:52.70,0:02:53.88,top,Asta,0000,0000,0000,,Like you can talk!
+Dialogue: 0,0:02:55.43,0:02:58.01,main,Noelle,0000,0000,0000,,C-Could it be?!
+Dialogue: 0,0:02:58.83,0:03:03.82,italics,Asta,0000,0000,0000,,Yuno, since I can't use magic \Nand my brain is all muscle,
+Dialogue: 0,0:03:03.82,0:03:07.59,italics,Asta,0000,0000,0000,,this was the only present \NI could think up to give to Noelle.
+Dialogue: 0,0:03:08.19,0:03:10.03,italics,Asta,0000,0000,0000,,I hope you'll support me.
+Dialogue: 0,0:03:10.90,0:03:13.67,italics,Yuno,0000,0000,0000,,You got it, my rival.
+Dialogue: 0,0:03:18.39,0:03:22.52,main,Noelle,0000,0000,0000,,L-L-Like I'd ever want that kind \Nof present! I'd return it right away!
+Dialogue: 0,0:03:22.52,0:03:23.91,main,Noelle,0000,0000,0000,,It'd fall under the cooling-off period!
+Dialogue: 0,0:03:23.91,0:03:27.10,main,Noelle,0000,0000,0000,,B-But if you insist...
+Dialogue: 0,0:03:25.49,0:03:29.41,sign_4927_54_Heh___,Sfx,0000,0000,0000,,{\fad(485,1)}Heh...
+Dialogue: 0,0:03:27.10,0:03:29.28,main,Noelle,0000,0000,0000,,I guess I wouldn't mind doing the trial period.
+Dialogue: 0,0:03:29.28,0:03:32.46,main,Noelle,0000,0000,0000,,Wait! What the heck am I thinking?!
+Dialogue: 0,0:03:32.46,0:03:33.26,main,Yuno,0000,0000,0000,,Ignore...
+Dialogue: 0,0:03:32.46,0:03:36.96,sign_5094_57_Ignore,Sfx,0000,0000,0000,,Ignore
+Dialogue: 0,0:03:33.26,0:03:34.07,main,Asta,0000,0000,0000,,Hey, it's Noelle.
+Dialogue: 0,0:03:34.07,0:03:36.33,main,Asta,0000,0000,0000,,Hey, Noelle!
+Dialogue: 0,0:03:36.96,0:03:39.79,main,Noelle,0000,0000,0000,,W-Well, if it isn't Asta and Yuno.
+Dialogue: 0,0:03:39.79,0:03:42.72,main,Noelle,0000,0000,0000,,I didn't notice you at all. \NAt all. You hear me?
+Dialogue: 0,0:03:42.72,0:03:45.32,main,Asta,0000,0000,0000,,What were you screaming about over there?
+Dialogue: 0,0:03:45.18,0:03:46.18,sign_5399_64_Gulp__,Sfx,0000,0000,0000,,Gulp!!
+Dialogue: 0,0:03:45.32,0:03:46.31,main,Noelle,0000,0000,0000,,Gulp!
+Dialogue: 0,0:03:46.31,0:03:48.25,main,Noelle,0000,0000,0000,,I-I was just doing vocal exercises!
+Dialogue: 0,0:03:48.22,0:03:51.35,sign_5450_67_Aah__aah,Sfx,0000,0000,0000,,Aah, aah
+Dialogue: 0,0:03:48.25,0:03:50.28,main,Noelle,0000,0000,0000,,You need to project to cast good spells.
+Dialogue: 0,0:03:50.28,0:03:51.35,main,Both,0000,0000,0000,,Huh...
+Dialogue: 0,0:03:51.61,0:03:57.27,main,Noelle,0000,0000,0000,,So... what are you doing... d-dressed like that?
+Dialogue: 0,0:03:57.27,0:04:01.37,main,Asta,0000,0000,0000,,Oh, this is just me being a present—
+Dialogue: 0,0:04:00.78,0:04:02.40,sign_5773_72_Ignore,Sfx,0000,0000,0000,,Ignore
+Dialogue: 0,0:04:02.40,0:04:03.97,main,Asta,0000,0000,0000,,To capture—
+Dialogue: 0,0:04:03.45,0:04:06.99,sign_5773_72_Ignore,Sfx,0000,0000,0000,,Ignore
+Dialogue: 0,0:04:03.97,0:04:05.26,main,Asta,0000,0000,0000,,What the heck?!
+Dialogue: 0,0:04:05.26,0:04:06.99,main,Noelle,0000,0000,0000,,No!
+Dialogue: 0,0:04:08.32,0:04:11.90,italics,Noelle,0000,0000,0000,,H-He definitely said "present" just now.
+Dialogue: 0,0:04:11.90,0:04:14.63,italics,Noelle,0000,0000,0000,,What is he trying to capture?
+Dialogue: 0,0:04:14.63,0:04:17.11,italics,Noelle,0000,0000,0000,,Could it be... Could it be...
+Dialogue: 0,0:04:17.11,0:04:19.21,italics,Noelle,0000,0000,0000,,My heart?!
+Dialogue: 0,0:04:19.21,0:04:21.14,main,Asta,0000,0000,0000,,Hey, what's up, Noelle?
+Dialogue: 0,0:04:19.21,0:04:24.34,sign_5773_72_Ignore,Sfx,0000,0000,0000,,Ignore
+Dialogue: 0,0:04:21.14,0:04:24.34,main,Noelle,0000,0000,0000,,You've got some nerve asking\N me th-th-th-th-th-that!
+Dialogue: 0,0:04:25.58,0:04:28.08,main,Asta,0000,0000,0000,,Ow!
+Dialogue: 0,0:04:28.95,0:04:31.02,main,Asta,0000,0000,0000,,What do you even mean?!
+Dialogue: 0,0:04:31.02,0:04:33.48,main,Asta,0000,0000,0000,,I have no idea what's going on!
+Dialogue: 0,0:04:35.69,0:04:38.48,main,Noelle,0000,0000,0000,,Hmph. It's all your fault \Nfor giving me the wrong idea.
+Dialogue: 0,0:04:38.48,0:04:40.11,main,Noelle,0000,0000,0000,,You moron!
+Dialogue: 0,0:04:40.11,0:04:42.03,main,Noelle,0000,0000,0000,,How stupid can you be?! You moron!
+Dialogue: 0,0:04:42.03,0:04:44.59,main,Asta,0000,0000,0000,,Hey, wait a second, Noelle!
+Dialogue: 0,0:04:45.41,0:04:47.16,main,Sally,0000,0000,0000,,So this must be youth.
+Dialogue: 0,0:04:49.30,0:04:52.14,main,Noelle,0000,0000,0000,,Honestly, that stupid Stupidsta...
+Dialogue: 0,0:04:52.14,0:04:57.45,main,Noelle,0000,0000,0000,,I-I mean, I guess it's slightly my fault \Nfor getting the wrong idea.
+Dialogue: 0,0:04:58.99,0:05:01.09,main,Noelle,0000,0000,0000,,But it's not like I could ever apologize.
+Dialogue: 0,0:05:01.09,0:05:04.28,main,Sally,0000,0000,0000,,Say there, young lady...
+Dialogue: 0,0:05:05.01,0:05:09.85,sign_7313_96_Fortunetelling,Sign,0000,0000,0000,,Fortunetelling
+Dialogue: 0,0:05:05.99,0:05:09.85,main,Sally,0000,0000,0000,,I-It seems like something's troubling you.
+Dialogue: 0,0:05:09.85,0:05:11.52,main,Noelle,0000,0000,0000,,N-Not really.
+Dialogue: 0,0:05:11.52,0:05:14.92,main,Noelle,0000,0000,0000,,I'm royalty! Like anything \Nwould ever bother me.
+Dialogue: 0,0:05:17.15,0:05:20.11,main,Sally,0000,0000,0000,,I see something about a present.
+Dialogue: 0,0:05:20.11,0:05:21.02,main,Noelle,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:21.02,0:05:23.81,top,Sally,0000,0000,0000,,To be more specific, it says,
+Dialogue: 0,0:05:23.61,0:05:33.08,sign_7759_105__I_want_to_apolo,Sign,0000,0000,0000,,"I want to apologize for kicking Asta, who was dressed up as a present, \Nbut I can't apologize because I'm royalty"
+Dialogue: 0,0:05:23.81,0:05:29.74,top,Sally,0000,0000,0000,,"I want to apologize for kicking Asta, \Nwho was dressed up as a present,
+Dialogue: 0,0:05:29.74,0:05:33.08,top,Sally,0000,0000,0000,,but I can't apologize because I'm royalty."
+Dialogue: 0,0:05:33.29,0:05:37.87,sign_7991_106_What_a_terrifyin,Sign,0000,0000,0000,,What a terrifying fortune...!!
+Dialogue: 0,0:05:34.50,0:05:37.87,main,Noelle,0000,0000,0000,,I-It's spot-on... Terrifyingly so!
+Dialogue: 0,0:05:37.87,0:05:43.63,main,Sally,0000,0000,0000,,Right? My fortunes are usually spot-on.
+Dialogue: 0,0:05:43.63,0:05:49.22,main,Sally,0000,0000,0000,,Want me to find out how you \Ncould properly apologize to him?
+Dialogue: 0,0:05:50.08,0:05:53.60,main,Noelle,0000,0000,0000,,W-Well... If you absolutely insist,
+Dialogue: 0,0:05:53.60,0:05:55.69,main,Noelle,0000,0000,0000,,I guess I'll let you tell me my fortune.
+Dialogue: 0,0:05:55.69,0:05:57.68,main,Noelle,0000,0000,0000,,Will this cover the cost?
+Dialogue: 0,0:05:59.85,0:06:03.17,main,Sally,0000,0000,0000,,First, I'll read your palms.
+Dialogue: 0,0:06:01.23,0:06:03.32,sign_8661_114_Palm_Reading,Sign,0000,0000,0000,,Palm Reading
+Dialogue: 0,0:06:03.17,0:06:06.07,top,Sally,0000,0000,0000,,Next, I'll read your elbows \Nand your underarms.
+Dialogue: 0,0:06:03.82,0:06:06.07,sign_8723_116_Elbow_Reading,Sign,0000,0000,0000,,Elbow Reading
+Dialogue: 0,0:06:04.90,0:06:06.07,sign_8749_117_Underarm_Reading,Sign,0000,0000,0000,,Underarm Reading
+Dialogue: 0,0:06:06.07,0:06:09.31,top,Sally,0000,0000,0000,,Followed by reading your feet, \Nyour knees, your butt, your bellybutton...
+Dialogue: 0,0:06:06.61,0:06:10.41,sign_8790_119_Feet_Reading,Sign,0000,0000,0000,,{\fad(1,1564)}Feet Reading
+Dialogue: 0,0:06:07.03,0:06:10.41,sign_8800_120_Knee_Reading,Sign,0000,0000,0000,,{\fad(1,1564)}Knee Reading
+Dialogue: 0,0:06:07.61,0:06:10.41,sign_8814_121_Butt_Reading,Sign,0000,0000,0000,,{\fad(1,1564)}Butt Reading
+Dialogue: 0,0:06:08.11,0:06:10.41,sign_8826_122_Bellybutton_Read,Sign,0000,0000,0000,,{\fad(1,1564)}Bellybutton Reading
+Dialogue: 0,0:06:09.31,0:06:11.66,top,Sally,0000,0000,0000,,I'll carefully operate on your whole body...
+Dialogue: 0,0:06:11.66,0:06:14.74,main,Sally,0000,0000,0000,,I mean, I'll read your whole body.
+Dialogue: 0,0:06:14.74,0:06:18.12,sign_2949_37_Silence,Sfx,0000,0000,0000,,Stare...
+Dialogue: 0,0:06:18.12,0:06:19.67,main,Noelle,0000,0000,0000,,You're so thorough!
+Dialogue: 0,0:06:18.12,0:06:19.67,sign_9066_127_Shine,Sfx,0000,0000,0000,,Shine
+Dialogue: 0,0:06:19.67,0:06:22.76,main,Sally,0000,0000,0000,,That helps me give the best fortunes.
+Dialogue: 0,0:06:22.76,0:06:24.55,main,Sally,0000,0000,0000,,Now, hop right up there.
+Dialogue: 0,0:06:24.55,0:06:25.63,main,Noelle,0000,0000,0000,,Okay.
+Dialogue: 0,0:06:25.93,0:06:29.83,main,Sally,0000,0000,0000,,Now... let the operation begin!
+Dialogue: 0,0:06:29.83,0:06:32.77,main,Sally,0000,0000,0000,,Go! Tap, tap, tap...
+Dialogue: 0,0:06:33.19,0:06:37.14,main,Asta,0000,0000,0000,,Hey, Noelle! Where'd you go?
+Dialogue: 0,0:06:37.14,0:06:39.18,main,Yuno,0000,0000,0000,,I have a bad feeling about this.
+Dialogue: 0,0:06:39.18,0:06:40.29,main,Noelle,0000,0000,0000,,Asta...
+Dialogue: 0,0:06:40.81,0:06:44.12,main,Noelle,0000,0000,0000,,I can properly apologize now.
+Dialogue: 0,0:06:45.36,0:06:47.67,main,Asta,0000,0000,0000,,Uh, before you apologize,
+Dialogue: 0,0:06:47.67,0:06:49.86,main,Asta,0000,0000,0000,,you're apparently a machine now!
+Dialogue: 0,0:06:49.86,0:06:51.78,main,Noelle,0000,0000,0000,,Apology mode, activate!
+Dialogue: 0,0:06:53.18,0:06:54.70,main,Noelle,0000,0000,0000,,I'm terribly sorry.
+Dialogue: 0,0:06:54.70,0:06:56.86,main,Asta,0000,0000,0000,,Uh, who the heck was that?! \NThat's definitely not your voice!
+Dialogue: 0,0:06:56.86,0:06:57.74,main,Yuno,0000,0000,0000,,What a nice voice.
+Dialogue: 0,0:06:57.74,0:07:02.78,italics,Nar,0000,0000,0000,,And so, even Noelle was turned \Ninto a machine by the culprit.
+Dialogue: 0,0:07:03.11,0:07:06.09,italics,Nar,0000,0000,0000,,Also, we're just summarizing now \Nbecause of the lack of time,
+Dialogue: 0,0:07:06.09,0:07:07.96,main,Nar,0000,0000,0000,,but Grey has also been turned into a machine!
+Dialogue: 0,0:07:06.42,0:07:10.26,sign_10224_146_I____I_m_so_emba,Sfx,0000,0000,0000,,I... I'm so\N embarrassed...
+Dialogue: 0,0:07:07.96,0:07:09.17,main,Asta,0000,0000,0000,,What?!
+Dialogue: 0,0:07:09.17,0:07:10.26,main,Yuno,0000,0000,0000,,You can't be serious.
+Dialogue: 0,0:07:10.26,0:07:12.60,italics,Nar,0000,0000,0000,,What's going to happen to the Black Bulls?
+Dialogue: 0,0:07:10.26,0:07:19.27,sign_10316_149_Heh_heh_heh___,Sfx,0000,0000,0000,,Heh heh heh...
+Dialogue: 0,0:07:12.60,0:07:16.23,italics,Nar,0000,0000,0000,,Will they all really be turned into machines?
+Dialogue: 0,0:07:16.23,0:07:17.56,italics,Nar,0000,0000,0000,,To be continued!
+Dialogue: 0,0:07:20.28,0:07:22.54,italics,Nar,0000,0000,0000,,Yuno turned back into a baby!
+Dialogue: 0,0:07:22.54,0:07:26.62,italics,Nar,0000,0000,0000,,He crawls across the world going \Ngoo-goo ga-ga in search of boobs.
+Dialogue: 0,0:07:26.62,0:07:29.31,italics,Nar,0000,0000,0000,,And then, suddenly, \Na goddess descends before Yuno
+Dialogue: 0,0:07:27.52,0:07:33.78,sign_9355_141_Next_Time_Marie_,Sign,0000,0000,0000,,Next Time\N{\fs28}A Sudden Battle with the Demon (Lies)
+Dialogue: 0,0:07:29.31,0:07:32.39,italics,Nar,0000,0000,0000,,and allows him to suckle \Non her teat. Yuno is delighted.
+
