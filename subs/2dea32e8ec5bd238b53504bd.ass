@@ -1,0 +1,582 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: 0
+Video Zoom: 4
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: OPTL,FOT Seurat ProN Strp ExtraBold,68,&H00FFFFFF,&H000000FF,&H19000000,&HC8000000,0,0,0,0,100,100,0,0,1,3.5,0,2,15,15,15,0
+Style: OPRomanji,CursedKuerbis,75,&H00FFFFFF,&H00B1B3B3,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,1.5,8,15,15,23,0
+Style: Main,PT Sans Tight v2,68,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,3.4,1,2,90,90,55,0
+Style: EDRomanji,GNKana-Kon-iro Nightfall,70,&H00FFFFFF,&H0000AEFF,&H00000000,&HFF000000,0,0,0,0,90,100,0,0,1,3,3,8,15,15,20,0
+Style: EDTL,GNKana-Kon-iro Nightfall,70,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,90,100,0,0,1,3,3,2,15,15,25,0
+Style: Title,Bauhaus 93,108,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Sign_DoNotEnter,Franklin Gothic Demi Cond,45,&H0001173A,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,2,20,20,19,1
+Style: Sign_SpiritBegone,Franklin Gothic Demi Cond,45,&H0001173A,&H000000FF,&H00FFFFFF,&H96000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,19,1
+Style: ReimuSign 1,Franklin Gothic Demi Cond,45,&H00AB935D,&H000000FF,&H00E1DBC5,&H96000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,19,1
+Style: Title 2,Bauhaus 93,140,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Temple Sign,Forte,45,&H00171717,&H00F7F9FB,&H00555555,&HFF000000,0,0,0,0,100,100,0,0,1,1,1,8,10,10,60,1
+Style: School sign,Franklin Gothic Demi Cond,60,&H00000000,&H0037373B,&H00FDFDFE,&H96000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,19,1
+Style: 2nd title,Arnold 2.1,84,&H002248E4,&H00FF00FF,&H00000000,&H00F6F6FA,0,0,0,0,100,100,0,0,1,2,4,2,10,10,10,1
+Style: 3rd title,Arnold 2.1,84,&H00FFFEFE,&H00FF00FF,&H00000000,&H00F6F6FA,0,0,0,0,100,100,0,0,1,2,4,2,10,10,10,1
+Style: Announcement Sign,Franklin Gothic Demi Cond,60,&H00000000,&H0037373B,&H00FDFDFE,&H96000000,0,0,0,0,100,100,0,0,1,3,0,2,20,20,19,1
+Style: Whiteboard Text,Segoe Print,50,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,10,10,10,1
+Style: train_schedule,Arial,32,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+Style: class_sign,Arial,60,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+Style: Suzu_Jun,Franklin Gothic Demi Cond,48,&H00465092,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,3,1,2,10,10,10,1
+Style: Sunday,Impact,72,&H00050CD9,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,10,1
+Style: Oricon Sign,BloklettersViltstiftFxd,120,&H00FB9E75,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,10,1
+Style: Guinness Sign,BadaBoom BB,84,&H0048ECFB,&H000000FF,&H00FFFFFF,&H00BFBFC0,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Scoreboard,Segoe Print,72,&H00DFE1D9,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,0,1,8,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.18,0:00:19.52,OPTL,,0,0,0,,If you turn me into a cyborg
+Dialogue: 0,0:00:17.18,0:00:19.52,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k54\t(0,540,\1c&H00FF00&)\t(540,740,\alpha&HFF&)}Kai{\fad(200,200)\r\k72\t(540,1260,\1c&H00FF00&)\t(1260,1460,\alpha&HFF&)}zou {\fad(200,200)\r\k54\t(1260,1800,\1c&H00FF00&)\t(1800,2000,\alpha&HFF&)}su{\fad(200,200)\r\k17\t(1800,1970,\1c&H00FF00&)\t(1970,2170,\alpha&HFF&)}ru {\fad(200,200)\r\k34\t(1970,2310,\1c&H00FF00&)\t(2310,2510,\alpha&HFF&)}na{\fad(200,200)\r\k9\t(2310,2400,\1c&H00FF00&)\t(2400,2600,\alpha&HFF&)}ra
+Dialogue: 0,0:00:19.73,0:00:22.19,OPTL,,0,0,0,,install a self-destruct device
+Dialogue: 0,0:00:19.73,0:00:22.19,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k54\t(0,540,\1c&H00FF00&)\t(540,740,\alpha&HFF&)}Ji{\fad(200,200)\r\k18\t(540,720,\1c&H00FF00&)\t(720,920,\alpha&HFF&)}ba{\fad(200,200)\r\k67\t(720,1390,\1c&H00FF00&)\t(1390,1590,\alpha&HFF&)}ku {\fad(200,200)\r\k42\t(1390,1810,\1c&H00FF00&)\t(1810,2010,\alpha&HFF&)}so{\fad(200,200)\r\k33\t(1810,2140,\1c&H00FF00&)\t(2140,2340,\alpha&HFF&)}u{\fad(200,200)\r\k26\t(2140,2400,\1c&H00FF00&)\t(2400,2600,\alpha&HFF&)}chi {\fad(200,200)\r\k6\t(2400,2460,\1c&H00FF00&)\t(2460,2660,\alpha&HFF&)}wa
+Dialogue: 0,0:00:22.36,0:00:25.90,OPTL,,0,0,0,,as an option
+Dialogue: 0,0:00:22.36,0:00:25.90,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k38\t(0,380,\1c&H00FF00&)\t(380,580,\alpha&HFF&)}op{\fad(200,200)\r\k98\t(380,1360,\1c&H00FF00&)\t(1360,1560,\alpha&HFF&)}shon {\fad(200,200)\r\k42\t(1360,1780,\1c&H00FF00&)\t(1780,1980,\alpha&HFF&)}tsu{\fad(200,200)\r\k35\t(1780,2130,\1c&H00FF00&)\t(2130,2330,\alpha&HFF&)}ke{\fad(200,200)\r\k29\t(2130,2420,\1c&H00FF00&)\t(2420,2620,\alpha&HFF&)}te {\fad(200,200)\r\k38\t(2420,2800,\1c&H00FF00&)\t(2800,3000,\alpha&HFF&)}ku{\fad(200,200)\r\k74\t(2800,3540,\1c&H00FF00&)\t(3540,3740,\alpha&HFF&)}re
+Dialogue: 0,0:00:27.57,0:00:28.70,OPTL,,0,0,0,,If I
+Dialogue: 0,0:00:27.57,0:00:28.70,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k52\t(0,520,\1c&H00FF00&)\t(520,720,\alpha&HFF&)}Ki{\fad(200,200)\r\k20\t(520,720,\1c&H00FF00&)\t(720,920,\alpha&HFF&)}mi {\fad(200,200)\r\k42\t(720,1140,\1c&H00FF00&)\t(1140,1340,\alpha&HFF&)}o
+Dialogue: 0,0:00:28.90,0:00:31.32,OPTL,,0,0,0,,can't protect you
+Dialogue: 0,0:00:28.90,0:00:31.32,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k50\t(0,500,\1c&H00FF00&)\t(500,700,\alpha&HFF&)}Ma{\fad(200,200)\r\k18\t(500,680,\1c&H00FF00&)\t(680,880,\alpha&HFF&)}mo{\fad(200,200)\r\k52\t(680,1200,\1c&H00FF00&)\t(1200,1400,\alpha&HFF&)}t{\fad(200,200)\r\k33\t(1200,1530,\1c&H00FF00&)\t(1530,1730,\alpha&HFF&)}te {\fad(200,200)\r\k15\t(1530,1680,\1c&H00FF00&)\t(1680,1880,\alpha&HFF&)}ya{\fad(200,200)\r\k14\t(1680,1820,\1c&H00FF00&)\t(1820,2020,\alpha&HFF&)}re{\fad(200,200)\r\k22\t(1820,2040,\1c&H00FF00&)\t(2040,2240,\alpha&HFF&)}na{\fad(200,200)\r\k29\t(2040,2330,\1c&H00FF00&)\t(2330,2530,\alpha&HFF&)}i {\fad(200,200)\r\k7\t(2330,2400,\1c&H00FF00&)\t(2400,2600,\alpha&HFF&)}na{\fad(200,200)\r\k7\t(2400,2470,\1c&H00FF00&)\t(2470,2670,\alpha&HFF&)}ra
+Dialogue: 0,0:00:31.45,0:00:32.57,OPTL,,0,0,0,,living
+Dialogue: 0,0:00:31.45,0:00:32.57,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k35\t(0,350,\1c&H00FF00&)\t(350,550,\alpha&HFF&)}I{\fad(200,200)\r\k39\t(350,740,\1c&H00FF00&)\t(740,940,\alpha&HFF&)}ki{\fad(200,200)\r\k22\t(740,960,\1c&H00FF00&)\t(960,1160,\alpha&HFF&)}te{\fad(200,200)\r\k17\t(960,1130,\1c&H00FF00&)\t(1130,1330,\alpha&HFF&)}ru
+Dialogue: 0,0:00:32.78,0:00:33.87,OPTL,,0,0,0,,has no meaning
+Dialogue: 0,0:00:32.78,0:00:33.87,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k33\t(0,330,\1c&H00FF00&)\t(330,530,\alpha&HFF&)}i{\fad(200,200)\r\k19\t(330,520,\1c&H00FF00&)\t(520,720,\alpha&HFF&)}mi {\fad(200,200)\r\k14\t(520,660,\1c&H00FF00&)\t(660,860,\alpha&HFF&)}na{\fad(200,200)\r\k48\t(660,1140,\1c&H00FF00&)\t(1140,1340,\alpha&HFF&)}i
+Dialogue: 0,0:00:34.03,0:00:36.79,OPTL,,0,0,0,,at all to me
+Dialogue: 0,0:00:34.03,0:00:36.79,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k34\t(0,340,\1c&H00FF00&)\t(340,540,\alpha&HFF&)}o{\fad(200,200)\r\k18\t(340,520,\1c&H00FF00&)\t(520,720,\alpha&HFF&)}re {\fad(200,200)\r\k18\t(520,700,\1c&H00FF00&)\t(700,900,\alpha&HFF&)}na {\fad(200,200)\r\k32\t(700,1020,\1c&H00FF00&)\t(1020,1220,\alpha&HFF&)}no {\fad(200,200)\r\k32\t(1020,1340,\1c&H00FF00&)\t(1340,1540,\alpha&HFF&)}da{\fad(200,200)\r\k16\t(1340,1500,\1c&H00FF00&)\t(1500,1700,\alpha&HFF&)}ka{\fad(200,200)\r\k123\t(1500,2730,\1c&H00FF00&)\t(2730,2930,\alpha&HFF&)}ra
+Dialogue: 0,0:00:37.75,0:00:40.21,OPTL,,0,0,0,,Even if I had my erased memories back
+Dialogue: 0,0:00:37.75,0:00:40.21,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k50\t(0,500,\1c&H00FF00&)\t(500,700,\alpha&HFF&)}Ke{\fad(200,200)\r\k17\t(500,670,\1c&H00FF00&)\t(670,870,\alpha&HFF&)}sa{\fad(200,200)\r\k19\t(670,860,\1c&H00FF00&)\t(860,1060,\alpha&HFF&)}re{\fad(200,200)\r\k14\t(860,1000,\1c&H00FF00&)\t(1000,1200,\alpha&HFF&)}ta {\fad(200,200)\r\k17\t(1000,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}ki{\fad(200,200)\r\k14\t(1170,1310,\1c&H00FF00&)\t(1310,1510,\alpha&HFF&)}o{\fad(200,200)\r\k21\t(1310,1520,\1c&H00FF00&)\t(1520,1720,\alpha&HFF&)}ku {\fad(200,200)\r\k13\t(1520,1650,\1c&H00FF00&)\t(1650,1850,\alpha&HFF&)}ni {\fad(200,200)\r\k16\t(1650,1810,\1c&H00FF00&)\t(1810,2010,\alpha&HFF&)}sa{\fad(200,200)\r\k30\t(1810,2110,\1c&H00FF00&)\t(2110,2310,\alpha&HFF&)}e {\fad(200,200)\r\k36\t(2110,2470,\1c&H00FF00&)\t(2470,2670,\alpha&HFF&)}mo
+Dialogue: 0,0:00:40.37,0:00:42.83,OPTL,,0,0,0,,I wouldn't remember the two of us
+Dialogue: 0,0:00:40.37,0:00:42.83,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k20\t(0,200,\1c&H00FF00&)\t(200,400,\alpha&HFF&)}fu{\fad(200,200)\r\k21\t(200,410,\1c&H00FF00&)\t(410,610,\alpha&HFF&)}ta{\fad(200,200)\r\k34\t(410,750,\1c&H00FF00&)\t(750,950,\alpha&HFF&)}ri {\fad(200,200)\r\k32\t(750,1070,\1c&H00FF00&)\t(1070,1270,\alpha&HFF&)}no {\fad(200,200)\r\k12\t(1070,1190,\1c&H00FF00&)\t(1190,1390,\alpha&HFF&)}o{\fad(200,200)\r\k18\t(1190,1370,\1c&H00FF00&)\t(1370,1570,\alpha&HFF&)}mo{\fad(200,200)\r\k31\t(1370,1680,\1c&H00FF00&)\t(1680,1880,\alpha&HFF&)}i{\fad(200,200)\r\k20\t(1680,1880,\1c&H00FF00&)\t(1880,2080,\alpha&HFF&)}de {\fad(200,200)\r\k32\t(1880,2200,\1c&H00FF00&)\t(2200,2400,\alpha&HFF&)}na{\fad(200,200)\r\k26\t(2200,2460,\1c&H00FF00&)\t(2460,2660,\alpha&HFF&)}i
+Dialogue: 0,0:00:43.08,0:00:47.71,OPTL,,0,0,0,,That's my one-sided and self-destructive love
+Dialogue: 0,0:00:43.08,0:00:47.71,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k59\t(0,590,\1c&H00FF00&)\t(590,790,\alpha&HFF&)}Sou {\fad(200,200)\r\k34\t(590,930,\1c&H00FF00&)\t(930,1130,\alpha&HFF&)}wan{\fad(200,200)\r\k33\t(930,1260,\1c&H00FF00&)\t(1260,1460,\alpha&HFF&)}sai{\fad(200,200)\r\k31\t(1260,1570,\1c&H00FF00&)\t(1570,1770,\alpha&HFF&)}do {\fad(200,200)\r\k33\t(1570,1900,\1c&H00FF00&)\t(1900,2100,\alpha&HFF&)}ji{\fad(200,200)\r\k33\t(1900,2230,\1c&H00FF00&)\t(2230,2430,\alpha&HFF&)}ba{\fad(200,200)\r\k31\t(2230,2540,\1c&H00FF00&)\t(2540,2740,\alpha&HFF&)}ku {\fad(200,200)\r\k33\t(2540,2870,\1c&H00FF00&)\t(2870,3070,\alpha&HFF&)}no {\fad(200,200)\r\k72\t(2870,3590,\1c&H00FF00&)\t(3590,3790,\alpha&HFF&)}a{\fad(200,200)\r\k42\t(3590,4010,\1c&H00FF00&)\t(4010,4210,\alpha&HFF&)}i{\fad(200,200)\r\k66\t(4010,4670,\1c&H00FF00&)\t(4670,4870,\alpha&HFF&)}sa
+Dialogue: 0,0:00:48.72,0:00:50.68,OPTL,,0,0,0,,I am still young
+Dialogue: 0,0:00:48.72,0:00:50.68,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k44\t(0,440,\1c&H00FF00&)\t(440,640,\alpha&HFF&)}A{\fad(200,200)\r\k12\t(440,560,\1c&H00FF00&)\t(560,760,\alpha&HFF&)}ta{\fad(200,200)\r\k52\t(560,1080,\1c&H00FF00&)\t(1080,1280,\alpha&HFF&)}ra {\fad(200,200)\r\k31\t(1080,1390,\1c&H00FF00&)\t(1390,1590,\alpha&HFF&)}wa{\fad(200,200)\r\k38\t(1390,1770,\1c&H00FF00&)\t(1770,1970,\alpha&HFF&)}ka{\fad(200,200)\r\k23\t(1770,2000,\1c&H00FF00&)\t(2000,2200,\alpha&HFF&)}i
+Dialogue: 0,0:00:50.88,0:00:54.14,OPTL,,0,0,0,,but willing to exchange my life for yours
+Dialogue: 0,0:00:50.88,0:00:54.14,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k38\t(0,380,\1c&H00FF00&)\t(380,580,\alpha&HFF&)}I{\fad(200,200)\r\k15\t(380,530,\1c&H00FF00&)\t(530,730,\alpha&HFF&)}no{\fad(200,200)\r\k16\t(530,690,\1c&H00FF00&)\t(690,890,\alpha&HFF&)}chi {\fad(200,200)\r\k12\t(690,810,\1c&H00FF00&)\t(810,1010,\alpha&HFF&)}o {\fad(200,200)\r\k27\t(810,1080,\1c&H00FF00&)\t(1080,1280,\alpha&HFF&)}hi{\fad(200,200)\r\k15\t(1080,1230,\1c&H00FF00&)\t(1230,1430,\alpha&HFF&)}ki{\fad(200,200)\r\k17\t(1230,1400,\1c&H00FF00&)\t(1400,1600,\alpha&HFF&)}ka{\fad(200,200)\r\k16\t(1400,1560,\1c&H00FF00&)\t(1560,1760,\alpha&HFF&)}e{\fad(200,200)\r\k15\t(1560,1710,\1c&H00FF00&)\t(1710,1910,\alpha&HFF&)}shi{\fad(200,200)\r\k16\t(1710,1870,\1c&H00FF00&)\t(1870,2070,\alpha&HFF&)}ta {\fad(200,200)\r\k15\t(1870,2020,\1c&H00FF00&)\t(2020,2220,\alpha&HFF&)}to{\fad(200,200)\r\k16\t(2020,2180,\1c&H00FF00&)\t(2180,2380,\alpha&HFF&)}te {\fad(200,200)\r\k13\t(2180,2310,\1c&H00FF00&)\t(2310,2510,\alpha&HFF&)}ka{\fad(200,200)\r\k18\t(2310,2490,\1c&H00FF00&)\t(2490,2690,\alpha&HFF&)}ma{\fad(200,200)\r\k16\t(2490,2650,\1c&H00FF00&)\t(2650,2850,\alpha&HFF&)}wa{\fad(200,200)\r\k68\t(2650,3330,\1c&H00FF00&)\t(3330,3530,\alpha&HFF&)}nai
+Dialogue: 0,0:00:55.31,0:00:56.97,OPTL,,0,0,0,,I'll become
+Dialogue: 0,0:00:55.31,0:00:56.97,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k61\t(0,610,\1c&H00FF00&)\t(610,810,\alpha&HFF&)}Ki{\fad(200,200)\r\k36\t(610,970,\1c&H00FF00&)\t(970,1170,\alpha&HFF&)}mi {\fad(200,200)\r\k63\t(970,1600,\1c&H00FF00&)\t(1600,1800,\alpha&HFF&)}no
+Dialogue: 0,0:00:57.52,0:00:59.18,OPTL,,0,0,0,,your hero
+Dialogue: 0,0:00:57.52,0:00:59.18,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k40\t(0,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}hii{\fad(200,200)\r\k30\t(400,700,\1c&H00FF00&)\t(700,900,\alpha&HFF&)}roo {\fad(200,200)\r\k18\t(700,880,\1c&H00FF00&)\t(880,1080,\alpha&HFF&)}ni {\fad(200,200)\r\k30\t(880,1180,\1c&H00FF00&)\t(1180,1380,\alpha&HFF&)}na{\fad(200,200)\r\k48\t(1180,1660,\1c&H00FF00&)\t(1660,1860,\alpha&HFF&)}ru
+Dialogue: 0,0:00:59.48,0:01:01.77,OPTL,,0,0,0,,If you are
+Dialogue: 0,0:00:59.48,0:01:01.77,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k14\t(0,140,\1c&H00FF00&)\t(140,340,\alpha&HFF&)}ki{\fad(200,200)\r\k49\t(140,630,\1c&H00FF00&)\t(630,830,\alpha&HFF&)}mi {\fad(200,200)\r\k34\t(630,970,\1c&H00FF00&)\t(970,1170,\alpha&HFF&)}ga {\fad(200,200)\r\k7\t(970,1040,\1c&H00FF00&)\t(1040,1240,\alpha&HFF&)}a{\fad(200,200)\r\k24\t(1040,1280,\1c&H00FF00&)\t(1280,1480,\alpha&HFF&)}ku{\fad(200,200)\r\k54\t(1280,1820,\1c&H00FF00&)\t(1820,2020,\alpha&HFF&)}tou {\fad(200,200)\r\k44\t(1820,2260,\1c&H00FF00&)\t(2260,2460,\alpha&HFF&)}de
+Dialogue: 0,0:01:01.98,0:01:06.15,OPTL,,0,0,0,,kidnapped by villains
+Dialogue: 0,0:01:01.98,0:01:06.15,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k46\t(0,460,\1c&H00FF00&)\t(460,660,\alpha&HFF&)}sa{\fad(200,200)\r\k25\t(460,710,\1c&H00FF00&)\t(710,910,\alpha&HFF&)}ra{\fad(200,200)\r\k38\t(710,1090,\1c&H00FF00&)\t(1090,1290,\alpha&HFF&)}t{\fad(200,200)\r\k32\t(1090,1410,\1c&H00FF00&)\t(1410,1610,\alpha&HFF&)}te {\fad(200,200)\r\k25\t(1410,1660,\1c&H00FF00&)\t(1660,1860,\alpha&HFF&)}ku{\fad(200,200)\r\k43\t(1660,2090,\1c&H00FF00&)\t(2090,2290,\alpha&HFF&)}re{\fad(200,200)\r\k83\t(2090,2920,\1c&H00FF00&)\t(2920,3120,\alpha&HFF&)}ta {\fad(200,200)\r\k35\t(2920,3270,\1c&H00FF00&)\t(3270,3470,\alpha&HFF&)}na{\fad(200,200)\r\k93\t(3270,4200,\1c&H00FF00&)\t(4200,4400,\alpha&HFF&)}ra
+Dialogue: 0,0:01:06.52,0:01:10.57,OPTL,,0,0,0,,You can upgrade me as you please
+Dialogue: 0,0:01:06.52,0:01:10.57,OPRomanji,,0,0,0,fx,{\fad(200,200)\r\k46\t(0,460,\1c&H00FF00&)\t(460,660,\alpha&HFF&)}ka{\fad(200,200)\r\k22\t(460,680,\1c&H00FF00&)\t(680,880,\alpha&HFF&)}tte {\fad(200,200)\r\k9\t(680,770,\1c&H00FF00&)\t(770,970,\alpha&HFF&)}ni {\fad(200,200)\r\k34\t(770,1110,\1c&H00FF00&)\t(1110,1310,\alpha&HFF&)}kai{\fad(200,200)\r\k41\t(1110,1520,\1c&H00FF00&)\t(1520,1720,\alpha&HFF&)}zou {\fad(200,200)\r\k24\t(1520,1760,\1c&H00FF00&)\t(1760,1960,\alpha&HFF&)}shi{\fad(200,200)\r\k12\t(1760,1880,\1c&H00FF00&)\t(1880,2080,\alpha&HFF&)}te {\fad(200,200)\r\k22\t(1880,2100,\1c&H00FF00&)\t(2100,2300,\alpha&HFF&)}mo {\fad(200,200)\r\k15\t(2100,2250,\1c&H00FF00&)\t(2250,2450,\alpha&HFF&)}i{\fad(200,200)\r\k36\t(2250,2610,\1c&H00FF00&)\t(2610,2810,\alpha&HFF&)}i {\fad(200,200)\r\k145\t(2610,4060,\1c&H00FF00&)\t(4060,4260,\alpha&HFF&)}ze
+Dialogue: 1,0:01:10.99,0:01:14.57,Title,,0,0,0,,{\fad(529,0)\frz14.501\3c&H0420EA&\pos(602,234)}Katte Ni
+Dialogue: 1,0:01:10.99,0:01:14.57,Title 2,,0,0,0,,{\fad(529,0)\frz14.501\c&H09FFFB&\3c&H0113E8&\pos(1477,1030)}Kaizou
+Dialogue: 0,0:01:11.45,0:01:14.57,Title,,0,0,0,,{\fad(529,0)\frz14.501\bord3.5\shad0\3c&H000000&\pos(603,234)}Katte Ni
+Dialogue: 0,0:01:11.45,0:01:14.57,Title 2,,0,0,0,,{\fad(529,0)\frz14.501\bord3.5\shad0\3c&H000000&\pos(1479,1031)}Kaizou
+Dialogue: 10,0:01:15.03,0:01:19.83,Main,,0,0,0,,Second year student of Torauma High School, Katsu Kaizō is a cyborg.
+Dialogue: 10,0:01:19.83,0:01:23.58,Main,,0,0,0,,Attacked by mysterious people \Nand left close to death with severe injuries
+Dialogue: 10,0:01:23.58,0:01:26.71,Main,,0,0,0,,he was turned into a cyborg by genius scientist Saien Suzu
+Dialogue: 10,0:01:26.71,0:01:29.01,Main,,0,0,0,,which saved his life.
+Dialogue: 10,0:01:29.01,0:01:31.42,Main,,0,0,0,,She brought along with her the underling Tsubouchi Chitan
+Dialogue: 10,0:01:31.42,0:01:33.76,Main,,0,0,0,,along with whom Kaizō continues his fight.
+Dialogue: 10,0:01:35.14,0:01:38.64,Main,,0,0,0,,Or at least, this is what he imagines.
+Dialogue: 10,0:01:43.77,0:01:45.40,Main,S,0,0,0,,This is a game about limits.
+Dialogue: 10,0:01:45.86,0:01:49.61,Main,S,0,0,0,,If the criminals love limits, they should show themselves for sure.
+Dialogue: 10,0:01:50.53,0:01:51.99,Main,S,0,0,0,,Your turn, Umi-chan.
+Dialogue: 10,0:01:53.82,0:01:55.28,Main,U,0,0,0,,I don't think they'll come for this...
+Dialogue: 10,0:01:57.53,0:01:58.66,Main,U,0,0,0,,They really came!
+Dialogue: 10,0:01:58.66,0:01:59.91,Main,Guy 1,0,0,0,,It's the limit!
+Dialogue: 10,0:01:59.91,0:02:01.25,Main,Guy 2,0,0,0,,It really is the limit!
+Dialogue: 10,0:02:01.25,0:02:05.63,Main,S,0,0,0,,It was you guys, right? You're the ones responsible \Nfor all these limit-incidents...
+Dialogue: 10,0:02:08.46,0:02:10.84,Main,S,0,0,0,,Why are you pushing people to their limits?
+Dialogue: 10,0:02:10.84,0:02:13.47,Main,S,0,0,0,,Isn't it better to leave some room and be safe?
+Dialogue: 10,0:02:13.93,0:02:18.33,Main,Guy 2,0,0,0,,We used to think that safety was better, too.
+Dialogue: 10,0:02:18.33,0:02:19.26,Main,S,0,0,0,,Then why...?
+Dialogue: 10,0:02:19.56,0:02:22.52,Main,Guy 2,0,0,0,,Because Japan's myth of safety has collapsed!
+Dialogue: 10,0:02:22.52,0:02:25.02,Main,Guy 2,0,0,0,,You're knocked down in a safety zone
+Dialogue: 10,0:02:25.40,0:02:27.73,Main,Guy 2,0,0,0,,get cut with a safety razor
+Dialogue: 0,0:02:27.73,0:02:30.65,Announcement Sign,,0,0,0,,{\pos(958,233)\frz12.087\4c&H000000&\c&H000000&\2c&HFFFFFF&\3c&HFFFFFF&}Successful Applicant Announcement
+Dialogue: 10,0:02:28.23,0:02:30.65,Main,Guy 2,0,0,0,,fail to get into your "safety school"
+Dialogue: 10,0:02:30.98,0:02:33.40,Main,Guy 2,0,0,0,,and get punched with safety shoes!
+Dialogue: 10,0:02:33.86,0:02:36.66,Main,Guy 2,0,0,0,,For the harmonious idiots that are today's Japanese
+Dialogue: 10,0:02:36.66,0:02:39.12,Main,Guy 2,0,0,0,,it's necessary to be nervous about your limits!
+Dialogue: 10,0:02:39.49,0:02:43.71,Main,U,0,0,0,,How stupid! Why do you need to push your limits on purpose?!
+Dialogue: 10,0:02:43.71,0:02:46.12,Main,U,0,0,0,,Isn't it better to just be safe?!
+Dialogue: 10,0:02:46.12,0:02:46.54,Main,Guy 2,0,0,0,,What!
+Dialogue: 10,0:02:46.54,0:02:48.29,Main,Guy 2,0,0,0,,so are you one of the safety obsessed, too?
+Dialogue: 10,0:02:48.29,0:02:50.34,Main,Guy 2,0,0,0,,A safety idealogue!!?
+Dialogue: 10,0:02:50.07,0:02:54.34,Main,Guy 2,0,0,0,,Is this a safe day!?
+Dialogue: 10,0:02:54.80,0:02:57.05,Main,U,0,0,0,,NO! Today is not a safe day!
+Dialogue: 10,0:02:57.05,0:02:58.43,Main,S,0,0,0,,So you check them.
+Dialogue: 10,0:02:58.43,0:03:00.10,Main,Y,0,0,0,,Even though you don't need to.
+Dialogue: 10,0:03:00.64,0:03:03.35,Main,K,0,0,0,,What's safe about Umi?
+Dialogue: 10,0:03:03.98,0:03:06.14,Main,K,0,0,0,,We don't need such a limited heroine!
+Dialogue: 10,0:03:06.14,0:03:10.32,Main,K,0,0,0,,Look at these Heroine-levels, she's way past the limits!
+Dialogue: 0,0:03:07.15,0:03:10.32,Whiteboard Text,K,0,0,0,,{\pos(1482,102)}Moé-Moé Level
+Dialogue: 0,0:03:07.15,0:03:10.32,Whiteboard Text,K,0,0,0,,{\pos(1387,707)}To●Heart Level
+Dialogue: 0,0:03:07.15,0:03:10.32,Whiteboard Text,K,0,0,0,,{\pos(1759,183)}Reader Popularity\NLevel
+Dialogue: 0,0:03:07.15,0:03:10.32,Whiteboard Text,K,0,0,0,,{\pos(706,507)}Actually, We Really Don't Need\NHer At This Point Level
+Dialogue: 0,0:03:07.15,0:03:10.32,Whiteboard Text,K,0,0,0,,{\pos(1190,233)}Heart-throb Level
+Dialogue: 0,0:03:07.15,0:03:10.32,Temple Sign,K,0,0,0,,{\pos(379,807)}{\fs60}Yamada-san
+Dialogue: 0,0:03:07.15,0:03:10.32,Temple Sign,K,0,0,0,,{\pos(1496,803)}{\fs60}Umi
+Dialogue: 10,0:03:10.32,0:03:12.73,Main,Umi,0,0,0,,{\b1}Just what do you mean by that?!{\b0}
+Dialogue: 10,0:03:14.94,0:03:19.05,Main,Guy 1,0,0,0,,Oh- Master, if you look closely at him... Isn't that Katsu Kaizō?
+Dialogue: 10,0:03:19.05,0:03:22.95,Main,Guy 2,0,0,0,,He's the guy who pricked us with safety pins \Nand ran us over in the safety zone!
+Dialogue: 10,0:03:23.29,0:03:26.71,Main,U,0,0,0,,More perverts you've created again!?
+Dialogue: 10,0:03:27.75,0:03:28.42,Main,Guy 2,0,0,0,,Well, it's all right...
+Dialogue: 10,0:03:28.71,0:03:33.00,Main,Guy 2,0,0,0,,Thanks to you our eyes were opened to how wonderful limits are.
+Dialogue: 10,0:03:36.42,0:03:38.09,Main,K,0,0,0,,A smile with margin?
+Dialogue: 10,0:03:38.36,0:03:41.74,Main,Guy 2,0,0,0,,D... Don't rudely say that it has margin!
+Dialogue: 10,0:03:41.74,0:03:43.68,Main,Guy 1,0,0,0,,We're always at our very limits!
+Dialogue: 10,0:03:44.56,0:03:44.93,Main,K,0,0,0,,Well then...
+Dialogue: 10,0:03:45.73,0:03:47.27,Main,K,0,0,0,,show me a smile at its limits.
+Dialogue: 10,0:03:49.02,0:03:50.81,Main,Guy 2,0,0,0,,A smile... at its limits...
+Dialogue: 10,0:03:54.23,0:03:56.11,Main,K,0,0,0,,How is that at its limits?
+Dialogue: 10,0:03:56.44,0:04:02.78,Main,K,0,0,0,,Your limits seem to be like recording \N121 minutes on a 120 minute tape.
+Dialogue: 10,0:04:03.37,0:04:05.20,Main,Guy 2,0,0,0,,W-what did you just say!?
+Dialogue: 10,0:04:05.87,0:04:08.16,Main,Y,0,0,0,,So that's not close to the limit?
+Dialogue: 10,0:04:08.50,0:04:12.71,Main,S,0,0,0,,There's roughly three extra minutes on a 120 minute tape.
+Dialogue: 10,0:04:13.34,0:04:15.21,Main,K,0,0,0,,You should at least try for 3 times as much
+Dialogue: 10,0:04:15.21,0:04:19.16,Main,K,0,0,0,,like recording a 15 episode anime on one tape!
+Dialogue: 10,0:04:19.16,0:04:20.89,Main,U,0,0,0,,Stop talking like a maniac!
+Dialogue: 10,0:04:21.34,0:04:24.89,Main,K,0,0,0,,A {\i1}good{\i0} example of a laugh at its limits is...
+Dialogue: 10,0:04:30.85,0:04:33.94,Main,K,0,0,0,,That's right! That's it! A laugh at its limits!
+Dialogue: 10,0:04:34.40,0:04:36.11,Main,Guy 2,0,0,0,,What is this bizarre, terrifying voice
+Dialogue: 10,0:04:36.28,0:04:37.49,Main,Guy 2,0,0,0,,it sounds as if it's not even of this world!
+Dialogue: 10,0:04:38.86,0:04:40.41,Main,Guy 1,0,0,0,,I'm scared, Master!
+Dialogue: 10,0:04:49.83,0:04:51.92,Main,Guys,0,0,0,,He's...at the limits of being human...!
+Dialogue: 10,0:04:56.00,0:05:00.38,Main,Guys,0,0,0,,I'm scared, please don't come near me!!
+Dialogue: 10,0:05:00.76,0:05:03.27,Main,S,0,0,0,,Chitan-kun, are you about to blow your fuse again?
+Dialogue: 10,0:05:03.27,0:05:06.60,Main,C,0,0,0,,I'm going on a journey to the limits, so I've got no margin left!
+Dialogue: 0,0:05:07.01,0:05:12.60,train_schedule,C,0,0,0,,{\frz5.259\pos(845,512)}Route 1: Departure 19:27, Arrival 00:37. Time: 5:10 (3:47 by train, 1:23 by others)
+Dialogue: 0,0:05:07.01,0:05:12.60,train_schedule,C,0,0,0,,{\frz5.694\pos(848,552)}Fares: 5,310 Yen (Train fees: 4,100 Yen, special fees: 1,210 Yen)
+Dialogue: 0,0:05:07.01,0:05:12.60,train_schedule,C,0,0,0,,{\pos(784,694)\frz7.028}Tachikawa (weather at 21 o'clock: cloudy)
+Dialogue: 0,0:05:07.01,0:05:12.60,train_schedule,C,0,0,0,,{\pos(734,768)\frz8.86}3 Stations by JR Ltd. Express Azusa No. 31
+Dialogue: 0,0:05:07.01,0:05:12.60,train_schedule,C,0,0,0,,{\frz13.177\pos(715,825)}Koufu
+Dialogue: 10,0:05:07.39,0:05:11.10,Main,C,0,0,0,,I was up all night thinking of a route so close to the limits, \Nthat if I make all the transfers...
+Dialogue: 10,0:05:11.10,0:05:12.60,Main,C,0,0,0,,I might barely make it home!!
+Dialogue: 10,0:05:13.35,0:05:16.77,Main,S,0,0,0,,These people also seem to like limits.
+Dialogue: 10,0:05:18.23,0:05:20.49,Main,C,0,0,0,,Wanna come...along with me?
+Dialogue: 10,0:05:20.49,0:05:21.32,Main,C,0,0,0,,Hm...?
+Dialogue: 10,0:05:23.03,0:05:24.07,Main,C,0,0,0,,{\b1}Let's go!{\b0}
+Dialogue: 10,0:05:31.00,0:05:33.00,Main,S,0,0,0,,He took them with him...
+Dialogue: 10,0:05:33.42,0:05:36.63,Main,Y,0,0,0,,Chitan-kun's love of trains is also pretty troublesome, huh?
+Dialogue: 10,0:05:37.04,0:05:38.92,Main,K,0,0,0,,You've got that right!
+Dialogue: 10,0:05:38.92,0:05:41.05,Main,U,0,0,0,,I think there's more wrong with it than that!
+Dialogue: 10,0:06:07.16,0:06:08.95,Main,Narrator,0,0,0,,Failed Transfer.
+Dialogue: 10,0:06:13.96,0:06:16.46,Main,,0,0,0,,{\an8}Torauma Park
+Dialogue: 0,0:06:24.72,0:06:26.22,School sign,,0,0,0,,{\fs108\pos(667,461)}2 - 32
+Dialogue: 10,0:06:26.55,0:06:29.81,Main,Girl 1,0,0,0,,My father's company went bankrupt.
+Dialogue: 10,0:06:30.26,0:06:32.23,Main,Girl 1,0,0,0,,Oh my... that's awful.
+Dialogue: 10,0:06:34.39,0:06:37.23,Main,U,0,0,0,,Hey, you know what I saw in the park this morning?
+Dialogue: 10,0:06:37.23,0:06:39.36,Main,U,0,0,0,,There was some man wearing a suit, sitting on a swing the whole time.
+Dialogue: 10,0:06:40.07,0:06:43.36,Main,U,0,0,0,,It has to be restructuring. I'm sure he can't tell his family!
+Dialogue: 10,0:06:46.41,0:06:48.87,Main,Narrator,0,0,0,,There are people who can't sense the mood.
+Dialogue: 10,0:06:50.79,0:06:53.70,Main,Ryou,0,0,0,,It's definitely over there...!
+Dialogue: 10,0:06:53.70,0:06:54.87,Main,Ryou's boyfriend,0,0,0,,Oh, really?
+Dialogue: 10,0:06:55.87,0:06:57.58,Main,Ryou,0,0,0,,Oh, Umi-chan.
+Dialogue: 10,0:06:57.58,0:06:59.04,Main,U,0,0,0,,Ah, Ryō-chan!
+Dialogue: 10,0:06:59.04,0:07:02.00,Main,Ryou,0,0,0,,Good timing! Do you know the film "Toraumaza"?
+Dialogue: 10,0:07:02.32,0:07:05.51,Main,U,0,0,0,,I was just on my way there, too!
+Dialogue: 10,0:07:05.51,0:07:08.51,Main,,0,0,0,,{\an8\i1}I love you...{\i0}
+Dialogue: 10,0:07:16.02,0:07:17.85,Main,U,0,0,0,,It turned out to be surprisingly funny, huh?
+Dialogue: 10,0:07:18.86,0:07:20.90,Main,Narrator,0,0,0,,There are people who can't sense the mood.
+Dialogue: 10,0:07:22.90,0:07:25.49,Main,Shie,0,0,0,,Hmmm.... ah....really?
+Dialogue: 10,0:07:25.87,0:07:27.86,Main,U,0,0,0,,And you know what? It's a masterpiece!
+Dialogue: 10,0:07:28.32,0:07:31.37,Main,Shie,0,0,0,,Say, Umi-chan, don't you need to take a bath now?
+Dialogue: 10,0:07:31.37,0:07:34.37,Main,Shie,0,0,0,,{\an8}Tomorrow's Love
+Dialogue: 10,0:07:31.83,0:07:34.37,Main,Shie,0,0,0,,And now that I think of it, TV dramas are starting up...
+Dialogue: 10,0:07:34.75,0:07:36.16,Main,U,0,0,0,,Oh, no problem, I've already taken a bath
+Dialogue: 10,0:07:36.16,0:07:38.37,Main,U,0,0,0,,and I don't watch TV dramas anyway.
+Dialogue: 10,0:07:38.37,0:07:40.75,Main,Narrator,0,0,0,,There are people who can't sense the mood.
+Dialogue: 0,0:07:41.21,0:07:44.21,2nd title,Title,0,0,0,,{\c&HE596EB&\fs130\pos(1002,827)}Going Musume
+Dialogue: 0,0:07:44.21,0:07:46.22,School sign,,0,0,0,,{\pos(664,646)}Sciencevestigation Club
+Dialogue: 10,0:07:46.63,0:07:48.37,Main,K,0,0,0,,It's a serious condition, isn't it.
+Dialogue: 10,0:07:48.37,0:07:52.18,Main,K,0,0,0,,If you're that bad at sensing mood, you'll never find any friends.
+Dialogue: 10,0:07:52.18,0:07:53.22,Main,U,0,0,0,,What was that?!
+Dialogue: 10,0:07:53.56,0:07:56.77,Main,U,0,0,0,,Don't be rude! Of course I can sense mood!!
+Dialogue: 10,0:07:57.10,0:07:59.15,Main,K,0,0,0,,If she doesn't notice it herself, there's no help for it.
+Dialogue: 10,0:07:59.15,0:08:01.36,Main,K,0,0,0,,She can't sense the mood anyway.
+Dialogue: 10,0:08:03.23,0:08:03.98,Main,S,0,0,0,,Now, now...
+Dialogue: 10,0:08:03.98,0:08:07.24,Main,S,0,0,0,,How about asking a third party?
+Dialogue: 0,0:08:07.24,0:08:08.74,Announcement Sign,,0,0,0,,{\an8}First Investigation Report\NYamada-san
+Dialogue: 10,0:08:09.07,0:08:10.49,Main,Y,0,0,0,,Huh? Umi-chan?
+Dialogue: 10,0:08:10.99,0:08:13.28,Main,Y,0,0,0,,Oh right, there was something...
+Dialogue: 0,0:08:13.28,0:08:16.16,School sign,Y,0,0,0,,{\fad(890,0)\an8\fs42\pos(845,162)\4c&HFFFFFF&}20th Torauma Cup
+Dialogue: 0,0:08:13.28,0:08:16.16,School sign,Y,0,0,0,,{\fad(890,0)\an8\fs72\pos(856,365)}Intra-school Marathon Competition
+Dialogue: 10,0:08:14.20,0:08:16.16,Main,Y,0,0,0,,Back during the school's marathon event...
+Dialogue: 10,0:08:16.75,0:08:19.92,Main,Y,0,0,0,,Our mood was all like "Let's run slowly everybody!"
+Dialogue: 10,0:08:31.64,0:08:36.10,Main,K,0,0,0,,Oh yeah, that's right. There are people who just care \Nabout their solo performance.
+Dialogue: 10,0:08:36.10,0:08:38.68,Main,Y,0,0,0,,Don't tell Umi-chan, or she'll put me on her hate list.
+Dialogue: 0,0:08:38.68,0:08:40.19,Announcement Sign,,0,0,0,,{\an8}2nd Investigation Report
+Dialogue: 10,0:08:40.19,0:08:41.69,Main,Girl,0,0,0,,Huh? Umi-chan?
+Dialogue: 10,0:08:42.56,0:08:45.32,Main,Girl,0,0,0,,Now that you mention it, I also remember something like that...
+Dialogue: 10,0:08:45.98,0:08:48.49,Main,Girl,0,0,0,,We had a little party at my place.
+Dialogue: 10,0:08:49.03,0:08:51.66,Main,Girl,0,0,0,,I win! Okay Umi-chan, that means a Penalty Game for you!
+Dialogue: 10,0:08:52.70,0:08:53.78,Main,U,0,0,0,,I don't want to.
+Dialogue: 10,0:08:56.79,0:08:58.54,Main,Girl,0,0,0,,But...you have to play a Penalty Game now...
+Dialogue: 10,0:08:58.54,0:08:59.21,Main,U,0,0,0,,I said I don't want to.
+Dialogue: 10,0:08:59.79,0:09:02.71,Main,U,0,0,0,,Why do I have to do something like that?
+Dialogue: 10,0:09:06.88,0:09:11.80,Main,K,0,0,0,,Yeah, there are those people \Nwho refuse Penalty Games and kill the party.
+Dialogue: 10,0:09:11.80,0:09:14.30,Main,Girl,0,0,0,,Don't tell Umi-chan, or she'll put me on her hate list.
+Dialogue: 0,0:09:14.30,0:09:15.05,Announcement Sign,,0,0,0,,{\an8}Grudge
+Dialogue: 10,0:09:15.05,0:09:19.81,Main,Girl,0,0,0,,Can-I-let-this-grudge-go-un-avenged...?!
+Dialogue: 0,0:09:15.05,0:09:19.81,Announcement Sign,Girl,0,0,0,,{\frz348.554\pos(242,879)}Grudge Note
+Dialogue: 10,0:09:20.18,0:09:22.94,Main,S,0,0,0,,There are more names in your hate list now, huh?
+Dialogue: 10,0:09:22.94,0:09:26.38,Main,K,0,0,0,,Well, well, Umi's inability to sense \Nthe mood is really showing itself now.
+Dialogue: 10,0:09:26.38,0:09:29.07,Main,U,0,0,0,,That's not true, those things just happened by chance!!
+Dialogue: 10,0:09:29.61,0:09:33.55,Main,K,0,0,0,,If you can't sense the mood, it will also bother other people.
+Dialogue: 10,0:09:33.55,0:09:36.41,Main,K,0,0,0,,It's not even an exaggeration to call it a crime.
+Dialogue: 10,0:09:36.95,0:09:38.91,Main,K,0,0,0,,For example, when an elementary school teacher
+Dialogue: 10,0:09:38.91,0:09:44.21,Main,K,0,0,0,,is completely unable to sense the mood of a child \Nthat has to go to the bathroom
+Dialogue: 10,0:09:44.21,0:09:46.92,Main,K,0,0,0,,imagine what a trauma that will cause!!
+Dialogue: 10,0:09:48.50,0:09:52.30,Main,K,0,0,0,,Not being able to sense the mood causes terrible situations!
+Dialogue: 10,0:09:52.57,0:09:55.09,Main,U,0,0,0,,Everything you've been saying is pretty rude!
+Dialogue: 10,0:09:55.09,0:09:57.14,Main,U,0,0,0,,I can sense the mood if I want to!
+Dialogue: 10,0:09:57.47,0:10:00.47,Main,K,0,0,0,,Well then- try to sense {\i1}this{\i0} mood!
+Dialogue: 10,0:10:01.10,0:10:04.31,Main,U,0,0,0,,Huh? Distress, maybe?
+Dialogue: 10,0:10:04.31,0:10:05.86,Main,K,0,0,0,,Bzzzt!! The right answer is...
+Dialogue: 10,0:10:06.52,0:10:08.86,Main,K,0,0,0,,...your daughter's boyfriend has come to visit you at home
+Dialogue: 10,0:10:08.86,0:10:11.86,Main,K,0,0,0,,and you're feeling nervous about when he'll ask to marry her.
+Dialogue: 10,0:10:11.86,0:10:14.24,Main,U,0,0,0,,Nobody would get that one!!
+Dialogue: 10,0:10:14.24,0:10:16.66,Main,K,0,0,0,,Okay, what about this one?
+Dialogue: 10,0:10:17.58,0:10:19.20,Main,U,0,0,0,,You've hit a kid that ran into the street
+Dialogue: 10,0:10:19.20,0:10:22.25,Main,U,0,0,0,,and now you don't know whether you \Nshould just leave or call an ambulance?
+Dialogue: 10,0:10:22.58,0:10:23.58,Main,K,0,0,0,,Bzzt.
+Dialogue: 10,0:10:23.58,0:10:25.21,Main,K,0,0,0,,The limited edition of a Dating Sim is sold out
+Dialogue: 10,0:10:25.21,0:10:28.09,Main,K,0,0,0,,so you're all upset and wondering \Nif there still might be one left somewhere.
+Dialogue: 10,0:10:28.09,0:10:29.96,Main,U,0,0,0,,I have no idea where you got that from!
+Dialogue: 10,0:10:30.50,0:10:33.17,Main,K,0,0,0,,As expected, you just can't sense the mood at all!
+Dialogue: 10,0:10:35.01,0:10:37.93,Main,U,0,0,0,,I'm going to achieve the ability to sense the mood!!
+Dialogue: 10,0:10:40.85,0:10:42.18,Main,Narrator,0,0,0,,Umi trained.
+Dialogue: 10,0:10:43.93,0:10:46.40,Main,U,0,0,0,,{\i1}What's with this feeling of uneasiness?{\i0} {wat - Also, this is a Kaiji reference}
+Dialogue: 10,0:10:47.69,0:10:48.44,Main,Guy,0,0,0,,Ron!
+Dialogue: 10,0:10:48.77,0:10:49.44,Main,Guy,0,0,0,,Curry?
+Dialogue: 10,0:10:49.44,0:10:50.69,Main,Guy 2,0,0,0,,Or Spaghetti Neapolitan?
+Dialogue: 10,0:10:50.69,0:10:53.78,Main,Guys,0,0,0,,Which one will be your order tonight?
+Dialogue: 0,0:10:50.69,0:10:54.32,Announcement Sign,Guys,0,0,0,,{\i1\pos(520,268)}Messhu{\i0}
+Dialogue: 0,0:10:50.69,0:10:54.32,Announcement Sign,Guys,0,0,0,,{\i1\pos(1412,264)}Hiroshi{\i0}
+Dialogue: 10,0:10:54.32,0:10:55.88,Main,U,0,0,0,,I'm going with Messhu's!
+Dialogue: 10,0:10:55.88,0:10:57.07,Main,Narrator,0,0,0,,She exposed herself to many different situations
+Dialogue: 10,0:10:57.57,0:11:00.27,Main,Narrator,0,0,0,,so she would become able to sense the mood.
+Dialogue: 10,0:11:00.27,0:11:02.58,Main,U,0,0,0,,About two meters to the right...
+Dialogue: 10,0:11:03.83,0:11:04.83,Main,Narrator,0,0,0,,And thus...
+Dialogue: 0,0:11:02.58,0:11:04.83,train_schedule,,0,0,0,,{\pos(1660,753)}Private Torauma High School
+Dialogue: 10,0:11:05.79,0:11:08.83,Main,Narrator,0,0,0,,She became able to sense the mood.
+Dialogue: 10,0:11:09.17,0:11:12.88,Main,U,0,0,0,,I feel it perfectly, this mood of tension.
+Dialogue: 10,0:11:12.88,0:11:16.09,Main,U,0,0,0,,I can sense this mood full of regret.
+Dialogue: 10,0:11:16.09,0:11:18.05,Main,U,0,0,0,,{\4c&H0203CD&\i1}The elementary schoolchild covered in blood{\i0}
+Dialogue: 10,0:11:16.80,0:11:20.22,Main,K,0,0,0,,No, Umi!! A sixth sense is not what you call "sensing the mood"!!
+Dialogue: 10,0:11:18.05,0:11:19.18,Main,U,0,0,0,,{\4c&H0203CD&\i1}who wants to play with this friends{\i0}
+Dialogue: 10,0:11:19.18,0:11:20.22,Main,U,0,0,0,,{\4c&H0203CD&\i1}the soldier covered in bandages...{\i0}
+Dialogue: 0,0:11:20.22,0:11:22.22,School sign,,0,0,0,,{\pos(663,648)}Sciencevestigation Club
+Dialogue: 10,0:11:22.72,0:11:25.89,Main,U,0,0,0,,Although I tried so hard and trained so much, it's still wrong...
+Dialogue: 10,0:11:26.31,0:11:29.31,Main,K,0,0,0,,Well, but it's not like there's no other way.
+Dialogue: 10,0:11:29.81,0:11:31.73,Main,K,0,0,0,,If you're unable to sense the mood...
+Dialogue: 10,0:11:32.73,0:11:35.49,Main,K,0,0,0,,Then you can just change the mood itself!!
+Dialogue: 10,0:11:35.82,0:11:38.03,Main,U,0,0,0,,Change... the mood?
+Dialogue: 10,0:11:38.66,0:11:40.57,Main,K,0,0,0,,People like the O-some Brothers
+Dialogue: 10,0:11:40.57,0:11:45.45,Main,K,0,0,0,,Shinohara or Rikiya have the power \Nto change the mood where ever they go.
+Dialogue: 10,0:11:45.96,0:11:47.46,Main,U,0,0,0,,I... I see...
+Dialogue: 10,0:11:47.79,0:11:49.79,Main,K,0,0,0,,You have this power as well, Umi!
+Dialogue: 10,0:11:51.04,0:11:54.26,Main,K,0,0,0,,This heartwarming scene at the park...
+Dialogue: 10,0:11:55.01,0:11:57.47,Main,K,0,0,0,,Just from you being there, the mood completely changes!
+Dialogue: 10,0:11:57.47,0:11:58.17,Main,K,0,0,0,,Right?
+Dialogue: 10,0:11:58.17,0:12:00.89,Main,U,0,0,0,,Why you want to turn me into that kind of character!?
+Dialogue: 10,0:12:00.89,0:12:04.47,Main,K,0,0,0,,And the ones with the greatest power to change the mood...
+Dialogue: 10,0:12:04.79,0:12:06.98,Main,K,0,0,0,,Are the Edo Hipsters!
+Dialogue: 10,0:12:06.98,0:12:09.35,Main,U,0,0,0,,E-Edo Hipsters?
+Dialogue: 10,0:12:19.16,0:12:22.53,Main,Narrator,0,0,0,,Former Genius Cram School Edo Hipster Course: Maeda-sama.
+Dialogue: 10,0:12:24.95,0:12:28.00,Main,K,0,0,0,,Ma...Maeda-sama!! You are unconventional as always!!
+Dialogue: 10,0:12:28.00,0:12:32.13,Main,K,0,0,0,,As expected of someone who obtained the license \Nto be eccentric directly from the Shōgun!
+Dialogue: 10,0:12:32.13,0:12:34.55,Main,K,0,0,0,,It's going to change, the mood in the city will completely change!
+Dialogue: 10,0:12:34.55,0:12:35.42,Main,U,0,0,0,,Yeah, it'll definitely change!
+Dialogue: 10,0:12:36.42,0:12:39.59,Main,K,0,0,0,,For example, this tranquil Sunday...
+Dialogue: 10,0:12:40.68,0:12:43.05,Main,K,0,0,0,,An Edo Hipster just being there changes the mood completely!
+Dialogue: 10,0:12:44.14,0:12:47.10,Main,K,0,0,0,,For example, this peaceful, everyday scene...
+Dialogue: 10,0:12:48.18,0:12:50.06,Main,K,0,0,0,,An Edo Hipster just being there changes the mood completely!
+Dialogue: 10,0:12:50.64,0:12:52.44,Main,K,0,0,0,,Come on, Umi, be eccentric as well!!
+Dialogue: 10,0:13:02.74,0:13:05.16,Main,Maeda,0,0,0,,Want to be unconventional, too?
+Dialogue: 10,0:13:11.54,0:13:12.92,Main,Narrator,0,0,0,,He tried being unconventional.
+Dialogue: 10,0:13:15.75,0:13:19.17,Main,C,0,0,0,,Give me your pennies!! Give me your pennies!!
+Dialogue: 10,0:13:19.17,0:13:22.43,Main,C,0,0,0,,Be refined! Be refined!
+Dialogue: 10,0:13:22.43,0:13:25.97,Main,C,0,0,0,,{\i1}Dance!! Dance!! Be refined!!{\i0}
+Dialogue: 10,0:13:24.89,0:13:27.26,Main,S,0,0,0,,So that's what unconventional means...
+Dialogue: 10,0:13:29.68,0:13:31.19,Main,Narrator,0,0,0,,He overdid it.
+Dialogue: 0,0:13:44.03,0:13:46.78,train_schedule,,0,0,0,,{\pos(1531,664)}Private Torauma High School
+Dialogue: 10,0:13:47.70,0:13:51.29,Main,Jun,0,0,0,,So this... is Torauma High School?
+Dialogue: 10,0:13:51.29,0:13:55.08,Main,Jun,0,0,0,,I've finally found it!
+Dialogue: 10,0:13:55.08,0:13:57.59,Main,Narrator,0,0,0,,Suddenly, a rival appears?!
+Dialogue: 10,0:13:58.46,0:14:03.09,Main,Jun,0,0,0,,She's the only one I can never forgive....
+Dialogue: 10,0:14:03.09,0:14:05.59,Main,Narrator,0,0,0,,Someone from the past?!
+Dialogue: 10,0:14:06.22,0:14:11.23,Main,Jun,0,0,0,,This woman is the only one I can never forgive!!
+Dialogue: 10,0:14:11.23,0:14:15.19,Main,Jun,0,0,0,,Saien Suzu! Never...!
+Dialogue: 0,0:14:15.94,0:14:18.94,3rd title,Title,0,0,0,,The Woman from the West
+Dialogue: 10,0:14:21.28,0:14:23.86,Main,Jun,0,0,0,,{\i1}But I must say...according to my investigations{\i0}
+Dialogue: 10,0:14:24.32,0:14:28.16,Main,Jun,0,0,0,,{\i1}that woman has got some followers that are bad news!{\i0} {signs}
+Dialogue: 0,0:14:28.16,0:14:29.87,Announcement Sign,,0,0,0,,{\frz0\pos(1497,996)}Murdering Back-Stabber
+Dialogue: 0,0:14:28.16,0:14:29.87,Announcement Sign,,0,0,0,,{\pos(973,1029)}Demonic Railway-Zombie
+Dialogue: 0,0:14:28.16,0:14:29.87,Announcement Sign,,0,0,0,,{\frz0\pos(445,1071)}Anti-Pervert Lethal Weapon
+Dialogue: 10,0:14:29.87,0:14:32.86,Main,Jun,0,0,0,,{\i1}So they will get back at me.{\i0}
+Dialogue: 10,0:14:32.86,0:14:35.33,Main,Jun,0,0,0,,{\i1}She won't get involved that easily!{\i0}
+Dialogue: 0,0:14:36.13,0:14:38.84,Announcement Sign,Jun,0,0,0,,{\an8}Urgently Recruiting Student Council President (due to vacancy)
+Dialogue: 10,0:14:36.75,0:14:38.84,Main,Jun,0,0,0,,{\i1}They're looking for a new student council president?{\i0}
+Dialogue: 10,0:14:40.13,0:14:41.13,Main,Jun,0,0,0,,That's it!
+Dialogue: 0,0:14:41.67,0:14:43.67,train_schedule,,0,0,0,,{\pos(1521,624)}Private Torauma High School
+Dialogue: 10,0:14:53.85,0:14:55.73,Main,S,0,0,0,,It's so peaceful.
+Dialogue: 10,0:14:57.23,0:14:59.11,Main,C,0,0,0,,Bad news!!
+Dialogue: 10,0:14:59.86,0:15:03.64,Main,C,0,0,0,,The Student Council has announced they're cutting our club's budget!
+Dialogue: 10,0:15:03.64,0:15:05.28,Main,U,0,0,0,,Huh? They're cutting our budget?
+Dialogue: 10,0:15:05.61,0:15:11.04,Main,S,0,0,0,,That's strange, I've properly talked \Nto each successive Student Council President...
+Dialogue: 10,0:15:12.95,0:15:15.00,Main,S,0,0,0,,Having them listen to graceful music...
+Dialogue: 10,0:15:16.58,0:15:19.75,Main,S,0,0,0,,Sharing intimate physical contact with them...
+Dialogue: 10,0:15:20.17,0:15:23.59,Main,S,0,0,0,,and getting to know each other's favorite things.
+Dialogue: 10,0:15:25.17,0:15:29.14,Main,U,0,0,0,,Didn't the last president quit from anxiety \Nand free up the position again?
+Dialogue: 10,0:15:29.89,0:15:34.52,Main,C,0,0,0,,Apparently, an exchange student appeared suddenly \Nand became Student Council President!
+Dialogue: 10,0:15:36.06,0:15:38.68,Main,S,0,0,0,,Well then, I'll have to speak to that person as well...
+Dialogue: 10,0:15:38.68,0:15:40.06,Main,Yoshio,0,0,0,,You won't!
+Dialogue: 10,0:15:40.06,0:15:40.52,Main,U,0,0,0,,Who are you?
+Dialogue: 10,0:15:40.90,0:15:43.44,Main,Yoshio,0,0,0,,I'm Nichibe Yoshio, Student Council Secretary!
+Dialogue: 10,0:15:43.44,0:15:46.03,Main,Kazuo,0,0,0,,I'm Kumon Kazuo, Student Council Treasurer!
+Dialogue: 10,0:15:46.86,0:15:50.82,Main,Yoshio,0,0,0,,Up until now, you guys recklessly used up half the whole budget!
+Dialogue: 0,0:15:50.03,0:15:50.82,class_sign,,0,0,0,,{\frz270.335\pos(1563,452)}Heisei 10 - Budget
+Dialogue: 0,0:15:50.03,0:15:50.82,Announcement Sign,,0,0,0,,{\pos(1102,798)}Sciencevestigation Club
+Dialogue: 0,0:15:50.03,0:15:50.82,Announcement Sign,,0,0,0,,{\pos(848,618)\fs48}Club Budget
+Dialogue: 0,0:15:50.03,0:15:50.82,train_schedule,,0,0,0,,{\pos(319,421)}Kendō Club
+Dialogue: 0,0:15:50.03,0:15:50.82,train_schedule,,0,0,0,,{\pos(316,540)}Soccer Club
+Dialogue: 0,0:15:50.03,0:15:50.82,train_schedule,,0,0,0,,{\pos(371,771)}Baseball Club
+Dialogue: 0,0:15:50.03,0:15:50.82,train_schedule,,0,0,0,,{\pos(517,940)}Tea Ceremony Club
+Dialogue: 10,0:15:51.09,0:15:53.19,Main,U,0,0,0,,We got that much!?
+Dialogue: 10,0:15:53.19,0:15:54.91,Main,C,0,0,0,,What the heck did we use it all for?
+Dialogue: 10,0:15:55.54,0:15:58.50,Main,S,0,0,0,,Well.... for various important things...
+Dialogue: 10,0:15:58.50,0:16:00.38,Main,Yoshio,0,0,0,,However, that has now come to an end!
+Dialogue: 10,0:16:00.71,0:16:02.00,Main,Yoshio,0,0,0,,New President, come on in!!
+Dialogue: 10,0:16:04.71,0:16:06.03,Main,U,0,0,0,,But there's nobody there.
+Dialogue: 10,0:16:06.03,0:16:07.93,Main,Yoshio,0,0,0,,Hey, that's weird...
+Dialogue: 10,0:16:09.43,0:16:10.89,Main,Jun,0,0,0,,I'm already here!
+Dialogue: 10,0:16:21.15,0:16:23.40,Main,Jun,0,0,0,,Ba ha ha, did I scare you?!!
+Dialogue: 10,0:16:23.73,0:16:26.90,Main,Jun,0,0,0,,In situations like this, you need to make a dramatic entrance!
+Dialogue: 10,0:16:26.90,0:16:28.99,Main,Jun,0,0,0,,Your position is finally going to be settled!
+Dialogue: 10,0:16:29.41,0:16:30.89,Main,U,0,0,0,,I'm sure...
+Dialogue: 10,0:16:30.89,0:16:33.24,Main,C,0,0,0,,So that's how she got her position?
+Dialogue: 10,0:16:33.58,0:16:36.75,Main,S,0,0,0,,By the way...who are you?
+Dialogue: 10,0:16:38.00,0:16:41.00,Main,Jun,0,0,0,,What are you saying to your eternal rival!?
+Dialogue: 10,0:16:41.29,0:16:43.59,Main,Jun,0,0,0,,Stop acting like you don't know me!!
+Dialogue: 10,0:16:43.96,0:16:46.21,Main,U,0,0,0,,The Chief probably really did forget though.
+Dialogue: 10,0:16:44.09,0:16:46.51,Main,Jun,0,0,0,,{\i1}There's no way you could have forgotten me!{\i0}
+Dialogue: 10,0:16:46.51,0:16:47.79,Main,C,0,0,0,,She's like that, isn't she.
+Dialogue: 10,0:16:47.79,0:16:49.80,Main,Jun,0,0,0,,{\i1}Oi, say something!{\i0}
+Dialogue: 10,0:16:48.55,0:16:51.59,Main,U,0,0,0,,But what's her relationship to the Chief?
+Dialogue: 10,0:16:51.59,0:16:54.85,Main,Principal,0,0,0,,Allow me to explain that!
+Dialogue: 10,0:16:55.85,0:16:57.68,Main,C,0,0,0,,Principal, what's with that get-up...?
+Dialogue: 10,0:16:57.95,0:16:59.81,Main,Principal,0,0,0,,In the east is Suzu from Akiba!
+Dialogue: 10,0:16:59.81,0:17:01.72,Main,Principal,0,0,0,,In the west is Jun from Nipponbashi!
+Dialogue: 10,0:17:01.72,0:17:06.07,Main,Principal,0,0,0,,The two of them, who were idols \Nto the computer kids, were die-hard rivals!
+Dialogue: 10,0:17:07.03,0:17:11.41,Main,Principal,0,0,0,,That these two were put together as a duo caused quite an uproar!
+Dialogue: 0,0:17:06.11,0:17:11.41,Suzu_Jun,,0,0,0,,{\fad(790,0)\pos(967,145)}Suzu & Jun "Love is LSI"
+Dialogue: 10,0:17:11.95,0:17:17.49,Main,Principal,0,0,0,,I still remember it, their legendary Guerrilla \NOpen-Air Concert in front of Yonohonmachi Station!
+Dialogue: 0,0:17:15.41,0:17:19.54,class_sign,,0,0,0,,{\pos(1407,682)}Suzu & Jun FC
+Dialogue: 0,0:17:15.41,0:17:19.54,class_sign,,0,0,0,,{\pos(1409,758)}LSI Addicts
+Dialogue: 10,0:17:18.00,0:17:20.04,Main,C,0,0,0,,So you were a fan of theirs?!
+Dialogue: 10,0:17:22.04,0:17:23.00,Main,K,0,0,0,,Did something happen?
+Dialogue: 10,0:17:23.00,0:17:26.50,Main,U,0,0,0,,For some reason, Chief's self-proclaimed rival showed up.
+Dialogue: 10,0:17:26.50,0:17:27.84,Main,K,0,0,0,,The Professor's rival?
+Dialogue: 10,0:17:28.76,0:17:32.22,Main,K,0,0,0,,How totally sneaky, why just the Professor?!
+Dialogue: 10,0:17:32.22,0:17:36.01,Main,K,0,0,0,,I don't even have a rival yet!! I'll fight you!!
+Dialogue: 10,0:17:39.68,0:17:41.39,Main,K,0,0,0,,So you're the Professor's rival!?
+Dialogue: 10,0:17:41.98,0:17:44.15,Main,Jun,0,0,0,,'Sup with that dangerous-looking guy...
+Dialogue: 10,0:17:47.77,0:17:50.40,Main,K,0,0,0,,"{\b1}Sup{\b0}"? Are you from Kansai maybe?
+Dialogue: 10,0:17:50.40,0:17:52.32,Main,Jun,0,0,0,,What's so funny about that?
+Dialogue: 10,0:17:53.11,0:17:54.07,Main,K,0,0,0,,Well...
+Dialogue: 10,0:17:54.41,0:17:58.33,Main,K,0,0,0,,You people from Kansai eat rice \Nas a side dish to okonomiyaki, don't you?
+Dialogue: 10,0:18:00.37,0:18:02.98,Main,Jun,0,0,0,,Wh-what's wrong with that?
+Dialogue: 10,0:18:02.98,0:18:05.38,Main,Kaizou,0,0,0,,It's totally weird!
+Dialogue: 10,0:18:05.38,0:18:07.15,Main,Jun,0,0,0,,It's completely normal.
+Dialogue: 10,0:18:07.15,0:18:10.04,Main,Jun,0,0,0,,It's you guys who eat it by itself who are weird!
+Dialogue: 10,0:18:10.04,0:18:13.63,Main,K,0,0,0,,Eh, but eating carbs with other carbs...
+Dialogue: 10,0:18:14.84,0:18:18.76,Main,K,0,0,0,,In that case, do you also eat rice as a side dish to takoyaki?
+Dialogue: 10,0:18:18.76,0:18:19.56,Main,Jun,0,0,0,,Wha...
+Dialogue: 10,0:18:19.85,0:18:21.89,Main,Jun,0,0,0,,Takoyaki is a snack!
+Dialogue: 10,0:18:21.89,0:18:24.02,Main,Jun,0,0,0,,Okonomiyaki is a full dish!!
+Dialogue: 10,0:18:24.02,0:18:26.94,Main,K,0,0,0,,Eh, but they're so similar...!
+Dialogue: 10,0:18:27.81,0:18:31.15,Main,Jun,0,0,0,,You've just made everybody in Kansai your enemy!
+Dialogue: 10,0:18:31.15,0:18:32.07,Main,Jun,0,0,0,,I'm really pissed now!!
+Dialogue: 10,0:18:32.46,0:18:37.14,Main,K,0,0,0,,Well, anyway, you have a fatal flaw as a rival.
+Dialogue: 10,0:18:37.14,0:18:38.12,Main,Jun,0,0,0,,What...?
+Dialogue: 10,0:18:57.72,0:19:01.72,Main,K,0,0,0,,There are already lots of strong rivals from Kansai in Shōnen Sunday!
+Dialogue: 0,0:18:56.76,0:19:01.72,Sunday,K,0,0,0,,{\pos(456,446)}Shōnen Sunday
+Dialogue: 10,0:19:02.14,0:19:05.39,Main,K,0,0,0,,There's no room left for low-level ones like you!!
+Dialogue: 10,0:19:07.35,0:19:09.48,Main,K,0,0,0,,Your character overlaps!
+Dialogue: 10,0:19:11.32,0:19:13.24,Main,Jun,0,0,0,,W-What do you mean?!
+Dialogue: 10,0:19:21.03,0:19:23.70,Main,S,0,0,0,,Now, now, fighting is bad.
+Dialogue: 10,0:19:23.70,0:19:27.08,Main,Jun,0,0,0,,Don't try and stop me, I'm going to kill him and then kill myself!
+Dialogue: 10,0:19:27.46,0:19:29.88,Main,Jun,0,0,0,,Wait, I came to take revenge on {\i1}you{\i0}!
+Dialogue: 10,0:19:30.42,0:19:34.13,Main,U,0,0,0,,But revenge...why do you hate the Chief that much?
+Dialogue: 10,0:19:35.17,0:19:38.79,Main,Jun,0,0,0,,Well, it began a long, long time ago...
+Dialogue: 10,0:19:38.79,0:19:39.96,Main,U,0,0,0,,{\i1}It's story time.{\i0}
+Dialogue: 10,0:19:39.96,0:19:41.12,Main,S,0,0,0,,{\i1}Let's keep it short, ok?{\i0}
+Dialogue: 10,0:19:41.12,0:19:47.89,Main,Jun,0,0,0,,Our duo's single, "Love is LSI", \Nwas a surprise hit even though it was an indie release.
+Dialogue: 0,0:19:47.89,0:19:51.65,Announcement Sign,Jun,0,0,0,,{\an8\c&HECA2F6&\fs84}Love {\fs60\c&H000000&}is {\fs108}LSI {\fs48} B Side McDonald's LOVE
+Dialogue: 10,0:19:48.65,0:19:51.65,Main,Jun,0,0,0,,I just can't be happy with this split of royalties. {signs, moving signs everywhere...TL plz}
+Dialogue: 0,0:19:49.35,0:19:51.65,Oricon Sign,,0,0,0,,{\frz8.479\pos(244,365)}Oricon #1
+Dialogue: 0,0:19:50.06,0:19:51.65,Guinness Sign,,0,0,0,,{\frz341.191\pos(1614,393)}Guinness Book For Sure
+Dialogue: 0,0:19:50.65,0:19:51.65,Sign_DoNotEnter,,0,0,0,,{\frz8.479\fs60\pos(250,931)}Grammy Nominated
+Dialogue: 0,0:19:50.65,0:19:51.65,class_sign,,0,0,0,,{\fs60\frz347.345\c&H62705A&\pos(1698,986)}US Billboard No.1
+Dialogue: 0,0:19:50.65,0:19:51.65,Sign_DoNotEnter,,0,0,0,,{\fs60\c&HDF5A53&\frz355.748\pos(1617,109)}98%{\c&HF4FF60&} of{\c&H75FE70&} Buyers {\c&H67E0F1&}Pleased
+Dialogue: 0,0:19:51.02,0:19:51.65,ReimuSign 1,,0,0,0,,{\fs60\frz339.177\c&H6215EC&\pos(330,625)}400K Sold Big Hit
+Dialogue: 10,0:19:51.65,0:19:51.65,Main,,0,0,0,,{\fs60\frz4.332\pos(1394,871)\c&HFBFAFA&\4c&H817D82&\3c&H767573&}No.1 in 50 Countries
+Dialogue: 0,0:19:51.48,0:19:51.65,Sign_SpiritBegone,,0,0,0,,{\frz347.099\c&H14417F&\fs72\pos(663,113)}Indians Amazed Too
+Dialogue: 10,0:19:51.65,0:19:54.16,Main,,0,0,0,,Why was it 7 to 3 in favor of you?!!
+Dialogue: 10,0:19:54.16,0:19:55.90,Main,S,0,0,0,,That happens a lot in combos!
+Dialogue: 10,0:19:56.28,0:20:00.16,Main,Jun,0,0,0,,And then she even shafted me out of my 30%! {c wat i did thar?}
+Dialogue: 10,0:20:00.16,0:20:03.41,Main,S,0,0,0,,Let's open a bank account for the two of us so we'll be safe later.
+Dialogue: 10,0:20:03.79,0:20:05.80,Main,C,0,0,0,,I really can imagine that...
+Dialogue: 10,0:20:05.80,0:20:07.44,Main,Jun,0,0,0,,Give my money back!!
+Dialogue: 10,0:20:07.44,0:20:10.58,Main,S,0,0,0,,I never realized you were that much of a penny pincher.
+Dialogue: 10,0:20:10.58,0:20:12.67,Main,Jun,0,0,0,,{\i1}Which{\i0} of us is?! But that's not the only thing!!
+Dialogue: 10,0:20:13.34,0:20:15.55,Main,Jun,0,0,0,,When we finally had our major debut...
+Dialogue: 0,0:20:12.67,0:20:15.55,class_sign,Jun,0,0,0,,{\an8\c&HECA2F6&\fs84\pos(972,802)}Love {\fs60\c&H000000&}is {\fs108}LSI {\fs48} B Side McDonald's LOVE
+Dialogue: 0,0:20:12.67,0:20:15.55,class_sign,Jun,0,0,0,,{\pos(658,588)}Finally Debut!
+Dialogue: 10,0:20:15.96,0:20:19.30,Main,Jun,0,0,0,,As is often is the case, our recording company \Nwas worried about our personal safety.
+Dialogue: 10,0:20:19.63,0:20:22.30,Main,Manager,0,0,0,,Break off any relationships you're in.
+Dialogue: 10,0:20:22.30,0:20:23.31,Main,S/Jun,0,0,0,,All right.
+Dialogue: 10,0:20:23.76,0:20:29.44,Main,Jun,0,0,0,,I tearfully broke up with the beautiful darling \NI was going out with at the time!
+Dialogue: 10,0:20:30.15,0:20:33.19,Main,Jun,0,0,0,,Then I used all my savings and moved to Tokyo.
+Dialogue: 10,0:20:31.23,0:20:33.19,Main,Jun,0,0,0,,{\pos(700,377)}Big Tokyo of Flowers
+Dialogue: 10,0:20:33.52,0:20:35.44,Main,Jun,0,0,0,,And then, when the time for our debut finally had arrived...
+Dialogue: 10,0:20:35.44,0:20:37.32,Main,S,0,0,0,,I've lost interest. I'm quitting.
+Dialogue: 10,0:20:39.53,0:20:40.74,Main,S,0,0,0,,See ya...
+Dialogue: 10,0:20:41.49,0:20:43.66,Main,Jun,0,0,0,,Can't we just make it a solo act?
+Dialogue: 10,0:20:44.16,0:20:45.29,Main,Manager,0,0,0,,Not happening.
+Dialogue: 10,0:20:45.99,0:20:46.66,Main,Jun,0,0,0,,Men...
+Dialogue: 10,0:20:46.66,0:20:47.66,Main,Jun,0,0,0,,money...
+Dialogue: 10,0:20:47.66,0:20:48.36,Main,Jun,0,0,0,,popularity...
+Dialogue: 10,0:20:48.36,0:20:49.41,Main,Jun,0,0,0,,my future...
+Dialogue: 10,0:20:49.92,0:20:52.33,Main,Jun,0,0,0,,my trust in people...
+Dialogue: 10,0:20:52.33,0:20:55.80,Main,Jun,0,0,0,,Suzu took everything I had!
+Dialogue: 10,0:20:56.13,0:20:59.55,Main,Jun,0,0,0,,And that's why I will take everything from you, too!!
+Dialogue: 10,0:20:59.55,0:21:01.30,Main,Jun,0,0,0,,Who's Suzu's man?
+Dialogue: 10,0:21:01.30,0:21:02.93,Main,U,0,0,0,,If you mean the Chief's toy...
+Dialogue: 10,0:21:03.80,0:21:05.10,Main,U,0,0,0,,...that's him.
+Dialogue: 10,0:21:09.77,0:21:15.19,Main,Jun,0,0,0,,I'll steal Suzu's most precious man away...
+Dialogue: 10,0:21:15.19,0:21:20.03,Main,Jun,0,0,0,,I'll deal with you Osaka-style!
+Dialogue: 10,0:21:23.57,0:21:24.91,Main,Narrator,0,0,0,,And she did.
+Dialogue: 10,0:21:25.24,0:21:27.66,Main,K,0,0,0,,H....how cool!!
+Dialogue: 10,0:21:30.00,0:21:33.83,Main,K,0,0,0,,As my underling, you don't deserve to wear such glorious stripes!!
+Dialogue: 10,0:21:34.25,0:21:37.92,Main,K,0,0,0,,Apologize to Reinbach! Apologize to Hirata! And to Sano as well!
+Dialogue: 10,0:21:37.92,0:21:40.59,Main,Jun,0,0,0,,S-so right now you follow the coolest players
+Dialogue: 10,0:21:40.59,0:21:44.47,Main,Jun,0,0,0,,and then in two or three years you'll suddenly stop being a fan!
+Dialogue: 10,0:21:44.47,0:21:49.22,Main,Narrator,0,0,0,,By the way, Kaizō's Top 9 of the Hanshin Tigers...
+Dialogue: 0,0:21:44.47,0:21:46.10,Scoreboard,Narrator,0,0,0,,{\move(249,20,-200,20,1000,1600)}Top 9 Hanshin Tigers\NPlayers Kaizō can think of
+Dialogue: 0,0:21:44.47,0:21:46.39,Scoreboard,Narrator,0,0,0,,{\move(682,120,-100,120,1000,2200)}#1 2B
+Dialogue: 0,0:21:44.47,0:21:46.39,Scoreboard,Narrator,0,0,0,,{\move(682,300,-100,300,1000,2200)}Mayumi
+Dialogue: 0,0:21:44.47,0:21:47.35,Scoreboard,Narrator,0,0,0,,{\move(1076,120,-100,120,1000,2800)}#2 1B
+Dialogue: 0,0:21:44.47,0:21:47.35,Scoreboard,Narrator,0,0,0,,{\move(1076,300,-100,300,1000,2800)}Kakefu
+Dialogue: 0,0:21:44.47,0:21:47.89,Scoreboard,Narrator,0,0,0,,{\move(1504,120,-100,120,1000,3400)}#3 RF
+Dialogue: 0,0:21:44.47,0:21:47.89,Scoreboard,Narrator,0,0,0,,{\move(1504,300,-100,300,1000,3400)}Bass
+Dialogue: 0,0:21:44.47,0:21:48.43,Scoreboard,Narrator,0,0,0,,{\move(1851,120,-100,120,1000,3900)}#4 3B
+Dialogue: 0,0:21:44.47,0:21:48.43,Scoreboard,Narrator,0,0,0,,{\move(1851,300,-100,300,1000,3900)}Fujimura Kageura
+Dialogue: 0,0:21:46.05,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,120,-250,120,0,3150)}#5 C
+Dialogue: 0,0:21:46.05,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,300,-250,300,0,3150)}Tabuchi
+Dialogue: 0,0:21:46.68,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,120,75,120,0,2575)}#6 CF
+Dialogue: 0,0:21:46.68,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,300,75,300,0,2575)}Reinbach
+Dialogue: 0,0:21:47.26,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,120,500,120,0,2000)}#7 LF
+Dialogue: 0,0:21:47.26,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,300,500,300,0,2000)}Sano
+Dialogue: 0,0:21:47.85,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,120,935,120,0,1400)}#8 SS
+Dialogue: 0,0:21:47.85,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,300,935,300,0,1400)}Hirata
+Dialogue: 0,0:21:48.47,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,120,1350,120,0,700)}#9 P
+Dialogue: 0,0:21:48.47,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1850,300,1350,300,0,700)}Enatsu
+Dialogue: 0,0:21:48.85,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1890,120,1770,120,0,100)}Pinch Hitter
+Dialogue: 0,0:21:48.85,0:21:49.22,Scoreboard,Narrator,0,0,0,,{\move(1890,300,1770,300,0,100)}The Man\NKawatō
+Dialogue: 10,0:21:49.56,0:21:53.60,Main,U,0,0,0,,You're complaining that much, yet you're a Tigers fan....?
+Dialogue: 0,0:21:59.15,0:22:00.99,EDTL,,0,0,0,,You know, my skirt
+Dialogue: 0,0:21:59.15,0:22:00.99,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k53\t(0,530,\1c&H00FF00&)\t(530,730,\alpha&HFF&)}su{\fad(200,200)\r\k34\t(530,870,\1c&H00FF00&)\t(870,1070,\alpha&HFF&)}ka{\fad(200,200)\r\k25\t(870,1120,\1c&H00FF00&)\t(1120,1320,\alpha&HFF&)}a{\fad(200,200)\r\k23\t(1120,1350,\1c&H00FF00&)\t(1350,1550,\alpha&HFF&)}to {\fad(200,200)\r\k14\t(1350,1490,\1c&H00FF00&)\t(1490,1690,\alpha&HFF&)}o {\fad(200,200)\r\k35\t(1490,1840,\1c&H00FF00&)\t(1840,2040,\alpha&HFF&)}ne
+Dialogue: 0,0:22:01.86,0:22:03.99,EDTL,,0,0,0,,I even shortened it
+Dialogue: 0,0:22:01.86,0:22:03.99,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k25\t(0,250,\1c&H00FF00&)\t(250,450,\alpha&HFF&)}mi{\fad(200,200)\r\k22\t(250,470,\1c&H00FF00&)\t(470,670,\alpha&HFF&)}ji{\fad(200,200)\r\k36\t(470,830,\1c&H00FF00&)\t(830,1030,\alpha&HFF&)}ka{\fad(200,200)\r\k33\t(830,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}ku {\fad(200,200)\r\k21\t(1160,1370,\1c&H00FF00&)\t(1370,1570,\alpha&HFF&)}shi{\fad(200,200)\r\k23\t(1370,1600,\1c&H00FF00&)\t(1600,1800,\alpha&HFF&)}ta {\fad(200,200)\r\k18\t(1600,1780,\1c&H00FF00&)\t(1780,1980,\alpha&HFF&)}no {\fad(200,200)\r\k35\t(1780,2130,\1c&H00FF00&)\t(2130,2330,\alpha&HFF&)}mo
+Dialogue: 0,0:22:04.91,0:22:07.78,EDTL,,0,0,0,,Because there was a rumor
+Dialogue: 0,0:22:04.91,0:22:07.78,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k21\t(0,210,\1c&H00FF00&)\t(210,410,\alpha&HFF&)}ki{\fad(200,200)\r\k19\t(210,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}mi {\fad(200,200)\r\k27\t(400,670,\1c&H00FF00&)\t(670,870,\alpha&HFF&)}ga {\fad(200,200)\r\k48\t(670,1150,\1c&H00FF00&)\t(1150,1350,\alpha&HFF&)}so{\fad(200,200)\r\k20\t(1150,1350,\1c&H00FF00&)\t(1350,1550,\alpha&HFF&)}re {\fad(200,200)\r\k27\t(1350,1620,\1c&H00FF00&)\t(1620,1820,\alpha&HFF&)}ga {\fad(200,200)\r\k42\t(1620,2040,\1c&H00FF00&)\t(2040,2240,\alpha&HFF&)}su{\fad(200,200)\r\k24\t(2040,2280,\1c&H00FF00&)\t(2280,2480,\alpha&HFF&)}ki {\fad(200,200)\r\k15\t(2280,2430,\1c&H00FF00&)\t(2430,2630,\alpha&HFF&)}da {\fad(200,200)\r\k40\t(2430,2830,\1c&H00FF00&)\t(2830,3030,\alpha&HFF&)}to
+Dialogue: 0,0:22:07.91,0:22:10.00,EDTL,,0,0,0,,that you liked that
+Dialogue: 0,0:22:07.91,0:22:10.00,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}u{\fad(200,200)\r\k15\t(190,340,\1c&H00FF00&)\t(340,540,\alpha&HFF&)}wa{\fad(200,200)\r\k35\t(340,690,\1c&H00FF00&)\t(690,890,\alpha&HFF&)}sa {\fad(200,200)\r\k43\t(690,1120,\1c&H00FF00&)\t(1120,1320,\alpha&HFF&)}shi{\fad(200,200)\r\k24\t(1120,1360,\1c&H00FF00&)\t(1360,1560,\alpha&HFF&)}te{\fad(200,200)\r\k20\t(1360,1560,\1c&H00FF00&)\t(1560,1760,\alpha&HFF&)}ta {\fad(200,200)\r\k22\t(1560,1780,\1c&H00FF00&)\t(1780,1980,\alpha&HFF&)}ka{\fad(200,200)\r\k33\t(1780,2110,\1c&H00FF00&)\t(2110,2310,\alpha&HFF&)}ra
+Dialogue: 0,0:22:11.29,0:22:13.00,EDTL,,0,0,0,,I guess you know
+Dialogue: 0,0:22:11.29,0:22:13.00,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k35\t(0,350,\1c&H00FF00&)\t(350,550,\alpha&HFF&)}ho{\fad(200,200)\r\k34\t(350,690,\1c&H00FF00&)\t(690,890,\alpha&HFF&)}u{\fad(200,200)\r\k27\t(690,960,\1c&H00FF00&)\t(960,1160,\alpha&HFF&)}ka{\fad(200,200)\r\k20\t(960,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}go {\fad(200,200)\r\k17\t(1160,1330,\1c&H00FF00&)\t(1330,1530,\alpha&HFF&)}ni {\fad(200,200)\r\k37\t(1330,1700,\1c&H00FF00&)\t(1700,1900,\alpha&HFF&)}ne
+Dialogue: 0,0:22:13.92,0:22:16.00,EDTL,,0,0,0,,why I called you out
+Dialogue: 0,0:22:13.92,0:22:16.00,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k21\t(0,210,\1c&H00FF00&)\t(210,410,\alpha&HFF&)}ta{\fad(200,200)\r\k20\t(210,410,\1c&H00FF00&)\t(410,610,\alpha&HFF&)}ii{\fad(200,200)\r\k35\t(410,760,\1c&H00FF00&)\t(760,960,\alpha&HFF&)}ku{\fad(200,200)\r\k40\t(760,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}kan {\fad(200,200)\r\k17\t(1160,1330,\1c&H00FF00&)\t(1330,1530,\alpha&HFF&)}no {\fad(200,200)\r\k39\t(1330,1720,\1c&H00FF00&)\t(1720,1920,\alpha&HFF&)}u{\fad(200,200)\r\k36\t(1720,2080,\1c&H00FF00&)\t(2080,2280,\alpha&HFF&)}ra
+Dialogue: 0,0:22:16.88,0:22:19.75,EDTL,,0,0,0,,behind the gym after school
+Dialogue: 0,0:22:16.88,0:22:19.75,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k25\t(0,250,\1c&H00FF00&)\t(250,450,\alpha&HFF&)}be{\fad(200,200)\r\k20\t(250,450,\1c&H00FF00&)\t(450,650,\alpha&HFF&)}ta {\fad(200,200)\r\k37\t(450,820,\1c&H00FF00&)\t(820,1020,\alpha&HFF&)}ni {\fad(200,200)\r\k39\t(820,1210,\1c&H00FF00&)\t(1210,1410,\alpha&HFF&)}yo{\fad(200,200)\r\k20\t(1210,1410,\1c&H00FF00&)\t(1410,1610,\alpha&HFF&)}bi{\fad(200,200)\r\k26\t(1410,1670,\1c&H00FF00&)\t(1670,1870,\alpha&HFF&)}da{\fad(200,200)\r\k48\t(1670,2150,\1c&H00FF00&)\t(2150,2350,\alpha&HFF&)}shi{\fad(200,200)\r\k20\t(2150,2350,\1c&H00FF00&)\t(2350,2550,\alpha&HFF&)}ta {\fad(200,200)\r\k16\t(2350,2510,\1c&H00FF00&)\t(2510,2710,\alpha&HFF&)}wa{\fad(200,200)\r\k34\t(2510,2850,\1c&H00FF00&)\t(2850,3050,\alpha&HFF&)}ke
+Dialogue: 0,0:22:19.92,0:22:22.55,EDTL,,0,0,0,,as clichéd as it is
+Dialogue: 0,0:22:19.92,0:22:22.55,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k17\t(0,170,\1c&H00FF00&)\t(170,370,\alpha&HFF&)}Wa{\fad(200,200)\r\k23\t(170,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}ka{\fad(200,200)\r\k37\t(400,770,\1c&H00FF00&)\t(770,970,\alpha&HFF&)}t{\fad(200,200)\r\k40\t(770,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}te {\fad(200,200)\r\k15\t(1170,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}i{\fad(200,200)\r\k21\t(1320,1530,\1c&H00FF00&)\t(1530,1730,\alpha&HFF&)}ru {\fad(200,200)\r\k10\t(1530,1630,\1c&H00FF00&)\t(1630,1830,\alpha&HFF&)}de{\fad(200,200)\r\k100\t(1630,2630,\1c&H00FF00&)\t(2630,2830,\alpha&HFF&)}sho
+Dialogue: 0,0:22:23.34,0:22:24.80,EDTL,,0,0,0,,I looked it all up
+Dialogue: 0,0:22:23.34,0:22:24.80,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k37\t(0,370,\1c&H00FF00&)\t(370,570,\alpha&HFF&)}zen{\fad(200,200)\r\k30\t(370,670,\1c&H00FF00&)\t(670,870,\alpha&HFF&)}bu {\fad(200,200)\r\k18\t(670,850,\1c&H00FF00&)\t(850,1050,\alpha&HFF&)}shi{\fad(200,200)\r\k9\t(850,940,\1c&H00FF00&)\t(940,1140,\alpha&HFF&)}ra{\fad(200,200)\r\k10\t(940,1040,\1c&H00FF00&)\t(1040,1240,\alpha&HFF&)}be{\fad(200,200)\r\k18\t(1040,1220,\1c&H00FF00&)\t(1220,1420,\alpha&HFF&)}tan {\fad(200,200)\r\k11\t(1220,1330,\1c&H00FF00&)\t(1330,1530,\alpha&HFF&)}da{\fad(200,200)\r\k9\t(1330,1420,\1c&H00FF00&)\t(1420,1620,\alpha&HFF&)}ka{\fad(200,200)\r\k7\t(1420,1490,\1c&H00FF00&)\t(1490,1690,\alpha&HFF&)}ra
+Dialogue: 0,0:22:24.97,0:22:26.34,EDTL,,0,0,0,,everything you like
+Dialogue: 0,0:22:24.97,0:22:26.34,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k8\t(0,80,\1c&H00FF00&)\t(80,280,\alpha&HFF&)}ki{\fad(200,200)\r\k8\t(80,160,\1c&H00FF00&)\t(160,360,\alpha&HFF&)}mi {\fad(200,200)\r\k4\t(160,200,\1c&H00FF00&)\t(200,400,\alpha&HFF&)}no {\fad(200,200)\r\k11\t(200,310,\1c&H00FF00&)\t(310,510,\alpha&HFF&)}ko{\fad(200,200)\r\k9\t(310,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}no{\fad(200,200)\r\k9\t(400,490,\1c&H00FF00&)\t(490,690,\alpha&HFF&)}mi {\fad(200,200)\r\k4\t(490,530,\1c&H00FF00&)\t(530,730,\alpha&HFF&)}ni {\fad(200,200)\r\k13\t(530,660,\1c&H00FF00&)\t(660,860,\alpha&HFF&)}shi{\fad(200,200)\r\k19\t(660,850,\1c&H00FF00&)\t(850,1050,\alpha&HFF&)}a{\fad(200,200)\r\k5\t(850,900,\1c&H00FF00&)\t(900,1100,\alpha&HFF&)}ge{\fad(200,200)\r\k8\t(900,980,\1c&H00FF00&)\t(980,1180,\alpha&HFF&)}te {\fad(200,200)\r\k8\t(980,1060,\1c&H00FF00&)\t(1060,1260,\alpha&HFF&)}ki{\fad(200,200)\r\k11\t(1060,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}ma{\fad(200,200)\r\k9\t(1170,1260,\1c&H00FF00&)\t(1260,1460,\alpha&HFF&)}shi{\fad(200,200)\r\k8\t(1260,1340,\1c&H00FF00&)\t(1340,1540,\alpha&HFF&)}ta
+Dialogue: 0,0:22:26.51,0:22:27.85,EDTL,,0,0,0,,this stuff and that stuff and also that kind of thing
+Dialogue: 0,0:22:26.51,0:22:27.85,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k11\t(0,110,\1c&H00FF00&)\t(110,310,\alpha&HFF&)}a{\fad(200,200)\r\k7\t(110,180,\1c&H00FF00&)\t(180,380,\alpha&HFF&)}re {\fad(200,200)\r\k12\t(180,300,\1c&H00FF00&)\t(300,500,\alpha&HFF&)}ya {\fad(200,200)\r\k8\t(300,380,\1c&H00FF00&)\t(380,580,\alpha&HFF&)}ko{\fad(200,200)\r\k12\t(380,500,\1c&H00FF00&)\t(500,700,\alpha&HFF&)}re {\fad(200,200)\r\k5\t(500,550,\1c&H00FF00&)\t(550,750,\alpha&HFF&)}ya {\fad(200,200)\r\k27\t(550,820,\1c&H00FF00&)\t(820,1020,\alpha&HFF&)}aan{\fad(200,200)\r\k13\t(820,950,\1c&H00FF00&)\t(950,1150,\alpha&HFF&)}na {\fad(200,200)\r\k8\t(950,1030,\1c&H00FF00&)\t(1030,1230,\alpha&HFF&)}ko{\fad(200,200)\r\k8\t(1030,1110,\1c&H00FF00&)\t(1110,1310,\alpha&HFF&)}to {\fad(200,200)\r\k9\t(1110,1200,\1c&H00FF00&)\t(1200,1400,\alpha&HFF&)}to{\fad(200,200)\r\k12\t(1200,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}ka
+Dialogue: 0,0:22:28.05,0:22:33.81,EDTL,,0,0,0,,I'm so prepared and yet (yet) why (why) do you
+Dialogue: 0,0:22:28.05,0:22:33.81,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k22\t(0,220,\1c&H00FF00&)\t(220,420,\alpha&HFF&)}ka{\fad(200,200)\r\k21\t(220,430,\1c&H00FF00&)\t(430,630,\alpha&HFF&)}ku{\fad(200,200)\r\k8\t(430,510,\1c&H00FF00&)\t(510,710,\alpha&HFF&)}go {\fad(200,200)\r\k20\t(510,710,\1c&H00FF00&)\t(710,910,\alpha&HFF&)}shi{\fad(200,200)\r\k24\t(710,950,\1c&H00FF00&)\t(950,1150,\alpha&HFF&)}te{\fad(200,200)\r\k15\t(950,1100,\1c&H00FF00&)\t(1100,1300,\alpha&HFF&)}ru {\fad(200,200)\r\k22\t(1100,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}no {\fad(200,200)\r\k37\t(1320,1690,\1c&H00FF00&)\t(1690,1890,\alpha&HFF&)}ni {\fad(200,200)\r\k22\t(1690,1910,\1c&H00FF00&)\t(1910,2110,\alpha&HFF&)}(na {\fad(200,200)\r\k17\t(1910,2080,\1c&H00FF00&)\t(2080,2280,\alpha&HFF&)}no {\fad(200,200)\r\k35\t(2080,2430,\1c&H00FF00&)\t(2430,2630,\alpha&HFF&)}ni) {\fad(200,200)\r\k19\t(2430,2620,\1c&H00FF00&)\t(2620,2820,\alpha&HFF&)}na{\fad(200,200)\r\k21\t(2620,2830,\1c&H00FF00&)\t(2830,3030,\alpha&HFF&)}n{\fad(200,200)\r\k38\t(2830,3210,\1c&H00FF00&)\t(3210,3410,\alpha&HFF&)}de {\fad(200,200)\r\k24\t(3210,3450,\1c&H00FF00&)\t(3450,3650,\alpha&HFF&)}(na{\fad(200,200)\r\k14\t(3450,3590,\1c&H00FF00&)\t(3590,3790,\alpha&HFF&)}n{\fad(200,200)\r\k33\t(3590,3920,\1c&H00FF00&)\t(3920,4120,\alpha&HFF&)}de) {\fad(200,200)\r\k24\t(3920,4160,\1c&H00FF00&)\t(4160,4360,\alpha&HFF&)}ki{\fad(200,200)\r\k16\t(4160,4320,\1c&H00FF00&)\t(4320,4520,\alpha&HFF&)}mi {\fad(200,200)\r\k147\t(4320,5790,\1c&H00FF00&)\t(5790,5990,\alpha&HFF&)}wa
+Dialogue: 0,0:22:33.94,0:22:36.86,EDTL,,0,0,0,,act as if you don't like me?
+Dialogue: 0,0:22:33.94,0:22:36.86,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k28\t(0,280,\1c&H00FF00&)\t(280,480,\alpha&HFF&)}su{\fad(200,200)\r\k18\t(280,460,\1c&H00FF00&)\t(460,660,\alpha&HFF&)}ki {\fad(200,200)\r\k17\t(460,630,\1c&H00FF00&)\t(630,830,\alpha&HFF&)}ja {\fad(200,200)\r\k19\t(630,820,\1c&H00FF00&)\t(820,1020,\alpha&HFF&)}na{\fad(200,200)\r\k12\t(820,940,\1c&H00FF00&)\t(940,1140,\alpha&HFF&)}i {\fad(200,200)\r\k26\t(940,1200,\1c&H00FF00&)\t(1200,1400,\alpha&HFF&)}shi{\fad(200,200)\r\k14\t(1200,1340,\1c&H00FF00&)\t(1340,1540,\alpha&HFF&)}gu{\fad(200,200)\r\k155\t(1340,2890,\1c&H00FF00&)\t(2890,3090,\alpha&HFF&)}sa
+Dialogue: 0,0:22:38.98,0:22:41.07,EDTL,,0,0,0,,But, I won't lose my courage
+Dialogue: 0,0:22:38.98,0:22:41.07,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}da{\fad(200,200)\r\k10\t(190,290,\1c&H00FF00&)\t(290,490,\alpha&HFF&)}ke{\fad(200,200)\r\k77\t(290,1060,\1c&H00FF00&)\t(1060,1260,\alpha&HFF&)}do, {\fad(200,200)\r\k28\t(1060,1340,\1c&H00FF00&)\t(1340,1540,\alpha&HFF&)}yuu{\fad(200,200)\r\k11\t(1340,1450,\1c&H00FF00&)\t(1450,1650,\alpha&HFF&)}ki {\fad(200,200)\r\k27\t(1450,1720,\1c&H00FF00&)\t(1720,1920,\alpha&HFF&)}wa {\fad(200,200)\r\k18\t(1720,1900,\1c&H00FF00&)\t(1900,2100,\alpha&HFF&)}de{\fad(200,200)\r\k19\t(1900,2090,\1c&H00FF00&)\t(2090,2290,\alpha&HFF&)}nai
+Dialogue: 0,0:22:42.28,0:22:45.45,EDTL,,0,0,0,,because I'm a girl meow~
+Dialogue: 0,0:22:42.28,0:22:45.45,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}o{\fad(200,200)\r\k16\t(190,350,\1c&H00FF00&)\t(350,550,\alpha&HFF&)}nya{\fad(200,200)\r\k16\t(350,510,\1c&H00FF00&)\t(510,710,\alpha&HFF&)}nya {\fad(200,200)\r\k20\t(510,710,\1c&H00FF00&)\t(710,910,\alpha&HFF&)}no {\fad(200,200)\r\k80\t(710,1510,\1c&H00FF00&)\t(1510,1710,\alpha&HFF&)}ko {\fad(200,200)\r\k32\t(1510,1830,\1c&H00FF00&)\t(1830,2030,\alpha&HFF&)}da {\fad(200,200)\r\k134\t(1830,3170,\1c&H00FF00&)\t(3170,3370,\alpha&HFF&)}mon
+Dialogue: 0,0:22:45.45,0:22:48.41,EDTL,,0,0,0,,I can't say, I can't say
+Dialogue: 0,0:22:45.45,0:22:48.41,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k22\t(0,220,\1c&H00FF00&)\t(220,420,\alpha&HFF&)}i{\fad(200,200)\r\k18\t(220,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}e{\fad(200,200)\r\k116\t(400,1560,\1c&H00FF00&)\t(1560,1760,\alpha&HFF&)}nai, {\fad(200,200)\r\k16\t(1560,1720,\1c&H00FF00&)\t(1720,1920,\alpha&HFF&)}i{\fad(200,200)\r\k18\t(1720,1900,\1c&H00FF00&)\t(1900,2100,\alpha&HFF&)}e{\fad(200,200)\r\k107\t(1900,2970,\1c&H00FF00&)\t(2970,3170,\alpha&HFF&)}nai
+Dialogue: 0,0:22:48.41,0:22:51.41,EDTL,,0,0,0,,it on my own
+Dialogue: 0,0:22:48.41,0:22:51.41,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k18\t(0,180,\1c&H00FF00&)\t(180,380,\alpha&HFF&)}ji{\fad(200,200)\r\k24\t(180,420,\1c&H00FF00&)\t(420,620,\alpha&HFF&)}bu{\fad(200,200)\r\k38\t(420,800,\1c&H00FF00&)\t(800,1000,\alpha&HFF&)}n {\fad(200,200)\r\k36\t(800,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}no {\fad(200,200)\r\k30\t(1160,1460,\1c&H00FF00&)\t(1460,1660,\alpha&HFF&)}ku{\fad(200,200)\r\k44\t(1460,1900,\1c&H00FF00&)\t(1900,2100,\alpha&HFF&)}chi {\fad(200,200)\r\k48\t(1900,2380,\1c&H00FF00&)\t(2380,2580,\alpha&HFF&)}ka{\fad(200,200)\r\k30\t(2380,2680,\1c&H00FF00&)\t(2680,2880,\alpha&HFF&)}ra {\fad(200,200)\r\k35\t(2680,3030,\1c&H00FF00&)\t(3030,3230,\alpha&HFF&)}wa
+Dialogue: 0,0:22:51.83,0:22:56.37,EDTL,,0,0,0,,My heart is trembling
+Dialogue: 0,0:22:51.83,0:22:56.37,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k55\t(0,550,\1c&H00FF00&)\t(550,750,\alpha&HFF&)}ko{\fad(200,200)\r\k37\t(550,920,\1c&H00FF00&)\t(920,1120,\alpha&HFF&)}ko{\fad(200,200)\r\k18\t(920,1100,\1c&H00FF00&)\t(1100,1300,\alpha&HFF&)}ro {\fad(200,200)\r\k20\t(1100,1300,\1c&H00FF00&)\t(1300,1500,\alpha&HFF&)}ga {\fad(200,200)\r\k15\t(1300,1450,\1c&H00FF00&)\t(1450,1650,\alpha&HFF&)}fu{\fad(200,200)\r\k42\t(1450,1870,\1c&H00FF00&)\t(1870,2070,\alpha&HFF&)}ni{\fad(200,200)\r\k38\t(1870,2250,\1c&H00FF00&)\t(2250,2450,\alpha&HFF&)}fu{\fad(200,200)\r\k30\t(2250,2550,\1c&H00FF00&)\t(2550,2750,\alpha&HFF&)}ni {\fad(200,200)\r\k40\t(2550,2950,\1c&H00FF00&)\t(2950,3150,\alpha&HFF&)}su{\fad(200,200)\r\k61\t(2950,3560,\1c&H00FF00&)\t(3560,3760,\alpha&HFF&)}run {\fad(200,200)\r\k12\t(3560,3680,\1c&H00FF00&)\t(3680,3880,\alpha&HFF&)}da {\fad(200,200)\r\k82\t(3680,4500,\1c&H00FF00&)\t(4500,4700,\alpha&HFF&)}mon
+Dialogue: 0,0:22:57.42,0:23:00.38,EDTL,,0,0,0,,I want to hear, I want to hear
+Dialogue: 0,0:22:57.42,0:23:00.38,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}ki{\fad(200,200)\r\k24\t(190,430,\1c&H00FF00&)\t(430,630,\alpha&HFF&)}ki{\fad(200,200)\r\k111\t(430,1540,\1c&H00FF00&)\t(1540,1740,\alpha&HFF&)}tai {\fad(200,200)\r\k17\t(1540,1710,\1c&H00FF00&)\t(1710,1910,\alpha&HFF&)}ki{\fad(200,200)\r\k22\t(1710,1930,\1c&H00FF00&)\t(1930,2130,\alpha&HFF&)}ki{\fad(200,200)\r\k106\t(1930,2990,\1c&H00FF00&)\t(2990,3190,\alpha&HFF&)}tai
+Dialogue: 0,0:23:00.38,0:23:03.47,EDTL,,0,0,0,,those words of love from you
+Dialogue: 0,0:23:00.38,0:23:03.47,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k24\t(0,240,\1c&H00FF00&)\t(240,440,\alpha&HFF&)}ki{\fad(200,200)\r\k20\t(240,440,\1c&H00FF00&)\t(440,640,\alpha&HFF&)}mi {\fad(200,200)\r\k36\t(440,800,\1c&H00FF00&)\t(800,1000,\alpha&HFF&)}ka{\fad(200,200)\r\k37\t(800,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}ra {\fad(200,200)\r\k38\t(1170,1550,\1c&H00FF00&)\t(1550,1750,\alpha&HFF&)}ai {\fad(200,200)\r\k37\t(1550,1920,\1c&H00FF00&)\t(1920,2120,\alpha&HFF&)}no {\fad(200,200)\r\k56\t(1920,2480,\1c&H00FF00&)\t(2480,2680,\alpha&HFF&)}ko{\fad(200,200)\r\k21\t(2480,2690,\1c&H00FF00&)\t(2690,2890,\alpha&HFF&)}to{\fad(200,200)\r\k35\t(2690,3040,\1c&H00FF00&)\t(3040,3240,\alpha&HFF&)}ba
+Dialogue: 0,0:23:03.76,0:23:04.97,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k41\t(0,410,\1c&H00FF00&)\t(410,610,\alpha&HFF&)}I {\fad(200,200)\r\k19\t(410,600,\1c&H00FF00&)\t(600,800,\alpha&HFF&)}lo{\fad(200,200)\r\k19\t(600,790,\1c&H00FF00&)\t(790,990,\alpha&HFF&)}ve {\fad(200,200)\r\k38\t(790,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}you
+Dialogue: 0,0:23:05.30,0:23:06.43,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k25\t(0,250,\1c&H00FF00&)\t(250,450,\alpha&HFF&)}Ou{\fad(200,200)\r\k14\t(250,390,\1c&H00FF00&)\t(390,590,\alpha&HFF&)}i, {\fad(200,200)\r\k39\t(390,780,\1c&H00FF00&)\t(780,980,\alpha&HFF&)}je {\fad(200,200)\r\k38\t(780,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}t'aime
+Dialogue: 0,0:23:06.80,0:23:07.93,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}co{\fad(200,200)\r\k22\t(190,410,\1c&H00FF00&)\t(410,610,\alpha&HFF&)}ment-{\fad(200,200)\r\k20\t(410,610,\1c&H00FF00&)\t(610,810,\alpha&HFF&)}a{\fad(200,200)\r\k19\t(610,800,\1c&H00FF00&)\t(800,1000,\alpha&HFF&)}llez {\fad(200,200)\r\k33\t(800,1130,\1c&H00FF00&)\t(1130,1330,\alpha&HFF&)}vous?
+Dialogue: 0,0:23:08.35,0:23:09.60,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k39\t(0,390,\1c&H00FF00&)\t(390,590,\alpha&HFF&)}Bon {\fad(200,200)\r\k39\t(390,780,\1c&H00FF00&)\t(780,980,\alpha&HFF&)}Vé{\fad(200,200)\r\k51\t(780,1290,\1c&H00FF00&)\t(1290,1490,\alpha&HFF&)}cu
+Dialogue: 0,0:23:09.85,0:23:14.35,EDTL,,0,0,0,,What, oh what, oh what
+Dialogue: 0,0:23:09.85,0:23:14.35,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k23\t(0,230,\1c&H00FF00&)\t(230,430,\alpha&HFF&)}ta{\fad(200,200)\r\k18\t(230,410,\1c&H00FF00&)\t(410,610,\alpha&HFF&)}ni {\fad(200,200)\r\k17\t(410,580,\1c&H00FF00&)\t(580,780,\alpha&HFF&)}no {\fad(200,200)\r\k36\t(580,940,\1c&H00FF00&)\t(940,1140,\alpha&HFF&)}na{\fad(200,200)\r\k19\t(940,1130,\1c&H00FF00&)\t(1130,1330,\alpha&HFF&)}ni {\fad(200,200)\r\k19\t(1130,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}ga {\fad(200,200)\r\k37\t(1320,1690,\1c&H00FF00&)\t(1690,1890,\alpha&HFF&)}na{\fad(200,200)\r\k19\t(1690,1880,\1c&H00FF00&)\t(1880,2080,\alpha&HFF&)}ni {\fad(200,200)\r\k20\t(1880,2080,\1c&H00FF00&)\t(2080,2280,\alpha&HFF&)}de {\fad(200,200)\r\k37\t(2080,2450,\1c&H00FF00&)\t(2450,2650,\alpha&HFF&)}na{\fad(200,200)\r\k20\t(2450,2650,\1c&H00FF00&)\t(2650,2850,\alpha&HFF&)}n {\fad(200,200)\r\k19\t(2650,2840,\1c&H00FF00&)\t(2840,3040,\alpha&HFF&)}da {\fad(200,200)\r\k171\t(2840,4550,\1c&H00FF00&)\t(4550,4750,\alpha&HFF&)}ka
+Dialogue: 0,0:23:15.10,0:23:17.40,EDTL,,0,0,0,,what does it mean?
+Dialogue: 0,0:23:15.10,0:23:17.40,EDRomanji,,0,0,0,fx,{\fad(200,200)\r\k18\t(0,180,\1c&H00FF00&)\t(180,380,\alpha&HFF&)}Na{\fad(200,200)\r\k20\t(180,380,\1c&H00FF00&)\t(380,580,\alpha&HFF&)}ni {\fad(200,200)\r\k17\t(380,550,\1c&H00FF00&)\t(550,750,\alpha&HFF&)}na {\fad(200,200)\r\k176\t(550,2310,\1c&H00FF00&)\t(2310,2510,\alpha&HFF&)}no
+Dialogue: 10,0:23:25.61,0:23:26.53,Main,U,0,0,0,,I'm Kaizō.
+Dialogue: 10,0:23:26.91,0:23:28.91,Main,U,0,0,0,,When I thought it was the first time we'd met \Nand took out my business card
+Dialogue: 10,0:23:28.91,0:23:31.01,Main,U,0,0,0,,I was told the other person already had it.
+Dialogue: 10,0:23:31.01,0:23:32.87,Main,U,0,0,0,,That makes it a very unpleasant situation for me
+Dialogue: 10,0:23:32.87,0:23:33.95,Main,U,0,0,0,,who now has to remember how we met.
+Dialogue: 10,0:23:34.58,0:23:36.60,Main,,0,0,0,,Next time on Katte ni Kaizō:
+Dialogue: 10,0:23:36.60,0:23:37.42,Main,,0,0,0,,Something
+Dialogue: 10,0:23:37.04,0:23:37.42,Main,,0,0,0,,Something
+Dialogue: 10,0:23:37.79,0:23:40.04,Main,,0,0,0,,and Something: Japan Edition.
+Comment: 0,0:00:00.00,0:00:00.00,Main,chptr,0,0,0,,{OP}
+Comment: 0,0:01:40.00,0:01:40.00,Main,chptr,0,0,0,,{Part A}
+Comment: 0,0:06:08.93,0:06:08.93,Main,chptr,0,0,0,,{Part B}
+Comment: 0,0:13:35.00,0:13:35.00,Main,chptr,0,0,0,,{Part C}
+Comment: 0,0:21:55.00,0:21:55.00,Main,chptr,0,0,0,,{ED}
+Comment: 0,0:23:25.01,0:23:25.01,Main,chptr,0,0,0,,{Preview}
+Comment: 1,0:01:10.97,0:01:14.55,Group tag,,0,0,0,,{\fad(529,0)\frz14.501\pos(436,158)}[Elesa-Suimasen] presents
+Comment: 0,0:21:59.13,0:22:00.97,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k53\t(0,530,\1c&H00FF00&)\t(530,730,\alpha&HFF&)}ス{\fad(200,200)\r\k34\t(530,870,\1c&H00FF00&)\t(870,1070,\alpha&HFF&)}カ{\fad(200,200)\r\k25\t(870,1120,\1c&H00FF00&)\t(1120,1320,\alpha&HFF&)}ー{\fad(200,200)\r\k23\t(1120,1350,\1c&H00FF00&)\t(1350,1550,\alpha&HFF&)}ト{\fad(200,200)\r\k14\t(1350,1490,\1c&H00FF00&)\t(1490,1690,\alpha&HFF&)}を{\fad(200,200)\r\k35\t(1490,1840,\1c&H00FF00&)\t(1840,2040,\alpha&HFF&)}ね
+Comment: 0,0:22:01.84,0:22:03.97,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k83\t(0,830,\1c&H00FF00&)\t(830,1030,\alpha&HFF&)}短{\fad(200,200)\r\k33\t(830,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}く{\fad(200,200)\r\k21\t(1160,1370,\1c&H00FF00&)\t(1370,1570,\alpha&HFF&)}し{\fad(200,200)\r\k23\t(1370,1600,\1c&H00FF00&)\t(1600,1800,\alpha&HFF&)}た{\fad(200,200)\r\k18\t(1600,1780,\1c&H00FF00&)\t(1780,1980,\alpha&HFF&)}の{\fad(200,200)\r\k35\t(1780,2130,\1c&H00FF00&)\t(2130,2330,\alpha&HFF&)}も
+Comment: 0,0:22:04.89,0:22:07.76,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k40\t(0,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}君{\fad(200,200)\r\k27\t(400,670,\1c&H00FF00&)\t(670,870,\alpha&HFF&)}が{\fad(200,200)\r\k48\t(670,1150,\1c&H00FF00&)\t(1150,1350,\alpha&HFF&)}そ{\fad(200,200)\r\k20\t(1150,1350,\1c&H00FF00&)\t(1350,1550,\alpha&HFF&)}れ{\fad(200,200)\r\k27\t(1350,1620,\1c&H00FF00&)\t(1620,1820,\alpha&HFF&)}が{\fad(200,200)\r\k42\t(1620,2040,\1c&H00FF00&)\t(2040,2240,\alpha&HFF&)}好{\fad(200,200)\r\k24\t(2040,2280,\1c&H00FF00&)\t(2280,2480,\alpha&HFF&)}き{\fad(200,200)\r\k15\t(2280,2430,\1c&H00FF00&)\t(2430,2630,\alpha&HFF&)}だ{\fad(200,200)\r\k40\t(2430,2830,\1c&H00FF00&)\t(2830,3030,\alpha&HFF&)}と
+Comment: 0,0:22:07.89,0:22:09.98,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}ウ{\fad(200,200)\r\k15\t(190,340,\1c&H00FF00&)\t(340,540,\alpha&HFF&)}ワ{\fad(200,200)\r\k35\t(340,690,\1c&H00FF00&)\t(690,890,\alpha&HFF&)}サ{\fad(200,200)\r\k43\t(690,1120,\1c&H00FF00&)\t(1120,1320,\alpha&HFF&)}し{\fad(200,200)\r\k24\t(1120,1360,\1c&H00FF00&)\t(1360,1560,\alpha&HFF&)}て{\fad(200,200)\r\k20\t(1360,1560,\1c&H00FF00&)\t(1560,1760,\alpha&HFF&)}た{\fad(200,200)\r\k22\t(1560,1780,\1c&H00FF00&)\t(1780,1980,\alpha&HFF&)}か{\fad(200,200)\r\k33\t(1780,2110,\1c&H00FF00&)\t(2110,2310,\alpha&HFF&)}ら
+Comment: 0,0:22:11.27,0:22:12.98,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k69\t(0,690,\1c&H00FF00&)\t(690,890,\alpha&HFF&)}放{\fad(200,200)\r\k27\t(690,960,\1c&H00FF00&)\t(960,1160,\alpha&HFF&)}課{\fad(200,200)\r\k20\t(960,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}後{\fad(200,200)\r\k17\t(1160,1330,\1c&H00FF00&)\t(1330,1530,\alpha&HFF&)}に{\fad(200,200)\r\k37\t(1330,1700,\1c&H00FF00&)\t(1700,1900,\alpha&HFF&)}ね
+Comment: 0,0:22:13.90,0:22:15.98,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k41\t(0,410,\1c&H00FF00&)\t(410,610,\alpha&HFF&)}体{\fad(200,200)\r\k35\t(410,760,\1c&H00FF00&)\t(760,960,\alpha&HFF&)}育{\fad(200,200)\r\k40\t(760,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}館{\fad(200,200)\r\k17\t(1160,1330,\1c&H00FF00&)\t(1330,1530,\alpha&HFF&)}の{\fad(200,200)\r\k75\t(1330,2080,\1c&H00FF00&)\t(2080,2280,\alpha&HFF&)}裏
+Comment: 0,0:22:16.86,0:22:19.73,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k25\t(0,250,\1c&H00FF00&)\t(250,450,\alpha&HFF&)}ベ{\fad(200,200)\r\k20\t(250,450,\1c&H00FF00&)\t(450,650,\alpha&HFF&)}タ{\fad(200,200)\r\k37\t(450,820,\1c&H00FF00&)\t(820,1020,\alpha&HFF&)}に{\fad(200,200)\r\k39\t(820,1210,\1c&H00FF00&)\t(1210,1410,\alpha&HFF&)}呼{\fad(200,200)\r\k20\t(1210,1410,\1c&H00FF00&)\t(1410,1610,\alpha&HFF&)}び{\fad(200,200)\r\k26\t(1410,1670,\1c&H00FF00&)\t(1670,1870,\alpha&HFF&)}出{\fad(200,200)\r\k48\t(1670,2150,\1c&H00FF00&)\t(2150,2350,\alpha&HFF&)}し{\fad(200,200)\r\k20\t(2150,2350,\1c&H00FF00&)\t(2350,2550,\alpha&HFF&)}た{\fad(200,200)\r\k50\t(2350,2850,\1c&H00FF00&)\t(2850,3050,\alpha&HFF&)}訳
+Comment: 0,0:22:19.90,0:22:22.53,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k17\t(0,170,\1c&H00FF00&)\t(170,370,\alpha&HFF&)}分{\fad(200,200)\r\k23\t(170,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}か{\fad(200,200)\r\k37\t(400,770,\1c&H00FF00&)\t(770,970,\alpha&HFF&)}っ{\fad(200,200)\r\k40\t(770,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}て{\fad(200,200)\r\k15\t(1170,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}い{\fad(200,200)\r\k21\t(1320,1530,\1c&H00FF00&)\t(1530,1730,\alpha&HFF&)}る{\fad(200,200)\r\k10\t(1530,1630,\1c&H00FF00&)\t(1630,1830,\alpha&HFF&)}で{\fad(200,200)\r\k100\t(1630,2630,\1c&H00FF00&)\t(2630,2830,\alpha&HFF&)}しょ!
+Comment: 0,0:22:23.32,0:22:24.78,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k37\t(0,370,\1c&H00FF00&)\t(370,570,\alpha&HFF&)}全{\fad(200,200)\r\k30\t(370,670,\1c&H00FF00&)\t(670,870,\alpha&HFF&)}部{\fad(200,200)\r\k27\t(670,940,\1c&H00FF00&)\t(940,1140,\alpha&HFF&)}調{\fad(200,200)\r\k10\t(940,1040,\1c&H00FF00&)\t(1040,1240,\alpha&HFF&)}べ{\fad(200,200)\r\k18\t(1040,1220,\1c&H00FF00&)\t(1220,1420,\alpha&HFF&)}たん{\fad(200,200)\r\k11\t(1220,1330,\1c&H00FF00&)\t(1330,1530,\alpha&HFF&)}だ{\fad(200,200)\r\k9\t(1330,1420,\1c&H00FF00&)\t(1420,1620,\alpha&HFF&)}か{\fad(200,200)\r\k7\t(1420,1490,\1c&H00FF00&)\t(1490,1690,\alpha&HFF&)}ら
+Comment: 0,0:22:24.95,0:22:26.32,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k16\t(0,160,\1c&H00FF00&)\t(160,360,\alpha&HFF&)}君{\fad(200,200)\r\k4\t(160,200,\1c&H00FF00&)\t(200,400,\alpha&HFF&)}の{\fad(200,200)\r\k20\t(200,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}好{\fad(200,200)\r\k9\t(400,490,\1c&H00FF00&)\t(490,690,\alpha&HFF&)}み{\fad(200,200)\r\k4\t(490,530,\1c&H00FF00&)\t(530,730,\alpha&HFF&)}に{\fad(200,200)\r\k13\t(530,660,\1c&H00FF00&)\t(660,860,\alpha&HFF&)}仕{\fad(200,200)\r\k19\t(660,850,\1c&H00FF00&)\t(850,1050,\alpha&HFF&)}上{\fad(200,200)\r\k5\t(850,900,\1c&H00FF00&)\t(900,1100,\alpha&HFF&)}げ{\fad(200,200)\r\k8\t(900,980,\1c&H00FF00&)\t(980,1180,\alpha&HFF&)}て{\fad(200,200)\r\k8\t(980,1060,\1c&H00FF00&)\t(1060,1260,\alpha&HFF&)}き{\fad(200,200)\r\k11\t(1060,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}ま{\fad(200,200)\r\k9\t(1170,1260,\1c&H00FF00&)\t(1260,1460,\alpha&HFF&)}し{\fad(200,200)\r\k8\t(1260,1340,\1c&H00FF00&)\t(1340,1540,\alpha&HFF&)}た
+Comment: 0,0:22:26.49,0:22:27.83,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k11\t(0,110,\1c&H00FF00&)\t(110,310,\alpha&HFF&)}あ{\fad(200,200)\r\k7\t(110,180,\1c&H00FF00&)\t(180,380,\alpha&HFF&)}れ{\fad(200,200)\r\k12\t(180,300,\1c&H00FF00&)\t(300,500,\alpha&HFF&)}や{\fad(200,200)\r\k8\t(300,380,\1c&H00FF00&)\t(380,580,\alpha&HFF&)}こ{\fad(200,200)\r\k12\t(380,500,\1c&H00FF00&)\t(500,700,\alpha&HFF&)}れ{\fad(200,200)\r\k5\t(500,550,\1c&H00FF00&)\t(550,750,\alpha&HFF&)}や{\fad(200,200)\r\k27\t(550,820,\1c&H00FF00&)\t(820,1020,\alpha&HFF&)}あぁん{\fad(200,200)\r\k13\t(820,950,\1c&H00FF00&)\t(950,1150,\alpha&HFF&)}な{\fad(200,200)\r\k8\t(950,1030,\1c&H00FF00&)\t(1030,1230,\alpha&HFF&)}こ{\fad(200,200)\r\k8\t(1030,1110,\1c&H00FF00&)\t(1110,1310,\alpha&HFF&)}と{\fad(200,200)\r\k9\t(1110,1200,\1c&H00FF00&)\t(1200,1400,\alpha&HFF&)}と{\fad(200,200)\r\k12\t(1200,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}か
+Comment: 0,0:22:28.03,0:22:33.79,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k43\t(0,430,\1c&H00FF00&)\t(430,630,\alpha&HFF&)}覚{\fad(200,200)\r\k8\t(430,510,\1c&H00FF00&)\t(510,710,\alpha&HFF&)}悟{\fad(200,200)\r\k20\t(510,710,\1c&H00FF00&)\t(710,910,\alpha&HFF&)}し{\fad(200,200)\r\k24\t(710,950,\1c&H00FF00&)\t(950,1150,\alpha&HFF&)}て{\fad(200,200)\r\k15\t(950,1100,\1c&H00FF00&)\t(1100,1300,\alpha&HFF&)}る{\fad(200,200)\r\k22\t(1100,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}の{\fad(200,200)\r\k37\t(1320,1690,\1c&H00FF00&)\t(1690,1890,\alpha&HFF&)}に{\fad(200,200)\r\k22\t(1690,1910,\1c&H00FF00&)\t(1910,2110,\alpha&HFF&)}（な{\fad(200,200)\r\k17\t(1910,2080,\1c&H00FF00&)\t(2080,2280,\alpha&HFF&)}の{\fad(200,200)\r\k35\t(2080,2430,\1c&H00FF00&)\t(2430,2630,\alpha&HFF&)}に）{\fad(200,200)\r\k40\t(2430,2830,\1c&H00FF00&)\t(2830,3030,\alpha&HFF&)}何{\fad(200,200)\r\k38\t(2830,3210,\1c&H00FF00&)\t(3210,3410,\alpha&HFF&)}で{\fad(200,200)\r\k38\t(3210,3590,\1c&H00FF00&)\t(3590,3790,\alpha&HFF&)}（何{\fad(200,200)\r\k33\t(3590,3920,\1c&H00FF00&)\t(3920,4120,\alpha&HFF&)}で）{\fad(200,200)\r\k40\t(3920,4320,\1c&H00FF00&)\t(4320,4520,\alpha&HFF&)}君{\fad(200,200)\r\k147\t(4320,5790,\1c&H00FF00&)\t(5790,5990,\alpha&HFF&)}は
+Comment: 0,0:22:33.92,0:22:36.84,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k28\t(0,280,\1c&H00FF00&)\t(280,480,\alpha&HFF&)}好{\fad(200,200)\r\k18\t(280,460,\1c&H00FF00&)\t(460,660,\alpha&HFF&)}き{\fad(200,200)\r\k17\t(460,630,\1c&H00FF00&)\t(630,830,\alpha&HFF&)}じゃ{\fad(200,200)\r\k19\t(630,820,\1c&H00FF00&)\t(820,1020,\alpha&HFF&)}な{\fad(200,200)\r\k12\t(820,940,\1c&H00FF00&)\t(940,1140,\alpha&HFF&)}い{\fad(200,200)\r\k40\t(940,1340,\1c&H00FF00&)\t(1340,1540,\alpha&HFF&)}仕{\fad(200,200)\r\k155\t(1340,2890,\1c&H00FF00&)\t(2890,3090,\alpha&HFF&)}草
+Comment: 0,0:22:38.96,0:22:41.05,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}だ{\fad(200,200)\r\k10\t(190,290,\1c&H00FF00&)\t(290,490,\alpha&HFF&)}け{\fad(200,200)\r\k77\t(290,1060,\1c&H00FF00&)\t(1060,1260,\alpha&HFF&)}ど、{\fad(200,200)\r\k28\t(1060,1340,\1c&H00FF00&)\t(1340,1540,\alpha&HFF&)}勇{\fad(200,200)\r\k11\t(1340,1450,\1c&H00FF00&)\t(1450,1650,\alpha&HFF&)}気{\fad(200,200)\r\k27\t(1450,1720,\1c&H00FF00&)\t(1720,1920,\alpha&HFF&)}は{\fad(200,200)\r\k18\t(1720,1900,\1c&H00FF00&)\t(1900,2100,\alpha&HFF&)}出{\fad(200,200)\r\k19\t(1900,2090,\1c&H00FF00&)\t(2090,2290,\alpha&HFF&)}ない
+Comment: 0,0:22:42.26,0:22:45.43,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}オ{\fad(200,200)\r\k16\t(190,350,\1c&H00FF00&)\t(350,550,\alpha&HFF&)}ニャ{\fad(200,200)\r\k16\t(350,510,\1c&H00FF00&)\t(510,710,\alpha&HFF&)}ニャ{\fad(200,200)\r\k20\t(510,710,\1c&H00FF00&)\t(710,910,\alpha&HFF&)}の{\fad(200,200)\r\k80\t(710,1510,\1c&H00FF00&)\t(1510,1710,\alpha&HFF&)}子{\fad(200,200)\r\k32\t(1510,1830,\1c&H00FF00&)\t(1830,2030,\alpha&HFF&)}だ{\fad(200,200)\r\k134\t(1830,3170,\1c&H00FF00&)\t(3170,3370,\alpha&HFF&)}もん
+Comment: 0,0:22:45.43,0:22:48.39,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k22\t(0,220,\1c&H00FF00&)\t(220,420,\alpha&HFF&)}言{\fad(200,200)\r\k18\t(220,400,\1c&H00FF00&)\t(400,600,\alpha&HFF&)}え{\fad(200,200)\r\k116\t(400,1560,\1c&H00FF00&)\t(1560,1760,\alpha&HFF&)}ない{\fad(200,200)\r\k16\t(1560,1720,\1c&H00FF00&)\t(1720,1920,\alpha&HFF&)}言{\fad(200,200)\r\k18\t(1720,1900,\1c&H00FF00&)\t(1900,2100,\alpha&HFF&)}え{\fad(200,200)\r\k107\t(1900,2970,\1c&H00FF00&)\t(2970,3170,\alpha&HFF&)}ない
+Comment: 0,0:22:48.39,0:22:51.39,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k18\t(0,180,\1c&H00FF00&)\t(180,380,\alpha&HFF&)}自{\fad(200,200)\r\k62\t(180,800,\1c&H00FF00&)\t(800,1000,\alpha&HFF&)}分{\fad(200,200)\r\k36\t(800,1160,\1c&H00FF00&)\t(1160,1360,\alpha&HFF&)}の{\fad(200,200)\r\k74\t(1160,1900,\1c&H00FF00&)\t(1900,2100,\alpha&HFF&)}口{\fad(200,200)\r\k48\t(1900,2380,\1c&H00FF00&)\t(2380,2580,\alpha&HFF&)}か{\fad(200,200)\r\k30\t(2380,2680,\1c&H00FF00&)\t(2680,2880,\alpha&HFF&)}ら{\fad(200,200)\r\k35\t(2680,3030,\1c&H00FF00&)\t(3030,3230,\alpha&HFF&)}は
+Comment: 0,0:22:51.81,0:22:56.35,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k110\t(0,1100,\1c&H00FF00&)\t(1100,1300,\alpha&HFF&)}心{\fad(200,200)\r\k20\t(1100,1300,\1c&H00FF00&)\t(1300,1500,\alpha&HFF&)}が{\fad(200,200)\r\k15\t(1300,1450,\1c&H00FF00&)\t(1450,1650,\alpha&HFF&)}フ{\fad(200,200)\r\k42\t(1450,1870,\1c&H00FF00&)\t(1870,2070,\alpha&HFF&)}ニ{\fad(200,200)\r\k38\t(1870,2250,\1c&H00FF00&)\t(2250,2450,\alpha&HFF&)}フ{\fad(200,200)\r\k30\t(2250,2550,\1c&H00FF00&)\t(2550,2750,\alpha&HFF&)}ニ{\fad(200,200)\r\k40\t(2550,2950,\1c&H00FF00&)\t(2950,3150,\alpha&HFF&)}す{\fad(200,200)\r\k61\t(2950,3560,\1c&H00FF00&)\t(3560,3760,\alpha&HFF&)}るん{\fad(200,200)\r\k12\t(3560,3680,\1c&H00FF00&)\t(3680,3880,\alpha&HFF&)}だ{\fad(200,200)\r\k82\t(3680,4500,\1c&H00FF00&)\t(4500,4700,\alpha&HFF&)}もん
+Comment: 0,0:22:57.40,0:23:00.36,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k19\t(0,190,\1c&H00FF00&)\t(190,390,\alpha&HFF&)}聞{\fad(200,200)\r\k24\t(190,430,\1c&H00FF00&)\t(430,630,\alpha&HFF&)}き{\fad(200,200)\r\k111\t(430,1540,\1c&H00FF00&)\t(1540,1740,\alpha&HFF&)}たい{\fad(200,200)\r\k17\t(1540,1710,\1c&H00FF00&)\t(1710,1910,\alpha&HFF&)}聞{\fad(200,200)\r\k22\t(1710,1930,\1c&H00FF00&)\t(1930,2130,\alpha&HFF&)}き{\fad(200,200)\r\k106\t(1930,2990,\1c&H00FF00&)\t(2990,3190,\alpha&HFF&)}たい
+Comment: 0,0:23:00.36,0:23:03.45,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k44\t(0,440,\1c&H00FF00&)\t(440,640,\alpha&HFF&)}君{\fad(200,200)\r\k36\t(440,800,\1c&H00FF00&)\t(800,1000,\alpha&HFF&)}か{\fad(200,200)\r\k37\t(800,1170,\1c&H00FF00&)\t(1170,1370,\alpha&HFF&)}ら{\fad(200,200)\r\k38\t(1170,1550,\1c&H00FF00&)\t(1550,1750,\alpha&HFF&)}愛{\fad(200,200)\r\k37\t(1550,1920,\1c&H00FF00&)\t(1920,2120,\alpha&HFF&)}の{\fad(200,200)\r\k77\t(1920,2690,\1c&H00FF00&)\t(2690,2890,\alpha&HFF&)}言{\fad(200,200)\r\k35\t(2690,3040,\1c&H00FF00&)\t(3040,3240,\alpha&HFF&)}葉
+Comment: 0,0:23:09.83,0:23:14.33,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k41\t(0,410,\1c&H00FF00&)\t(410,610,\alpha&HFF&)}谷{\fad(200,200)\r\k17\t(410,580,\1c&H00FF00&)\t(580,780,\alpha&HFF&)}の{\fad(200,200)\r\k36\t(580,940,\1c&H00FF00&)\t(940,1140,\alpha&HFF&)}ナ{\fad(200,200)\r\k19\t(940,1130,\1c&H00FF00&)\t(1130,1330,\alpha&HFF&)}ニ{\fad(200,200)\r\k19\t(1130,1320,\1c&H00FF00&)\t(1320,1520,\alpha&HFF&)}が{\fad(200,200)\r\k37\t(1320,1690,\1c&H00FF00&)\t(1690,1890,\alpha&HFF&)}ナ{\fad(200,200)\r\k19\t(1690,1880,\1c&H00FF00&)\t(1880,2080,\alpha&HFF&)}ニ{\fad(200,200)\r\k20\t(1880,2080,\1c&H00FF00&)\t(2080,2280,\alpha&HFF&)}で{\fad(200,200)\r\k37\t(2080,2450,\1c&H00FF00&)\t(2450,2650,\alpha&HFF&)}な{\fad(200,200)\r\k20\t(2450,2650,\1c&H00FF00&)\t(2650,2850,\alpha&HFF&)}ん{\fad(200,200)\r\k19\t(2650,2840,\1c&H00FF00&)\t(2840,3040,\alpha&HFF&)}だ{\fad(200,200)\r\k171\t(2840,4550,\1c&H00FF00&)\t(4550,4750,\alpha&HFF&)}か
+Comment: 0,0:23:15.08,0:23:17.38,EDKanji,,0,0,0,fx,{\fad(200,200)\r\k18\t(0,180,\1c&H00FF00&)\t(180,380,\alpha&HFF&)}ナ{\fad(200,200)\r\k20\t(180,380,\1c&H00FF00&)\t(380,580,\alpha&HFF&)}ニ{\fad(200,200)\r\k17\t(380,550,\1c&H00FF00&)\t(550,750,\alpha&HFF&)}な{\fad(200,200)\r\k176\t(550,2310,\1c&H00FF00&)\t(2310,2510,\alpha&HFF&)}の?
+

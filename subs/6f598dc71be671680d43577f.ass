@@ -1,0 +1,44 @@
+[Script Info]
+Title: Princess Jellyfish SP6
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1280
+PlayResY: 720
+
+[Aegisub Project Garbage]
+Last Style Storage: Default
+Audio File: jellyfish_sp6_premux.mkv
+Video File: jellyfish_sp6_premux.mkv
+Keyframes File: jellyfish_sp6_premux_keyframes.log
+Video AR Mode: 4
+Video AR Value: 1.777778
+Video Zoom Percent: 0.500000
+Active Line: 5
+Video Position: 719
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Fontin Sans Rg,46,&H00EBEFF6,&H000000FF,&H00091A04,&HBE000000,-1,0,0,0,100,100,0,0,1,2.4,1,2,90,90,35,1
+Style: signs,Fontin Sans Rg,50,&H00FFFFFF,&H000000FF,&H000A162D,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.44,0:00:05.63,Default,,0,0,0,,{\i1}How much time had passed since we, the Sisterhood Expeditionary Party, first set foot, etc., etc?
+Dialogue: 5,0:00:05.63,0:00:06.63,Default,,0,0,0,,"Eight"?
+Dialogue: 0,0:00:06.63,0:00:08.80,signs,,0,0,0,,{=4}{\move(194,420,33.45,420,22,2149)\fscx77\fscy77\frz29.74\fnBrush Strokes\c&H2D2D2C&\blur0.8}Big
+Dialogue: 0,0:00:06.63,0:00:08.80,signs,,0,0,0,,{=3}{\move(400,306,239.45,306,22,2149)\fscx77\fscy77\frz24.93\fnBrush Strokes\c&H282727&\blur0.8}Silver
+Dialogue: 0,0:00:06.63,0:00:08.80,signs,,0,0,0,,{=2}{\move(653,251,492.45,251,22,2149)\fscx77\fscy77\fnBrush Strokes\c&H1B1B1D&\blur0.8}Ball
+Dialogue: 0,0:00:06.63,0:00:08.80,signs,,0,0,0,,{=1}{\move(871,253,710.45,253,22,2149)\fscx77\fscy77\frz348.1\fnBrush Strokes\c&H262626&\blur0.8}Atop
+Dialogue: 0,0:00:06.63,0:00:08.80,signs,,0,0,0,,{=0}{\move(1088,324,927.45,324,22,2149)\fscx77\fscy77\frz335.9\fnBrush Strokes\c&H222222&\blur0.8}Building
+Dialogue: 5,0:00:06.63,0:00:08.80,Default,,0,0,0,,It's just getting more incomprehensible, isn't it?
+Dialogue: 5,0:00:08.80,0:00:11.88,Default,,0,0,0,,Um, do you think it could be that?
+
+[Aegisub Extradata]
+Data: 0,a-mo,e{"uuid"#3A"54eec359-640a-4db8-9f23-7d8b640dbbcd"#2C"originalText"#3A"{\\fnBrush Strokes\\c&H222222&\\blur0.8\\frz335.9\\pos(1088#2C324)\\fscx77\\fscy77}Building"}
+Data: 1,a-mo,e{"uuid"#3A"1ce07d82-8590-4021-b092-33ec0dec4950"#2C"originalText"#3A"{\\fnBrush Strokes\\c&H262626&\\blur0.8\\frz348.1\\pos(871#2C253)\\fscx77\\fscy77}Atop"}
+Data: 2,a-mo,e{"uuid"#3A"2b383fae-ec06-41cd-9336-fb9fe05ae628"#2C"originalText"#3A"{\\fnBrush Strokes\\c&H1B1B1D&\\blur0.8\\pos(653#2C251)\\fscx77\\fscy77}Ball"}
+Data: 3,a-mo,e{"uuid"#3A"554a3ab9-ec40-494e-bff3-1cab7739977c"#2C"originalText"#3A"{\\fnBrush Strokes\\c&H282727&\\blur0.8\\frz24.93\\pos(400#2C306)\\fscx77\\fscy77}Silver"}
+Data: 4,a-mo,e{"uuid"#3A"8f6604e8-c81f-4e09-885d-52022dad8760"#2C"originalText"#3A"{\\frz29.74\\fnBrush Strokes\\c&H2D2D2C&\\blur0.8\\pos(194#2C420)\\fscx77\\fscy77}Big"}
+
