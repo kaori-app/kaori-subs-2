@@ -1,0 +1,1139 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 3
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+Collisions: Normal
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Profile,80,&H00EEE5FF,&H00FFFFFF,&H000C0018,&H00000000,-1,0,0,0,115,100,0,0,1,5.25,0,2,288,288,64,1
+Style: Dialogue Alt,Profile,80,&H00FFDDD9,&H00FFFFFF,&H001E0100,&H00000000,-1,0,0,0,115,100,0,0,1,5.25,0,2,288,288,164,1
+Style: ED Eng,Josschrift,82,&H00FFF1FC,&H00FFFFFF,&H19F754B8,&H00000000,-1,0,0,0,100,100,1,0,1,2.25,0,3,90,90,50,1
+Style: ED Eng BG,Josschrift,82,&HFFFFFFFF,&HFFFFFFFF,&H19811E38,&H00000000,-1,0,0,0,100,100,1,0,1,6.5,0,3,90,90,50,1
+Style: ED Rom,Josschrift,82,&H00EBFBFF,&H00FFFFFF,&H199453F6,&H00000000,-1,0,0,0,100,100,1,0,1,2.25,0,9,90,90,45,1
+Style: ED Rom BG,Josschrift,82,&HFFFFFFFF,&HFFFFFFFF,&H1994218D,&H00000000,-1,0,0,0,100,100,1,0,1,6.5,0,9,90,90,45,1
+Style: ED2 Eng,ClearfaceGothic LT Roman,76,&H00FFFFFF,&H00000000,&H00000000,&H00000000,0,0,0,0,133,100,0,0,1,2.5,0,2,80,80,45,1
+Style: ED2 Eng BG,ClearfaceGothic LT Roman,76,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,133,100,0,0,1,7.5,0,2,80,80,45,1
+Style: ED2 Rom,ClearfaceGothic LT Roman,76,&H00FFFFFF,&H00000000,&H00000000,&H00000000,0,0,0,0,133,100,0,0,1,2.5,0,8,80,80,40,1
+Style: ED2 Rom BG,ClearfaceGothic LT Roman,76,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,133,100,0,0,1,7.5,0,8,80,80,40,1
+Style: OP Eng,Baar Sophia,72,&H00F5EFFF,&H00FFFFFF,&H00F5EFFF,&H00000000,0,0,0,0,115,100,1,0,1,1.25,0,2,80,80,48,1
+Style: OP Eng BG,Baar Sophia,72,&H0069009A,&H00000000,&H0069009A,&H32000000,0,0,0,0,115,100,1,0,1,5.5,1,2,80,80,48,1
+Style: OP Rom,Baar Sophia,58,&H00FFE7F5,&H00FFFFFF,&H00FFE7F5,&H00000000,0,0,0,0,115,100,1,0,1,1.33,0,2,80,80,134,1
+Style: OP Rom BG,Baar Sophia,58,&H00772616,&H00000000,&H00772616,&H32000000,0,0,0,0,115,100,1,0,1,5.25,0.75,2,80,80,134,1
+Style: TS End,HelveticaRounded LT Std Bd,112,&H00FFFFFF,&H00FFFFFF,&H8C000000,&H00000000,0,0,0,0,100,100,0,0,1,0,1.25,2,0,0,0,1
+Style: TS Title,Hey Gorgeous,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:07.82,0:00:09.21,Dialogue,,0000,0000,0000,,Hey, kids!
+Dialogue: 5,0:00:09.21,0:00:11.71,Dialogue,,0000,0000,0000,,Hello!
+Dialogue: 5,0:00:11.71,0:00:13.97,Dialogue Alt,,0000,0000,0064,,Hello!
+Dialogue: 5,0:00:14.46,0:00:17.05,Dialogue,,0000,0000,0000,,Good! Everyone's full of energy!
+Dialogue: 5,0:00:17.55,0:00:19.75,Dialogue,,0000,0000,0000,,Once more! Hey, kids!
+Dialogue: 5,0:00:19.75,0:00:23.65,Dialogue,,0000,0000,0000,,Thank you very much for coming to watch this movie!
+Dialogue: 5,0:00:23.65,0:00:27.52,Dialogue,,0000,0000,0000,,Before we start the movie, we need to tell you about this.
+Dialogue: 5,0:00:27.90,0:00:30.61,Dialogue,,0000,0000,0000,,This is a Miracle Light Tone.
+Dialogue: 5,0:00:30.61,0:00:35.95,Dialogue,,0000,0000,0000,,{\q2}It's an amazing light that will make a\Nmiracle happen right here in this theater!
+Dialogue: 5,0:00:35.95,0:00:40.37,Dialogue,,0000,0000,0000,,{\q0}When you press this button, the note lights up.
+Dialogue: 5,0:00:40.37,0:00:42.94,Dialogue,,0000,0000,0000,,Do you all have one?
+Dialogue: 5,0:00:42.94,0:00:44.54,Dialogue,,0000,0000,0000,,Yeah!
+Dialogue: 5,0:00:44.54,0:00:47.29,Dialogue,,0000,0000,0000,,{\q2}Looks like they\Nall have one.
+Dialogue: 5,0:00:47.29,0:00:49.92,Dialogue,,0000,0000,0000,,Then here are some pointers!
+Dialogue: 5,0:00:50.35,0:00:52.67,Dialogue,,0000,0000,0000,,When the Precure are in a pinch,
+Dialogue: 5,0:00:52.67,0:00:55.51,Dialogue,,0000,0000,0000,,cheer them on with your light!
+Dialogue: 5,0:00:56.15,0:00:59.87,Dialogue,,0000,0000,0000,,When you all use your lights, an amazing miracle will happen!
+Dialogue: 5,0:01:00.51,0:01:02.72,Dialogue,,0000,0000,0000,,{\q2}A miracle?\NWhat kind of miracle?
+Dialogue: 5,0:01:02.72,0:01:05.64,Dialogue,,0000,0000,0000,,{\q2}You'll just have\Nto wait and see.
+Dialogue: 5,0:01:05.64,0:01:08.56,Dialogue,,0000,0000,0000,,{\q2}But there are some\Nthings you shouldn't do!
+Dialogue: 5,0:01:10.73,0:01:12.23,Dialogue,,0000,0000,0000,,Too bright!
+Dialogue: 5,0:01:13.61,0:01:16.36,Dialogue,,0000,0000,0000,,{\q2}Don't look into\Nthe light up close.
+Dialogue: 5,0:01:23.24,0:01:25.96,Dialogue,,0000,0000,0000,,{\q2}Don't pull on other\Npeople's lights.
+Dialogue: 5,0:01:31.67,0:01:34.13,Dialogue,,0000,0000,0000,,{\q2}Don't swing your\Nlight around.
+Dialogue: 5,0:01:34.13,0:01:36.92,Dialogue,,0000,0000,0000,,{\q2}It's dangerous,\Nso don't do it!
+Dialogue: 5,0:01:37.96,0:01:43.39,Dialogue,,0000,0000,0000,,If you don't have a light, then cheer on the Precure from inside your heart!
+Dialogue: 5,0:01:43.39,0:01:44.67,Dialogue,,0000,0000,0000,,Please!
+Dialogue: 5,0:01:46.73,0:01:48.64,Dialogue,,0000,0000,0000,,It's about time to start!
+Dialogue: 5,0:01:49.85,0:01:53.05,Dialogue,,0000,0000,0000,,Well then, Suite Precure the Movie:
+Dialogue: 5,0:01:53.05,0:01:56.98,Dialogue,,0000,0000,0000,,Take Back the Miraculous Melody that Connects Hearts!
+Dialogue: 5,0:01:56.98,0:01:59.56,Dialogue,,0000,0000,0000,,It's starting! It's starting!
+Dialogue: 5,0:02:27.31,0:02:29.98,Dialogue,,0000,0000,0000,,Jeez, Hibiki...
+Dialogue: 5,0:02:30.49,0:02:32.96,Dialogue,,0000,0000,0000,,What does she want this early?
+Dialogue: 5,0:02:32.96,0:02:35.50,Dialogue,,0000,0000,0000,,And why is she knocking on the window?
+Dialogue: 4,0:02:38.49,0:02:41.78,OP Eng BG,,0000,0000,0000,,{\be1}La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪
+Dialogue: 5,0:02:38.49,0:02:41.78,OP Eng,,0000,0000,0000,,{\blur0.5}La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪{\fnBaar Sophia\fs72} La{\fnspcnote\fs58}♪
+Dialogue: 4,0:02:38.49,0:02:41.78,OP Rom BG,,0000,0000,0000,,{\be1}ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪
+Dialogue: 5,0:02:38.49,0:02:41.78,OP Rom,,0000,0000,0000,,{\blur0.5}ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪{\fnBaar Sophia\fs58} ra{\fnspcnote\fs44}♪
+Dialogue: 4,0:02:41.78,0:02:44.83,OP Eng BG,,0000,0000,0000,,{\be1}Suite Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 5,0:02:41.78,0:02:44.83,OP Eng,,0000,0000,0000,,{\blur0.5}Suite Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 4,0:02:41.78,0:02:44.83,OP Rom BG,,0000,0000,0000,,{\be1}suiito suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 5,0:02:41.78,0:02:44.83,OP Rom,,0000,0000,0000,,{\blur0.5}suiito suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 4,0:02:44.83,0:02:47.41,OP Eng BG,,0000,0000,0000,,{\be1}Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 5,0:02:44.83,0:02:47.41,OP Eng,,0000,0000,0000,,{\blur0.5}Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 4,0:02:44.83,0:02:47.41,OP Rom BG,,0000,0000,0000,,{\be1}suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 5,0:02:44.83,0:02:47.41,OP Rom,,0000,0000,0000,,{\blur0.5}suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 4,0:02:48.00,0:02:50.37,OP Eng BG,,0000,0000,0000,,{\be1}Suite Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 5,0:02:48.00,0:02:50.37,OP Eng,,0000,0000,0000,,{\blur0.5}Suite Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 4,0:02:48.00,0:02:50.37,OP Rom BG,,0000,0000,0000,,{\be1}suiito suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 5,0:02:48.00,0:02:50.37,OP Rom,,0000,0000,0000,,{\blur0.5}suiito suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 4,0:02:50.71,0:02:53.13,OP Eng BG,,0000,0000,0000,,{\be1}Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 5,0:02:50.71,0:02:53.13,OP Eng,,0000,0000,0000,,{\blur0.5}Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 4,0:02:50.71,0:02:53.13,OP Rom BG,,0000,0000,0000,,{\be1}suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 5,0:02:50.71,0:02:53.13,OP Rom,,0000,0000,0000,,{\blur0.5}suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 4,0:02:55.50,0:03:00.34,OP Eng BG,,0000,0000,0000,,{\be1}We're family because we care for each other
+Dialogue: 5,0:02:55.50,0:03:00.34,OP Eng,,0000,0000,0000,,{\blur0.5}We're family because we care for each other
+Dialogue: 4,0:02:55.50,0:03:00.34,OP Rom BG,,0000,0000,0000,,{\be1}sasaeaeba famirii
+Dialogue: 5,0:02:55.50,0:03:00.34,OP Rom,,0000,0000,0000,,{\blur0.5}sasaeaeba famirii
+Dialogue: 4,0:03:01.26,0:03:06.43,OP Eng BG,,0000,0000,0000,,{\be1}Filling each and every page with love
+Dialogue: 5,0:03:01.26,0:03:06.43,OP Eng,,0000,0000,0000,,{\blur0.5}Filling each and every page with love
+Dialogue: 4,0:03:01.26,0:03:06.43,OP Rom BG,,0000,0000,0000,,{\be1}ai afureru daiarii
+Dialogue: 5,0:03:01.26,0:03:06.43,OP Rom,,0000,0000,0000,,{\blur0.5}ai afureru daiarii
+Dialogue: 4,0:03:06.43,0:03:12.40,OP Eng BG,,0000,0000,0000,,{\be1}If we all combine our strength,
+Dialogue: 5,0:03:06.43,0:03:12.40,OP Eng,,0000,0000,0000,,{\blur0.5}If we all combine our strength,
+Dialogue: 4,0:03:06.43,0:03:12.40,OP Rom BG,,0000,0000,0000,,{\be1}hitori hitori ga chikara awasete
+Dialogue: 5,0:03:06.43,0:03:12.40,OP Rom,,0000,0000,0000,,{\blur0.5}hitori hitori ga chikara awasete
+Dialogue: 4,0:03:12.40,0:03:18.36,OP Eng BG,,0000,0000,0000,,{\be1}We can bring forth a brand new day
+Dialogue: 5,0:03:12.40,0:03:18.36,OP Eng,,0000,0000,0000,,{\blur0.5}We can bring forth a brand new day
+Dialogue: 4,0:03:12.40,0:03:18.36,OP Rom BG,,0000,0000,0000,,{\be1}tsunaideyuku BRAND-NEW DAY
+Dialogue: 5,0:03:12.40,0:03:18.36,OP Rom,,0000,0000,0000,,{\blur0.5}tsunaideyuku BRAND-NEW DAY
+Dialogue: 4,0:03:19.11,0:03:22.11,OP Eng BG,,0000,0000,0000,,{\be1}We can press on one step at a time (Go! Go!)
+Dialogue: 5,0:03:19.11,0:03:22.11,OP Eng,,0000,0000,0000,,{\blur0.5}We can press on one step at a time (Go! Go!)
+Dialogue: 4,0:03:19.11,0:03:22.11,OP Rom BG,,0000,0000,0000,,{\be1}ippo zutsu demo susumou (goo! goo!)
+Dialogue: 5,0:03:19.11,0:03:22.11,OP Rom,,0000,0000,0000,,{\blur0.5}ippo zutsu demo susumou (goo! goo!)
+Dialogue: 4,0:03:22.11,0:03:25.07,OP Eng BG,,0000,0000,0000,,{\be1}We'll form a circle, standing hand in hand (Jump!)
+Dialogue: 5,0:03:22.11,0:03:25.07,OP Eng,,0000,0000,0000,,{\blur0.5}We'll form a circle, standing hand in hand (Jump!)
+Dialogue: 4,0:03:22.11,0:03:25.07,OP Rom BG,,0000,0000,0000,,{\be1}te ni te wo totte wa ni natte (janpu!)
+Dialogue: 5,0:03:22.11,0:03:25.07,OP Rom,,0000,0000,0000,,{\blur0.5}te ni te wo totte wa ni natte (janpu!)
+Dialogue: 4,0:03:25.07,0:03:27.99,OP Eng BG,,0000,0000,0000,,{\be1}So let's stand up and face our futures (Precure!)
+Dialogue: 5,0:03:25.07,0:03:27.99,OP Eng,,0000,0000,0000,,{\blur0.5}So let's stand up and face our futures (Precure!)
+Dialogue: 4,0:03:25.07,0:03:27.99,OP Rom BG,,0000,0000,0000,,{\be1}mirai he mukatte STAND UP! (purikyua!)
+Dialogue: 5,0:03:25.07,0:03:27.99,OP Rom,,0000,0000,0000,,{\blur0.5}mirai he mukatte STAND UP! (purikyua!)
+Dialogue: 4,0:03:27.99,0:03:32.50,OP Eng BG,,0000,0000,0000,,{\be1}And make our hearts one
+Dialogue: 5,0:03:27.99,0:03:32.50,OP Eng,,0000,0000,0000,,{\blur0.5}And make our hearts one
+Dialogue: 4,0:03:27.99,0:03:32.50,OP Rom BG,,0000,0000,0000,,{\be1}kimochi wo hitotsu ni shite
+Dialogue: 5,0:03:27.99,0:03:32.50,OP Rom,,0000,0000,0000,,{\blur0.5}kimochi wo hitotsu ni shite
+Dialogue: 4,0:03:32.50,0:03:35.33,OP Eng BG,,0000,0000,0000,,{\be1}Sing! I want us to stand together
+Dialogue: 5,0:03:32.50,0:03:35.33,OP Eng,,0000,0000,0000,,{\blur0.5}Sing! I want us to stand together
+Dialogue: 4,0:03:32.50,0:03:35.33,OP Rom BG,,0000,0000,0000,,{\be1}shingu! ima, minna de
+Dialogue: 5,0:03:32.50,0:03:35.33,OP Rom,,0000,0000,0000,,{\blur0.5}shingu! ima, minna de
+Dialogue: 4,0:03:35.33,0:03:38.05,OP Eng BG,,0000,0000,0000,,{\be1}Swing! And sing our hearts out
+Dialogue: 5,0:03:35.33,0:03:38.05,OP Eng,,0000,0000,0000,,{\blur0.5}Swing! And sing our hearts out
+Dialogue: 4,0:03:35.33,0:03:38.05,OP Rom BG,,0000,0000,0000,,{\be1}suingu! utaitai
+Dialogue: 5,0:03:35.33,0:03:38.05,OP Rom,,0000,0000,0000,,{\blur0.5}suingu! utaitai
+Dialogue: 4,0:03:38.05,0:03:39.46,OP Eng BG,,0000,0000,0000,,{\be1}FOR YOU (FOR ME)
+Dialogue: 5,0:03:38.05,0:03:39.46,OP Eng,,0000,0000,0000,,{\blur0.5}FOR YOU (FOR ME)
+Dialogue: 4,0:03:38.05,0:03:39.46,OP Rom BG,,0000,0000,0000,,{\be1}FOR YOU (FOR ME)
+Dialogue: 5,0:03:38.05,0:03:39.46,OP Rom,,0000,0000,0000,,{\blur0.5}FOR YOU (FOR ME)
+Dialogue: 4,0:03:39.46,0:03:40.84,OP Eng BG,,0000,0000,0000,,{\be1}FOR GIRLS (FOR BOYS)
+Dialogue: 5,0:03:39.46,0:03:40.84,OP Eng,,0000,0000,0000,,{\blur0.5}FOR GIRLS (FOR BOYS)
+Dialogue: 4,0:03:39.46,0:03:40.84,OP Rom BG,,0000,0000,0000,,{\be1}FOR GIRLS (FOR BOYS)
+Dialogue: 5,0:03:39.46,0:03:40.84,OP Rom,,0000,0000,0000,,{\blur0.5}FOR GIRLS (FOR BOYS)
+Dialogue: 4,0:03:40.84,0:03:44.39,OP Eng BG,,0000,0000,0000,,{\be1}Until we wipe our tears away
+Dialogue: 5,0:03:40.84,0:03:44.39,OP Eng,,0000,0000,0000,,{\blur0.5}Until we wipe our tears away
+Dialogue: 4,0:03:40.84,0:03:44.39,OP Rom BG,,0000,0000,0000,,{\be1}sono namida kawaku made
+Dialogue: 5,0:03:40.84,0:03:44.39,OP Rom,,0000,0000,0000,,{\blur0.5}sono namida kawaku made
+Dialogue: 4,0:03:44.39,0:03:47.26,OP Eng BG,,0000,0000,0000,,{\be1}Dream! Having weathered the storm,
+Dialogue: 5,0:03:44.39,0:03:47.26,OP Eng,,0000,0000,0000,,{\blur0.5}Dream! Having weathered the storm,
+Dialogue: 4,0:03:44.39,0:03:47.26,OP Rom BG,,0000,0000,0000,,{\be1}doriimu! ame wo koeta
+Dialogue: 5,0:03:44.39,0:03:47.26,OP Rom,,0000,0000,0000,,{\blur0.5}doriimu! ame wo koeta
+Dialogue: 4,0:03:47.26,0:03:53.27,OP Eng BG,,0000,0000,0000,,{\be1}Believe! The power of our beating hearts is unlimited
+Dialogue: 5,0:03:47.26,0:03:53.27,OP Eng,,0000,0000,0000,,{\blur0.5}Believe! The power of our beating hearts is unlimited
+Dialogue: 4,0:03:47.26,0:03:53.27,OP Rom BG,,0000,0000,0000,,{\be1}biriibu! genki na kokoro mugendai{\fnspcnote\fs46}∞
+Dialogue: 5,0:03:47.26,0:03:53.27,OP Rom,,0000,0000,0000,,{\blur0.5}biriibu! genki na kokoro mugendai{\fnspcnote\fs46}∞
+Dialogue: 4,0:03:53.27,0:03:56.95,OP Eng BG,,0000,0000,0000,,{\be1}Our smiles will always be number one!
+Dialogue: 5,0:03:53.27,0:03:56.95,OP Eng,,0000,0000,0000,,{\blur0.5}Our smiles will always be number one!
+Dialogue: 4,0:03:53.27,0:03:56.95,OP Rom BG,,0000,0000,0000,,{\be1}itsudemo egao ga nanbaa wan!
+Dialogue: 5,0:03:53.27,0:03:56.95,OP Rom,,0000,0000,0000,,{\blur0.5}itsudemo egao ga nanbaa wan!
+Dialogue: 0,0:03:53.27,0:04:02.24,TS Title,,0000,0000,0000,,{\q2\blur0.5\bord5\fs24\c&H77F1E2&\3c&H000000&\frz9.975\pos(977,663.5)\1a&HFF&\3a&HFF&\t(25,2986,1.75,\1a&H00&\3a&H00&)\t(7532,8950,0.25,\1a&HFF&\3a&HFF&)}Take Back{\fsp1} {\fsp0\fs20\c&HFFFFFF&\3c&H25309C&\4c&H25309C&}the{\fs30\fsp-0.5\bord5.5\c&H9E50DF&} Miraculous {\fs24\fsp0\bord5\c&H7B00B0&}Melody{\fs36}\N\h{\fs30}\h{\fs20\c&HFFFFFF&}that {\fs24\c&H7B00D0&&}Connects {\fs24\c&H5C00D2&}Heart{\fsp-7}s{\fax0.6}!
+Dialogue: 1,0:03:53.27,0:04:02.24,TS Title,,0000,0000,0000,,{\q2\blur0.5\fad(2986,1438)\1a&HFF&\bord5\fs24\c&H77F1E2&\3c&H000000&\frz9.975\pos(975,662)}Take Back{\fsp1} {\fsp0\fs20\c&HFFFFFF&\3c&H25309C&}the{\fs30\fsp-0.5\bord5.5\c&H9E50DF&} Miraculous {\fs24\fsp0\bord5\c&H7B00B0&}Melody{\fs36}\N\h{\fs30}\h{\fs20\c&HFFFFFF&}that {\fs24\c&H7B00D0&&}Connects {\fs24\c&H5C00D2&}Heart{\fsp-7}s{\fax0.6}!
+Dialogue: 2,0:03:53.27,0:04:02.24,TS Title,,0000,0000,0000,,{\q2\blur0.5\fad(2986,1438)\1a&HFF&\bord4\fs24\c&H77F1E2&\frz9.975\pos(975,662)\3c&H61D738&}Take Back{\fsp1} {\fsp0\fs20\bord3.5\c&HFFFFFF&\3c&H7FFBFD&}the{\fs30\fsp-0.5\bord4\c&H9E50DF&\3c&H48DDF8&} Miraculous {\fs24\fsp0\bord3.25\c&H7B00B0&\3c&H1BDAF7&}Melody{\fs36}\N\h{\fs30}\h{\fs20\bord3.5\c&HFFFFFF&\3c&H27E6F9&}that {\fs24\bord3.5\c&H7B00D0&&}Connects {\fs24\bord3.5\c&H5C00D2&\3c&H1ECAF3&}Heart{\fsp-7}s{\fax0.6}!
+Dialogue: 3,0:03:53.27,0:04:02.24,TS Title,,0000,0000,0000,,{\q2\blur0.5\fad(2986,1438)\fs24\bord1.5\pos(975,662)\frz9.975\c&H5EEFE0&}Take Back{\fsp1\c&H4FE6C3&} {\fsp0\fs20\bord1.5\c&HFFFFFF&\3c&H2F4895&}the{\fs30\fsp-0.5\3c&HFFFFFF&\4c&H9132D8&\c&H8700E6&} Miraculous {\fs24\fsp0\bord0.8\c&H8000D2&}Melody{\fs36}\N\h{\fs30}\h{\fs20\bord1.5\c&HFFFFFF&\3c&H2F4895&}that {\fs24\bord0.1\c&H7B00D0&\3c&H6076F5&}Connects {\fs24\bord1.5\3c&HFFFFFF&\c&H8700E6&}Heart{\fsp-7}s{\fax0.6}!
+Dialogue: 4,0:03:57.57,0:04:00.78,OP Eng BG,,0000,0000,0000,,{\be1}Suite Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 5,0:03:57.57,0:04:00.78,OP Eng,,0000,0000,0000,,{\blur0.5}Suite Suite Precure{\fnspcnote\fs58}♪
+Dialogue: 4,0:03:57.57,0:04:00.78,OP Rom BG,,0000,0000,0000,,{\be1}suiito suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 5,0:03:57.57,0:04:00.78,OP Rom,,0000,0000,0000,,{\blur0.5}suiito suiito purikyua{\fnspcnote\fs44}♪
+Dialogue: 5,0:04:04.70,0:04:07.16,Dialogue,,0000,0000,0000,,{\q2}So, Mister, what's\Nyour occupation?
+Dialogue: 5,0:04:07.16,0:04:10.86,Dialogue,,0000,0000,0000,,I was the King of Minor Land up until a few days ago.
+Dialogue: 5,0:04:10.87,0:04:13.25,Dialogue,,0000,0000,0000,,{\q2}Currently, I'm the\NKing of Major Land.
+Dialogue: 5,0:04:13.25,0:04:16.46,Dialogue,,0000,0000,0000,,Father is a politician.
+Dialogue: 5,0:04:17.54,0:04:19.13,Dialogue,,0000,0000,0000,,You're a diet member?
+Dialogue: 5,0:04:19.14,0:04:20.91,Dialogue,,0000,0000,0000,,Something like that.
+Dialogue: 5,0:04:20.91,0:04:22.05,Dialogue,,0000,0000,0000,,Then listen up.
+Dialogue: 5,0:04:22.05,0:04:23.97,Dialogue,,0000,0000,0000,,{\q2}You should have\Nsome common sense.
+Dialogue: 5,0:04:24.47,0:04:27.72,Dialogue,,0000,0000,0000,,{\q2}Why would you go in through the\Nwindow to meet your daughter's friend?
+Dialogue: 5,0:04:27.72,0:04:29.84,Dialogue,,0000,0000,0000,,Of course that would cause a big ruckus!
+Dialogue: 5,0:04:29.84,0:04:30.75,Dialogue,,0000,0000,0000,,Well, uh...
+Dialogue: 5,0:04:30.75,0:04:32.27,Dialogue,,0000,0000,0000,,We're really sorry!
+Dialogue: 5,0:04:32.89,0:04:35.27,Dialogue,,0000,0000,0000,,I keep telling my father that.
+Dialogue: 5,0:04:36.25,0:04:39.27,Dialogue,,0000,0000,0000,,Come on, your daughter has more sense than you do.
+Dialogue: 5,0:04:39.27,0:04:42.72,Dialogue,,0000,0000,0000,,In any case, why did he go to your house, Kanade?
+Dialogue: 5,0:04:42.72,0:04:47.25,Dialogue,,0000,0000,0000,,It seems like he wanted to meet Souta, but mixed up our rooms.
+Dialogue: 5,0:04:47.25,0:04:48.69,Dialogue,,0000,0000,0000,,Meet Souta?
+Dialogue: 5,0:04:48.69,0:04:50.28,Dialogue,,0000,0000,0000,,Ah, he's here.
+Dialogue: 5,0:04:50.28,0:04:51.79,Dialogue,,0000,0000,0000,,Otokichi!
+Dialogue: 5,0:04:57.00,0:05:00.88,Dialogue,,0000,0000,0000,,Oh, thank you for looking after my son.
+Dialogue: 5,0:05:00.88,0:05:02.34,Dialogue,,0000,0000,0000,,Otokichi...
+Dialogue: 5,0:05:02.34,0:05:03.92,Dialogue,,0000,0000,0000,,Father!
+Dialogue: 5,0:05:06.80,0:05:09.45,Dialogue,,0000,0000,0000,,Hello! So you're Souta!
+Dialogue: 5,0:05:09.45,0:05:12.00,Dialogue,,0000,0000,0000,,I hear you're good friends with my Ako.
+Dialogue: 5,0:05:12.00,0:05:13.21,Dialogue,,0000,0000,0000,,Thank you!
+Dialogue: 5,0:05:13.21,0:05:14.79,Dialogue,,0000,0000,0000,,I'm Ako's papa!
+Dialogue: 5,0:05:14.79,0:05:16.52,Dialogue,,0000,0000,0000,,Um, hi.
+Dialogue: 5,0:05:16.52,0:05:20.48,Dialogue,,0000,0000,0000,,I really wanted to talk with you, so I came to visit.
+Dialogue: 5,0:05:20.48,0:05:23.19,Dialogue,,0000,0000,0000,,{\q2}Sorry for making\Nsuch a big ruckus!
+Dialogue: 5,0:05:24.92,0:05:29.49,Dialogue,,0000,0000,0000,,It's a bit sudden, but we're going back to Major Land today.
+Dialogue: 5,0:05:30.12,0:05:32.91,Dialogue,,0000,0000,0000,,Major Land? Where's that? What prefecture?
+Dialogue: 5,0:05:32.91,0:05:35.04,Dialogue,,0000,0000,0000,,Jeez, Papa, go away!
+Dialogue: 5,0:05:35.04,0:05:37.38,Dialogue,,0000,0000,0000,,I'll talk to Souta myself!
+Dialogue: 5,0:05:37.37,0:05:39.12,Dialogue,,0000,0000,0000,,{\q2}But first I wanted\Nto chat with—
+Dialogue: 5,0:05:39.12,0:05:40.76,Dialogue,,0000,0000,0000,,Just go!
+Dialogue: 5,0:05:40.76,0:05:43.05,Dialogue,,0000,0000,0000,,Ako, are you moving away?
+Dialogue: 5,0:05:44.23,0:05:45.21,Dialogue,,0000,0000,0000,,Yeah.
+Dialogue: 5,0:05:45.21,0:05:48.15,Dialogue,,0000,0000,0000,,Papa's back with me now, after a long time.
+Dialogue: 5,0:05:48.15,0:05:52.47,Dialogue,,0000,0000,0000,,I'm going home with him to where I was born.
+Dialogue: 5,0:05:53.71,0:05:55.35,Dialogue,,0000,0000,0000,,This is really sudden.
+Dialogue: 5,0:05:55.35,0:05:57.69,Dialogue,,0000,0000,0000,,{\q2}You seem really\Nhappy, though.
+Dialogue: 5,0:05:57.69,0:05:59.48,Dialogue,,0000,0000,0000,,Yeah, I am,
+Dialogue: 5,0:05:59.48,0:06:03.36,Dialogue,,0000,0000,0000,,because I can finally live with Papa and Mama again.
+Dialogue: 5,0:06:03.36,0:06:07.49,Dialogue,,0000,0000,0000,,{\q2}What, won't you\Nmiss us at all?
+Dialogue: 5,0:06:07.99,0:06:10.49,Dialogue,,0000,0000,0000,,No, that's not really true.
+Dialogue: 5,0:06:11.82,0:06:15.37,Dialogue,,0000,0000,0000,,{\q2}Ako must think\Neven less of me now.
+Dialogue: 5,0:06:15.39,0:06:17.76,Dialogue,,0000,0000,0000,,Well, I guess... You know?
+Dialogue: 5,0:06:17.75,0:06:21.29,Dialogue,,0000,0000,0000,,{\q0}You were controlled by bad guys all this time.
+Dialogue: 5,0:06:21.29,0:06:22.83,Dialogue,,0000,0000,0000,,It's too soon.
+Dialogue: 5,0:06:24.31,0:06:26.14,Dialogue,,0000,0000,0000,,You sure said it.
+Dialogue: 5,0:06:28.20,0:06:30.80,Dialogue,,0000,0000,0000,,Papa! You're so cool!
+Dialogue: 5,0:06:33.28,0:06:38.23,Dialogue,,0000,0000,0000,,I've been gone for a while, and now Ako's at a difficult age.
+Dialogue: 5,0:06:38.23,0:06:40.06,Dialogue,,0000,0000,0000,,She's still a child.
+Dialogue: 5,0:06:40.06,0:06:40.89,Dialogue,,0000,0000,0000,,Father!
+Dialogue: 5,0:06:41.13,0:06:43.54,Dialogue,,0000,0000,0000,,I'm so sorry for all the trouble I've caused you!
+Dialogue: 5,0:06:43.52,0:06:45.86,Dialogue,,0000,0000,0000,,{\q2}How can I make it up to you?\NI'll do anything!
+Dialogue: 5,0:06:45.86,0:06:48.16,Dialogue,,0000,0000,0000,,That's all in the past.
+Dialogue: 5,0:06:48.15,0:06:52.07,Dialogue,,0000,0000,0000,,{\q0}Rather, you should hurry up and take back your role as a father.
+Dialogue: 5,0:06:52.07,0:06:52.99,Dialogue,,0000,0000,0000,,Okay!
+Dialogue: 5,0:06:54.92,0:06:57.33,Dialogue,,0000,0000,0000,,What? Why shouldn't I be worried!?
+Dialogue: 5,0:06:57.72,0:06:59.78,Dialogue,,0000,0000,0000,,Later then! Take care!
+Dialogue: 5,0:06:59.78,0:07:00.58,Dialogue,,0000,0000,0000,,Souta!
+Dialogue: 5,0:07:01.48,0:07:03.06,Dialogue,,0000,0000,0000,,Jeez, Souta...
+Dialogue: 5,0:07:03.06,0:07:05.60,Dialogue,,0000,0000,0000,,He's taking it pretty hard.
+Dialogue: 5,0:07:05.60,0:07:07.13,Dialogue,,0000,0000,0000,,It can't be helped.
+Dialogue: 5,0:07:07.13,0:07:11.23,Dialogue,,0000,0000,0000,,Princess Ako is the important heir to Major Land.
+Dialogue: 5,0:07:11.23,0:07:14.14,Dialogue,,0000,0000,0000,,She can't stay in the human world forever.
+Dialogue: 5,0:07:14.14,0:07:16.27,Dialogue,,0000,0000,0000,,About that...
+Dialogue: 5,0:07:16.27,0:07:17.28,Dialogue,,0000,0000,0000,,What?
+Dialogue: 5,0:07:17.28,0:07:20.64,Dialogue,,0000,0000,0000,,Didn't you ever realize that Ako was the princess?
+Dialogue: 5,0:07:20.64,0:07:22.94,Dialogue,,0000,0000,0000,,Huh? But...
+Dialogue: 5,0:07:22.94,0:07:27.23,Dialogue,,0000,0000,0000,,{\q0}She didn't wear glasses before, and she looked so plain,
+Dialogue: 5,0:07:27.25,0:07:29.78,Dialogue,,0000,0000,0000,,I thought she was just a bratty little girl—
+Dialogue: 5,0:07:29.78,0:07:31.78,Dialogue,,0000,0000,0000,,Oh, Princess!
+Dialogue: 5,0:07:31.78,0:07:36.91,Dialogue,,0000,0000,0000,,Bratty little girl is fine, but will you stop calling me Princess?
+Dialogue: 5,0:07:36.91,0:07:38.36,Dialogue,,0000,0000,0000,,Yeah!
+Dialogue: 5,0:07:38.36,0:07:40.70,Dialogue,,0000,0000,0000,,We're all equal as Precure!
+Dialogue: 5,0:07:41.66,0:07:45.33,Dialogue,,0000,0000,0000,,{\q2}That may be true,\Nbut I think my job is done.
+Dialogue: 5,0:07:45.33,0:07:51.72,Dialogue,,0000,0000,0000,,After all, the reason I became a Precure was to return Papa to normal.
+Dialogue: 5,0:07:51.72,0:07:54.47,Dialogue,,0000,0000,0000,,Ako! How brave!
+Dialogue: 5,0:07:54.47,0:07:58.47,Dialogue,,0000,0000,0000,,It's all thanks to you that I'm back to normal!
+Dialogue: 5,0:07:58.47,0:08:01.18,Dialogue,,0000,0000,0000,,{\q2}Hey! Everyone's\Nwatching, Papa!
+Dialogue: 5,0:08:01.18,0:08:02.06,Dialogue,,0000,0000,0000,,Put me down!
+Dialogue: 5,0:08:02.06,0:08:03.48,Dialogue,,0000,0000,0000,,She's embarrassed!
+Dialogue: 5,0:08:04.77,0:08:06.86,Dialogue,,0000,0000,0000,,{\q0}Eren! You just laughed at me, didn't you?
+Dialogue: 5,0:08:06.87,0:08:12.49,Dialogue,,0000,0000,0000,,Oh, no, I'm just happy to see you and Mephisto together again.
+Dialogue: 5,0:08:54.59,0:08:57.45,Dialogue,,0000,0000,0000,,What was that?
+Dialogue: 5,0:08:58.09,0:08:59.24,Dialogue,,0000,0000,0000,,Huh?
+Dialogue: 5,0:08:59.84,0:09:00.91,Dialogue,,0000,0000,0000,,What's going on?
+Dialogue: 5,0:09:07.37,0:09:10.50,Dialogue,,0000,0000,0000,,{\q2}Mama! The\Nsound stopped!
+Dialogue: 5,0:09:11.18,0:09:12.73,Dialogue,,0000,0000,0000,,What's happening?
+Dialogue: 5,0:09:13.28,0:09:16.01,Dialogue,,0000,0000,0000,,The music disappeared!?
+Dialogue: 5,0:09:16.01,0:09:17.34,Dialogue,,0000,0000,0000,,Could it be...
+Dialogue: 5,0:09:17.76,0:09:20.39,Dialogue,,0000,0000,0000,,{\q2}Contact Major\NLand immediately!
+Dialogue: 5,0:09:20.40,0:09:21.24,Dialogue,,0000,0000,0000,,Right!
+Dialogue: 5,0:09:34.48,0:09:37.04,Dialogue,,0000,0000,0000,,Father, what is this?
+Dialogue: 5,0:09:37.04,0:09:39.86,Dialogue,,0000,0000,0000,,It seems something has happened in Major Land.
+Dialogue: 5,0:09:40.64,0:09:47.29,Dialogue,,0000,0000,0000,,That sound... That howling sound reached the human world.
+Dialogue: 5,0:09:47.29,0:09:50.30,Dialogue,,0000,0000,0000,,Could it be Noise's doing?
+Dialogue: 5,0:09:50.29,0:09:53.42,Dialogue,,0000,0000,0000,,{\q0}No, this is the first time I've seen this symbol.
+Dialogue: 5,0:09:53.42,0:09:55.02,Dialogue,,0000,0000,0000,,What about Mama?
+Dialogue: 5,0:09:55.02,0:09:57.38,Dialogue,,0000,0000,0000,,Is Mama okay?
+Dialogue: 5,0:09:58.60,0:10:01.06,Dialogue,,0000,0000,0000,,I'll go and check.
+Dialogue: 5,0:10:01.06,0:10:03.27,Dialogue,,0000,0000,0000,,You wait here with Grandpa.
+Dialogue: 5,0:10:03.27,0:10:05.76,Dialogue,,0000,0000,0000,,No! I'm going, too!
+Dialogue: 5,0:10:05.76,0:10:07.54,Dialogue,,0000,0000,0000,,I'm worried about Mama!
+Dialogue: 5,0:10:08.43,0:10:10.06,Dialogue,,0000,0000,0000,,We'll go, too!
+Dialogue: 5,0:10:10.06,0:10:12.56,Dialogue,,0000,0000,0000,,No, but...
+Dialogue: 5,0:10:12.56,0:10:14.71,Dialogue,,0000,0000,0000,,You should all go.
+Dialogue: 5,0:10:14.71,0:10:15.97,Dialogue,,0000,0000,0000,,Father!
+Dialogue: 5,0:10:15.98,0:10:19.70,Dialogue,,0000,0000,0000,,{\q2}Everyone's worried\Nabout Major Land.
+Dialogue: 5,0:10:27.44,0:10:28.66,Dialogue,,0000,0000,0000,,I understand.
+Dialogue: 5,0:10:28.66,0:10:30.54,Dialogue,,0000,0000,0000,,Then let's go!
+Dialogue: 5,0:10:30.54,0:10:32.04,Dialogue,,0000,0000,0000,,Oh yeah, what about Hummy?
+Dialogue: 5,0:10:32.79,0:10:35.00,Dialogue,,0000,0000,0000,,{\q2}Let's bring the\NHealing Chest, too.
+Dialogue: 5,0:10:42.97,0:10:45.52,Dialogue,,0000,0000,0000,,By the way, Eren...
+Dialogue: 5,0:10:45.52,0:10:48.22,Dialogue,,0000,0000,0000,,What's with those clothes?
+Dialogue: 5,0:10:49.34,0:10:53.11,Dialogue,,0000,0000,0000,,{\q0}This is what I wear while attending to the princess and His Majesty.
+Dialogue: 5,0:10:53.11,0:10:55.23,Dialogue,,0000,0000,0000,,{\q2}These are perfect\Nclothes for a journey!
+Dialogue: 5,0:10:55.23,0:10:57.78,Dialogue,,0000,0000,0000,,{\q2}What is this,\Nsome historical drama?
+Dialogue: 5,0:10:57.80,0:10:59.69,Dialogue,,0000,0000,0000,,I guess it's because...
+Dialogue: 5,0:10:59.70,0:11:03.20,Dialogue,,0000,0000,0000,,{\q2}Yes! I borrowed Otokichi's\Nbooks and studied!
+Dialogue: 5,0:11:03.20,0:11:05.08,Dialogue,,0000,0000,0000,,I... I see.
+Dialogue: 5,0:11:25.67,0:11:27.82,Dialogue,,0000,0000,0000,,What's going on here?
+Dialogue: 5,0:11:27.82,0:11:30.56,Dialogue,,0000,0000,0000,,This is Major Land?
+Dialogue: 5,0:11:32.35,0:11:35.73,Dialogue,,0000,0000,0000,,When did the castle get renovated?
+Dialogue: 5,0:11:35.73,0:11:37.57,Dialogue,,0000,0000,0000,,That's not what happened!
+Dialogue: 5,0:11:38.17,0:11:39.49,Dialogue,,0000,0000,0000,,What {\i1}is{\i0} that?
+Dialogue: 5,0:11:42.40,0:11:43.78,Dialogue,,0000,0000,0000,,That's...
+Dialogue: 5,0:11:43.78,0:11:45.49,Dialogue,,0000,0000,0000,,{\q2}It looks just\Nlike that symbol.
+Dialogue: 5,0:11:45.49,0:11:48.59,Dialogue,,0000,0000,0000,,The castle... What happened to Mama!?
+Dialogue: 5,0:11:49.62,0:11:51.12,Dialogue,,0000,0000,0000,,Let's get down there and see.
+Dialogue: 5,0:11:56.18,0:11:57.63,Dialogue,,0000,0000,0000,,That howling sound!
+Dialogue: 5,0:12:12.72,0:12:14.31,Dialogue,,0000,0000,0000,,Um...
+Dialogue: 5,0:12:14.32,0:12:16.08,Dialogue,,0000,0000,0000,,Are you okay?
+Dialogue: 5,0:12:16.08,0:12:18.61,Dialogue,,0000,0000,0000,,I'm just glad you're all okay.
+Dialogue: 5,0:12:26.38,0:12:28.32,Dialogue,,0000,0000,0000,,Something's wrong.
+Dialogue: 5,0:12:30.62,0:12:33.76,Dialogue,,0000,0000,0000,,I don't hear any music.
+Dialogue: 5,0:12:34.56,0:12:38.50,Dialogue,,0000,0000,0000,,Could Major Land's music have been stolen?
+Dialogue: 5,0:12:38.50,0:12:40.38,Dialogue,,0000,0000,0000,,Um... hello?
+Dialogue: 5,0:12:46.39,0:12:49.60,Dialogue,,0000,0000,0000,,{\q2}Did everyone\Nin Major Land...
+Dialogue: 5,0:12:50.24,0:12:52.48,Dialogue,,0000,0000,0000,,become like this?
+Dialogue: 5,0:12:54.38,0:12:55.94,Dialogue,,0000,0000,0000,,Is someone there?
+Dialogue: 5,0:13:02.44,0:13:03.85,Dialogue,,0000,0000,0000,,Suzu!
+Dialogue: 5,0:13:04.47,0:13:05.83,Dialogue,,0000,0000,0000,,You know her?
+Dialogue: 5,0:13:05.83,0:13:07.45,Dialogue,,0000,0000,0000,,She's my friend.
+Dialogue: 5,0:13:07.45,0:13:08.65,Dialogue,,0000,0000,0000,,Suzu!
+Dialogue: 5,0:13:08.66,0:13:11.37,Dialogue,,0000,0000,0000,,{\q2}So, she has friends\Nother than Souta.
+Dialogue: 5,0:13:11.39,0:13:13.69,Dialogue,,0000,0000,0000,,{\q2}You're okay!\NThank goodness!
+Dialogue: 5,0:13:13.69,0:13:14.33,Dialogue,,0000,0000,0000,,Stay away!
+Dialogue: 5,0:13:15.51,0:13:19.88,Dialogue,,0000,0000,0000,,What's wrong? Don't you recognize me?
+Dialogue: 5,0:13:20.44,0:13:23.51,Dialogue,,0000,0000,0000,,{\q2}That pendant!\NYou're wearing it!
+Dialogue: 5,0:13:23.90,0:13:26.47,Dialogue,,0000,0000,0000,,I have mine, too. See?
+Dialogue: 5,0:13:29.98,0:13:32.79,Dialogue,,0000,0000,0000,,That thing is useless now!
+Dialogue: 5,0:13:32.79,0:13:35.68,Dialogue,,0000,0000,0000,,All the music has disappeared!
+Dialogue: 5,0:13:36.58,0:13:39.03,Dialogue,,0000,0000,0000,,Suzu? Why?
+Dialogue: 5,0:13:39.03,0:13:40.69,Dialogue,,0000,0000,0000,,What happened?
+Dialogue: 5,0:13:42.03,0:13:43.84,Dialogue,,0000,0000,0000,,It's Aphrodite!
+Dialogue: 5,0:13:44.36,0:13:48.82,Dialogue,,0000,0000,0000,,She's the one who stole the music from this country!
+Dialogue: 5,0:13:52.62,0:13:53.87,Dialogue,,0000,0000,0000,,What did you say!?
+Dialogue: 5,0:13:55.87,0:13:58.08,Dialogue,,0000,0000,0000,,No. That can't be true.
+Dialogue: 5,0:13:58.10,0:13:59.62,Dialogue,,0000,0000,0000,,I'm not lying!
+Dialogue: 5,0:14:00.00,0:14:03.38,Dialogue,,0000,0000,0000,,{\q2}Aphrodite made\Neveryone like this!
+Dialogue: 5,0:14:03.38,0:14:06.34,Dialogue,,0000,0000,0000,,{\q2}It can't be! Mama\Nwouldn't do that!
+Dialogue: 5,0:14:08.01,0:14:12.82,Dialogue,,0000,0000,0000,,You don't believe me, do you?
+Dialogue: 5,0:14:12.82,0:14:13.97,Dialogue,,0000,0000,0000,,Fine!
+Dialogue: 5,0:14:13.97,0:14:15.08,Dialogue,,0000,0000,0000,,Suzu!
+Dialogue: 5,0:14:15.06,0:14:17.68,Dialogue,,0000,0000,0000,,{\q2}What happened\Nto Aphrodite!?
+Dialogue: 5,0:14:17.70,0:14:19.15,Dialogue,,0000,0000,0000,,I can't stay here!
+Dialogue: 5,0:14:19.15,0:14:20.02,Dialogue,,0000,0000,0000,,Papa!
+Dialogue: 5,0:14:22.94,0:14:25.74,Dialogue,,0000,0000,0000,,Ako, go with your papa.
+Dialogue: 5,0:14:25.74,0:14:27.70,Dialogue,,0000,0000,0000,,Go see Aphrodite!
+Dialogue: 5,0:14:29.07,0:14:34.16,Dialogue,,0000,0000,0000,,Do you really think Aphrodite stole the music?
+Dialogue: 5,0:14:34.16,0:14:35.16,Dialogue,,0000,0000,0000,,No.
+Dialogue: 5,0:14:35.16,0:14:36.83,Dialogue,,0000,0000,0000,,Right?
+Dialogue: 5,0:14:36.83,0:14:39.58,Dialogue,,0000,0000,0000,,You have to go make sure.
+Dialogue: 5,0:14:42.77,0:14:45.92,Dialogue,,0000,0000,0000,,Leave Suzu to us.
+Dialogue: 5,0:14:45.92,0:14:46.58,Dialogue,,0000,0000,0000,,Eren!
+Dialogue: 5,0:14:46.58,0:14:47.30,Dialogue,,0000,0000,0000,,Yeah!
+Dialogue: 5,0:14:48.26,0:14:50.84,Dialogue,,0000,0000,0000,,{\q2}We'll come to\Nthe castle later.
+Dialogue: 5,0:14:50.84,0:14:52.26,Dialogue,,0000,0000,0000,,See you then!
+Dialogue: 5,0:14:52.66,0:14:53.54,Dialogue,,0000,0000,0000,,Okay!
+Dialogue: 5,0:15:11.49,0:15:13.67,Dialogue,,0000,0000,0000,,As if stealing the music weren't enough...
+Dialogue: 5,0:15:14.56,0:15:18.08,Dialogue,,0000,0000,0000,,Making them keep playing even when no sound comes out?
+Dialogue: 5,0:15:18.08,0:15:20.66,Dialogue,,0000,0000,0000,,Who could be so cruel?
+Dialogue: 5,0:15:24.42,0:15:27.06,Dialogue,,0000,0000,0000,,Otokichi was right.
+Dialogue: 5,0:15:27.06,0:15:31.93,Dialogue,,0000,0000,0000,,The change in Major Land affected our world.
+Dialogue: 5,0:15:31.93,0:15:36.72,Dialogue,,0000,0000,0000,,Then the human world will eventually become like this, too?
+Dialogue: 5,0:15:36.72,0:15:38.82,Dialogue,,0000,0000,0000,,We won't let that happen.
+Dialogue: 5,0:15:38.82,0:15:42.10,Dialogue,,0000,0000,0000,,That's why we're here.
+Dialogue: 5,0:15:44.75,0:15:46.03,Dialogue,,0000,0000,0000,,Suzu.
+Dialogue: 5,0:15:46.03,0:15:47.43,Dialogue,,0000,0000,0000,,Who are these people?
+Dialogue: 5,0:15:48.41,0:15:50.82,Dialogue,,0000,0000,0000,,My papa and mama.
+Dialogue: 5,0:15:51.20,0:15:52.40,Dialogue,,0000,0000,0000,,I see.
+Dialogue: 5,0:15:54.11,0:15:58.27,Dialogue,,0000,0000,0000,,They're still playing even though no sound comes out. It must be painful.
+Dialogue: 5,0:15:59.20,0:16:03.92,Dialogue,,0000,0000,0000,,Hey, you said that Aphrodite was the one who stole the music?
+Dialogue: 5,0:16:03.94,0:16:05.29,Dialogue,,0000,0000,0000,,That's right!
+Dialogue: 5,0:16:06.54,0:16:10.55,Dialogue,,0000,0000,0000,,I couldn't believe it myself, but it's true!
+Dialogue: 5,0:16:11.67,0:16:14.80,Dialogue,,0000,0000,0000,,{\q2}Can you tell us\Nwhat happened?
+Dialogue: 5,0:16:16.33,0:16:20.22,Dialogue,,0000,0000,0000,,I don't really know what actually happened.
+Dialogue: 5,0:16:20.22,0:16:21.81,Dialogue,,0000,0000,0000,,At the time...
+Dialogue: 5,0:16:33.24,0:16:37.24,Dialogue,,0000,0000,0000,,{\q2}Citizens of Major Land! Hear me!
+Dialogue: 5,0:16:38.33,0:16:42.25,Dialogue,,0000,0000,0000,,Music is something evil that will bring misfortune.
+Dialogue: 5,0:16:42.73,0:16:49.39,Dialogue,,0000,0000,0000,,As Queen Aphrodite, I have erased all music.
+Dialogue: 5,0:16:49.96,0:16:54.88,Dialogue,,0000,0000,0000,,{\q0}Major Land has become a world of silence.
+Dialogue: 5,0:16:58.59,0:17:01.76,Dialogue,,0000,0000,0000,,Aphrodite couldn't have said something like that!
+Dialogue: 5,0:17:02.72,0:17:04.25,Dialogue,,0000,0000,0000,,It's true!
+Dialogue: 5,0:17:04.25,0:17:06.76,Dialogue,,0000,0000,0000,,It was her voice!
+Dialogue: 5,0:17:06.76,0:17:13.03,Dialogue,,0000,0000,0000,,The music really disppeared and Papa and Mama turned to stone!
+Dialogue: 5,0:17:13.03,0:17:17.44,Dialogue,,0000,0000,0000,,Aphrodite wouldn't do that!
+Dialogue: 5,0:17:17.44,0:17:20.02,Dialogue,,0000,0000,0000,,Calm down, Hummy.
+Dialogue: 5,0:17:20.02,0:17:23.23,Dialogue,,0000,0000,0000,,The girl is not lying.
+Dialogue: 5,0:17:30.14,0:17:31.60,Dialogue,,0000,0000,0000,,This is unusual.
+Dialogue: 5,0:17:31.60,0:17:35.51,Dialogue,,0000,0000,0000,,Crescendo Tone woke up before I called her.
+Dialogue: 5,0:17:35.51,0:17:37.71,Dialogue,,0000,0000,0000,,Crescendo Tone?
+Dialogue: 5,0:17:37.71,0:17:39.76,Dialogue,,0000,0000,0000,,This is the legendary...
+Dialogue: 5,0:17:39.76,0:17:45.01,Dialogue,,0000,0000,0000,,{\q2}What should we do?\NWe can't leave her here alone.
+Dialogue: 5,0:17:45.74,0:17:48.36,Dialogue,,0000,0000,0000,,All right! We'll take you home, Suzu.
+Dialogue: 5,0:17:48.36,0:17:49.59,Dialogue,,0000,0000,0000,,Where do you live?
+Dialogue: 5,0:17:50.58,0:17:52.65,Dialogue,,0000,0000,0000,,Towards the Forest of Sounds.
+Dialogue: 5,0:17:57.77,0:18:01.66,Dialogue,,0000,0000,0000,,{\q2}There's no mistake.\NI sense Crescendo Tone.
+Dialogue: 5,0:18:02.58,0:18:06.20,Dialogue,,0000,0000,0000,,She sensed the absence of music and came here.
+Dialogue: 5,0:18:06.99,0:18:08.82,Dialogue,,0000,0000,0000,,How convenient.
+Dialogue: 5,0:18:09.54,0:18:17.81,Dialogue,,0000,0000,0000,,Once I obtain the source of all Notes, they won't be able to revive the music.
+Dialogue: 5,0:18:18.57,0:18:21.02,Dialogue,,0000,0000,0000,,Go, Major Three!
+Dialogue: 5,0:18:21.02,0:18:23.22,Dialogue,,0000,0000,0000,,Take the Healing Chest!
+Dialogue: 5,0:18:23.22,0:18:23.81,Dialogue,,0000,0000,0000,,Yes, ma'am!
+Dialogue: 5,0:18:35.10,0:18:36.64,Dialogue,,0000,0000,0000,,Hey, Papa...
+Dialogue: 5,0:18:36.64,0:18:40.20,Dialogue,,0000,0000,0000,,Do you think Suzu was telling the truth?
+Dialogue: 5,0:18:40.67,0:18:42.97,Dialogue,,0000,0000,0000,,That Mama stole the music.
+Dialogue: 5,0:18:42.97,0:18:45.31,Dialogue,,0000,0000,0000,,Don't worry about that, Ako.
+Dialogue: 5,0:18:45.31,0:18:47.37,Dialogue,,0000,0000,0000,,I'm with you, so everything will be okay.
+Dialogue: 5,0:18:48.46,0:18:50.87,Dialogue,,0000,0000,0000,,{\q2}That's not\Nreassuring at all.
+Dialogue: 5,0:18:52.13,0:18:55.00,Dialogue,,0000,0000,0000,,{\q2}Come on!\NCheer up, Ako!
+Dialogue: 5,0:18:55.02,0:18:56.02,Dialogue,,0000,0000,0000,,I know!
+Dialogue: 5,0:18:56.02,0:18:57.76,Dialogue,,0000,0000,0000,,Let's sing a song together to cheer us up!
+Dialogue: 5,0:18:57.76,0:18:58.95,Dialogue,,0000,0000,0000,,I'm not singing.
+Dialogue: 5,0:18:58.95,0:19:01.04,Dialogue,,0000,0000,0000,,What? Why not?
+Dialogue: 5,0:19:01.05,0:19:04.01,Dialogue,,0000,0000,0000,,You always used to love singing when you were little.
+Dialogue: 5,0:19:04.01,0:19:06.94,Dialogue,,0000,0000,0000,,{\q2}Don't you remember?\NWe'd always go to the sunflower field...
+Dialogue: 5,0:19:06.94,0:19:09.56,Dialogue,,0000,0000,0000,,Don't you know why I stopped wanting to sing?
+Dialogue: 5,0:19:15.94,0:19:19.57,Dialogue,,0000,0000,0000,,{\q0}Then do you remember my favorite song?
+Dialogue: 5,0:19:19.57,0:19:21.00,Dialogue,,0000,0000,0000,,Of course!
+Dialogue: 5,0:19:21.00,0:19:22.03,Dialogue,,0000,0000,0000,,Sing it.
+Dialogue: 5,0:19:23.17,0:19:25.05,Dialogue,,0000,0000,0000,,Okay, this is it.
+Dialogue: 5,0:19:30.32,0:19:31.59,Dialogue,,0000,0000,0000,,Ako!
+Dialogue: 5,0:19:31.59,0:19:33.18,Dialogue,,0000,0000,0000,,That wasn't it.
+Dialogue: 5,0:19:33.18,0:19:34.17,Dialogue,,0000,0000,0000,,Wait!
+Dialogue: 5,0:19:34.17,0:19:36.14,Dialogue,,0000,0000,0000,,Were you listening carefully?
+Dialogue: 5,0:19:36.13,0:19:37.80,Dialogue,,0000,0000,0000,,Okay, once more!
+Dialogue: 5,0:19:37.81,0:19:39.38,Dialogue,,0000,0000,0000,,That's enough!
+Dialogue: 5,0:19:39.38,0:19:41.63,Dialogue,,0000,0000,0000,,{\q2}Now's not the\Ntime to be singing!
+Dialogue: 5,0:19:41.63,0:19:43.68,Dialogue,,0000,0000,0000,,{\q2}Aren't you worried\Nabout Mama?
+Dialogue: 5,0:19:44.26,0:19:46.72,Dialogue,,0000,0000,0000,,{\q2}Hey! Wait, Ako!\NDon't go by yourself!
+Dialogue: 5,0:19:49.68,0:19:52.81,Dialogue,,0000,0000,0000,,I would've been fine without you coming along!
+Dialogue: 5,0:19:52.81,0:19:55.03,Dialogue,,0000,0000,0000,,I'm strong now.
+Dialogue: 5,0:19:55.03,0:19:57.15,Dialogue,,0000,0000,0000,,I'm faster than you, too!
+Dialogue: 5,0:20:00.19,0:20:04.41,Dialogue,,0000,0000,0000,,{\q2}Sheesh. It's tough\Nbeing a father.
+Dialogue: 5,0:20:04.41,0:20:07.37,Dialogue,,0000,0000,0000,,{\q2}Being the boss of\Nevil was much easier.
+Dialogue: 5,0:20:09.61,0:20:11.45,Dialogue,,0000,0000,0000,,This is the Forest of Sounds?
+Dialogue: 5,0:20:11.45,0:20:13.54,Dialogue,,0000,0000,0000,,Looks like an interesting place!
+Dialogue: 5,0:20:13.56,0:20:20.46,Dialogue,,0000,0000,0000,,{\q2}This is where the sounds of nature and\Nthe instruments play a fabulous melody!
+Dialogue: 5,0:20:21.92,0:20:25.84,Dialogue,,0000,0000,0000,,{\q2}Hey, Suzu, did you\Nplay here with Ako?
+Dialogue: 5,0:20:26.30,0:20:28.64,Dialogue,,0000,0000,0000,,{\q2}You're her best\Nfriend, right?
+Dialogue: 5,0:20:28.64,0:20:33.02,Dialogue,,0000,0000,0000,,{\q2}Ako isn't my\Nfriend anymore.
+Dialogue: 5,0:20:33.03,0:20:34.23,Dialogue,,0000,0000,0000,,Why not?
+Dialogue: 5,0:20:34.23,0:20:38.11,Dialogue,,0000,0000,0000,,Because we had that fight.
+Dialogue: 5,0:20:38.11,0:20:41.55,Dialogue,,0000,0000,0000,,Ako must hate me now.
+Dialogue: 5,0:20:41.53,0:20:44.57,Dialogue,,0000,0000,0000,,{\q2}I'm sure you two\Nwill make up soon!
+Dialogue: 5,0:20:45.32,0:20:47.48,Dialogue,,0000,0000,0000,,But Aphrodite...
+Dialogue: 5,0:20:47.48,0:20:49.87,Dialogue,,0000,0000,0000,,It's all her mama's fault!
+Dialogue: 5,0:20:49.87,0:20:53.25,Dialogue,,0000,0000,0000,,{\q2}My papa and mama\Nare like that now!
+Dialogue: 5,0:20:53.97,0:20:55.23,Dialogue,,0000,0000,0000,,Like that...
+Dialogue: 5,0:20:56.22,0:20:58.04,Dialogue,,0000,0000,0000,,It's terrible!
+Dialogue: 5,0:20:59.80,0:21:01.34,Dialogue,,0000,0000,0000,,I'm sorry, Suzu.
+Dialogue: 5,0:21:01.34,0:21:02.75,Dialogue,,0000,0000,0000,,Hibiki!
+Dialogue: 5,0:21:02.75,0:21:05.06,Dialogue,,0000,0000,0000,,Give her some space.
+Dialogue: 5,0:21:05.06,0:21:07.40,Dialogue,,0000,0000,0000,,Suzu's confused.
+Dialogue: 5,0:21:09.43,0:21:11.81,Dialogue,,0000,0000,0000,,{\q2}You just can't leave\Nher alone, right?
+Dialogue: 5,0:21:12.20,0:21:16.31,Dialogue,,0000,0000,0000,,It would be best if they made up quickly like you two, though.
+Dialogue: 5,0:21:17.56,0:21:21.02,Dialogue,,0000,0000,0000,,{\q2}The problem isn't\Nbetween those two.
+Dialogue: 5,0:21:21.05,0:21:23.69,Dialogue,,0000,0000,0000,,It's because music has disappeared from the country.
+Dialogue: 5,0:21:23.69,0:21:26.82,Dialogue,,0000,0000,0000,,Isn't that Aphrodite's fault?
+Dialogue: 5,0:21:27.57,0:21:29.91,Dialogue,,0000,0000,0000,,I didn't say that!
+Dialogue: 5,0:21:29.93,0:21:35.87,Dialogue,,0000,0000,0000,,{\q2}Why would Aphrodite steal all the\Nmusic and make everyone sad, anyway?
+Dialogue: 5,0:21:37.26,0:21:40.64,Dialogue,,0000,0000,0000,,The Healing Chest sure is a legendary treasure.
+Dialogue: 5,0:21:40.64,0:21:43.04,Dialogue,,0000,0000,0000,,It's really heavy.
+Dialogue: 5,0:21:44.68,0:21:46.67,Dialogue,,0000,0000,0000,,Too heavy!
+Dialogue: 5,0:21:48.36,0:21:49.46,Dialogue,,0000,0000,0000,,Hey...
+Dialogue: 5,0:21:49.46,0:21:53.01,Dialogue,,0000,0000,0000,,Is Crescendo Tone in there?
+Dialogue: 5,0:21:53.01,0:21:54.41,Dialogue,,0000,0000,0000,,That's right.
+Dialogue: 5,0:21:54.41,0:21:56.66,Dialogue,,0000,0000,0000,,She's a great spirit.
+Dialogue: 5,0:21:56.66,0:21:58.39,Dialogue,,0000,0000,0000,,Do you know about her?
+Dialogue: 5,0:21:58.39,0:22:02.40,Dialogue,,0000,0000,0000,,Yeah. She has amazing power.
+Dialogue: 5,0:22:02.40,0:22:04.88,Dialogue,,0000,0000,0000,,Hey! Hummy's taking a break!
+Dialogue: 5,0:22:04.88,0:22:07.40,Dialogue,,0000,0000,0000,,You won't get any cupcakes if you don't keep up!
+Dialogue: 5,0:22:07.40,0:22:09.41,Dialogue,,0000,0000,0000,,No way!
+Dialogue: 5,0:22:09.41,0:22:11.69,Dialogue,,0000,0000,0000,,Wait for me!
+Dialogue: 5,0:22:24.55,0:22:25.67,Dialogue,,0000,0000,0000,,Mama!
+Dialogue: 5,0:22:34.43,0:22:37.81,Dialogue,,0000,0000,0000,,{\q2}What's going on?\NWhat is all this?
+Dialogue: 5,0:22:40.06,0:22:41.23,Dialogue,,0000,0000,0000,,Mama...
+Dialogue: 5,0:22:44.58,0:22:46.07,Dialogue,,0000,0000,0000,,Hey, Mama...
+Dialogue: 5,0:22:46.07,0:22:49.32,Dialogue,,0000,0000,0000,,{\q2}Suzu just told me\Nsomething weird.
+Dialogue: 5,0:22:49.32,0:22:53.07,Dialogue,,0000,0000,0000,,She said that you stole all the music from the country.
+Dialogue: 5,0:22:53.07,0:22:55.83,Dialogue,,0000,0000,0000,,That's a lie, right?
+Dialogue: 5,0:22:55.83,0:23:02.75,Dialogue,,0000,0000,0000,,Because I know you love music and wouldn't do anything like that.
+Dialogue: 5,0:23:03.37,0:23:05.50,Dialogue,,0000,0000,0000,,Ako! Wait!
+Dialogue: 5,0:23:07.56,0:23:09.51,Dialogue,,0000,0000,0000,,Right, Mama?
+Dialogue: 5,0:23:15.04,0:23:16.31,Dialogue,,0000,0000,0000,,Mama?
+Dialogue: 5,0:23:18.56,0:23:20.69,Dialogue,,0000,0000,0000,,Say something!
+Dialogue: 5,0:23:21.77,0:23:24.45,Dialogue,,0000,0000,0000,,Mama! Look at me!
+Dialogue: 5,0:23:25.27,0:23:26.36,Dialogue,,0000,0000,0000,,Ako!
+Dialogue: 5,0:23:36.07,0:23:36.78,Dialogue,,0000,0000,0000,,Ako!
+Dialogue: 5,0:23:41.58,0:23:43.97,Dialogue,,0000,0000,0000,,Ako! Does it hurt?
+Dialogue: 5,0:23:43.97,0:23:47.25,Dialogue,,0000,0000,0000,,I'll get you out of there right away! Ako!
+Dialogue: 5,0:23:47.25,0:23:48.81,Dialogue,,0000,0000,0000,,Why!?
+Dialogue: 5,0:23:48.81,0:23:50.71,Dialogue,,0000,0000,0000,,Why did you attack Ako!?
+Dialogue: 5,0:23:50.71,0:23:53.72,Dialogue,,0000,0000,0000,,Answer me, Aphrodite!
+Dialogue: 5,0:23:54.36,0:23:55.72,Dialogue,,0000,0000,0000,,Suzu!
+Dialogue: 5,0:23:55.83,0:23:58.16,Dialogue,,0000,0000,0000,,Suzu!
+Dialogue: 5,0:23:58.16,0:24:00.47,Dialogue,,0000,0000,0000,,Suzu! Where are you?
+Dialogue: 5,0:24:01.04,0:24:03.40,Dialogue,,0000,0000,0000,,Maybe she went back to where her parents are?
+Dialogue: 5,0:24:03.40,0:24:05.77,Dialogue,,0000,0000,0000,,Then back to the concert hall?
+Dialogue: 5,0:24:05.77,0:24:10.06,Dialogue,,0000,0000,0000,,Kanade told me to give her space, and now we've lost her.
+Dialogue: 5,0:24:10.06,0:24:11.35,Dialogue,,0000,0000,0000,,What!?
+Dialogue: 5,0:24:11.35,0:24:14.72,Dialogue,,0000,0000,0000,,You're the one who was being inconsiderate!
+Dialogue: 5,0:24:14.72,0:24:16.91,Dialogue,,0000,0000,0000,,Stop fighting already!
+Dialogue: 5,0:24:16.91,0:24:18.84,Dialogue,,0000,0000,0000,,Let's just go look for her.
+Dialogue: 5,0:24:18.84,0:24:21.00,Dialogue,,0000,0000,0000,,You're worried about leaving her alone, right?
+Dialogue: 5,0:24:21.44,0:24:23.93,Dialogue,,0000,0000,0000,,Hey, my name is Sharp.
+Dialogue: 5,0:24:23.93,0:24:25.22,Dialogue,,0000,0000,0000,,I'm Natural.
+Dialogue: 5,0:24:25.22,0:24:26.50,Dialogue,,0000,0000,0000,,I'm Flat.
+Dialogue: 5,0:24:28.25,0:24:30.58,Dialogue,,0000,0000,0000,,Together, the three of us are...
+Dialogue: 5,0:24:30.58,0:24:32.19,Dialogue,,0000,0000,0000,,Major Three!
+Dialogue: 5,0:24:32.17,0:24:35.01,Dialogue,,0000,0000,0000,,{\q2}We're Major Land's\Nfirst idol group.
+Dialogue: 5,0:24:35.55,0:24:38.27,Dialogue,,0000,0000,0000,,What's with them? They're totally suspicious.
+Dialogue: 5,0:24:38.27,0:24:39.45,Dialogue,,0000,0000,0000,,They look shady.
+Dialogue: 5,0:24:39.45,0:24:41.27,Dialogue,,0000,0000,0000,,They're kinda cool, but they do look shady.
+Dialogue: 5,0:24:41.27,0:24:43.08,Dialogue,,0000,0000,0000,,Seriously, Kanade...
+Dialogue: 5,0:24:43.06,0:24:46.40,Dialogue,,0000,0000,0000,,{\q2}What's the matter,\Nmy cute ladies?
+Dialogue: 5,0:24:46.40,0:24:47.57,Dialogue,,0000,0000,0000,,Um...
+Dialogue: 5,0:24:47.57,0:24:51.44,Dialogue,,0000,0000,0000,,{\q2}We're looking for someone,\Nso we're kind of in a hurry.
+Dialogue: 5,0:24:51.46,0:24:52.28,Dialogue,,0000,0000,0000,,Later.
+Dialogue: 5,0:24:53.86,0:24:57.49,Dialogue,,0000,0000,0000,,After we came all the way here just for you... How cold,
+Dialogue: 5,0:24:57.50,0:24:58.78,Dialogue,,0000,0000,0000,,Cure Melody.
+Dialogue: 5,0:24:58.78,0:24:59.83,Dialogue,,0000,0000,0000,,Hibiki!
+Dialogue: 5,0:24:59.83,0:25:01.79,Dialogue,,0000,0000,0000,,What's with you guys?
+Dialogue: 5,0:25:01.79,0:25:04.75,Dialogue,,0000,0000,0000,,Aphrodite's orders.
+Dialogue: 5,0:25:04.75,0:25:07.21,Dialogue,,0000,0000,0000,,{\q2}Could you give us\Nthe Healing Chest?
+Dialogue: 5,0:25:12.67,0:25:15.38,Dialogue,,0000,0000,0000,,{\q2}This is a space\Nwhere music is sealed.
+Dialogue: 5,0:25:15.39,0:25:18.09,Dialogue,,0000,0000,0000,,You need the power of music to break through it.
+Dialogue: 5,0:25:18.89,0:25:22.64,Dialogue,,0000,0000,0000,,{\q2\t(2733,3734,\c&HFFFFFF&\3c&HFFFFFF&)}Do you remember\Nmy favorite song?
+Dialogue: 5,0:25:22.98,0:25:24.29,Dialogue,,0000,0000,0000,,That's it!
+Dialogue: 5,0:25:24.29,0:25:26.48,Dialogue,,0000,0000,0000,,I just have to sing Ako's favorite song and—
+Dialogue: 5,0:25:26.48,0:25:27.27,Dialogue,,0000,0000,0000,,Wait!
+Dialogue: 5,0:25:28.52,0:25:31.61,Dialogue,,0000,0000,0000,,It doesn't matter if I can't remember it!
+Dialogue: 5,0:25:31.63,0:25:32.94,Dialogue,,0000,0000,0000,,No!
+Dialogue: 5,0:25:32.94,0:25:35.78,Dialogue,,0000,0000,0000,,Forgive your useless father!
+Dialogue: 5,0:25:45.54,0:25:46.79,Dialogue,,0000,0000,0000,,Very well.
+Dialogue: 5,0:25:46.79,0:25:52.59,Dialogue,,0000,0000,0000,,I'll sing every song I know until I remember Ako's favorite!
+Dialogue: 5,0:25:52.59,0:25:55.26,Dialogue,,0000,0000,0000,,{\q2}Here I go!\NThe first song!
+Dialogue: 5,0:25:57.80,0:26:00.76,Dialogue,,0000,0000,0000,,{\q2}Aphrodite wants\Nthe Healing Chest?
+Dialogue: 5,0:26:01.83,0:26:03.60,Dialogue,,0000,0000,0000,,I don't believe you!
+Dialogue: 5,0:26:03.60,0:26:06.31,Dialogue,,0000,0000,0000,,{\q2}We'll give it to\NAphrodite ourselves!
+Dialogue: 5,0:26:06.31,0:26:09.31,Dialogue,,0000,0000,0000,,{\q2}Hummy, protect\Nthe Healing Chest!
+Dialogue: 5,0:26:09.32,0:26:10.81,Dialogue,,0000,0000,0000,,Sure thing!
+Dialogue: 5,0:26:17.53,0:26:19.24,Dialogue,,0000,0000,0000,,I got it!
+Dialogue: 5,0:26:20.07,0:26:23.41,Dialogue,,0000,0000,0000,,{\q2}I see. So that\Nthing has it.
+Dialogue: 5,0:26:23.41,0:26:25.08,Dialogue,,0000,0000,0000,,{\q2}Where do you\Nthink you're going?
+Dialogue: 5,0:26:25.08,0:26:27.54,Dialogue,,0000,0000,0000,,{\q2}You came here\Nfor us, didn't you?
+Dialogue: 5,0:26:28.68,0:26:30.71,Dialogue,,0000,0000,0000,,Is that how you want it?
+Dialogue: 5,0:26:30.71,0:26:31.63,Dialogue,,0000,0000,0000,,Fine.
+Dialogue: 5,0:26:31.63,0:26:34.17,Dialogue,,0000,0000,0000,,Come out, Negatone!
+Dialogue: 5,0:26:42.22,0:26:44.56,Dialogue,,0000,0000,0000,,Negatone!
+Dialogue: 5,0:26:44.56,0:26:49.23,Dialogue,,0000,0000,0000,,How dare you use Aphrodite's name to make up these absurd lies!
+Dialogue: 5,0:26:49.23,0:26:50.81,Dialogue,,0000,0000,0000,,Unforgivable!
+Dialogue: 5,0:27:00.70,0:27:04.74,Dialogue,,0000,0000,0000,,Let's play! Precure Modulation!
+Dialogue: 5,0:28:07.97,0:28:13.14,Dialogue,,0000,0000,0000,,Strumming the wild tune, Cure Melody!
+Dialogue: 5,0:28:15.96,0:28:20.78,Dialogue,,0000,0000,0000,,Strumming the graceful tune, Cure Rhythm!
+Dialogue: 5,0:28:23.53,0:28:28.53,Dialogue,,0000,0000,0000,,Strumming the soulful tune, Cure Beat!
+Dialogue: 5,0:28:29.58,0:28:32.41,Dialogue,,0000,0000,0000,,Resonate! Our musical suite!
+Dialogue: 5,0:28:34.58,0:28:36.67,Dialogue,,0000,0000,0000,,Suite Precure!
+Dialogue: 5,0:28:38.71,0:28:40.50,Dialogue,,0000,0000,0000,,Nega!
+Dialogue: 5,0:28:40.50,0:28:42.67,Dialogue,,0000,0000,0000,,{\q2}We'll leave the rest\Nto you, Negatone!
+Dialogue: 5,0:28:42.67,0:28:45.43,Dialogue,,0000,0000,0000,,Oh no! Hummy's in danger!
+Dialogue: 5,0:28:47.09,0:28:48.89,Dialogue,,0000,0000,0000,,Wh–What is this?
+Dialogue: 5,0:28:49.26,0:28:50.43,Dialogue,,0000,0000,0000,,Nega!
+Dialogue: 5,0:28:54.23,0:28:56.23,Dialogue,,0000,0000,0000,,{\q2}What is this thing?\NIt's sticking to me?
+Dialogue: 5,0:28:59.36,0:29:01.32,Dialogue,,0000,0000,0000,,{\q2}We have to\Nget this off!
+Dialogue: 5,0:29:01.32,0:29:03.06,Dialogue,,0000,0000,0000,,In that case...
+Dialogue: 5,0:29:03.07,0:29:05.74,Dialogue,,0000,0000,0000,,{\q2}Let's play this\Nmiraculous melody!
+Dialogue: 5,0:29:05.74,0:29:06.49,Dialogue,,0000,0000,0000,,Miracle—
+Dialogue: 5,0:29:06.49,0:29:09.13,Dialogue,,0000,0000,0000,,Ow ow ow!
+Dialogue: 5,0:29:09.13,0:29:11.49,Dialogue,,0000,0000,0000,,I can't take out my Belltier!
+Dialogue: 5,0:29:11.49,0:29:13.80,Dialogue,,0000,0000,0000,,Then I can't, either!
+Dialogue: 5,0:29:13.80,0:29:14.71,Dialogue,,0000,0000,0000,,I know!
+Dialogue: 5,0:29:14.71,0:29:18.86,Dialogue,,0000,0000,0000,,{\q2}With my right and your left hand together,\Nwe can take out the Cross Rod, right?
+Dialogue: 5,0:29:18.86,0:29:20.70,Dialogue,,0000,0000,0000,,Huh? How?
+Dialogue: 5,0:29:20.70,0:29:22.30,Dialogue,,0000,0000,0000,,Let's try it!
+Dialogue: 5,0:29:22.30,0:29:24.44,Dialogue,,0000,0000,0000,,Ow ow ow!
+Dialogue: 5,0:29:24.44,0:29:26.22,Dialogue,,0000,0000,0000,,What are they doing?
+Dialogue: 5,0:29:26.22,0:29:27.68,Dialogue,,0000,0000,0000,,Stop! Stop!
+Dialogue: 5,0:29:27.68,0:29:30.54,Dialogue,,0000,0000,0000,,{\q2}I'm worried about Hummy,\Nso I'm going ahead!
+Dialogue: 5,0:29:30.54,0:29:32.65,Dialogue,,0000,0000,0000,,Wait! Help us with this!
+Dialogue: 5,0:29:32.65,0:29:34.46,Dialogue,,0000,0000,0000,,Handle it yourselves!
+Dialogue: 5,0:29:34.46,0:29:35.77,Dialogue,,0000,0000,0000,,No way!
+Dialogue: 5,0:29:43.51,0:29:44.57,Dialogue,,0000,0000,0000,,Oh no!
+Dialogue: 5,0:29:44.57,0:29:46.74,Dialogue,,0000,0000,0000,,It was somewhere around here! Somewhere!
+Dialogue: 5,0:29:47.70,0:29:50.91,Dialogue,,0000,0000,0000,,{\q2}Found it!\NThe Healing Chest!
+Dialogue: 5,0:29:56.58,0:29:59.75,Dialogue,,0000,0000,0000,,What the heck is this!?
+Dialogue: 5,0:30:03.16,0:30:04.26,Dialogue,,0000,0000,0000,,Hold it!
+Dialogue: 5,0:30:15.43,0:30:18.64,Dialogue,,0000,0000,0000,,{\q2}Cursed thing!\NIt never stops.
+Dialogue: 5,0:30:18.64,0:30:21.36,Dialogue,,0000,0000,0000,,Do you plan on sealing my voice until the very end?
+Dialogue: 5,0:30:23.23,0:30:26.63,Dialogue,,0000,0000,0000,,Even so, nothing will beat my parental love!
+Dialogue: 5,0:30:26.63,0:30:28.11,Dialogue,,0000,0000,0000,,Here I go, Ako!
+Dialogue: 5,0:30:30.81,0:30:32.11,Dialogue,,0000,0000,0000,,Calm down.
+Dialogue: 5,0:30:32.12,0:30:35.16,Dialogue,,0000,0000,0000,,{\q0}Keep your cool in these situations, Hummy.
+Dialogue: 5,0:30:35.16,0:30:41.33,Dialogue,,0000,0000,0000,,{\q2}Maybe Crescendo Tone changed the shape\Nof the box so the bad guys wouldn't find her!
+Dialogue: 5,0:30:42.92,0:30:45.34,Dialogue,,0000,0000,0000,,{\q2}Of course that\Nwouldn't happen!
+Dialogue: 5,0:30:45.34,0:30:47.92,Dialogue,,0000,0000,0000,,{\q2}What am I going\Nto tell the others?
+Dialogue: 5,0:30:49.30,0:30:51.22,Dialogue,,0000,0000,0000,,It's useless to hide it.
+Dialogue: 5,0:30:51.22,0:30:54.01,Dialogue,,0000,0000,0000,,{\q2}Just give up and\Nhand that over now.
+Dialogue: 5,0:30:55.73,0:30:58.46,Dialogue,,0000,0000,0000,,I'm not hiding anything.
+Dialogue: 5,0:30:58.46,0:30:59.98,Dialogue,,0000,0000,0000,,You are, right?
+Dialogue: 5,0:30:59.98,0:31:00.69,Dialogue,,0000,0000,0000,,Right.
+Dialogue: 5,0:31:01.85,0:31:02.86,Dialogue,,0000,0000,0000,,Hummy!
+Dialogue: 5,0:31:03.78,0:31:04.65,Dialogue,,0000,0000,0000,,Are you okay?
+Dialogue: 5,0:31:04.65,0:31:06.64,Dialogue,,0000,0000,0000,,Seiren!
+Dialogue: 5,0:31:09.49,0:31:12.66,Dialogue,,0000,0000,0000,,I can't understand what you're saying. Calm down!
+Dialogue: 5,0:31:12.66,0:31:13.91,Dialogue,,0000,0000,0000,,Really!
+Dialogue: 5,0:31:13.91,0:31:17.91,Dialogue,,0000,0000,0000,,How could you bully a helpless kitten? You're terrible!
+Dialogue: 5,0:31:18.32,0:31:22.04,Dialogue,,0000,0000,0000,,I won't give the Healing Chest to the likes of you!
+Dialogue: 5,0:31:22.04,0:31:23.35,Dialogue,,0000,0000,0000,,What is this!?
+Dialogue: 5,0:31:23.35,0:31:24.29,Dialogue,,0000,0000,0000,,Hey, Hummy!
+Dialogue: 5,0:31:29.38,0:31:31.17,Dialogue,,0000,0000,0000,,I can't understand you!
+Dialogue: 5,0:31:32.13,0:31:34.68,Dialogue,,0000,0000,0000,,{\q2}Could the Healing\NChest be inside of...
+Dialogue: 5,0:31:35.71,0:31:36.68,Dialogue,,0000,0000,0000,,This pendant...
+Dialogue: 5,0:31:38.87,0:31:40.56,Dialogue,,0000,0000,0000,,The Healing Chest is ours.
+Dialogue: 5,0:31:41.79,0:31:45.31,Dialogue,,0000,0000,0000,,{\q2}Oh, so this is it?\NLooks just like a normal box.
+Dialogue: 5,0:31:45.31,0:31:48.44,Dialogue,,0000,0000,0000,,{\q2}No! That isn't the\NHealing Chest—
+Dialogue: 5,0:31:48.44,0:31:51.78,Dialogue,,0000,0000,0000,,Thanks for the gift, kitty.
+Dialogue: 5,0:31:51.78,0:31:53.46,Dialogue,,0000,0000,0000,,Bye!
+Dialogue: 5,0:31:58.95,0:32:00.83,Dialogue,,0000,0000,0000,,Why are you so happy?
+Dialogue: 5,0:32:00.83,0:32:05.47,Dialogue,,0000,0000,0000,,They must not know what the Healing Chest looks like.
+Dialogue: 5,0:32:05.47,0:32:06.96,Dialogue,,0000,0000,0000,,That saved us.
+Dialogue: 5,0:32:06.96,0:32:09.80,Dialogue,,0000,0000,0000,,I see! But where's the real one?
+Dialogue: 5,0:32:10.47,0:32:12.15,Dialogue,,0000,0000,0000,,I'm sure that girl has it.
+Dialogue: 5,0:32:12.78,0:32:14.05,Dialogue,,0000,0000,0000,,Who are you talking about?
+Dialogue: 5,0:32:14.61,0:32:16.98,Dialogue,,0000,0000,0000,,We won't find it around here.
+Dialogue: 5,0:32:20.61,0:32:22.31,Dialogue,,0000,0000,0000,,We've had enough!
+Dialogue: 5,0:32:26.36,0:32:27.90,Dialogue,,0000,0000,0000,,Yes!
+Dialogue: 5,0:32:29.22,0:32:31.94,Dialogue,,0000,0000,0000,,Let's play this miraculous melody!
+Dialogue: 5,0:32:33.36,0:32:35.53,Dialogue,,0000,0000,0000,,Miracle Belltier!
+Dialogue: 5,0:32:36.32,0:32:39.87,Dialogue,,0000,0000,0000,,Let's play this great rhythm!
+Dialogue: 5,0:32:42.04,0:32:44.17,Dialogue,,0000,0000,0000,,Fantastic Belltier!
+Dialogue: 5,0:32:46.88,0:32:48.71,Dialogue,,0000,0000,0000,,Separation!
+Dialogue: 5,0:32:53.79,0:32:59.68,Dialogue,,0000,0000,0000,,Precure Miracle Heart Arpeggio!
+Dialogue: 5,0:33:02.77,0:33:08.02,Dialogue,,0000,0000,0000,,Precure Fantastic Piacere!
+Dialogue: 5,0:33:11.90,0:33:15.86,Dialogue,,0000,0000,0000,,3/4 beat! One, two, three...
+Dialogue: 5,0:33:17.72,0:33:19.28,Dialogue,,0000,0000,0000,,Finale!
+Dialogue: 5,0:33:34.59,0:33:38.01,Dialogue,,0000,0000,0000,,Let's hurry to Aphrodite.
+Dialogue: 5,0:33:39.64,0:33:40.43,Dialogue,,0000,0000,0000,,Yeah.
+Dialogue: 5,0:33:46.79,0:33:50.00,Dialogue,,0000,0000,0000,,{\q0}You're telling me that's the Healing Chest?
+Dialogue: 5,0:33:50.00,0:33:51.58,Dialogue,,0000,0000,0000,,No, but...
+Dialogue: 5,0:33:51.58,0:33:53.86,Dialogue,,0000,0000,0000,,{\q2}They were being\Nvery careful with it.
+Dialogue: 5,0:33:56.86,0:33:58.44,Dialogue,,0000,0000,0000,,Give us another chance!
+Dialogue: 5,0:33:58.44,0:34:00.29,Dialogue,,0000,0000,0000,,{\q2}We'll take it for\Nsure this time!
+Dialogue: 5,0:34:00.29,0:34:01.58,Dialogue,,0000,0000,0000,,Wait.
+Dialogue: 5,0:34:01.58,0:34:06.26,Dialogue,,0000,0000,0000,,Rather than going after them, we'll wait for them to come here.
+Dialogue: 5,0:34:06.26,0:34:08.96,Dialogue,,0000,0000,0000,,{\q2}They'll want to meet\NQueen Aphrodite.
+Dialogue: 5,0:34:09.56,0:34:11.88,Dialogue,,0000,0000,0000,,{\q2}Meet the Precure\Ninside the castle.
+Dialogue: 5,0:34:11.88,0:34:15.04,Dialogue,,0000,0000,0000,,{\q2}Make sure to obtain\Nthe Healing Chest!
+Dialogue: 5,0:34:15.04,0:34:15.90,Dialogue,,0000,0000,0000,,Yes, ma'am!
+Dialogue: 5,0:34:18.63,0:34:20.64,Dialogue,,0000,0000,0000,,The hundredth song...
+Dialogue: 5,0:34:21.99,0:34:26.18,Dialogue,,0000,0000,0000,,Why don't you give it up already, you useless king?
+Dialogue: 5,0:34:26.18,0:34:28.08,Dialogue,,0000,0000,0000,,Your effort is in vain.
+Dialogue: 5,0:34:31.60,0:34:33.98,Dialogue,,0000,0000,0000,,I'm sorry, Ako.
+Dialogue: 5,0:34:33.98,0:34:37.04,Dialogue,,0000,0000,0000,,I'm such a weak man.
+Dialogue: 5,0:34:37.04,0:34:39.12,Dialogue,,0000,0000,0000,,Forget about protecting the country.
+Dialogue: 5,0:34:39.12,0:34:42.74,Dialogue,,0000,0000,0000,,I can't even save my own daughter.
+Dialogue: 5,0:34:43.17,0:34:47.00,Dialogue,,0000,0000,0000,,But I'm still your father.
+Dialogue: 5,0:34:48.06,0:34:50.83,Dialogue,,0000,0000,0000,,I'm right here beside you.
+Dialogue: 5,0:34:51.57,0:34:56.06,Dialogue,,0000,0000,0000,,{\q0}Even if my voice doesn't reach you, please listen with your heart.
+Dialogue: 5,0:35:11.57,0:35:13.94,Dialogue,,0000,0000,0000,,Please, Crescendo Tone,
+Dialogue: 5,0:35:13.94,0:35:17.61,Dialogue,,0000,0000,0000,,turn Papa and Mama back to normal with your power!
+Dialogue: 5,0:35:19.06,0:35:22.22,Dialogue,,0000,0000,0000,,{\q2}I hate this world\Nwithout music.
+Dialogue: 5,0:35:22.22,0:35:23.59,Dialogue,,0000,0000,0000,,Please!
+Dialogue: 5,0:35:25.97,0:35:28.83,Dialogue,,0000,0000,0000,,A world without music...
+Dialogue: 5,0:35:28.85,0:35:30.08,Dialogue,,0000,0000,0000,,Is that really so?
+Dialogue: 5,0:35:31.79,0:35:33.08,Dialogue,,0000,0000,0000,,But...
+Dialogue: 5,0:35:33.08,0:35:38.67,Dialogue,,0000,0000,0000,,{\q0}The ones who will bring together music and hope are still here.
+Dialogue: 5,0:35:38.67,0:35:40.90,Dialogue,,0000,0000,0000,,The legendary warriors!
+Dialogue: 5,0:35:41.45,0:35:45.60,Dialogue,,0000,0000,0000,,{\q2}The legendary\Nwarriors, Precure?
+Dialogue: 5,0:35:45.60,0:35:47.28,Dialogue,,0000,0000,0000,,That's right.
+Dialogue: 5,0:35:47.28,0:35:49.20,Dialogue,,0000,0000,0000,,And you, too.
+Dialogue: 5,0:35:49.76,0:35:53.60,Dialogue,,0000,0000,0000,,There is something for you to do, as well.
+Dialogue: 5,0:35:59.05,0:36:02.19,Dialogue,,0000,0000,0000,,Are you guys here to take us to Aphrodite?
+Dialogue: 5,0:36:02.19,0:36:06.62,Dialogue,,0000,0000,0000,,{\q2}Not you girls.\NJust the real Healing Chest.
+Dialogue: 5,0:36:06.62,0:36:09.79,Dialogue,,0000,0000,0000,,Which one is it, then?
+Dialogue: 5,0:36:12.40,0:36:13.54,Dialogue,,0000,0000,0000,,It's not here!
+Dialogue: 5,0:36:13.54,0:36:17.50,Dialogue,,0000,0000,0000,,{\q2}How dare you...\NYou tricked us again!
+Dialogue: 5,0:36:20.79,0:36:21.88,Dialogue,,0000,0000,0000,,Wait!
+Dialogue: 5,0:36:25.18,0:36:27.60,Dialogue,,0000,0000,0000,,Found you!
+Dialogue: 5,0:36:46.28,0:36:49.28,Dialogue,,0000,0000,0000,,{\q2}The finishing blow!\NGiga Thunder!
+Dialogue: 5,0:36:50.32,0:36:51.04,Dialogue,,0000,0000,0000,,I can't—
+Dialogue: 5,0:36:58.92,0:37:00.88,Dialogue,,0000,0000,0000,,Tera Ball!
+Dialogue: 5,0:37:03.01,0:37:04.84,Dialogue,,0000,0000,0000,,He's strong!
+Dialogue: 5,0:37:18.61,0:37:20.73,Dialogue,,0000,0000,0000,,This is the end!
+Dialogue: 5,0:37:44.54,0:37:45.88,Dialogue,,0000,0000,0000,,It's over.
+Dialogue: 5,0:37:54.14,0:37:57.11,Dialogue,,0000,0000,0000,,I can hear Papa's song.
+Dialogue: 5,0:38:04.88,0:38:10.28,Dialogue,,0000,0000,0000,,You remembered my favorite song.
+Dialogue: 5,0:38:13.42,0:38:17.04,Dialogue,,0000,0000,0000,,I'm sorry about the mean things I said earlier, Papa.
+Dialogue: 5,0:38:17.04,0:38:21.29,Dialogue,,0000,0000,0000,,Even when we were apart... Even when you were the evil boss...
+Dialogue: 5,0:38:22.16,0:38:23.99,Dialogue,,0000,0000,0000,,I still loved you!
+Dialogue: 5,0:38:58.98,0:39:00.42,Dialogue,,0000,0000,0000,,This song...
+Dialogue: 5,0:39:01.62,0:39:02.54,Dialogue,,0000,0000,0000,,Ako?
+Dialogue: 5,0:39:03.09,0:39:07.21,Dialogue,,0000,0000,0000,,Music is something that comes from the heart.
+Dialogue: 5,0:39:07.72,0:39:10.05,Dialogue,,0000,0000,0000,,{\q2}No matter what\Ntrials you encounter,
+Dialogue: 5,0:39:10.05,0:39:12.86,Dialogue,,0000,0000,0000,,no one can take away the music in your heart.
+Dialogue: 5,0:39:15.68,0:39:17.60,Dialogue,,0000,0000,0000,,We're not taking back the music...
+Dialogue: 5,0:39:18.58,0:39:25.62,Dialogue,,0000,0000,0000,,because you can't lose the music in your heart that was never stolen.
+Dialogue: 5,0:39:30.89,0:39:34.87,Dialogue,,0000,0000,0000,,I can hear a song.
+Dialogue: 5,0:39:35.39,0:39:38.69,Dialogue,,0000,0000,0000,,It's resonating in my heart.
+Dialogue: 5,0:39:39.78,0:39:43.23,Dialogue,,0000,0000,0000,,This is the song of our hearts.
+Dialogue: 5,0:39:43.88,0:39:47.55,Dialogue,,0000,0000,0000,,My power and courage...
+Dialogue: 5,0:39:47.55,0:39:49.21,Dialogue,,0000,0000,0000,,They're coming back!
+Dialogue: 5,0:39:49.87,0:39:51.72,Dialogue,,0000,0000,0000,,I have to get back up.
+Dialogue: 5,0:39:52.09,0:39:54.22,Dialogue,,0000,0000,0000,,Everyone's trying their hardest.
+Dialogue: 5,0:39:54.79,0:39:57.72,Dialogue,,0000,0000,0000,,I have to finish this or I'll be letting us girls down.
+Dialogue: 5,0:39:58.14,0:40:01.23,Dialogue,,0000,0000,0000,,{\q2}I'll show you the\Nrecipe of my spirit!
+Dialogue: 5,0:40:01.60,0:40:04.98,Dialogue,,0000,0000,0000,,I can't stop the beat of my heart any longer!
+Dialogue: 5,0:40:05.63,0:40:09.41,Dialogue,,0000,0000,0000,,{\q2}We won't let anyone\Nsuffer anymore!
+Dialogue: 5,0:40:09.41,0:40:14.10,Dialogue,,0000,0000,0000,,We're fighting for everyone's happiness because we're Precure!
+Dialogue: 5,0:40:17.20,0:40:21.71,Dialogue,,0000,0000,0000,,Oh? You're not giving up this pointless fight?
+Dialogue: 5,0:40:22.19,0:40:23.87,Dialogue,,0000,0000,0000,,No way.
+Dialogue: 5,0:40:23.87,0:40:26.29,Dialogue,,0000,0000,0000,,{\q2}I can hear the\Nsong of my friends.
+Dialogue: 5,0:40:26.29,0:40:27.59,Dialogue,,0000,0000,0000,,Song?
+Dialogue: 5,0:40:29.25,0:40:32.77,Dialogue,,0000,0000,0000,,Are you hearing things?
+Dialogue: 5,0:40:33.68,0:40:35.09,Dialogue,,0000,0000,0000,,I can hear it!
+Dialogue: 5,0:40:35.09,0:40:36.18,Dialogue,,0000,0000,0000,,Shut up!
+Dialogue: 5,0:40:36.18,0:40:39.10,Dialogue,,0000,0000,0000,,Something like that doesn't exist!
+Dialogue: 5,0:40:41.49,0:40:43.53,Dialogue,,0000,0000,0000,,You can't hear it, can you?
+Dialogue: 5,0:40:43.53,0:40:45.85,Dialogue,,0000,0000,0000,,It's the melody that connects our hearts!
+Dialogue: 5,0:40:46.10,0:40:48.07,Dialogue,,0000,0000,0000,,We aren't alone!
+Dialogue: 5,0:40:48.07,0:40:50.40,Dialogue,,0000,0000,0000,,Melody, Beat, and all of us are connected!
+Dialogue: 5,0:40:52.28,0:40:55.33,Dialogue,,0000,0000,0000,,This song grants me courage!
+Dialogue: 5,0:40:55.33,0:40:58.16,Dialogue,,0000,0000,0000,,{\q2}The courage to stand\Nup to any enemy!
+Dialogue: 5,0:41:05.83,0:41:11.25,Dialogue,,0000,0000,0000,,Papa, do you know why I stopped wanting to sing?
+Dialogue: 5,0:41:11.80,0:41:16.88,Dialogue,,0000,0000,0000,,{\q2}It made me remember how much fun it\Nwas when the three of us sang together,
+Dialogue: 5,0:41:16.88,0:41:18.67,Dialogue,,0000,0000,0000,,and it made me sad.
+Dialogue: 5,0:41:19.26,0:41:23.21,Dialogue,,0000,0000,0000,,But I really do love singing.
+Dialogue: 5,0:41:23.21,0:41:27.23,Dialogue,,0000,0000,0000,,I want the three of us to sing together again!
+Dialogue: 5,0:41:33.30,0:41:34.36,Dialogue,,0000,0000,0000,,I know.
+Dialogue: 5,0:41:35.53,0:41:39.44,Dialogue,,0000,0000,0000,,I'm sure your feelings have reached Mama, too.
+Dialogue: 5,0:41:48.30,0:41:49.79,Dialogue,,0000,0000,0000,,Ako...
+Dialogue: 5,0:41:51.07,0:41:51.92,Dialogue,,0000,0000,0000,,Mama!
+Dialogue: 5,0:41:55.51,0:41:57.38,Dialogue,,0000,0000,0000,,Precure!
+Dialogue: 5,0:41:58.14,0:42:01.11,Dialogue,,0000,0000,0000,,Fly forth, Tone Ring!
+Dialogue: 5,0:42:01.68,0:42:04.93,Dialogue,,0000,0000,0000,,Precure Music Rondo!
+Dialogue: 5,0:42:05.31,0:42:08.90,Dialogue,,0000,0000,0000,,Precure Music Rondo!
+Dialogue: 5,0:42:09.27,0:42:12.98,Dialogue,,0000,0000,0000,,Precure Heartful Beat Rock!
+Dialogue: 5,0:42:14.19,0:42:15.57,Dialogue,,0000,0000,0000,,Mega Fire!
+Dialogue: 5,0:42:15.57,0:42:16.95,Dialogue,,0000,0000,0000,,Giga Thunder!
+Dialogue: 5,0:42:16.95,0:42:18.32,Dialogue,,0000,0000,0000,,Tera Ball!
+Dialogue: 5,0:42:24.99,0:42:26.91,Dialogue,,0000,0000,0000,,Go!
+Dialogue: 5,0:42:29.62,0:42:32.13,Dialogue,,0000,0000,0000,,{\q0}With everyone's feelings, straight from the heart!
+Dialogue: 5,0:42:32.54,0:42:36.30,Dialogue,,0000,0000,0000,,3/4 beat! One, two, three...
+Dialogue: 5,0:42:38.00,0:42:39.68,Dialogue,,0000,0000,0000,,Finale!
+Dialogue: 5,0:42:45.75,0:42:46.81,Dialogue,,0000,0000,0000,,Papa!
+Dialogue: 5,0:42:46.81,0:42:48.00,Dialogue,,0000,0000,0000,,Ako!
+Dialogue: 5,0:42:49.81,0:42:52.56,Dialogue,,0000,0000,0000,,Papa! I just heard Mama's voice!
+Dialogue: 5,0:42:52.56,0:42:55.54,Dialogue,,0000,0000,0000,,Yeah! I heard it, too.
+Dialogue: 5,0:42:55.54,0:42:56.32,Dialogue,,0000,0000,0000,,Mama!
+Dialogue: 5,0:43:12.94,0:43:17.46,Dialogue,,0000,0000,0000,,The song from your hearts has reached me, too.
+Dialogue: 5,0:43:17.91,0:43:18.91,Dialogue,,0000,0000,0000,,Mama!
+Dialogue: 5,0:43:18.91,0:43:23.51,Dialogue,,0000,0000,0000,,It's a lie that you stole the music from this country, right?
+Dialogue: 5,0:43:25.39,0:43:31.27,Dialogue,,0000,0000,0000,,{\q0}Right now, Major Land is under the dark power of Howling.
+Dialogue: 5,0:43:31.27,0:43:33.06,Dialogue,,0000,0000,0000,,Howling?
+Dialogue: 5,0:43:34.02,0:43:38.15,Dialogue,,0000,0000,0000,,The only way I was able to stop that dark power
+Dialogue: 5,0:43:38.15,0:43:44.03,Dialogue,,0000,0000,0000,,was to take its very source into myself.
+Dialogue: 5,0:43:45.33,0:43:47.08,Dialogue,,0000,0000,0000,,Then that means...
+Dialogue: 5,0:43:47.08,0:43:48.41,Dialogue,,0000,0000,0000,,Yes.
+Dialogue: 5,0:43:48.41,0:43:52.83,Dialogue,,0000,0000,0000,,{\q2}Howling is sealed\Nwithin my body.
+Dialogue: 5,0:43:54.83,0:43:57.84,Dialogue,,0000,0000,0000,,{\q0}By doing this as queen of the land of music,
+Dialogue: 5,0:43:57.84,0:44:02.84,Dialogue,,0000,0000,0000,,I knew I would betray and sadden the citizens of Major Land.
+Dialogue: 5,0:44:02.84,0:44:08.85,Dialogue,,0000,0000,0000,,But still, I let myself become a puppet and waited.
+Dialogue: 5,0:44:08.85,0:44:12.19,Dialogue,,0000,0000,0000,,{\q2}I believed you\Nwould all come here.
+Dialogue: 5,0:44:14.31,0:44:17.69,Dialogue,,0000,0000,0000,,Right now, Howling and I are one.
+Dialogue: 5,0:44:17.69,0:44:22.82,Dialogue,,0000,0000,0000,,If you destroy me, Howling will die, too.
+Dialogue: 5,0:44:23.66,0:44:25.20,Dialogue,,0000,0000,0000,,Wh–What!?
+Dialogue: 5,0:44:25.20,0:44:28.12,Dialogue,,0000,0000,0000,,The land of music, Major Land,
+Dialogue: 5,0:44:28.12,0:44:31.20,Dialogue,,0000,0000,0000,,is a country that brings happiness to everyone.
+Dialogue: 5,0:44:31.69,0:44:34.37,Dialogue,,0000,0000,0000,,{\q2}It must not fall into\Nthe hands of evil!
+Dialogue: 5,0:44:35.64,0:44:40.91,Dialogue,,0000,0000,0000,,{\q0}Are you saying that to save Major Land, we have to sacrifice you?
+Dialogue: 5,0:44:42.76,0:44:45.85,Dialogue,,0000,0000,0000,,I allowed myself to be taken.
+Dialogue: 5,0:44:45.85,0:44:47.39,Dialogue,,0000,0000,0000,,It's my own fault.
+Dialogue: 5,0:44:47.39,0:44:50.10,Dialogue,,0000,0000,0000,,Mama! No!
+Dialogue: 5,0:44:51.81,0:44:55.85,Dialogue,,0000,0000,0000,,Ako, protect the country with Papa, okay?
+Dialogue: 5,0:44:57.36,0:44:59.18,Dialogue,,0000,0000,0000,,Now hurry!
+Dialogue: 5,0:45:25.79,0:45:26.88,Dialogue,,0000,0000,0000,,Papa?
+Dialogue: 5,0:45:38.46,0:45:40.02,Dialogue,,0000,0000,0000,,Papa!
+Dialogue: 5,0:45:56.16,0:45:57.67,Dialogue,,0000,0000,0000,,Papa?
+Dialogue: 5,0:46:06.55,0:46:07.97,Dialogue,,0000,0000,0000,,Blast it all!
+Dialogue: 5,0:46:09.23,0:46:11.24,Dialogue,,0000,0000,0000,,That scared me.
+Dialogue: 5,0:46:23.86,0:46:25.83,Dialogue,,0000,0000,0000,,Howling!
+Dialogue: 5,0:46:25.83,0:46:30.36,Dialogue,,0000,0000,0000,,{\q0}If Aphrodite dies while you're inside her, you'll die, too!
+Dialogue: 5,0:46:30.36,0:46:33.54,Dialogue,,0000,0000,0000,,If you don't want to die together, then get out here!
+Dialogue: 5,0:46:58.89,0:47:02.27,Dialogue,,0000,0000,0000,,{\q2}You lose if you don't\Nshow yourself,
+Dialogue: 5,0:47:02.27,0:47:04.36,Dialogue,,0000,0000,0000,,{\q2}and it's over for\Nyou if you do!
+Dialogue: 5,0:47:04.38,0:47:08.65,Dialogue,,0000,0000,0000,,My punch of justice will knock you out!
+Dialogue: 5,0:47:08.65,0:47:10.74,Dialogue,,0000,0000,0000,,You fool!
+Dialogue: 5,0:47:10.74,0:47:14.41,Dialogue,,0000,0000,0000,,Let's just see you try it!
+Dialogue: 5,0:47:16.04,0:47:17.20,Dialogue,,0000,0000,0000,,Mephisto!
+Dialogue: 5,0:47:17.50,0:47:18.87,Dialogue,,0000,0000,0000,,Aphrodite!
+Dialogue: 5,0:47:18.87,0:47:20.16,Dialogue,,0000,0000,0000,,Papa! Mama!
+Dialogue: 5,0:47:24.34,0:47:26.42,Dialogue,,0000,0000,0000,,{\q2}Are you okay,\NAphrodite?
+Dialogue: 5,0:47:29.84,0:47:32.25,Dialogue,,0000,0000,0000,,Jeez!
+Dialogue: 5,0:47:32.26,0:47:33.76,Dialogue,,0000,0000,0000,,{\q2}What's wrong\Nwith you!?
+Dialogue: 5,0:47:33.76,0:47:37.72,Dialogue,,0000,0000,0000,,You could have finished him off while I had him sealed!
+Dialogue: 5,0:47:37.72,0:47:39.14,Dialogue,,0000,0000,0000,,Don't be ridiculous!
+Dialogue: 5,0:47:39.14,0:47:41.48,Dialogue,,0000,0000,0000,,How could I do that to the woman I love!?
+Dialogue: 5,0:47:57.83,0:47:59.29,Dialogue,,0000,0000,0000,,Take this!
+Dialogue: 5,0:47:59.29,0:48:02.71,Dialogue,,0000,0000,0000,,{\q2}Happily married\Ncouple attack!
+Dialogue: 5,0:48:08.21,0:48:09.59,Dialogue,,0000,0000,0000,,Honey!
+Dialogue: 5,0:48:24.52,0:48:25.94,Dialogue,,0000,0000,0000,,Papa! Mama!
+Dialogue: 5,0:48:29.19,0:48:30.61,Dialogue,,0000,0000,0000,,What's wrong?
+Dialogue: 5,0:48:30.61,0:48:33.45,Dialogue,,0000,0000,0000,,{\q2}Weren't you going\Nto knock me out?
+Dialogue: 5,0:48:37.82,0:48:39.93,Dialogue,,0000,0000,0000,,That's Howling.
+Dialogue: 5,0:48:39.93,0:48:42.50,Dialogue,,0000,0000,0000,,Go save your parents, Ako.
+Dialogue: 5,0:48:42.50,0:48:44.00,Dialogue,,0000,0000,0000,,Huh? But...
+Dialogue: 5,0:48:45.12,0:48:47.50,Dialogue,,0000,0000,0000,,Let's go! Rhythm! Beat!
+Dialogue: 5,0:48:49.88,0:48:51.42,Dialogue,,0000,0000,0000,,Now it's our turn!
+Dialogue: 5,0:48:51.42,0:48:53.17,Dialogue,,0000,0000,0000,,All right!
+Dialogue: 5,0:48:58.68,0:49:00.01,Dialogue,,0000,0000,0000,,Let's do it!
+Dialogue: 5,0:49:00.01,0:49:01.18,Dialogue,,0000,0000,0000,,Okay!
+Dialogue: 5,0:49:03.10,0:49:06.60,Dialogue,,0000,0000,0000,,Fly forth, Tone Ring!
+Dialogue: 5,0:49:08.69,0:49:12.53,Dialogue,,0000,0000,0000,,Precure Music Rondo!
+Dialogue: 5,0:49:14.70,0:49:17.99,Dialogue,,0000,0000,0000,,Super Quartet!
+Dialogue: 5,0:49:24.66,0:49:27.08,Dialogue,,0000,0000,0000,,One, two...
+Dialogue: 5,0:49:29.66,0:49:30.21,Dialogue,,0000,0000,0000,,What!?
+Dialogue: 5,0:49:33.51,0:49:37.84,Dialogue,,0000,0000,0000,,Super Quartet doesn't work on that smoky body!
+Dialogue: 5,0:49:44.35,0:49:46.94,Dialogue,,0000,0000,0000,,One, two, three, four...
+Dialogue: 5,0:49:47.06,0:49:49.61,Dialogue,,0000,0000,0000,,One, two, three, four...
+Dialogue: 5,0:49:54.28,0:49:58.03,Dialogue,,0000,0000,0000,,{\q2}What's wrong?\NIs that all you've got?
+Dialogue: 5,0:50:02.43,0:50:04.43,Dialogue,,0000,0000,0000,,One, two, three, four...
+Dialogue: 5,0:50:04.43,0:50:07.71,Dialogue,,0000,0000,0000,,I finally caught up!
+Dialogue: 5,0:50:05.08,0:50:07.73,Dialogue Alt,,0000,0000,0000,,One, two, three, four...
+Dialogue: 5,0:50:07.73,0:50:08.92,Dialogue,,0000,0000,0000,,One!
+Dialogue: 5,0:50:09.67,0:50:11.59,Dialogue,,0000,0000,0000,,I'll fight, too!
+Dialogue: 5,0:50:15.80,0:50:20.43,Dialogue,,0000,0000,0000,,Let's play! Precure Modulation!
+Dialogue: 5,0:50:55.17,0:51:01.34,Dialogue,,0000,0000,0000,,Strumming the goddess's tune, Cure Muse!
+Dialogue: 5,0:51:09.44,0:51:12.16,Dialogue,,0000,0000,0000,,Ako's a Precure?
+Dialogue: 5,0:51:12.16,0:51:14.11,Dialogue,,0000,0000,0000,,And those girls, too.
+Dialogue: 5,0:51:14.11,0:51:15.44,Dialogue,,0000,0000,0000,,That's right.
+Dialogue: 5,0:51:15.44,0:51:17.44,Dialogue,,0000,0000,0000,,They are Precure...
+Dialogue: 5,0:51:18.19,0:51:23.61,Dialogue,,0000,0000,0000,,the legendary warriors who will save Major Land from the evil Noise.
+Dialogue: 5,0:51:33.46,0:51:36.80,Dialogue,,0000,0000,0000,,Precure Sparkling Shower!
+Dialogue: 5,0:51:43.01,0:51:44.01,Dialogue,,0000,0000,0000,,Muse!
+Dialogue: 5,0:51:44.01,0:51:47.56,Dialogue,,0000,0000,0000,,{\q2}I'm the goddess of\Nmusic, Cure Muse!
+Dialogue: 5,0:51:47.56,0:51:52.65,Dialogue,,0000,0000,0000,,{\q0}I'm fighting to take back Major Land's music!
+Dialogue: 5,0:51:54.73,0:51:59.86,Dialogue,,0000,0000,0000,,{\q2}So, you're the annoying fools who are\Ngetting in the way of Noise's revival.
+Dialogue: 5,0:51:59.86,0:52:01.78,Dialogue,,0000,0000,0000,,Noise?
+Dialogue: 5,0:52:01.78,0:52:05.16,Dialogue,,0000,0000,0000,,{\q2}You're Noise's\Nservant, then?
+Dialogue: 5,0:52:05.16,0:52:06.78,Dialogue,,0000,0000,0000,,Correct!
+Dialogue: 5,0:52:06.78,0:52:12.25,Dialogue,,0000,0000,0000,,{\q0}I'm clearing the world of nuisances to welcome Noise's return.
+Dialogue: 5,0:52:21.80,0:52:23.49,Dialogue,,0000,0000,0000,,Hey! Let go of me!
+Dialogue: 5,0:52:23.49,0:52:24.89,Dialogue,,0000,0000,0000,,What is this?
+Dialogue: 5,0:52:24.89,0:52:26.55,Dialogue,,0000,0000,0000,,It won't come off!
+Dialogue: 5,0:52:38.82,0:52:42.78,Dialogue,,0000,0000,0000,,{\q2}I may have been\Nsealed by the queen,
+Dialogue: 5,0:52:42.78,0:52:48.95,Dialogue,,0000,0000,0000,,{\q2}but your power\Nalone is nothing!
+Dialogue: 5,0:52:48.95,0:52:50.95,Dialogue,,0000,0000,0000,,My head...
+Dialogue: 5,0:52:51.77,0:52:54.47,Dialogue,,0000,0000,0000,,{\q2}is being filled with\Nterrible sounds!
+Dialogue: 5,0:52:54.47,0:52:56.46,Dialogue,,0000,0000,0000,,Don't give up!
+Dialogue: 5,0:52:56.46,0:53:01.26,Dialogue,,0000,0000,0000,,{\q0}Aphrodite suppressed this inside her body.
+Dialogue: 5,0:53:01.26,0:53:03.13,Dialogue,,0000,0000,0000,,{\q2}It must've been\Neven more painful!
+Dialogue: 5,0:53:03.13,0:53:05.63,Dialogue,,0000,0000,0000,,But what should we do?
+Dialogue: 5,0:53:08.16,0:53:10.39,Dialogue,,0000,0000,0000,,Everyone, do your best!
+Dialogue: 5,0:53:10.39,0:53:12.14,Dialogue,,0000,0000,0000,,Hummy!
+Dialogue: 5,0:53:15.56,0:53:18.48,Dialogue,,0000,0000,0000,,The Healing Chest!
+Dialogue: 5,0:53:20.73,0:53:22.36,Dialogue,,0000,0000,0000,,Thank goodness.
+Dialogue: 5,0:53:23.37,0:53:25.82,Dialogue,,0000,0000,0000,,You found it for us!
+Dialogue: 5,0:53:25.82,0:53:27.12,Dialogue,,0000,0000,0000,,Thank you!
+Dialogue: 5,0:53:27.12,0:53:29.72,Dialogue,,0000,0000,0000,,No... I'm sorry.
+Dialogue: 5,0:53:29.70,0:53:32.41,Dialogue,,0000,0000,0000,,{\q2}I took it and tried\Nto use it for myself.
+Dialogue: 5,0:53:33.25,0:53:35.96,Dialogue,,0000,0000,0000,,I found this, too.
+Dialogue: 5,0:53:35.96,0:53:37.75,Dialogue,,0000,0000,0000,,It's your note.
+Dialogue: 5,0:53:51.56,0:53:55.27,Dialogue,,0000,0000,0000,,I want to help the Precure!
+Dialogue: 5,0:53:55.81,0:53:59.19,Dialogue,,0000,0000,0000,,They're all fighting to take back the music.
+Dialogue: 5,0:54:00.69,0:54:03.65,Dialogue,,0000,0000,0000,,Your feelings may be small on their own,
+Dialogue: 5,0:54:03.65,0:54:09.95,Dialogue,,0000,0000,0000,,but they're the same as the Precure's great Harmony Power.
+Dialogue: 5,0:54:10.20,0:54:15.08,Dialogue,,0000,0000,0000,,{\q0}Now, direct your feelings toward the Precure!
+Dialogue: 5,0:54:16.96,0:54:19.21,Dialogue,,0000,0000,0000,,Precure!
+Dialogue: 5,0:54:19.21,0:54:21.77,Dialogue,,0000,0000,0000,,Do your best!
+Dialogue: 5,0:54:35.89,0:54:37.52,Dialogue,,0000,0000,0000,,Papa! Mama!
+Dialogue: 5,0:54:37.52,0:54:39.15,Dialogue,,0000,0000,0000,,Can you hear me?
+Dialogue: 5,0:54:39.15,0:54:41.77,Dialogue,,0000,0000,0000,,{\q2}Please lend the\NPrecure your power!
+Dialogue: 5,0:54:50.78,0:54:52.28,Dialogue,,0000,0000,0000,,Papa! Mama!
+Dialogue: 5,0:55:01.33,0:55:02.42,Dialogue,,0000,0000,0000,,Everyone!
+Dialogue: 5,0:55:03.92,0:55:05.61,Dialogue,,0000,0000,0000,,Please!
+Dialogue: 5,0:55:05.61,0:55:08.92,Dialogue,,0000,0000,0000,,Lend the Precure your power!
+Dialogue: 5,0:55:11.43,0:55:15.43,Dialogue,,0000,0000,0000,,Precure! Do your best!
+Dialogue: 5,0:55:15.43,0:55:19.44,Dialogue,,0000,0000,0000,,Precure! Do your best!
+Dialogue: 5,0:55:19.44,0:55:20.58,Dialogue,,0000,0000,0000,,This is...
+Dialogue: 5,0:55:21.19,0:55:24.44,Dialogue,,0000,0000,0000,,The light of the heart?
+Dialogue: 5,0:55:25.15,0:55:31.20,Dialogue,,0000,0000,0000,,{\q2}It's the voices of everyone's hearts\Nwishing to take back the music.
+Dialogue: 5,0:55:31.61,0:55:34.70,Dialogue,,0000,0000,0000,,The music in their hearts.
+Dialogue: 5,0:55:50.84,0:55:52.34,Dialogue,,0000,0000,0000,,What's this?
+Dialogue: 5,0:55:55.26,0:55:58.39,Dialogue,,0000,0000,0000,,More! Do your best!
+Dialogue: 5,0:55:58.78,0:56:02.14,Dialogue,,0000,0000,0000,,Precure! Do your best!
+Dialogue: 5,0:56:02.67,0:56:06.23,Dialogue,,0000,0000,0000,,Precure! Do your best!
+Dialogue: 5,0:56:06.73,0:56:10.53,Dialogue,,0000,0000,0000,,Precure! Do your best!
+Dialogue: 5,0:56:10.65,0:56:14.22,Dialogue,,0000,0000,0000,,Precure! Do your best!
+Dialogue: 5,0:56:16.12,0:56:18.37,Dialogue,,0000,0000,0000,,Th–This...
+Dialogue: 5,0:56:23.21,0:56:24.21,Dialogue,,0000,0000,0000,,The sky...
+Dialogue: 5,0:56:36.69,0:56:41.15,Dialogue,,0000,0000,0000,,This is what Major Land should look like!
+Dialogue: 5,0:56:45.38,0:56:46.48,Dialogue,,0000,0000,0000,,I can move!
+Dialogue: 5,0:56:48.09,0:56:52.24,Dialogue,,0000,0000,0000,,Everyone's hearts have overcome Howling's power!
+Dialogue: 5,0:56:52.24,0:56:53.68,Dialogue,,0000,0000,0000,,Yes!
+Dialogue: 5,0:56:53.68,0:56:55.53,Dialogue,,0000,0000,0000,,Huh? Mephisto!?
+Dialogue: 5,0:56:57.03,0:56:59.03,Dialogue,,0000,0000,0000,,Thank you, everyone!
+Dialogue: 5,0:56:59.03,0:57:01.04,Dialogue,,0000,0000,0000,,Thank you!
+Dialogue: 5,0:57:01.73,0:57:05.42,Dialogue,,0000,0000,0000,,{\q2}We heard the voices\Nof all your hearts!
+Dialogue: 5,0:57:05.83,0:57:09.00,Dialogue,,0000,0000,0000,,{\q2}We did our best,\Nthanks to you!
+Dialogue: 5,0:57:09.01,0:57:12.05,Dialogue,,0000,0000,0000,,We'll never, ever...
+Dialogue: 5,0:57:12.05,0:57:13.81,Dialogue,,0000,0000,0000,,give up!
+Dialogue: 5,0:57:17.68,0:57:19.51,Dialogue,,0000,0000,0000,,Fools!
+Dialogue: 5,0:57:20.58,0:57:21.45,Dialogue,,0000,0000,0000,,What!?
+Dialogue: 5,0:57:33.35,0:57:34.99,Dialogue,,0000,0000,0000,,Precure...
+Dialogue: 5,0:57:35.99,0:57:39.74,Dialogue,,0000,0000,0000,,You have truly made me angry.
+Dialogue: 5,0:57:40.78,0:57:45.12,Dialogue,,0000,0000,0000,,If you had accepted that world without music,
+Dialogue: 5,0:57:45.12,0:57:47.88,Dialogue,,0000,0000,0000,,you could have had it easy!
+Dialogue: 5,0:57:56.22,0:57:59.22,Dialogue,,0000,0000,0000,,That huge monster...
+Dialogue: 5,0:57:59.22,0:58:04.22,Dialogue,,0000,0000,0000,,{\q2}We can only trust\Nin the Precure now.
+Dialogue: 5,0:58:14.69,0:58:19.20,Dialogue,,0000,0000,0000,,We have to beat him, or we can't protect Major Land!
+Dialogue: 5,0:58:19.58,0:58:20.83,Dialogue,,0000,0000,0000,,That's right!
+Dialogue: 5,0:58:20.83,0:58:24.16,Dialogue,,0000,0000,0000,,We won't let the power we got from everyone go to waste!
+Dialogue: 5,0:58:24.91,0:58:27.74,Dialogue,,0000,0000,0000,,We're taking back the music!
+Dialogue: 5,0:58:27.74,0:58:28.50,Dialogue,,0000,0000,0000,,Yeah!
+Dialogue: 5,0:58:36.48,0:58:37.80,Dialogue,,0000,0000,0000,,Muse! Beat!
+Dialogue: 5,0:58:40.72,0:58:42.22,Dialogue,,0000,0000,0000,,Rhythm!
+Dialogue: 5,0:58:44.52,0:58:46.60,Dialogue,,0000,0000,0000,,Now, what will you do?
+Dialogue: 5,0:58:46.61,0:58:52.73,Dialogue,,0000,0000,0000,,Fighting me alone would be a meaningless struggle.
+Dialogue: 5,0:58:53.24,0:58:55.94,Dialogue,,0000,0000,0000,,{\q2}She's not alone!\NI'm with her!
+Dialogue: 5,0:59:07.65,0:59:09.92,Dialogue,,0000,0000,0000,,Let go of Rhythm.
+Dialogue: 5,0:59:10.58,0:59:14.42,Dialogue,,0000,0000,0000,,Sooner or later, this world will be taken over by Noise.
+Dialogue: 5,0:59:14.42,0:59:16.33,Dialogue,,0000,0000,0000,,Let go of her!
+Dialogue: 5,0:59:23.22,0:59:24.22,Dialogue,,0000,0000,0000,,Melody!
+Dialogue: 5,0:59:30.84,0:59:32.21,Dialogue,,0000,0000,0000,,I won't give up.
+Dialogue: 5,0:59:35.83,0:59:37.69,Dialogue,,0000,0000,0000,,Not until...
+Dialogue: 5,0:59:37.69,0:59:38.94,Dialogue,,0000,0000,0000,,I take back the music!
+Dialogue: 5,0:59:58.77,1:00:00.22,Dialogue,,0000,0000,0000,,Melody...
+Dialogue: 5,1:00:00.69,1:00:03.09,Dialogue,,0000,0000,0000,,I have to save Rhythm.
+Dialogue: 5,1:00:03.09,1:00:05.01,Dialogue,,0000,0000,0000,,I have to beat him.
+Dialogue: 5,1:00:05.64,1:00:08.14,Dialogue,,0000,0000,0000,,If I don't beat him...
+Dialogue: 5,1:00:08.14,1:00:09.93,Dialogue,,0000,0000,0000,,I can't protect the music!
+Dialogue: 5,1:00:11.19,1:00:12.69,Dialogue,,0000,0000,0000,,You're a stubborn one.
+Dialogue: 5,1:00:12.69,1:00:15.19,Dialogue,,0000,0000,0000,,I have to decide this here...
+Dialogue: 5,1:00:16.19,1:00:19.07,Dialogue,,0000,0000,0000,,or I'll be letting us girls down!
+Dialogue: 5,1:00:21.20,1:00:24.49,Dialogue,,0000,0000,0000,,Stop!
+Dialogue: 5,1:01:02.65,1:01:05.66,Dialogue,,0000,0000,0000,,Hibiki!
+Dialogue: 5,1:01:18.63,1:01:22.37,Dialogue,,0000,0000,0000,,Melody! Do your best!
+Dialogue: 5,1:01:25.05,1:01:28.85,Dialogue,,0000,0000,0000,,{\q2}Melody, you can\Nstill stand up, right?
+Dialogue: 5,1:01:28.85,1:01:33.85,Dialogue,,0000,0000,0000,,I've witnessed your strong feelings of never giving up.
+Dialogue: 5,1:01:34.39,1:01:39.40,Dialogue,,0000,0000,0000,,I believe you can use that great power for good.
+Dialogue: 5,1:01:39.83,1:01:41.04,Dialogue,,0000,0000,0000,,Come now...
+Dialogue: 5,1:01:41.04,1:01:42.62,Dialogue,,0000,0000,0000,,It's time to surpass yourself.
+Dialogue: 5,1:01:42.62,1:01:44.40,Dialogue,,0000,0000,0000,,It's time to be a Precure!
+Dialogue: 5,1:01:51.99,1:01:57.05,Dialogue,,0000,0000,0000,,What?
+Dialogue: 5,1:01:57.05,1:02:02.48,Dialogue,,0000,0000,0000,,{\q2}Strumming the tune of the heart,\NCrescendo Cure Melody!
+Dialogue: 5,1:02:09.68,1:02:11.35,Dialogue,,0000,0000,0000,,Incredible!
+Dialogue: 5,1:02:11.35,1:02:13.31,Dialogue,,0000,0000,0000,,It's so radiant!
+Dialogue: 5,1:02:13.31,1:02:18.25,Dialogue,,0000,0000,0000,,Melody, that strong and beautiful heart of yours
+Dialogue: 5,1:02:18.23,1:02:21.15,Dialogue,,0000,0000,0000,,{\q0}has transformed you into Crescendo Cure Melody!
+Dialogue: 5,1:02:22.55,1:02:25.81,Dialogue,,0000,0000,0000,,Crescendo Cure Melody?
+Dialogue: 5,1:02:27.95,1:02:29.27,Dialogue,,0000,0000,0000,,Hey...
+Dialogue: 5,1:02:31.83,1:02:33.95,Dialogue,,0000,0000,0000,,Why are you crying?
+Dialogue: 5,1:02:33.95,1:02:37.98,Dialogue,,0000,0000,0000,,Because... I thought it was all over.
+Dialogue: 5,1:02:37.98,1:02:40.08,Dialogue,,0000,0000,0000,,Of course it isn't!
+Dialogue: 5,1:02:43.63,1:02:45.51,Dialogue,,0000,0000,0000,,Impudent fools!
+Dialogue: 5,1:02:49.93,1:02:50.89,Dialogue,,0000,0000,0000,,Can you stand?
+Dialogue: 5,1:02:50.89,1:02:51.76,Dialogue,,0000,0000,0000,,Yeah.
+Dialogue: 5,1:02:57.98,1:02:59.27,Dialogue,,0000,0000,0000,,Let's go.
+Dialogue: 5,1:03:00.37,1:03:01.73,Dialogue,,0000,0000,0000,,Okay!
+Dialogue: 5,1:03:02.31,1:03:07.57,Dialogue,,0000,0000,0000,,Precure Passionato Harmony!
+Dialogue: 5,1:03:13.33,1:03:15.37,Dialogue,,0000,0000,0000,,Crescendo!
+Dialogue: 5,1:03:25.75,1:03:28.01,Dialogue,,0000,0000,0000,,{\q2}Let's end\Nthis together!
+Dialogue: 5,1:03:30.34,1:03:33.93,Dialogue,,0000,0000,0000,,{\q2}Come out,\Nsource of all sounds!
+Dialogue: 5,1:04:02.25,1:04:03.54,Dialogue,,0000,0000,0000,,Let it reach!
+Dialogue: 5,1:04:04.21,1:04:07.09,Dialogue,,0000,0000,0000,,The Symphony of Hope!
+Dialogue: 5,1:04:13.59,1:04:19.35,Dialogue,,0000,0000,0000,,Precure Suite Session Ensemble Crescendo!
+Dialogue: 5,1:04:41.24,1:04:42.66,Dialogue,,0000,0000,0000,,Finale!
+Dialogue: 5,1:04:56.64,1:05:00.27,Dialogue,,0000,0000,0000,,No amount of words could fully describe this.
+Dialogue: 5,1:05:01.43,1:05:05.44,Dialogue,,0000,0000,0000,,We protected the land of music with everyone's power.
+Dialogue: 5,1:05:06.81,1:05:09.69,Dialogue,,0000,0000,0000,,Thank you so much.
+Dialogue: 5,1:05:13.80,1:05:15.73,Dialogue,,0000,0000,0000,,Papa, Mama, I'm sorry!
+Dialogue: 5,1:05:15.74,1:05:18.28,Dialogue,,0000,0000,0000,,{\q2}I want to go back to\NKanon Town, after all!
+Dialogue: 5,1:05:19.53,1:05:21.68,Dialogue,,0000,0000,0000,,Princess? Why?
+Dialogue: 5,1:05:21.68,1:05:23.92,Dialogue,,0000,0000,0000,,{\q0}With the three of us, the human world—
+Dialogue: 5,1:05:23.92,1:05:26.00,Dialogue,,0000,0000,0000,,{\q2}I want to fight\Ntogether with you!
+Dialogue: 5,1:05:26.00,1:05:30.40,Dialogue,,0000,0000,0000,,Noise may get even stronger.
+Dialogue: 5,1:05:30.40,1:05:32.00,Dialogue,,0000,0000,0000,,And...
+Dialogue: 5,1:05:32.00,1:05:34.51,Dialogue,,0000,0000,0000,,I want to be with all of you.
+Dialogue: 5,1:05:36.51,1:05:41.14,Dialogue,,0000,0000,0000,,{\q0}I felt the strong bonds of the Precure today.
+Dialogue: 5,1:05:41.60,1:05:43.85,Dialogue,,0000,0000,0000,,{\q2}With Melody,\NRhythm, and Beat...
+Dialogue: 5,1:05:43.87,1:05:49.90,Dialogue,,0000,0000,0000,,{\q2}I want to fight and protect the world's\Nhappiness with the four of us together.
+Dialogue: 5,1:05:49.90,1:05:52.11,Dialogue,,0000,0000,0000,,So, Papa, Mama...
+Dialogue: 5,1:05:52.11,1:05:53.07,Dialogue,,0000,0000,0000,,I'm sorry!
+Dialogue: 5,1:05:54.06,1:05:55.24,Dialogue,,0000,0000,0000,,Okay.
+Dialogue: 5,1:05:56.74,1:05:59.49,Dialogue,,0000,0000,0000,,Take care, Ako.
+Dialogue: 5,1:05:59.49,1:06:01.49,Dialogue,,0000,0000,0000,,After all...
+Dialogue: 5,1:06:01.49,1:06:04.50,Dialogue,,0000,0000,0000,,{\q2}we knew\Nyou'd say that!
+Dialogue: 5,1:06:09.77,1:06:10.71,Dialogue,,0000,0000,0000,,Yeah!
+Dialogue: 0,1:06:17.01,1:06:22.47,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(0,2109)}The world that you see
+Dialogue: 1,1:06:17.01,1:06:22.47,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(0,2109)}The world that you see
+Dialogue: 0,1:06:17.01,1:06:22.47,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(0,2109)}anata ga miru sekai wa
+Dialogue: 1,1:06:17.01,1:06:22.47,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(0,2109)}anata ga miru sekai wa
+Dialogue: 0,1:06:23.10,1:06:29.02,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(149,516)}Is filled with hope
+Dialogue: 1,1:06:23.10,1:06:29.02,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(149,516)}Is filled with hope
+Dialogue: 0,1:06:23.10,1:06:29.02,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(149,516)}kibou ni michiteite
+Dialogue: 1,1:06:23.10,1:06:29.02,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(149,516)}kibou ni michiteite
+Dialogue: 0,1:06:29.02,1:06:34.90,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(194,431)}Within that overflowing light,
+Dialogue: 1,1:06:29.02,1:06:34.90,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(194,431)}Within that overflowing light,
+Dialogue: 0,1:06:29.02,1:06:34.90,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(194,431)}afureru hikari no naka
+Dialogue: 1,1:06:29.02,1:06:34.90,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(194,431)}afureru hikari no naka
+Dialogue: 0,1:06:34.90,1:06:41.70,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(153,3352)}You happily sing a song
+Dialogue: 1,1:06:34.90,1:06:41.70,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(153,3352)}You happily sing a song
+Dialogue: 0,1:06:34.90,1:06:41.70,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(153,3352)}shiawase utau
+Dialogue: 1,1:06:34.90,1:06:41.70,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(153,3352)}shiawase utau
+Dialogue: 0,1:06:44.24,1:06:49.79,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(155,265)}You showed me a smile
+Dialogue: 1,1:06:44.24,1:06:49.79,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(155,265)}You showed me a smile
+Dialogue: 0,1:06:44.24,1:06:49.79,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(155,265)}waratte misete ne
+Dialogue: 1,1:06:44.24,1:06:49.79,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(155,265)}waratte misete ne
+Dialogue: 0,1:06:49.79,1:06:55.96,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(153,429)\fs78\fsp-1}Like a cute angel swaying in the sunlight
+Dialogue: 1,1:06:49.79,1:06:55.96,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(153,429)\fs78\fsp-1}Like a cute angel swaying in the sunlight
+Dialogue: 0,1:06:49.79,1:06:55.96,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(153,429)}hidamari yureru kawaii tenshi
+Dialogue: 1,1:06:49.79,1:06:55.96,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(153,429)}hidamari yureru kawaii tenshi
+Dialogue: 0,1:06:55.96,1:07:01.72,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(197,516)}Even on days when your tears fall,
+Dialogue: 1,1:06:55.96,1:07:01.72,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(197,516)}Even on days when your tears fall,
+Dialogue: 0,1:06:55.96,1:07:01.72,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(197,516)}namida ga furu hi mo
+Dialogue: 1,1:06:55.96,1:07:01.72,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(197,516)}namida ga furu hi mo
+Dialogue: 0,1:07:01.89,1:07:08.81,ED Eng BG,,0000,0000,0000,,{\be1\blur3\fad(273,3330)}I'll always be there with you
+Dialogue: 1,1:07:01.89,1:07:08.81,ED Eng,,0000,0000,0000,,{\be1\blur2\fad(273,3330)}I'll always be there with you
+Dialogue: 0,1:07:01.89,1:07:08.81,ED Rom BG,,0000,0000,0000,,{\be1\blur3\fad(273,3330)}itsudemo soba ni iru yo
+Dialogue: 1,1:07:01.89,1:07:08.81,ED Rom,,0000,0000,0000,,{\be1\blur2\fad(273,3330)}itsudemo soba ni iru yo
+Dialogue: 5,1:08:17.71,1:08:20.84,Dialogue,,0000,0000,0000,,{\q2}Was the movie\Nfun, everyone?
+Dialogue: 5,1:08:21.30,1:08:23.47,Dialogue,,0000,0000,0000,,{\q2}Let's finish up with\Nthe ending dance!
+Dialogue: 5,1:08:23.47,1:08:25.97,Dialogue,,0000,0000,0000,,{\q2}Let's all dance\Ntogether!
+Dialogue: 5,1:08:26.22,1:08:31.73,Dialogue,,0000,0000,0000,,I'm really happy that we can all dance together in the theater!
+Dialogue: 5,1:08:31.73,1:08:33.77,Dialogue,,0000,0000,0000,,{\q2}But before we\Nstart dancing,
+Dialogue: 5,1:08:33.77,1:08:35.73,Dialogue,,0000,0000,0000,,{\q2}there's a few things\Nyou need to know!
+Dialogue: 5,1:08:35.73,1:08:38.61,Dialogue,,0000,0000,0000,,{\q2}Dance in front of your own seat,
+Dialogue: 5,1:08:38.61,1:08:40.99,Dialogue,,0000,0000,0000,,and be careful not to hit the people beside you.
+Dialogue: 5,1:08:40.99,1:08:44.49,Dialogue,,0000,0000,0000,,Don't climb up onto your seat!
+Dialogue: 5,1:08:44.99,1:08:51.35,Dialogue,,0000,0000,0000,,{\q0}Parents, please make sure your kids are safe and having fun.
+Dialogue: 5,1:08:51.35,1:08:59.63,Dialogue,,0000,0000,0000,,Adults, please stay in your seats so that the kids behind you can see.
+Dialogue: 5,1:09:00.71,1:09:05.78,Dialogue,,0000,0000,0000,,{\q0}For our friends up on the balcony, it's dangerous to stand up,
+Dialogue: 5,1:09:05.78,1:09:08.18,Dialogue,,0000,0000,0000,,so please dance while sitting down.
+Dialogue: 5,1:09:08.62,1:09:10.28,Dialogue,,0000,0000,0000,,Okay, everyone...
+Dialogue: 5,1:09:10.28,1:09:12.39,Dialogue,,0000,0000,0000,,Here we go!
+Dialogue: 5,1:09:12.39,1:09:13.39,Dialogue,,0000,0000,0000,,Five!
+Dialogue: 5,1:09:13.39,1:09:14.39,Dialogue,,0000,0000,0000,,Four!
+Dialogue: 5,1:09:14.39,1:09:15.40,Dialogue,,0000,0000,0000,,Three!
+Dialogue: 5,1:09:15.40,1:09:16.40,Dialogue,,0000,0000,0000,,Two!
+Dialogue: 5,1:09:16.40,1:09:17.40,Dialogue,,0000,0000,0000,,One!
+Dialogue: 5,1:09:17.40,1:09:18.57,Dialogue,,0000,0000,0000,,Start!
+Dialogue: 0,1:09:22.32,1:09:25.82,ED2 Eng BG,,0000,0000,0000,,{\be1}Ding dong! The prism of notes makes a beautiful
+Dialogue: 1,1:09:22.32,1:09:25.82,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HFFCFA5&}D{\c&HFFA5C4&}i{\c&HF69BFF&}n{\c&H9191FF&}g {\c&H87BFFF&}d{\c&H91F8FF&}o{\c&HAAFF91&}n{\c&HFFCFA5&}g{\c&HFFA5C4&}! {\c&HF69BFF&}T{\c&H9191FF&}h{\c&H87BFFF&}e {\c&H91F8FF&}p{\c&HAAFF91&}r{\c&HFFCFA5&}i{\c&HFFA5C4&}s{\c&HF69BFF&}m {\c&H9191FF&}o{\c&H87BFFF&}f {\c&H91F8FF&}n{\c&HAAFF91&}o{\c&HFFCFA5&}t{\c&HFFA5C4&}e{\c&HF69BFF&}s {\c&H9191FF&}m{\c&H87BFFF&}a{\c&H91F8FF&}k{\c&HAAFF91&}e{\c&HFFCFA5&}s {\c&HFFA5C4&}a {\c&HF69BFF&}b{\c&H9191FF&}e{\c&H87BFFF&}a{\c&H91F8FF&}u{\c&HAAFF91&}t{\c&HFFCFA5&}i{\c&HFFA5C4&}f{\c&HF69BFF&}u{\c&H9191FF&}l
+Dialogue: 0,1:09:22.32,1:09:25.82,ED2 Rom BG,,0000,0000,0000,,{\be1}Ding Dong nanairo neiro kirei
+Dialogue: 1,1:09:22.32,1:09:25.82,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}D{\c&H87BFFF&}i{\c&H91F8FF&}n{\c&HAAFF91&}g {\c&HFFCFA5&}D{\c&HFFA5C4&}o{\c&HF69BFF&}n{\c&H9191FF&}g {\c&H87BFFF&}n{\c&H91F8FF&}a{\c&HAAFF91&}n{\c&HFFCFA5&}a{\c&HFFA5C4&}i{\c&HF69BFF&}r{\c&H9191FF&}o {\c&H87BFFF&}n{\c&H91F8FF&}e{\c&HAAFF91&}i{\c&HFFCFA5&}r{\c&HFFA5C4&}o {\c&HF69BFF&}k{\c&H9191FF&}i{\c&H87BFFF&}r{\c&H91F8FF&}e{\c&HAAFF91&}i
+Dialogue: 0,1:09:25.82,1:09:28.28,ED2 Eng BG,,0000,0000,0000,,{\be1}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0} Rainbow of Hope {\fnspcnote\fs60\b1}#
+Dialogue: 1,1:09:25.82,1:09:28.28,ED2 Eng,,0000,0000,0000,,{\c&H87BFFF&}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0} {\c&H91F8FF&}R{\c&HAAFF91&}a{\c&HFFCFA5&}i{\c&HFFA5C4&}n{\c&HF69BFF&}b{\c&H9191FF&}o{\c&H87BFFF&}w {\c&H91F8FF&}o{\c&HAAFF91&}f {\c&HFFCFA5&}H{\c&HFFA5C4&}o{\c&HF69BFF&}p{\c&H9191FF&}e {\c&H87BFFF&}{\fnspcnote\fs60\b1}#
+Dialogue: 0,1:09:25.82,1:09:28.28,ED2 Rom BG,,0000,0000,0000,,{\be1}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0}kibou reinbou{\fnspcnote\fs60\b1}#
+Dialogue: 1,1:09:25.82,1:09:28.28,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HFFCFA5&}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0}{\c&HFFA5C4&}k{\c&HF69BFF&}i{\c&H9191FF&}b{\c&H87BFFF&}o{\c&H91F8FF&}u {\c&HAAFF91&}r{\c&HFFCFA5&}e{\c&HFFA5C4&}i{\c&HF69BFF&}n{\c&H9191FF&}b{\c&H87BFFF&}o{\c&H91F8FF&}u{\c&HAAFF91&}{\fnspcnote\fs60\b1}#
+Dialogue: 0,1:09:28.28,1:09:31.29,ED2 Eng BG,,0000,0000,0000,,{\be1}The orchestra that connects our hearts
+Dialogue: 1,1:09:28.28,1:09:31.29,ED2 Eng,,0000,0000,0000,,{\blur0.5\}{\c&H91F8FF&}T{\c&HAAFF91&}h{\c&HFFCFA5&}e {\c&HFFA5C4&}o{\c&HF69BFF&}r{\c&H9191FF&}c{\c&H87BFFF&}h{\c&H91F8FF&}e{\c&HAAFF91&}s{\c&HFFCFA5&}t{\c&HFFA5C4&}r{\c&HF69BFF&}a {\c&H9191FF&}t{\c&H87BFFF&}h{\c&H91F8FF&}a{\c&HAAFF91&}t {\c&HFFCFA5&}c{\c&HFFA5C4&}o{\c&HF69BFF&}n{\c&H9191FF&}n{\c&H87BFFF&}e{\c&H91F8FF&}c{\c&HAAFF91&}t{\c&HFFCFA5&}s {\c&HFFA5C4&}o{\c&HF69BFF&}u{\c&H9191FF&}r {\c&H87BFFF&}h{\c&H91F8FF&}e{\c&HAAFF91&}a{\c&HFFCFA5&}r{\c&HFFA5C4&}t{\c&HF69BFF&}s
+Dialogue: 0,1:09:28.28,1:09:31.29,ED2 Rom BG,,0000,0000,0000,,{\be1}makenai! kokoro ni hibikiau!
+Dialogue: 1,1:09:28.28,1:09:31.29,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HFFCFA5&}m{\c&HFFA5C4&}a{\c&HF69BFF&}k{\c&H9191FF&}e{\c&H87BFFF&}n{\c&H91F8FF&}a{\c&HAAFF91&}i{\c&HFFCFA5&}! {\c&HFFA5C4&}k{\c&HF69BFF&}o{\c&H9191FF&}k{\c&H87BFFF&}o{\c&H91F8FF&}r{\c&HAAFF91&}o {\c&HFFCFA5&}n{\c&HFFA5C4&}i {\c&HF69BFF&}h{\c&H9191FF&}i{\c&H87BFFF&}b{\c&H91F8FF&}i{\c&HAAFF91&}k{\c&HFFCFA5&}i{\c&HFFA5C4&}a{\c&HF69BFF&}u{\c&H9191FF&}!
+Dialogue: 0,1:09:31.29,1:09:34.16,ED2 Eng BG,,0000,0000,0000,,{\be1}Is invincible! Precure{\fnspcnote\fs56}♪
+Dialogue: 1,1:09:31.29,1:09:34.16,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}I{\c&H87BFFF&}s {\c&H91F8FF&}i{\c&HAAFF91&}n{\c&HFFCFA5&}v{\c&HFFA5C4&}i{\c&HF69BFF&}n{\c&H9191FF&}c{\c&H87BFFF&}i{\c&H91F8FF&}b{\c&HAAFF91&}l{\c&HFFCFA5&}e{\c&HFFA5C4&}! {\c&HF69BFF&}P{\c&H9191FF&}r{\c&H87BFFF&}e{\c&H91F8FF&}c{\c&HAAFF91&}u{\c&HFFCFA5&}r{\c&HFFA5C4&}e{\c&HF69BFF&}{\fnspcnote\fs56}♪
+Dialogue: 0,1:09:31.29,1:09:34.16,ED2 Rom BG,,0000,0000,0000,,{\be1}ookesutora purikyua{\fnspcnote\fs56}♪
+Dialogue: 1,1:09:31.29,1:09:34.16,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}o{\c&H91F8FF&}o{\c&HAAFF91&}k{\c&HFFCFA5&}e{\c&HFFA5C4&}s{\c&HF69BFF&}u{\c&H9191FF&}t{\c&H87BFFF&}o{\c&H91F8FF&}r{\c&HAAFF91&}a {\c&HFFCFA5&}p{\c&HFFA5C4&}u{\c&HF69BFF&}r{\c&H9191FF&}i{\c&H87BFFF&}k{\c&H91F8FF&}y{\c&HAAFF91&}u{\c&HFFCFA5&}a{\c&HFFA5C4&}{\fnspcnote\fs56}♪
+Dialogue: 0,1:09:34.16,1:09:34.96,ED2 Eng BG,,0000,0000,0000,,{\be1}When you're worn out,
+Dialogue: 1,1:09:34.16,1:09:34.96,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}W{\c&H87BFFF&}h{\c&H91F8FF&}e{\c&HAAFF91&}n {\c&HFFCFA5&}y{\c&HFFA5C4&}o{\c&HF69BFF&}u{\c&H9191FF&}'{\c&H87BFFF&}r{\c&H91F8FF&}e {\c&HAAFF91&}w{\c&HFFCFA5&}o{\c&HFFA5C4&}r{\c&HF69BFF&}n {\c&H9191FF&}o{\c&H87BFFF&}u{\c&H91F8FF&}t{\c&HAAFF91&},
+Dialogue: 0,1:09:34.16,1:09:34.96,ED2 Rom BG,,0000,0000,0000,,{\be1}akiramecha
+Dialogue: 1,1:09:34.16,1:09:34.96,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HF69BFF&}a{\c&H9191FF&}k{\c&H87BFFF&}i{\c&H91F8FF&}r{\c&HAAFF91&}a{\c&HFFCFA5&}m{\c&HFFA5C4&}e{\c&HF69BFF&}c{\c&H9191FF&}h{\c&H87BFFF&}a
+Dialogue: 0,1:09:34.96,1:09:37.54,ED2 Eng BG,,0000,0000,0000,,{\be1}You hear that song! song! song! right?
+Dialogue: 1,1:09:34.96,1:09:37.54,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HFFCFA5&}Y{\c&HFFA5C4&}o{\c&HE971F2&}u {\c&H9191FF&}h{\c&H87BFFF&}e{\c&H91F8FF&}a{\c&HAAFF91&}r {\c&HFFCFA5&}t{\c&HFFA5C4&}h{\c&HF69BFF&}a{\c&H9191FF&}t {\c&H87BFFF&}s{\c&H91F8FF&}o{\c&HAAFF91&}n{\c&HFFCFA5&}g{\c&HFFA5C4&}! {\c&HF69BFF&}s{\c&H9191FF&}o{\c&H87BFFF&}n{\c&H91F8FF&}g{\c&HAAFF91&}! {\c&HFFCFA5&}s{\c&HFFA5C4&}o{\c&HF69BFF&}n{\c&H9191FF&}g{\c&H87BFFF&}! {\c&H91F8FF&}r{\c&HAAFF91&}i{\c&HFFCFA5&}g{\c&HFFA5C4&}h{\c&HF69BFF&}t{\c&H9191FF&}?
+Dialogue: 0,1:09:34.96,1:09:37.54,ED2 Rom BG,,0000,0000,0000,,{\be1}Song! Song! Song! kikoeru desho?
+Dialogue: 1,1:09:34.96,1:09:37.54,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}S{\c&HAAFF91&}o{\c&HFFCFA5&}n{\c&HFFA5C4&}g{\c&HF69BFF&}! {\c&H9191FF&}S{\c&H87BFFF&}o{\c&H91F8FF&}n{\c&HAAFF91&}g{\c&HFFCFA5&}! {\c&HFFA5C4&}S{\c&HF69BFF&}o{\c&H9191FF&}n{\c&H87BFFF&}g{\c&H91F8FF&}! {\c&HAAFF91&}k{\c&HFFCFA5&}i{\c&HFFA5C4&}k{\c&HF69BFF&}o{\c&H9191FF&}e{\c&H87BFFF&}r{\c&H91F8FF&}u {\c&HAAFF91&}d{\c&HFFCFA5&}e{\c&HFFA5C4&}s{\c&HF69BFF&}h{\c&H9191FF&}o{\c&H87BFFF&}?
+Dialogue: 0,1:09:37.54,1:09:40.09,ED2 Eng BG,,0000,0000,0000,,{\be1}It wistfully plays your feelings to you
+Dialogue: 1,1:09:37.54,1:09:40.09,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}I{\c&H91F8FF&}t {\c&HAAFF91&}w{\c&HFFCFA5&}i{\c&HFFA5C4&}s{\c&HF69BFF&}t{\c&H9191FF&}f{\c&H87BFFF&}u{\c&H91F8FF&}l{\c&HAAFF91&}l{\c&HFFCFA5&}y {\c&HFFA5C4&}p{\c&HF69BFF&}l{\c&H9191FF&}a{\c&H87BFFF&}y{\c&H91F8FF&}s {\c&HAAFF91&}y{\c&HFFCFA5&}o{\c&HFFA5C4&}u{\c&HF69BFF&}r {\c&H9191FF&}f{\c&H87BFFF&}e{\c&H91F8FF&}e{\c&HAAFF91&}l{\c&HFFCFA5&}i{\c&HFFA5C4&}n{\c&HF69BFF&}g{\c&H9191FF&}s {\c&H87BFFF&}t{\c&H91F8FF&}o {\c&HAAFF91&}y{\c&HFFCFA5&}o{\c&HFFA5C4&}u
+Dialogue: 0,1:09:37.54,1:09:40.09,ED2 Rom BG,,0000,0000,0000,,{\be1}pichikaato de hazumu kimochi
+Dialogue: 1,1:09:37.54,1:09:40.09,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}p{\c&HAAFF91&}i{\c&HFFCFA5&}c{\c&HFFA5C4&}h{\c&HF69BFF&}i{\c&H9191FF&}k{\c&H87BFFF&}a{\c&H91F8FF&}a{\c&HAAFF91&}t{\c&HFFCFA5&}o {\c&HFFA5C4&}d{\c&HF69BFF&}e {\c&H9191FF&}h{\c&H87BFFF&}a{\c&H91F8FF&}z{\c&HAAFF91&}u{\c&HFFCFA5&}m{\c&HFFA5C4&}u {\c&HF69BFF&}k{\c&H9191FF&}i{\c&H87BFFF&}m{\c&H91F8FF&}o{\c&HAAFF91&}c{\c&HFFCFA5&}h{\c&HFFA5C4&}i
+Dialogue: 0,1:09:40.09,1:09:41.59,ED2 Eng BG,,0000,0000,0000,,{\be1}So get caught up and sing! sing!
+Dialogue: 1,1:09:40.09,1:09:41.59,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HF69BFF&}S{\c&H9191FF&}o {\c&H87BFFF&}g{\c&H91F8FF&}e{\c&HAAFF91&}t {\c&HFFCFA5&}c{\c&HFFA5C4&}a{\c&HF69BFF&}u{\c&H9191FF&}g{\c&H87BFFF&}h{\c&H91F8FF&}t {\c&HAAFF91&}u{\c&HFFCFA5&}p {\c&HFFA5C4&}a{\c&HF69BFF&}n{\c&H9191FF&}d {\c&H87BFFF&}s{\c&H91F8FF&}i{\c&HAAFF91&}n{\c&HFFCFA5&}g{\c&HFFA5C4&}! {\c&HF69BFF&}s{\c&H9191FF&}i{\c&H87BFFF&}n{\c&H91F8FF&}g{\c&HAAFF91&}!
+Dialogue: 0,1:09:40.09,1:09:41.59,ED2 Rom BG,,0000,0000,0000,,{\be1}hora kyoumi Sing! Sing!
+Dialogue: 1,1:09:40.09,1:09:41.59,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HF69BFF&}h{\c&H9191FF&}o{\c&H87BFFF&}r{\c&H91F8FF&}a {\c&HAAFF91&}k{\c&HFFCFA5&}y{\c&HFFA5C4&}o{\c&HF69BFF&}u{\c&H9191FF&}m{\c&H87BFFF&}i {\c&H91F8FF&}S{\c&HAAFF91&}i{\c&HFFCFA5&}n{\c&HFFA5C4&}g{\c&HF69BFF&}! {\c&H9191FF&}S{\c&H87BFFF&}i{\c&H91F8FF&}n{\c&HAAFF91&}g{\c&HFFCFA5&}!
+Dialogue: 0,1:09:41.59,1:09:43.76,ED2 Eng BG,,0000,0000,0000,,{\be1}Your tears won't seem so bad
+Dialogue: 1,1:09:41.59,1:09:43.76,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HFFCFA5&}Y{\c&HFFA5C4&}o{\c&HF69BFF&}u{\c&H9191FF&}r {\c&H87BFFF&}t{\c&H91F8FF&}e{\c&HAAFF91&}a{\c&HFFCFA5&}r{\c&HFFA5C4&}s {\c&HF69BFF&}w{\c&H9191FF&}o{\c&H87BFFF&}n{\c&H91F8FF&}'{\c&HAAFF91&}t {\c&HFFCFA5&}s{\c&HFFA5C4&}e{\c&HF69BFF&}e{\c&H9191FF&}m {\c&H87BFFF&}s{\c&H91F8FF&}o {\c&HAAFF91&}b{\c&HFFCFA5&}a{\c&HFFA5C4&}d
+Dialogue: 0,1:09:41.59,1:09:43.76,ED2 Rom BG,,0000,0000,0000,,{\be1}namida pianishimo
+Dialogue: 1,1:09:41.59,1:09:43.76,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HFFA5C4&}n{\c&HF69BFF&}a{\c&H9191FF&}m{\c&H87BFFF&}i{\c&H91F8FF&}d{\c&HAAFF91&}a {\c&HFFCFA5&}p{\c&HFFA5C4&}i{\c&HF69BFF&}a{\c&H9191FF&}n{\c&H87BFFF&}i{\c&H91F8FF&}s{\c&HAAFF91&}h{\c&HFFCFA5&}i{\c&HFFA5C4&}m{\c&HF69BFF&}o
+Dialogue: 0,1:09:44.63,1:09:46.43,ED2 Eng BG,,0000,0000,0000,,{\be1}And we'll keep smiling together!
+Dialogue: 1,1:09:44.63,1:09:46.43,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HF69BFF&}A{\c&H9191FF&}n{\c&H87BFFF&}d {\c&H91F8FF&}w{\c&HAAFF91&}e{\c&HFFCFA5&}'{\c&HFFA5C4&}l{\c&HF69BFF&}l {\c&H9191FF&}k{\c&H87BFFF&}e{\c&H91F8FF&}e{\c&HAAFF91&}p {\c&HFFCFA5&}s{\c&HFFA5C4&}m{\c&HF69BFF&}i{\c&H9191FF&}l{\c&H87BFFF&}i{\c&H91F8FF&}n{\c&HAAFF91&}g {\c&HFFCFA5&}t{\c&HFFA5C4&}o{\c&HF69BFF&}g{\c&H9191FF&}e{\c&H87BFFF&}t{\c&H91F8FF&}h{\c&HAAFF91&}e{\c&HFFCFA5&}r{\c&HFFA5C4&}!
+Dialogue: 0,1:09:44.63,1:09:46.43,ED2 Rom BG,,0000,0000,0000,,{\be1}egao regaato!
+Dialogue: 1,1:09:44.63,1:09:46.43,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}e{\c&H87BFFF&}g{\c&H91F8FF&}a{\c&HAAFF91&}o {\c&HFFCFA5&}r{\c&HFFA5C4&}e{\c&HF69BFF&}g{\c&H9191FF&}a{\c&H87BFFF&}a{\c&H91F8FF&}t{\c&HAAFF91&}o{\c&HFFCFA5&}!
+Dialogue: 0,1:09:46.43,1:09:48.72,ED2 Eng BG,,0000,0000,0000,,{\be1}This song can't be played alone,
+Dialogue: 1,1:09:46.43,1:09:48.72,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HF69BFF&}T{\c&H9191FF&}h{\c&H87BFFF&}i{\c&H91F8FF&}s {\c&HAAFF91&}s{\c&HFFCFA5&}o{\c&HFFA5C4&}n{\c&HF69BFF&}g {\c&H9191FF&}c{\c&H87BFFF&}a{\c&H91F8FF&}n{\c&HAAFF91&}'{\c&HFFCFA5&}t {\c&HFFA5C4&}b{\c&HF69BFF&}e {\c&H9191FF&}p{\c&H87BFFF&}l{\c&H91F8FF&}a{\c&HAAFF91&}y{\c&HFFCFA5&}e{\c&HFFA5C4&}d {\c&HF69BFF&}a{\c&H9191FF&}l{\c&H87BFFF&}o{\c&H91F8FF&}n{\c&HAAFF91&}e{\c&HFFCFA5&},
+Dialogue: 0,1:09:46.43,1:09:48.72,ED2 Rom BG,,0000,0000,0000,,{\be1}hitori de wa narasenai
+Dialogue: 1,1:09:46.43,1:09:48.72,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HFFA5C4&}h{\c&HF69BFF&}i{\c&H9191FF&}t{\c&H87BFFF&}o{\c&H91F8FF&}r{\c&HAAFF91&}i {\c&HFFCFA5&}d{\c&HFFA5C4&}e {\c&HF69BFF&}w{\c&H9191FF&}a {\c&H87BFFF&}n{\c&H91F8FF&}a{\c&HAAFF91&}r{\c&HFFCFA5&}a{\c&HFFA5C4&}s{\c&HF69BFF&}e{\c&H9191FF&}n{\c&H87BFFF&}a{\c&H91F8FF&}i
+Dialogue: 0,1:09:48.72,1:09:51.72,ED2 Eng BG,,0000,0000,0000,,{\be1}But if we can find a riff of happy notes,
+Dialogue: 1,1:09:48.72,1:09:51.72,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HFFA5C4&}B{\c&HF69BFF&}u{\c&H9191FF&}t {\c&H87BFFF&}i{\c&H91F8FF&}f {\c&HAAFF91&}w{\c&HFFCFA5&}e {\c&HFFA5C4&}c{\c&HF69BFF&}a{\c&H9191FF&}n {\c&H87BFFF&}f{\c&H91F8FF&}i{\c&HAAFF91&}n{\c&HFFCFA5&}d {\c&HFFA5C4&}a {\c&HF69BFF&}r{\c&H9191FF&}i{\c&H87BFFF&}f{\c&H91F8FF&}f {\c&HAAFF91&}o{\c&HFFCFA5&}f {\c&HFFA5C4&}h{\c&HF69BFF&}a{\c&H9191FF&}p{\c&H87BFFF&}p{\c&H91F8FF&}y {\c&HAAFF91&}n{\c&HFFCFA5&}o{\c&HFFA5C4&}t{\c&HF69BFF&}e{\c&H9191FF&}s{\c&H87BFFF&},
+Dialogue: 0,1:09:48.72,1:09:51.72,ED2 Rom BG,,0000,0000,0000,,{\be1}genki no onpu tomo ni riff shitara
+Dialogue: 1,1:09:48.72,1:09:51.72,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HAAFF91&}g{\c&HFFCFA5&}e{\c&HFFA5C4&}n{\c&HF69BFF&}k{\c&H9191FF&}i {\c&H87BFFF&}n{\c&H91F8FF&}o {\c&HAAFF91&}o{\c&HFFCFA5&}n{\c&HFFA5C4&}p{\c&HF69BFF&}u {\c&H9191FF&}t{\c&H87BFFF&}o{\c&H91F8FF&}m{\c&HAAFF91&}o {\c&HFFCFA5&}n{\c&HFFA5C4&}i {\c&HF69BFF&}r{\c&H9191FF&}i{\c&H87BFFF&}f{\c&H91F8FF&}f {\c&HAAFF91&}s{\c&HFFCFA5&}h{\c&HFFA5C4&}i{\c&HF69BFF&}t{\c&H9191FF&}a{\c&H87BFFF&}r{\c&H91F8FF&}a
+Dialogue: 0,1:09:51.72,1:09:55.14,ED2 Eng BG,,0000,0000,0000,,{\be1}Then the crowd we draw will help
+Dialogue: 1,1:09:51.72,1:09:55.14,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}T{\c&HAAFF91&}h{\c&HFFCFA5&}e{\c&HFFA5C4&}n {\c&HF69BFF&}t{\c&H9191FF&}h{\c&H87BFFF&}e {\c&H91F8FF&}c{\c&HAAFF91&}r{\c&HFFCFA5&}o{\c&HFFA5C4&}w{\c&HF69BFF&}d {\c&H9191FF&}w{\c&H87BFFF&}e {\c&H91F8FF&}d{\c&HAAFF91&}r{\c&HFFCFA5&}a{\c&HFFA5C4&}w {\c&HF69BFF&}w{\c&H9191FF&}i{\c&H87BFFF&}l{\c&H91F8FF&}l {\c&HAAFF91&}h{\c&HFFCFA5&}e{\c&HFFA5C4&}l{\c&HF69BFF&}p
+Dialogue: 0,1:09:51.72,1:09:55.14,ED2 Rom BG,,0000,0000,0000,,{\be1}ooiri manin de shirazu ni kokoro
+Dialogue: 1,1:09:51.72,1:09:55.14,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HAAFF91&}o{\c&HFFCFA5&}o{\c&HFFA5C4&}i{\c&HF69BFF&}r{\c&H9191FF&}i {\c&H87BFFF&}m{\c&H91F8FF&}a{\c&HAAFF91&}n{\c&HFFCFA5&}i{\c&HFFA5C4&}n {\c&HF69BFF&}d{\c&H9191FF&}e {\c&H87BFFF&}s{\c&H91F8FF&}h{\c&HAAFF91&}i{\c&HFFCFA5&}r{\c&HFFA5C4&}a{\c&HF69BFF&}z{\c&H9191FF&}u {\c&H87BFFF&}n{\c&H91F8FF&}i {\c&HAAFF91&}k{\c&HFFCFA5&}o{\c&HFFA5C4&}k{\c&HF69BFF&}o{\c&H9191FF&}r{\c&H87BFFF&}o
+Dialogue: 0,1:09:55.14,1:09:57.15,ED2 Eng BG,,0000,0000,0000,,{\be1}Re-Sharp! Sharp! Sharpen your heart!
+Dialogue: 1,1:09:55.14,1:09:57.15,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}R{\c&H87BFFF&}e{\c&H91F8FF&}-{\c&HAAFF91&}S{\c&HFFCFA5&}h{\c&HFFA5C4&}a{\c&HF69BFF&}r{\c&H9191FF&}p{\c&H87BFFF&}! {\c&H91F8FF&}S{\c&HAAFF91&}h{\c&HFFCFA5&}a{\c&HFFA5C4&}r{\c&HF69BFF&}p{\c&H9191FF&}! {\c&H87BFFF&}S{\c&H91F8FF&}h{\c&HAAFF91&}a{\c&HFFCFA5&}r{\c&HFFA5C4&}p{\c&HF69BFF&}e{\c&H9191FF&}n {\c&H87BFFF&}y{\c&H91F8FF&}o{\c&HAAFF91&}u{\c&HFFCFA5&}r {\c&HFFA5C4&}h{\c&HF69BFF&}e{\c&H9191FF&}a{\c&H87BFFF&}r{\c&H91F8FF&}t{\c&HAAFF91&}!
+Dialogue: 0,1:09:55.14,1:09:57.15,ED2 Rom BG,,0000,0000,0000,,{\be1}shaapu! shaapu! shaapu!
+Dialogue: 1,1:09:55.14,1:09:57.15,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}s{\c&HAAFF91&}h{\c&HFFCFA5&}a{\c&HFFA5C4&}a{\c&HF69BFF&}p{\c&H9191FF&}u{\c&H87BFFF&}! {\c&H91F8FF&}s{\c&HAAFF91&}h{\c&HFFCFA5&}a{\c&HFFA5C4&}a{\c&HF69BFF&}p{\c&H9191FF&}u{\c&H87BFFF&}! {\c&H91F8FF&}s{\c&HAAFF91&}h{\c&HFFCFA5&}a{\c&HFFA5C4&}a{\c&HF69BFF&}p{\c&H9191FF&}u{\c&H87BFFF&}!
+Dialogue: 0,1:09:57.52,1:10:00.52,ED2 Eng BG,,0000,0000,0000,,{\be1}So look ahead (Smile! Suite Precure{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:09:57.52,1:10:00.52,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HFFCFA5&}S{\c&HFFA5C4&}o {\c&HF69BFF&}l{\c&H9191FF&}o{\c&H87BFFF&}o{\c&H91F8FF&}k {\c&HAAFF91&}a{\c&HFFCFA5&}h{\c&HFFA5C4&}e{\c&HF69BFF&}a{\c&H9191FF&}d {\c&H87BFFF&}({\c&H91F8FF&}S{\c&HAAFF91&}m{\c&HFFCFA5&}i{\c&HFFA5C4&}l{\c&HF69BFF&}e{\c&H9191FF&}! {\c&H87BFFF&}S{\c&H91F8FF&}u{\c&HAAFF91&}i{\c&HFFCFA5&}t{\c&HFFA5C4&}e {\c&HF69BFF&}P{\c&H9191FF&}r{\c&H87BFFF&}e{\c&H91F8FF&}c{\c&HAAFF91&}u{\c&HFFCFA5&}r{\c&HFFA5C4&}e{\c&HF69BFF&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&H9191FF&})
+Dialogue: 0,1:09:57.52,1:10:00.52,ED2 Rom BG,,0000,0000,0000,,{\be1}maemuite (Smile! suiito purikyua{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:09:57.52,1:10:00.52,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}m{\c&HAAFF91&}a{\c&HFFCFA5&}e{\c&HFFA5C4&}m{\c&HF69BFF&}u{\c&H9191FF&}i{\c&H87BFFF&}t{\c&H91F8FF&}e {\c&HAAFF91&}({\c&HFFCFA5&}S{\c&HFFA5C4&}m{\c&HF69BFF&}i{\c&H9191FF&}l{\c&H87BFFF&}e{\c&H91F8FF&}! {\c&HAAFF91&}s{\c&HFFCFA5&}u{\c&HFFA5C4&}i{\c&HF69BFF&}i{\c&H9191FF&}t{\c&H87BFFF&}o {\c&H91F8FF&}p{\c&HAAFF91&}u{\c&HFFCFA5&}r{\c&HFFA5C4&}i{\c&HF69BFF&}k{\c&H9191FF&}y{\c&H87BFFF&}u{\c&H91F8FF&}a{\c&HAAFF91&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&HFFCFA5&})
+Dialogue: 0,1:10:00.52,1:10:03.65,ED2 Eng BG,,0000,0000,0000,,{\be1}Keep moving forward (Skip! Suite Precure{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:10:00.52,1:10:03.65,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}K{\c&H91F8FF&}e{\c&HAAFF91&}e{\c&HFFCFA5&}p {\c&HFFA5C4&}m{\c&HF69BFF&}o{\c&H9191FF&}v{\c&H87BFFF&}i{\c&H91F8FF&}n{\c&HAAFF91&}g {\c&HFFCFA5&}f{\c&HFFA5C4&}o{\c&HF69BFF&}r{\c&H9191FF&}w{\c&H87BFFF&}a{\c&H91F8FF&}r{\c&HAAFF91&}d {\c&HFFCFA5&}({\c&HFFA5C4&}S{\c&HF69BFF&}k{\c&H9191FF&}i{\c&H87BFFF&}p{\c&H91F8FF&}! {\c&HAAFF91&}S{\c&HFFCFA5&}u{\c&HFFA5C4&}i{\c&HF69BFF&}t{\c&H9191FF&}e {\c&H87BFFF&}P{\c&H91F8FF&}r{\c&HAAFF91&}e{\c&HFFCFA5&}c{\c&HFFA5C4&}u{\c&HF69BFF&}r{\c&H9191FF&}e{\c&H87BFFF&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&H91F8FF&})
+Dialogue: 0,1:10:00.52,1:10:03.65,ED2 Rom BG,,0000,0000,0000,,{\be1}arukidasou (Skip! suiito purikyua{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:10:00.52,1:10:03.65,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HFFA5C4&}a{\c&HF69BFF&}r{\c&H9191FF&}u{\c&H87BFFF&}k{\c&H91F8FF&}i{\c&HAAFF91&}d{\c&HFFCFA5&}a{\c&HFFA5C4&}s{\c&HF69BFF&}o{\c&H9191FF&}u {\c&H87BFFF&}({\c&H91F8FF&}S{\c&HAAFF91&}k{\c&HFFCFA5&}i{\c&HFFA5C4&}p{\c&HF69BFF&}! {\c&H9191FF&}s{\c&H87BFFF&}u{\c&H91F8FF&}i{\c&HAAFF91&}i{\c&HFFCFA5&}t{\c&HFFA5C4&}o {\c&HF69BFF&}p{\c&H9191FF&}u{\c&H87BFFF&}r{\c&H91F8FF&}i{\c&HAAFF91&}k{\c&HFFCFA5&}y{\c&HFFA5C4&}u{\c&HF69BFF&}a{\c&H9191FF&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&H87BFFF&})
+Dialogue: 0,1:10:03.65,1:10:10.03,ED2 Eng BG,,0000,0000,0000,,{\be1}In these resolute eyes lies a loving idol
+Dialogue: 1,1:10:03.65,1:10:10.03,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HAAFF91&}I{\c&HFFCFA5&}n {\c&HFFA5C4&}t{\c&HF69BFF&}h{\c&H9191FF&}e{\c&H87BFFF&}s{\c&H91F8FF&}e {\c&HAAFF91&}r{\c&HFFCFA5&}e{\c&HFFA5C4&}s{\c&HF69BFF&}o{\c&H9191FF&}l{\c&H87BFFF&}u{\c&H91F8FF&}t{\c&HAAFF91&}e {\c&HFFCFA5&}e{\c&HFFA5C4&}y{\c&HF69BFF&}e{\c&H9191FF&}s {\c&H87BFFF&}l{\c&H91F8FF&}i{\c&HAAFF91&}e{\c&HFFCFA5&}s {\c&HFFA5C4&}a {\c&HF69BFF&}l{\c&H9191FF&}o{\c&H87BFFF&}v{\c&H91F8FF&}i{\c&HAAFF91&}n{\c&HFFCFA5&}g {\c&HFFA5C4&}i{\c&HF69BFF&}d{\c&H9191FF&}o{\c&H87BFFF&}l
+Dialogue: 0,1:10:03.65,1:10:10.03,ED2 Rom BG,,0000,0000,0000,,{\be1}kujikenai sono hitomi ni ai yadoru aidoru{\fnspcstar\fs66\fscx110\b1}☆
+Dialogue: 1,1:10:03.65,1:10:10.03,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}k{\c&HAAFF91&}u{\c&HFFCFA5&}j{\c&HFFA5C4&}i{\c&HF69BFF&}k{\c&H9191FF&}e{\c&H87BFFF&}n{\c&H91F8FF&}a{\c&HAAFF91&}i {\c&HFFCFA5&}s{\c&HFFA5C4&}o{\c&HF69BFF&}n{\c&H9191FF&}o {\c&H87BFFF&}h{\c&H91F8FF&}i{\c&HAAFF91&}t{\c&HFFCFA5&}o{\c&HFFA5C4&}m{\c&HF69BFF&}i {\c&H9191FF&}n{\c&H87BFFF&}i {\c&H91F8FF&}a{\c&HAAFF91&}i {\c&HFFCFA5&}y{\c&HFFA5C4&}a{\c&HF69BFF&}d{\c&H9191FF&}o{\c&H87BFFF&}r{\c&H91F8FF&}u {\c&HAAFF91&}a{\c&HFFCFA5&}i{\c&HFFA5C4&}d{\c&HF69BFF&}o{\c&H9191FF&}r{\c&H87BFFF&}u{\c&H91F8FF&}{\fnspcstar\fs66\fscx110\b1}☆
+Dialogue: 0,1:10:10.03,1:10:13.83,ED2 Eng BG,,0000,0000,0000,,{\be1}Ding dong! The prism of notes shines like a
+Dialogue: 1,1:10:10.03,1:10:13.83,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}D{\c&HAAFF91&}i{\c&HFFCFA5&}n{\c&HFFA5C4&}g {\c&HF69BFF&}d{\c&H9191FF&}o{\c&H87BFFF&}n{\c&H91F8FF&}g{\c&HAAFF91&}! {\c&HFFCFA5&}T{\c&HFFA5C4&}h{\c&HF69BFF&}e {\c&H9191FF&}p{\c&H87BFFF&}r{\c&H91F8FF&}i{\c&HAAFF91&}s{\c&HFFCFA5&}m {\c&HFFA5C4&}o{\c&HF69BFF&}f {\c&H9191FF&}n{\c&H87BFFF&}o{\c&H91F8FF&}t{\c&HAAFF91&}e{\c&HFFCFA5&}s {\c&HFFA5C4&}s{\c&HF69BFF&}h{\c&H9191FF&}i{\c&H87BFFF&}n{\c&H91F8FF&}e{\c&HAAFF91&}s {\c&HFFCFA5&}l{\c&HFFA5C4&}i{\c&HF69BFF&}k{\c&H9191FF&}e {\c&H87BFFF&}a
+Dialogue: 0,1:10:10.03,1:10:13.83,ED2 Rom BG,,0000,0000,0000,,{\be1}Ding Dong nanairo neiro hikaru
+Dialogue: 1,1:10:10.03,1:10:13.83,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HAAFF91&}D{\c&HFFCFA5&}i{\c&HFFA5C4&}n{\c&HF69BFF&}g {\c&H9191FF&}D{\c&H87BFFF&}o{\c&H91F8FF&}n{\c&HAAFF91&}g {\c&HFFCFA5&}n{\c&HFFA5C4&}a{\c&HF69BFF&}n{\c&H9191FF&}a{\c&H87BFFF&}i{\c&H91F8FF&}r{\c&HAAFF91&}o {\c&HFFCFA5&}n{\c&HFFA5C4&}e{\c&HF69BFF&}i{\c&H9191FF&}r{\c&H87BFFF&}o {\c&H91F8FF&}h{\c&HAAFF91&}i{\c&HFFCFA5&}k{\c&HFFA5C4&}a{\c&HF69BFF&}r{\c&H9191FF&}u
+Dialogue: 0,1:10:13.83,1:10:16.42,ED2 Eng BG,,0000,0000,0000,,{\be1}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0} Rainbow of Hope {\fnspcnote\fs60\b1}#
+Dialogue: 1,1:10:13.83,1:10:16.42,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0} {\c&HAAFF91&}R{\c&HFFCFA5&}a{\c&HFFA5C4&}i{\c&HF69BFF&}n{\c&H9191FF&}b{\c&H87BFFF&}o{\c&H91F8FF&}w {\c&HAAFF91&}o{\c&HFFCFA5&}f {\c&HFFA5C4&}H{\c&HF69BFF&}o{\c&H9191FF&}p{\c&H87BFFF&}e {\c&H91F8FF&}{\fnspcnote\fs60\b1}#
+Dialogue: 0,1:10:13.83,1:10:16.42,ED2 Rom BG,,0000,0000,0000,,{\be1}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0}kibou reinbou{\fnspcnote\fs60\b1}#
+Dialogue: 1,1:10:13.83,1:10:16.42,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0}{\c&H91F8FF&}k{\c&HAAFF91&}i{\c&HFFCFA5&}b{\c&HFFA5C4&}o{\c&HF69BFF&}u {\c&H9191FF&}r{\c&H87BFFF&}e{\c&H91F8FF&}i{\c&HAAFF91&}n{\c&HFFCFA5&}b{\c&HFFA5C4&}o{\c&HF69BFF&}u{\c&H9191FF&}{\fnspcnote\fs60\b1}#
+Dialogue: 0,1:10:16.42,1:10:19.29,ED2 Eng BG,,0000,0000,0000,,{\be1}And I know when tomorrow comes,
+Dialogue: 1,1:10:16.42,1:10:19.29,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HAAFF91&}A{\c&HFFCFA5&}n{\c&HFFA5C4&}d {\c&HF69BFF&}I {\c&H9191FF&}k{\c&H87BFFF&}n{\c&H91F8FF&}o{\c&HAAFF91&}w {\c&HFFCFA5&}w{\c&HFFA5C4&}h{\c&HF69BFF&}e{\c&H9191FF&}n {\c&H87BFFF&}t{\c&H91F8FF&}o{\c&HAAFF91&}m{\c&HFFCFA5&}o{\c&HFFA5C4&}r{\c&HF69BFF&}r{\c&H9191FF&}o{\c&H87BFFF&}w {\c&H91F8FF&}c{\c&HAAFF91&}o{\c&HFFCFA5&}m{\c&HFFA5C4&}e{\c&HF69BFF&}s{\c&H9191FF&},
+Dialogue: 0,1:10:16.42,1:10:19.29,ED2 Rom BG,,0000,0000,0000,,{\be1}zettai! asu mo waratteru!
+Dialogue: 1,1:10:16.42,1:10:19.29,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}z{\c&H91F8FF&}e{\c&HAAFF91&}t{\c&HFFCFA5&}t{\c&HFFA5C4&}a{\c&HF69BFF&}i{\c&H9191FF&}! {\c&H87BFFF&}a{\c&H91F8FF&}s{\c&HAAFF91&}u {\c&HFFCFA5&}m{\c&HFFA5C4&}o {\c&HF69BFF&}w{\c&H9191FF&}a{\c&H87BFFF&}r{\c&H91F8FF&}a{\c&HAAFF91&}t{\c&HFFCFA5&}t{\c&HFFA5C4&}e{\c&HF69BFF&}r{\c&H9191FF&}u{\c&H87BFFF&}!
+Dialogue: 0,1:10:19.29,1:10:21.46,ED2 Eng BG,,0000,0000,0000,,{\be1}We'll all be laughing together!
+Dialogue: 1,1:10:19.29,1:10:21.46,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}W{\c&H91F8FF&}e{\c&HAAFF91&}'{\c&HFFCFA5&}l{\c&HFFA5C4&}l {\c&HF69BFF&}a{\c&H9191FF&}l{\c&H87BFFF&}l {\c&H91F8FF&}b{\c&HAAFF91&}e {\c&HFFCFA5&}l{\c&HFFA5C4&}a{\c&HF69BFF&}u{\c&H9191FF&}g{\c&H87BFFF&}h{\c&H91F8FF&}i{\c&HAAFF91&}n{\c&HFFCFA5&}g {\c&HFFA5C4&}t{\c&HF69BFF&}o{\c&H9191FF&}g{\c&H87BFFF&}e{\c&H91F8FF&}t{\c&HAAFF91&}h{\c&HFFCFA5&}e{\c&HFFA5C4&}r{\c&HF69BFF&}!
+Dialogue: 0,1:10:19.29,1:10:21.46,ED2 Rom BG,,0000,0000,0000,,{\be1}minna issho ni!
+Dialogue: 1,1:10:19.29,1:10:21.46,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}m{\c&HAAFF91&}i{\c&HFFCFA5&}n{\c&HFFA5C4&}n{\c&HF69BFF&}a {\c&H9191FF&}i{\c&H87BFFF&}s{\c&H91F8FF&}s{\c&HAAFF91&}h{\c&HFFCFA5&}o {\c&HFFA5C4&}n{\c&HF69BFF&}i{\c&H9191FF&}!
+Dialogue: 0,1:10:21.46,1:10:24.51,ED2 Eng BG,,0000,0000,0000,,{\be1}So hold your head high (Friends! Suite Precure{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:10:21.46,1:10:24.51,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}S{\c&H87BFFF&}o {\c&H91F8FF&}h{\c&HAAFF91&}o{\c&HFFCFA5&}l{\c&HFFA5C4&}d {\c&HF69BFF&}y{\c&H9191FF&}o{\c&H87BFFF&}u{\c&H91F8FF&}r {\c&HAAFF91&}h{\c&HFFCFA5&}e{\c&HFFA5C4&}a{\c&HF69BFF&}d {\c&H9191FF&}h{\c&H87BFFF&}i{\c&H91F8FF&}g{\c&HAAFF91&}h {\c&HFFCFA5&}({\c&HFFA5C4&}F{\c&HF69BFF&}r{\c&H9191FF&}i{\c&H87BFFF&}e{\c&H91F8FF&}n{\c&HAAFF91&}d{\c&HFFCFA5&}s{\c&HFFA5C4&}! {\c&HF69BFF&}S{\c&H9191FF&}u{\c&H87BFFF&}i{\c&H91F8FF&}t{\c&HAAFF91&}e {\c&HFFCFA5&}P{\c&HFFA5C4&}r{\c&HF69BFF&}e{\c&H9191FF&}c{\c&H87BFFF&}u{\c&H91F8FF&}r{\c&HAAFF91&}e{\c&HFFCFA5&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&HFFA5C4&})
+Dialogue: 0,1:10:21.46,1:10:24.51,ED2 Rom BG,,0000,0000,0000,,{\be1}sora miage (Friends! suiito purikyua{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:10:21.46,1:10:24.51,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}s{\c&H91F8FF&}o{\c&HAAFF91&}r{\c&HFFCFA5&}a {\c&HFFA5C4&}m{\c&HF69BFF&}i{\c&H9191FF&}a{\c&H87BFFF&}g{\c&H91F8FF&}e {\c&HAAFF91&}({\c&HFFCFA5&}F{\c&HFFA5C4&}r{\c&HF69BFF&}i{\c&H9191FF&}e{\c&H87BFFF&}n{\c&H91F8FF&}d{\c&HAAFF91&}s{\c&HFFCFA5&}! {\c&HFFA5C4&}s{\c&HF69BFF&}u{\c&H9191FF&}i{\c&H87BFFF&}i{\c&H91F8FF&}t{\c&HAAFF91&}o {\c&HFFCFA5&}p{\c&HFFA5C4&}u{\c&HF69BFF&}r{\c&H9191FF&}i{\c&H87BFFF&}k{\c&H91F8FF&}y{\c&HAAFF91&}u{\c&HFFCFA5&}a{\c&HFFA5C4&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&HF69BFF&})
+Dialogue: 0,1:10:24.51,1:10:27.55,ED2 Eng BG,,0000,0000,0000,,{\be1}Walk hand in hand (Team! Suite Precure{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:10:24.51,1:10:27.55,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HF69BFF&}W{\c&H9191FF&}a{\c&H87BFFF&}l{\c&H91F8FF&}k {\c&HAAFF91&}h{\c&HFFCFA5&}a{\c&HFFA5C4&}n{\c&HF69BFF&}d {\c&H9191FF&}i{\c&H87BFFF&}n {\c&H91F8FF&}h{\c&HAAFF91&}a{\c&HFFCFA5&}n{\c&HFFA5C4&}d {\c&HF69BFF&}({\c&H9191FF&}T{\c&H87BFFF&}e{\c&H91F8FF&}a{\c&HAAFF91&}m{\c&HFFCFA5&}! {\c&HFFA5C4&}S{\c&HF69BFF&}u{\c&H9191FF&}i{\c&H87BFFF&}t{\c&H91F8FF&}e {\c&HAAFF91&}P{\c&HFFCFA5&}r{\c&HFFA5C4&}e{\c&HF69BFF&}c{\c&H9191FF&}u{\c&H87BFFF&}r{\c&H91F8FF&}e{\c&HAAFF91&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&HFFCFA5&})
+Dialogue: 0,1:10:24.51,1:10:27.55,ED2 Rom BG,,0000,0000,0000,,{\be1}te wo tsunagou (Team! suiito purikyua{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76})
+Dialogue: 1,1:10:24.51,1:10:27.55,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}t{\c&H87BFFF&}e {\c&H91F8FF&}w{\c&HAAFF91&}o {\c&HFFCFA5&}t{\c&HFFA5C4&}s{\c&HF69BFF&}u{\c&H9191FF&}n{\c&H87BFFF&}a{\c&H91F8FF&}g{\c&HAAFF91&}o{\c&HFFCFA5&}u {\c&HFFA5C4&}({\c&HF69BFF&}T{\c&H9191FF&}e{\c&H87BFFF&}a{\c&H91F8FF&}m{\c&HAAFF91&}! {\c&HFFCFA5&}s{\c&HFFA5C4&}u{\c&HF69BFF&}i{\c&H9191FF&}i{\c&H87BFFF&}t{\c&H91F8FF&}o {\c&HAAFF91&}p{\c&HFFCFA5&}u{\c&HFFA5C4&}r{\c&HF69BFF&}i{\c&H9191FF&}k{\c&H87BFFF&}y{\c&H91F8FF&}u{\c&HAAFF91&}a{\c&HFFCFA5&}{\fnspcnote\fs56}♪{\fnClearfaceGothic LT Roman\fs76}{\c&HFFA5C4&})
+Dialogue: 0,1:10:27.55,1:10:30.68,ED2 Eng BG,,0000,0000,0000,,{\be1}If we play that I Note of love together,
+Dialogue: 1,1:10:27.55,1:10:30.68,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HFFA5C4&}I{\c&HF69BFF&}f {\c&H9191FF&}w{\c&H87BFFF&}e {\c&H91F8FF&}p{\c&HAAFF91&}l{\c&HFFCFA5&}a{\c&HFFA5C4&}y {\c&HF69BFF&}t{\c&H9191FF&}h{\c&H87BFFF&}a{\c&H91F8FF&}t {\c&HAAFF91&}I {\c&HFFCFA5&}N{\c&HFFA5C4&}o{\c&HF69BFF&}t{\c&H9191FF&}e {\c&H87BFFF&}o{\c&H91F8FF&}f {\c&HAAFF91&}l{\c&HFFCFA5&}o{\c&HFFA5C4&}v{\c&HF69BFF&}e {\c&H9191FF&}t{\c&H87BFFF&}o{\c&H91F8FF&}g{\c&HAAFF91&}e{\c&HFFCFA5&}t{\c&HFFA5C4&}h{\c&HF69BFF&}e{\c&H9191FF&}r{\c&H87BFFF&},
+Dialogue: 0,1:10:27.55,1:10:30.68,ED2 Rom BG,,0000,0000,0000,,{\be1}I NOTE (ai no oto) wo kanadeai
+Dialogue: 1,1:10:27.55,1:10:30.68,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HF69BFF&}I {\c&H9191FF&}N{\c&H87BFFF&}O{\c&H91F8FF&}T{\c&HAAFF91&}E {\c&HFFCFA5&}({\c&HFFA5C4&}a{\c&HF69BFF&}i {\c&H9191FF&}n{\c&H87BFFF&}o {\c&H91F8FF&}o{\c&HAAFF91&}t{\c&HFFCFA5&}o{\c&HFFA5C4&}) {\c&HF69BFF&}w{\c&H9191FF&}o {\c&H87BFFF&}k{\c&H91F8FF&}a{\c&HAAFF91&}n{\c&HFFCFA5&}a{\c&HFFA5C4&}d{\c&HF69BFF&}e{\c&H9191FF&}a{\c&H87BFFF&}i
+Dialogue: 0,1:10:30.68,1:10:34.06,ED2 Eng BG,,0000,0000,0000,,{\be1}We'll be charged with peace and love!
+Dialogue: 1,1:10:30.68,1:10:34.06,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}W{\c&HAAFF91&}e{\c&HFFCFA5&}'{\c&HFFA5C4&}l{\c&HF69BFF&}l {\c&H9191FF&}b{\c&H87BFFF&}e {\c&H91F8FF&}c{\c&HAAFF91&}h{\c&HFFCFA5&}a{\c&HFFA5C4&}r{\c&HF69BFF&}g{\c&H9191FF&}e{\c&H87BFFF&}d {\c&H91F8FF&}w{\c&HAAFF91&}i{\c&HFFCFA5&}t{\c&HFFA5C4&}h {\c&HF69BFF&}p{\c&H9191FF&}e{\c&H87BFFF&}a{\c&H91F8FF&}c{\c&HAAFF91&}e {\c&HFFCFA5&}a{\c&HFFA5C4&}n{\c&HF69BFF&}d {\c&H9191FF&}l{\c&H87BFFF&}o{\c&H91F8FF&}v{\c&HAAFF91&}e{\c&HFFCFA5&}!
+Dialogue: 0,1:10:30.68,1:10:34.06,ED2 Rom BG,,0000,0000,0000,,{\be1}kiai! waki ai{\fnspcnote\fs56}↑{\fnClearfaceGothic LT Roman\fs76} ai{\fnspcnote\fs56}↑
+Dialogue: 1,1:10:30.68,1:10:34.06,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}k{\c&HAAFF91&}i{\c&HFFCFA5&}a{\c&HFFA5C4&}i{\c&HF69BFF&}! {\c&H9191FF&}w{\c&H87BFFF&}a{\c&H91F8FF&}k{\c&HAAFF91&}i {\c&HFFCFA5&}a{\c&HFFA5C4&}i{\c&HF69BFF&}{\fnspcnote\fs56}↑{\fnClearfaceGothic LT Roman\fs76} {\c&H9191FF&}a{\c&H87BFFF&}i{\c&H91F8FF&}{\fnspcnote\fs56}↑
+Dialogue: 0,1:10:34.31,1:10:37.81,ED2 Eng BG,,0000,0000,0000,,{\be1}Ding dong! The prism of notes makes a beautiful
+Dialogue: 1,1:10:34.31,1:10:37.81,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HFFA5C4&}D{\c&HF69BFF&}i{\c&H9191FF&}n{\c&H87BFFF&}g {\c&H91F8FF&}d{\c&HAAFF91&}o{\c&HFFCFA5&}n{\c&HFFA5C4&}g{\c&HF69BFF&}! {\c&H9191FF&}T{\c&H87BFFF&}h{\c&H91F8FF&}e {\c&HAAFF91&}p{\c&HFFCFA5&}r{\c&HFFA5C4&}i{\c&HF69BFF&}s{\c&H9191FF&}m {\c&H87BFFF&}o{\c&H91F8FF&}f {\c&HAAFF91&}n{\c&HFFCFA5&}o{\c&HFFA5C4&}t{\c&HF69BFF&}e{\c&H9191FF&}s {\c&H87BFFF&}m{\c&H91F8FF&}a{\c&HAAFF91&}k{\c&HFFCFA5&}e{\c&HFFA5C4&}s {\c&HF69BFF&}a {\c&H9191FF&}b{\c&H87BFFF&}e{\c&H91F8FF&}a{\c&HAAFF91&}u{\c&HFFCFA5&}t{\c&HFFA5C4&}i{\c&HF69BFF&}f{\c&H9191FF&}u{\c&H87BFFF&}l
+Dialogue: 0,1:10:34.31,1:10:37.81,ED2 Rom BG,,0000,0000,0000,,{\be1}Ding Dong nanairo neiro kirei
+Dialogue: 1,1:10:34.31,1:10:37.81,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HAAFF91&}D{\c&HFFCFA5&}i{\c&HFFA5C4&}n{\c&HF69BFF&}g {\c&H9191FF&}D{\c&H87BFFF&}o{\c&H91F8FF&}n{\c&HAAFF91&}g {\c&HFFCFA5&}n{\c&HFFA5C4&}a{\c&HF69BFF&}n{\c&H9191FF&}a{\c&H87BFFF&}i{\c&H91F8FF&}r{\c&HAAFF91&}o {\c&HFFCFA5&}n{\c&HFFA5C4&}e{\c&HF69BFF&}i{\c&H9191FF&}r{\c&H87BFFF&}o {\c&H91F8FF&}k{\c&HAAFF91&}i{\c&HFFCFA5&}r{\c&HFFA5C4&}e{\c&HF69BFF&}i
+Dialogue: 0,1:10:37.81,1:10:40.27,ED2 Eng BG,,0000,0000,0000,,{\be1}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0} Rainbow of Hope {\fnspcnote\fs60\b1}#
+Dialogue: 1,1:10:37.81,1:10:40.27,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H91F8FF&}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0} {\c&HAAFF91&}R{\c&HFFCFA5&}a{\c&HFFA5C4&}i{\c&HF69BFF&}n{\c&H9191FF&}b{\c&H87BFFF&}o{\c&H91F8FF&}w {\c&HAAFF91&}o{\c&HFFCFA5&}f{\c&HFFA5C4&} {\c&HFFA5C4&}H{\c&HF69BFF&}o{\c&H9191FF&}p{\c&H87BFFF&}e {\c&H91F8FF&}{\fnspcnote\fs60\b1}#
+Dialogue: 0,1:10:37.81,1:10:40.27,ED2 Rom BG,,0000,0000,0000,,{\be1}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0}kibou reinbou{\fnspcnote\fs60\b1}#
+Dialogue: 1,1:10:37.81,1:10:40.27,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}{\fnspcnote\fs60\b1}#{\fnClearfaceGothic LT Roman\fs76\b0}{\c&H87BFFF&}k{\c&H91F8FF&}i{\c&HAAFF91&}b{\c&HFFCFA5&}o{\c&HFFA5C4&}u {\c&HF69BFF&}r{\c&H9191FF&}e{\c&H87BFFF&}i{\c&H91F8FF&}n{\c&HAAFF91&}b{\c&HFFCFA5&}o{\c&HFFA5C4&}u{\c&HF69BFF&}{\fnspcnote\fs60\b1}#
+Dialogue: 0,1:10:40.27,1:10:43.23,ED2 Eng BG,,0000,0000,0000,,{\be1}The orchestra that connects our hearts
+Dialogue: 1,1:10:40.27,1:10:43.23,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&HAAFF91&}T{\c&HFFCFA5&}h{\c&HFFA5C4&}e {\c&HF69BFF&}o{\c&H9191FF&}r{\c&H87BFFF&}c{\c&H91F8FF&}h{\c&HAAFF91&}e{\c&HFFCFA5&}s{\c&HFFA5C4&}t{\c&HF69BFF&}r{\c&H9191FF&}a {\c&H87BFFF&}t{\c&H91F8FF&}h{\c&HAAFF91&}a{\c&HFFCFA5&}t {\c&HFFA5C4&}c{\c&HF69BFF&}o{\c&H9191FF&}n{\c&H87BFFF&}n{\c&H91F8FF&}e{\c&HAAFF91&}c{\c&HFFCFA5&}t{\c&HFFA5C4&}s {\c&HF69BFF&}o{\c&H9191FF&}u{\c&H87BFFF&}r {\c&H91F8FF&}h{\c&HAAFF91&}e{\c&HFFCFA5&}a{\c&HFFA5C4&}r{\c&HF69BFF&}t{\c&H9191FF&}s
+Dialogue: 0,1:10:40.27,1:10:43.23,ED2 Rom BG,,0000,0000,0000,,{\be1}makenai! kokoro ni hibikiau!
+Dialogue: 1,1:10:40.27,1:10:43.23,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&H9191FF&}m{\c&H87BFFF&}a{\c&H91F8FF&}k{\c&HAAFF91&}e{\c&HFFCFA5&}n{\c&HFFA5C4&}a{\c&HF69BFF&}i{\c&H9191FF&}! {\c&H87BFFF&}k{\c&H91F8FF&}o{\c&HAAFF91&}k{\c&HFFCFA5&}o{\c&HFFA5C4&}r{\c&HF69BFF&}o {\c&H9191FF&}n{\c&H87BFFF&}i {\c&H91F8FF&}h{\c&HAAFF91&}i{\c&HFFCFA5&}b{\c&HFFA5C4&}i{\c&HF69BFF&}k{\c&H9191FF&}i{\c&H87BFFF&}a{\c&H91F8FF&}u{\c&HAAFF91&}!
+Dialogue: 0,1:10:43.23,1:10:45.98,ED2 Eng BG,,0000,0000,0000,,{\be1}Is invincible! Precure{\fnspcnote\fs56}♪
+Dialogue: 1,1:10:43.23,1:10:45.98,ED2 Eng,,0000,0000,0000,,{\blur0.5}{\c&H87BFFF&}I{\c&H91F8FF&}s {\c&HAAFF91&}i{\c&HFFCFA5&}n{\c&HFFA5C4&}v{\c&HF69BFF&}i{\c&H9191FF&}n{\c&H87BFFF&}c{\c&H91F8FF&}i{\c&HAAFF91&}b{\c&HFFCFA5&}l{\c&HFFA5C4&}e{\c&HF69BFF&}! {\c&H9191FF&}P{\c&H87BFFF&}r{\c&H91F8FF&}e{\c&HAAFF91&}c{\c&HFFCFA5&}u{\c&HFFA5C4&}r{\c&HF69BFF&}e{\c&H9191FF&}{\fnspcnote\fs56}♪
+Dialogue: 0,1:10:43.23,1:10:45.98,ED2 Rom BG,,0000,0000,0000,,{\be1}ookesutora purikyua{\fnspcnote\fs56}♪
+Dialogue: 1,1:10:43.23,1:10:45.98,ED2 Rom,,0000,0000,0000,,{\blur0.5}{\c&HFFCFA5&}o{\c&HFFA5C4&}o{\c&HF69BFF&}k{\c&H9191FF&}e{\c&H87BFFF&}s{\c&H91F8FF&}u{\c&HAAFF91&}t{\c&HFFCFA5&}o{\c&HFFA5C4&}r{\c&HF69BFF&}a {\c&H9191FF&}p{\c&H87BFFF&}u{\c&H91F8FF&}r{\c&HAAFF91&}i{\c&HFFCFA5&}k{\c&HFFA5C4&}y{\c&HF69BFF&}u{\c&H9191FF&}a{\c&H87BFFF&}{\fnspcnote\fs56}♪
+Dialogue: 0,1:10:43.23,1:10:50.23,TS End,,0000,0000,0000,,{\q2\be1\blur4\pos(1430,673)\bord3\shad0}The End
+Dialogue: 1,1:10:43.23,1:10:50.23,TS End,,0000,0000,0000,,{\q2\blur0.5\pos(1430,673)}The End
+

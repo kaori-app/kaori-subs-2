@@ -1,0 +1,551 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 460
+YCbCr Matrix: TV.601
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+Language: en_US
+Video File: source/ova.mkv
+Audio File: source/ova.mkv
+Title: Radio City Fantasy
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,25,&H00FFFFFF,&H000000FF,&H00202020,&H7F202020,-1,0,0,0,100,100,0,0,1,3,0,2,20,20,20,1
+Style: Sign,Arial,25,&H00DAFFA5,&H000000FF,&H00202020,&H7F202020,-1,0,0,0,100,100,0,0,1,3,0,8,20,20,20,1
+Style: Song,Arial,25,&H00A5F4FF,&H000000FF,&H000F1B20,&H7F202020,-1,0,0,0,100,100,0,0,1,3,0,8,20,20,20,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:39.22,0:00:45.23,Default,,0,0,0,,{TIME:39206,45212}The evening sand-colored marmalade\Nis flowing down over the highway.
+Dialogue: 0,0:00:45.23,0:00:50.69,Default,,0,0,0,,{TIME:45212,50676}And when mother calls out, go onですよ
+Dialogue: 0,0:00:50.69,0:00:58.24,Default,,0,0,0,,{TIME:50676,58225}Boys are wandering home, sweating in their\Nmuddy clothes after playing in the baseball ground.
+Dialogue: 0,0:00:58.24,0:01:03.50,Default,,0,0,0,,{TIME:58225,63480}Carrying their baseball gloves\Nand bats in their shoulders.
+Dialogue: 0,0:01:03.50,0:01:09.67,Default,,0,0,0,,{TIME:63480,69653}Always we hear melt in the air\Nthe theme song of a TV drama.
+Dialogue: 0,0:01:09.67,0:01:12.42,Default,,0,0,0,,{TIME:69653,72406}Do you remember that one?
+Dialogue: 0,0:01:12.42,0:01:14.13,Default,,0,0,0,,{TIME:72406,74116}ほら.
+Dialogue: 0,0:01:14.13,0:01:16.22,Default,,0,0,0,,{TIME:74116,76201}When we were young?
+Dialogue: 0,0:01:16.22,0:01:18.05,Default,,0,0,0,,{TIME:76201,78036}No, isn't true.
+Dialogue: 0,0:01:18.05,0:01:20.55,Default,,0,0,0,,{TIME:78036,80539}When we were children.
+Dialogue: 0,0:01:20.55,0:01:23.35,Default,,0,0,0,,{TIME:80539,83333}The children of our children.
+Dialogue: 0,0:01:23.35,0:01:26.94,Default,,0,0,0,,{TIME:83333,86920}L'enfant de l'enfant de l'enfant.
+Dialogue: 0,0:01:26.94,0:01:33.94,Default,,0,0,0,,{TIME:86920,93927}La chanson que nous entendrons encore dans\Nun lointain futur et que nous n'oublierons point.
+Dialogue: 0,0:01:33.94,0:01:36.45,Default,,0,0,0,,{TIME:93927,96430}Oh, sweet recollection.
+Dialogue: 0,0:01:36.45,0:01:41.12,Song,[karaoke],0,0,0,,{TIME:96430,101101}Our eyes are sparkling\N{\i1}(like stars in the sky)
+Dialogue: 0,0:01:41.12,0:01:46.16,Song,[karaoke],0,0,0,,{TIME:101101,106148}We are shrouded in a familiar purple.\N{\i1}(hope never fades)
+Dialogue: 0,0:01:46.16,0:01:51.04,Song,[karaoke],0,0,0,,{TIME:106148,111028}The world is moving forward\N{\i1}(the road doesn't end)
+Dialogue: 0,0:01:51.04,0:01:55.30,Song,[karaoke],0,0,0,,{TIME:111028,115282}Around us – twilight, a shadow zone.
+Dialogue: 0,0:02:29.62,0:02:36.51,Song,[karaoke],0,0,0,,{TIME:149608,156490}We are the children of Tokyo
+Dialogue: 0,0:02:36.51,0:02:41.76,Song,[karaoke],0,0,0,,{TIME:156490,161745}Our city, our grey
+Dialogue: 0,0:02:43.26,0:02:46.68,Song,[karaoke],0,0,0,,{TIME:163246,166667}Our eyes are sparkling\N{\i1}(like stars in the sky)
+Dialogue: 0,0:02:46.68,0:02:50.14,Song,[karaoke],0,0,0,,{TIME:166667,170128}We are shrouded in a familiar purple\N{\i1}(hope never fades)
+Dialogue: 0,0:02:50.14,0:02:53.56,Song,[karaoke],0,0,0,,{TIME:170128,173548}The world is moving forward\N{\i1}(the road doesn't end)
+Dialogue: 0,0:02:53.56,0:02:57.03,Song,[karaoke],0,0,0,,{TIME:173548,177010}Around us – twilight, a shadow zone
+Dialogue: 0,0:02:57.03,0:03:03.87,Song,[karaoke],0,0,0,,{TIME:177010,183850}Round, triangular, the roofs\Nagain bathed in purple
+Dialogue: 0,0:03:03.87,0:03:10.83,Song,[karaoke],0,0,0,,{TIME:183850,190816}We like the cloak of night to cover us
+Dialogue: 0,0:03:10.83,0:03:14.13,Song,[karaoke],0,0,0,,{TIME:190816,194111}{\i1}Around us – twilight, a shadow zone
+Dialogue: 0,0:03:14.13,0:03:17.71,Song,[karaoke],0,0,0,,{TIME:194111,197698}{\i1}Around us – twilight, a shadow zone
+Dialogue: 0,0:03:20.97,0:03:25.30,Song,[karaoke],0,0,0,,{TIME:200951,205288}We are the children of Tokyo
+Dialogue: 0,0:03:27.81,0:03:31.35,Song,[karaoke],0,0,0,,{TIME:207791,211336}Our city, our grey
+Dialogue: 0,0:03:34.73,0:03:38.15,Song,[karaoke],0,0,0,,{TIME:214715,218135}Our eyes are sparkling\N{\i1}(like stars in the sky)
+Dialogue: 0,0:03:38.15,0:03:41.61,Song,[karaoke],0,0,0,,{TIME:218135,221596}We are shrouded in a familiar purple\N{\i1}(hope never fades)
+Dialogue: 0,0:03:41.61,0:03:44.78,Song,[karaoke],0,0,0,,{TIME:221596,224766}The world is moving forward\N{\i1}(the road doesn't end)
+Dialogue: 0,0:03:44.78,0:03:48.41,Song,[karaoke],0,0,0,,{TIME:224766,228395}Around us – twilight, a shadow zone
+Dialogue: 0,0:03:48.41,0:03:55.33,Song,[karaoke],0,0,0,,{TIME:228395,235318}Our time begins after dusk
+Dialogue: 0,0:03:55.33,0:04:02.26,Song,[karaoke],0,0,0,,{TIME:235318,242242}We like the cloak of night to cover us
+Dialogue: 0,0:04:02.26,0:04:05.72,Song,[karaoke],0,0,0,,{TIME:242242,245704}{\i1}Around us – twilight, a shadow zone
+Dialogue: 0,0:04:05.72,0:04:08.22,Song,[karaoke],0,0,0,,{TIME:245704,248206}{\i1}Around us – twilight, a shadow zone
+Dialogue: 0,0:04:43.59,0:04:46.93,Song,[karaoke],0,0,0,,{TIME:283575,286912}Our eyes are sparkling\N{\i1}(like stars in the sky)
+Dialogue: 0,0:04:46.93,0:04:50.43,Song,[karaoke],0,0,0,,{TIME:286912,290415}We are shrouded in a familiar purple\N{\i1}(hope never fades)
+Dialogue: 0,0:04:50.43,0:04:53.89,Song,[karaoke],0,0,0,,{TIME:290415,293877}The world is moving forward\N{\i1}(the road doesn't end)
+Dialogue: 0,0:04:53.89,0:04:57.27,Song,[karaoke],0,0,0,,{TIME:293877,297255}Around us – twilight, a shadow zone
+Dialogue: 0,0:04:57.27,0:05:04.15,Song,[karaoke],0,0,0,,{TIME:297255,304137}Round, triangular, the roofs\Nagain bathed in purple
+Dialogue: 0,0:05:04.15,0:05:11.03,Song,[karaoke],0,0,0,,{TIME:304137,311019}We like the cloak of night to cover us
+Dialogue: 0,0:05:11.03,0:05:14.41,Song,[karaoke],0,0,0,,{TIME:311019,314397}Around us – twilight, a shadow zone
+Dialogue: 0,0:05:14.41,0:05:17.87,Song,[karaoke],0,0,0,,{TIME:314397,317859}Around us – twilight, a shadow zone
+Dialogue: 0,0:05:17.87,0:05:21.42,Song,[karaoke],0,0,0,,{TIME:317859,321404}{\t(0,3500,\alpha&H80&)}Around us – twilight, a shadow zone
+Dialogue: 0,0:05:21.42,0:05:24.80,Song,[karaoke],0,0,0,,{TIME:321404,324783}{\alpha&H80&\t(0,3300,\alpha&HC0&)}Around us – twilight, a shadow zone
+Dialogue: 0,0:05:24.80,0:05:31.85,Song,[karaoke],0,0,0,,{TIME:324783,331832}{\alpha&HC0&\fad(0,7000)}Around us – twilight, a shadow zone
+Dialogue: 0,0:02:57.03,0:02:58.94,Default,,0,0,0,,{TIME:177010,178929}Excuse me!
+Dialogue: 0,0:03:44.78,0:03:46.62,Default,,0,0,0,,{TIME:224766,226601}Sorry, I'm in a hurry.
+Dialogue: 0,0:03:47.58,0:03:51.29,Default,,0,0,0,,{TIME:227561,231273}Again? It was the same yesterday.
+Dialogue: 0,0:03:51.29,0:03:54.79,Default,,0,0,0,,{TIME:231273,234776}You're right. Sorry again. I really have to go!
+Dialogue: 0,0:03:59.63,0:04:03.72,Sign,,0,0,0,,{TIME:239614,243702}{\an2}“Tales from the Street Corner”
+Dialogue: 0,0:04:23.15,0:04:26.91,Sign,,0,0,0,,{TIME:263138,266892}“Tales from the Street Corner”
+Dialogue: 0,0:04:26.91,0:04:30.24,Default,,0,0,0,,{TIME:266892,270228}“Tales from the Street Corner”?
+Dialogue: 0,0:04:52.72,0:04:54.48,Default,,0,0,0,,{TIME:292709,294461}Excuse me.
+Dialogue: 0,0:05:09.53,0:05:11.37,Default,,0,0,0,,{TIME:309518,311353}I saw you yesterday…
+Dialogue: 0,0:05:11.37,0:05:13.37,Default,,0,0,0,,{TIME:311353,313355}And the day before.
+Dialogue: 0,0:05:13.37,0:05:16.46,Default,,0,0,0,,{TIME:313355,316441}Sorry again.
+Dialogue: 0,0:05:22.21,0:05:24.80,Default,,0,0,0,,{TIME:322197,324783}Unfortunately, today I'm in a hurry, too.
+Dialogue: 0,0:05:31.85,0:05:33.27,Default,,0,0,0,,{TIME:331832,333250}Ah!
+Dialogue: 0,0:05:33.27,0:05:34.81,Default,,0,0,0,,{TIME:333250,334793}That's my notebook!
+Dialogue: 0,0:05:34.81,0:05:36.39,Default,,0,0,0,,{TIME:334793,336378}Where did you find it?
+Dialogue: 0,0:05:50.82,0:05:52.33,Default,,0,0,0,,{TIME:350809,352310}Give it to me, please.
+Dialogue: 0,0:05:52.33,0:05:54.79,Default,,0,0,0,,{TIME:352310,354771}It belongs to me.
+Dialogue: 0,0:05:57.71,0:05:59.54,Default,,0,0,0,,{TIME:357691,359526}Give it back.
+Dialogue: 0,0:06:06.42,0:06:08.88,Default,,0,0,0,,{TIME:366408,368869}I got hungry.
+Dialogue: 0,0:06:08.88,0:06:11.09,Default,,0,0,0,,{TIME:368869,371079}I'm craving a burger and a shake.
+Dialogue: 0,0:06:32.95,0:06:35.99,Default,,0,0,0,,{TIME:392934,395979}You weren't running today.
+Dialogue: 0,0:06:35.99,0:06:37.66,Default,,0,0,0,,{TIME:395979,397647}It's my day off.
+Dialogue: 0,0:06:37.66,0:06:39.00,Default,,0,0,0,,{TIME:397647,398982}I thought you were a student?
+Dialogue: 0,0:06:39.00,0:06:41.88,Default,,0,0,0,,{TIME:398982,401860}I'm in my third year of high school.\NI make some extra money on the side.
+Dialogue: 0,0:06:41.88,0:06:43.79,Default,,0,0,0,,{TIME:401860,403778}Third year?
+Dialogue: 0,0:06:43.79,0:06:44.75,Default,,0,0,0,,{TIME:403778,404738}Then we're the same age.
+Dialogue: 0,0:06:44.75,0:06:47.05,Default,,0,0,0,,{TIME:404738,407032}Are you in third grade, too?
+Dialogue: 0,0:06:48.67,0:06:51.68,Default,,0,0,0,,{TIME:408658,411661}Do you live somewhere nearby?
+Dialogue: 0,0:06:53.89,0:06:55.85,Default,,0,0,0,,{TIME:413872,415832}Where do you go to school?
+Dialogue: 0,0:06:57.39,0:06:58.77,Default,,0,0,0,,{TIME:417375,418752}Where?
+Dialogue: 0,0:07:17.41,0:07:18.62,Default,,0,0,0,,{TIME:437395,438605}Sorry.
+Dialogue: 0,0:07:18.62,0:07:19.91,Default,,0,0,0,,{TIME:438605,439898}That's okay.
+Dialogue: 0,0:07:20.87,0:07:22.96,Default,,0,0,0,,{TIME:440857,442943}You said you were the same age?
+Dialogue: 0,0:07:22.96,0:07:24.08,Default,,0,0,0,,{TIME:442943,444069}Yeah.
+Dialogue: 0,0:07:30.17,0:07:31.68,Default,,0,0,0,,{TIME:450158,451660}Right.
+Dialogue: 0,0:08:03.67,0:08:06.75,Default,,0,0,0,,{TIME:483650,486736}“Tales from the Street Corner”.
+Dialogue: 0,0:08:06.75,0:08:10.05,Default,,0,0,0,,{TIME:486736,490031}You write there that there is\Nno spring in this city.
+Dialogue: 0,0:08:10.05,0:08:13.47,Default,,0,0,0,,{TIME:490031,493451}But that actually there really is, just hidden.
+Dialogue: 0,0:08:13.47,0:08:15.18,Default,,0,0,0,,{TIME:493451,495161}Did you read it?
+Dialogue: 0,0:08:15.18,0:08:16.01,Default,,0,0,0,,{TIME:495161,495996}Yeah.
+Dialogue: 0,0:08:16.01,0:08:18.85,Default,,0,0,0,,{TIME:495996,498832}Oh. So, what do you think?
+Dialogue: 0,0:08:20.97,0:08:24.39,Default,,0,0,0,,{TIME:500959,504379}I would like to get it published someday.
+Dialogue: 0,0:08:24.39,0:08:26.60,Default,,0,0,0,,{TIME:504379,506589}That's what I'm saving for.
+Dialogue: 0,0:08:28.02,0:08:30.07,Default,,0,0,0,,{TIME:508008,510051}I don't think it'll sell.
+Dialogue: 0,0:08:31.07,0:08:33.03,Default,,0,0,0,,{TIME:511052,513013}It doesn't have to.
+Dialogue: 0,0:08:33.03,0:08:36.07,Default,,0,0,0,,{TIME:513013,516057}I just always wanted to write\Na fairy tale about this city.
+Dialogue: 0,0:08:36.07,0:08:37.78,Default,,0,0,0,,{TIME:516057,517767}A fairy tale about this city?
+Dialogue: 0,0:08:38.70,0:08:40.62,Default,,0,0,0,,{TIME:518685,520603}Yes.
+Dialogue: 0,0:08:46.67,0:08:49.75,Default,,0,0,0,,{TIME:526651,529738}Look around you. Do you see spring?
+Dialogue: 0,0:08:49.75,0:08:51.50,Default,,0,0,0,,{TIME:529738,531489}Look at those fake flowerbeds.
+Dialogue: 0,0:08:51.50,0:08:54.34,Default,,0,0,0,,{TIME:531489,534325}Those avenues artificially planted with trees.
+Dialogue: 0,0:08:54.34,0:08:58.34,Default,,0,0,0,,{TIME:534325,538329}No matter where you look,\Nthere is no true nature.
+Dialogue: 0,0:08:58.97,0:09:01.81,Default,,0,0,0,,{TIME:538955,541791}But somewhere in all this there's real spring.
+Dialogue: 0,0:09:04.02,0:09:07.81,Default,,0,0,0,,{TIME:544002,547797}Even if it's covered with tons of asphalt and concrete.
+Dialogue: 0,0:09:10.94,0:09:13.53,Default,,0,0,0,,{TIME:550925,553511}There is a land where there is spring,
+Dialogue: 0,0:09:13.53,0:09:16.45,Default,,0,0,0,,{TIME:553511,556431}where animals live in the wild\Nand where there are fairies.
+Dialogue: 0,0:09:22.12,0:09:24.33,Default,,0,0,0,,{TIME:562103,564314}Of course, nobody believes that.
+Dialogue: 0,0:09:27.12,0:09:30.88,Default,,0,0,0,,{TIME:567108,570862}But sometimes we see things\Nthat are not normally seen.
+Dialogue: 0,0:09:30.88,0:09:32.25,Default,,0,0,0,,{TIME:570862,572238}Come, I'll show you!
+Dialogue: 0,0:09:56.61,0:10:02.53,Song,[karaoke],0,0,0,,{TIME:596596,602519}Through the pink strands of light clouds
+Dialogue: 0,0:10:02.53,0:10:08.58,Song,[karaoke],0,0,0,,{TIME:602519,608566}we fly suspended between two leaves
+Dialogue: 0,0:10:08.58,0:10:14.50,Song,[karaoke],0,0,0,,{TIME:608566,614489}The tightly knotted scarf flutters merrily
+Dialogue: 0,0:10:14.50,0:10:19.80,Song,[karaoke],0,0,0,,{TIME:614489,619786}We're finally going back to our Dover
+Dialogue: 0,0:10:19.80,0:10:26.60,Song,[karaoke],0,0,0,,{TIME:619786,626584}The parachutes are dancing
+Dialogue: 0,0:10:26.60,0:10:32.56,Song,[karaoke],0,0,0,,{TIME:626584,632549}We're one with the wind,\Nabove the vineyards and rye
+Dialogue: 0,0:10:32.56,0:10:38.49,Song,[karaoke],0,0,0,,{TIME:632549,638471}It's a song about a spinning propeller
+Dialogue: 0,0:10:38.49,0:10:44.53,Song,[karaoke],0,0,0,,{TIME:638471,644519}We're finally going back to our Dover
+Dialogue: 0,0:10:56.55,0:11:02.39,Song,[karaoke],0,0,0,,{TIME:656531,662370}Somewhere down there\Na flock of sheep is playing
+Dialogue: 0,0:11:02.39,0:11:08.64,Song,[karaoke],0,0,0,,{TIME:662370,668626}The drawbridge on the canal rises lazily
+Dialogue: 0,0:11:08.64,0:11:14.61,Song,[karaoke],0,0,0,,{TIME:668626,674591}Everything seems so far away
+Dialogue: 0,0:11:14.61,0:11:19.69,Song,[karaoke],0,0,0,,{TIME:674591,679679}{\t(2000,5000,\alpha&H40&)}It's a song about a spinning propeller
+Dialogue: 0,0:11:19.69,0:11:26.53,Song,[karaoke],0,0,0,,{TIME:679679,686519}{\alpha&H40&\t(500,1500,\alpha&H80&)}Beams of light and wide skies
+Dialogue: 0,0:11:26.53,0:11:32.67,Song,[karaoke],0,0,0,,{TIME:686519,692650}{\alpha&H80&}We're one with the wind,\Nabove the vineyards and rye
+Dialogue: 0,0:11:32.67,0:11:38.59,Song,[karaoke],0,0,0,,{TIME:692650,698573}{\alpha&H80&}Eyes gazing carelessly\Ninto the setting sun
+Dialogue: 0,0:11:38.59,0:11:44.01,Song,[karaoke],0,0,0,,{TIME:698573,703995}{\alpha&H80&}We're finally going back to our Dover
+Dialogue: 0,0:11:44.01,0:11:50.18,Song,[karaoke],0,0,0,,{TIME:703995,710168}{\alpha&H80&\t(0,1000,\alpha&H00&)}Apple chandelier, orange Shangri-la
+Dialogue: 0,0:11:50.18,0:11:56.86,Song,[karaoke],0,0,0,,{TIME:710168,716841}Cocktails and lights are already waiting there
+Dialogue: 0,0:11:56.86,0:12:02.70,Song,[karaoke],0,0,0,,{TIME:716841,722680}Eyes gazing carelessly\Ninto the setting sun
+Dialogue: 0,0:12:02.70,0:12:08.95,Song,[karaoke],0,0,0,,{TIME:722680,728937}We're finally going back to our Dover
+Dialogue: 0,0:12:08.95,0:12:14.92,Song,[karaoke],0,0,0,,{TIME:728937,734901}It's only lonely high blue sky
+Dialogue: 0,0:12:14.92,0:12:17.92,Song,[karaoke],0,0,0,,{TIME:734901,737904}Over the rainbow
+Dialogue: 0,0:12:17.92,0:12:18.67,Song,[karaoke],0,0,0,,{TIME:737904,738655}{\c&H0020FF&}Rainbow
+Dialogue: 0,0:12:18.67,0:12:19.42,Song,[karaoke],0,0,0,,{TIME:738655,739405}{\c&H00B0FF&}Rainbow
+Dialogue: 0,0:12:19.42,0:12:20.21,Song,[karaoke],0,0,0,,{TIME:739405,740198}{\c&H40F040&}Rainbow
+Dialogue: 0,0:12:20.21,0:12:20.92,Song,[karaoke],0,0,0,,{TIME:740198,740907}{\c&HFFA040&}Rainbow
+Dialogue: 0,0:12:20.92,0:12:27.10,Song,[karaoke],0,0,0,,{TIME:740907,747080}It's only lonely high blue sky
+Dialogue: 0,0:12:27.10,0:12:30.06,Song,[karaoke],0,0,0,,{TIME:747080,750041}Over the rainbow
+Dialogue: 0,0:12:30.06,0:12:30.77,Song,[karaoke],0,0,0,,{TIME:750041,750750}{\c&H0020FF&}Rainbow
+Dialogue: 0,0:12:30.77,0:12:31.47,Song,[karaoke],0,0,0,,{TIME:750750,751459}{\c&H00B0FF&}Rainbow
+Dialogue: 0,0:12:31.47,0:12:32.27,Song,[karaoke],0,0,0,,{TIME:751459,752252}{\c&H40F040&}Rainbow
+Dialogue: 0,0:12:32.27,0:12:33.06,Song,[karaoke],0,0,0,,{TIME:752252,753044}{\c&HFFA040&}Rainbow
+Dialogue: 0,0:09:35.88,0:09:37.93,Default,,0,0,0,,{TIME:575867,577911}Let's go to the land of spring!
+Dialogue: 0,0:11:21.15,0:11:24.03,Default,,0,0,0,,{TIME:681139,684017}Tell me, what is that place above us like?
+Dialogue: 0,0:11:24.03,0:11:27.24,Default,,0,0,0,,{TIME:684017,687228}You need to ask? It's terrible.
+Dialogue: 0,0:11:27.24,0:11:29.33,Default,,0,0,0,,{TIME:687228,689314}There is no real spring there.
+Dialogue: 0,0:11:40.05,0:11:43.30,Default,,0,0,0,,{TIME:700033,703286}I want to see a real spring.
+Dialogue: 0,0:13:39.21,0:13:45.67,Song,[karaoke],0,0,0,,{TIME:819193,825658}{\alpha&H80&}The night chameleon sheds its clothes
+Dialogue: 0,0:13:45.67,0:13:52.22,Song,[karaoke],0,0,0,,{TIME:825658,832206}{\alpha&H80&}Whistling its odd song, it passes the subway
+Dialogue: 0,0:13:52.22,0:13:55.52,Song,[karaoke],0,0,0,,{TIME:832206,835501}{\alpha&H80&}Miss Diamond Ring.\NThe city where I found you
+Dialogue: 0,0:13:55.52,0:13:58.85,Song,[karaoke],0,0,0,,{TIME:835501,838838}{\alpha&H80&}Miss Diamond Ring.\N…is already falling asleep.
+Dialogue: 0,0:13:58.85,0:14:07.82,Song,[karaoke],0,0,0,,{TIME:838838,847805}{\alpha&H80&}Before you know it, skyscrapers are\Nlaughing at you under a starless sky.
+Dialogue: 0,0:14:12.20,0:14:18.79,Song,[karaoke],0,0,0,,{TIME:852185,858775}{\alpha&H80&}Dancing saxophones, polished silver.
+Dialogue: 0,0:14:18.79,0:14:25.25,Song,[karaoke],0,0,0,,{TIME:858775,865239}{\alpha&H80&}Bite your lips hard enough and\Nthe memories will go away with the subway.
+Dialogue: 0,0:14:25.25,0:14:28.63,Song,[karaoke],0,0,0,,{TIME:865239,868618}{\alpha&H80&}Miss Diamond Ring.\NThe city where I walked with you
+Dialogue: 0,0:14:28.63,0:14:31.72,Song,[karaoke],0,0,0,,{TIME:868618,871704}{\alpha&H80&}Miss Diamond Ring.\N…has become so lonely.
+Dialogue: 0,0:14:31.72,0:14:41.73,Song,[karaoke],0,0,0,,{TIME:871704,881714}{\alpha&H80&}As I call your name, skyscrapers\Necho it under a starless sky.
+Dialogue: 0,0:13:21.36,0:13:22.98,Default,,0,0,0,,{TIME:801342,802969}It's silly.
+Dialogue: 0,0:13:22.98,0:13:24.11,Default,,0,0,0,,{TIME:802969,804095}What?
+Dialogue: 0,0:13:24.11,0:13:26.45,Default,,0,0,0,,{TIME:804095,806431}As if spring could be put into words.
+Dialogue: 0,0:13:38.12,0:13:39.67,Default,,0,0,0,,{TIME:818109,819652}Well, maybe.
+Dialogue: 0,0:13:41.54,0:13:45.47,Default,,0,0,0,,{TIME:821529,825450}Plus, for me, it's under the city.
+Dialogue: 0,0:14:03.90,0:14:06.57,Default,,0,0,0,,{TIME:843885,846554}That's where spring hides in this city.
+Dialogue: 0,0:14:13.03,0:14:16.00,Default,,0,0,0,,{TIME:853019,855980}I don't know. You think?
+Dialogue: 0,0:14:16.00,0:14:17.54,Default,,0,0,0,,{TIME:855980,857523}You're a strange boy.
+Dialogue: 0,0:14:29.55,0:14:31.18,Default,,0,0,0,,{TIME:869535,871162}You're leaving already?
+Dialogue: 0,0:14:31.18,0:14:35.26,Default,,0,0,0,,{TIME:871162,875249}I'm Yūko.\N{\i1}Yū{\i0} like composed, not brilliant.
+Dialogue: 0,0:14:35.26,0:14:36.14,Default,,0,0,0,,{TIME:875249,876125}I'm—
+Dialogue: 0,0:14:36.14,0:14:38.10,Default,,0,0,0,,{TIME:876125,878086}Yamamoto Hiroshi.
+Dialogue: 0,0:14:38.10,0:14:39.39,Default,,0,0,0,,{TIME:878086,879379}How did you know?
+Dialogue: 0,0:14:43.40,0:14:45.53,Default,,0,0,0,,{TIME:883383,885510}Thanks for the burgers!
+Dialogue: 0,0:14:53.62,0:14:55.83,Default,,0,0,0,,{TIME:893601,895812}{\i1}Yū{\i0} like composed.
+Dialogue: 0,0:14:55.83,0:14:57.33,Default,,0,0,0,,{TIME:895812,897313}Yūko.
+Dialogue: 0,0:15:19.06,0:15:22.48,Song,[karaoke],0,0,0,,{TIME:919043,922463}My love for you flows warmly within me
+Dialogue: 0,0:15:22.48,0:15:25.77,Song,[karaoke],0,0,0,,{TIME:922463,925758}Do you listen to the radio?
+Dialogue: 0,0:15:25.77,0:15:29.11,Song,[karaoke],0,0,0,,{TIME:925758,929095}It doesn't matter when,\Nit doesn't matter where
+Dialogue: 0,0:15:29.11,0:15:32.28,Song,[karaoke],0,0,0,,{TIME:929095,932265}Eventually you'll hear it\NThe playlist is looping
+Dialogue: 0,0:15:32.28,0:15:35.66,Song,[karaoke],0,0,0,,{TIME:932265,935643}I know someday it'll reach you\NMy sonic love call
+Dialogue: 0,0:15:35.66,0:15:38.95,Song,[karaoke],0,0,0,,{TIME:935643,938938}Cause radio, city girl,\Nis the city's love corner
+Dialogue: 0,0:15:38.95,0:15:42.37,Song,[karaoke],0,0,0,,{TIME:938938,942358}Whether in the shade of lilacs\Nor under palm trees
+Dialogue: 0,0:15:42.37,0:15:45.42,Song,[karaoke],0,0,0,,{TIME:942358,945403}Radio has a reach\Nthat goes beyond the stars
+Dialogue: 0,0:15:45.42,0:15:48.96,Song,[karaoke],0,0,0,,{TIME:945403,948948}You want a song?\NI'll play you whatever you want
+Dialogue: 0,0:15:48.96,0:15:52.26,Song,[karaoke],0,0,0,,{TIME:948948,952243}My antenna network is very strained
+Dialogue: 0,0:15:52.26,0:15:55.64,Song,[karaoke],0,0,0,,{TIME:952243,955621}I know someday it'll reach you\NMy sonic love call
+Dialogue: 0,0:15:55.64,0:16:00.48,Song,[karaoke],0,0,0,,{TIME:955621,960460}Cause radio, city girl,\Nis the city's love corner
+Dialogue: 0,0:16:18.87,0:16:22.12,Song,[karaoke],0,0,0,,{TIME:978853,982106}In the city of gray\Nthere's a shade of pink
+Dialogue: 0,0:16:22.12,0:16:25.58,Song,[karaoke],0,0,0,,{TIME:982106,985568}My heart beats like a cosmic clock
+Dialogue: 0,0:16:25.58,0:16:28.79,Song,[karaoke],0,0,0,,{TIME:985568,988779}When did this happen? I'm in love
+Dialogue: 0,0:16:28.79,0:16:32.13,Song,[karaoke],0,0,0,,{TIME:988779,992116}I want to dance with you,\Ntake you to the lakeside
+Dialogue: 0,0:16:32.13,0:16:35.47,Song,[karaoke],0,0,0,,{TIME:992116,995453}I know someday it'll reach you\NMy sonic love call
+Dialogue: 0,0:16:35.47,0:16:39.93,Song,[karaoke],0,0,0,,{TIME:995453,999916}Cause radio, city girl,\Nis the city's love corner
+Dialogue: 0,0:17:03.79,0:17:07.00,Song,[karaoke],0,0,0,,{TIME:1023773,1026984}Middle of the summer, highway lights
+Dialogue: 0,0:17:07.00,0:17:10.34,Song,[karaoke],0,0,0,,{TIME:1026984,1030321}Passing summer beaches,\Ndriving through warm aurora
+Dialogue: 0,0:17:10.34,0:17:13.59,Song,[karaoke],0,0,0,,{TIME:1030321,1033574}A smile on the face,\Ngood vibes in the heart
+Dialogue: 0,0:17:13.59,0:17:16.93,Song,[karaoke],0,0,0,,{TIME:1033574,1036911}A simple heart, a heart in love
+Dialogue: 0,0:17:16.93,0:17:20.22,Song,[karaoke],0,0,0,,{TIME:1036911,1040206}Buildings cracked by the summer sun
+Dialogue: 0,0:17:20.22,0:17:23.52,Song,[karaoke],0,0,0,,{TIME:1040206,1043501}Peering into the sky\Ndancing vehicles
+Dialogue: 0,0:17:23.52,0:17:26.77,Song,[karaoke],0,0,0,,{TIME:1043501,1046754}The heart beats hard,\Nfeeling the good vibes
+Dialogue: 0,0:17:26.77,0:17:31.52,Song,[karaoke],0,0,0,,{TIME:1046754,1051509}A simple heart, a heart in love\N…somewhere on the highway.
+Dialogue: 0,0:17:30.31,0:17:32.57,Song,[karaoke],0,0,0,,{TIME:1050299,1052552}
+Dialogue: 0,0:17:33.82,0:17:35.82,Song,[karaoke],0,0,0,,{TIME:1053803,1055805}
+Dialogue: 0,0:17:31.52,0:17:36.61,Song,[karaoke],0,0,0,,{TIME:1051509,1056597}A highway bathed in the glow of summer.
+Dialogue: 0,0:17:36.61,0:17:39.70,Song,[karaoke],0,0,0,,{TIME:1056597,1059684}Sparkling like an ocean lights
+Dialogue: 0,0:17:39.70,0:17:43.62,Song,[karaoke],0,0,0,,{TIME:1059684,1063604}are reminders of better days.
+Dialogue: 0,0:17:43.62,0:17:50.21,Song,[karaoke],0,0,0,,{TIME:1063604,1070194}Everybody sometimes\Nhas to go a bit wild
+Dialogue: 0,0:17:50.21,0:17:57.22,Song,[karaoke],0,0,0,,{TIME:1070194,1077201}{\t(0,7000,\alpha&HFF&)}Take a ride down the road of innocence
+Dialogue: 0,0:15:13.05,0:15:17.60,Default,,0,0,0,,{TIME:913037,917583}I knew nothing about her except her name.
+Dialogue: 0,0:15:17.60,0:15:21.14,Default,,0,0,0,,{TIME:917583,921129}But it was enough for me.
+Dialogue: 0,0:18:20.91,0:18:22.87,Default,,0,0,0,,{TIME:1100891,1102852}Look at all those stars.
+Dialogue: 0,0:18:28.46,0:18:30.42,Default,,0,0,0,,{TIME:1108441,1110401}A rare sight in a city.
+Dialogue: 0,0:18:31.83,0:18:33.79,Default,,0,0,0,,{TIME:1111819,1113779}You can always see this many.
+Dialogue: 0,0:18:33.79,0:18:34.80,Default,,0,0,0,,{TIME:1113779,1114780}Really?
+Dialogue: 0,0:18:34.80,0:18:35.92,Default,,0,0,0,,{TIME:1114780,1115906}Yeah.
+Dialogue: 0,0:18:35.92,0:18:37.72,Default,,0,0,0,,{TIME:1115906,1117700}Listen carefully.
+Dialogue: 0,0:18:39.01,0:18:40.93,Default,,0,0,0,,{TIME:1118993,1120911}Do you hear anything?
+Dialogue: 0,0:19:08.66,0:19:16.84,Song,[karaoke],0,0,0,,{TIME:1148648,1156822}Hotel, florist, cafe and theater,\Nbarber shop, lights and the beginning.
+Dialogue: 0,0:19:16.84,0:19:24.93,Song,[karaoke],0,0,0,,{TIME:1156822,1164914}With the arrival of the brown stars\Nof the illusory cafes
+Dialogue: 0,0:19:24.93,0:19:33.02,Song,[karaoke],0,0,0,,{TIME:1164914,1173005}the eyelids of the umbrellas become heavier,\Nand a soul gramophone begins to play.
+Dialogue: 0,0:19:33.02,0:19:41.74,Song,[karaoke],0,0,0,,{TIME:1173005,1181722}Hotel, florist, cafe and theater,\Nbarber shop, lights and the beginning.
+Dialogue: 0,0:19:49.12,0:19:57.17,Song,[karaoke],0,0,0,,{TIME:1189105,1197154}Beautiful women undress and dress\Nsomewhere in the corner of a hidden casino.
+Dialogue: 0,0:19:57.17,0:20:05.26,Song,[karaoke],0,0,0,,{TIME:1197154,1205246}Somewhere among a submarine's scales,\Na periscope peeks out like a marine monocle.
+Dialogue: 0,0:20:05.26,0:20:13.19,Song,[karaoke],0,0,0,,{TIME:1205246,1213170}Look around, look at those rooftops
+Dialogue: 0,0:20:13.19,0:20:21.19,Song,[karaoke],0,0,0,,{TIME:1213170,1221178}Roofs like layers of decorative cake
+Dialogue: 0,0:20:21.19,0:20:29.16,Song,[karaoke],0,0,0,,{TIME:1221178,1229145}Hotel, florist, cafe and theater,\Nbarber shop, lights and the beginning.
+Dialogue: 0,0:20:29.16,0:20:32.16,Song,[karaoke],0,0,0,,{TIME:1229145,1232148}{\t(0,3000,\alpha&HFF&)}Yellow vials with smoke in the air,\NMoroccan design, cocktail bar.
+Dialogue: 0,0:18:46.89,0:18:49.81,Default,,0,0,0,,{TIME:1126876,1129795}There's a group of people\Nwho live on top of that building.
+Dialogue: 0,0:18:51.06,0:18:53.98,Default,,0,0,0,,{TIME:1131047,1133966}You mean that restaurant on the top floor?
+Dialogue: 0,0:18:53.98,0:18:56.73,Default,,0,0,0,,{TIME:1133966,1136719}I'm talking about the absolute top.
+Dialogue: 0,0:18:56.73,0:18:59.86,Default,,0,0,0,,{TIME:1136719,1139847}A bunch of professors\Nwho love heights live there.
+Dialogue: 0,0:19:04.66,0:19:09.96,Default,,0,0,0,,{TIME:1144644,1149940}They work day in and day out,\Ntrying to develop ways to be even higher.
+Dialogue: 0,0:20:28.74,0:20:30.83,Default,,0,0,0,,{TIME:1228728,1230813}I'd like to live there, too.
+Dialogue: 0,0:20:32.16,0:20:34.00,Default,,0,0,0,,{TIME:1232148,1233983}What's holding us back?
+Dialogue: 0,0:20:34.00,0:20:35.21,Default,,0,0,0,,{TIME:1233983,1235192}What?
+Dialogue: 0,0:20:35.21,0:20:37.08,Default,,0,0,0,,{TIME:1235192,1237069}Come on!
+Dialogue: 0,0:21:05.74,0:21:08.87,Song,[karaoke],0,0,0,,{TIME:1265723,1268851}Moonlight Coaster, a familiar crater
+Dialogue: 0,0:21:08.87,0:21:11.99,Song,[karaoke],0,0,0,,{TIME:1268851,1271979}Through the dark night
+Dialogue: 0,0:21:11.99,0:21:15.16,Song,[karaoke],0,0,0,,{TIME:1271979,1275149}Moonlight Coaster\Ndrawing a cosmic loop
+Dialogue: 0,0:21:15.16,0:21:17.63,Song,[karaoke],0,0,0,,{TIME:1275149,1277610}Into the darkness
+Dialogue: 0,0:21:19.88,0:21:22.92,Song,[karaoke],0,0,0,,{TIME:1279862,1282907}Keep up, or you'll be left behind
+Dialogue: 0,0:21:22.92,0:21:26.22,Song,[karaoke],0,0,0,,{TIME:1282907,1286202}Paradise beyond point Q\Nis already waiting
+Dialogue: 0,0:21:26.22,0:21:29.39,Song,[karaoke],0,0,0,,{TIME:1286202,1289371}The much-loved Moonlight Coaster
+Dialogue: 0,0:21:29.39,0:21:32.93,Song,[karaoke],0,0,0,,{TIME:1289371,1292917}We're about to get off\Nto a miraculous start
+Dialogue: 0,0:21:32.93,0:21:36.02,Song,[karaoke],0,0,0,,{TIME:1292917,1296003}Somebody stop time
+Dialogue: 0,0:21:36.02,0:21:39.19,Song,[karaoke],0,0,0,,{TIME:1296003,1299173}I want to embrace this sky
+Dialogue: 0,0:21:39.19,0:21:46.40,Song,[karaoke],0,0,0,,{TIME:1299173,1306388}and sing a song in the shadow\Nof the dazzling stars
+Dialogue: 0,0:21:46.40,0:21:49.70,Song,[karaoke],0,0,0,,{TIME:1306388,1309683}Moonlight Coaster, a familiar crater
+Dialogue: 0,0:21:49.70,0:21:52.74,Song,[karaoke],0,0,0,,{TIME:1309683,1312728}Through the dark night
+Dialogue: 0,0:21:52.74,0:21:56.08,Song,[karaoke],0,0,0,,{TIME:1312728,1316065}Moonlight Coaster\Ndrawing a cosmic loop
+Dialogue: 0,0:21:56.08,0:21:59.83,Song,[karaoke],0,0,0,,{TIME:1316065,1319819}Into the darkness
+Dialogue: 0,0:22:12.22,0:22:18.52,Song,[karaoke],0,0,0,,{TIME:1332206,1338504}The memory of your waving hand\Nseems so distant now
+Dialogue: 0,0:22:18.52,0:22:26.07,Song,[karaoke],0,0,0,,{TIME:1338504,1346053}The dazzling stars keep turning
+Dialogue: 0,0:22:26.07,0:22:29.11,Song,[karaoke],0,0,0,,{TIME:1346053,1349098}Moonlight Coaster, a familiar crater
+Dialogue: 0,0:22:29.11,0:22:32.37,Song,[karaoke],0,0,0,,{TIME:1349098,1352351}Through the dark night
+Dialogue: 0,0:22:32.37,0:22:35.54,Song,[karaoke],0,0,0,,{TIME:1352351,1355521}Moonlight Coaster\Ndrawing a cosmic loop
+Dialogue: 0,0:22:35.54,0:22:38.87,Song,[karaoke],0,0,0,,{TIME:1355521,1358858}Into the darkness
+Dialogue: 0,0:22:40.37,0:22:46.63,Song,[karaoke],0,0,0,,{TIME:1360359,1366615}As I go so fast, the lights\Nbecome lines and I'm in paradise
+Dialogue: 0,0:22:46.63,0:22:49.80,Song,[karaoke],0,0,0,,{TIME:1366615,1369785}Fast, wild Moonlight Coaster
+Dialogue: 0,0:22:49.80,0:22:53.30,Song,[karaoke],0,0,0,,{TIME:1369785,1373289}An astral walk full of wonder
+Dialogue: 0,0:22:53.30,0:22:56.35,Song,[karaoke],0,0,0,,{TIME:1373289,1376333}A starry stream colors my thoughts
+Dialogue: 0,0:22:56.35,0:22:59.60,Song,[karaoke],0,0,0,,{TIME:1376333,1379587}I want to embrace this sky
+Dialogue: 0,0:22:59.60,0:23:06.82,Song,[karaoke],0,0,0,,{TIME:1379587,1386802}and sing a song in the shadow\Nof the dazzling stars
+Dialogue: 0,0:23:06.82,0:23:10.15,Song,[karaoke],0,0,0,,{TIME:1386802,1390139}Moonlight Coaster, a familiar crater
+Dialogue: 0,0:23:10.15,0:23:13.28,Song,[karaoke],0,0,0,,{TIME:1390139,1393267}{\alpha&H00&\t(0,3000,\alpha&H30&)}Faster, yes
+Dialogue: 0,0:23:13.28,0:23:16.29,Song,[karaoke],0,0,0,,{TIME:1393267,1396270}{\alpha&H30&\t(0,3000,\alpha&H60&)}Moonlight Coaster\Ndrawing a cosmic loop
+Dialogue: 0,0:23:16.29,0:23:19.46,Song,[karaoke],0,0,0,,{TIME:1396270,1399440}{\alpha&H60&\t(0,3000,\alpha&H90&)}Through the dark night
+Dialogue: 0,0:23:19.46,0:23:22.79,Song,[karaoke],0,0,0,,{TIME:1399440,1402776}{\alpha&H90&\t(0,3000,\alpha&HA0&)}Moonlight Coaster, a familiar crater
+Dialogue: 0,0:23:22.79,0:23:25.84,Song,[karaoke],0,0,0,,{TIME:1402776,1405821}{\alpha&HA0&\t(0,3000,\alpha&HB0&)}Through the dark, empty night
+Dialogue: 0,0:23:25.84,0:23:28.88,Song,[karaoke],0,0,0,,{TIME:1405821,1408866}{\alpha&HB0&\t(0,3000,\alpha&HD0&)}Moonlight Coaster\Ndrawing a cosmic loop
+Dialogue: 0,0:23:28.88,0:23:32.51,Song,[karaoke],0,0,0,,{TIME:1408866,1412494}{\alpha&HD0&\t(0,3000,\alpha&HFF&)}Through the dark, cold night
+Dialogue: 0,0:21:03.78,0:21:05.74,Default,,0,0,0,,{TIME:1263763,1265723}Come on!
+Dialogue: 0,0:23:22.33,0:23:25.42,Default,,0,0,0,,{TIME:1402318,1405404}And? How did you like it?
+Dialogue: 0,0:23:44.94,0:23:48.32,Default,,0,0,0,,{TIME:1424924,1428302}Sandals don't have wings.
+Dialogue: 0,0:23:48.32,0:23:50.36,Default,,0,0,0,,{TIME:1428302,1430346}Right.
+Dialogue: 0,0:24:14.84,0:24:20.85,Song,[karaoke],0,0,0,,{TIME:1454828,1460834}Independent, free, ever since I can remember,\NI've been alone, all alone
+Dialogue: 0,0:24:20.85,0:24:26.69,Song,[karaoke],0,0,0,,{TIME:1460834,1466674}Never given a chance to read\Na love letter, I'm lonely, lonely
+Dialogue: 0,0:24:26.69,0:24:32.74,Song,[karaoke],0,0,0,,{TIME:1466674,1472721}The urban jungle overwhelms me\Nand my heart rattles with emptiness
+Dialogue: 0,0:24:32.74,0:24:38.58,Song,[karaoke],0,0,0,,{TIME:1472721,1478560}Desperate heart, dry mouth,\NI want intimacy
+Dialogue: 0,0:24:38.58,0:24:44.54,Song,[karaoke],0,0,0,,{TIME:1478560,1484525}It's sad when the moon shines by itself\NIt's sad to dance alone
+Dialogue: 0,0:24:44.54,0:24:47.46,Song,[karaoke],0,0,0,,{TIME:1484525,1487444}Come on, dance with me,\Ndon't think about anything
+Dialogue: 0,0:24:47.46,0:24:50.13,Song,[karaoke],0,0,0,,{TIME:1487444,1490114}Crazy dance
+Dialogue: 0,0:24:50.13,0:24:53.34,Song,[karaoke],0,0,0,,{TIME:1490114,1493325}{\alpha&H00&\t(1000,2800,\alpha&H40&)}Lonely waltz
+Dialogue: 0,0:24:53.34,0:24:56.30,Song,[karaoke],0,0,0,,{TIME:1493325,1496286}{\alpha&H40&\t(0,2800,\alpha&H80&)}Crazy dance
+Dialogue: 0,0:24:56.30,0:24:59.14,Song,[karaoke],0,0,0,,{TIME:1496286,1499123}{\alpha&H80&\t(0,2800,\alpha&HFF&)}Lonely waltz
+Dialogue: 0,0:24:57.80,0:24:59.60,Default,,0,0,0,,{TIME:1497788,1499581}We lost them.
+Dialogue: 0,0:24:59.60,0:25:00.39,Default,,0,0,0,,{TIME:1499581,1500374}Yeah.
+Dialogue: 0,0:25:07.19,0:25:08.73,Default,,0,0,0,,{TIME:1507172,1508716}You know them?
+Dialogue: 0,0:25:08.73,0:25:10.07,Default,,0,0,0,,{TIME:1508716,1510050}Huh?
+Dialogue: 0,0:25:10.07,0:25:11.86,Default,,0,0,0,,{TIME:1510050,1511844}Those guys.
+Dialogue: 0,0:25:19.16,0:25:21.99,Default,,0,0,0,,{TIME:1519143,1521979}Thank you for saving me.
+Dialogue: 0,0:26:03.62,0:26:12.04,Song,[karaoke],0,0,0,,{TIME:1563604,1572029}Every night a lily blooms in my dreams
+Dialogue: 0,0:26:12.04,0:26:20.22,Song,[karaoke],0,0,0,,{TIME:1572029,1580204}The mysterious language of flowers\Nwhispering from lily to lily
+Dialogue: 0,0:26:20.22,0:26:28.48,Song,[karaoke],0,0,0,,{TIME:1580204,1588462}I remember standing at the bus stop,\Nher bud shaking from mere sound
+Dialogue: 0,0:26:28.48,0:26:36.99,Song,[karaoke],0,0,0,,{TIME:1588462,1596970}What was I to do?\NI hid her flower in my arms
+Dialogue: 0,0:26:36.99,0:26:44.95,Song,[karaoke],0,0,0,,{TIME:1596970,1604937}I stood on the roof of the opera house,\Nstaring into the distance
+Dialogue: 0,0:26:44.95,0:26:53.29,Song,[karaoke],0,0,0,,{TIME:1604937,1613278}It was my lone star that shattered\Nlike the rings of Saturn.
+Dialogue: 0,0:26:53.29,0:26:59.09,Song,[karaoke],0,0,0,,{TIME:1613278,1619076}But that star shone intensely\Nthe short time we spent together.
+Dialogue: 0,0:27:01.89,0:27:06.10,Song,[karaoke],0,0,0,,{TIME:1621870,1626083}{\alpha&H80&}Goodbye. (It's only)
+Dialogue: 0,0:27:06.10,0:27:10.23,Song,[karaoke],0,0,0,,{TIME:1626083,1630212}{\alpha&H80&}It's over. (Lily collection)
+Dialogue: 0,0:27:10.23,0:27:18.53,Song,[karaoke],0,0,0,,{TIME:1630212,1638512}{\alpha&H80&}And yet I still wonder\Nif you will smile and bloom again
+Dialogue: 0,0:27:18.53,0:27:22.70,Song,[karaoke],0,0,0,,{TIME:1638512,1642683}{\alpha&H80&}Goodbye. (It's only)
+Dialogue: 0,0:27:22.70,0:27:26.91,Song,[karaoke],0,0,0,,{TIME:1642683,1646895}{\alpha&H80&}It's over. (Lily collection)
+Dialogue: 0,0:27:26.91,0:27:32.92,Song,[karaoke],0,0,0,,{TIME:1646895,1652901}{\alpha&H80&\t(3000,6000,\alpha&HFF&)}Turn around and watch the\Nstars rise in the autumn sky
+Dialogue: 0,0:25:31.21,0:25:33.84,Default,,0,0,0,,{TIME:1531196,1533824}Midnight already?
+Dialogue: 0,0:25:33.84,0:25:37.63,Default,,0,0,0,,{TIME:1533824,1537619}You're like Cinderella.
+Dialogue: 0,0:25:38.97,0:25:40.93,Default,,0,0,0,,{TIME:1538954,1540914}Cinderella at midnight?
+Dialogue: 0,0:25:42.35,0:25:43.64,Default,,0,0,0,,{TIME:1542332,1543625}That's depressing.
+Dialogue: 0,0:26:00.32,0:26:03.12,Default,,0,0,0,,{TIME:1560309,1563103}Cinderella has never stopped being Cinderella!
+Dialogue: 0,0:26:10.54,0:26:11.88,Default,,0,0,0,,{TIME:1570527,1571862}Better?
+Dialogue: 0,0:27:02.76,0:27:06.81,Default,,0,0,0,,{TIME:1622746,1626792}I've collected enough to start\Nthinking about publishing my book.
+Dialogue: 0,0:27:06.81,0:27:08.18,Default,,0,0,0,,{TIME:1626792,1628168}I'll buy it.
+Dialogue: 0,0:27:08.18,0:27:09.48,Default,,0,0,0,,{TIME:1628168,1629461}Thank you.
+Dialogue: 0,0:27:09.48,0:27:11.31,Default,,0,0,0,,{TIME:1629461,1631296}At least one copy will sell.
+Dialogue: 0,0:27:11.31,0:27:12.73,Default,,0,0,0,,{TIME:1631296,1632714}Yes.
+Dialogue: 0,0:27:42.13,0:27:46.31,Song,[karaoke],0,0,0,,{TIME:1662119,1666290}Hey, taxi boy
+Dialogue: 0,0:27:46.31,0:27:50.77,Song,[karaoke],0,0,0,,{TIME:1666290,1670752}The stardust from the\Ncomic book movie has evaporated
+Dialogue: 0,0:27:50.77,0:27:54.61,Song,[karaoke],0,0,0,,{TIME:1670752,1674590}Hey, taxi boy
+Dialogue: 0,0:27:54.61,0:28:00.07,Song,[karaoke],0,0,0,,{TIME:1674590,1680053}A crescent moon dances at a cocktail bar
+Dialogue: 0,0:28:01.74,0:28:05.03,Song,[karaoke],0,0,0,,{TIME:1681722,1685017}A street corner at midnight
+Dialogue: 0,0:28:05.03,0:28:08.54,Song,[karaoke],0,0,0,,{TIME:1685017,1688520}A glittering magic show
+Dialogue: 0,0:28:08.54,0:28:12.00,Song,[karaoke],0,0,0,,{TIME:1688520,1691982}The Polar Star at midnight
+Dialogue: 0,0:28:12.00,0:28:15.13,Song,[karaoke],0,0,0,,{TIME:1691982,1695110}That's what you should give to her.
+Dialogue: 0,0:28:15.13,0:28:18.92,Song,[karaoke],0,0,0,,{TIME:1695110,1698906}{\t(0,2000,\alpha&H80&)}Hey, uncorrupted taxi boy
+Dialogue: 0,0:28:18.92,0:28:22.38,Song,[karaoke],0,0,0,,{TIME:1698906,1702367}{\alpha&H80&}Don't give up, no matter what
+Dialogue: 0,0:28:22.38,0:28:25.80,Song,[karaoke],0,0,0,,{TIME:1702367,1705787}{\alpha&H80&}Uncorrupted taxi boy
+Dialogue: 0,0:28:25.80,0:28:29.06,Song,[karaoke],0,0,0,,{TIME:1705787,1709041}{\alpha&H80&}You have nowhere to go
+Dialogue: 0,0:28:29.06,0:28:33.19,Song,[karaoke],0,0,0,,{TIME:1709041,1713170}{\alpha&H80&}Hey, taxi boy
+Dialogue: 0,0:28:33.19,0:28:39.40,Song,[karaoke],0,0,0,,{TIME:1713170,1719384}{\alpha&H80&\t(3000,6000,\alpha&HFF&)}A crescent moon in the rear mirror
+Dialogue: 0,0:28:17.17,0:28:19.92,Default,,0,0,0,,{TIME:1697154,1699907}What now?
+Dialogue: 0,0:28:24.18,0:28:26.89,Default,,0,0,0,,{TIME:1704161,1706872}Am I boring you?
+Dialogue: 0,0:28:26.89,0:28:28.18,Default,,0,0,0,,{TIME:1706872,1708165}Where's that from?
+Dialogue: 0,0:28:28.18,0:28:30.68,Default,,0,0,0,,{TIME:1708165,1710667}You're really asking that?
+Dialogue: 0,0:28:30.68,0:28:31.56,Default,,0,0,0,,{TIME:1710667,1711543}Yeah.
+Dialogue: 0,0:28:34.56,0:28:37.56,Default,,0,0,0,,{TIME:1714546,1717549}I like your stories.
+Dialogue: 0,0:28:44.53,0:28:46.32,Default,,0,0,0,,{TIME:1724514,1726308}Close your eyes. For a moment.
+Dialogue: 0,0:28:46.32,0:28:47.62,Default,,0,0,0,,{TIME:1726308,1727601}What?
+Dialogue: 0,0:28:47.62,0:28:49.45,Default,,0,0,0,,{TIME:1727601,1729436}Just do it.
+Dialogue: 0,0:28:50.91,0:28:53.66,Default,,0,0,0,,{TIME:1730896,1733649}And now relax.
+Dialogue: 0,0:28:55.08,0:28:56.25,Default,,0,0,0,,{TIME:1735067,1736235}You feel something, don't you?
+Dialogue: 0,0:29:13.10,0:29:21.11,Song,[karaoke],0,0,0,,{TIME:1753085,1761093}{\alpha&H80&}Wheels and smoke turn to sheet metal
+Dialogue: 0,0:29:21.11,0:29:29.07,Song,[karaoke],0,0,0,,{TIME:1761093,1769059}{\alpha&H80&}The last to surrender,\Nthe last to be thrown out
+Dialogue: 0,0:29:29.07,0:29:37.17,Song,[karaoke],0,0,0,,{TIME:1769059,1777150}{\alpha&H80&}Only the driver can be Cupid
+Dialogue: 0,0:29:37.17,0:29:45.09,Song,[karaoke],0,0,0,,{TIME:1777150,1785075}{\alpha&H80&}There were no tears,\Nthe girl was carefree
+Dialogue: 0,0:29:45.09,0:29:49.18,Song,[karaoke],0,0,0,,{TIME:1785075,1789162}{\alpha&H80&}The show begins, the windy show —
+Dialogue: 0,0:29:49.18,0:29:53.35,Song,[karaoke],0,0,0,,{TIME:1789162,1793333}{\alpha&H80&}Overcrowded forests and cities
+Dialogue: 0,0:29:53.35,0:30:01.65,Song,[karaoke],0,0,0,,{TIME:1793333,1801633}{\alpha&H80&\t(7000,8000,\alpha&H00&)}We're over, baby, locomotion
+Dialogue: 0,0:30:01.65,0:30:09.70,Song,[karaoke],0,0,0,,{TIME:1801633,1809683}The conductor and the ticket\Nhave both become tin cans
+Dialogue: 0,0:30:09.70,0:30:17.54,Song,[karaoke],0,0,0,,{TIME:1809683,1817524}The last to surrender,\Nthe last to be thrown out
+Dialogue: 0,0:30:17.54,0:30:25.67,Song,[karaoke],0,0,0,,{TIME:1817524,1825657}{\alpha&H00&\t(6000,8000,\alpha&H80&)}Only the driver can be Cupid
+Dialogue: 0,0:30:25.67,0:30:30.14,Song,[karaoke],0,0,0,,{TIME:1825657,1830120}{\alpha&H80&}The hotel was the Ritz,\Nand the girl was easy
+Dialogue: 0,0:30:30.14,0:30:33.18,Song,[karaoke],0,0,0,,{TIME:1830120,1833165}{\alpha&H80&}We're over, baby, locomotion
+Dialogue: 0,0:30:33.18,0:30:37.73,Song,[karaoke],0,0,0,,{TIME:1833165,1837711}{\alpha&H80&}The show begins, the windy show —
+Dialogue: 0,0:30:37.73,0:30:42.73,Song,[karaoke],0,0,0,,{TIME:1837711,1842716}{\alpha&H80&\t(2500,5000,\alpha&HFF&)}Overcrowded forests and cities
+Dialogue: 0,0:29:02.80,0:29:06.09,Default,,0,0,0,,{TIME:1742783,1746078}Don't give up. One more time.
+Dialogue: 0,0:29:06.09,0:29:08.60,Default,,0,0,0,,{TIME:1746078,1748580}Relax…
+Dialogue: 0,0:29:16.19,0:29:18.48,Default,,0,0,0,,{TIME:1756171,1758465}All right. Let me help you!
+Dialogue: 0,0:29:18.48,0:29:19.52,Default,,0,0,0,,{TIME:1758465,1759508}What?
+Dialogue: 0,0:29:19.52,0:29:20.90,Default,,0,0,0,,{TIME:1759508,1760884}Don't let go of my hand.
+Dialogue: 0,0:29:20.90,0:29:22.40,Default,,0,0,0,,{TIME:1760884,1762386}Okay.
+Dialogue: 0,0:29:35.41,0:29:37.96,Default,,0,0,0,,{TIME:1775399,1777943}I've been here before.
+Dialogue: 0,0:29:42.59,0:29:44.76,Default,,0,0,0,,{TIME:1782572,1784741}Right.
+Dialogue: 0,0:29:44.76,0:29:46.72,Default,,0,0,0,,{TIME:1784741,1786702}I was a doll.
+Dialogue: 0,0:29:48.97,0:29:52.72,Default,,0,0,0,,{TIME:1788954,1792708}I wanted to travel to countries I had never seen.
+Dialogue: 0,0:29:54.10,0:29:59.06,Default,,0,0,0,,{TIME:1794084,1799047}But I couldn't. I was a broken doll.
+Dialogue: 0,0:30:26.13,0:30:27.88,Default,,0,0,0,,{TIME:1826116,1827868}I'd love to see that one day…
+Dialogue: 0,0:30:27.88,0:30:29.38,Default,,0,0,0,,{TIME:1827868,1829369}Here you are.
+Dialogue: 0,0:30:33.18,0:30:36.64,Default,,0,0,0,,{TIME:1833165,1836626}You want to go abroad\Nand see the world, don't you?
+Dialogue: 0,0:30:36.64,0:30:37.77,Default,,0,0,0,,{TIME:1836626,1837753}Yes.
+Dialogue: 0,0:30:37.77,0:30:40.52,Default,,0,0,0,,{TIME:1837753,1840505}Take a good look around.
+Dialogue: 0,0:30:42.73,0:30:47.15,Default,,0,0,0,,{TIME:1842716,1847137}Everything around is broken, torn, rusted.
+Dialogue: 0,0:30:47.69,0:30:51.28,Default,,0,0,0,,{TIME:1847679,1851266}But everything shines.
+Dialogue: 0,0:30:55.83,0:30:57.41,Default,,0,0,0,,{TIME:1855812,1857397}The same goes for you, too.
+Dialogue: 0,0:30:57.41,0:30:58.91,Default,,0,0,0,,{TIME:1857397,1858899}What?
+Dialogue: 0,0:31:13.97,0:31:20.81,Song,[karaoke],0,0,0,,{TIME:1873955,1880796}My holiday dreams\Nended in the planetarium
+Dialogue: 0,0:31:20.81,0:31:27.65,Song,[karaoke],0,0,0,,{TIME:1880796,1887636}I'm looking up from the roof of the building\NRoller skater accel start
+Dialogue: 0,0:31:27.65,0:31:34.32,Song,[karaoke],0,0,0,,{TIME:1887636,1894309}It's a starless Tokyo\Nwith highways and asphalt.
+Dialogue: 0,0:31:34.32,0:31:41.37,Song,[karaoke],0,0,0,,{TIME:1894309,1901358}From Andromeda to Cassiopeia –\Nthe universe in a nutshell in our planetarium
+Dialogue: 0,0:31:41.37,0:31:48.21,Song,[karaoke],0,0,0,,{TIME:1901358,1908198}The melody of love on the street corner
+Dialogue: 0,0:31:48.21,0:31:51.26,Song,[karaoke],0,0,0,,{TIME:1908198,1911243}Hold on to your memories
+Dialogue: 0,0:31:51.26,0:31:55.01,Song,[karaoke],0,0,0,,{TIME:1911243,1914996}Prism roller, accel wheelin'
+Dialogue: 0,0:31:55.01,0:32:01.89,Song,[karaoke],0,0,0,,{TIME:1914996,1921878}Holding back my pain,\NI'm rushing to the city of my one and only.
+Dialogue: 0,0:32:01.89,0:32:04.94,Song,[karaoke],0,0,0,,{TIME:1921878,1924923}I'm going like a whirlwind.
+Dialogue: 0,0:32:04.94,0:32:08.78,Song,[karaoke],0,0,0,,{TIME:1924923,1928760}Prism roller, lonesome feeling
+Dialogue: 0,0:32:08.78,0:32:15.62,Song,[karaoke],0,0,0,,{TIME:1928760,1935600}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:32:15.62,0:32:21.20,Song,[karaoke],0,0,0,,{TIME:1935600,1941189}He's only lonely only Skateroller
+Dialogue: 0,0:32:22.54,0:32:29.38,Song,[karaoke],0,0,0,,{TIME:1942524,1949364}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:32:29.38,0:32:36.09,Song,[karaoke],0,0,0,,{TIME:1949364,1956079}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:33:03.71,0:33:10.59,Song,[karaoke],0,0,0,,{TIME:1983690,1990572}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:33:10.59,0:33:17.43,Song,[karaoke],0,0,0,,{TIME:1990572,1997412}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:33:17.43,0:33:24.10,Song,[karaoke],0,0,0,,{TIME:1997412,2004085}From Cassiopeia to Pole Star –\Nwe travel further and further in our planetarium
+Dialogue: 0,0:33:24.10,0:33:27.19,Song,[karaoke],0,0,0,,{TIME:2004085,2007172}A spectrum shimmers in your eyes
+Dialogue: 0,0:33:27.19,0:33:31.15,Song,[karaoke],0,0,0,,{TIME:2007172,2011134}Runaway sailing, accel start
+Dialogue: 0,0:33:31.15,0:33:37.86,Song,[karaoke],0,0,0,,{TIME:2011134,2017849}Winter constellations herald changes, drawing us\Nlike magnets and directing our gazes upwards
+Dialogue: 0,0:33:37.86,0:33:41.03,Song,[karaoke],0,0,0,,{TIME:2017849,2021019}I'm in Tokyo, with tears in my eyes.
+Dialogue: 0,0:33:41.03,0:33:44.91,Song,[karaoke],0,0,0,,{TIME:2021019,2024898}Exciting place, lonesome express.
+Dialogue: 0,0:33:44.91,0:33:51.80,Song,[karaoke],0,0,0,,{TIME:2024898,2031780}The Milky Way flowing across\Nthe night sky reminds me of our dreams
+Dialogue: 0,0:33:51.80,0:33:54.84,Song,[karaoke],0,0,0,,{TIME:2031780,2034824}Hold on to your memories
+Dialogue: 0,0:33:54.84,0:33:58.68,Song,[karaoke],0,0,0,,{TIME:2034824,2038662}Prism roller, accel wheelin'
+Dialogue: 0,0:33:58.68,0:34:05.64,Song,[karaoke],0,0,0,,{TIME:2038662,2045627}I'm speeding down the highway\Nto the city of my one and only
+Dialogue: 0,0:34:05.64,0:34:08.77,Song,[karaoke],0,0,0,,{TIME:2045627,2048755}breaking through the night fog.
+Dialogue: 0,0:34:08.77,0:34:12.69,Song,[karaoke],0,0,0,,{TIME:2048755,2052676}Prism roller, lonesome feeling
+Dialogue: 0,0:34:12.69,0:34:19.61,Song,[karaoke],0,0,0,,{TIME:2052676,2059599}{\t(0,6700,\alpha&H30&)}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:34:19.61,0:34:25.08,Song,[karaoke],0,0,0,,{TIME:2059599,2065063}{\alpha&H30&\t(0,6700,\alpha&H50&)}He's only lonely only Skateroller
+Dialogue: 0,0:34:26.58,0:34:33.50,Song,[karaoke],0,0,0,,{TIME:2066565,2073488}{\alpha&H80&}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:34:33.50,0:34:40.55,Song,[karaoke],0,0,0,,{TIME:2073488,2080537}{\alpha&H80&\t(0,6700,\alpha&HB0&)}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:34:40.55,0:34:47.43,Song,[karaoke],0,0,0,,{TIME:2080537,2087419}{\alpha&HB0&\t(0,6700,\alpha&HD0&)}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:34:47.43,0:34:54.15,Song,[karaoke],0,0,0,,{TIME:2087419,2094134}{\alpha&HD0&\t(0,6700,\alpha&HFF&)}He's only lonely only\NSkateroller Roadrunner
+Dialogue: 0,0:34:28.29,0:34:30.33,Default,,0,0,0,,{TIME:2068275,2070318}I can see it too.
+Dialogue: 0,0:34:30.33,0:34:32.25,Default,,0,0,0,,{TIME:2070318,2072237}I think.
+Dialogue: 0,0:34:42.76,0:34:44.76,Default,,0,0,0,,{TIME:2082747,2084749}This is to remember our shared dream.
+Dialogue: 0,0:35:46.62,0:35:51.62,Sign,[sign],0,0,0,,{TIME:2146603,2151608}{\an2\fad(800,0)}“Love is everything”
+Dialogue: 0,0:36:17.11,0:36:23.70,Song,[karaoke],0,0,0,,{TIME:2177092,2183682}The lovers lined up in the display window
+Dialogue: 0,0:36:23.70,0:36:29.95,Song,[karaoke],0,0,0,,{TIME:2183682,2189938}Trying on clothes,\Nburning for the avant-garde
+Dialogue: 0,0:36:29.95,0:36:36.58,Song,[karaoke],0,0,0,,{TIME:2189938,2196569}Lipstick department, dress department,\Nlife's journey department
+Dialogue: 0,0:36:36.58,0:36:43.01,Song,[karaoke],0,0,0,,{TIME:2196569,2202992}So many more dreams to come.
+Dialogue: 0,0:36:43.01,0:36:49.64,Song,[karaoke],0,0,0,,{TIME:2202992,2209624}The salesman naps exhausted\Nin his warehouse,
+Dialogue: 0,0:36:49.64,0:36:56.35,Song,[karaoke],0,0,0,,{TIME:2209624,2216339}in love with a mannequin\Nfrom the display window.
+Dialogue: 0,0:38:22.61,0:38:28.99,Song,[karaoke],0,0,0,,{TIME:2302592,2308973}Christmas is beginning,\Nbut it is coming to an end
+Dialogue: 0,0:38:28.99,0:38:35.79,Song,[karaoke],0,0,0,,{TIME:2308973,2315772}A spaceman lights Christmas candles
+Dialogue: 0,0:38:35.79,0:38:42.29,Song,[karaoke],0,0,0,,{TIME:2315772,2322278}The trees lean, feeling the approaching amok
+Dialogue: 0,0:38:42.29,0:38:49.05,Song,[karaoke],0,0,0,,{TIME:2322278,2329035}A winter storm is raging in the streets
+Dialogue: 0,0:38:49.05,0:38:55.60,Song,[karaoke],0,0,0,,{TIME:2329035,2335583}Colder than the cosmic vacuum
+Dialogue: 0,0:38:55.60,0:39:02.11,Song,[karaoke],0,0,0,,{TIME:2335583,2342090}A winter storm shrouds the city
+Dialogue: 0,0:39:02.11,0:39:11.16,Song,[karaoke],0,0,0,,{TIME:2342090,2351140}Colder than the cosmic vacuum
+Dialogue: 0,0:39:24.67,0:39:31.22,Song,[karaoke],0,0,0,,{TIME:2364654,2371202}Christmas is beginning,\Nbut it is coming to an end
+Dialogue: 0,0:39:31.22,0:39:38.22,Song,[karaoke],0,0,0,,{TIME:2371202,2378209}{\t(500,4000,\alpha&H80&)}A spaceman lights Christmas candles
+Dialogue: 0,0:39:38.22,0:39:44.77,Song,[karaoke],0,0,0,,{TIME:2378209,2384757}{\alpha&H80&}The trees lean, feeling the approaching amok
+Dialogue: 0,0:39:44.77,0:39:51.32,Song,[karaoke],0,0,0,,{TIME:2384757,2391306}{\alpha&H80&}A winter storm is raging in the streets
+Dialogue: 0,0:39:51.32,0:39:57.83,Song,[karaoke],0,0,0,,{TIME:2391306,2397812}{\alpha&H80&}Colder than the cosmic vacuum
+Dialogue: 0,0:39:57.83,0:40:04.46,Song,[karaoke],0,0,0,,{TIME:2397812,2404444}{\alpha&H80&}A winter storm shrouds the city
+Dialogue: 0,0:40:04.46,0:40:11.93,Song,[karaoke],0,0,0,,{TIME:2404444,2411910}{\alpha&H80&\t(3500,7500,\alpha&HFF&)}Colder than the cosmic vacuum
+Dialogue: 0,0:38:29.36,0:38:31.70,Default,,0,0,0,,{TIME:2309349,2311684}I managed to get “Tales from\Nthe Street Corner” published.
+Dialogue: 0,0:38:33.91,0:38:35.37,Default,,0,0,0,,{TIME:2313895,2315355}But I feel empty.
+Dialogue: 0,0:39:34.39,0:39:36.81,Default,,0,0,0,,{TIME:2374372,2376791}What was your name?
+Dialogue: 0,0:39:36.81,0:39:40.06,Default,,0,0,0,,{TIME:2376791,2380044}What did you do, how did you live?
+Dialogue: 0,0:39:40.98,0:39:42.90,Default,,0,0,0,,{TIME:2380962,2382881}None of this matters.
+Dialogue: 0,0:39:45.27,0:39:50.70,Default,,0,0,0,,{TIME:2385258,2390680}I just didn't want to lose the one person\Nin this city who shared my dreams.
+Dialogue: 0,0:40:06.38,0:40:10.34,Default,,0,0,0,,{TIME:2406362,2410325}In winter, the city runs rampant with demons.
+Dialogue: 0,0:40:16.85,0:40:20.81,Default,,0,0,0,,{TIME:2416831,2420793}As if everyone had forgotten\Nabout the arrival of spring.
+Dialogue: 0,0:40:29.19,0:40:31.53,Song,[karaoke],0,0,0,,{TIME:2429177,2431512}Cinderella, baby.
+Dialogue: 0,0:40:33.20,0:40:35.20,Song,[karaoke],0,0,0,,{TIME:2433181,2435183}Wanna see a game?
+Dialogue: 0,0:40:37.83,0:40:39.74,Song,[karaoke],0,0,0,,{TIME:2437810,2439729}Wake up
+Dialogue: 0,0:40:42.12,0:40:44.12,Song,[karaoke],0,0,0,,{TIME:2442106,2444108}Make up
+Dialogue: 0,0:40:46.42,0:40:48.42,Song,[karaoke],0,0,0,,{TIME:2446402,2448404}Hurry up
+Dialogue: 0,0:40:50.67,0:40:52.67,Song,[karaoke],0,0,0,,{TIME:2450657,2452659}Dress up
+Dialogue: 0,0:40:55.13,0:41:02.52,Song,[karaoke],0,0,0,,{TIME:2455119,2462502}And go back to your home
+Dialogue: 0,0:41:05.40,0:41:09.57,Song,[karaoke],0,0,0,,{TIME:2465380,2469550}Cinderella, baby
+Dialogue: 0,0:41:09.57,0:41:13.78,Song,[karaoke],0,0,0,,{TIME:2469550,2473763}You're running out of time
+Dialogue: 0,0:41:13.78,0:41:18.12,Song,[karaoke],0,0,0,,{TIME:2473763,2478101}The coach is waiting
+Dialogue: 0,0:41:18.12,0:41:22.70,Song,[karaoke],0,0,0,,{TIME:2478101,2482689}For you get on it
+Dialogue: 0,0:41:22.70,0:41:25.16,Song,[karaoke],0,0,0,,{TIME:2482689,2485149}Wake up
+Dialogue: 0,0:41:27.17,0:41:29.13,Song,[karaoke],0,0,0,,{TIME:2487151,2489112}Make up
+Dialogue: 0,0:41:31.55,0:41:33.55,Song,[karaoke],0,0,0,,{TIME:2491531,2493533}Hurry up
+Dialogue: 0,0:41:35.84,0:41:37.84,Song,[karaoke],0,0,0,,{TIME:2495827,2497829}Dress up
+Dialogue: 0,0:41:40.22,0:41:48.06,Song,[karaoke],0,0,0,,{TIME:2500206,2508047}And go back to your home
+Dialogue: 0,0:41:50.94,0:41:59.57,Song,[karaoke],0,0,0,,{TIME:2510925,2519559}I look in anguish into your bright eyes.
+Dialogue: 0,0:41:59.57,0:42:03.91,Song,[karaoke],0,0,0,,{TIME:2519559,2523896}The clock's ticking,
+Dialogue: 0,0:42:03.91,0:42:08.58,Song,[karaoke],0,0,0,,{TIME:2523896,2528568}you're leaving.
+Dialogue: 0,0:42:08.58,0:42:10.79,Song,[karaoke],0,0,0,,{TIME:2528568,2530778}Wake up
+Dialogue: 0,0:42:12.88,0:42:14.88,Song,[karaoke],0,0,0,,{TIME:2532864,2534866}Make up
+Dialogue: 0,0:42:17.47,0:42:19.47,Song,[karaoke],0,0,0,,{TIME:2537452,2539454}Hurry up
+Dialogue: 0,0:42:21.76,0:42:23.77,Song,[karaoke],0,0,0,,{TIME:2541748,2543750}Dress up
+Dialogue: 0,0:42:26.23,0:42:34.03,Song,[karaoke],0,0,0,,{TIME:2546210,2554010}And go back to your home
+Dialogue: 0,0:42:34.03,0:42:40.70,Song,[karaoke],0,0,0,,{TIME:2554010,2560683}Dreams, dreams – they're\Nthe only thing we have left.
+Dialogue: 0,0:42:42.83,0:42:51.71,Song,[karaoke],0,0,0,,{TIME:2562810,2571694}{\fad(0,500)}Go now back to your home
+Dialogue: 0,0:43:08.23,0:43:10.23,Song,[karaoke],0,0,0,,{TIME:2588211,2590213}Wake up
+Dialogue: 0,0:43:12.52,0:43:14.52,Song,[karaoke],0,0,0,,{TIME:2592507,2594509}Make up
+Dialogue: 0,0:43:17.07,0:43:19.07,Song,[karaoke],0,0,0,,{TIME:2597053,2599055}Hurry up
+Dialogue: 0,0:43:21.41,0:43:23.41,Song,[karaoke],0,0,0,,{TIME:2601390,2603392}Dress up
+Dialogue: 0,0:43:25.79,0:43:34.88,Song,[karaoke],0,0,0,,{TIME:2605770,2614862}{\fad(0,500)}And go now back to your home
+Dialogue: 0,0:43:36.50,0:43:40.88,Song,[karaoke],0,0,0,,{TIME:2616489,2620868}Cinderella, baby
+Dialogue: 0,0:43:40.88,0:43:45.39,Song,[karaoke],0,0,0,,{TIME:2620868,2625373}Wherever you go,
+Dialogue: 0,0:43:45.39,0:43:49.81,Song,[karaoke],0,0,0,,{TIME:2625373,2629794}you keep forgetting
+Dialogue: 0,0:43:49.81,0:43:54.98,Song,[karaoke],0,0,0,,{TIME:2629794,2634966}the tin night sky.
+Dialogue: 0,0:44:21.01,0:44:25.05,Song,[karaoke],0,0,0,,{TIME:2660992,2665037}Cinderella lucky, rocky,
+Dialogue: 0,0:44:25.05,0:44:29.06,Song,[karaoke],0,0,0,,{TIME:2665037,2669041}everybody loves you.
+Dialogue: 0,0:44:29.97,0:44:33.98,Song,[karaoke],0,0,0,,{TIME:2669959,2673963}Cinderella lucky, rocky,
+Dialogue: 0,0:44:33.98,0:44:37.77,Song,[karaoke],0,0,0,,{TIME:2673963,2677758}everybody loves you.
+Dialogue: 0,0:44:38.90,0:44:42.82,Song,[karaoke],0,0,0,,{TIME:2678885,2682805}Cinderella lucky, rocky,
+Dialogue: 0,0:44:42.82,0:44:47.66,Song,[karaoke],0,0,0,,{TIME:2682805,2687643}everybody loves you.
+Dialogue: 0,0:44:47.66,0:44:51.66,Song,[karaoke],0,0,0,,{TIME:2687643,2691647}Cinderella lucky, rocky,
+Dialogue: 0,0:44:51.66,0:44:55.88,Song,[karaoke],0,0,0,,{TIME:2691647,2695860}{\t(0,4213,\alpha&H20&)}everybody loves you.
+Dialogue: 0,0:44:56.54,0:45:00.38,Song,[karaoke],0,0,0,,{TIME:2696527,2700364}{\alpha&H40&\t(0,3800,\alpha&H80&)}Cinderella lucky, rocky,
+Dialogue: 0,0:45:00.38,0:45:05.22,Song,[karaoke],0,0,0,,{TIME:2700364,2705203}{\alpha&H80&\t(0,3800,\alpha&HFF&)}everybody loves you.
+Dialogue: 0,0:45:50.43,0:45:55.43,Song,[karaoke],0,0,0,,{TIME:2750414,2755419}Today I went into town
+Dialogue: 0,0:45:55.43,0:46:00.40,Song,[karaoke],0,0,0,,{TIME:2755419,2760383}and this boy showed up
+Dialogue: 0,0:46:00.40,0:46:05.32,Song,[karaoke],0,0,0,,{TIME:2760383,2765304}He was on me like glue
+Dialogue: 0,0:46:05.32,0:46:10.32,Song,[karaoke],0,0,0,,{TIME:2765304,2770309}He asked me out for coffee
+Dialogue: 0,0:46:10.32,0:46:15.16,Song,[karaoke],0,0,0,,{TIME:2770309,2775147}And what could I do?
+Dialogue: 0,0:46:15.16,0:46:20.21,Song,[karaoke],0,0,0,,{TIME:2775147,2780194}There was one way out
+Dialogue: 0,0:46:20.21,0:46:25.21,Song,[karaoke],0,0,0,,{TIME:2780194,2785199}I went where I wanted to go
+Dialogue: 0,0:46:25.21,0:46:30.26,Song,[karaoke],0,0,0,,{TIME:2785199,2790246}To cuddle up to you
+Dialogue: 0,0:46:30.26,0:46:35.10,Song,[karaoke],0,0,0,,{TIME:2790246,2795084}{\t(500,2500,\alpha&H80&)}Sans toi ma mie
+Dialogue: 0,0:46:35.10,0:46:50.24,Song,[karaoke],0,0,0,,{TIME:2795084,2810224}{\alpha&H80&}Love travels through the sky like the wind
+Dialogue: 0,0:46:50.24,0:46:55.33,Song,[karaoke],0,0,0,,{TIME:2810224,2815313}{\alpha&H80&}Sans toi ma mie
+Dialogue: 0,0:46:55.33,0:47:05.21,Song,[karaoke],0,0,0,,{TIME:2815313,2825197}{\alpha&H80&}I'm sad, and my world is collapsing
+Dialogue: 0,0:47:05.21,0:47:09.09,Song,[karaoke],0,0,0,,{TIME:2825197,2829076}{\alpha&H80&\t(0,3000,\alpha&H00&)}Sans toi ma mie.
+Dialogue: 0,0:47:30.07,0:47:49.84,Song,[karaoke],0,0,0,,{TIME:2850056,2869825}Remembering those happy, dreamy days
+Dialogue: 0,0:47:49.84,0:47:54.85,Song,[karaoke],0,0,0,,{TIME:2869825,2874830}Sans toi ma mie
+Dialogue: 0,0:47:54.85,0:48:04.73,Song,[karaoke],0,0,0,,{TIME:2874830,2884715}I grow sad and my world grows dark
+Dialogue: 0,0:48:04.73,0:48:08.69,Song,[karaoke],0,0,0,,{TIME:2884715,2888677}Sans toi ma mie
+Dialogue: 0,0:48:09.69,0:48:13.57,Song,[karaoke],0,0,0,,{TIME:2889678,2893557}Sans toi ma mie
+Dialogue: 0,0:48:14.70,0:48:18.62,Song,[karaoke],0,0,0,,{TIME:2894683,2898604}{\t(2500,3900,\alpha&H80&)}Sans toi ma mie
+Dialogue: 0,0:48:19.70,0:48:21.71,Song,[karaoke],0,0,0,,{TIME:2899688,2901690}{\alpha&H80&\t(0,2000,\alpha&HFF&)}Sans toi ma mie.
+Dialogue: 0,0:46:32.72,0:46:36.10,Default,,0,0,0,,{TIME:2792707,2796085}They say there is no spring in this city.
+Dialogue: 0,0:46:37.98,0:46:40.86,Default,,0,0,0,,{TIME:2797962,2800840}But actually there really is, just hidden.
+Dialogue: 0,0:46:43.23,0:46:46.86,Default,,0,0,0,,{TIME:2803217,2806846}Look around you. Do you see spring?
+Dialogue: 0,0:46:46.86,0:46:49.74,Default,,0,0,0,,{TIME:2806846,2809724}Look at those fake flowerbeds.
+Dialogue: 0,0:46:49.74,0:46:51.66,Default,,0,0,0,,{TIME:2809724,2811642}These avenues artificially planted with trees.
+Dialogue: 0,0:46:54.12,0:46:58.16,Default,,0,0,0,,{TIME:2814103,2818149}No matter where you look,\Nthere is no true nature.
+Dialogue: 0,0:46:59.29,0:47:04.05,Default,,0,0,0,,{TIME:2819275,2824030}But somewhere in all this there's real spring.
+Dialogue: 0,0:47:04.05,0:47:04.96,Default,,0,0,0,,{TIME:2824030,2824947}Indeed.
+Dialogue: 0,0:55:01.02,0:55:06.03,Sign,,0,0,0,,{TIME:3301006,3306011}{\an2}Unauthorized reproduction,\Nbroadcast, distribution, rental\Nor commercial use of this video program\Nis prohibited by law and severely punished.
+Comment: 0,0:00:14.76,0:00:14.76,Default,[chapter],0,0,0,,{TIME:14765,14765}Intro
+Comment: 0,0:02:03.99,0:02:03.99,Default,[chapter],0,0,0,,{TIME:123999,123999}Bespop Scout
+Comment: 0,0:06:17.12,0:06:17.12,Default,[chapter],0,0,0,,{TIME:377127,377127}Captivating 19
+Comment: 0,0:09:33.44,0:09:33.44,Default,[chapter],0,0,0,,{TIME:573448,573448}Airplaying
+Comment: 0,0:13:20.55,0:13:20.55,Default,[chapter],0,0,0,,{TIME:800550,800550}Diamond Ring of Love
+Comment: 0,0:15:00.19,0:15:00.19,Default,[chapter],0,0,0,,{TIME:900191,900191}Radio City Fantasy
+Comment: 0,0:16:50.55,0:16:50.55,Default,[chapter],0,0,0,,{TIME:1010551,1010551}Farewell, Summertime Highway
+Comment: 0,0:18:43.37,0:18:43.37,Default,[chapter],0,0,0,,{TIME:1123372,1123372}Submarine
+Comment: 0,0:20:32.14,0:20:32.14,Default,[chapter],0,0,0,,{TIME:1232148,1232148}Moonlight Coaster
+Comment: 0,0:23:50.34,0:23:50.34,Default,[chapter],0,0,0,,{TIME:1430346,1430346}Crazy Dance
+Comment: 0,0:25:23.10,0:25:23.10,Default,[chapter],0,0,0,,{TIME:1523105,1523105}Lily Collection
+Comment: 0,0:27:39.07,0:27:39.07,Default,[chapter],0,0,0,,{TIME:1659074,1659074}Uncorrupted Taxi Boy
+Comment: 0,0:28:56.23,0:28:56.23,Default,[chapter],0,0,0,,{TIME:1736235,1736235}Tinplate Locomotion
+Comment: 0,0:30:58.89,0:30:58.89,Default,[chapter],0,0,0,,{TIME:1858899,1858899}Lonely Roller
+Comment: 0,0:35:59.03,0:35:59.03,Default,[chapter],0,0,0,,{TIME:2159032,2159032}Department Store
+Comment: 0,0:37:46.89,0:37:46.89,Default,[chapter],0,0,0,,{TIME:2266890,2266890}X'mas Feedback Spaceman
+Comment: 0,0:40:26.00,0:40:26.00,Default,[chapter],0,0,0,,{TIME:2426007,2426007}Cinderella Lucky Rocky
+Comment: 0,0:45:38.40,0:45:38.40,Default,[chapter],0,0,0,,{TIME:2738402,2738402}Sans Toi Ma Mie
+Comment: 0,0:49:14.99,0:49:14.99,Default,[chapter],0,0,0,,{TIME:2954994,2954994}Farewell, Summertime Highway
+Comment: 0,0:51:43.30,0:51:43.30,Default,[chapter],0,0,0,,{TIME:3103309,3103309}Credits / Airplaying
+
