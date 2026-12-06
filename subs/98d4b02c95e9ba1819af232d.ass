@@ -1,0 +1,26 @@
+[Script Info]
+Title: Default file
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 720
+PlayResY: 480
+ScaledBorderAndShadow: yes
+Audio File: 
+Video File: 
+Video Aspect Ratio: 0
+Video Zoom: 6
+Video Position: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue1,Tahoma,24,&H001BFEF9,&H000000FF,&H1F000000,&H8F000000,1,0,0,0,100,100,0,0,1,1.4,1.7,2,80,80,15,1
+Style: Dialogue2,Tahoma,25,&H001BFEF9,&H000000FF,&H1F000000,&H8F000000,1,0,0,0,100,100,0,0,1,1.4,1.7,2,80,80,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.94,0:00:34.84,Dialogue2,Unknown,0000,0000,0000,,{\an5\pos(353,71)}DOMINION
+Dialogue: 0,0:00:29.35,0:00:34.84,Dialogue1,Unknown,0000,0000,0000,,"CRIME FACTOR"
+Dialogue: 0,0:00:37.46,0:00:42.33,Dialogue1,Unknown,0000,0000,0000,,Or...
+Dialogue: 0,0:00:43.56,0:00:55.64,Dialogue2,Unknown,0000,0000,0000,,{\an5\pos(356,73)}DOMINION
+Dialogue: 0,0:00:49.83,0:00:55.64,Dialogue1,Unknown,0000,0000,0000,,"Good People Will Commit Crimes...\NOf Course, Bad People Too..."
+
