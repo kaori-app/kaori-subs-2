@@ -1,0 +1,84 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Default Raised,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:03.68,Default,SIGN,0,0,0,,{\fad(1000,500)\bord0\shad0\blur0.3\b1\fnGeorgia\fscx90\fscy120\fs30\c&H9B9C9B&\pos(320,105)}Chibi Theater
+Dialogue: 0,0:00:00.08,0:00:03.68,Default,SIGN,0,0,0,,{\fad(1000,500)\bord0\shad0\blur0.3\b1\an8\fnGeorgia\fscx90\fscy120\fs30\c&H9B9C9B&\pos(320,230)}The Mr. Fool in My Heart
+Dialogue: 0,0:00:06.52,0:00:09.52,Default,SIGN,0,0,0,,{\fad(580,200)\bord3\shad0\blur0.3\b1\frz358.3\3c&HBDDCEC&\c&H486175&\pos(228.33,124.45)}Tarot
+Dialogue: 0,0:00:06.52,0:00:09.52,Default,SIGN,0,0,0,,{\fad(580,200)\bord3\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz22.03\pos(288.89,113.89)}Club
+Dialogue: 0,0:00:06.52,0:00:09.52,Default,SIGN,0,0,0,,{\fad(580,200)\bord3\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\pos(346.67,92.22)\frz11.7}Special
+Dialogue: 0,0:00:06.52,0:00:09.52,Default,SIGN,0,0,0,,{\fad(580,200)\bord3\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz341.3\pos(421.66,102.23)}Strategy
+Dialogue: 0,0:00:06.72,0:00:09.52,Default,SIGN,0,0,0,,{\fad(1200,200)\bord8\shad0\blur0.3\fnGeorgia\an8\b1\fscx90\fs40\3c&H000000&\c&HA0755C&\pos(347.78,281.11)}The Mr. Fool in My Heart
+Dialogue: 1,0:00:06.72,0:00:09.52,Default,SIGN,0,0,0,,{\fad(1200,200)\bord4\shad0\blur0.3\fnGeorgia\an8\b1\fscx90\fs40\3c&HCCE0EF&\c&HA0755C&\pos(347.78,281.11)}The Mr. Fool in My Heart
+Dialogue: 0,0:00:10.72,0:00:14.43,Default Raised,Derrick?,0,0,0,,I only just got here, so I don't \Nreally understand Mr. Fool yet.
+Dialogue: 0,0:00:11.00,0:00:23.04,Default,SIGN,0,0,0,,{\fad(250,0)\bord4\yshad2\xshad0\blur3\fnGeorgia\an8\b1\fscx90\fs15\3c&H000000&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 1,0:00:11.00,0:00:23.04,Default,SIGN,0,0,0,,{\fad(250,0)\bord1.5\shad0\blur0.3\fnGeorgia\an8\b1\fscx90\fs15\3c&HCCE0EF&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 0,0:00:11.12,0:00:23.04,Default,SIGN,0,0,0,,{\q2\an1\fnTimes New Roman\b1\fs16\fscx80\blur0.3\bord2\shad0\move(614,334,-286,334)\c&HBFE0E6&\3c&H3A414D&}"Human-faced fruit" found in a pumpkin field! Experts say this is normal for diseased fruits, and suggest the public refrain from consuming them. Bansy Harbor to lease out their own
+Dialogue: 0,0:00:11.24,0:00:23.04,Default,SIGN,0,0,0,,{\bord1.5\shad0\blur0.3\b1\frz358.3\fs9\3c&HBDDCEC&\c&H486175&\pos(492.78,68.89)}Tarot
+Dialogue: 0,0:00:11.24,0:00:23.04,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz22.03\pos(516.67,63.89)}Club
+Dialogue: 0,0:00:11.24,0:00:23.04,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175\frz11.7\pos(536.67,56.67)}Special
+Dialogue: 0,0:00:11.24,0:00:23.04,Default,SIGN,0,0,0,,{\fs9\bord1.5\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz341.3\pos(566.11,61)}Strategy
+Dialogue: 0,0:00:14.96,0:00:18.98,Default Raised,Derrick?,0,0,0,,But he dared to disregard those \Nterrifying monsters deep in the darkness
+Dialogue: 0,0:00:18.98,0:00:23.04,Default Raised,Derrick?,0,0,0,,when he pulled me out of that cursed land. \NHe {\i1}must{\i0} be all-powerful and fearless.
+Dialogue: 0,0:00:27.28,0:00:29.92,Default,Klein,0,0,0,,This place isn't really haunted, is it?
+Dialogue: 0,0:00:27.96,0:00:29.92,Default,SIGN,0,0,0,,{\fad(300,0)\\c&HD98490&\bord5\shad0\blur0.3\an8\fs36\b1\fnComic Sans MS\3c&H3C3D3D&\pos(215,12)}Currently on\NNight Patrol
+Dialogue: 0,0:00:29.92,0:00:36.44,Default,SIGN,0,0,0,,{\bord1.5\shad0\blur0.3\b1\frz358.3\fs9\3c&HBDDCEC&\c&H486175&\pos(492.78,68.89)}Tarot
+Dialogue: 0,0:00:29.92,0:00:36.44,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz22.03\pos(516.67,63.89)}Club
+Dialogue: 0,0:00:29.92,0:00:36.44,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175\frz11.7\pos(536.67,56.67)}Special
+Dialogue: 0,0:00:29.92,0:00:36.44,Default,SIGN,0,0,0,,{\fs9\bord1.5\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz341.3\pos(566.11,61)}Strategy
+Dialogue: 0,0:00:29.92,0:00:36.44,Default,SIGN,0,0,0,,{\bord4\yshad2\xshad0\blur3\fnGeorgia\an8\b1\fscx90\fs15\3c&H000000&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 1,0:00:29.92,0:00:36.44,Default,SIGN,0,0,0,,{\bord1.5\shad0\blur0.3\fnGeorgia\an8\b1\fscx90\fs15\3c&HCCE0EF&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 0,0:00:29.92,0:00:36.44,Default,SIGN,0,0,0,,{\q2\an1\fnTimes New Roman\b1\fs16\fscx80\blur0.3\bord2\shad0\c&HBFE0E6&\3c&H3A414D&\move(53.33,334,-444.67,334)}fountain pen at a discounted rate of 1 soli per hour! Requires deposit fee. Cherwood Borough stirs up a wave of fashion this week! The right-sided monocle is currently very popular among young men and women. The
+Dialogue: 0,0:00:30.49,0:00:34.54,Default Raised,Alger,0,0,0,,To my mind, Mr. Fool is naturally powerful.
+Dialogue: 0,0:00:34.54,0:00:36.44,Default Raised,Alger,0,0,0,,Powerful enough to rival the gods.
+Dialogue: 0,0:00:44.90,0:00:47.84,Default,Klein,0,0,0,,I'm only Sequence 8! Don't come near me!
+Dialogue: 0,0:00:47.84,0:00:56.84,Default,SIGN,0,0,0,,{\bord1.5\shad0\blur0.3\b1\frz358.3\fs9\3c&HBDDCEC&\c&H486175&\pos(492.78,68.89)}Tarot
+Dialogue: 0,0:00:47.84,0:00:56.84,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz22.03\pos(516.67,63.89)}Club
+Dialogue: 0,0:00:47.84,0:00:56.84,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175\frz11.7\pos(536.67,56.67)}Special
+Dialogue: 0,0:00:47.84,0:00:56.84,Default,SIGN,0,0,0,,{\fs9\bord1.5\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz341.3\pos(566.11,61)}Strategy
+Dialogue: 0,0:00:47.84,0:00:56.84,Default,SIGN,0,0,0,,{\bord4\yshad2\xshad0\blur3\fnGeorgia\an8\b1\fscx90\fs15\3c&H000000&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 1,0:00:47.84,0:00:56.84,Default,SIGN,0,0,0,,{\bord1.5\shad0\blur0.3\fnGeorgia\an8\b1\fscx90\fs15\3c&HCCE0EF&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 0,0:00:47.84,0:00:56.84,Default,SIGN,0,0,0,,{\q2\an1\fnTimes New Roman\b1\fs16\fscx80\blur0.3\bord2\shad0\c&HBFE0E6&\3c&H3A414D&\move(53.33,334,-627.67,334)}"Soaring Express" direct train service to Constant City has completed its 100th journey! Passengers who have traveled frequently between Tingen and Constant claim to have experienced Beyonder. A man has reported that his diary was exposed and spread
+Dialogue: 0,0:00:48.22,0:00:50.12,Default Raised,Audrey,0,0,0,,I must first apologize.
+Dialogue: 0,0:00:50.12,0:00:52.87,Default Raised,Audrey,0,0,0,,I always use money to \Ncompensate any transaction.
+Dialogue: 0,0:00:52.87,0:00:56.84,Default Raised,Audrey,0,0,0,,But a man like Mr. Fool wouldn't care about\N something as unsophisticated as money.
+Dialogue: 0,0:00:59.08,0:01:01.60,Default,SIGN,0,0,0,,{\fad(300,0)\c&H5796D4&\bord5\shad0\blur0.3\an8\fs36\b1\fnComic Sans MS\3c&H232868&\pos(408.33,16.67)}Mission allowance
+Dialogue: 0,0:01:01.60,0:01:07.72,Default Raised,Audrey,0,0,0,,All in all, Mr. Fool is a calm, unshakable \Nancient sage with transcendent wisdom.
+Dialogue: 0,0:01:01.60,0:01:07.72,Default,SIGN,0,0,0,,{\bord1.5\shad0\blur0.3\b1\frz358.3\fs9\3c&HBDDCEC&\c&H486175&\pos(492.78,68.89)}Tarot
+Dialogue: 0,0:01:01.60,0:01:07.72,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz22.03\pos(516.67,63.89)}Club
+Dialogue: 0,0:01:01.60,0:01:07.72,Default,SIGN,0,0,0,,{\bord1.5\fs9\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175\frz11.7\pos(536.67,56.67)}Special
+Dialogue: 0,0:01:01.60,0:01:07.72,Default,SIGN,0,0,0,,{\fs9\bord1.5\shad0\blur0.3\b1\3c&HBDDCEC&\c&H486175&\frz341.3\pos(566.11,61)}Strategy
+Dialogue: 0,0:01:01.60,0:01:07.72,Default,SIGN,0,0,0,,{\bord4\yshad2\xshad0\blur3\fnGeorgia\an8\b1\fscx90\fs15\3c&H000000&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 1,0:01:01.60,0:01:07.72,Default,SIGN,0,0,0,,{\bord1.5\shad0\blur0.3\fnGeorgia\an8\b1\fscx90\fs15\3c&HCCE0EF&\c&HA0755C&\pos(532.78,125.56)}The Mr. Fool in My Heart
+Dialogue: 0,0:01:01.60,0:01:07.72,Default,SIGN,0,0,0,,{\q2\an1\fnTimes New Roman\b1\fs16\fscx80\blur0.3\bord2\shad0\c&HBFE0E6&\3c&H3A414D&\move(8.89,334,-454.11,334)}around while he was asleep. Illegal copies of this notebook have already become widespread. The King of Loen has recently passed the Higher Examination Bill, and Backlund will be the first to test implementation.
+Dialogue: 0,0:01:10.65,0:01:12.89,Default,Leonard,0,0,0,,What are you looking at? \NYou seem so focused.
+Dialogue: 0,0:01:12.89,0:01:14.44,Default,Klein,0,0,0,,Say, what do {\i1}you{\i0} think?
+Dialogue: 0,0:01:15.01,0:01:18.44,Default,Klein,0,0,0,,Which has the better balance:\N a Clown or a cat?
+Dialogue: 0,0:01:20.55,0:01:21.35,Default,Leonard,0,0,0,,Huh?
+

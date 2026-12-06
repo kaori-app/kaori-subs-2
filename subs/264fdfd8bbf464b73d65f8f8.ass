@@ -1,0 +1,43 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 804
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,0,2,10,10,30,1
+Style: Sign,Times New Roman,35,&H00FFFFFF,&H0000FFFF,&H002E54A0,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,10,10,30,1
+Style: Sign2,Times New Roman,40,&H0009E7FA,&H0000FFFF,&H00160001,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,2,10,10,30,1
+Style: Sign3,Noto Sans,40,&H00566158,&H0000FFFF,&H00252B36,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0,2,10,10,30,1
+Style: Sign4,Noto Sans,55,&H00111842,&H0000FFFF,&H00ADADAC,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,0,2,10,10,30,1
+Style: Sign5,Noto Sans,40,&H0026468C,&H0000FFFF,&H00A3B9C6,&H00000000,0,0,0,0,100,100,0,0,1,2.0,0,2,10,10,30,1
+Style: Sign6,Times New Roman,50,&H004C96D2,&H0000FFFF,&H003346CD,&H00000000,-1,0,0,0,100,100,0,0,1,4.0,0,2,10,10,30,1
+Style: Sign7,Noto Sans,60,&H000B1012,&H0000FFFF,&H001315AF,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,0,4,10,10,30,1
+Style: Sign8,Noto Sans,40,&H00000000,&H0000FFFF,&H00CED5E0,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0,4,10,10,30,1
+Style: Sign9,Times New Roman,30,&H000624A7,&H0000FFFF,&H00E2E5ED,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,10,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:11.13,0:02:16.84,Sign,,0,0,0,,{\pos(1618,542)\frz36.5}Do not feed the fierce animals
+Dialogue: 0,0:02:37.73,0:02:41.39,Sign2,,0,0,0,,{\pos(289,581)\fad(378,504)}Inside Bear House
+Dialogue: 0,0:02:47.36,0:02:50.22,Sign2,,0,0,0,,{\pos(324,225)\fad(336,462)}Inside Tiger House
+Dialogue: 0,0:03:05.32,0:03:10.60,Sign2,,0,0,0,,{\pos(358,586)\fad(294,630)}Inside Elephant House
+Dialogue: 0,0:03:37.91,0:03:41.81,Sign2,,0,0,0,,{\pos(406,648)\fad(588,588}Inside Giraffe House
+Dialogue: 0,0:03:54.78,0:03:57.85,Sign2,,0,0,0,,{\pos(365,597)\fad(420,252)}Inside Bird House
+Dialogue: 0,0:04:27.63,0:04:30.55,Sign3,,0,0,0,,{\pos(519,780)\frz10}Take photos for 5 yuan
+Dialogue: 0,0:04:32.93,0:04:34.63,Sign4,,0,0,0,,{\pos(309,526)\frz-10}Gray Parrot
+Dialogue: 0,0:04:34.63,0:04:37.00,Sign4,,0,0,0,,{\pos(1373,542)}Sika Deer
+Dialogue: 0,0:04:40.46,0:04:42.96,Sign5,,0,0,0,,{\pos(238,493)\frz-31}Tiger
+Dialogue: 0,0:04:40.46,0:04:42.96,Sign5,,0,0,0,,{\pos(571,645)\frz-19}South China Tiger
+Dialogue: 0,0:04:52.26,0:04:57.34,Sign6,,0,0,0,,{\pos(1517,216)}Performance Hall
+Dialogue: 0,0:06:16.08,0:06:18.38,Sign7,,0,0,0,,{\pos(1291,618)}Great news!\NCircus rising star, Little Bear,\N will have an extra performance!\NFrom 10 AM to 6 PM\N1 show every 2 hours\N2-hour intervals between shows
+Dialogue: 0,0:07:05.76,0:07:09.46,Sign8,,0,0,0,,{\pos(1026,182)}The sika deer is generally distributed across several provinces in Northeast, \NCentral, and Southwest, as well as throughout East Asia.\NIt is a medium-sized deer species with a well-proportioned and graceful physique. \NIt is timid and easily startled, but agile and mostly lives in groups. \NIts habitat changes with the seasons. It prefers to inhabit forest edges \Nand mountain grasslands, feeding on grasses and licking salt flats.
+Dialogue: 0,0:07:11.66,0:07:14.34,Sign9,,0,0,0,,{\pos(735,284)\fad(462,0)}Please do not feed the animals yourself. If you need \Nto feed them, please purchase their food from the store.
+Dialogue: 0,0:07:29.51,0:07:33.46,Sign2,,0,0,0,,{\pos(420,577)}New Chimpanzee House
+Dialogue: 0,0:07:54.67,0:07:55.75,Sign7,,0,0,0,,{\pos(1205,590)}Great news!\NCircus rising star, Little Bear,\N will have an extra performance!\NFrom 10 AM to 9 PM\N1 show every hour\N15 minutes between shows
+Dialogue: 0,0:07:55.76,0:07:56.55,Sign7,,0,0,0,,{\pos(1205,590)}Great news!\NCircus rising star, Little Bear,\N will have an extra performance!\NFrom 10 AM to 9 PM\N1 show every hour\N1 hour between shows
+

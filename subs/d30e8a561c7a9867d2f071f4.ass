@@ -1,0 +1,55 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 832
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,30,30,20,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:03.72,Default,SIGN,0,0,0,,{\fad(1000,700)\bord0\shad0\blur0.3\b1\fnGeorgia\fscx90\fscy120\fs30\pos(416,100)\c&H9B9C9B&}Chibi Theater
+Dialogue: 0,0:00:00.08,0:00:03.72,Default,SIGN,0,0,0,,{\fad(1000,1000)\bord0\shad0\blur0.3\b1\an8\fnGeorgia\fscx90\fscy120\fs30\pos(416,240)\c&H9B9C9B&}Old Neil's Opportunistic Strategies
+Dialogue: 0,0:00:19.12,0:00:22.72,Default,Neil,0,0,0,,Well, in a sense, \Nyour marksmanship is very accurate.
+Dialogue: 0,0:00:23.57,0:00:25.52,Default,Neil,0,0,0,,You must be hungry. Here.
+Dialogue: 0,0:00:29.72,0:00:33.24,Default,SIGN,0,0,0,,{\fad(0,1200)\fnImpact\bord4\an9\yshad3\fs50\fscx50\t(30,500,\fscx120)\t(580,860,\fscx90)\3c&H441719&\c&HD8A58E&\4c&H441719&\frz304.8\move(161,310,120,152)\frx0\fry0}So expensive
+Dialogue: 0,0:00:30.46,0:00:33.24,Default,Klein,0,0,0,,Thank you, but I'm not hungry yet.
+Dialogue: 0,0:00:34.88,0:00:36.61,Default,Neil,0,0,0,,You are indeed green.
+Dialogue: 0,0:00:37.11,0:00:42.33,Default,Neil,0,0,0,,All spending during training and \Nmissions is expensed. Within reason.
+Dialogue: 0,0:00:44.12,0:00:46.55,Default,Neil,0,0,0,,Three square meals and \Nafternoon tea? Expensed.
+Dialogue: 0,0:00:49.24,0:00:51.16,Default,Neil,0,0,0,,Transportation costs? Expensed.
+Dialogue: 0,0:00:54.34,0:00:56.72,Default,Neil,0,0,0,,Damage to or loss of clothing? Expensed.
+Dialogue: 0,0:00:57.85,0:01:02.94,Default,Neil,0,0,0,,Of course, most expense claims\Ninvolve ritualistic magic and charms.
+Dialogue: 0,0:01:02.94,0:01:04.98,Default,Neil,0,0,0,,Ritualistic magic requires silver.
+Dialogue: 0,0:01:04.98,0:01:08.04,Default,Neil,0,0,0,,As for charms, some are silver,\N but some are gold.
+Dialogue: 0,0:01:08.04,0:01:09.74,Default,Neil,0,0,0,,I only speak hypothetically.
+Dialogue: 0,0:01:09.74,0:01:11.78,Default,Neil,0,0,0,,I, Old Neil, have never claimed for those.
+Dialogue: 0,0:01:11.78,0:01:12.74,Default,Klein,0,0,0,,Is that so?
+Dialogue: 0,0:01:12.74,0:01:16.36,Default,Neil,0,0,0,,Small things here and there are fine, \Nbut don't get greedy on the big stuff.
+Dialogue: 0,0:01:20.02,0:01:23.64,Default,Dunn,0,0,0,,Old Neil, you had a whole stack of receipts\Nexpensed just this morning.
+Dialogue: 0,0:01:23.64,0:01:25.52,Default,Klein,0,0,0,,You'll just have to wait a little.
+Dialogue: 0,0:01:31.66,0:01:33.94,Default,Neil,0,0,0,,Dunn, I'm here to give you my expenses.
+Dialogue: 0,0:01:33.94,0:01:34.93,Default,Dunn,0,0,0,,Fine.
+Dialogue: 0,0:01:34.93,0:01:36.48,Default,Klein,0,0,0,,That {\i1}worked{\i0}?
+Dialogue: 0,0:01:37.37,0:01:41.36,Default,Neil,0,0,0,,You still have much to learn, lad.
+

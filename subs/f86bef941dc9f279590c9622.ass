@@ -1,0 +1,65 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 832
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback Italics Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,30,30,20,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:03.72,Default,SIGN,0,0,0,,{\fad(1000,700)\bord0\shad0\blur0.3\b1\fnGeorgia\fscx90\fscy120\fs30\pos(416,100)\c&H9B9C9B&}Chibi Theater
+Dialogue: 0,0:00:00.08,0:00:03.72,Default,SIGN,0,0,0,,{\fad(1000,1000)\bord0\shad0\blur0.3\b1\an8\fnGeorgia\fscx90\fscy120\fs30\pos(416,240)\c&H9B9C9B&}Ending the Lease
+Dialogue: 0,0:00:11.68,0:00:13.16,Default,Melissa,0,0,0,,Is this our new home?
+Dialogue: 0,0:00:13.16,0:00:15.22,Default,Melissa,0,0,0,,It feels like I'm in a dream.
+Dialogue: 0,0:00:15.98,0:00:17.64,Default,Klein,0,0,0,,Then, don't wake up.
+Dialogue: 0,0:00:17.97,0:00:21.94,Default,Melissa,0,0,0,,But we still have the Iron Cross Street\N apartment for six months.
+Dialogue: 0,0:00:21.94,0:00:24.73,Default,Melissa,0,0,0,,That greedy landlord won't \Nlet us just end the lease.
+Dialogue: 0,0:00:24.73,0:00:27.17,Default,Melissa,0,0,0,,We'll have to pay a big sum \Nto break the contract.
+Dialogue: 0,0:00:27.17,0:00:28.52,Default,Benson,0,0,0,,Don't worry, Melissa.
+Dialogue: 0,0:00:29.24,0:00:30.52,Default,Benson,0,0,0,,Leave it to me.
+Dialogue: 0,0:00:31.76,0:00:33.52,Default,Mr. Franky,0,0,0,,What?! End the lease?
+Dialogue: 0,0:00:33.52,0:00:34.96,Default,Mr. Franky,0,0,0,,I refuse!
+Dialogue: 0,0:00:38.99,0:00:40.53,Default,Benson,0,0,0,,Mr. Franky...
+Dialogue: 0,0:00:41.60,0:00:45.60,Default,Mr. Franky,0,0,0,,We have a contract! Ending it six months early?\N You owe me one gold pound!
+Dialogue: 0,0:00:46.67,0:00:50.20,Default,Benson,0,0,0,,Mr. Franky, you should be earning more.
+Dialogue: 0,0:00:50.20,0:00:52.91,Default,Benson,0,0,0,,The rent for the three of us \Nis five soli and six pence.
+Dialogue: 0,0:00:52.91,0:00:56.71,Default,Benson,0,0,0,,A family of six or seven would \Ncertainly be willing to pay more.
+Dialogue: 0,0:00:56.71,0:00:58.16,Default,Mr. Franky,0,0,0,,Hm, 19 soli, then.
+Dialogue: 0,0:00:59.13,0:01:03.40,Default,Benson,0,0,0,,Rent's been going up in Tingen lately. \NThe longer we're here, the more you'll lose.
+Dialogue: 0,0:01:01.20,0:01:03.40,Default,SIGN,0,0,0,,{\fad(1000,0)\an8\fnTimes New Roman\fs15\bord0\shad0\blur0.3\b1\pos(710,32)\c&H674E60&}gold pound
+Dialogue: 0,0:01:01.20,0:01:03.40,Default,SIGN,0,0,0,,{\fad(1000,0)\an8\fnTimes New Roman\fs15\bord0\shad0\blur0.3\b1\pos(796,32)\c&H674E60&}soli
+Dialogue: 0,0:01:01.92,0:01:03.40,Default,SIGN,0,0,0,,{\fad(1000,0)\an8\fnTimes New Roman\fs15\bord0\shad0\blur0.3\b1\c&H674E60&\pos(705.49,307.65)}soli
+Dialogue: 0,0:01:03.92,0:01:07.20,Default,Mr. Franky,0,0,0,,Okay, 18 soli. I need time to find a new tenant.
+Dialogue: 0,0:01:07.49,0:01:09.92,Default,Benson,0,0,0,,I bet it'll take two days to find a new tenant.
+Dialogue: 0,0:01:09.92,0:01:13.62,Default,Benson,0,0,0,,In fact, if we were to sublet your unit, \Nwe'd make 18 soli in just six months.
+Dialogue: 0,0:01:10.32,0:01:12.20,Default,SIGN,0,0,0,,{\fad(750,0)\an8\fnTimes New Roman\fs15\bord0\shad0\blur0.3\b1\c&H674E60&\pos(675,96)}soli
+Dialogue: 0,0:01:13.62,0:01:15.22,Default,Benson,0,0,0,,But we won't do that.
+Dialogue: 0,0:01:15.22,0:01:19.36,Default,Benson,0,0,0,,On the contrary, we'll even cover your losses\N for those two days with a deposit of...
+Dialogue: 0,0:01:19.36,0:01:20.56,Default,Benson,0,0,0,,three soli.
+Dialogue: 1,0:01:27.62,0:01:32.16,Default,Mr. Franky,0,0,0,,Benson, you're a good guy with a good conscience.\N What an honest young lad you are!
+Dialogue: 0,0:01:31.48,0:01:32.16,Default,SIGN,0,0,0,,{\fad(500,0)\fnGeorgia\bord0\shad0\blur0.3\b1\fs30\frz37.39\pos(521.32,212.35)\c&H12162C&}Contract Terminated
+Dialogue: 0,0:01:33.35,0:01:34.68,Default,Klein,0,0,0,,You're a genius, Benson.
+Dialogue: 0,0:01:35.10,0:01:38.72,Default,Benson,0,0,0,,Well, our landlord {\i1}is{\i0} less intelligent\N than a curly-haired baboon.
+Dialogue: 0,0:01:42.44,0:01:44.32,Default,SIGN,0,0,0,,{\fad(750,750)\an8\fnTimes New Roman\fs18\bord0\shad0\blur0.3\b1\c&H674E60&\pos(630,245)}soli
+

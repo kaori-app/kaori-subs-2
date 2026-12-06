@@ -1,0 +1,40 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 804
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,55,&H00383737,&H0000FFFF,&H00C3CCCD,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,30,1
+Style: Sign,Arial,40,&H00352E2B,&H0000FFFF,&H009AA1A3,&H00000000,0,0,0,0,100,100,0,0,1,2.0,0,2,10,10,30,1
+Style: Sign2,Arial,40,&H00333214,&H0000FFFF,&H00CCDF4E,&H00000000,-1,0,0,0,100,100,0,0,1,4.0,0,4,10,10,30,1
+Style: Sign3,Arial,35,&H00D1F0FC,&H0000FFFF,&H004EBAF0,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,0,4,10,10,30,1
+Style: Sign4,Arial,40,&H007DA9E0,&H0000FFFF,&H00111C5F,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0,2,10,10,30,1
+Style: Sign5,Arial,35,&H00D4CDCD,&H0000FFFF,&H00383030,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0,2,10,10,30,1
+Style: Sign6,Arial,70,&H006C6952,&H0000FFFF,&H00B6B599,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,30,1
+Style: Sign7,Arial,50,&H00EBEEEB,&H0000FFFF,&H00727463,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0,2,10,10,30,1
+Style: Sign8,Arial,55,&H004092CB,&H0000FFFF,&H00202D3D,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,10,10,30,1
+Style: Sign9,Arial,30,&H00336E9C,&H0000FFFF,&H002A313C,&H00000000,0,0,0,0,100,100,0,0,1,4.0,0,2,10,10,30,1
+Style: Sign10,Arial,25,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:12.04,0:02:15.56,Default,,0,0,0,,{\pos(906,292)\frz7.5\fad(0,160)}Termination Notice
+Dialogue: 0,0:02:12.04,0:02:15.56,Sign,,0,0,0,,{\pos(1007,678)\frz7.5\fad(0,160)}Kongdi Culture
+Dialogue: 0,0:02:31.86,0:02:33.50,Sign2,,0,0,0,,{\pos(1102,149)\frz10\fad(160,0)}Free consultation on \N\Nentrepreneurship issues
+Dialogue: 0,0:02:31.86,0:02:33.50,Sign3,,0,0,0,,{\pos(1132,259)\frz10\fad(160,0)}Click →
+Dialogue: 0,0:03:43.43,0:03:44.55,Sign4,,0,0,0,,{\pos(1038,364)\frz-31}Beijing Diary
+Dialogue: 0,0:03:59.54,0:04:00.59,Sign4,,0,0,0,,{\pos(1188,363)\frz12}Beijing Diary
+Dialogue: 0,0:05:10.30,0:05:12.96,Sign5,,0,0,0,,{\pos(695,255)\frz35}Beijing, China
+Dialogue: 0,0:05:10.30,0:05:12.96,Sign5,,0,0,0,,{\pos(921,401)\frz41}Son
+Dialogue: 0,0:09:55.05,0:09:57.25,Sign6,,0,0,0,,{\pos(889,435)}We are all free
+Dialogue: 0,0:16:02.86,0:16:08.31,Sign7,,0,0,0,,{\pos(409,381)\frz-25\fad(464,378)}"Tofu Empire" \N{\c&H1f1a79&}feeds the entire village
+Dialogue: 0,0:16:02.86,0:16:08.31,Sign7,,0,0,0,,{\pos(1620,533)\frz-25\fs45\fad(464,378)}2024 Future Unicorns \NCollide: Business Pioneers\N{\fs65\b}Person of the year
+Dialogue: 0,0:16:57.00,0:17:00.05,Sign8,,0,0,0,,{\pos(940,546)\frz5.5}Extraordinary Hutong Community Canteen
+Dialogue: 0,0:17:44.46,0:17:50.92,Sign9,,0,0,0,,{\pos(966,238)\frz-0.5}Extraordinary Hutong Community Canteen
+Dialogue: 0,0:20:33.78,0:22:34.26,Sign10,,0,0,0,,{\pos(275,452)\fad(800,462)}To every benefactor I've encountered in my life
+

@@ -1,0 +1,44 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 804
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Comic Sans MS,50,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,10,10,30,1
+Style: Sign,Arial,40,&H00446A8C,&H0000FFFF,&H00142132,&H00000000,0,0,0,0,100,100,0,0,1,4,0,2,10,10,30,1
+Style: Sign2,Arial,60,&H007011FE,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,10,10,30,1
+Style: Song,Arial,25,&H00A5A19C,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0.1,0.1,7,54,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:53.20,0:02:07.46,Default,,0,0,0,,{\fad(1848,0)}Foreign forces have long occupied the land south of the marsh. The afflicted are everywhere, \Nand unrest stirs. Tales of lonely ghosts and wild spirits float amidst the turmoil.
+Dialogue: 0,0:05:52.75,0:05:56.67,Song,,0,0,0,,The beasts find their way back home
+Dialogue: 0,0:05:59.38,0:06:03.46,Song,,0,0,0,,The lost crowd every road
+Dialogue: 0,0:06:05.97,0:06:07.62,Song,,0,0,0,,Mountains cast aside
+Dialogue: 0,0:06:09.34,0:06:11.88,Song,,0,0,0,,Ships sink in seas of fire
+Dialogue: 0,0:06:12.59,0:06:14.96,Song,,0,0,0,,Incomprehensible
+Dialogue: 0,0:06:18.79,0:06:23.17,Song,,0,0,0,,A Baku comes, trading in dreams, two ounces at a time
+Dialogue: 0,0:06:25.26,0:06:29.63,Song,,0,0,0,,Within the dream, frogs fill a pure white elephant
+Dialogue: 0,0:07:48.50,0:07:53.55,Sign,,0,0,0,,{\pos(1306,71)}North
+Dialogue: 0,0:07:48.50,0:07:53.55,Sign,,0,0,0,,{\pos(923,419)}West
+Dialogue: 0,0:07:48.50,0:07:53.55,Sign,,0,0,0,,{\pos(1865,414)}East
+Dialogue: 0,0:07:48.50,0:07:53.55,Sign,,0,0,0,,{\pos(1313,772)}South
+Dialogue: 0,0:08:18.62,0:08:21.42,Sign2,,0,0,0,,{\pos(636,142)}Decisive victory
+Dialogue: 0,0:23:59.13,0:24:02.67,Song,,0,0,0,,The shimmering waves
+Dialogue: 0,0:24:05.43,0:24:12.29,Song,,0,0,0,,Flow gently into your dream
+Dialogue: 0,0:24:15.22,0:24:18.75,Song,,0,0,0,,My precious child
+Dialogue: 0,0:24:21.30,0:24:28.17,Song,,0,0,0,,Swaying softly in my arms
+Dialogue: 0,0:24:31.59,0:24:35.13,Song,,0,0,0,,The birds sing sweetly
+Dialogue: 0,0:24:37.67,0:24:44.55,Song,,0,0,0,,Rough hands carve a loving heart
+Dialogue: 0,0:24:47.76,0:24:51.30,Song,,0,0,0,,The soul is unbound
+Dialogue: 0,0:24:53.84,0:25:00.71,Song,,0,0,0,,Peace melts the frozen grief away
+Dialogue: 0,0:25:04.14,0:25:07.67,Song,,0,0,0,,Soft willow twigs
+Dialogue: 0,0:25:10.64,0:25:18.63,Song,,0,0,0,,Gently stroke the tranquil night
+Dialogue: 0,0:25:20.51,0:25:26.09,Song,,0,0,0,,Morning dew abounds
+Dialogue: 0,0:25:26.80,0:25:34.80,Song,,0,0,0,,Refining the world's murk, granting feathered wings
+

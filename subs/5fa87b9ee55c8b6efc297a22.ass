@@ -1,0 +1,22 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 804
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,0,2,10,10,30,1
+Style: Sign,Noto Sans,60,&H002C6B83,&H0000FFFF,&H001A2E4B,&H00000000,0,0,0,0,100,100,0,0,1,4,0,2,10,10,30,1
+Style: Sign2,Noto Sans,70,&H002F92AD,&H0000FFFF,&H00112C4F,&H00000000,0,0,0,0,100,100,0,0,1,4,0,2,10,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:02:37.86,0:02:42.38,Default,,0,0,0,,{\fad(1596,0)}How to become a dragon
+Dialogue: 0,0:04:07.13,0:04:13.00,Sign,,0,0,0,,{\pos(1004,213)\frz2}Dragon King Temple
+Dialogue: 0,0:04:33.09,0:04:35.96,Sign,,0,0,0,,{\pos(996,173)\frz2\fs40\bord3}Dragon King Temple
+Dialogue: 0,0:20:05.38,0:20:07.38,Sign2,,0,0,0,,{\pos(986,292)\frz1}Dragon King Temple
+

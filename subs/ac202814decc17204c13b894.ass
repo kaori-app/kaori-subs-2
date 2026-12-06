@@ -1,0 +1,325 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+Style: Signs,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,30,30,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.22,0:00:05.00,Default,CLARK,0,0,0,,Miss Victoria.
+Dialogue: 0,0:00:05.63,0:00:08.83,Default,CLARK,0,0,0,,Why has Nonna left \Nin that family's carriage?
+Dialogue: 0,0:00:09.75,0:00:11.18,Default,VICTORIA,0,0,0,,Master Clark...
+Dialogue: 0,0:00:11.94,0:00:14.30,Default,VICTORIA,0,0,0,,Well, I'm not sure.
+Dialogue: 0,0:00:15.08,0:00:17.47,Default,CLARK,0,0,0,,What? Miss Victoria?
+Dialogue: 0,0:00:18.84,0:00:22.35,Default,VICTORIA,0,0,0,,I'm sorry, but I'll be going now.
+Dialogue: 0,0:00:39.83,0:00:48.13,Signs,SIGN,0,0,0,,VICTORIA OF MANY FACES
+Dialogue: 0,0:02:01.99,0:02:07.45,Signs,SIGN,0,0,0,,EPISODE 7: I MADE GREAT MEMORIES
+Dialogue: 0,0:02:10.03,0:02:12.72,Default,YOLANA,0,0,0,,Victoria, what's happened?
+Dialogue: 0,0:02:13.72,0:02:17.46,Default,VICTORIA,0,0,0,,Apparently, Nonna is going \Nto be adopted by a noble.
+Dialogue: 0,0:02:19.27,0:02:20.58,Default,YOLANA,0,0,0,,What's going on?
+Dialogue: 0,0:02:20.58,0:02:22.67,Default,YOLANA,0,0,0,,Did Nonna agree to this?
+Dialogue: 0,0:02:22.67,0:02:23.55,Default,VICTORIA,0,0,0,,I believe so.
+Dialogue: 0,0:02:30.26,0:02:33.81,Main - Italics,VICTORIA/I,0,0,0,,Why? We were doing so well, weren't we?
+Dialogue: 0,0:02:34.87,0:02:36.94,Main - Italics,VICTORIA/I,0,0,0,,Living a happy life?
+Dialogue: 0,0:02:38.94,0:02:40.95,Default,JEFFREY,0,0,0,,Victoria, are you there?!
+Dialogue: 0,0:02:41.79,0:02:45.38,Main - Italics,VICTORIA/I,0,0,0,,Gosh, I don't want him to see me dejected.
+Dialogue: 0,0:02:46.02,0:02:47.37,Default,JEFFREY,0,0,0,,I know you're home!
+Dialogue: 0,0:02:47.37,0:02:49.32,Default,JEFFREY,0,0,0,,If you won't open the door,\N I'll kick it in!
+Dialogue: 0,0:02:49.77,0:02:51.55,Default,VICTORIA,0,0,0,,It's unlocked.
+Dialogue: 0,0:02:56.47,0:02:58.80,Default,JEFFREY,0,0,0,,Lady Yolana contacted me.
+Dialogue: 0,0:02:59.26,0:03:01.46,Default,JEFFREY,0,0,0,,She told me Nonna's\N gone to a noble's house?
+Dialogue: 0,0:03:02.26,0:03:08.29,Default,VICTORIA,0,0,0,,I assumed that Nonna would \Nstay by my side forever.
+Dialogue: 0,0:03:08.73,0:03:12.43,Default,VICTORIA,0,0,0,,Even though she has the right \Nto decide what she does with her life.
+Dialogue: 0,0:03:12.43,0:03:13.64,Default,JEFFREY,0,0,0,,Victoria...
+Dialogue: 0,0:03:16.15,0:03:19.38,Default,JEFFREY,0,0,0,,I believe Nonna went with \Nthem because she has a plan.
+Dialogue: 0,0:03:19.38,0:03:22.47,Default,VICTORIA,0,0,0,,Yes, I think so too.
+Dialogue: 0,0:03:22.47,0:03:25.52,Default,VICTORIA,0,0,0,,But this is a great opportunity for her.
+Dialogue: 0,0:03:26.11,0:03:28.16,Default,VICTORIA,0,0,0,,It's more advantageous and safer
+Dialogue: 0,0:03:28.16,0:03:32.78,Default,VICTORIA,0,0,0,,for her to be adopted nobility \Nwith a promise of status and a good life.
+Dialogue: 0,0:03:33.02,0:03:36.34,Default,JEFFREY,0,0,0,,Don't put yourself down \Nsaying such things.
+Dialogue: 0,0:03:36.95,0:03:39.90,Default,JEFFREY,0,0,0,,You're a strong, admirable woman\Nwho lives independently.
+Dialogue: 0,0:03:40.56,0:03:42.05,Default,JEFFREY,0,0,0,,I'm sure she'll come back.
+Dialogue: 0,0:03:44.30,0:03:50.21,Default,VICTORI,0,0,0,,It pains me because I know \Nshe'll be happier if she doesn't.
+Dialogue: 0,0:03:53.70,0:03:58.01,Default,JEFFREY,0,0,0,,Victoria, Nonna will decide \Nwhat makes her happy.
+Dialogue: 0,0:03:58.96,0:04:00.68,Default,JEFFREY,0,0,0,,I have faith in her.
+Dialogue: 0,0:04:00.68,0:04:02.83,Default,JEFFREY,0,0,0,,I know she'll choose you and come home.
+Dialogue: 0,0:04:05.30,0:04:06.57,Default,VICTORIA,0,0,0,,You're right.
+Dialogue: 0,0:04:07.88,0:04:10.72,Default,VICTORIA,0,0,0,,For a surprise when she comes back,
+Dialogue: 0,0:04:10.72,0:04:14.12,Default,VICTORIA,0,0,0,,I've got to sew these covered \Nbuttons on her clothes.
+Dialogue: 0,0:04:16.87,0:04:20.34,Default,VICTORIA,0,0,0,,Thank you. I'll be all right.
+Dialogue: 0,0:04:21.03,0:04:22.89,Default,VICTORIA,0,0,0,,Maybe I should cook.
+Dialogue: 0,0:04:22.89,0:04:24.65,Default,VICTORIA,0,0,0,,Have you had dinner yet?
+Dialogue: 0,0:04:25.90,0:04:27.60,Default,VICTORIA,0,0,0,,It's not much.
+Dialogue: 0,0:04:27.85,0:04:28.90,Default,JEFFREY,0,0,0,,It's more than enough.
+Dialogue: 0,0:04:28.90,0:04:30.00,Default,JEFFREY,0,0,0,,It looks good.
+Dialogue: 0,0:04:31.12,0:04:33.35,Default,JEFFREY,0,0,0,,I'm sure Nonna will return home,
+Dialogue: 0,0:04:34.07,0:04:36.70,Default,JEFFREY,0,0,0,,but if you're unhappy,\Nthere's no need to hold back.
+Dialogue: 0,0:04:37.21,0:04:39.94,Default,JEFFREY,0,0,0,,You can go to the baron's \Nmanor and take her back.
+Dialogue: 0,0:04:39.94,0:04:43.32,Default,JEFFREY,0,0,0,,If you need support... I'll come with you!
+Dialogue: 0,0:04:46.18,0:04:50.58,Default,VICTORIA,0,0,0,,I'd like to prioritize her \Nfeelings, so I'll wait.
+Dialogue: 0,0:04:50.58,0:04:53.21,Default,JEFFREY,0,0,0,,I see...
+Dialogue: 0,0:05:02.22,0:05:06.24,Default,VICTORIA,0,0,0,,While Nonna isn't here, \NI'll try to adjust my life accordingly.
+Dialogue: 0,0:05:08.84,0:05:11.18,Default,MILES,0,0,0,,Hey. What's up?
+Dialogue: 0,0:05:13.99,0:05:18.06,Default,VICTORIA,0,0,0,,Mr. Miles, would you be \Nmy training partner?
+Dialogue: 0,0:05:18.51,0:05:19.55,Default,MILES,0,0,0,,Sure thing.
+Dialogue: 0,0:05:19.86,0:05:21.53,Default,MILES,0,0,0,,Ready when you are.
+Dialogue: 0,0:05:33.43,0:05:36.46,Default,VICTORIA,0,0,0,,There, your eyes are slit.
+Dialogue: 0,0:05:36.46,0:05:38.65,Default,MILES,0,0,0,,You got me! Let's go again!
+Dialogue: 0,0:05:39.38,0:05:40.87,Default,VICTORIA,0,0,0,,As many times as you'd like.
+Dialogue: 0,0:05:45.13,0:05:46.76,Default,MILES,0,0,0,,What happened to the girl?
+Dialogue: 0,0:05:48.87,0:05:51.14,Default,VICTORIA,0,0,0,,She's staying with someone.
+Dialogue: 0,0:06:04.17,0:06:07.74,Default,VICTORIA,0,0,0,,I avoided the vital spot \Nand went for your hip instead.
+Dialogue: 0,0:06:08.57,0:06:11.96,Default,MILES,0,0,0,,For the elderly, the hip's as good\N as any vital spot...
+Dialogue: 0,0:06:13.50,0:06:16.00,Default,VICTORIA,0,0,0,,You think {\i1}you{\i0} qualify\N as elderly, Mr. Miles?
+Dialogue: 0,0:06:17.87,0:06:20.10,Default,MILES,0,0,0,,You've finally cheered up.
+Dialogue: 0,0:06:20.10,0:06:21.06,Default,VICTORIA,0,0,0,,Yes!
+Dialogue: 0,0:06:22.29,0:06:24.06,Default,VICTORIA,0,0,0,,Thank you very much.
+Dialogue: 0,0:06:24.06,0:06:26.16,Default,MILES,0,0,0,,Come visit whenever you want.
+Dialogue: 0,0:06:26.16,0:06:28.33,Default,MILES,0,0,0,,I really enjoyed myself today.
+Dialogue: 0,0:06:31.63,0:06:34.90,Main - Italics,VICTORIA/I,0,0,0,,Mr. Miles didn't pry.
+Dialogue: 0,0:06:35.45,0:06:38.36,Main - Italics,VICTORIA/I,0,0,0,,And I was able to confirm \Nwhat I wanted to know.
+Dialogue: 0,0:06:49.62,0:06:53.40,Flashback,VICTORIA,0,0,0,,Master Clark, I understand \Nwhat you're trying to say,
+Dialogue: 0,0:06:53.40,0:06:56.58,Flashback,VICTORIA,0,0,0,,but I'm putting Nonna's feelings first.
+Dialogue: 0,0:06:57.81,0:07:00.82,Flashback,CLARK,0,0,0,,If it were me, I'd never let Nonna go!
+Dialogue: 0,0:07:58.83,0:08:00.47,Default,VICTORIA,0,0,0,,What are you doing?
+Dialogue: 0,0:08:00.47,0:08:02.06,Default,NONNA,0,0,0,,Huh? Oh!
+Dialogue: 0,0:08:02.06,0:08:02.68,Default,VICTORIA,0,0,0,,Hey!
+Dialogue: 0,0:08:07.34,0:08:10.80,Default,VICTORIA,0,0,0,,Walking around alone at night\Ndressed like that?
+Dialogue: 0,0:08:10.80,0:08:13.77,Default,VICTORIA,0,0,0,,That's like asking bad guys to attack you.
+Dialogue: 0,0:08:14.06,0:08:15.97,Default,VICTORIA,0,0,0,,What made you do such a thing?
+Dialogue: 0,0:08:15.97,0:08:18.29,Default,NONNA,0,0,0,,I stayed for six nights like I promised.
+Dialogue: 0,0:08:18.29,0:08:21.53,Default,NONNA,0,0,0,,Then they added a lock to my room.
+Dialogue: 0,0:08:21.53,0:08:24.84,Default,NONNA,0,0,0,,And they call me Dolores.
+Dialogue: 0,0:08:24.84,0:08:28.40,Default,NONNA,0,0,0,,They told me to call them \N"Mother" and "Father."
+Dialogue: 0,0:08:28.40,0:08:29.53,Default,NONNA,0,0,0,,I didn't like it.
+Dialogue: 0,0:08:29.53,0:08:32.05,Default,NONNA,0,0,0,,I'm not Dolores, \Nand they're not my parents.
+Dialogue: 0,0:08:32.88,0:08:34.97,Default,VICTORIA,0,0,0,,And how did you sneak out?
+Dialogue: 0,0:08:35.39,0:08:38.73,Default,NONNA,0,0,0,,I dangled from a second-floor\N windowsill and let go.
+Dialogue: 0,0:08:39.46,0:08:43.23,Default,NONNA,0,0,0,,I tucked and rolled when I landed, \Njust like you taught me.
+Dialogue: 0,0:08:40.22,0:08:41.14,Signs,SIGN,0,0,0,,JUMP
+Dialogue: 0,0:08:41.22,0:08:42.22,Signs,SIGN,0,0,0,,ROLL ROLL
+Dialogue: 0,0:08:42.22,0:08:43.22,Signs,SIGN,0,0,0,,TA-DA
+Dialogue: 0,0:08:44.47,0:08:47.49,Default,VICTORIA,0,0,0,,I told you that was only\N for emergencies...
+Dialogue: 0,0:08:47.49,0:08:49.98,Default,NONNA,0,0,0,,Them locking me in was an emergency.
+Dialogue: 0,0:08:49.98,0:08:52.47,Default,NONNA,0,0,0,,Pretending I'm their dead child \Nwas an emergency.
+Dialogue: 0,0:08:53.74,0:08:57.00,Default,VICTORIA,0,0,0,,Indeed, locking you in \Nwas a horrible thing to do.
+Dialogue: 0,0:08:57.42,0:09:00.02,Default,VICTORIA,0,0,0,,But I must say, maybe you shouldn't
+Dialogue: 0,0:09:00.02,0:09:02.84,Default,VICTORIA,0,0,0,,have accepted their offer \Nin the first place.
+Dialogue: 0,0:09:03.26,0:09:05.99,Default,NONNA,0,0,0,,Lady Eva was in an \Nawkward position back then.
+Dialogue: 0,0:09:06.37,0:09:09.75,Default,NONNA,0,0,0,,She squeezes her handkerchief \Nwhen she's troubled.
+Dialogue: 0,0:09:09.75,0:09:11.52,Default,NONNA,0,0,0,,That's why I went.
+Dialogue: 0,0:09:11.52,0:09:13.66,Default,NONNA,0,0,0,,They said I could refuse then.
+Dialogue: 0,0:09:13.66,0:09:17.24,Default,VICTORIA,0,0,0,,You've seen Lady Eva troubled before?
+Dialogue: 0,0:09:17.24,0:09:21.26,Default,NONNA,0,0,0,,I have. When she saw me knee Master Clark.
+Dialogue: 0,0:09:21.48,0:09:25.11,Default,VICTORIA,0,0,0,,You... kneed Master Clark?
+Dialogue: 0,0:09:25.11,0:09:26.02,Default,NONNA,0,0,0,,I did.
+Dialogue: 0,0:09:26.02,0:09:28.62,Default,NONNA,0,0,0,,Because he wanted to see how it was done.
+Dialogue: 0,0:09:28.62,0:09:30.50,Flashback,CLARK,0,0,0,,I want to see the example of a knee kick!
+Dialogue: 0,0:09:30.50,0:09:31.45,Flashback,NONNA,0,0,0,,Okay.
+Dialogue: 0,0:09:31.45,0:09:32.56,Flashback,CLARK,0,0,0,,Ouch!
+Dialogue: 0,0:09:32.56,0:09:34.53,Flashback,EVA,0,0,0,,What's going on, you two?!
+Dialogue: 0,0:09:35.00,0:09:39.17,Main - Italics,VICTORIA/I,0,0,0,,What on earth are you doing \Nwhen I'm not looking?
+Dialogue: 0,0:09:39.78,0:09:43.78,Default,EVA,0,0,0,,What? She snuck out\N of the baron's manor overnight?
+Dialogue: 0,0:09:44.07,0:09:49.03,Default,VICTORIA,0,0,0,,I'm sure they're worried, so I was \Ngoing to go and apologize now.
+Dialogue: 0,0:09:50.29,0:09:54.15,Default,EVA,0,0,0,,No, I think it's best \Nif the two of you don't go.
+Dialogue: 0,0:09:54.15,0:09:56.11,Default,EVA,0,0,0,,I'll contact them on your behalf.
+Dialogue: 0,0:09:57.07,0:10:01.05,Default,EVA,0,0,0,,Four years ago, a cold causing terrible\N fevers went around the royal capital.
+Dialogue: 0,0:10:01.63,0:10:04.62,Default,EVA,0,0,0,,It claimed more than a few\N children and seniors.
+Dialogue: 0,0:10:05.06,0:10:11.11,Default,EVA,0,0,0,,Clark caught it and had a high fever,\N but luckily, he recovered.
+Dialogue: 0,0:10:12.29,0:10:16.17,Default,EVA,0,0,0,,But because my husband\N was the foreign secretary,
+Dialogue: 0,0:10:16.17,0:10:19.39,Default,EVA,0,0,0,,people said we'd used good \Nmedicine from another country.
+Dialogue: 0,0:10:20.06,0:10:24.42,Default,EVA,0,0,0,,It wasn't true, but no matter how much \Nwe denied it, the rumor wouldn't die.
+Dialogue: 0,0:10:25.03,0:10:29.32,Default,EVA,0,0,0,,Then one day, Baron Hanson came to us.
+Dialogue: 0,0:10:29.60,0:10:33.46,Default,EVA,0,0,0,,In tears, he begged that we share\N the medicine with him
+Dialogue: 0,0:10:33.46,0:10:36.33,Default,EVA,0,0,0,,or else his daughter was going to die.
+Dialogue: 0,0:10:36.66,0:10:41.50,Default,VICTORIA,0,0,0,,Lady Eva, House Anderson\N bears no fault in what happened.
+Dialogue: 0,0:10:41.50,0:10:43.03,Default,EVA,0,0,0,,Rationally speaking, I know that.
+Dialogue: 0,0:10:43.41,0:10:45.76,Default,EVA,0,0,0,,But for them, it wasn't about reason.
+Dialogue: 0,0:10:47.32,0:10:50.64,Default,EVA,0,0,0,,I'm sorry to get you involved in things \Nbetween us and the Hansons.
+Dialogue: 0,0:10:51.39,0:10:54.66,Default,EVA,0,0,0,,We've caused trouble \Nfor both you and Nonna.
+Dialogue: 0,0:10:55.12,0:10:59.90,Main - Italics,VICTORIA/I,0,0,0,,The next day, some luggage \Nand a letter arrived from Baron Hanson.
+Dialogue: 0,0:11:01.06,0:11:06.36,Main - Italics,VICTORIA/I,0,0,0,,In the letter, he thanked us \Nfor giving them the chance to feel
+Dialogue: 0,0:11:06.36,0:11:08.54,Main - Italics,VICTORIA/I,0,0,0,,as if Dolores had come back.
+Dialogue: 0,0:11:10.12,0:11:14.98,Default,VICTORIA,0,0,0,,Nonna, there are expensive-looking \Ndresses, shoes, jewelry, and bags in here.
+Dialogue: 0,0:11:15.37,0:11:16.51,Default,NONNA,0,0,0,,Oh yeah?
+Dialogue: 0,0:11:17.28,0:11:19.80,Main - Italics,VICTORIA/I,0,0,0,,My chest felt tight,
+Dialogue: 0,0:11:19.80,0:11:24.42,Main - Italics,VICTORIA/I,0,0,0,,imagining what it must have been like \Nfor the Hansons to part with those items.
+Dialogue: 0,0:11:24.79,0:11:29.72,Main - Italics,VICTORIA/I,0,0,0,,Had they been convinced that\N no one could replace their child?
+Dialogue: 0,0:11:30.55,0:11:34.19,Main - Italics,VICTORIA/I,0,0,0,,Back then, after letting me go \Nat eight years old...
+Dialogue: 0,0:11:34.75,0:11:38.06,Main - Italics,VICTORIA/I,0,0,0,,did my parents miss me?
+Dialogue: 0,0:11:40.63,0:11:46.01,Default,JEFFREY,0,0,0,,My older brother has cautioned\N Baron Hanson not to forget
+Dialogue: 0,0:11:46.01,0:11:48.05,Default,JEFFREY,0,0,0,,that {\i1}you{\i0} are Nonna's guardian.
+Dialogue: 0,0:11:48.53,0:11:51.37,Default,VICTORIA,0,0,0,,Even Lord Edward mobilized \Non my behalf, did he?
+Dialogue: 0,0:11:51.71,0:11:53.95,Default,VICTORIA,0,0,0,,I'd like to visit soon \Nto express my gratitude.
+Dialogue: 0,0:11:53.95,0:11:55.13,Default,JEFFREY,0,0,0,,Don't worry about it.
+Dialogue: 0,0:11:55.44,0:11:58.52,Default,JEFFREY,0,0,0,,He's most thankful for what \Nyou've done for our uncle.
+Dialogue: 0,0:11:58.99,0:12:03.33,Default,JEFFREY,0,0,0,,Nonna, did they do anything scary \Nto you while you were staying with them?
+Dialogue: 0,0:12:04.19,0:12:09.08,Default,NONNA,0,0,0,,They didn't, but I didn't really \Nlike being alone with the baroness
+Dialogue: 0,0:12:09.08,0:12:11.37,Default,NONNA,0,0,0,,because she kept calling me Dolores.
+Dialogue: 0,0:12:11.37,0:12:15.11,Default,NONNA,0,0,0,,And it scared me when they cried, \Nsaying that the family was whole again.
+Dialogue: 0,0:12:18.12,0:12:20.11,Default,NONNA,0,0,0,,But it doesn't bother me anymore.
+Dialogue: 0,0:12:21.87,0:12:23.88,Default,VICTORIA,0,0,0,,You are a strong girl.
+Dialogue: 0,0:12:23.88,0:12:25.40,Default,VICTORIA,0,0,0,,And kind too.
+Dialogue: 0,0:12:25.62,0:12:27.11,Default,NONNA,0,0,0,,Vicky.
+Dialogue: 0,0:12:27.11,0:12:28.15,Default,VICTORIA,0,0,0,,Yes?
+Dialogue: 0,0:12:28.15,0:12:30.45,Default,NONNA,0,0,0,,Can't we live with Jeff?
+Dialogue: 0,0:12:31.16,0:12:32.27,Default,VICTORIA,0,0,0,,My...
+Dialogue: 0,0:12:36.08,0:12:39.98,Main - Italics,VICTORIA/I,0,0,0,,I wish we could, but it's impossible.
+Dialogue: 0,0:12:46.61,0:12:49.43,Main - Italics,VICTORIA/I,0,0,0,,Originally, I planned on \Nmoving to another country
+Dialogue: 0,0:12:49.43,0:12:52.42,Main - Italics,VICTORIA/I,0,0,0,,after half a year or so\Nand not stay in one location.
+Dialogue: 0,0:12:52.78,0:12:54.97,Main - Italics,VICTORIA/I,0,0,0,,So I was prepared.
+Dialogue: 0,0:12:56.10,0:12:59.95,Main - Italics,VICTORIA/I,0,0,0,,Mr. Miles isn't the real\N tenant of that house.
+Dialogue: 0,0:13:00.40,0:13:03.89,Main - Italics,VICTORIA/I,0,0,0,,The real tenant is left-handed \Nand much shorter.
+Dialogue: 0,0:13:04.99,0:13:06.73,Main - Italics,VICTORIA/I,0,0,0,,Training with Mr. Miles made it clear
+Dialogue: 0,0:13:07.02,0:13:09.46,Main - Italics,VICTORIA/I,0,0,0,,his right hand is his dominant hand.
+Dialogue: 0,0:13:10.55,0:13:13.12,Main - Italics,VICTORIA/I,0,0,0,,The hook rack in the house\N was installed in a low spot.
+Dialogue: 0,0:13:13.59,0:13:19.63,Main - Italics,VICTORIA/I,0,0,0,,The old sock he uses to clean tools\N is much smaller than Mr. Miles's feet.
+Dialogue: 0,0:13:20.61,0:13:25.06,Main - Italics,VICTORIA/I,0,0,0,,A former soldier just happens to live in \Nthe house behind a former agent,
+Dialogue: 0,0:13:25.06,0:13:27.33,Main - Italics,VICTORIA/I,0,0,0,,he isn't the real tenant of the place,
+Dialogue: 0,0:13:28.04,0:13:33.14,Main - Italics,VICTORIA/I,0,0,0,,and I bumped into him\Non the course of my daily run...
+Dialogue: 0,0:13:33.76,0:13:35.86,Main - Italics,VICTORIA/I,0,0,0,,This is no longer a coincidence.
+Dialogue: 0,0:13:36.20,0:13:41.77,Main - Italics,VICTORIA/I,0,0,0,,Someone put Mr. Miles in that house \Nto monitor my movements.
+Dialogue: 0,0:13:42.28,0:13:47.27,Main - Italics,VICTORIA/I,0,0,0,,My gut keeps nagging at me, telling me\N if I fear for my safety, it's time to go.
+Dialogue: 0,0:13:49.77,0:13:50.91,Default,VICTORIA,0,0,0,,Nonna?
+Dialogue: 0,0:13:52.65,0:13:54.97,Default,VICTORIA,0,0,0,,Wait, you have a fever!
+Dialogue: 0,0:13:58.66,0:14:03.73,Default,COURTNEY,0,0,0,,Jeff, I'm grateful that \Nyou're worried about me.
+Dialogue: 0,0:14:04.09,0:14:08.06,Default,COURTNEY,0,0,0,,But when you're busy, \Nyou should prioritize your own affairs.
+Dialogue: 0,0:14:08.06,0:14:12.76,Default,JEFFREY,0,0,0,,I'm a carefree bachelor, so I've hardly \Nany affairs to speak of, Mother.
+Dialogue: 0,0:14:13.60,0:14:18.51,Default,COURTNEY,0,0,0,,Edward told me you've gotten \Nclose to a young lady.
+Dialogue: 0,0:14:19.82,0:14:23.01,Default,COURTNEY,0,0,0,,When will you introduce her to me?
+Dialogue: 0,0:14:23.50,0:14:25.06,Default,JEFFREY,0,0,0,,That's...
+Dialogue: 0,0:14:25.06,0:14:27.37,Default,JEFFREY,0,0,0,,Could you give me a little more time?
+Dialogue: 0,0:14:27.37,0:14:29.53,Default,JEFFREY,0,0,0,,Nothing is settled yet.
+Dialogue: 0,0:14:30.59,0:14:34.29,Default,COURTNEY,0,0,0,,Oh my, you're being cautious.
+Dialogue: 0,0:14:35.05,0:14:36.75,Main - Italics,JEFFREY/I,0,0,0,,Cautious, huh?
+Dialogue: 0,0:14:37.18,0:14:40.80,Main - Italics,JEFFREY/I,0,0,0,,I don't think Victoria hates me.
+Dialogue: 0,0:14:40.80,0:14:45.20,Main - Italics,JEFFREY/I,0,0,0,,But when I take one step forward, \Nshe takes one step back.
+Dialogue: 0,0:14:45.87,0:14:50.42,Main - Italics,JEFFREY/I,0,0,0,,She spotted that suspicious man quicker \Nthan anyone else at the party.
+Dialogue: 0,0:14:50.85,0:14:54.39,Main - Italics,JEFFREY/I,0,0,0,,She cornered a skilled fighter\N like Prince Cedric and broke his bones,
+Dialogue: 0,0:14:54.39,0:14:56.47,Main - Italics,JEFFREY/I,0,0,0,,yet she came away unscathed.
+Dialogue: 0,0:14:57.19,0:15:00.18,Main - Italics,JEFFREY/I,0,0,0,,She excels in four languages, \Nis good at cooking and cleaning,
+Dialogue: 0,0:15:00.75,0:15:02.93,Main - Italics,JEFFREY/I,0,0,0,,and trained in unarmed \Ncombat and swordsmanship.
+Dialogue: 0,0:15:03.56,0:15:06.06,Main - Italics,JEFFREY/I,0,0,0,,The only conclusion I can\Ndeduce from all that is...
+Dialogue: 0,0:15:06.98,0:15:08.71,Main - Italics,JEFFREY/I,0,0,0,,She's a runaway operative.
+Dialogue: 0,0:15:09.29,0:15:13.56,Main - Italics,JEFFREY/I,0,0,0,,Most likely an agent from a country\Nhostile to the Kingdom of Ashbury.
+Dialogue: 0,0:15:13.94,0:15:19.26,Main - Italics,JEFFREY/I,0,0,0,,It makes sense that she doesn't want \Nto talk about her past or her fears.
+Dialogue: 0,0:15:19.92,0:15:22.65,Main - Italics,JEFFREY/I,0,0,0,,The name Victoria Sellars is fake too.
+Dialogue: 0,0:15:23.82,0:15:24.82,Main - Italics,JEFFREY/I,0,0,0,,But...
+Dialogue: 0,0:15:24.82,0:15:28.40,Main - Italics,JEFFREY/I,0,0,0,,There was no gain in\N approaching me or my uncle.
+Dialogue: 0,0:15:28.94,0:15:31.97,Main - Italics,JEFFREY/I,0,0,0,,She was asked to be Clark's tutor...
+Dialogue: 0,0:15:32.42,0:15:36.35,Main - Italics,JEFFREY/I,0,0,0,,That couldn't be her mission, \Nand she can't be retired at her age.
+Dialogue: 0,0:15:36.79,0:15:42.10,Main - Italics,JEFFREY/I,0,0,0,,Fleeing her organization is \Nthe only reasonable explanation.
+Dialogue: 0,0:15:43.12,0:15:46.00,Main - Italics,JEFFREY/I,0,0,0,,With that said, what should I do?
+Dialogue: 0,0:15:47.08,0:15:49.57,Main - Top,JEFFREY,0,0,0,,Hello. I bought some roasted chestnuts.
+Dialogue: 0,0:15:49.57,0:15:52.95,Main - Top,VICTORIA,0,0,0,,Captain, thank you as always.
+Dialogue: 0,0:15:54.58,0:15:55.74,Main - Top,VICTORIA,0,0,0,,Please come in.
+Dialogue: 0,0:15:56.07,0:15:57.83,Main - Top,JEFFREY,0,0,0,,How is Nonna doing?
+Dialogue: 0,0:15:52.32,0:15:55.11,Main - Italics,JEFFREY/I,0,0,0,,If I choose to live with her, \Nthe best course of action
+Dialogue: 0,0:15:55.11,0:15:58.41,Main - Italics,JEFFREY/I,0,0,0,,is to strike my name from the family\N register and become a commoner
+Dialogue: 0,0:15:58.41,0:16:00.82,Main - Italics,JEFFREY/I,0,0,0,,so as not to cause any trouble for them.
+Dialogue: 0,0:15:57.83,0:16:00.83,Main - Top,VICTORIA,0,0,0,,Thankfully, her fever's gone down.
+Dialogue: 0,0:16:01.60,0:16:07.34,Main - Italics,JEFFREY/I,0,0,0,,However, Victoria herself seems \Nto be asking me not to step in.
+Dialogue: 0,0:16:07.83,0:16:10.74,Main - Italics,JEFFREY/I,0,0,0,,The moment I tell her \NI want to live with them,
+Dialogue: 0,0:16:10.74,0:16:14.06,Main - Italics,JEFFREY/I,0,0,0,,I have a feeling she'll \Ndisappear with Nonna.
+Dialogue: 0,0:16:14.92,0:16:21.08,Main - Italics,JEFFREY/I,0,0,0,,If she wants to disappear for real, \NI won't be able to find her.
+Dialogue: 0,0:16:21.52,0:16:23.48,Default,VICTORIA,0,0,0,,Thank you as always.
+Dialogue: 0,0:16:29.31,0:16:32.65,Signs,SIGN,0,0,0,,ROYAL CASTLE OF ASHBURY
+Dialogue: 0,0:16:31.27,0:16:36.21,Default,EDWARD,0,0,0,,Haven't you found the redheaded\N woman who assisted in that prison break?
+Dialogue: 0,0:16:36.21,0:16:37.28,Default,MIKE,0,0,0,,Not yet, sir.
+Dialogue: 0,0:16:37.28,0:16:42.95,Signs,SIGN,0,0,0,,DEPT. OF INSTITUTIONAL MAINTENANCE\N(AKA THIRD ORDER OF THE KNIGHTS)
+Dialogue: 0,0:16:37.68,0:16:39.51,Default,MIKE,0,0,0,,Since the motive remains unclear,
+Dialogue: 0,0:16:39.51,0:16:41.95,Default,MIKE,0,0,0,,we haven't been able \Nto narrow the investigation.
+Dialogue: 0,0:16:41.95,0:16:43.07,Default,EDWARD,0,0,0,,I see.
+Dialogue: 0,0:16:43.07,0:16:46.85,Default,MIKE,0,0,0,,The prisoner's younger sister\Nhas gone missing as well.
+Dialogue: 0,0:16:46.85,0:16:49.45,Default,MIKE,0,0,0,,We're searching the slums, \Nbut nothing's turned up.
+Dialogue: 0,0:16:49.45,0:16:50.79,Default,EDWARD,0,0,0,,I get it.
+Dialogue: 0,0:16:51.18,0:16:54.83,Default,EDWARD,0,0,0,,That man had extenuating \Ncircumstances, right?
+Dialogue: 0,0:17:01.41,0:17:04.85,Main - Italics,EDWARD/I,0,0,0,,The investigation into Victoria Sellars,
+Dialogue: 0,0:17:04.85,0:17:08.16,Main - Italics,EDWARD/I,0,0,0,,the report on the woman \Nat the dance party,
+Dialogue: 0,0:17:08.47,0:17:11.57,Main - Italics,EDWARD/I,0,0,0,,and this prison break incident...
+Dialogue: 0,0:17:11.94,0:17:17.77,Main - Italics,EDWARD/I,0,0,0,,A young woman is at the heart of them all,\Nand all after {\i0}she{\i1} came to this country.
+Dialogue: 0,0:17:18.51,0:17:22.29,Main - Italics,EDWARD/I,0,0,0,,Jeffrey said her parents died in a fire.
+Dialogue: 0,0:17:22.75,0:17:27.42,Main - Italics,EDWARD/I,0,0,0,,But the investigation said the status of\NVictoria Sellars's parents is unknown.
+Dialogue: 0,0:17:27.87,0:17:31.44,Main - Italics,EDWARD/I,0,0,0,,And according to Miles's report,
+Dialogue: 0,0:17:31.44,0:17:35.82,Main - Italics,EDWARD/I,0,0,0,,she said she learned how to handle \Nhorses from her brothers in the military.
+Dialogue: 0,0:17:35.82,0:17:38.51,Main - Italics,EDWARD/I,0,0,0,,But the real Victoria Sellars \Nhas no brothers.
+Dialogue: 0,0:17:40.50,0:17:42.77,Main - Italics,EDWARD/I,0,0,0,,You let your guard down, Victoria.
+Dialogue: 0,0:17:43.08,0:17:47.69,Main - Italics,EDWARD/I,0,0,0,,I recommended her \Nto Earl Anderson as Clark's tutor
+Dialogue: 0,0:17:47.69,0:17:51.42,Main - Italics,EDWARD/I,0,0,0,,because I wanted to keep her \Nwhere I could see her.
+Dialogue: 0,0:17:52.87,0:17:55.56,Main - Italics,EDWARD/I,0,0,0,,She's running from something.
+Dialogue: 0,0:17:55.56,0:17:57.84,Main - Italics,EDWARD/I,0,0,0,,Depending on what, \Nshe may need to be protected,
+Dialogue: 0,0:17:57.84,0:18:02.04,Main - Italics,EDWARD/I,0,0,0,,but on the other hand, she may need to be\Nturned over to the other party concerned.
+Dialogue: 0,0:18:02.73,0:18:07.74,Main - Italics,EDWARD/I,0,0,0,,However, I owe it to her for freeing\NJeffery from the prison of his own mind.
+Dialogue: 0,0:18:08.00,0:18:14.35,Main - Italics,EDWARD/I,0,0,0,,She might be able to shed light on the\Ndarkness that lurks deeper in his heart.
+Dialogue: 0,0:18:14.35,0:18:17.35,Main - Italics,EDWARD/I,0,0,0,,I wish I could support their relationship.
+Dialogue: 0,0:18:17.75,0:18:19.68,Main - Italics,EDWARD/I,0,0,0,,But even if I wanted to give him advice,
+Dialogue: 0,0:18:19.68,0:18:23.01,Main - Italics,EDWARD/I,0,0,0,,Jeffrey doesn't know that I'm with \Nthe Third Order of the Knights.
+Dialogue: 0,0:18:24.07,0:18:28.51,Main - Italics,EDWARD/I,0,0,0,,Still, he must realize this woman\N is no ordinary commoner.
+Dialogue: 0,0:18:29.63,0:18:32.59,Main - Italics,EDWARD/I,0,0,0,,I hope he doesn't do anything rash.
+Dialogue: 0,0:18:34.01,0:18:37.43,Default,VICTORIA,0,0,0,,Mr. Miles, I'm going to take Aleg out.
+Dialogue: 0,0:18:37.43,0:18:38.40,Default,MILES,0,0,0,,Sure.
+Dialogue: 0,0:18:39.17,0:18:41.07,Default,MILES,0,0,0,,The little girl's not with you today?
+Dialogue: 0,0:18:41.75,0:18:46.20,Default,VICTORIA,0,0,0,,No, she has a slight cold, \Nso she's staying home.
+Dialogue: 0,0:18:46.44,0:18:48.74,Default,MILES,0,0,0,,I see. I hope she gets better soon.
+Dialogue: 0,0:18:49.04,0:18:49.99,Default,VICTORIA,0,0,0,,Right.
+Dialogue: 0,0:18:50.63,0:18:52.07,Default,VICTORIA,0,0,0,,Thank you very much.
+Dialogue: 0,0:18:56.91,0:18:58.59,Main - Italics,MILES/I,0,0,0,,Something's off.
+Dialogue: 0,0:19:01.08,0:19:03.54,Default,MILES,0,0,0,,Did something happen while she was out?
+Dialogue: 0,0:19:06.39,0:19:08.86,Default,MILES,0,0,0,,I'm sorry to interrupt \Nwhile you have a guest.
+Dialogue: 0,0:19:08.86,0:19:12.69,Default,MILES,0,0,0,,My name is Miles,\N and I live right behind you.
+Dialogue: 0,0:19:14.28,0:19:16.08,Default,YOLANA,0,0,0,,I'm Yolana Haynes.
+Dialogue: 0,0:19:16.57,0:19:17.57,Default,YOLANA,0,0,0,,May I help you?
+Dialogue: 0,0:19:17.57,0:19:21.04,Default,MILES,0,0,0,,Well, the thing is, \NMiss Victoria left this morning
+Dialogue: 0,0:19:21.04,0:19:25.37,Default,MILES,0,0,0,,on a horse I'm stabling for her,\Nand she hasn't returned.
+Dialogue: 0,0:19:25.37,0:19:27.03,Default,MILES,0,0,0,,So I got worried.
+Dialogue: 0,0:19:27.88,0:19:29.42,Default,YOLANA,0,0,0,,I see.
+Dialogue: 0,0:19:29.91,0:19:32.96,Default,YOLANA,0,0,0,,Miss Victoria is no longer here.
+Dialogue: 0,0:19:33.40,0:19:35.84,Default,YOLANA,0,0,0,,She moved out early this morning.
+Dialogue: 0,0:19:36.19,0:19:38.71,Default,YOLANA,0,0,0,,She left a letter for you.
+Dialogue: 0,0:19:41.96,0:19:45.48,Main - Italics,VICTORIA,0,0,0,,Thank you for taking care of Aleg.
+Dialogue: 0,0:19:45.89,0:19:48.22,Main - Italics,VICTORIA,0,0,0,,I had fun picking chestnuts with you.
+Dialogue: 0,0:19:50.27,0:19:54.93,Default,MILES,0,0,0,,I'm relieved to learn that nothing \Nbad has happened to Miss Victoria.
+Dialogue: 0,0:19:54.93,0:19:57.82,Default,MILES,0,0,0,,I'll be taking my leave now.
+Dialogue: 0,0:20:01.75,0:20:03.86,Default,JEFFREY,0,0,0,,I will go deliver the letters.
+Dialogue: 0,0:20:05.30,0:20:08.49,Default,YOLANA,0,0,0,,Captain, may I ask you a question?
+Dialogue: 0,0:20:08.98,0:20:10.00,Default,JEFFREY,0,0,0,,Of course.
+Dialogue: 0,0:20:10.00,0:20:12.51,Default,YOLANA,0,0,0,,Victoria didn't tell you anything?
+Dialogue: 0,0:20:20.62,0:20:24.97,Default,JEFFREY,0,0,0,,No. Unfortunately, \Nshe didn't say a word to me.
+Dialogue: 0,0:20:34.86,0:20:38.70,Default,YOLANA,0,0,0,,Good grief, stop crying already.
+Dialogue: 0,0:20:39.23,0:20:41.16,Default,SUSAN,0,0,0,,Yes, ma'am.
+Dialogue: 0,0:20:41.78,0:20:44.80,Main - Italics,YOLANA/I,0,0,0,,Please be safe.
+Dialogue: 0,0:20:45.46,0:20:49.74,Main - Italics,YOLANA/I,0,0,0,,And someday, come back to this place.
+Dialogue: 0,0:20:50.62,0:20:53.24,Default,BERNARD,0,0,0,,What does this mean?
+Dialogue: 0,0:20:54.35,0:20:55.74,Default,CLARK,0,0,0,,She's gone?!
+Dialogue: 0,0:20:55.74,0:20:58.32,Default,CLARK,0,0,0,,What do you mean, Uncle Jeff?!
+Dialogue: 0,0:20:56.44,0:20:57.71,Main - Top,EVA,0,0,0,,Clark!
+Dialogue: 0,0:20:59.17,0:21:00.89,Default,EVA,0,0,0,,Enough, Clark.
+Dialogue: 0,0:21:01.38,0:21:02.75,Default,JEFFREY,0,0,0,,I'm not sure myself.
+Dialogue: 0,0:21:04.44,0:21:06.28,Main - Italics,VICTORIA/I,0,0,0,,Dear Lord Jeffrey Asher...
+Dialogue: 0,0:21:06.68,0:21:09.16,Main - Italics,VICTORIA/I,0,0,0,,I'm sorry to disappear on you like this.
+Dialogue: 0,0:21:09.57,0:21:13.67,Main - Italics,VICTORIA/I,0,0,0,,There's a reason I can't stay \Nin this house anymore.
+Dialogue: 0,0:21:14.72,0:21:20.23,Main - Italics,VICTORIA/I,0,0,0,,You've helped me, shown me great\N kindness, and shared a laugh with me.
+Dialogue: 0,0:21:20.23,0:21:21.76,Main - Italics,VICTORIA/I,0,0,0,,I thank you for all of it.
+Dialogue: 0,0:21:22.35,0:21:25.39,Main - Italics,VICTORIA/I,0,0,0,,I had the happiest time \Nof my life living here.
+Dialogue: 0,0:21:26.04,0:21:28.49,Main - Italics,VICTORIA/I,0,0,0,,I was going to leave much sooner,
+Dialogue: 0,0:21:28.79,0:21:33.66,Main - Italics,VICTORIA/I,0,0,0,,but life here was so delightful and fun\Nthat I kept delaying.
+Dialogue: 0,0:21:34.38,0:21:40.97,Main - Italics,VICTORIA/I,0,0,0,,I was happy to go on my first picnic\Nand chat over roasted chestnuts.
+Dialogue: 0,0:21:41.54,0:21:45.67,Main - Italics,VICTORIA/I,0,0,0,,Thanks to you, Captain, \NI made great memories.
+Dialogue: 0,0:21:46.23,0:21:48.54,Main - Italics,VICTORIA/I,0,0,0,,Thank you for everything.
+Dialogue: 0,0:21:49.39,0:21:52.45,Main - Italics,VICTORIA/I,0,0,0,,And... I'm sorry.
+Dialogue: 0,0:21:55.25,0:21:59.19,Default,JEFFREY,0,0,0,,Don't thank me for things like \Na picnic and roasted chestnuts!
+Dialogue: 0,0:21:59.86,0:22:01.02,Default,JEFFREY,0,0,0,,I asked you...
+Dialogue: 0,0:22:01.57,0:22:07.41,Default,JEFFREY,0,0,0,,I begged you not to \Ndisappear on me like this.
+
