@@ -1,0 +1,451 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Main_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Main_Top,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,1
+Style: Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Next Ep,Open Sans Semibold,39,&H00507579,&H000000FF,&H00F0FAF8,&H00F0FAF8,1,0,0,0,100,100,0,0,1,2,0,2,27,27,67,1
+Style: EP Title,Open Sans Semibold,42,&H00F3F3F3,&H000000FF,&H00CBC3B3,&H00F4F6F6,0,0,0,0,100,100,0,0,1,1,0,8,27,27,107,1
+Style: OP Title_Green,Open Sans Semibold,33,&H002CB02B,&H000000FF,&H00FBF8F7,&H00CFA16F,1,0,0,0,100,100,0,0,1,2,0,8,27,272,100,1
+Style: OP Title_Pink,Open Sans Semibold,33,&H00A8A1E3,&H000000FF,&H00FBF8F7,&H00CFA16F,1,0,0,0,100,100,0,0,1,2,0,8,27,272,100,1
+Style: ED Title Recap 1,Open Sans Semibold,33,&H0000010E,&H000000FF,&H00878AA0,&H00F4F6F6,0,0,0,0,100,100,0,0,1,0,0,8,13,496,153,1
+Style: ED Title Recap 2,Open Sans Semibold,27,&H00ACABAA,&H000000FF,&H00878AA0,&H00F4F6F6,0,0,0,0,100,100,0,0,1,0,0,2,27,27,269,1
+Style: Flashback_Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Title Slide,Open Sans Semibold,21,&H00978EBD,&H000000FF,&H00DAECED,&H00000000,1,0,0,0,100,100,0,0,1,0,0,2,305,27,273,1
+Style: sign_68_1_Tale_of_Bandits,Open Sans Semibold,30,&H00F3F3F3,&H000000FF,&H00CBC3B3,&H00F4F6F6,0,0,0,0,100,100,0,0,1,0,0,8,27,461,20,1
+Style: sign_7051_67_Country_of_Accru,Open Sans Semibold,30,&H00F3F3F3,&H000000FF,&H00796E60,&H00F4F6F6,0,0,0,0,100,100,0,0,1,0,0,2,488,13,204,1
+Style: sign_16742_186_Country_of_Cooki,Open Sans Semibold,27,&H009A8E85,&H000000FF,&H00C4C0C5,&H00F4F6F6,0,0,0,0,100,100,0,0,1,2,0,2,16,13,413,1
+Style: sign_22811_276_Ti_s_Wish,Open Sans Semibold,33,&H00F3F3F3,&H000000FF,&H00796E60,&H00796E60,0,0,0,0,100,100,0,0,1,0,1,2,95,100,312,1
+Style: sign_25815_318_Country_of_Beaut,Open Sans Semibold,33,&H00F3F3F3,&H000000FF,&H00796E60,&H00F4F6F6,0,0,0,0,100,100,0,0,1,0,0,2,27,35,345,1
+Style: sign_31825_392_Various_Countrie,Open Sans Semibold,27,&H00ACABAA,&H000000FF,&H00878AA0,&H00F4F6F6,0,0,0,0,100,100,0,0,1,0,0,2,356,33,335,1
+Style: Afterword,Open Sans Semibold,21,&H001E2623,&H000000FF,&H00CCD6CF,&H00CCD6CF,1,0,0,0,100,100,0,0,1,2,0,8,13,13,24,1
+Style: sign_33725_422_Thank_you_very_m,Open Sans Semibold,24,&H00D3D7D8,&H000000FF,&H00757A79,&H00757A79,1,0,0,0,100,100,0,0,1,2,0,8,27,27,24,1
+Style: sign_33865_424_Winter_2017__Shi,Open Sans Semibold,24,&H00D3D7D8,&H000000FF,&H00CBC3B3,&H00F4F6F6,0,0,0,0,100,100,0,0,1,0,0,2,95,115,87,1
+Style: sign_33865_423_Country_of_Anime,Open Sans Semibold,30,&H001E2623,&H000000FF,&H00D8E0DD,&H00D8E0DD,1,0,0,0,100,100,0,0,1,2,0,8,13,13,125,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.83,0:00:07.54,sign_68_1_Tale_of_Bandits,Screen,0000,0000,0000,,{\fad(550,1)}Tale of Bandits
+Dialogue: 0,0:00:07.84,0:00:09.30,Main,Bandit,0000,0000,0000,,Oh, elder!
+Dialogue: 0,0:00:09.30,0:00:10.80,Main,Bandit,0000,0000,0000,,A car is coming!
+Dialogue: 0,0:00:10.80,0:00:11.70,Main,Elder,0000,0000,0000,,Yeah.
+Dialogue: 0,0:00:11.70,0:00:14.05,Main,Elder,0000,0000,0000,,Observe and report.
+Dialogue: 0,0:00:14.05,0:00:16.18,Main,Bandit,0000,0000,0000,,You got it!
+Dialogue: 0,0:00:16.46,0:00:18.93,Main,Bandit,0000,0000,0000,,Let's see... It's a buggy.
+Dialogue: 0,0:00:19.20,0:00:23.43,Main,Bandit,0000,0000,0000,,There's a young man with a sword, \Na little girl, and a dog.
+Dialogue: 0,0:00:23.43,0:00:29.27,Main,Elder,0000,0000,0000,,Now then, is that group suitable \Nto become our prey or not?
+Dialogue: 0,0:00:29.51,0:00:32.64,Main,Bandit,0000,0000,0000,,Yes! I think they are.
+Dialogue: 0,0:00:32.64,0:00:34.44,Main,Elder,0000,0000,0000,,Your reason?
+Dialogue: 0,0:00:34.44,0:00:35.15,Main,Bandit,0000,0000,0000,,Well...
+Dialogue: 0,0:00:35.44,0:00:39.03,Main,Bandit,0000,0000,0000,,Their buggy has an unusual design, \Nand looks like it'd sell high.
+Dialogue: 0,0:00:39.50,0:00:43.44,Main,Bandit,0000,0000,0000,,The man looks skilled, \Nbut a sword can't beat a bullet.
+Dialogue: 0,0:00:43.44,0:00:46.12,Main,Bandit,0000,0000,0000,,We can ignore the girl and the dog—
+Dialogue: 0,0:00:46.50,0:00:48.14,Main,Elder,0000,0000,0000,,Forty points.
+Dialogue: 0,0:00:49.29,0:00:51.13,Main,Bandit,0000,0000,0000,,Why's that, elder?
+Dialogue: 0,0:00:51.13,0:00:53.76,Main,Elder,0000,0000,0000,,Take a good look at the girl.
+Dialogue: 0,0:00:54.91,0:00:57.00,Main,Bandit,0000,0000,0000,,Oh, there's something in her hand.
+Dialogue: 0,0:00:57.00,0:00:59.08,Main,Bandit,0000,0000,0000,,She's holding something black and round.
+Dialogue: 0,0:00:59.59,0:01:01.18,Main,Bandit,0000,0000,0000,,Is it a doll?
+Dialogue: 0,0:01:01.18,0:01:04.06,Main,Elder,0000,0000,0000,,No, it's a hand grenade.
+Dialogue: 0,0:01:04.28,0:01:05.81,Main,Bandit,0000,0000,0000,,A hand grenade?!
+Dialogue: 0,0:01:06.16,0:01:09.31,Main,Elder,0000,0000,0000,,That man looks like quite \Nan impressive fighter, too.
+Dialogue: 0,0:01:09.54,0:01:11.69,Main,Elder,0000,0000,0000,,Plus, dogs have keen noses.
+Dialogue: 0,0:01:11.69,0:01:14.82,Main,Elder,0000,0000,0000,,He'd easily sniff out our ambush.
+Dialogue: 0,0:01:15.05,0:01:18.52,Main,Elder,0000,0000,0000,,That's a target we'd best not attack.
+Dialogue: 0,0:01:25.79,0:01:26.82,Main,Bandit,0000,0000,0000,,Elder!
+Dialogue: 0,0:01:26.82,0:01:28.79,Main,Bandit,0000,0000,0000,,There's a motorrad coming.
+Dialogue: 0,0:01:29.02,0:01:31.60,Main,Elder,0000,0000,0000,,Yes, I see it, too.
+Dialogue: 0,0:01:31.60,0:01:33.05,Main,Elder,0000,0000,0000,,Report.
+Dialogue: 0,0:01:33.34,0:01:39.43,Main,Elder,0000,0000,0000,,Right. The person riding the motorrad \Nis a boy... No, that's a girl!
+Dialogue: 0,0:01:40.03,0:01:42.43,Main,Elder,0000,0000,0000,,It's a very cute girl!
+Dialogue: 0,0:01:43.14,0:01:44.49,Main,Elder,0000,0000,0000,,She's really cute...
+Dialogue: 0,0:01:45.64,0:01:51.06,Main,Elder,0000,0000,0000,,Now then, is that rider suitable \Nto become our prey or not?
+Dialogue: 0,0:01:51.32,0:01:52.73,Main,Bandit,0000,0000,0000,,That's easy!
+Dialogue: 0,0:01:52.73,0:01:54.44,Main,Bandit,0000,0000,0000,,We should definitely attack her!
+Dialogue: 0,0:01:54.44,0:01:56.29,Main,Bandit,0000,0000,0000,,It's just a single girl, after all!
+Dialogue: 0,0:01:56.29,0:01:58.20,Main,Elder,0000,0000,0000,,No good. Zero points.
+Dialogue: 0,0:01:59.48,0:02:01.55,Main,Elder,0000,0000,0000,,Don't be fooled by appearances.
+Dialogue: 0,0:02:01.55,0:02:04.13,Main,Elder,0000,0000,0000,,The fact that she's traveling alone
+Dialogue: 0,0:02:04.13,0:02:07.08,Main,,0000,0000,0000,,means she's capable of traveling alone.
+Dialogue: 0,0:02:07.29,0:02:09.21,Main,Elder,0000,0000,0000,,Despite how she looks,
+Dialogue: 0,0:02:09.21,0:02:13.26,Main,,0000,0000,0000,,that girl is likely a highly skilled fighter \Nwho's seen her share of battles.
+Dialogue: 0,0:02:15.82,0:02:17.92,Main,Elder,0000,0000,0000,,The people we should target are those
+Dialogue: 0,0:02:17.92,0:02:22.60,Main,,0000,0000,0000,,who carelessly go after people\Nstronger than themselves.
+Dialogue: 0,0:02:22.81,0:02:25.35,Main,Elder,0000,0000,0000,,Just like yourself.
+Dialogue: 0,0:02:26.56,0:02:28.36,Main,Elder,0000,0000,0000,,Now, don't be discouraged.
+Dialogue: 0,0:02:28.36,0:02:30.48,Main,Elder,0000,0000,0000,,You're still young.
+Dialogue: 0,0:02:30.48,0:02:33.56,Main,Elder,0000,0000,0000,,You can keep learning.
+Dialogue: 0,0:02:33.56,0:02:34.48,Main,Bandit,0000,0000,0000,,Right.
+Dialogue: 0,0:02:35.10,0:02:39.82,Main,Bandit,0000,0000,0000,,By the way, I heard it was your idea \Nto a post a lookout like this.
+Dialogue: 0,0:02:39.82,0:02:41.10,Main,Elder,0000,0000,0000,,That's right.
+Dialogue: 0,0:02:41.10,0:02:43.62,Main,Elder,0000,0000,0000,,It happened long ago.
+Dialogue: 0,0:02:46.95,0:02:50.40,Main,Elder,0000,0000,0000,,We all ganged up together and \Nattacked a passing pair of travelers.
+Dialogue: 0,0:02:50.40,0:02:53.00,Main,Elder,0000,0000,0000,,They were in a worn-down, yellow car.
+Dialogue: 0,0:02:53.40,0:02:58.48,Main,Elder,0000,0000,0000,,It was driven by a frivolous young \Nman and a black-haired beauty.
+Dialogue: 0,0:03:02.46,0:03:09.42,Main,Elder,0000,0000,0000,,But they were really... \Nterrifying devils! Devils!
+Dialogue: 0,0:03:13.69,0:03:17.71,Main,Elder,0000,0000,0000,,E-Everyone, run!
+Dialogue: 0,0:03:18.22,0:03:20.03,Main,Bandit,0000,0000,0000,,E-Elder?
+Dialogue: 0,0:03:20.57,0:03:21.66,Main,Bandit,0000,0000,0000,,Elder?!
+Dialogue: 0,0:03:32.46,0:03:37.05,OP Title_Green,,0000,0000,0000,,{\fad(750,150)}Kino's Journey
+Dialogue: 0,0:03:37.05,0:03:39.28,OP Title_Pink,,0000,0000,0000,,{\fad(150,1)}Kino's Journey
+Dialogue: 0,0:04:54.08,0:04:58.08,sign_7051_67_Country_of_Accru,Screen,0000,0000,0000,,{\fad(1050,1)}Country of Accruing Virtue
+Dialogue: 0,0:04:55.69,0:04:59.00,Main,Man,0000,0000,0000,,Have you already heard, traveler?
+Dialogue: 0,0:04:59.71,0:05:03.60,Main,Man,0000,0000,0000,,About this country's unique \Nvirtue points system?
+Dialogue: 0,0:05:03.60,0:05:05.36,Main,Hermes,0000,0000,0000,,What's that about?
+Dialogue: 0,0:05:05.36,0:05:07.09,Main,Kino,0000,0000,0000,,It's my first time hearing of it.
+Dialogue: 0,0:05:07.38,0:05:11.37,Main,Man,0000,0000,0000,,Here in this country, you earn virtue points
+Dialogue: 0,0:05:11.37,0:05:14.35,Main,,0000,0000,0000,,by performing wonderful deeds.
+Dialogue: 0,0:05:14.62,0:05:15.85,Main,Kino,0000,0000,0000,,Wow.
+Dialogue: 0,0:05:15.85,0:05:18.67,Main,Kino,0000,0000,0000,,But how do you measure that?
+Dialogue: 0,0:05:18.67,0:05:19.73,Main,Hermes,0000,0000,0000,,Yeah, yeah.
+Dialogue: 0,0:05:19.95,0:05:24.01,Main,Man,0000,0000,0000,,It varies, but the easiest \Nto understand is...
+Dialogue: 0,0:05:25.12,0:05:27.00,Main,Man,0000,0000,0000,,Please donate the rest to children's charity.
+Dialogue: 0,0:05:27.00,0:05:28.02,Main,Waitress,0000,0000,0000,,Yes!
+Dialogue: 0,0:05:28.54,0:05:30.55,Main,Man,0000,0000,0000,,Donations like that.
+Dialogue: 0,0:05:30.55,0:05:34.24,Main,Man,0000,0000,0000,,The money you donate earns \Nvirtue points based on
+Dialogue: 0,0:05:34.24,0:05:36.13,Main,,0000,0000,0000,,its proportion of your annual income.
+Dialogue: 0,0:05:36.13,0:05:37.04,Main,Hermes,0000,0000,0000,,Uh-huh.
+Dialogue: 0,0:05:37.28,0:05:41.45,Main,Man,0000,0000,0000,,Only the rich would gain virtue if \Nit was based solely on the amount,
+Dialogue: 0,0:05:41.45,0:05:43.30,Main,,0000,0000,0000,,so they measure it proportionately.
+Dialogue: 0,0:05:43.30,0:05:44.30,Main,Kino,0000,0000,0000,,I see.
+Dialogue: 0,0:05:44.30,0:05:48.46,Main,Man,0000,0000,0000,,In addition, if you make great \Ncontributions to the lives of others,
+Dialogue: 0,0:05:48.46,0:05:50.18,Main,,0000,0000,0000,,you'll be awarded points.
+Dialogue: 0,0:05:50.61,0:05:52.52,Main,Man,0000,0000,0000,,People like national singers,
+Dialogue: 0,0:05:52.52,0:05:55.06,Main,,0000,0000,0000,,or doctors who save patients \Nwith incurable illnesses...
+Dialogue: 0,0:05:55.06,0:05:58.29,Main,Man,0000,0000,0000,,Of course, people also receive\Nthem for doing little things,
+Dialogue: 0,0:05:58.29,0:06:00.56,Main,,0000,0000,0000,,like giving up your seat \Nfor the elderly on the bus.
+Dialogue: 0,0:06:01.07,0:06:04.36,Main,Man,0000,0000,0000,,If someone witnesses it, they can \Nsubmit an application for them.
+Dialogue: 0,0:06:04.36,0:06:08.04,Main,Man,0000,0000,0000,,Of course, the one submitting the \Napplication receives some points, too.
+Dialogue: 0,0:06:08.04,0:06:11.55,Main,Man,0000,0000,0000,,Your points are recorded in \Nyour resident registration data
+Dialogue: 0,0:06:11.55,0:06:15.06,Main,,0000,0000,0000,,and as a number on your \Npersonal identification documents.
+Dialogue: 0,0:06:15.70,0:06:20.96,Main,Kino,0000,0000,0000,,So you can quickly and easily tell how\Nmuch someone has contributed to society.
+Dialogue: 0,0:06:21.25,0:06:27.14,Main,Hermes,0000,0000,0000,,Then what happens if you bother \Nother people or commit a crime?
+Dialogue: 0,0:06:27.14,0:06:27.97,Main,Hermes,0000,0000,0000,,Do you lose points?
+Dialogue: 0,0:06:27.97,0:06:29.20,Main,Man,0000,0000,0000,,That's right.
+Dialogue: 0,0:06:29.20,0:06:31.18,Main,Man,0000,0000,0000,,You lose a little for minor offenses,
+Dialogue: 0,0:06:31.18,0:06:33.51,Main,Man,0000,0000,0000,,and a significant sum for large felonies.
+Dialogue: 0,0:06:33.51,0:06:36.97,Main,Man,0000,0000,0000,,When your points become negative, \Nyou serve time in prison.
+Dialogue: 0,0:06:37.44,0:06:43.47,Main,Kino,0000,0000,0000,,Then if someone who's already \Ndone several useful deeds
+Dialogue: 0,0:06:43.47,0:06:47.38,Main,,0000,0000,0000,,and accrued a great number of \Npoints does something wrong,
+Dialogue: 0,0:06:47.38,0:06:48.70,Main,,0000,0000,0000,,what happens to them?
+Dialogue: 0,0:06:48.70,0:06:52.05,Main,Man,0000,0000,0000,,Well, the points offset each other.
+Dialogue: 0,0:06:52.05,0:06:54.72,Main,Man,0000,0000,0000,,As long as the total doesn't go negative,\Nthey're deemed innocent.
+Dialogue: 0,0:06:54.72,0:06:55.74,Main,Both,0000,0000,0000,,Figures.
+Dialogue: 0,0:06:56.17,0:06:58.52,Main,Man,0000,0000,0000,,It's a fair system.
+Dialogue: 0,0:06:58.52,0:07:00.87,Main,Man,0000,0000,0000,,You often hear stories like this, right?
+Dialogue: 0,0:07:00.87,0:07:05.21,Main,Man,0000,0000,0000,,When someone who's never done anything wrong \Nin their life suddenly does something bad,
+Dialogue: 0,0:07:05.21,0:07:08.28,Main,,0000,0000,0000,,they're judged as a terrible person.
+Dialogue: 0,0:07:08.28,0:07:09.01,Main,,0000,0000,0000,,Yes.
+Dialogue: 0,0:07:09.48,0:07:10.42,Main,Man,0000,0000,0000,,On the other hand,
+Dialogue: 0,0:07:10.42,0:07:15.00,Main,,0000,0000,0000,,when someone who's always done bad \Nthings happens to do something good,
+Dialogue: 0,0:07:15.00,0:07:17.27,Main,,0000,0000,0000,,they're believed to be a good person.
+Dialogue: 0,0:07:17.27,0:07:18.52,Main,Hermes,0000,0000,0000,,That's true.
+Dialogue: 0,0:07:19.15,0:07:21.29,Main,Man,0000,0000,0000,,But that's a delusion.
+Dialogue: 0,0:07:21.29,0:07:23.52,Main,Man,0000,0000,0000,,People mustn't be led \Nastray by those delusions.
+Dialogue: 0,0:07:23.94,0:07:27.27,Main,Man,0000,0000,0000,,That's what this system is for.
+Dialogue: 0,0:07:27.78,0:07:32.78,Main,Man,0000,0000,0000,,Of course, even if someone is deemed \Ninnocent, losing points hurts.
+Dialogue: 0,0:07:33.54,0:07:38.65,Main,Man,0000,0000,0000,,There's hardly anyone who believes \Nit's all right to indulge in a little crime
+Dialogue: 0,0:07:38.65,0:07:40.53,Main,,0000,0000,0000,,just because they've built up points.
+Dialogue: 0,0:07:40.53,0:07:42.54,Main,Hermes,0000,0000,0000,,Well, that makes sense.
+Dialogue: 0,0:07:42.86,0:07:46.89,Main,Man,0000,0000,0000,,And I'm debating it myself.
+Dialogue: 0,0:07:47.41,0:07:48.30,Main,Kino,0000,0000,0000,,What?
+Dialogue: 0,0:07:49.80,0:07:55.90,Main,Man,0000,0000,0000,,You see, up until now, I've devoted \Nmy life to the people of this nation.
+Dialogue: 0,0:07:55.90,0:07:57.55,Main,Man,0000,0000,0000,,As an inventor.
+Dialogue: 0,0:07:57.55,0:07:58.96,Main,Man,0000,0000,0000,,As a proprietor.
+Dialogue: 0,0:07:58.96,0:08:03.45,Main,Man,0000,0000,0000,,And until last month,\NI served as our president.
+Dialogue: 0,0:08:04.09,0:08:08.64,Main,Man,0000,0000,0000,,I believe I've brought prosperity \Nto many people's lives.
+Dialogue: 0,0:08:09.69,0:08:11.24,Main,Hermes,0000,0000,0000,,That's incredible!
+Dialogue: 0,0:08:11.24,0:08:14.40,Main,Hermes,0000,0000,0000,,Then you must have a whole \Nlot of points built up, huh?
+Dialogue: 0,0:08:15.00,0:08:17.12,Main,Man,0000,0000,0000,,Indeed, I do.
+Dialogue: 0,0:08:18.50,0:08:20.16,Main,Man,0000,0000,0000,,A great wealth of them.
+Dialogue: 0,0:08:20.77,0:08:21.66,Main,Hermes,0000,0000,0000,,How many?
+Dialogue: 0,0:08:22.82,0:08:26.29,Main,Man,0000,0000,0000,,Enough to kill a single man.
+Dialogue: 0,0:08:26.29,0:08:27.31,Main,Hermes,0000,0000,0000,,Wow!
+Dialogue: 0,0:08:27.31,0:08:28.79,Main,Kino,0000,0000,0000,,That's impressive.
+Dialogue: 0,0:08:29.19,0:08:33.17,Main,Man,0000,0000,0000,,Right now I could murder \Nsomeone without reason
+Dialogue: 0,0:08:33.17,0:08:36.30,Main,,0000,0000,0000,,and negate the crime with my existing points.
+Dialogue: 0,0:08:37.14,0:08:39.81,Main,Man,0000,0000,0000,,It's the first time anyone's \Never accrued this many.
+Dialogue: 0,0:08:40.07,0:08:43.60,Main,Kino,0000,0000,0000,,So you're debating what to do about that?
+Dialogue: 0,0:08:43.60,0:08:45.51,Main,Man,0000,0000,0000,,Yes, that's right.
+Dialogue: 0,0:08:45.51,0:08:47.06,Main,Man,0000,0000,0000,,I am.
+Dialogue: 0,0:08:47.74,0:08:51.69,Main,Man,0000,0000,0000,,I've managed to accrue all these points,
+Dialogue: 0,0:08:53.20,0:08:55.79,Main,Man,0000,0000,0000,,and I can't think of a single person to kill.
+Dialogue: 0,0:08:56.52,0:08:58.56,Main,Man,0000,0000,0000,,I've accrued all these points...
+Dialogue: 0,0:08:58.56,0:09:01.14,Main,Man,0000,0000,0000,,Yet no matter how much I think about it,
+Dialogue: 0,0:09:04.33,0:09:06.71,Main,,0000,0000,0000,,no amount of thinking helps.
+Dialogue: 0,0:09:07.76,0:09:10.11,Main,Man,0000,0000,0000,,I don't have much time left!
+Dialogue: 0,0:09:10.11,0:09:12.96,Main,Man,0000,0000,0000,,It won't be long before this disease kills me!
+Dialogue: 0,0:09:13.46,0:09:16.70,Main,Hermes,0000,0000,0000,,But there's no need to force yourself \Nto kill someone, is there?
+Dialogue: 0,0:09:16.70,0:09:18.22,Main,Man,0000,0000,0000,,It's not like that!
+Dialogue: 0,0:09:18.86,0:09:24.65,Main,Man,0000,0000,0000,,You see, I've built up all these points \Nbecause I {\i1}want{\i0} to kill someone!
+Dialogue: 0,0:09:24.65,0:09:26.98,Main,Man,0000,0000,0000,,I pushed myself hard to get this far!
+Dialogue: 0,0:09:26.98,0:09:30.99,Main,Man,0000,0000,0000,,So I can't just waste them now.
+Dialogue: 0,0:09:30.99,0:09:34.56,Main,Man,0000,0000,0000,,I want to kill someone!
+Dialogue: 0,0:09:35.18,0:09:36.99,Main,Man,0000,0000,0000,,I've always wanted to!
+Dialogue: 0,0:09:37.67,0:09:40.82,Main,Man,0000,0000,0000,,Ever since I learned as a child \Nwhat the point system meant,
+Dialogue: 0,0:09:40.82,0:09:47.29,Main,,0000,0000,0000,,I've dreamed of saving up \Nenough points to kill someone!
+Dialogue: 0,0:09:48.21,0:09:54.09,Main,Man,0000,0000,0000,,Yes, killing... killing someone...
+Dialogue: 0,0:09:55.41,0:09:56.66,Main,Kino,0000,0000,0000,,I see.
+Dialogue: 0,0:09:56.66,0:09:58.51,Main,Kino,0000,0000,0000,,I understand now.
+Dialogue: 0,0:10:00.28,0:10:02.51,Main,Man,0000,0000,0000,,That's why, at first, I—
+Dialogue: 0,0:10:02.51,0:10:06.27,Main,Kino,0000,0000,0000,,Approached me with the intent of killing me?
+Dialogue: 0,0:10:06.51,0:10:07.70,Main,Man,0000,0000,0000,,Yes.
+Dialogue: 0,0:10:08.27,0:10:09.80,Main,Man,0000,0000,0000,,I'm impressed.
+Dialogue: 0,0:10:10.36,0:10:16.03,Main,Man,0000,0000,0000,,You already know I'm hiding a knife \Nunder my clothes, don't you?
+Dialogue: 0,0:10:16.03,0:10:16.78,Main,Kino,0000,0000,0000,,Yes.
+Dialogue: 0,0:10:17.03,0:10:23.78,Main,Man,0000,0000,0000,,That's why your right hand hasn't left \Nthe revolver at your side, isn't it?
+Dialogue: 0,0:10:24.73,0:10:25.52,Main,Kino,0000,0000,0000,,Yes.
+Dialogue: 0,0:10:44.18,0:10:45.80,Main,Woman,0000,0000,0000,,Oh, President!
+Dialogue: 0,0:10:46.74,0:10:50.81,Main,Woman,0000,0000,0000,,President, would you stroke \Nmy child's forehead?
+Dialogue: 0,0:10:50.81,0:10:56.72,Main,Woman,0000,0000,0000,,Please grant him your blessing so he \Ncan grow up to be a great man like you.
+Dialogue: 0,0:10:56.72,0:10:58.07,Main,Man,0000,0000,0000,,I see.
+Dialogue: 0,0:10:58.28,0:10:59.86,Main,Man,0000,0000,0000,,Perhaps a child like this...
+Dialogue: 0,0:11:10.85,0:11:13.21,Main,Man,0000,0000,0000,,Let me see him. I'll hold him.
+Dialogue: 0,0:11:13.21,0:11:15.71,Main,Woman,0000,0000,0000,,Oh! I'm so grateful!
+Dialogue: 0,0:11:16.86,0:11:19.84,Main,Man,0000,0000,0000,,Child who knows nothing of life,
+Dialogue: 0,0:11:20.50,0:11:22.84,Main,,0000,0000,0000,,grow up to be happy.
+Dialogue: 0,0:11:24.04,0:11:26.60,Main,Man,0000,0000,0000,,Don't become like me.
+Dialogue: 0,0:11:28.28,0:11:33.10,Main_Italics,Man,0000,0000,0000,,Don't become a man who \Nfailed at life like me.
+Dialogue: 0,0:11:33.10,0:11:38.11,Title Slide,Man,0000,0000,0000,,Kino's Journey
+Dialogue: 0,0:11:38.28,0:11:40.61,sign_16742_186_Country_of_Cooki,Screen,0000,0000,0000,,{\fad(350,150)}Country of Cooking
+Dialogue: 0,0:11:42.21,0:11:46.15,Main,Man,0000,0000,0000,,Now then, I'd like to begin our \Nregular meeting of restaurant owners.
+Dialogue: 0,0:11:46.15,0:11:48.97,Main,Man,0000,0000,0000,,Have you all heard the rumors \Nabout the wandering chef?!
+Dialogue: 0,0:11:48.97,0:11:52.91,Main,Man,0000,0000,0000,,Yeah! They say he'll make exquisite meals \Nno matter what ingredients he uses, right?!
+Dialogue: 0,0:11:52.91,0:11:56.12,Main,Woman,0000,0000,0000,,And if it's to his satisfaction, \Nhe'll leave the recipe behind!
+Dialogue: 0,0:11:56.12,0:11:59.68,Main,Man,0000,0000,0000,,Yeah! I hear he keeps his identity hidden \Nso people won't make a fuss over him!
+Dialogue: 0,0:11:59.68,0:12:00.93,Main,Man,0000,0000,0000,,Listen and be shocked!
+Dialogue: 0,0:12:00.93,0:12:03.09,Main,Man,0000,0000,0000,,That chef is coming to our country, too!
+Dialogue: 0,0:12:04.59,0:12:07.20,Main,Man,0000,0000,0000,,Let's have him create a \Nspecial meal for our country!
+Dialogue: 0,0:12:07.20,0:12:08.12,Main,All,0000,0000,0000,,Agreed!
+Dialogue: 0,0:12:08.12,0:12:10.20,Main,Man,0000,0000,0000,,All the restaurants in \Nour country will prosper!
+Dialogue: 0,0:12:10.20,0:12:11.06,Main,Man,0000,0000,0000,,Yeah!
+Dialogue: 0,0:12:11.40,0:12:14.87,Main,Man,0000,0000,0000,,But if he keeps his identity hidden, \Ndo you think he'll listen to our request?
+Dialogue: 0,0:12:14.87,0:12:15.90,Main,Man,0000,0000,0000,,We'll force the issue!
+Dialogue: 0,0:12:16.12,0:12:18.36,Main,Woman,0000,0000,0000,,Do you know who this chef is?
+Dialogue: 0,0:12:19.32,0:12:20.87,Main,Man,0000,0000,0000,,Don't worry, everyone!
+Dialogue: 0,0:12:20.87,0:12:22.82,Main,Man,0000,0000,0000,,I've picked up a good tip.
+Dialogue: 0,0:12:23.84,0:12:25.12,Main,All,0000,0000,0000,,What is it?
+Dialogue: 0,0:12:26.22,0:12:28.58,Main,Man,0000,0000,0000,,The wandering chef is...
+Dialogue: 0,0:12:28.58,0:12:31.58,Main,Woman,0000,0000,0000,,A traveler in a coat the \Ncolor of fallen leaves?!
+Dialogue: 0,0:12:31.58,0:12:32.66,Main,Women,0000,0000,0000,,Traveler!
+Dialogue: 0,0:12:32.66,0:12:34.21,Main,Women,0000,0000,0000,,Please cook something for us!
+Dialogue: 0,0:12:34.62,0:12:35.54,Main,Kino,0000,0000,0000,,What?
+Dialogue: 0,0:12:35.54,0:12:36.58,Main,Hermes,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:36.58,0:12:39.27,Main,Woman,0000,0000,0000,,We're interested in your cooking, traveler!
+Dialogue: 0,0:12:39.27,0:12:41.21,Main,Woman,0000,0000,0000,,Once you make it, we can eat it!
+Dialogue: 0,0:12:41.46,0:12:42.34,Main,Kino,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:43.12,0:12:44.37,Main,Kino,0000,0000,0000,,In that case...
+Dialogue: 0,0:12:44.37,0:12:45.22,Main,,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:45.22,0:12:48.22,Main,Women,0000,0000,0000,,What?!
+Dialogue: 0,0:12:45.22,0:12:48.22,Main_Top,Women,0000,0000,0000,,This way, this way!
+Dialogue: 0,0:12:48.69,0:12:51.82,Main,Hermes,0000,0000,0000,,People of this country... Run away!
+Dialogue: 0,0:12:53.48,0:12:54.60,Main,Kino,0000,0000,0000,,All right!
+Dialogue: 0,0:12:58.58,0:13:01.11,Main,Man,0000,0000,0000,,"Kino's fried chicken," coming up!
+Dialogue: 0,0:13:03.64,0:13:05.92,Main,Man,0000,0000,0000,,Wow, it's...
+Dialogue: 0,0:13:05.92,0:13:07.36,Main,Woman,0000,0000,0000,,Colorful, isn't it?
+Dialogue: 0,0:13:07.66,0:13:09.78,Main,Man,0000,0000,0000,,Are these chili peppers?
+Dialogue: 0,0:13:09.78,0:13:13.62,Main,Man,0000,0000,0000,,Yeah! The recipe calls for them \Nin equal measure to the chicken!
+Dialogue: 0,0:13:13.62,0:13:15.18,Main,Man,0000,0000,0000,,It also uses a whole cup of vinegar!
+Dialogue: 0,0:13:15.18,0:13:17.37,Main,Man,0000,0000,0000,,No scrimping on the sansho peppers, either!
+Dialogue: 0,0:13:18.93,0:13:20.20,Main,Man,0000,0000,0000,,How is it?
+Dialogue: 0,0:13:24.38,0:13:26.34,Main,Man,0000,0000,0000,,See that?! Some impact, right?!
+Dialogue: 0,0:13:26.34,0:13:28.26,Main,Man,0000,0000,0000,,It's a specialty you'll only find in our country!
+Dialogue: 0,0:13:28.78,0:13:31.66,Main,Man,0000,0000,0000,,Well, this is certainly...
+Dialogue: 0,0:13:32.26,0:13:35.26,Main,Man,0000,0000,0000,,The wandering chef taught us this recipe!
+Dialogue: 0,0:13:38.90,0:13:40.02,Main,Hermes,0000,0000,0000,,Hey, Kino.
+Dialogue: 0,0:13:40.29,0:13:42.22,Main,Kino,0000,0000,0000,,What is it, Hermes?
+Dialogue: 0,0:13:42.22,0:13:45.04,Main,Hermes,0000,0000,0000,,How do you think the people \Nof that country are faring?
+Dialogue: 0,0:13:45.04,0:13:46.26,Main,Kino,0000,0000,0000,,Which one?
+Dialogue: 0,0:13:46.26,0:13:49.41,Main,Hermes,0000,0000,0000,,The terrifying one that \Nhad you cook for them.
+Dialogue: 0,0:13:49.41,0:13:52.38,Main,Kino,0000,0000,0000,,Oh. Terrifying?
+Dialogue: 0,0:13:52.38,0:13:56.54,Main,Hermes,0000,0000,0000,,Even Master nearly died from your cooking.
+Dialogue: 0,0:13:56.92,0:14:00.42,Main,Kino,0000,0000,0000,,They all gobbled it down, though.
+Dialogue: 0,0:14:00.42,0:14:03.06,Main,Hermes,0000,0000,0000,,But did you see the looks on their faces?
+Dialogue: 0,0:14:03.06,0:14:05.97,Main,Kino,0000,0000,0000,,Well, that's true.
+Dialogue: 0,0:14:03.80,0:14:05.97,Main_Top,Man,0000,0000,0000,,Talk about impact!
+Dialogue: 0,0:14:05.97,0:14:08.23,Main,Kino,0000,0000,0000,,Maybe it was a bit too spicy.
+Dialogue: 0,0:14:08.23,0:14:09.30,Main,Hermes,0000,0000,0000,,A bit?
+Dialogue: 0,0:14:09.68,0:14:13.84,Main,Kino,0000,0000,0000,,Well, I thought it was the \Nright level of heat,
+Dialogue: 0,0:14:13.84,0:14:16.31,Main,Kino,0000,0000,0000,,and it wasn't inedible when I ate it.
+Dialogue: 0,0:14:17.04,0:14:17.68,Main,Hermes,0000,0000,0000,,Right.
+Dialogue: 0,0:14:17.90,0:14:21.06,Main,Kino,0000,0000,0000,,Maybe they were all just really enjoying it.
+Dialogue: 0,0:14:21.06,0:14:23.18,Main,Kino,0000,0000,0000,,Yeah, I bet they were!
+Dialogue: 0,0:14:23.18,0:14:24.42,Main,Kino,0000,0000,0000,,Sometimes even I—
+Dialogue: 0,0:14:24.42,0:14:26.50,Main,Hermes,0000,0000,0000,,Yeah, there's no chance of that.
+Dialogue: 0,0:14:27.40,0:14:29.86,Main,Kino,0000,0000,0000,,Either way, that was a fun country.
+Dialogue: 0,0:14:29.86,0:14:32.57,Main,Hermes,0000,0000,0000,,Either way, that was a weird country.
+Dialogue: 0,0:14:32.57,0:14:35.86,Main,Man,0000,0000,0000,,The reason I've gathered you all \Nhere so urgently is none other than
+Dialogue: 0,0:14:35.86,0:14:40.58,Main,,0000,0000,0000,,Kino's fried chicken, \Nleft to us by the wandering chef.
+Dialogue: 0,0:14:41.00,0:14:44.68,Main,Man,0000,0000,0000,,Kino's fried chicken has \Nbecome our country's specialty,
+Dialogue: 0,0:14:44.68,0:14:46.96,Main,Man,0000,0000,0000,,and now it's popular with our citizens, too.
+Dialogue: 0,0:14:46.96,0:14:48.12,Main,Man,0000,0000,0000,,However!
+Dialogue: 0,0:14:48.12,0:14:54.60,Main,Man,0000,0000,0000,,Another traveler has put a twist \Non the dish and left us the recipe!
+Dialogue: 0,0:14:54.86,0:14:57.75,Main,Man,0000,0000,0000,,This is a reproduction of that recipe!
+Dialogue: 0,0:14:58.27,0:15:02.40,Main,Man,0000,0000,0000,,At first I was upset at the thought of having\Na knockoff of our own specialty, but...
+Dialogue: 0,0:15:06.21,0:15:08.22,Main,Man,0000,0000,0000,,This isn't bad.
+Dialogue: 0,0:15:08.22,0:15:11.58,Main,Man,0000,0000,0000,,Though it can't compare with the \Nimpact of our Kino's fried chicken.
+Dialogue: 0,0:15:11.58,0:15:15.66,Main,Woman,0000,0000,0000,,He's wrapped it in a paste of \Nmashed fruits and vegetables!
+Dialogue: 0,0:15:15.66,0:15:17.90,Main,Woman,0000,0000,0000,,It really tones down the spice!
+Dialogue: 0,0:15:17.90,0:15:21.37,Main,Man,0000,0000,0000,,This one's probably easier \Nfor kids and the elderly to eat.
+Dialogue: 0,0:15:21.37,0:15:23.58,Main,Man,0000,0000,0000,,That's why I propose this!
+Dialogue: 0,0:15:29.80,0:15:32.80,Main,Waitress,0000,0000,0000,,Welcome! Are you a traveler?
+Dialogue: 0,0:15:32.80,0:15:33.51,Main,Shizu,0000,0000,0000,,Yes.
+Dialogue: 0,0:15:33.79,0:15:37.40,Main,Waitress,0000,0000,0000,,We have two specialty dishes\Nhere in this country.
+Dialogue: 0,0:15:37.40,0:15:39.97,Main,Shizu,0000,0000,0000,,Oh? What kind of dishes are they?
+Dialogue: 0,0:15:39.97,0:15:46.65,Main,Waitress,0000,0000,0000,,Here they are! We have Kino's original \Nfried chicken and Kino's mild fried chicken.
+Dialogue: 0,0:15:46.89,0:15:47.59,Main,Shizu,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:48.90,0:15:50.08,Main,Both,0000,0000,0000,,Kino?
+Dialogue: 0,0:15:51.40,0:15:55.41,sign_22811_276_Ti_s_Wish,Screen,0000,0000,0000,,{\fad(1050,1)}Ti's Wish
+Dialogue: 0,0:15:52.42,0:15:55.41,Main,Shizu,0000,0000,0000,,"May I get a raise at work."
+Dialogue: 0,0:15:55.41,0:15:58.41,Main,Shizu,0000,0000,0000,,"May my love become mutual."
+Dialogue: 0,0:15:58.72,0:16:02.40,Main,Shizu,0000,0000,0000,,Looks like people are \Nwriting their wishes here.
+Dialogue: 0,0:16:02.40,0:16:04.42,Main,Woman,0000,0000,0000,,Oh, a traveler?
+Dialogue: 0,0:16:04.78,0:16:06.42,Main,Woman,0000,0000,0000,,Here, have one.
+Dialogue: 0,0:16:06.82,0:16:09.74,Main,Woman,0000,0000,0000,,They say that if you write \Nyour wish down and hang it up,
+Dialogue: 0,0:16:09.74,0:16:12.30,Main,,0000,0000,0000,,it'll come true.
+Dialogue: 0,0:16:13.31,0:16:15.25,Main,Shizu,0000,0000,0000,,You should write something, Ti.
+Dialogue: 0,0:16:15.25,0:16:17.32,Main,Shizu,0000,0000,0000,,I'll go ask about immigration.
+Dialogue: 0,0:16:17.32,0:16:19.40,Main,Riku,0000,0000,0000,,Shizu, why don't you just write,
+Dialogue: 0,0:16:19.40,0:16:24.54,Main,,0000,0000,0000,,"May we find a country \Nthat accepts immigrants"?
+Dialogue: 0,0:16:24.54,0:16:26.42,Main,Shizu,0000,0000,0000,,Because I'd rather act than wish.
+Dialogue: 0,0:16:29.68,0:16:32.21,Main,Man,0000,0000,0000,,Oh? Have you written down your wish?
+Dialogue: 0,0:16:32.21,0:16:34.33,Main,Man,0000,0000,0000,,Then I'll hang it up for you.
+Dialogue: 0,0:16:34.33,0:16:37.32,Main,Man,0000,0000,0000,,Oh, how wonderful!
+Dialogue: 0,0:16:38.98,0:16:42.57,Main,Woman,0000,0000,0000,,"May everyone's wishes here come true."
+Dialogue: 0,0:16:42.57,0:16:45.00,Main,Woman,0000,0000,0000,,What a lovely wish that is!
+Dialogue: 0,0:16:45.00,0:16:46.83,Main,Man,0000,0000,0000,,From a little girl like this?
+Dialogue: 0,0:16:46.83,0:16:49.09,Main,Man,0000,0000,0000,,What a good girl!
+Dialogue: 0,0:16:49.40,0:16:53.49,Main,Riku,0000,0000,0000,,That's a very kind, wonderful wish,
+Dialogue: 0,0:16:53.49,0:16:55.72,Main,,0000,0000,0000,,but why did you wish for that?
+Dialogue: 0,0:16:57.00,0:16:59.85,Main,Ti,0000,0000,0000,,Because it's not as if any of this does any good.
+Dialogue: 0,0:16:59.85,0:17:02.48,Main,Shizu,0000,0000,0000,,Ti, Riku, sorry for the wait.
+Dialogue: 0,0:17:02.48,0:17:04.96,Main,Riku,0000,0000,0000,,Welcome back, Shizu.
+Dialogue: 0,0:17:06.38,0:17:08.19,Main,Shizu,0000,0000,0000,,Immigration's out.
+Dialogue: 0,0:17:16.90,0:17:18.49,Main,Hermes,0000,0000,0000,,You seem happy, Kino.
+Dialogue: 0,0:17:18.75,0:17:24.65,Main,Kino,0000,0000,0000,,I am. That country up ahead is \None I remember especially well
+Dialogue: 0,0:17:24.65,0:17:26.62,Main,Kino,0000,0000,0000,,from Master's stories of her travels.
+Dialogue: 0,0:17:26.93,0:17:28.57,Main,Kino,0000,0000,0000,,I could never forget it.
+Dialogue: 0,0:17:28.57,0:17:32.44,Main,Hermes,0000,0000,0000,,Oh? It's a bit unusual for you to say that.
+Dialogue: 0,0:17:32.44,0:17:33.47,Main,Kino,0000,0000,0000,,Is it?
+Dialogue: 0,0:17:33.47,0:17:35.38,Main,Hermes,0000,0000,0000,,So, what kind of country was it?
+Dialogue: 0,0:17:35.92,0:17:37.84,Main,Kino,0000,0000,0000,,She wouldn't tell me.
+Dialogue: 0,0:17:37.84,0:17:38.64,Main,Hermes,0000,0000,0000,,What?
+Dialogue: 0,0:17:38.64,0:17:41.50,Main,Kino,0000,0000,0000,,She wouldn't tell me anything about it.
+Dialogue: 0,0:17:41.50,0:17:42.99,Main,Kino,0000,0000,0000,,All she said was,
+Dialogue: 0,0:17:42.99,0:17:48.65,Main,Kino,0000,0000,0000,,"Of all the countries I traveled through, \Nthat was one I could never manage to forget."
+Dialogue: 0,0:17:49.10,0:17:49.90,Main,Kino,0000,0000,0000,,Sorry.
+Dialogue: 0,0:17:50.90,0:17:53.15,Main,Kino,0000,0000,0000,,Well, I wonder what it'll be like.
+Dialogue: 0,0:17:53.15,0:17:55.67,Main,Hermes,0000,0000,0000,,When we get inside, \Ndon't forget to clean me off.
+Dialogue: 0,0:17:55.67,0:17:57.80,Main,Kino,0000,0000,0000,,I know, Hermes.
+Dialogue: 0,0:17:56.69,0:18:00.66,sign_25815_318_Country_of_Beaut,Screen,0000,0000,0000,,{\fad(850,1)}Country of Beautiful Memories
+Dialogue: 0,0:18:12.92,0:18:13.90,Main,Kino,0000,0000,0000,,Huh?
+Dialogue: 0,0:18:19.40,0:18:21.62,Main,Kino,0000,0000,0000,,Hey, Hermes...
+Dialogue: 0,0:18:21.62,0:18:22.93,Main,Hermes,0000,0000,0000,,What is it, Kino?
+Dialogue: 0,0:18:23.23,0:18:28.90,Main,Kino,0000,0000,0000,,I thought I was just about to \Nenter that country. Am I wrong?
+Dialogue: 0,0:18:28.90,0:18:30.81,Main,Hermes,0000,0000,0000,,No, you're not wrong.
+Dialogue: 0,0:18:31.06,0:18:33.69,Main,Kino,0000,0000,0000,,Then why are we on the other side now?
+Dialogue: 0,0:18:33.95,0:18:37.03,Main,Hermes,0000,0000,0000,,Easy, now. I'll explain.
+Dialogue: 0,0:18:37.03,0:18:38.80,Main,Hermes,0000,0000,0000,,For now, get off for a bit.
+Dialogue: 0,0:18:38.80,0:18:40.04,Main,Kino,0000,0000,0000,,All right.
+Dialogue: 0,0:18:41.26,0:18:43.96,Main,Hermes,0000,0000,0000,,Well, to put it simply,
+Dialogue: 0,0:18:43.96,0:18:47.20,Main,Hermes,0000,0000,0000,,you entered the country, \Nenjoyed it, and then left.
+Dialogue: 0,0:18:47.60,0:18:48.68,Main,Hermes,0000,0000,0000,,The end.
+Dialogue: 0,0:18:48.68,0:18:50.21,Main,Kino,0000,0000,0000,,Wha... What?
+Dialogue: 0,0:18:50.64,0:18:53.76,Main,Hermes,0000,0000,0000,,Like I said, you entered that \Ncountry through their east gate
+Dialogue: 0,0:18:53.76,0:18:56.46,Main,,0000,0000,0000,,in the early afternoon two days ago.
+Dialogue: 0,0:18:56.79,0:19:01.06,Main,Hermes,0000,0000,0000,,You stayed your usual three \Ndays until this afternoon.
+Dialogue: 0,0:19:01.06,0:19:04.26,Main,,0000,0000,0000,,Then we left, and now we're here.
+Dialogue: 0,0:19:04.80,0:19:07.10,Main,Kino,0000,0000,0000,,Huh? But wait...
+Dialogue: 0,0:19:07.34,0:19:09.92,Main,Kino,0000,0000,0000,,I don't have any memory of that!
+Dialogue: 0,0:19:09.92,0:19:11.73,Main,Hermes,0000,0000,0000,,Well, of course not.
+Dialogue: 0,0:19:11.73,0:19:12.66,Main,Kino,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:12.66,0:19:18.23,Main,Hermes,0000,0000,0000,,Well, Kino, there should be an envelope \Nin the box on the left side, so grab that.
+Dialogue: 0,0:19:18.67,0:19:21.86,Main,Kino,0000,0000,0000,,I don't remember putting it here...
+Dialogue: 0,0:19:22.85,0:19:26.20,Main,Kino,0000,0000,0000,,"To me. In other words, from Kino to Kino."
+Dialogue: 0,0:19:26.76,0:19:27.99,Main,Kino,0000,0000,0000,,What is this?!
+Dialogue: 0,0:19:28.32,0:19:33.64,Main_Italics,Kino,0000,0000,0000,,This country demanded one \Ncondition upon my entry.
+Dialogue: 0,0:19:33.64,0:19:36.76,Main_Italics,Kino,0000,0000,0000,,It was that I consent to have\Nmy memories of my stay here
+Dialogue: 0,0:19:36.76,0:19:40.13,Main_Italics,,0000,0000,0000,,erased with a drug upon my departure.
+Dialogue: 0,0:19:40.86,0:19:44.51,Main_Italics,Kino,0000,0000,0000,,This country doesn't want what happens \Nhere to reach anyone outside.
+Dialogue: 0,0:19:44.51,0:19:48.56,Main_Italics,Kino,0000,0000,0000,,However, they want travelers \Nto enjoy a pleasant stay,
+Dialogue: 0,0:19:48.56,0:19:54.62,Main_Italics,,0000,0000,0000,,so they've used this measure to resolve \Nthat conflict for a few centuries now.
+Dialogue: 0,0:19:55.68,0:20:00.48,Main_Italics,Kino,0000,0000,0000,,I consented to the treatments and entered \Nthe country to stay for three days.
+Dialogue: 0,0:20:01.09,0:20:03.23,Main_Italics,Kino,0000,0000,0000,,From the traveler Kino.
+Dialogue: 0,0:20:06.17,0:20:09.39,Main,Kino,0000,0000,0000,,I don't remember that! \NI don't remember any of this!
+Dialogue: 0,0:20:09.39,0:20:11.78,Main,Hermes,0000,0000,0000,,Of course not. That was the point.
+Dialogue: 0,0:20:13.64,0:20:15.83,Main,Kino,0000,0000,0000,,H-Hold on!
+Dialogue: 0,0:20:16.23,0:20:19.71,Main,Kino,0000,0000,0000,,Why do you remember all this, Hermes?
+Dialogue: 0,0:20:19.71,0:20:22.14,Main,Hermes,0000,0000,0000,,Huh? That's easy!
+Dialogue: 0,0:20:22.14,0:20:23.83,Main,Hermes,0000,0000,0000,,Motorrads aren't human.
+Dialogue: 0,0:20:23.83,0:20:25.34,Main,Hermes,0000,0000,0000,,The end. Explanation over.
+Dialogue: 0,0:20:26.07,0:20:27.95,Main,Kino,0000,0000,0000,,You're saying...
+Dialogue: 0,0:20:27.95,0:20:28.85,Main,Hermes,0000,0000,0000,,Yeah?
+Dialogue: 0,0:20:29.11,0:20:31.60,Main,Kino,0000,0000,0000,,You remember everything?
+Dialogue: 0,0:20:31.60,0:20:32.67,Main,Hermes,0000,0000,0000,,Naturally.
+Dialogue: 0,0:20:32.67,0:20:33.39,Main,Kino,0000,0000,0000,,Then—
+Dialogue: 0,0:20:33.39,0:20:34.26,Main,Hermes,0000,0000,0000,,But I can't.
+Dialogue: 0,0:20:35.23,0:20:37.50,Main,Hermes,0000,0000,0000,,I made a promise with that country.
+Dialogue: 0,0:20:38.06,0:20:39.62,Main,Kino,0000,0000,0000,,Hermes...
+Dialogue: 0,0:20:39.62,0:20:42.80,Main,Hermes,0000,0000,0000,,I won't tell you even \Nif you disassemble me.
+Dialogue: 0,0:20:42.80,0:20:45.04,Main,Hermes,0000,0000,0000,,Motorrads keep their promises.
+Dialogue: 0,0:20:46.81,0:20:50.71,Main,Hermes,0000,0000,0000,,But rest assured. You were \Nno different than usual.
+Dialogue: 0,0:20:50.71,0:20:56.87,Main,Hermes,0000,0000,0000,,In fact, you enjoyed your stay there \Nmore than any country we've been to.
+Dialogue: 0,0:20:57.50,0:21:01.85,Main,Hermes,0000,0000,0000,,As proof of that, take out the \Nenvelope in the right box.
+Dialogue: 0,0:21:05.15,0:21:06.13,Main,Kino,0000,0000,0000,,Huh?
+Dialogue: 0,0:21:07.24,0:21:08.64,Main,Kino,0000,0000,0000,,It's me!
+Dialogue: 0,0:21:08.64,0:21:10.61,Main,Hermes,0000,0000,0000,,They said a drawing was fine.
+Dialogue: 0,0:21:10.61,0:21:12.22,Main,Hermes,0000,0000,0000,,Everyone was so kind!
+Dialogue: 0,0:21:12.22,0:21:15.20,Main,Hermes,0000,0000,0000,,Man, it really was a wonderful country!
+Dialogue: 0,0:21:15.20,0:21:19.63,Main,Kino,0000,0000,0000,,But I don't remember it...
+Dialogue: 0,0:21:19.63,0:21:21.07,Main,Hermes,0000,0000,0000,,No helping that.
+Dialogue: 0,0:21:21.07,0:21:24.64,Main,Kino,0000,0000,0000,,I don't remember anything!
+Dialogue: 0,0:21:29.25,0:21:33.79,Main,Kino,0000,0000,0000,,So Master didn't tell me about it \Nbecause she wasn't able to.
+Dialogue: 0,0:21:34.00,0:21:34.76,Main,Hermes,0000,0000,0000,,Yeah.
+Dialogue: 0,0:21:34.76,0:21:37.70,Main,Hermes,0000,0000,0000,,And that's the second time you realized that.
+Dialogue: 0,0:21:37.70,0:21:41.77,Main,Hermes,0000,0000,0000,,You said the exact same thing, syllable \Nfor syllable, when we entered the country.
+Dialogue: 0,0:21:42.88,0:21:44.96,Main,Kino,0000,0000,0000,,Hermes, how's your fuel?
+Dialogue: 0,0:21:44.96,0:21:46.08,Main,Hermes,0000,0000,0000,,Full tank.
+Dialogue: 0,0:21:46.08,0:21:48.92,Main,Hermes,0000,0000,0000,,We stocked up on food and water, too.
+Dialogue: 0,0:21:48.92,0:21:50.68,Main,Hermes,0000,0000,0000,,Even my tires are brand new.
+Dialogue: 0,0:21:50.68,0:21:51.93,Main,Kino,0000,0000,0000,,All right.
+Dialogue: 0,0:21:56.64,0:21:58.82,Main,Kino,0000,0000,0000,,Let's go, Hermes.
+Dialogue: 0,0:21:58.82,0:22:00.19,Main,Hermes,0000,0000,0000,,Let's go, Kino.
+Dialogue: 0,0:22:07.36,0:22:12.16,sign_31825_392_Various_Countrie,Screen,0000,0000,0000,,{\fad(2650,1)}Various Countries
+Dialogue: 0,0:22:52.95,0:23:04.71,Afterword,Screen,0000,0000,0000,,Good evening, all of you watching {\i1}Kino's Journey -the Beautiful World- \Nthe Animated Series{\i0}! That's right, I'm the original author, Keiichi Sigsawa! \NThank you very much for watching this anime! And yes, this is my anime afterword!
+Dialogue: 0,0:22:57.72,0:23:02.03,Main,Hermes,0000,0000,0000,,Hey, Kino, is there really a country out here?
+Dialogue: 0,0:23:02.03,0:23:03.21,Main,Kino,0000,0000,0000,,Who knows?
+Dialogue: 0,0:23:03.21,0:23:05.06,Main,Hermes,0000,0000,0000,,Who knows, huh?
+Dialogue: 0,0:23:05.13,0:23:07.92,Afterword,Screen,0000,0000,0000,,It was 2003 when I wrote in {\i1}Kino's Journey{\i0} 7, \N"My dream is to have an animated afterword!"
+Dialogue: 0,0:23:07.92,0:23:09.80,Afterword,Screen,0000,0000,0000,,And yes! That was the book coming out \Nwhen the first anime was broadcast!
+Dialogue: 0,0:23:09.00,0:23:14.64,Main,Kino,0000,0000,0000,,To be honest, I don't really know \Nwhy I'm driving through here, either.
+Dialogue: 0,0:23:09.80,0:23:12.22,Afterword,Screen,0000,0000,0000,,And now, after fourteen years,\Nmy afterword's appearing in a TV anime!
+Dialogue: 0,0:23:12.22,0:23:14.72,Afterword,Screen,0000,0000,0000,,You should always be open about your dreams! \NEveryone, don't give up on your dreams!
+Dialogue: 0,0:23:14.64,0:23:15.95,Main,Hermes,0000,0000,0000,,Figures.
+Dialogue: 0,0:23:14.72,0:23:15.47,Afterword,Screen,0000,0000,0000,,Don't give up on your dreams! It's important, so I said it twice!
+Dialogue: 0,0:23:15.47,0:23:16.22,Afterword,Screen,0000,0000,0000,,Everyone! If you have dreams, let them be known!
+Dialogue: 0,0:23:16.22,0:23:17.81,Afterword,Screen,0000,0000,0000,,Tell others, say them out loud, \Nput them into words, and make continued effort
+Dialogue: 0,0:23:17.44,0:23:18.69,Main,Hermes,0000,0000,0000,,Hey, Kino.
+Dialogue: 0,0:23:17.81,0:23:18.89,Afterword,Screen,0000,0000,0000,,wherever you can to realize them! \NSomeday, somewhere, in front of many people,
+Dialogue: 0,0:23:18.69,0:23:20.61,Main,Hermes,0000,0000,0000,,Where are you heading?
+Dialogue: 0,0:23:18.89,0:23:20.98,Afterword,Screen,0000,0000,0000,,those dreams can come true! What you're all seeing right now
+Dialogue: 0,0:23:20.98,0:23:22.06,Afterword,Screen,0000,0000,0000,,is proof of that!
+Dialogue: 0,0:23:21.23,0:23:22.17,Main,Kino,0000,0000,0000,,Who knows?
+Dialogue: 0,0:23:22.94,0:23:24.23,Afterword,Screen,0000,0000,0000,,And with that
+Dialogue: 0,0:23:24.23,0:23:25.15,Afterword,Screen,0000,0000,0000,,good, inspirational comment,
+Dialogue: 0,0:23:25.15,0:23:25.94,Afterword,Screen,0000,0000,0000,,my anime afterword
+Dialogue: 0,0:23:25.94,0:23:26.57,Afterword,Screen,0000,0000,0000,,is at its end.
+Dialogue: 0,0:23:26.61,0:23:28.82,sign_33725_422_Thank_you_very_m,Screen,0000,0000,0000,,{\fad(150,350)}Thank you very much for reading.
+Dialogue: 0,0:23:32.45,0:23:35.20,sign_33865_423_Country_of_Anime,Screen,0000,0000,0000,,{\fad(650,1)}Country of Anime Afterword
+Dialogue: 0,0:23:32.45,0:23:35.20,sign_33865_424_Winter_2017__Shi,Screen,0000,0000,0000,,{\fad(850,1)}Winter 2017, Keiichi Sigsawa
+Dialogue: 0,0:23:35.20,0:23:40.16,Next Ep,Screen,0000,0000,0000,,{\c&H3E1C9C&}K{\c&H507579&}i{\c&H6F8844&}n{\c&H507579&}d Cou{\c&H6F8844&}n{\c&H507579&}tr{\c&H3E1C9C&}y
+Dialogue: 0,0:23:38.62,0:23:40.16,Main_Top,Screen,0000,0000,0000,,Kind Country.
+

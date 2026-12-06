@@ -1,0 +1,888 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,66,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,3,2,75,75,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:23.14,0:00:26.81,Default,,0,0,0,,Can you see that area behind me\Nbeneath the red-tinted sky?
+Dialogue: 0,0:00:27.14,0:00:31.28,Default,,0,0,0,,That is what's left of Raccoon City\Nafter the military fired a missile at it.
+Dialogue: 0,0:00:32.15,0:00:35.45,Default,,0,0,0,,According to unconfirmed reports,\Nthe missile was allegedly nuclear.
+Dialogue: 0,0:00:35.58,0:00:38.19,Default,,0,0,0,,{\an8}If this is the case,\Nthere's little hope of finding...
+Dialogue: 0,0:00:38.32,0:00:41.06,Default,,0,0,0,,{\an8}...any survivors among\Nthe city's 100,000 inhabitants.
+Dialogue: 0,0:00:41.79,0:00:45.16,Default,,0,0,0,,Mr. President, what is the connection\Nbetween Umbrella Corporation...
+Dialogue: 0,0:00:45.29,0:00:47.23,Default,,0,0,0,,- ...and this incident?\N- No more questions.
+Dialogue: 0,0:00:47.36,0:00:50.17,Default,,0,0,0,,Was the missile launched\Nas a result of this connection?
+Dialogue: 0,0:00:50.30,0:00:51.50,Default,,0,0,0,,Can you shed light on this?
+Dialogue: 0,0:00:51.63,0:00:53.74,Default,,0,0,0,,{\i1}The president has announced\Nhis resignation.{\i0}
+Dialogue: 0,0:00:54.07,0:00:56.74,Default,,0,0,0,,Umbrella Corporation stock\Nplummeted here in Europe.
+Dialogue: 0,0:00:57.07,0:00:59.07,Default,,0,0,0,,This dealt a blow\Nto the business giant...
+Dialogue: 0,0:00:59.21,0:01:01.21,Default,,0,0,0,,...resulting in its\Ncomplete dissolution.
+Dialogue: 0,0:01:01.61,0:01:04.48,Default,,0,0,0,,{\i1}The estimated number of bioterror\Nvictims has skyrocketed{\i0}...
+Dialogue: 0,0:01:04.61,0:01:07.22,Default,,0,0,0,,{\an8}...{\i1}from hundreds of thousands\Nto over one million.{\i0}
+Dialogue: 0,0:01:07.65,0:01:10.45,Default,,0,0,0,,{\i1}The president announced that\Nthe Republic of Bajirib{\i0}...
+Dialogue: 0,0:01:10.59,0:01:13.56,Default,,0,0,0,,{\an8}...{\i1}led by General Grande,\Nwas the latest addition to the list{\i0}...
+Dialogue: 0,0:01:13.69,0:01:16.22,Default,,0,0,0,,{\an8}...{\i1}of countries\Nthat sponsor terrorism{\i0}.
+Dialogue: 0,0:01:16.36,0:01:18.79,Default,,0,0,0,,- announced it plans to put\Ntaxpayers' money to work...
+Dialogue: 0,0:01:19.13,0:01:22.66,Default,,0,0,0,,...by allocating one billion dollars\Nfor an anti-bioterror program.
+Dialogue: 0,0:01:23.57,0:01:26.30,Default,,0,0,0,,{\i1}Pharmaceutical company WilPharma\Nissued a press release{\i0}...
+Dialogue: 0,0:01:26.43,0:01:29.14,Default,,0,0,0,,...{\i1}on establishing\Na research facility in Harvardville{\i0}...
+Dialogue: 0,0:01:29.27,0:01:31.21,Default,,0,0,0,,...{\i1}home to 100,000 residents.{\i0}
+Dialogue: 0,0:01:31.34,0:01:34.24,Default,,0,0,0,,{\an8}We've taken every precaution\Nto ensure that a catastrophe...
+Dialogue: 0,0:01:34.38,0:01:37.31,Default,,0,0,0,,{\an8}...such as the one suffered by\NRaccoon City, is never repeated.
+Dialogue: 0,0:01:37.45,0:01:41.45,Default,,0,0,0,,{\i1}Inflamed by Senator Ron Davis'\Nfull support of the new facility--{\i0}
+Dialogue: 0,0:01:41.58,0:01:45.19,Default,,0,0,0,,{\an8}{\i1}Dr. Curtis Miller, a long-time opponent\Nof the WilPharma research facility...{\i0}
+Dialogue: 0,0:01:45.32,0:01:47.89,Default,,0,0,0,,{\an8}{\i1}...was arrested and charged\Nwith obstruction of business{\i0}...
+Dialogue: 0,0:01:48.22,0:01:50.73,Default,,0,0,0,,{\i1}...and issuing threats to proponents\Nof WilPharma's ex--{\i0}
+Dialogue: 0,0:01:51.23,0:01:55.60,Default,,0,0,0,,Our organization has disassociated\Nitself from Dr. Miller.
+Dialogue: 0,0:01:56.20,0:01:58.63,Default,,0,0,0,,{\an8}The human rights organization\NTerra-Save has demanded...
+Dialogue: 0,0:01:58.77,0:02:03.27,Default,,0,0,0,,{\an8}...WilPharma release the results\Nof their tests conducted in India.
+Dialogue: 0,0:02:03.40,0:02:07.14,Default,,0,0,0,,WilPharma stock fell sharply as\Na result of scathing accusations...
+Dialogue: 0,0:02:07.28,0:02:09.24,Default,,0,0,0,,...hurled at them by Terra-Save.
+Dialogue: 0,0:02:09.38,0:02:11.38,Default,,0,0,0,,{\i1}WilPharma must go.{\i0}
+Dialogue: 0,0:02:51.19,0:02:52.69,Default,,0,0,0,,{\i1}WilPharma must go.{\i0}
+Dialogue: 0,0:02:52.82,0:02:54.72,Default,,0,0,0,,{\i1}We say no. WilPharma must--{\i0}
+Dialogue: 0,0:02:54.86,0:02:59.29,Default,,0,0,0,,Members of Terra-Save lie in wait here\Nin front of Harvardville Airport...
+Dialogue: 0,0:02:59.43,0:03:03.26,Default,,0,0,0,,...in anticipation of Senator Davis'\Nimminent arrival.
+Dialogue: 0,0:03:03.40,0:03:05.43,Default,,0,0,0,,The group hopes\Nto confront the politician...
+Dialogue: 0,0:03:05.57,0:03:08.67,Default,,0,0,0,,...who will be attending the National\NPharmaceutical Conference.
+Dialogue: 0,0:03:12.91,0:03:15.84,Default,,0,0,0,,{\i1}Now arriving in Gate 32A...{\i0}
+Dialogue: 0,0:03:15.98,0:03:19.91,Default,,0,0,0,,{\i1}...Flight 349\Nfrom Newark, New Jersey.{\i0}
+Dialogue: 0,0:03:20.92,0:03:23.92,Default,,0,0,0,,{\i1}Will a Brock Silverstein\Nplease report to Gate 7?{\i0}
+Dialogue: 0,0:03:24.25,0:03:26.35,Default,,0,0,0,,{\i1}Brock Silverstein to Gate 7.{\i0}
+Dialogue: 0,0:03:26.49,0:03:30.43,Default,,0,0,0,,{\i1}Flight 89 from Columbus\Nhas just arrived at Gate 17.{\i0}
+Dialogue: 0,0:03:30.56,0:03:33.66,Default,,0,0,0,,{\i1}For those waiting to depart,\Nit'll just take a minute to de-board{\i0}...
+Dialogue: 0,0:03:33.80,0:03:35.53,Default,,0,0,0,,...{\i1}and turn the plane around.{\i0}
+Dialogue: 0,0:03:40.30,0:03:41.74,Default,,0,0,0,,It's been ages.
+Dialogue: 0,0:03:41.87,0:03:43.87,Default,,0,0,0,,You look great.
+Dialogue: 0,0:03:45.37,0:03:46.41,Default,,0,0,0,,You look tired.
+Dialogue: 0,0:03:46.54,0:03:50.28,Default,,0,0,0,,Blame my new boyfriend,\Nhe won't let me get any sleep.
+Dialogue: 0,0:03:50.41,0:03:53.68,Default,,0,0,0,,Boyfriend, huh? Is that what\Nyou're calling the W.H.O. report now?
+Dialogue: 0,0:03:53.82,0:03:55.98,Default,,0,0,0,,FDA, actually.
+Dialogue: 0,0:03:56.32,0:03:57.89,Default,,0,0,0,,Aunt. I'm tired.
+Dialogue: 0,0:03:58.02,0:03:59.25,Default,,0,0,0,,Yes, I'm sorry.
+Dialogue: 0,0:03:59.39,0:04:02.62,Default,,0,0,0,,Stay here, and I'll bring the limousine\Naround as quickly as I can.
+Dialogue: 0,0:04:02.76,0:04:04.39,Default,,0,0,0,,Will you watch Rani for a minute?
+Dialogue: 0,0:04:04.53,0:04:06.76,Default,,0,0,0,,- Sure thing.\N- I'll be right back.
+Dialogue: 0,0:04:06.89,0:04:09.70,Default,,0,0,0,,Well, we should\Nintroduce ourselves.
+Dialogue: 0,0:04:09.83,0:04:11.00,Default,,0,0,0,,I'm Claire Redfield.
+Dialogue: 0,0:04:11.33,0:04:13.37,Default,,0,0,0,,- You can call me Claire.\N- I'm Rani.
+Dialogue: 0,0:04:13.50,0:04:16.50,Default,,0,0,0,,Nice to meet you, Rani.\NThat's a pretty name.
+Dialogue: 0,0:04:27.72,0:04:29.85,Default,,0,0,0,,Excuse me, sir,\Nare you feeling all right?
+Dialogue: 0,0:04:29.98,0:04:32.02,Default,,0,0,0,,Would you like me\Nto bring you some water?
+Dialogue: 0,0:04:32.35,0:04:37.66,Default,,0,0,0,,It's urgent I reach Frederic Downing\Nfrom WilPharma.
+Dialogue: 0,0:04:38.69,0:04:39.83,Default,,0,0,0,,Emergency.
+Dialogue: 0,0:04:44.83,0:04:47.67,Default,,0,0,0,,{\an8}{\i1}We say no. WilPharma must go.{\i0}
+Dialogue: 0,0:04:50.94,0:04:52.91,Default,,0,0,0,,Do you work for Terra-Save too?
+Dialogue: 0,0:04:53.04,0:04:54.58,Default,,0,0,0,,Yep. Just like your aunt.
+Dialogue: 0,0:04:54.71,0:04:58.85,Default,,0,0,0,,I like everybody from Terra-Save\Nbecause they're all pretty cool.
+Dialogue: 0,0:04:58.98,0:05:01.68,Default,,0,0,0,,You fight bad guys, right?
+Dialogue: 0,0:05:01.82,0:05:03.69,Default,,0,0,0,,- Bad guys?\N- Like him.
+Dialogue: 0,0:05:03.82,0:05:07.96,Default,,0,0,0,,{\an8}{\i1}Senator Davis, you serve as a special\Nadvisor for WilPharma Corporation.{\i0}
+Dialogue: 0,0:05:08.09,0:05:10.86,Default,,0,0,0,,{\an8}{\i1}After viewing photos of their\Nlatest human test subjects{\i0}...
+Dialogue: 0,0:05:10.99,0:05:13.39,Default,,0,0,0,,{\an8}...{\i1}what are your thoughts?{\i0}
+Dialogue: 0,0:05:14.00,0:05:19.10,Default,,0,0,0,,{\an8}That Halloween is celebrated earlier\Nin India than in the U.S., maybe?
+Dialogue: 0,0:05:20.90,0:05:24.87,Default,,0,0,0,,Really, I simply don't understand\NAmerican humor.
+Dialogue: 0,0:05:25.84,0:05:28.34,Default,,0,0,0,,Apologies. I didn't mean to--
+Dialogue: 0,0:05:28.48,0:05:30.38,Default,,0,0,0,,Don't worry about it. I can relate.
+Dialogue: 0,0:05:31.75,0:05:33.68,Default,,0,0,0,,Are you two waiting for someone\Nas well?
+Dialogue: 0,0:05:33.82,0:05:34.85,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:05:34.98,0:05:37.85,Default,,0,0,0,,Well, I think the asylum let\Nthe patients out for the day.
+Dialogue: 0,0:05:37.99,0:05:39.72,Default,,0,0,0,,It's a bit crazy outside.
+Dialogue: 0,0:05:39.85,0:05:41.36,Default,,0,0,0,,That's an understatement.
+Dialogue: 0,0:05:41.49,0:05:43.99,Default,,0,0,0,,The Air Dome Research Facility\Nisn't the only thing...
+Dialogue: 0,0:05:44.13,0:05:46.63,Default,,0,0,0,,...Senator Davis\Nbrought to Harvardville.
+Dialogue: 0,0:05:46.76,0:05:50.00,Default,,0,0,0,,It's like the wacko circus hit town.
+Dialogue: 0,0:05:51.50,0:05:53.13,Default,,0,0,0,,Well, I--
+Dialogue: 0,0:05:53.47,0:05:56.47,Default,,0,0,0,,I'm weary of waiting.\NI'm going to grab a taxi.
+Dialogue: 0,0:05:56.60,0:05:58.97,Default,,0,0,0,,Good day, ladies.
+Dialogue: 0,0:06:05.61,0:06:08.02,Default,,0,0,0,,Who the hell let it leak out\Nthat I was coming?
+Dialogue: 0,0:06:08.15,0:06:11.79,Default,,0,0,0,,Now those damned agitators\Nare out there stirring up trouble.
+Dialogue: 0,0:06:11.92,0:06:15.69,Default,,0,0,0,,I don't need this.\NGet them out of here.
+Dialogue: 0,0:06:18.93,0:06:21.50,Default,,0,0,0,,What tar pit did this crap\Nooze out of?
+Dialogue: 0,0:06:21.63,0:06:23.50,Default,,0,0,0,,I'm sorry, I'll get you another.
+Dialogue: 0,0:06:23.63,0:06:26.57,Default,,0,0,0,,I don't care what it takes,\Njust get rid of them now.
+Dialogue: 0,0:06:26.70,0:06:28.64,Default,,0,0,0,,Arrest them if you have to.
+Dialogue: 0,0:06:28.77,0:06:31.17,Default,,0,0,0,,But, sir, we don't have\Nany grounds for arrest.
+Dialogue: 0,0:06:31.51,0:06:33.57,Default,,0,0,0,,They haven't done\Nanything illegal yet.
+Dialogue: 0,0:06:33.71,0:06:35.58,Default,,0,0,0,,Senator, may I make a suggestion?
+Dialogue: 0,0:06:35.71,0:06:37.98,Default,,0,0,0,,We could slip out through\Nthe regular entrance.
+Dialogue: 0,0:06:38.11,0:06:40.78,Default,,0,0,0,,No one would expect that,\Nso the crowd won't notice us.
+Dialogue: 0,0:06:40.92,0:06:43.48,Default,,0,0,0,,What? Hell, no.
+Dialogue: 0,0:06:43.62,0:06:45.92,Default,,0,0,0,,I am an elected official.
+Dialogue: 0,0:06:46.05,0:06:49.16,Default,,0,0,0,,I will not skulk out of here\Nlike some whipped dog.
+Dialogue: 0,0:06:49.49,0:06:54.16,Default,,0,0,0,,Now, I won't budge from this spot\Nuntil you get that swarm of vermin...
+Dialogue: 0,0:06:54.50,0:06:56.13,Default,,0,0,0,,...out of the building.
+Dialogue: 0,0:07:06.07,0:07:08.74,Default,,0,0,0,,The bad guy. Claire.
+Dialogue: 0,0:07:09.81,0:07:12.65,Default,,0,0,0,,It's him. The bad guy we saw on TV.
+Dialogue: 0,0:07:13.01,0:07:14.82,Default,,0,0,0,,Senator Davis.\NCan I have another word?
+Dialogue: 0,0:07:14.95,0:07:16.75,Default,,0,0,0,,- You cannot.\N- Please, senator. Please.
+Dialogue: 0,0:07:16.88,0:07:18.75,Default,,0,0,0,,Just one more question.\NWhy would you--?
+Dialogue: 0,0:07:21.89,0:07:23.02,Default,,0,0,0,,What the hell is this?
+Dialogue: 0,0:07:23.76,0:07:26.23,Default,,0,0,0,,Rani, wait here, okay?
+Dialogue: 0,0:07:26.79,0:07:31.73,Default,,0,0,0,,Did someone put you up to this, or is\Nthis stupid costume your brilliant idea?
+Dialogue: 0,0:07:31.87,0:07:34.54,Default,,0,0,0,,Okay, genius,\Nyou got something to say...
+Dialogue: 0,0:07:34.67,0:07:36.84,Default,,0,0,0,,...get it off your chest and move on.
+Dialogue: 0,0:07:38.81,0:07:40.21,Default,,0,0,0,,This is too much.
+Dialogue: 0,0:07:54.66,0:07:56.12,Default,,0,0,0,,Ma'am, are you involved in this?
+Dialogue: 0,0:07:56.89,0:07:59.26,Default,,0,0,0,,Indirectly, in a manner of speaking.
+Dialogue: 0,0:07:59.59,0:08:02.06,Default,,0,0,0,,Then, in a manner of speaking...
+Dialogue: 0,0:08:02.23,0:08:04.83,Default,,0,0,0,,...you're coming with me too.
+Dialogue: 0,0:08:05.27,0:08:08.70,Default,,0,0,0,,- Now, wait just a minute.\N- Chief.
+Dialogue: 0,0:08:25.09,0:08:26.62,Default,,0,0,0,,Oh, my God.
+Dialogue: 0,0:08:26.75,0:08:28.22,Default,,0,0,0,,What's going on here?
+Dialogue: 0,0:08:35.20,0:08:37.10,Default,,0,0,0,,Stand back.
+Dialogue: 0,0:08:37.93,0:08:39.90,Default,,0,0,0,,Move, move, move. Out of the way.
+Dialogue: 0,0:08:40.03,0:08:41.20,Default,,0,0,0,,Stand back.
+Dialogue: 0,0:08:41.54,0:08:42.77,Default,,0,0,0,,Move away from him now.
+Dialogue: 0,0:08:43.80,0:08:44.84,Default,,0,0,0,,Damn.
+Dialogue: 0,0:08:56.68,0:08:57.99,Default,,0,0,0,,Too late. He's dead.
+Dialogue: 0,0:08:59.59,0:09:01.66,Default,,0,0,0,,Let's get the hell out of here.
+Dialogue: 0,0:09:05.69,0:09:07.16,Default,,0,0,0,,Run.
+Dialogue: 0,0:09:07.90,0:09:09.73,Default,,0,0,0,,Get away. Hurry.
+Dialogue: 0,0:09:29.15,0:09:32.12,Default,,0,0,0,,Hey, wait.\NWhere are you going?
+Dialogue: 0,0:09:32.25,0:09:34.66,Default,,0,0,0,,{\i1}Reporting live\Nfrom Harvardville Airport.{\i0}
+Dialogue: 0,0:09:34.79,0:09:37.96,Default,,0,0,0,,{\i1}A protestor demonstrating against\NWilPharma Corporation{\i0}...
+Dialogue: 0,0:09:38.09,0:09:40.36,Default,,0,0,0,,{\an8}...attacked and supposedly killed\Na police officer.
+Dialogue: 0,0:09:40.70,0:09:42.80,Default,,0,0,0,,{\an8}But now, that same officer\Nhas just attacked...
+Dialogue: 0,0:09:42.93,0:09:46.60,Default,,0,0,0,,{\an8}...Senator Ron Davis' bodyguard\Nin a similar manner.
+Dialogue: 0,0:09:46.73,0:09:49.04,Default,,0,0,0,,Eddie, why did you stop rolling?\NWha--?
+Dialogue: 0,0:09:56.08,0:09:57.88,Default,,0,0,0,,Rani.
+Dialogue: 0,0:09:58.95,0:09:59.98,Default,,0,0,0,,Rani!
+Dialogue: 0,0:10:01.88,0:10:03.35,Default,,0,0,0,,Rani!
+Dialogue: 0,0:10:08.96,0:10:10.02,Default,,0,0,0,,Curtis Miller.
+Dialogue: 0,0:10:16.23,0:10:18.10,Default,,0,0,0,,Rani?
+Dialogue: 0,0:10:25.97,0:10:28.11,Default,,0,0,0,,Please. Help me.
+Dialogue: 0,0:10:28.94,0:10:31.15,Default,,0,0,0,,{\i1}Attention all persons\Ninside the terminal.{\i0}
+Dialogue: 0,0:10:31.28,0:10:33.25,Default,,0,0,0,,{\i1}Evacuate the building immediately.{\i0}
+Dialogue: 0,0:10:33.38,0:10:36.15,Default,,0,0,0,,{\i1}Repeat, evacuate\Nthe terminal immediately.{\i0}
+Dialogue: 0,0:10:36.28,0:10:38.99,Default,,0,0,0,,{\i1}This is not a drill.\NUse all exits.{\i0}
+Dialogue: 0,0:10:39.12,0:10:41.76,Default,,0,0,0,,{\i1}Everyone evacuate\Nthe terminal building immediately.{\i0}
+Dialogue: 0,0:11:33.07,0:11:34.84,Default,,0,0,0,,No.
+Dialogue: 0,0:11:36.21,0:11:37.71,Default,,0,0,0,,No way.
+Dialogue: 0,0:11:44.25,0:11:46.39,Default,,0,0,0,,This can't be happening.
+Dialogue: 0,0:12:16.52,0:12:20.32,Default,,0,0,0,,Local police have secured\Nthe entire airport in a lockdown...
+Dialogue: 0,0:12:20.45,0:12:22.86,Default,,0,0,0,,...and access into the area\Nis blocked.
+Dialogue: 0,0:12:22.99,0:12:26.39,Default,,0,0,0,,Authorities are not releasing details\Nand we have very little information...
+Dialogue: 0,0:12:26.53,0:12:27.80,Default,,0,0,0,,...at this time.
+Dialogue: 0,0:12:27.93,0:12:30.87,Default,,0,0,0,,However, according\Nto unsubstantiated reports...
+Dialogue: 0,0:12:31.00,0:12:35.40,Default,,0,0,0,,...a bioterror event has occurred\Nin one of the airport terminals.
+Dialogue: 0,0:12:35.54,0:12:40.07,Default,,0,0,0,,Senator Ron Davis is among those\Nwho are confined within the airport.
+Dialogue: 0,0:12:40.21,0:12:43.21,Default,,0,0,0,,At present, his condition...
+Dialogue: 0,0:12:54.19,0:12:56.16,Default,,0,0,0,,Give me a hand.
+Dialogue: 0,0:13:01.36,0:13:03.16,Default,,0,0,0,,I want to go home.
+Dialogue: 0,0:13:03.30,0:13:06.90,Default,,0,0,0,,I don't understand\Nwhy you won't let me leave.
+Dialogue: 0,0:13:24.39,0:13:27.56,Default,,0,0,0,,Why can't we stage\Nrescue operations?
+Dialogue: 0,0:13:28.26,0:13:30.82,Default,,0,0,0,,Please, chief.\NYou've gotta talk to your higher-ups.
+Dialogue: 0,0:13:30.96,0:13:32.93,Default,,0,0,0,,You heard the 911 call, didn't you?
+Dialogue: 0,0:13:33.06,0:13:35.53,Default,,0,0,0,,Come on, please.
+Dialogue: 0,0:13:36.33,0:13:38.07,Default,,0,0,0,,Damn it.
+Dialogue: 0,0:13:38.60,0:13:41.24,Default,,0,0,0,,What's the matter?\NChief Jackass again?
+Dialogue: 0,0:13:43.47,0:13:45.31,Default,,0,0,0,,What's the status of the site?
+Dialogue: 0,0:13:45.44,0:13:48.98,Default,,0,0,0,,Well, the entire airport\Nis completely blockaded now.
+Dialogue: 0,0:13:49.11,0:13:53.05,Default,,0,0,0,,We were attacked by two people\Nthat I believe were recently infected.
+Dialogue: 0,0:13:53.18,0:13:54.22,Default,,0,0,0,,But don't worry.
+Dialogue: 0,0:13:54.35,0:13:58.55,Default,,0,0,0,,We caught them and locked them up\Nin a task-force vehicle.
+Dialogue: 0,0:14:00.12,0:14:04.33,Default,,0,0,0,,But even so, becoming infected\Nby being bitten...
+Dialogue: 0,0:14:05.03,0:14:07.23,Default,,0,0,0,,It's like something out of\Na horror movie.
+Dialogue: 0,0:14:07.36,0:14:11.53,Default,,0,0,0,,Those creatures rising up\Nout of their graves.
+Dialogue: 0,0:14:15.14,0:14:18.14,Default,,0,0,0,,Come on, I'm just kidding.\NBut seriously...
+Dialogue: 0,0:14:18.27,0:14:21.48,Default,,0,0,0,,...do you think this WilPharma drug\Nhas something to do with all this?
+Dialogue: 0,0:14:22.04,0:14:23.44,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:14:23.58,0:14:26.28,Default,,0,0,0,,Even if there is a connection,\Nthat shouldn't kick off...
+Dialogue: 0,0:14:26.41,0:14:30.52,Default,,0,0,0,,...a spontaneous outbreak\Nof some creepy-ass plague.
+Dialogue: 0,0:14:31.12,0:14:33.95,Default,,0,0,0,,It definitely reeks of terrorism.
+Dialogue: 0,0:14:34.09,0:14:38.26,Default,,0,0,0,,That explains why the state Board of\NHealth hauled ass to get here so fast.
+Dialogue: 0,0:14:38.39,0:14:40.66,Default,,0,0,0,,What do you think the suits\Nare trying to cover up?
+Dialogue: 0,0:14:41.00,0:14:43.53,Default,,0,0,0,,If I knew that, I'd have\Na hell of a lot more clout.
+Dialogue: 0,0:14:43.66,0:14:47.00,Default,,0,0,0,,The White House sent a special agent\Nto handle this mess.
+Dialogue: 0,0:14:47.13,0:14:48.67,Default,,0,0,0,,He ought to be here soon.
+Dialogue: 0,0:14:49.00,0:14:51.21,Default,,0,0,0,,You can ask him.
+Dialogue: 0,0:14:51.34,0:14:55.48,Default,,0,0,0,,Ask all you like, but honestly, there's\Nnothing to discuss on that subject.
+Dialogue: 0,0:14:57.01,0:14:59.15,Default,,0,0,0,,Who the hell are you?
+Dialogue: 0,0:14:59.28,0:15:01.05,Default,,0,0,0,,Leon S. Kennedy.
+Dialogue: 0,0:15:02.68,0:15:06.49,Default,,0,0,0,,Then you're the one?
+Dialogue: 0,0:15:09.19,0:15:12.43,Default,,0,0,0,,This is one of the 911 calls\Nthat was made.
+Dialogue: 0,0:15:12.56,0:15:14.93,Default,,0,0,0,,{\i1}- How many are alive?\N- Four, including me.{\i0}
+Dialogue: 0,0:15:15.06,0:15:16.53,Default,,0,0,0,,{\i1}One's wounded. The senator.{\i0}
+Dialogue: 0,0:15:16.66,0:15:18.30,Default,,0,0,0,,{\i1}Can you give me your location?{\i0}
+Dialogue: 0,0:15:18.43,0:15:21.17,Default,,0,0,0,,{\i1}We're in the VIP lounge,\Nwest end of the arrivals lobby.{\i0}
+Dialogue: 0,0:15:21.30,0:15:23.34,Default,,0,0,0,,{\i1}Listen, I don't know how long\Nwe can hold up.{\i0}
+Dialogue: 0,0:15:23.47,0:15:27.14,Default,,0,0,0,,{\i1}Send help now before\Nthose things get at us. Please hurry.{\i0}
+Dialogue: 0,0:15:28.94,0:15:31.01,Default,,0,0,0,,Most likely, that call came\Nfrom here.
+Dialogue: 0,0:15:31.15,0:15:34.52,Default,,0,0,0,,We believe they're in the VIP lounge\Nfor Atmos Airlines.
+Dialogue: 0,0:15:34.65,0:15:37.65,Default,,0,0,0,,Right now, the airport police\Nand state Board of Health...
+Dialogue: 0,0:15:37.99,0:15:39.22,Default,,0,0,0,,...are the first responders.
+Dialogue: 0,0:15:39.35,0:15:41.96,Default,,0,0,0,,They've completely shut down\Nthe main entrance here...
+Dialogue: 0,0:15:42.09,0:15:44.59,Default,,0,0,0,,...and the two side entrances\Nhere and here.
+Dialogue: 0,0:15:44.73,0:15:47.73,Default,,0,0,0,,There are no other routes\Ninto the terminal building.
+Dialogue: 0,0:15:48.06,0:15:50.40,Default,,0,0,0,,We believe our best bet\Nis to fly in by helicopter...
+Dialogue: 0,0:15:50.53,0:15:52.07,Default,,0,0,0,,...and enter through the roof.
+Dialogue: 0,0:15:52.20,0:15:55.44,Default,,0,0,0,,- The team should be comprised--\N- I'll take the two of you. No one else.
+Dialogue: 0,0:15:55.57,0:15:57.24,Default,,0,0,0,,What? Why?
+Dialogue: 0,0:15:57.37,0:16:00.44,Default,,0,0,0,,Because I don't care to risk increasing\Nthe number of infectees.
+Dialogue: 0,0:16:00.57,0:16:04.31,Default,,0,0,0,,You don't want to be forced\Nto shoot your friends, do you?
+Dialogue: 0,0:16:04.45,0:16:08.35,Default,,0,0,0,,Hey. Hey. Hold on a second.\NYou can't be serious.
+Dialogue: 0,0:16:09.18,0:16:11.72,Default,,0,0,0,,Who does this guy think he is?\NHe doesn't look military.
+Dialogue: 0,0:16:12.05,0:16:14.99,Default,,0,0,0,,He's the special agent\Nassigned to this incident.
+Dialogue: 0,0:16:15.12,0:16:18.63,Default,,0,0,0,,Let's just see what he can do.
+Dialogue: 0,0:16:23.46,0:16:26.20,Default,,0,0,0,,Those infected with this virus\Nwill attack other people...
+Dialogue: 0,0:16:26.33,0:16:28.27,Default,,0,0,0,,...anyone, without exception.
+Dialogue: 0,0:16:29.24,0:16:33.11,Default,,0,0,0,,The people that are bitten become\Ninfected and go on to attack others.
+Dialogue: 0,0:16:33.24,0:16:37.04,Default,,0,0,0,,The only way to stop the infection\Nis to destroy the infectees' brains.
+Dialogue: 0,0:16:37.18,0:16:39.71,Default,,0,0,0,,Destroy their brains?
+Dialogue: 0,0:16:40.75,0:16:42.65,Default,,0,0,0,,Shoot them in the head.
+Dialogue: 0,0:16:45.52,0:16:47.19,Default,,0,0,0,,We're here.
+Dialogue: 0,0:18:21.35,0:18:22.88,Default,,0,0,0,,The song of the infected.
+Dialogue: 0,0:18:24.49,0:18:25.69,Default,,0,0,0,,Wait.
+Dialogue: 0,0:18:52.81,0:18:54.75,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:18:56.32,0:18:57.45,Default,,0,0,0,,Take it easy.
+Dialogue: 0,0:18:57.58,0:18:59.49,Default,,0,0,0,,Help is on the way.
+Dialogue: 0,0:19:03.79,0:19:05.73,Default,,0,0,0,,What the hell are you doing?
+Dialogue: 0,0:19:05.86,0:19:07.66,Default,,0,0,0,,Look.
+Dialogue: 0,0:19:41.76,0:19:44.73,Default,,0,0,0,,Stop or I'll shoot.
+Dialogue: 0,0:19:59.38,0:20:00.71,Default,,0,0,0,,That's impossible.
+Dialogue: 0,0:20:02.75,0:20:03.82,Default,,0,0,0,,Angela.
+Dialogue: 0,0:20:17.76,0:20:18.83,Default,,0,0,0,,You like that, huh?
+Dialogue: 0,0:20:18.97,0:20:21.27,Default,,0,0,0,,- You want some of this? Get off.\N- Stop, enough.
+Dialogue: 0,0:20:21.40,0:20:23.97,Default,,0,0,0,,Yeah, come on. Yeah!
+Dialogue: 0,0:20:28.48,0:20:30.48,Default,,0,0,0,,- That's enough. Stop.\N- Get off.
+Dialogue: 0,0:20:34.65,0:20:36.25,Default,,0,0,0,,Freaks.
+Dialogue: 0,0:20:37.02,0:20:38.75,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:20:48.50,0:20:50.00,Default,,0,0,0,,Hey.
+Dialogue: 0,0:21:05.81,0:21:07.48,Default,,0,0,0,,What the hell, man?
+Dialogue: 0,0:21:07.61,0:21:10.48,Default,,0,0,0,,I shot her point blank.\NThere's no way I could've missed her.
+Dialogue: 0,0:21:10.62,0:21:14.92,Default,,0,0,0,,I told you. The only way to stop them\Nis to shoot them in the head.
+Dialogue: 0,0:21:15.06,0:21:16.72,Default,,0,0,0,,It's their only vulnerable spot.
+Dialogue: 0,0:21:16.86,0:21:20.93,Default,,0,0,0,,Don't forget it, otherwise\Nyou'll waste time and ammunition.
+Dialogue: 0,0:21:21.06,0:21:23.56,Default,,0,0,0,,And that can prove to be fatal.
+Dialogue: 0,0:21:32.04,0:21:33.84,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:21:46.02,0:21:48.36,Default,,0,0,0,,- Those were gunshots.\N- They sent help.
+Dialogue: 0,0:21:48.49,0:21:49.96,Default,,0,0,0,,We're gonna get out of here.
+Dialogue: 0,0:21:50.09,0:21:51.59,Default,,0,0,0,,You should thank me.
+Dialogue: 0,0:21:51.73,0:21:55.36,Default,,0,0,0,,If you hadn't told them I was here,\Nthey would've ignored your call.
+Dialogue: 0,0:21:55.50,0:21:57.60,Default,,0,0,0,,You might want to stick your ego\Nup your ass...
+Dialogue: 0,0:21:57.73,0:22:00.90,Default,,0,0,0,,...considering your own secretary\Nleft you here to die.
+Dialogue: 0,0:22:03.34,0:22:04.37,Default,,0,0,0,,What was that?
+Dialogue: 0,0:22:04.50,0:22:05.97,Default,,0,0,0,,Someone who isn't infected.
+Dialogue: 0,0:22:06.11,0:22:08.11,Default,,0,0,0,,We have to help.
+Dialogue: 0,0:22:08.44,0:22:10.44,Default,,0,0,0,,It's too late.\NThere's nothing we can do.
+Dialogue: 0,0:22:10.58,0:22:14.78,Default,,0,0,0,,That's right.\NI mean, if you, then l leave too.
+Dialogue: 0,0:22:14.92,0:22:16.82,Default,,0,0,0,,No, Claire, don't go.
+Dialogue: 0,0:22:16.95,0:22:19.99,Default,,0,0,0,,When my father left,\Nhe said the same thing.
+Dialogue: 0,0:22:20.12,0:22:22.46,Default,,0,0,0,,He said he was going\Nto go help my mother...
+Dialogue: 0,0:22:22.59,0:22:25.49,Default,,0,0,0,,...but he didn't come back,\Nand neither did she.
+Dialogue: 0,0:22:25.63,0:22:28.40,Default,,0,0,0,,And if you leave,\Nyou won't come back either.
+Dialogue: 0,0:22:28.53,0:22:29.76,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:22:29.90,0:22:31.73,Default,,0,0,0,,I am gonna come back.
+Dialogue: 0,0:22:31.87,0:22:35.14,Default,,0,0,0,,- I promise.\N- Really?
+Dialogue: 0,0:22:35.80,0:22:39.71,Default,,0,0,0,,By the way, do we have anything here\Nthat can be used as a weapon?
+Dialogue: 0,0:23:04.90,0:23:07.43,Default,,0,0,0,,Never saw this coming.
+Dialogue: 0,0:23:19.48,0:23:21.68,Default,,0,0,0,,Is there anyone there?
+Dialogue: 0,0:23:27.75,0:23:30.06,Default,,0,0,0,,No answer. Never a good sign.
+Dialogue: 0,0:23:49.84,0:23:51.68,Default,,0,0,0,,Get down.
+Dialogue: 0,0:23:58.69,0:24:00.22,Default,,0,0,0,,Leon.
+Dialogue: 0,0:24:01.09,0:24:03.96,Default,,0,0,0,,- What are you doing here?\N- I could ask you the same thing.
+Dialogue: 0,0:24:04.56,0:24:06.49,Default,,0,0,0,,You're the one?
+Dialogue: 0,0:24:09.96,0:24:11.13,Default,,0,0,0,,Is this it?
+Dialogue: 0,0:24:11.46,0:24:13.87,Default,,0,0,0,,- Yup.\N- Reinforcements?
+Dialogue: 0,0:24:14.00,0:24:15.77,Default,,0,0,0,,None. We're getting out alone.
+Dialogue: 0,0:24:16.24,0:24:20.61,Default,,0,0,0,,Is it too much to hope\Nyou at least have some sort of a plan?
+Dialogue: 0,0:24:20.74,0:24:23.74,Default,,0,0,0,,- We're gonna run across the lobby.\N- Are you insane?
+Dialogue: 0,0:24:23.88,0:24:25.85,Default,,0,0,0,,The lobby is crawling\Nwith those creatures.
+Dialogue: 0,0:24:25.98,0:24:27.21,Default,,0,0,0,,It's also the widest area.
+Dialogue: 0,0:24:27.55,0:24:29.88,Default,,0,0,0,,It's too dangerous\Nto take the long way around.
+Dialogue: 0,0:24:30.02,0:24:31.05,Default,,0,0,0,,He's right.
+Dialogue: 0,0:24:32.85,0:24:35.12,Default,,0,0,0,,They aren't fast.\NWe can get by them.
+Dialogue: 0,0:24:35.26,0:24:36.49,Default,,0,0,0,,Oh, yeah?
+Dialogue: 0,0:24:36.62,0:24:38.49,Default,,0,0,0,,And since when\Ndid the NGO member...
+Dialogue: 0,0:24:38.63,0:24:40.59,Default,,0,0,0,,...become such an authority\Non the subject?
+Dialogue: 0,0:24:40.73,0:24:42.93,Default,,0,0,0,,She's one of the rare survivors\Nof Raccoon City.
+Dialogue: 0,0:24:43.06,0:24:45.97,Default,,0,0,0,,She has more experience\Nwith this kind of hellish nightmare...
+Dialogue: 0,0:24:46.10,0:24:48.07,Default,,0,0,0,,...than anyone else here.
+Dialogue: 0,0:24:48.24,0:24:50.14,Default,,0,0,0,,Hey, Raccoon City,\Nisn't that where the--?
+Dialogue: 0,0:24:50.27,0:24:51.91,Default,,0,0,0,,Yes.
+Dialogue: 0,0:25:05.29,0:25:06.52,Default,,0,0,0,,Run.
+Dialogue: 0,0:25:17.06,0:25:19.17,Default,,0,0,0,,Keep up with me, Rani.
+Dialogue: 0,0:25:21.17,0:25:23.80,Default,,0,0,0,,- Go.\N- Thanks.
+Dialogue: 0,0:25:30.84,0:25:32.05,Default,,0,0,0,,Senator.
+Dialogue: 0,0:25:39.19,0:25:40.92,Default,,0,0,0,,Sir.
+Dialogue: 0,0:25:50.33,0:25:52.30,Default,,0,0,0,,Greg.
+Dialogue: 0,0:26:01.17,0:26:02.68,Default,,0,0,0,,Shit.
+Dialogue: 0,0:26:02.81,0:26:04.24,Default,,0,0,0,,He got bit.
+Dialogue: 0,0:26:04.58,0:26:06.85,Default,,0,0,0,,He damn well got bit.
+Dialogue: 0,0:26:06.98,0:26:08.82,Default,,0,0,0,,Stay back.
+Dialogue: 0,0:26:10.28,0:26:11.95,Default,,0,0,0,,Go on without me.
+Dialogue: 0,0:26:12.09,0:26:13.95,Default,,0,0,0,,- Greg. Wait.\N- Greg.
+Dialogue: 0,0:26:14.09,0:26:15.12,Default,,0,0,0,,You got this?
+Dialogue: 0,0:26:16.99,0:26:18.36,Default,,0,0,0,,Greg.
+Dialogue: 0,0:26:18.69,0:26:21.76,Default,,0,0,0,,Greg. No.
+Dialogue: 0,0:26:21.90,0:26:23.70,Default,,0,0,0,,Greg.
+Dialogue: 0,0:26:23.83,0:26:26.23,Default,,0,0,0,,Greg!
+Dialogue: 0,0:26:35.88,0:26:37.71,Default,,0,0,0,,You okay?
+Dialogue: 0,0:26:38.85,0:26:41.72,Default,,0,0,0,,Do I look like I'm okay?
+Dialogue: 0,0:26:51.39,0:26:53.16,Default,,0,0,0,,Are we going to make it out of here?
+Dialogue: 0,0:26:53.29,0:26:56.70,Default,,0,0,0,,We have a clear view\Nand a straight path to the exit.
+Dialogue: 0,0:27:01.27,0:27:03.00,Default,,0,0,0,,We'll take out as many as we can...
+Dialogue: 0,0:27:05.21,0:27:07.01,Default,,0,0,0,,...and run like hell.
+Dialogue: 0,0:27:07.14,0:27:08.71,Default,,0,0,0,,Angela, back me up.
+Dialogue: 0,0:27:10.74,0:27:12.21,Default,,0,0,0,,Got it.
+Dialogue: 0,0:27:21.86,0:27:24.06,Default,,0,0,0,,Can't you get rid of them any faster?
+Dialogue: 0,0:27:24.19,0:27:26.29,Default,,0,0,0,,They're starting to gather over here.
+Dialogue: 0,0:27:29.90,0:27:31.77,Default,,0,0,0,,We're not gonna make it out,\Nare we?
+Dialogue: 0,0:27:31.90,0:27:33.17,Default,,0,0,0,,It's getting tough.
+Dialogue: 0,0:27:33.30,0:27:34.77,Default,,0,0,0,,We gotta go.
+Dialogue: 0,0:28:07.23,0:28:09.04,Default,,0,0,0,,Rani.
+Dialogue: 0,0:28:29.72,0:28:32.16,Default,,0,0,0,,Claire.
+Dialogue: 0,0:28:52.51,0:28:53.75,Default,,0,0,0,,You all right?
+Dialogue: 0,0:28:54.28,0:28:56.08,Default,,0,0,0,,Barely.
+Dialogue: 0,0:28:57.35,0:29:00.25,Default,,0,0,0,,- Rani, are you okay?\N- Claire.
+Dialogue: 0,0:29:03.99,0:29:05.79,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:29:18.47,0:29:20.27,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:29:27.21,0:29:28.98,Default,,0,0,0,,Where's the senator?
+Dialogue: 0,0:29:38.53,0:29:39.96,Default,,0,0,0,,Finally.
+Dialogue: 0,0:29:40.09,0:29:41.80,Default,,0,0,0,,I'm over here.
+Dialogue: 0,0:29:50.57,0:29:53.24,Default,,0,0,0,,The light. Run towards the light.
+Dialogue: 0,0:30:14.39,0:30:16.30,Default,,0,0,0,,Get that perimeter set up. Move.
+Dialogue: 0,0:30:16.43,0:30:18.43,Default,,0,0,0,,Don't stand there, man. Set it up.
+Dialogue: 0,0:30:21.53,0:30:23.20,Default,,0,0,0,,Move in, move in. Open fire.
+Dialogue: 0,0:30:23.34,0:30:26.07,Default,,0,0,0,,- Light them up, boys. Light them up.\N- Get a move on.
+Dialogue: 0,0:30:26.21,0:30:27.54,Default,,0,0,0,,Move, move.
+Dialogue: 0,0:30:32.21,0:30:34.35,Default,,0,0,0,,Rani!
+Dialogue: 0,0:30:35.35,0:30:37.22,Default,,0,0,0,,Rani.
+Dialogue: 0,0:30:37.35,0:30:39.19,Default,,0,0,0,,Aunt.
+Dialogue: 0,0:30:42.09,0:30:44.49,Default,,0,0,0,,- Aunt.\N- Oh, my God. You're all right.
+Dialogue: 0,0:30:44.62,0:30:46.99,Default,,0,0,0,,I was so scared.
+Dialogue: 0,0:30:49.13,0:30:51.00,Default,,0,0,0,,Aunt.
+Dialogue: 0,0:30:51.13,0:30:52.23,Default,,0,0,0,,Aunt.
+Dialogue: 0,0:30:52.37,0:30:54.50,Default,,0,0,0,,They were everywhere.
+Dialogue: 0,0:30:54.63,0:30:57.90,Default,,0,0,0,,- I didn't think I would see you again.\N- I can't stand kids.
+Dialogue: 0,0:30:58.04,0:31:00.34,Default,,0,0,0,,They're a real pain in the ass.
+Dialogue: 0,0:31:01.57,0:31:04.98,Default,,0,0,0,,Oh, my poor darling.
+Dialogue: 0,0:31:05.58,0:31:06.65,Default,,0,0,0,,Bastard.
+Dialogue: 0,0:31:06.98,0:31:08.48,Default,,0,0,0,,That girl will have nightmares...
+Dialogue: 0,0:31:08.62,0:31:10.95,Default,,0,0,0,,...for the rest of her life\Nbecause of you.
+Dialogue: 0,0:31:11.08,0:31:14.45,Default,,0,0,0,,Let me go. Give her to me. Please.
+Dialogue: 0,0:31:14.59,0:31:15.96,Default,,0,0,0,,I got it, I got it.
+Dialogue: 0,0:31:16.09,0:31:17.26,Default,,0,0,0,,Claire.
+Dialogue: 0,0:31:17.39,0:31:18.56,Default,,0,0,0,,You okay?
+Dialogue: 0,0:31:18.89,0:31:21.39,Default,,0,0,0,,Oh, honey, I know.\NBut she's fine, really.
+Dialogue: 0,0:31:21.53,0:31:23.13,Default,,0,0,0,,We just have to wait.
+Dialogue: 0,0:31:59.23,0:32:00.43,Default,,0,0,0,,No problem.
+Dialogue: 0,0:32:02.44,0:32:04.67,Default,,0,0,0,,I'll take care of it.
+Dialogue: 0,0:32:11.08,0:32:14.01,Default,,0,0,0,,We can use that\Nin the worst-case scenario.
+Dialogue: 0,0:32:14.15,0:32:16.12,Default,,0,0,0,,I have no intention\Nof letting WilPharma...
+Dialogue: 0,0:32:16.25,0:32:18.58,Default,,0,0,0,,...end up looking like a savior.
+Dialogue: 0,0:32:48.41,0:32:50.35,Default,,0,0,0,,Hey, Hunnigan. I'm reporting in.
+Dialogue: 0,0:32:50.48,0:32:51.72,Default,,0,0,0,,{\an8}{\i1}I already heard.{\i0}
+Dialogue: 0,0:32:52.05,0:32:54.55,Default,,0,0,0,,{\an8}{\i1}The Marines landed\Nin the nick of time and saved the day.{\i0}
+Dialogue: 0,0:32:54.69,0:32:56.52,Default,,0,0,0,,{\an8}{\i1}I can't tell you how relieved I am.{\i0}
+Dialogue: 0,0:32:56.66,0:32:59.46,Default,,0,0,0,,I'm amazed and impressed\Nyou got authorization for that.
+Dialogue: 0,0:32:59.59,0:33:03.50,Default,,0,0,0,,- You must have pulled a few strings.\N- {\i1}Yes. Well, I have my resources.{\i0}
+Dialogue: 0,0:33:04.20,0:33:06.77,Default,,0,0,0,,{\i1}After I received confirmation\Nfrom USAMRIID...{\i0}
+Dialogue: 0,0:33:07.10,0:33:10.10,Default,,0,0,0,,{\i1}...that the virus used in this attack\Nwas indeed the T-virus...{\i0}
+Dialogue: 0,0:33:10.24,0:33:12.24,Default,,0,0,0,,{\i1}...I submitted a plan\Nto the president.{\i0}
+Dialogue: 0,0:33:12.37,0:33:14.74,Default,,0,0,0,,{\i1}He pushed it through\Nas a special emergency act.{\i0}
+Dialogue: 0,0:33:15.07,0:33:18.31,Default,,0,0,0,,{\i1}Every Marine involved in the assault\Nwas vaccinated.{\i0}
+Dialogue: 0,0:33:18.44,0:33:21.51,Default,,0,0,0,,- Have the terrorists made demands?\N- {\i1}No, not yet.{\i0}
+Dialogue: 0,0:33:21.65,0:33:24.35,Default,,0,0,0,,But the FBI captured a member\Nof General Grande's army...
+Dialogue: 0,0:33:24.48,0:33:26.65,Default,,0,0,0,,...in Los Angeles just moments ago.
+Dialogue: 0,0:33:26.79,0:33:29.79,Default,,0,0,0,,When we interrogate him,\Nhe might give us some information...
+Dialogue: 0,0:33:30.12,0:33:31.56,Default,,0,0,0,,...that'll establish a link...
+Dialogue: 0,0:33:31.69,0:33:34.36,Default,,0,0,0,,...between this terrorist attack\Nand the one in India.
+Dialogue: 0,0:33:34.49,0:33:36.60,Default,,0,0,0,,Maybe we'll dig up a lead\Non the whereabouts...
+Dialogue: 0,0:33:36.73,0:33:38.73,Default,,0,0,0,,...of former\NUmbrella Corporation employees.
+Dialogue: 0,0:33:39.07,0:33:42.20,Default,,0,0,0,,They've gotta be the ones peddling\Nthe virus on the black market.
+Dialogue: 0,0:33:42.70,0:33:45.27,Default,,0,0,0,,What the hell is going on?
+Dialogue: 0,0:33:45.41,0:33:47.37,Default,,0,0,0,,Why are WilPharma drugs\Nbeing brought here?
+Dialogue: 0,0:33:47.51,0:33:48.78,Default,,0,0,0,,It's the vaccine.
+Dialogue: 0,0:33:50.81,0:33:53.28,Default,,0,0,0,,You. What are you doing here?
+Dialogue: 0,0:33:53.68,0:33:57.25,Default,,0,0,0,,He's WilPharma's head researcher.
+Dialogue: 0,0:33:59.45,0:34:02.29,Default,,0,0,0,,May I introduce Frederic Downing.
+Dialogue: 0,0:34:02.42,0:34:04.82,Default,,0,0,0,,He's the one who developed\Na vaccine for the virus...
+Dialogue: 0,0:34:05.16,0:34:08.76,Default,,0,0,0,,...which you, in particular,\Nare so familiar with.
+Dialogue: 0,0:34:10.66,0:34:13.73,Default,,0,0,0,,You mean the infection\Nin the terminal?
+Dialogue: 0,0:34:14.23,0:34:19.34,Default,,0,0,0,,You thought that was\NWilPharma-engineered, didn't you?
+Dialogue: 0,0:34:21.07,0:34:23.34,Default,,0,0,0,,Utterly ridiculous.
+Dialogue: 0,0:34:23.48,0:34:25.08,Default,,0,0,0,,An inoculation.
+Dialogue: 0,0:34:25.21,0:34:30.28,Default,,0,0,0,,That's what they've been working on.\NA way to prevent further outbreaks.
+Dialogue: 0,0:34:30.75,0:34:33.52,Default,,0,0,0,,- But--\N- Claire, it's true.
+Dialogue: 0,0:34:35.46,0:34:37.29,Default,,0,0,0,,- You knew?\N- Yes.
+Dialogue: 0,0:34:37.42,0:34:40.66,Default,,0,0,0,,I didn't think its use\Nwould be sanctioned this quickly.
+Dialogue: 0,0:34:40.86,0:34:43.50,Default,,0,0,0,,Then the human testing\Nthat took place in India...
+Dialogue: 0,0:34:43.63,0:34:46.60,Default,,0,0,0,,An attack by terrorists\Nthat somehow got hold of the T-virus.
+Dialogue: 0,0:34:46.73,0:34:49.50,Default,,0,0,0,,All the members of the group\Nsupported by General Grande...
+Dialogue: 0,0:34:49.64,0:34:52.11,Default,,0,0,0,,...were infected,\Nso we don't know the details.
+Dialogue: 0,0:34:52.24,0:34:55.37,Default,,0,0,0,,The U.S. government obtained\Npermission from Indian authorities...
+Dialogue: 0,0:34:55.51,0:34:59.65,Default,,0,0,0,,...to administer the T-virus vaccine\Nto the nearby communities.
+Dialogue: 0,0:34:59.78,0:35:03.48,Default,,0,0,0,,A vaccine secretly developed\Nby WilPharma.
+Dialogue: 0,0:35:03.62,0:35:04.82,Default,,0,0,0,,It was a success.
+Dialogue: 0,0:35:05.15,0:35:08.12,Default,,0,0,0,,The infection rate\Nwas kept as minimal as possible.
+Dialogue: 0,0:35:08.25,0:35:11.46,Default,,0,0,0,,Why the hell didn't you\Nbreak out the vaccine for this?
+Dialogue: 0,0:35:11.59,0:35:14.69,Default,,0,0,0,,If we'd been inoculated before\Nwe entered the terminal, Greg would--
+Dialogue: 0,0:35:14.83,0:35:17.20,Default,,0,0,0,,Inoculation would have been\Nentirely possible...
+Dialogue: 0,0:35:17.33,0:35:20.20,Default,,0,0,0,,...had Terra-Save not backed us\Ninto an adversarial corner.
+Dialogue: 0,0:35:23.34,0:35:25.54,Default,,0,0,0,,Had we been able\Nto follow proper procedure...
+Dialogue: 0,0:35:25.67,0:35:29.38,Default,,0,0,0,,...as outlined in the original schedule,\Nthe government medical stockpile...
+Dialogue: 0,0:35:29.51,0:35:32.85,Default,,0,0,0,,...could have been shipped anywhere\Nin the U.S. within 12 hours.
+Dialogue: 0,0:35:33.18,0:35:36.15,Default,,0,0,0,,Oh, my God. Then...
+Dialogue: 0,0:35:36.28,0:35:38.38,Default,,0,0,0,,...it's all our fault.
+Dialogue: 0,0:35:40.39,0:35:43.39,Default,,0,0,0,,I wouldn't argue with you there.
+Dialogue: 0,0:35:49.53,0:35:52.53,Default,,0,0,0,,We just ended up\Nmaking things worse.
+Dialogue: 0,0:35:52.67,0:35:54.47,Default,,0,0,0,,That's not true.
+Dialogue: 0,0:35:54.60,0:35:57.54,Default,,0,0,0,,The villains here\Nare the ones who used the virus.
+Dialogue: 0,0:35:57.67,0:36:00.57,Default,,0,0,0,,But worse than them\Nare the ones who made it.
+Dialogue: 0,0:36:00.71,0:36:04.68,Default,,0,0,0,,Seven years ago,\Nour lives were changed forever...
+Dialogue: 0,0:36:04.81,0:36:07.65,Default,,0,0,0,,...by the virus from Umbrella Corp.
+Dialogue: 0,0:36:15.49,0:36:17.69,Default,,0,0,0,,{\i1}Umbrella collapsed...{\i0}
+Dialogue: 0,0:36:21.29,0:36:24.83,Default,,0,0,0,,...but their viral legacy\Ncontinues to spread.
+Dialogue: 0,0:36:26.77,0:36:29.80,Default,,0,0,0,,I'm gonna scrub this virus\Nfrom the face of the earth.
+Dialogue: 0,0:36:34.21,0:36:37.84,Default,,0,0,0,,You chose the role of rescuer\Nrather than fighter, like me.
+Dialogue: 0,0:36:37.98,0:36:41.81,Default,,0,0,0,,You chose a path that\Nyour brother and I couldn't follow.
+Dialogue: 0,0:36:41.95,0:36:44.32,Default,,0,0,0,,You weren't wrong.
+Dialogue: 0,0:36:45.72,0:36:48.22,Default,,0,0,0,,Leon, thank you.
+Dialogue: 0,0:37:00.37,0:37:02.24,Default,,0,0,0,,Hurry.
+Dialogue: 0,0:37:04.77,0:37:06.81,Default,,0,0,0,,Find some extinguishers.
+Dialogue: 0,0:37:06.94,0:37:08.94,Default,,0,0,0,,Clear the area\Nbefore the gas tanks blow.
+Dialogue: 0,0:37:09.28,0:37:10.34,Default,,0,0,0,,Let's go, let's go.
+Dialogue: 0,0:37:10.51,0:37:12.85,Default,,0,0,0,,Where's the rest of the team?\NCome on.
+Dialogue: 0,0:37:12.98,0:37:14.91,Default,,0,0,0,,- How do I use this thing?\N- Help.
+Dialogue: 0,0:37:15.25,0:37:16.85,Default,,0,0,0,,Somebody help. I'm stuck.
+Dialogue: 0,0:37:16.98,0:37:18.72,Default,,0,0,0,,I'm coming, I'm coming.
+Dialogue: 0,0:37:18.85,0:37:21.25,Default,,0,0,0,,Hurry up, come on.
+Dialogue: 0,0:37:31.40,0:37:34.00,Default,,0,0,0,,- What happened?\N- The trucks carrying the vaccine--
+Dialogue: 0,0:37:34.33,0:37:36.40,Default,,0,0,0,,How much vaccine is left?
+Dialogue: 0,0:37:36.54,0:37:39.71,Default,,0,0,0,,Everything we brought today was all\Nwe were able to scrape together...
+Dialogue: 0,0:37:39.84,0:37:42.31,Default,,0,0,0,,...from vaccine samples\Ninside the company.
+Dialogue: 0,0:37:42.44,0:37:44.68,Default,,0,0,0,,And most of that has just been lost.
+Dialogue: 0,0:37:44.81,0:37:46.38,Default,,0,0,0,,Where's the manufacturing data?
+Dialogue: 0,0:37:46.51,0:37:49.68,Default,,0,0,0,,- You think they're after the data too?\N- Could it be?
+Dialogue: 0,0:37:49.82,0:37:52.99,Default,,0,0,0,,Why don't you tell us\Nwhat their demands are already?
+Dialogue: 0,0:37:54.62,0:37:58.29,Default,,0,0,0,,If you don't wanna talk\NI'll just go directly to the president.
+Dialogue: 0,0:37:58.42,0:38:00.46,Default,,0,0,0,,The truth.
+Dialogue: 0,0:38:00.96,0:38:02.43,Default,,0,0,0,,Truth?
+Dialogue: 0,0:38:02.56,0:38:03.93,Default,,0,0,0,,They demand the truth.
+Dialogue: 0,0:38:04.06,0:38:07.70,Default,,0,0,0,,The viral weapon from which Umbrella\NCorporation's T-virus was derived.
+Dialogue: 0,0:38:07.83,0:38:11.77,Default,,0,0,0,,They wanna reveal everyone from the\NU.S. government who was involved.
+Dialogue: 0,0:38:11.90,0:38:14.31,Default,,0,0,0,,Was the government\Nreally involved?
+Dialogue: 0,0:38:14.44,0:38:16.51,Default,,0,0,0,,The proof went up in smoke\Nwith Raccoon City.
+Dialogue: 0,0:38:16.64,0:38:18.88,Default,,0,0,0,,Wait a minute.\NThe truth didn't disappear.
+Dialogue: 0,0:38:19.01,0:38:21.71,Default,,0,0,0,,- There never was any.\N- Convince the terrorists of that.
+Dialogue: 0,0:38:21.85,0:38:24.72,Default,,0,0,0,,If they don't get that information,\Nwhat will happen?
+Dialogue: 0,0:38:24.85,0:38:27.99,Default,,0,0,0,,They'll disperse the T-virus\Nin every populated area in the U.S.
+Dialogue: 0,0:38:28.32,0:38:29.49,Default,,0,0,0,,The deadline is midnight.
+Dialogue: 0,0:38:29.62,0:38:31.32,Default,,0,0,0,,That's only four hours from now.
+Dialogue: 0,0:38:31.46,0:38:33.06,Default,,0,0,0,,And there's no vaccine left.
+Dialogue: 0,0:38:33.39,0:38:35.46,Default,,0,0,0,,Can we find out\Nwho the terrorists are?
+Dialogue: 0,0:38:35.59,0:38:38.86,Default,,0,0,0,,I have a clue as to the identity\Nof one of them.
+Dialogue: 0,0:38:39.00,0:38:42.54,Default,,0,0,0,,Right after the first infected victims\Nappeared in the airport terminal...
+Dialogue: 0,0:38:42.67,0:38:46.47,Default,,0,0,0,,...I noticed a man in the lobby.\NHis name is Curtis Miller.
+Dialogue: 0,0:38:46.61,0:38:48.87,Default,,0,0,0,,I know him.\NHe's one of those bleeding hearts...
+Dialogue: 0,0:38:49.01,0:38:51.84,Default,,0,0,0,,...protesting the construction\Nof the new research facility.
+Dialogue: 0,0:38:51.98,0:38:54.78,Default,,0,0,0,,If the terrorists' demands\Nare the release of information...
+Dialogue: 0,0:38:54.91,0:38:57.35,Default,,0,0,0,,...on what really happened\Nin Raccoon City...
+Dialogue: 0,0:38:57.48,0:39:00.42,Default,,0,0,0,,- ...then he might--\N- It can't be.
+Dialogue: 0,0:39:04.36,0:39:05.66,Default,,0,0,0,,Curtis Miller is...
+Dialogue: 0,0:39:07.63,0:39:09.76,Default,,0,0,0,,...my older brother.
+Dialogue: 0,0:39:55.41,0:39:57.81,Default,,0,0,0,,My brother\Nwouldn't do something like this.
+Dialogue: 0,0:39:57.94,0:39:59.98,Default,,0,0,0,,He was arrested\Nfor threatening WilPharma.
+Dialogue: 0,0:40:00.11,0:40:02.18,Default,,0,0,0,,He just demanded\Ninformation be made public.
+Dialogue: 0,0:40:02.52,0:40:06.69,Default,,0,0,0,,Unfortunately, the rest of the world\Ndoesn't see it that way.
+Dialogue: 0,0:40:07.69,0:40:10.06,Default,,0,0,0,,If you claim he's not a terrorist...
+Dialogue: 0,0:40:10.19,0:40:14.43,Default,,0,0,0,,...why don't you bring him here\Nto explain himself? Now.
+Dialogue: 0,0:40:43.12,0:40:46.93,Default,,0,0,0,,You're sure packing a lot of hardware\Njust to go see your brother.
+Dialogue: 0,0:40:55.17,0:40:56.97,Default,,0,0,0,,Where are you going?
+Dialogue: 0,0:40:57.10,0:40:59.84,Default,,0,0,0,,I'm going to the office\Nand check on the development data.
+Dialogue: 0,0:40:59.97,0:41:04.74,Default,,0,0,0,,Can I help you with something?\NDon't worry. I'm not scheming...
+Dialogue: 0,0:41:04.88,0:41:08.71,Default,,0,0,0,,...to infiltrate your organization\Nfor my own devious purposes.
+Dialogue: 0,0:41:08.85,0:41:12.05,Default,,0,0,0,,I'm afraid there's only one thing\Nyou can do.
+Dialogue: 0,0:41:12.79,0:41:15.89,Default,,0,0,0,,Join me for a late afternoon tea.
+Dialogue: 0,0:41:21.03,0:41:26.60,Default,,0,0,0,,There you are. Comfortable?\NIt'll be nice to have some company.
+Dialogue: 0,0:42:01.10,0:42:03.77,Default,,0,0,0,,This is the road to Curtis' home.
+Dialogue: 0,0:43:05.10,0:43:08.73,Default,,0,0,0,,I haven't heard a word from Curtis\Nin three years.
+Dialogue: 0,0:43:10.70,0:43:14.87,Default,,0,0,0,,He lost his wife and child\Nin the Raccoon City tragedy.
+Dialogue: 0,0:43:50.01,0:43:52.18,Default,,0,0,0,,That's odd. It won't accept my card.
+Dialogue: 0,0:43:52.31,0:43:55.11,Default,,0,0,0,,- Has that happened before?\N- No. This is the first time.
+Dialogue: 0,0:43:56.42,0:43:58.92,Default,,0,0,0,,I'll have to use the master code.
+Dialogue: 0,0:44:58.04,0:45:00.85,Default,,0,0,0,,We're entering an air dome.
+Dialogue: 0,0:45:03.72,0:45:04.82,Default,,0,0,0,,The roof is supported...
+Dialogue: 0,0:45:04.95,0:45:10.06,Default,,0,0,0,,...by creating a difference between\Nthe exterior and interior air pressure.
+Dialogue: 0,0:45:37.32,0:45:39.75,Default,,0,0,0,,The danger levels in this facility\Nare assigned...
+Dialogue: 0,0:45:39.89,0:45:42.89,Default,,0,0,0,,...according to the microbes\Nthat are handled in each section.
+Dialogue: 0,0:45:43.02,0:45:45.52,Default,,0,0,0,,From the right,\Nthe levels ascend from 1 to 4.
+Dialogue: 0,0:45:45.86,0:45:48.93,Default,,0,0,0,,The higher the number,\Nthe higher the danger level.
+Dialogue: 0,0:45:49.06,0:45:52.90,Default,,0,0,0,,Rest assured, however, that there are\Nstringent safety measures in place...
+Dialogue: 0,0:45:53.03,0:45:56.54,Default,,0,0,0,,...in the unlikely event\Na problem occurs.
+Dialogue: 0,0:45:56.87,0:46:00.04,Default,,0,0,0,,If anything positive rose\Nfrom the ashes of Raccoon City...
+Dialogue: 0,0:46:00.17,0:46:03.44,Default,,0,0,0,,...it's that security and safeguard\Nstandards have been elevated...
+Dialogue: 0,0:46:03.78,0:46:06.18,Default,,0,0,0,,...in order to avert\Nany future calamities.
+Dialogue: 0,0:46:06.31,0:46:09.45,Default,,0,0,0,,What about this zero area?
+Dialogue: 0,0:46:10.98,0:46:14.85,Default,,0,0,0,,That contains researchers' offices,\Nmeeting rooms and the like.
+Dialogue: 0,0:46:14.99,0:46:17.42,Default,,0,0,0,,That's where we're headed next.
+Dialogue: 0,0:47:10.98,0:47:13.91,Default,,0,0,0,,This isn't paradise.
+Dialogue: 0,0:47:15.15,0:47:18.42,Default,,0,0,0,,This is what you came\Nto assist me with.
+Dialogue: 0,0:47:18.88,0:47:20.52,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:47:22.52,0:47:24.92,Default,,0,0,0,,Smells delicious.
+Dialogue: 0,0:47:28.93,0:47:33.13,Default,,0,0,0,,- What are you doing?\N- Checking on the development data.
+Dialogue: 0,0:47:40.54,0:47:44.88,Default,,0,0,0,,- Yes, senator.\N- I figured you must be there by now.
+Dialogue: 0,0:47:45.24,0:47:48.41,Default,,0,0,0,,- What do you want?\N{\i1}- Why did you bring that woman there?{\i0}
+Dialogue: 0,0:47:52.02,0:47:57.42,Default,,0,0,0,,You're not feeling sorry for her,\Nare you? That's not like you.
+Dialogue: 0,0:47:57.56,0:48:00.56,Default,,0,0,0,,Don't you understand?\NThis is our chance.
+Dialogue: 0,0:48:02.03,0:48:05.03,Default,,0,0,0,,Yes, I know.
+Dialogue: 0,0:48:05.16,0:48:06.63,Default,,0,0,0,,Yes.
+Dialogue: 0,0:48:07.30,0:48:08.97,Default,,0,0,0,,Yes.
+Dialogue: 0,0:48:09.97,0:48:11.94,Default,,0,0,0,,What did he say?
+Dialogue: 0,0:48:12.34,0:48:15.51,Default,,0,0,0,,Nothing of any consequence,\NI assure you.
+Dialogue: 0,0:48:16.91,0:48:19.11,Default,,0,0,0,,He said something to you, didn't he?
+Dialogue: 0,0:48:19.24,0:48:22.31,Default,,0,0,0,,He warned me\Nnot to let you see anything.
+Dialogue: 0,0:48:22.45,0:48:25.45,Default,,0,0,0,,Would it cause trouble\Nif I saw something in particular?
+Dialogue: 0,0:48:29.45,0:48:31.26,Default,,0,0,0,,No.
+Dialogue: 0,0:48:36.50,0:48:39.23,Default,,0,0,0,,When I started out as a rookie cop...
+Dialogue: 0,0:48:39.36,0:48:41.60,Default,,0,0,0,,...I responded to a call\Nabout a small child...
+Dialogue: 0,0:48:41.93,0:48:45.97,Default,,0,0,0,,...that was stranded on a sandbank\Nin the middle of a flooding river.
+Dialogue: 0,0:48:47.34,0:48:50.58,Default,,0,0,0,,I impulsively jumped into the river.
+Dialogue: 0,0:48:52.54,0:48:54.61,Default,,0,0,0,,The next thing I knew...
+Dialogue: 0,0:48:54.95,0:48:59.25,Default,,0,0,0,,...I was waking up in a hospital bed,\Nbleary and disoriented.
+Dialogue: 0,0:49:01.69,0:49:04.49,Default,,0,0,0,,They informed me afterward...
+Dialogue: 0,0:49:06.19,0:49:09.19,Default,,0,0,0,,...that I had saved the child.
+Dialogue: 0,0:49:09.46,0:49:12.23,Default,,0,0,0,,But three S.R.T. members\Nwere injured...
+Dialogue: 0,0:49:12.36,0:49:16.00,Default,,0,0,0,,...while fishing my sorry butt\Nout of the water.
+Dialogue: 0,0:49:19.04,0:49:23.58,Default,,0,0,0,,Talk about depressed.\NI felt lower than dirt.
+Dialogue: 0,0:49:23.71,0:49:27.55,Default,,0,0,0,,What was I thinking,\Nputting others in harm's way like that?
+Dialogue: 0,0:49:27.68,0:49:31.12,Default,,0,0,0,,Not to mention\Nthat I could've been killed too.
+Dialogue: 0,0:49:36.22,0:49:40.16,Default,,0,0,0,,But then Curtis said something...
+Dialogue: 0,0:49:41.66,0:49:44.70,Default,,0,0,0,,...that made me stop\Nbeating myself up.
+Dialogue: 0,0:49:48.23,0:49:52.30,Default,,0,0,0,,"If you don't try to save one life...
+Dialogue: 0,0:49:52.44,0:49:55.14,Default,,0,0,0,,...you'll never save any."
+Dialogue: 0,0:49:59.08,0:50:00.11,Default,,0,0,0,,In the end...
+Dialogue: 0,0:50:01.15,0:50:05.65,Default,,0,0,0,,{\i1}...his own words\Ncame back to haunt him.{\i0}
+Dialogue: 0,0:50:21.17,0:50:26.17,Default,,0,0,0,,Let me through. Let me through.
+Dialogue: 0,0:50:38.58,0:50:44.62,Default,,0,0,0,,There is something,\Nbut Davis wants it to remain hidden.
+Dialogue: 0,0:50:50.76,0:50:54.50,Default,,0,0,0,,This is the G-virus.
+Dialogue: 0,0:51:12.22,0:51:13.82,Default,,0,0,0,,You have that here?
+Dialogue: 0,0:51:14.15,0:51:16.15,Default,,0,0,0,,It remains a secret\Neven within the company.
+Dialogue: 0,0:51:16.29,0:51:18.62,Default,,0,0,0,,The government affiliates\Ndon't know about it either.
+Dialogue: 0,0:51:18.76,0:51:22.23,Default,,0,0,0,,It was obtained through special means.\NA group with which neither we...
+Dialogue: 0,0:51:22.36,0:51:25.23,Default,,0,0,0,,...nor someone in the senator's\Nposition can be associated.
+Dialogue: 0,0:51:25.56,0:51:28.50,Default,,0,0,0,,You got it on the black market.
+Dialogue: 0,0:51:29.37,0:51:32.24,Default,,0,0,0,,What did you plan on doing\Nwith the G-virus?
+Dialogue: 0,0:51:32.37,0:51:35.84,Default,,0,0,0,,Create a vaccine. But even the senator\Ncouldn't adequately express...
+Dialogue: 0,0:51:36.17,0:51:37.84,Default,,0,0,0,,...the threat\NG posed to the government.
+Dialogue: 0,0:51:38.18,0:51:41.45,Default,,0,0,0,,The plans were shelved\Nand it remains in Level 4 ever since.
+Dialogue: 0,0:51:41.58,0:51:43.58,Default,,0,0,0,,The senator is a member\Nof the committee...
+Dialogue: 0,0:51:43.72,0:51:46.25,Default,,0,0,0,,...that decided\Nto bomb Raccoon City.
+Dialogue: 0,0:51:47.65,0:51:49.52,Default,,0,0,0,,I've gotta tell Leon.
+Dialogue: 0,0:51:49.65,0:51:51.49,Default,,0,0,0,,Wait, no. I--
+Dialogue: 0,0:51:51.62,0:51:54.23,Default,,0,0,0,,If you do that,\Nwhat's going to happen to me?
+Dialogue: 0,0:51:54.79,0:51:58.46,Default,,0,0,0,,You didn't seem worried about that\Nwhen you were telling me everything.
+Dialogue: 0,0:52:07.27,0:52:10.78,Default,,0,0,0,,Looks like-- Looks like there's\Nsomething wrong with the server.
+Dialogue: 0,0:52:39.91,0:52:43.17,Default,,0,0,0,,I'm going to stop Curtis.
+Dialogue: 0,0:53:00.19,0:53:01.39,Default,,0,0,0,,Claire, what's wrong?
+Dialogue: 0,0:53:01.53,0:53:04.30,Default,,0,0,0,,Leon, get over here\Nto WilPharma right now.
+Dialogue: 0,0:53:04.43,0:53:05.63,Default,,0,0,0,,They've got the G-virus.
+Dialogue: 0,0:53:05.76,0:53:08.47,Default,,0,0,0,,They were gonna make a vaccine\Nlike for the T-virus...
+Dialogue: 0,0:53:08.60,0:53:11.60,Default,,0,0,0,,...but Davis just called Frederic\Nand told him to get rid of it.
+Dialogue: 0,0:53:11.74,0:53:14.74,Default,,0,0,0,,- Is Frederic there?\N- He just went to go fix the server.
+Dialogue: 0,0:53:14.87,0:53:16.74,Default,,0,0,0,,Or he may have gone\Nto dump the virus.
+Dialogue: 0,0:53:16.88,0:53:19.61,Default,,0,0,0,,- Couldn't be.\N{\i1}- Claire?{\i0}
+Dialogue: 0,0:53:19.74,0:53:22.55,Default,,0,0,0,,There's a call\Ncoming from inside the building.
+Dialogue: 0,0:53:22.68,0:53:24.68,Default,,0,0,0,,Hold on.
+Dialogue: 0,0:53:26.48,0:53:28.62,Default,,0,0,0,,{\i1}- Claire?{\i0}\N- Frederic? Where are you?
+Dialogue: 0,0:53:28.75,0:53:30.49,Default,,0,0,0,,{\i1}- In Level 4.{\i0}\N- Why?
+Dialogue: 0,0:53:30.62,0:53:32.26,Default,,0,0,0,,You were\Ngoing to the server room.
+Dialogue: 0,0:53:32.39,0:53:34.83,Default,,0,0,0,,{\i1}I saw someone suspicious\Non my way and followed him.{\i0}
+Dialogue: 0,0:53:34.96,0:53:37.23,Default,,0,0,0,,{\i1}You need to get out.\NThere's a time bomb.{\i0}
+Dialogue: 0,0:53:37.36,0:53:38.73,Default,,0,0,0,,{\i1}It's too late to stop it.{\i0}
+Dialogue: 0,0:53:38.86,0:53:40.87,Default,,0,0,0,,{\i1}We'll have another biohazard\Nif this thing--{\i0}
+Dialogue: 0,0:53:49.61,0:53:51.34,Default,,0,0,0,,Claire? Claire!
+Dialogue: 0,0:53:51.48,0:53:52.64,Default,,0,0,0,,- Damn it.\N- What's wrong?
+Dialogue: 0,0:53:52.78,0:53:55.91,Default,,0,0,0,,I don't know. We got cut off.
+Dialogue: 0,0:53:56.65,0:54:00.79,Default,,0,0,0,,{\i1}Attention all personnel.\NA system error has occurred.{\i0}
+Dialogue: 0,0:54:00.92,0:54:04.62,Default,,0,0,0,,{\i1}Terminate all activities immediately\Nand evacuate the dome...{\i0}
+Dialogue: 0,0:54:04.76,0:54:08.59,Default,,0,0,0,,{\i1}...until safe conditions\Nare re-established and verified.{\i0}
+Dialogue: 0,0:54:08.73,0:54:12.86,Default,,0,0,0,,{\i1}Attention all personnel.\NA system error has occurred.{\i0}
+Dialogue: 0,0:54:13.00,0:54:16.64,Default,,0,0,0,,{\i1}Terminate all activities immediately\Nand evacuate the dome...{\i0}
+Dialogue: 0,0:54:16.77,0:54:21.47,Default,,0,0,0,,{\i1}...until safe conditions\Nare re-established and verified.{\i0}
+Dialogue: 0,0:55:08.75,0:55:12.79,Default,,0,0,0,,{\i1}Attention all personnel.\NA system error has occurred.{\i0}
+Dialogue: 0,0:55:12.92,0:55:16.63,Default,,0,0,0,,{\i1}Terminate all activities immediately\Nand evacuate the dome...{\i0}
+Dialogue: 0,0:55:16.76,0:55:20.50,Default,,0,0,0,,{\i1}...until safe conditions\Nare re-established and verified.{\i0}
+Dialogue: 0,0:55:20.63,0:55:24.87,Default,,0,0,0,,{\i1}Attention all personnel.\NA system error has occurred.{\i0}
+Dialogue: 0,0:55:25.00,0:55:27.41,Default,,0,0,0,,{\i1}Terminate all activities\Nand evacuate the dome...{\i0}
+Dialogue: 0,0:55:28.71,0:55:30.81,Default,,0,0,0,,{\i1}...until safe conditions\Nare re-established...{\i0}
+Dialogue: 0,0:55:30.94,0:55:32.51,Default,,0,0,0,,Looks like sections are blocked.
+Dialogue: 0,0:55:32.64,0:55:35.35,Default,,0,0,0,,Let's split up. We can meet up again\Nin the inner garden.
+Dialogue: 0,0:55:35.48,0:55:38.02,Default,,0,0,0,,- Ready?\N- Ready.
+Dialogue: 0,0:55:38.35,0:55:40.42,Default,,0,0,0,,Angela.
+Dialogue: 0,0:55:42.35,0:55:43.92,Default,,0,0,0,,You're not alone.
+Dialogue: 0,0:55:44.06,0:55:45.59,Default,,0,0,0,,We're together in this.
+Dialogue: 0,0:55:48.89,0:55:50.86,Default,,0,0,0,,I know.
+Dialogue: 0,0:56:17.69,0:56:19.46,Default,,0,0,0,,Leon.
+Dialogue: 0,0:56:25.83,0:56:27.93,Default,,0,0,0,,What happened? Where's Frederic?
+Dialogue: 0,0:56:28.07,0:56:32.90,Default,,0,0,0,,He was telling me about a time bomb\Nhe found in Level 4 when--
+Dialogue: 0,0:56:35.94,0:56:38.88,Default,,0,0,0,,- A nasty wound. We gotta get out.\N- I'm all right. Listen to me.
+Dialogue: 0,0:56:39.01,0:56:40.95,Default,,0,0,0,,Curtis was here, I saw him.
+Dialogue: 0,0:56:41.08,0:56:44.95,Default,,0,0,0,,He came out of Level 4\Nwhere the G-virus was kept.
+Dialogue: 0,0:57:27.56,0:57:28.59,Default,,0,0,0,,Curtis.
+Dialogue: 0,0:57:29.73,0:57:31.53,Default,,0,0,0,,Angela.
+Dialogue: 0,0:57:40.21,0:57:41.71,Default,,0,0,0,,You're hurt.
+Dialogue: 0,0:57:42.14,0:57:43.74,Default,,0,0,0,,You need medical attention.
+Dialogue: 0,0:57:45.74,0:57:47.95,Default,,0,0,0,,- Why, Curtis?\N- I couldn't forgive them...
+Dialogue: 0,0:57:48.08,0:57:50.65,Default,,0,0,0,,...for covering up\Nthe Raccoon City atrocity.
+Dialogue: 0,0:57:50.78,0:57:55.75,Default,,0,0,0,,I refused to let the government\Nrewrite the truth as they saw fit.
+Dialogue: 0,0:57:55.89,0:58:00.12,Default,,0,0,0,,So when I finally learned the truth,\NI swore...
+Dialogue: 0,0:58:00.26,0:58:05.26,Default,,0,0,0,,I swore I'd make them reveal it,\Nno matter what it took.
+Dialogue: 0,0:58:05.60,0:58:07.23,Default,,0,0,0,,Curtis.
+Dialogue: 0,0:58:07.57,0:58:10.17,Default,,0,0,0,,But he also told me...
+Dialogue: 0,0:58:10.50,0:58:13.74,Default,,0,0,0,,...that I couldn't make things\Nany worse.
+Dialogue: 0,0:58:16.07,0:58:18.11,Default,,0,0,0,,Even if it was deserved...
+Dialogue: 0,0:58:18.24,0:58:22.58,Default,,0,0,0,,...there was no chance of me--
+Dialogue: 0,0:58:23.01,0:58:25.92,Default,,0,0,0,,Of me causing a recurrence\Nof that horror...
+Dialogue: 0,0:58:26.05,0:58:30.19,Default,,0,0,0,,...here in the town\Nwhere I was born and raised.
+Dialogue: 0,0:58:30.52,0:58:32.69,Default,,0,0,0,,That's why he left me.
+Dialogue: 0,0:58:32.82,0:58:36.86,Default,,0,0,0,,That's why he blew up this place.
+Dialogue: 0,0:58:50.84,0:58:51.88,Default,,0,0,0,,Wait.
+Dialogue: 0,0:58:58.15,0:58:59.95,Default,,0,0,0,,Nothing can stop it now.
+Dialogue: 0,0:59:03.56,0:59:05.66,Default,,0,0,0,,In a moment...
+Dialogue: 0,0:59:05.79,0:59:08.96,Default,,0,0,0,,...I'll reveal the irrefutable truth...
+Dialogue: 0,0:59:09.09,0:59:13.26,Default,,0,0,0,,...in my own personal way.
+Dialogue: 0,0:59:17.20,0:59:22.24,Default,,0,0,0,,And all of you\Nwill be the very first witnesses!
+Dialogue: 0,0:59:42.99,0:59:45.66,Default,,0,0,0,,Go straight down this corridor.\NHead to elevator AD-2.
+Dialogue: 0,0:59:45.80,0:59:47.73,Default,,0,0,0,,It'll take you to an outside exit.
+Dialogue: 0,0:59:47.87,0:59:49.27,Default,,0,0,0,,Got it.
+Dialogue: 0,0:59:49.60,0:59:50.67,Default,,0,0,0,,Claire.
+Dialogue: 0,0:59:51.14,0:59:55.24,Default,,0,0,0,,- Try not to get killed.\N- Okay, ditto.
+Dialogue: 0,1:00:05.65,1:00:07.15,Default,,0,0,0,,Move.
+Dialogue: 0,1:00:11.66,1:00:12.69,Default,,0,0,0,,No!
+Dialogue: 0,1:00:13.63,1:00:15.33,Default,,0,0,0,,Stop.
+Dialogue: 0,1:00:26.97,1:00:28.71,Default,,0,0,0,,Cease fire. Cease fire.
+Dialogue: 0,1:00:42.12,1:00:44.32,Default,,0,0,0,,The target became aggressive\Nand resisted capture.
+Dialogue: 0,1:00:44.66,1:00:47.13,Default,,0,0,0,,I deemed it necessary to open fire\Nand issued the order.
+Dialogue: 0,1:00:47.26,1:00:48.76,Default,,0,0,0,,The target was terminated.
+Dialogue: 0,1:00:48.89,1:00:53.30,Default,,0,0,0,,{\i1}Warning: A lethal viral strain has\Nbeen detected in the garden sector.{\i0}
+Dialogue: 0,1:00:53.43,1:00:55.87,Default,,0,0,0,,{\i1}Commencing feedback.{\i0}
+Dialogue: 0,1:00:56.80,1:01:01.37,Default,,0,0,0,,{\i1}Warning: A lethal viral strain has\Nbeen detected in the garden sector.{\i0}
+Dialogue: 0,1:01:01.71,1:01:04.11,Default,,0,0,0,,{\i1}Commencing feedback.{\i0}
+Dialogue: 0,1:01:06.21,1:01:08.15,Default,,0,0,0,,- Captain!\N- You've gotta be kidding me.
+Dialogue: 0,1:01:08.28,1:01:10.31,Default,,0,0,0,,My men shot the shit out of you.
+Dialogue: 0,1:02:06.87,1:02:08.87,Default,,0,0,0,,My leg.
+Dialogue: 0,1:03:45.50,1:03:47.47,Default,,0,0,0,,Angela.
+Dialogue: 0,1:03:48.11,1:03:49.57,Default,,0,0,0,,Angela, get clear.
+Dialogue: 0,1:03:50.91,1:03:52.38,Default,,0,0,0,,Leon.
+Dialogue: 0,1:04:57.68,1:04:58.91,Default,,0,0,0,,Somebody.
+Dialogue: 0,1:05:02.61,1:05:04.22,Default,,0,0,0,,Somebody pull me up.
+Dialogue: 0,1:05:37.28,1:05:39.42,Default,,0,0,0,,What is this?
+Dialogue: 0,1:05:42.49,1:05:44.49,Default,,0,0,0,,Anhydrous ethanol.
+Dialogue: 0,1:05:44.62,1:05:46.62,Default,,0,0,0,,Are we being sterilized?
+Dialogue: 0,1:05:49.26,1:05:53.00,Default,,0,0,0,,Not us, the building.
+Dialogue: 0,1:05:54.27,1:05:56.97,Default,,0,0,0,,{\i1}Incineration will initiate\Nin five minutes.{\i0}
+Dialogue: 0,1:05:57.10,1:05:59.04,Default,,0,0,0,,{\i1}- All exits are now sealed.{\i0}\N- What the hell?
+Dialogue: 0,1:05:59.17,1:06:00.47,Default,,0,0,0,,We're still in here.
+Dialogue: 0,1:06:00.60,1:06:03.01,Default,,0,0,0,,Get all survivors\Nto the central rest area now.
+Dialogue: 0,1:06:03.14,1:06:04.71,Default,,0,0,0,,Move it.
+Dialogue: 0,1:06:10.05,1:06:12.12,Default,,0,0,0,,Come on.
+Dialogue: 0,1:06:27.00,1:06:29.40,Default,,0,0,0,,{\i1}Warning: All exits are now sealed.{\i0}
+Dialogue: 0,1:06:30.03,1:06:31.54,Default,,0,0,0,,Oh, shit.
+Dialogue: 0,1:06:31.67,1:06:33.40,Default,,0,0,0,,Come on.
+Dialogue: 0,1:06:33.54,1:06:35.51,Default,,0,0,0,,- We'll catch the next one.\N- Right.
+Dialogue: 0,1:06:35.64,1:06:37.21,Default,,0,0,0,,We'll send it b--
+Dialogue: 0,1:06:37.34,1:06:39.41,Default,,0,0,0,,Go!
+Dialogue: 0,1:07:05.17,1:07:06.27,Default,,0,0,0,,Stop.
+Dialogue: 0,1:07:06.40,1:07:07.81,Default,,0,0,0,,You'll ignite us all.
+Dialogue: 0,1:07:27.26,1:07:29.33,Default,,0,0,0,,- Oh, my God.\N- It's impossible.
+Dialogue: 0,1:07:29.46,1:07:31.43,Default,,0,0,0,,- He's still alive.\N- No, no, no!
+Dialogue: 0,1:07:31.56,1:07:33.10,Default,,0,0,0,,No, no, no!
+Dialogue: 0,1:08:10.10,1:08:12.74,Default,,0,0,0,,- Leon.\N- Angela.
+Dialogue: 0,1:08:13.80,1:08:16.84,Default,,0,0,0,,{\i1}- Incineration in two minutes.{\i0}\N- No!
+Dialogue: 0,1:08:17.17,1:08:20.28,Default,,0,0,0,,{\i1}- Incineration in two minutes.{\i0}\N- No!
+Dialogue: 0,1:08:24.15,1:08:25.58,Default,,0,0,0,,Run.
+Dialogue: 0,1:08:25.72,1:08:29.62,Default,,0,0,0,,- What?\N- Run!
+Dialogue: 0,1:08:56.58,1:08:59.65,Default,,0,0,0,,{\i1}Incineration in 60 seconds.{\i0}
+Dialogue: 0,1:08:59.78,1:09:03.59,Default,,0,0,0,,{\i1}Incineration in 60 seconds.{\i0}
+Dialogue: 0,1:09:22.24,1:09:24.71,Default,,0,0,0,,It wants you because of\Nyour blood connection.
+Dialogue: 0,1:09:24.84,1:09:27.58,Default,,0,0,0,,It sees you as a breeding tool.
+Dialogue: 0,1:09:28.65,1:09:31.32,Default,,0,0,0,,That thing isn't\Nyour brother anymore.
+Dialogue: 0,1:09:31.45,1:09:33.25,Default,,0,0,0,,Curtis is dead.
+Dialogue: 0,1:09:37.49,1:09:40.56,Default,,0,0,0,,{\i1}Incineration in 30 seconds.{\i0}
+Dialogue: 0,1:09:40.69,1:09:41.73,Default,,0,0,0,,Come on.
+Dialogue: 0,1:09:47.30,1:09:51.20,Default,,0,0,0,,{\i1}Twenty. Nineteen.\NEighteen. Seventeen.{\i0}
+Dialogue: 0,1:09:51.34,1:09:56.34,Default,,0,0,0,,{\i1}Sixteen. Fifteen. Fourteen.\NThirteen. Twelve.{\i0}
+Dialogue: 0,1:09:56.47,1:10:00.41,Default,,0,0,0,,{\i1}Eleven. Ten. Nine. Eight.{\i0}
+Dialogue: 0,1:10:00.54,1:10:04.22,Default,,0,0,0,,{\i1}Seven. Six. Five. Four.{\i0}
+Dialogue: 0,1:10:04.35,1:10:06.75,Default,,0,0,0,,{\i1}Three. Two. One.{\i0}
+Dialogue: 0,1:11:13.75,1:11:15.89,Default,,0,0,0,,Oh, shit.\NNow what's gonna happen?
+Dialogue: 0,1:12:35.00,1:12:37.50,Default,,0,0,0,,No. No, no.
+Dialogue: 0,1:12:47.04,1:12:51.12,Default,,0,0,0,,{\i1}Level 4 submerge system\Nwill engage soon.{\i0}
+Dialogue: 0,1:12:51.62,1:12:56.05,Default,,0,0,0,,{\i1}Level 4 submerge system\Nwill engage soon.{\i0}
+Dialogue: 0,1:13:05.80,1:13:07.83,Default,,0,0,0,,We need to go up.
+Dialogue: 0,1:13:11.44,1:13:13.70,Default,,0,0,0,,Disable the system.
+Dialogue: 0,1:13:13.84,1:13:16.71,Default,,0,0,0,,There's gotta be a way.
+Dialogue: 0,1:13:29.75,1:13:32.19,Default,,0,0,0,,I know what Leon would do.
+Dialogue: 0,1:13:35.83,1:13:37.06,Default,,0,0,0,,Right.
+Dialogue: 0,1:13:44.10,1:13:45.47,Default,,0,0,0,,There.
+Dialogue: 0,1:14:15.57,1:14:16.60,Default,,0,0,0,,Come on.
+Dialogue: 0,1:14:38.92,1:14:39.96,Default,,0,0,0,,{\i1}Warning:{\i0}
+Dialogue: 0,1:14:40.09,1:14:44.16,Default,,0,0,0,,{\i1}Level 4 submerge system\Nwill engage soon.{\i0}
+Dialogue: 0,1:14:44.50,1:14:48.27,Default,,0,0,0,,{\i1}Level 4 submerge system\Nwill engage soon.{\i0}
+Dialogue: 0,1:14:48.60,1:14:53.50,Default,,0,0,0,,{\i1}Twelve. Eleven. Ten. Nine. Eight.{\i0}
+Dialogue: 0,1:14:53.64,1:14:57.64,Default,,0,0,0,,{\i1}Seven. Six. Five. Four.{\i0}
+Dialogue: 0,1:14:57.77,1:15:00.91,Default,,0,0,0,,{\i1}Three. Two. One.{\i0}
+Dialogue: 0,1:15:37.92,1:15:41.75,Default,,0,0,0,,{\i1}Level 1 submerge system\Nwill engage soon.{\i0}
+Dialogue: 0,1:15:41.89,1:15:46.82,Default,,0,0,0,,{\i1}Ten. Nine. Eight. Seven. Six.{\i0}
+Dialogue: 0,1:15:46.96,1:15:52.63,Default,,0,0,0,,{\i1}Five. Four. Three. Two. One.{\i0}
+Dialogue: 0,1:16:31.13,1:16:33.04,Default,,0,0,0,,Curtis.
+Dialogue: 0,1:16:33.67,1:16:34.97,Default,,0,0,0,,Run.
+Dialogue: 0,1:16:36.71,1:16:39.14,Default,,0,0,0,,No. No.
+Dialogue: 0,1:16:39.28,1:16:41.35,Default,,0,0,0,,I don't wanna hurt you.
+Dialogue: 0,1:16:41.68,1:16:42.85,Default,,0,0,0,,Please.
+Dialogue: 0,1:16:42.98,1:16:44.38,Default,,0,0,0,,No.
+Dialogue: 0,1:16:47.72,1:16:50.75,Default,,0,0,0,,All right, Curtis.
+Dialogue: 0,1:16:52.22,1:16:54.86,Default,,0,0,0,,Let's finish this.
+Dialogue: 0,1:16:59.63,1:17:04.70,Default,,0,0,0,,{\i1}Warning: Level 0 submerge system\Nwill engage soon.{\i0}
+Dialogue: 0,1:17:04.84,1:17:08.77,Default,,0,0,0,,{\i1}Ten. Nine. Eight. Seven.{\i0}
+Dialogue: 0,1:17:08.91,1:17:12.14,Default,,0,0,0,,{\i1}Six. Five. Four.{\i0}
+Dialogue: 0,1:17:12.28,1:17:14.71,Default,,0,0,0,,{\i1}Three. Two. One.{\i0}
+Dialogue: 0,1:17:20.18,1:17:23.42,Default,,0,0,0,,After the system verifies\Nthere's no more virus in here...
+Dialogue: 0,1:17:23.75,1:17:25.32,Default,,0,0,0,,...the hole will close.
+Dialogue: 0,1:17:57.99,1:17:59.69,Default,,0,0,0,,Let me go.
+Dialogue: 0,1:18:01.96,1:18:04.96,Default,,0,0,0,,Let go of me, damn it,\Nor you'll fall too.
+Dialogue: 0,1:18:05.10,1:18:07.70,Default,,0,0,0,,You can't die.\NYou have to destroy these viruses.
+Dialogue: 0,1:18:10.10,1:18:13.10,Default,,0,0,0,,Please, Leon, don't try to save me.
+Dialogue: 0,1:18:13.24,1:18:17.31,Default,,0,0,0,,If you don't try to save one life,\Nyou'll never save any.
+Dialogue: 0,1:18:24.05,1:18:27.88,Default,,0,0,0,,Isn't that right, Curtis?
+Dialogue: 0,1:20:19.00,1:20:20.83,Default,,0,0,0,,Are you okay?
+Dialogue: 0,1:21:59.00,1:22:01.67,Default,,0,0,0,,It recorded.
+Dialogue: 0,1:22:36.10,1:22:37.63,Default,,0,0,0,,Where's Frederic?
+Dialogue: 0,1:22:37.97,1:22:41.14,Default,,0,0,0,,Dead. No vaccine data, no nothing.
+Dialogue: 0,1:22:41.27,1:22:43.21,Default,,0,0,0,,The same as Raccoon City.
+Dialogue: 0,1:22:43.61,1:22:44.74,Default,,0,0,0,,What?
+Dialogue: 0,1:22:45.54,1:22:46.58,Default,,0,0,0,,Frederic said it.
+Dialogue: 0,1:22:46.71,1:22:49.01,Default,,0,0,0,,You couldn't convince countries\Nto invest...
+Dialogue: 0,1:22:49.15,1:22:52.12,Default,,0,0,0,,...in the development of the\Ninsufficiently researched G-virus.
+Dialogue: 0,1:22:52.25,1:22:54.25,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,1:22:54.38,1:22:58.25,Default,,0,0,0,,At first, I didn't suspect you were\Nconnected with this terrorism.
+Dialogue: 0,1:22:58.39,1:23:02.53,Default,,0,0,0,,If for no other reason than you were\Nin the airport when the event occurred.
+Dialogue: 0,1:23:03.63,1:23:06.40,Default,,0,0,0,,But you had a motive\Nfor causing all this.
+Dialogue: 0,1:23:06.53,1:23:08.20,Default,,0,0,0,,Stocks.
+Dialogue: 0,1:23:09.23,1:23:12.74,Default,,0,0,0,,WilPharma stock tanked\Nbecause of our accusations.
+Dialogue: 0,1:23:13.07,1:23:15.21,Default,,0,0,0,,You were afraid that the situation...
+Dialogue: 0,1:23:15.34,1:23:18.24,Default,,0,0,0,,...would turn out the same\Nas it did for Umbrella Corporation.
+Dialogue: 0,1:23:18.38,1:23:21.01,Default,,0,0,0,,So you needed an excuse\Nto use the vaccine.
+Dialogue: 0,1:23:21.14,1:23:23.11,Default,,0,0,0,,Now, wait a minute.
+Dialogue: 0,1:23:23.25,1:23:25.18,Default,,0,0,0,,Yes, I'm a stockholder.
+Dialogue: 0,1:23:25.32,1:23:29.35,Default,,0,0,0,,And WilPharma should regain\Nthe public's faith after this incident.
+Dialogue: 0,1:23:29.49,1:23:33.76,Default,,0,0,0,,But there's no way in hell I would\Nsupport terrorism to ensure that.
+Dialogue: 0,1:23:34.09,1:23:37.56,Default,,0,0,0,,First of all, what is the G-virus?\NI've never even heard of it.
+Dialogue: 0,1:23:37.69,1:23:41.30,Default,,0,0,0,,I know you ordered Frederic\Nto dispose of the G-virus...
+Dialogue: 0,1:23:41.43,1:23:42.57,Default,,0,0,0,,...when you called him.
+Dialogue: 0,1:23:42.70,1:23:45.04,Default,,0,0,0,,I told him\Nnot to show you anything more...
+Dialogue: 0,1:23:45.17,1:23:47.57,Default,,0,0,0,,...than you needed to see,\Nthat was it.
+Dialogue: 0,1:23:47.70,1:23:49.51,Default,,0,0,0,,I doubt he knows anything.
+Dialogue: 0,1:23:50.04,1:23:51.17,Default,,0,0,0,,Leon.
+Dialogue: 0,1:23:51.31,1:23:53.38,Default,,0,0,0,,General Grande's\Ncommunication man talked.
+Dialogue: 0,1:23:53.51,1:23:58.11,Default,,0,0,0,,It seems that all of us, the senator\Nincluded, were fooled by him.
+Dialogue: 0,1:23:58.25,1:24:01.12,Default,,0,0,0,,Who are you talking about?
+Dialogue: 0,1:24:09.63,1:24:12.56,Default,,0,0,0,,- Frederic? Where are you?\N{\i1}- In Level 4.{\i0}
+Dialogue: 0,1:24:12.70,1:24:15.07,Default,,0,0,0,,Why? You said you were\Ngoing to the server room.
+Dialogue: 0,1:24:15.20,1:24:17.70,Default,,0,0,0,,{\i1}I saw someone suspicious\Non my way there and followed him.{\i0}
+Dialogue: 0,1:24:17.83,1:24:19.07,Default,,0,0,0,,{\i1}You need to get out.{\i0}
+Dialogue: 0,1:24:19.20,1:24:21.54,Default,,0,0,0,,{\i1}There's a time bomb here.\NIt's too late to stop it.{\i0}
+Dialogue: 0,1:24:27.18,1:24:30.35,Default,,0,0,0,,{\i1}We'll have another biohazard\Nif this thing--{\i0}
+Dialogue: 0,1:24:33.75,1:24:36.09,Default,,0,0,0,,It can't be.
+Dialogue: 0,1:24:38.42,1:24:40.09,Default,,0,0,0,,It's me.
+Dialogue: 0,1:24:40.22,1:24:42.23,Default,,0,0,0,,What do you think?
+Dialogue: 0,1:24:42.36,1:24:45.83,Default,,0,0,0,,Yes, per your request.
+Dialogue: 0,1:24:47.60,1:24:49.50,Default,,0,0,0,,As of now, General Grande...
+Dialogue: 0,1:24:49.63,1:24:51.40,Default,,0,0,0,,...only you will be in possession...
+Dialogue: 0,1:24:51.53,1:24:55.11,Default,,0,0,0,,...of a set\Nof the T-virus and the T-vaccine.
+Dialogue: 0,1:24:55.24,1:24:58.37,Default,,0,0,0,,Nothing would offer greater\Nadvantage when negotiating...
+Dialogue: 0,1:24:58.51,1:25:03.25,Default,,0,0,0,,...with a country that wants to keep\Nthe existence of this virus a secret.
+Dialogue: 0,1:25:10.82,1:25:12.82,Default,,0,0,0,,You needn't worry.
+Dialogue: 0,1:25:13.16,1:25:15.66,Default,,0,0,0,,I've anticipated everything\Ndown to the last detail...
+Dialogue: 0,1:25:15.79,1:25:19.26,Default,,0,0,0,,...including my own\Nescape arrangements.
+Dialogue: 0,1:25:20.76,1:25:22.27,Default,,0,0,0,,Don't forget...
+Dialogue: 0,1:25:22.40,1:25:26.47,Default,,0,0,0,,...you owe me extra money\Nfor the data on the G-virus.
+Dialogue: 0,1:25:27.40,1:25:29.21,Default,,0,0,0,,And one last thing:
+Dialogue: 0,1:25:29.34,1:25:30.81,Default,,0,0,0,,As a friend...
+Dialogue: 0,1:25:31.14,1:25:34.58,Default,,0,0,0,,...heed my advice\Nand forget about G.
+Dialogue: 0,1:25:34.71,1:25:38.88,Default,,0,0,0,,The stuff is wickedly volatile,\Nand it can't be controlled.
+Dialogue: 0,1:25:45.76,1:25:48.59,Default,,0,0,0,,Right on time.
+Dialogue: 0,1:25:58.67,1:26:00.57,Default,,0,0,0,,You were supposed to come alone.
+Dialogue: 0,1:26:00.70,1:26:03.77,Default,,0,0,0,,I just wanted to see your face\None more time.
+Dialogue: 0,1:26:07.44,1:26:09.31,Default,,0,0,0,,Don't move.
+Dialogue: 0,1:26:09.45,1:26:12.18,Default,,0,0,0,,I have the last of the vaccine,\Nand the development data.
+Dialogue: 0,1:26:12.32,1:26:14.72,Default,,0,0,0,,This is all that remains\Nin the entire world.
+Dialogue: 0,1:26:14.85,1:26:16.72,Default,,0,0,0,,The rest is gone.
+Dialogue: 0,1:26:19.92,1:26:22.46,Default,,0,0,0,,Yes, that's right.
+Dialogue: 0,1:26:22.59,1:26:25.63,Default,,0,0,0,,You two can appreciate the situation\Nbetter than anyone...
+Dialogue: 0,1:26:25.76,1:26:31.33,Default,,0,0,0,,...after your up-close-and-personal\Nexperiences with virus victims.
+Dialogue: 0,1:26:31.57,1:26:34.80,Default,,0,0,0,,Mankind will need this.
+Dialogue: 0,1:26:44.68,1:26:47.48,Default,,0,0,0,,Wait. Please. Don't shoot me.\NLet's talk.
+Dialogue: 0,1:26:47.95,1:26:50.65,Default,,0,0,0,,You're a smart woman,\Nand smart women like money.
+Dialogue: 0,1:26:50.79,1:26:54.42,Default,,0,0,0,,I can make you rich.\NWe'll split everything 50-50.
+Dialogue: 0,1:26:54.56,1:26:57.76,Default,,0,0,0,,I meant 70-30. I'm happy with 30.
+Dialogue: 0,1:26:57.89,1:27:00.00,Default,,0,0,0,,Please. Please, take it all.
+Dialogue: 0,1:27:00.33,1:27:05.00,Default,,0,0,0,,Don't-- Don't kill me.\NI'm begging you. Please, no.
+Dialogue: 0,1:27:07.37,1:27:11.24,Default,,0,0,0,,You're too pathetic to kill.
+Dialogue: 0,1:27:20.55,1:27:22.39,Default,,0,0,0,,- All units, move in.\N- Yes, sir.
+Dialogue: 0,1:27:22.52,1:27:24.72,Default,,0,0,0,,Suspect has been apprehended\Nand is in custody.
+Dialogue: 0,1:28:08.83,1:28:11.53,Default,,0,0,0,,Frederic confessed everything.
+Dialogue: 0,1:28:14.30,1:28:18.47,Default,,0,0,0,,He was also the one that provided\Nthe T-virus to the terrorists in India.
+Dialogue: 0,1:28:18.61,1:28:21.91,Default,,0,0,0,,He even acted\Nas the black-market broker.
+Dialogue: 0,1:28:24.68,1:28:26.52,Default,,0,0,0,,He stole the T- and G-viruses...
+Dialogue: 0,1:28:26.65,1:28:29.62,Default,,0,0,0,,...then escaped right before\Nthe Raccoon City disaster.
+Dialogue: 0,1:28:29.75,1:28:34.09,Default,,0,0,0,,But Frederic decided he could\Nonly sell them as a set with a vaccine.
+Dialogue: 0,1:28:34.42,1:28:36.49,Default,,0,0,0,,So he erased his past...
+Dialogue: 0,1:28:36.63,1:28:38.43,Default,,0,0,0,,...found employment\Nat WilPharma...
+Dialogue: 0,1:28:38.56,1:28:42.80,Default,,0,0,0,,...and gained unrestricted access\Nto their research facilities.
+Dialogue: 0,1:28:43.07,1:28:45.90,Default,,0,0,0,,He had the luxury of searching\Nfor potential customers...
+Dialogue: 0,1:28:46.04,1:28:48.67,Default,,0,0,0,,...while manufacturing the vaccine.
+Dialogue: 0,1:28:49.41,1:28:52.01,Default,,0,0,0,,This is how he stumbled upon\NGeneral Grande.
+Dialogue: 0,1:28:52.34,1:28:54.44,Default,,0,0,0,,The terrorist incidents\Nwere demonstrations...
+Dialogue: 0,1:28:54.58,1:28:56.85,Default,,0,0,0,,...staged for\NGeneral Grande's benefit.
+Dialogue: 0,1:28:56.98,1:28:58.35,Default,,0,0,0,,Sort of a...
+Dialogue: 0,1:28:58.48,1:29:01.02,Default,,0,0,0,,...twisted sales pitch.
+Dialogue: 0,1:29:02.95,1:29:06.36,Default,,0,0,0,,And my brother\Nwas just a tool to them.
+Dialogue: 0,1:29:07.79,1:29:10.03,Default,,0,0,0,,He was used.
+Dialogue: 0,1:29:10.63,1:29:14.13,Default,,0,0,0,,This doesn't absolve Curtis\Nof what he did.
+Dialogue: 0,1:29:14.46,1:29:16.90,Default,,0,0,0,,But we share\Nsomething in common with him...
+Dialogue: 0,1:29:17.03,1:29:18.90,Default,,0,0,0,,...and that's his passionate desire...
+Dialogue: 0,1:29:19.04,1:29:22.74,Default,,0,0,0,,...to prevent any further tragedies\Nlike Raccoon City.
+Dialogue: 0,1:29:52.17,1:29:54.40,Default,,0,0,0,,I gotta go.
+Dialogue: 0,1:29:54.84,1:29:56.67,Default,,0,0,0,,All right.
+Dialogue: 0,1:29:57.84,1:29:59.81,Default,,0,0,0,,Catch you later.
+Dialogue: 0,1:30:05.78,1:30:07.72,Default,,0,0,0,,Leon.
+Dialogue: 0,1:30:11.42,1:30:14.99,Default,,0,0,0,,Let's go diving together again...
+Dialogue: 0,1:30:15.12,1:30:16.69,Default,,0,0,0,,...sometime.
+Dialogue: 0,1:30:17.53,1:30:19.13,Default,,0,0,0,,Love to.
+Dialogue: 0,1:30:31.84,1:30:34.51,Default,,0,0,0,,When did you two go diving?
+Dialogue: 0,1:30:34.88,1:30:36.08,Default,,0,0,0,,Don't worry about that.
+Dialogue: 0,1:30:36.21,1:30:39.05,Default,,0,0,0,,More importantly,\Nwhat are you up to?
+Dialogue: 0,1:30:39.18,1:30:41.22,Default,,0,0,0,,Need a lift?
+Dialogue: 0,1:30:41.88,1:30:44.72,Default,,0,0,0,,I have a limousine waiting.
+Dialogue: 0,1:30:44.85,1:30:46.19,Default,,0,0,0,,Claire.
+Dialogue: 0,1:30:50.13,1:30:52.46,Default,,0,0,0,,Next time\Nwe bump into each other...
+Dialogue: 0,1:30:52.60,1:30:54.46,Default,,0,0,0,,...let's hope it's some place...
+Dialogue: 0,1:30:54.60,1:30:57.50,Default,,0,0,0,,...a little more normal.
+Dialogue: 0,1:30:59.10,1:31:01.00,Default,,0,0,0,,Definitely.
+Dialogue: 0,1:31:02.07,1:31:04.21,Default,,0,0,0,,Until next time.
+Dialogue: 0,1:31:38.91,1:31:41.94,Default,,0,0,0,,{\i1}Senator Ron Davis\Nannounced his resignation...{\i0}
+Dialogue: 0,1:31:42.08,1:31:45.62,Default,,0,0,0,,{\i1}...after being accused of insider\Ntrading with WilPharma stock...{\i0}
+Dialogue: 0,1:31:45.75,1:31:49.19,Default,,0,0,0,,{\i1}...a company of which\Nhe is a major stockholder.{\i0}
+Dialogue: 0,1:31:52.96,1:31:54.96,Default,,0,0,0,,{\i1}Next, in international news:{\i0}
+Dialogue: 0,1:31:55.09,1:31:58.66,Default,,0,0,0,,{\i1}General Miguel Grande\Nhas suddenly decided to participate...{\i0}
+Dialogue: 0,1:31:58.79,1:32:00.93,Default,,0,0,0,,{\i1}...in a Central Asian\Ndisarmament conference.{\i0}
+Dialogue: 0,1:32:01.06,1:32:05.07,Default,,0,0,0,,{\i1}But the real motivation behind\Nhis participation is not yet known.{\i0}
+Dialogue: 0,1:32:05.20,1:32:08.97,Default,,0,0,0,,{\i1}Government sources seem to be\Noptimistic about the turnaround...{\i0}
+Dialogue: 0,1:32:09.11,1:32:12.14,Default,,0,0,0,,{\i1}...and say that it is to alleviate\Neconomic blockades...{\i0}
+Dialogue: 0,1:32:12.28,1:32:14.28,Default,,0,0,0,,{\i1}...while rumors state\Nthat it is because...{\i0}
+Dialogue: 0,1:32:14.61,1:32:18.21,Default,,0,0,0,,{\i1}...his ability to produce biological\Nweapons has been removed.{\i0}
+
+
