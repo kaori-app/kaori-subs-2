@@ -1,0 +1,563 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Main Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0018,1
+Style: Main Dialogue Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: Italics Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Main Title 1,Arial,28,&H00767678,&H000000FF,&H00000000,&H0064594A,-1,0,0,0,100,100,0,0,1,3,0,8,0300,0020,0055,1
+Style: Main Title 2,Arial,28,&H00767678,&H000000FF,&H00000000,&H0064594A,-1,0,0,0,100,100,0,0,1,3,0,2,0300,0020,0070,1
+Style: Episode Title,Arial,28,&H00FFFFFF,&H000000FF,&H0064594A,&H0064594A,-1,0,0,0,100,100,0,0,1,3,0,7,0070,0020,0230,1
+Style: Flashback Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00643200,&H00643200,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Flashback Italics Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00643200,&H00643200,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Black Signs,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0018,1
+Style: Preview Sign,Arial,24,&H004576AE,&H000000FF,&H0000006E,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0060,1
+Style: End Title,Arial,36,&H00251FD7,&H000000FF,&H00FFFFFF,&H00676777,-1,0,0,0,110,100,0,0,1,2,3,8,0020,0120,0040,1
+Style: End Title 2,Arial,18,&H004B8BB7,&H000000FF,&H00FFFFFF,&H003C2F8D,-1,0,0,0,100,100,0,0,1,2,2,8,0020,0120,0120,1
+Style: Next Episode,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0045,0060,0090,1
+Style: Days Later Sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0210,1
+Style: Italics Dialogue Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: sign_63_3_Missing_Missing_,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0028,0028,0195,1
+Style: sign_1615_30_A_Missing_Brown_,Arial,20,&H003D4B8B,&H000000FF,&H00B4DAEA,&H00000000,-1,0,0,0,100,100,0,7.66,1,3,0,8,0024,0380,0095,1
+Style: sign_5968_68_A_Missing_Title_,Arial,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0026,0380,0214,1
+Style: sign_5968_69_A_Missing_Title_,Arial,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0306,0110,0209,1
+Style: sign_6075_72_Another_Missing_,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0045,0300,0101,1
+Style: sign_6075_73_Another_Missing_,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0369,0037,0203,1
+Style: sign_6223_77_Oh__Look_It_s_An,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0278,0000,0211,1
+Style: sign_24457_329_Yukihira,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0066,0434,0025,1
+Style: sign_27599_374_It_s_a_Blue_Sign,Arial,20,&H00BA7A79,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0264,0216,0011,1
+Style: sign_30139_418_Shino_s_Tokyo__G,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0140,0140,0247,1
+Style: sign_31020_433_Challenge,Arial,24,&H00000000,&H000000FF,&H00F3F3ED,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0255,0255,0018,1
+Style: sign_31589_444_Shokugeki,Arial,20,&H004123C6,&H000000FF,&H00FEFDE6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0020,1
+Style: sign_31654_445_Start,Arial,20,&H004A3DBF,&H000000FF,&H00FBFEFD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0243,0345,0110,1
+Style: sign_33135_448_Online_Totsuki_S,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0390,0004,0022,1
+Style: sign_33962_456_Totsuki,Arial,20,&H009FABA3,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0289,0273,0015,1
+Style: sign_34611_463_Something,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0220,0200,0230,1
+Style: sign_30576_424_Stagiare_Complet,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0117,0117,0100,1
+Style: sign_31272_438_Missing_Second_Y,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0017,0341,0121,1
+Style: sign_9577_116_Megumi_Love,Arial,32,&H00FFFFFF,&H000000FF,&H00C459ED,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0205,0205,0018,1
+Style: sign_2494_37_We_rent_equipmen,Verdana,28,&H0031F2F1,&H000000FF,&H002415A0,&H002B1D43,-1,0,0,0,100,100,0,0,1,4,2,8,0030,0030,0020,1
+Style: sign_2494_38_Rods_____Bait___,Verdana,12,&H001E0C89,&H000000FF,&H00D9D3CC,&H002B1D43,-1,0,0,0,100,100,0,0,1,4,0,3,0030,0030,0020,1
+Style: sign_15825_204_Barrel_Baths,Georgia,17,&H00043C7A,&H000000FF,&H002A9EE8,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0020,1
+Style: sign_20077_263_The_Little_Red_R,Trebuchet MS,28,&H000061D4,&H000000FF,&H00FBFFF9,&H00000221,-1,0,0,0,100,100,0,0,1,4,2,2,0030,0030,0020,1
+Style: sign_20321_267_Meat_General,Times New Roman,24,&H000875BB,&H000000FF,&H00001A33,&H32FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0030,0030,0020,1
+Style: Disgusting Signs,Arial,34,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0040,0020,0120,1
+Style: sign_5981_60_Super_fun__,Trebuchet MS,24,&H00303330,&H000000FF,&H00ECEFEC,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0020,1
+Style: sign_5981_61_Momiji_Meet_and_,Trebuchet MS,24,&H00AA3741,&H000000FF,&H00ECEFEC,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,0030,0030,0020,1
+Style: sign_31411_460_With_Heart,Arial,20,&H00580079,&H000000FF,&H00D5D0D0,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0264,0264,0018,1
+Style: sign_1857_24_High_School_Divi,Times New Roman,14,&H00515754,&H000000FF,&H00FEFFFC,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0410,0030,0018,1
+Style: sign_1857_25_T_h_e___N_i_n_t_,Times New Roman,16,&H00D24998,&H000000FF,&H00F8FDFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0265,0360,0065,1
+Style: sign_1857_26_E_i_z_a_n___E_t_,Times New Roman,16,&H00505455,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0140,0485,0040,1
+Style: sign_1892_27_High_School_Divi,Times New Roman,16,&H002E394A,&H000000FF,&H00F1FAFB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0065,0300,0086,1
+Style: sign_1892_28_T_h_e___E_i_g_h_,Times New Roman,16,&H00DC489A,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0485,0140,0035,1
+Style: sign_1892_29_K_u_g_a___T_e_r_,Times New Roman,22,&H003A3F39,&H000000FF,&H00FAFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0355,0275,0025,1
+Style: sign_1927_30_High_School_Divi,Times New Roman,14,&H00565C60,&H000000FF,&H00F6FEFD,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0370,0030,0090,1
+Style: sign_1927_31_T_h_e___S_e_v_e_,Times New Roman,16,&H00E2238C,&H000000FF,&H00F9FFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0315,0315,0040,1
+Style: sign_1927_32_I_s_s_h_i_k_i___,Times New Roman,12,&H00252211,&H000000FF,&H00A49D7B,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0180,0445,0075,1
+Style: sign_1962_33_High_School_Divi,Times New Roman,14,&H00545958,&H000000FF,&H00F8FFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0085,0350,0090,1
+Style: sign_1962_34_T_h_e___S_i_x_t_,Times New Roman,18,&H00DC499D,&H000000FF,&H00FCFFFD,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0455,0175,0055,1
+Style: sign_1962_35__K_i_n_o_k_u_n_i,Times New Roman,18,&H00535857,&H000000FF,&H00F8FFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0290,0320,0030,1
+Style: sign_1997_36_High_School_Divi,Times New Roman,14,&H002D251B,&H000000FF,&H00F3FFFC,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0365,0030,0100,1
+Style: sign_1997_37_T_h_e___F_i_f_t_,Times New Roman,16,&H00DC44A5,&H000000FF,&H00FAFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0285,0340,0030,1
+Style: sign_1997_38_S_a_i_t_o___S_o_,Times New Roman,20,&H00434343,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0142,0481,0084,1
+Style: sign_2032_39_High_School_Divi,Times New Roman,14,&H006A6A6A,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0380,0030,0018,1
+Style: sign_2032_40_T_h_e___F_o_u_r_,Times New Roman,12,&H00DC44A5,&H000000FF,&H00FAFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0465,0165,0110,1
+Style: sign_2032_41_A_k_a_g_a_n_e_k_,Times New Roman,20,&H00575A59,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0150,0470,0045,1
+Style: sign_2032_42_Momo,Times New Roman,30,&H004D514C,&H000000FF,&H00D6D9FF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0201,0400,0175,1
+Style: sign_2067_43_High_School_Divi,Times New Roman,14,&H003E484E,&H000000FF,&H00F5FBFD,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0055,0365,0018,1
+Style: sign_2067_44_The_Third_Seat,Times New Roman,30,&H00D744A1,&H000000FF,&H00F8FFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0275,0030,0018,1
+Style: sign_2067_45_Megishima_Tosuke,Times New Roman,30,&H00424746,&H000000FF,&H00F6FAFB,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0130,0030,0110,1
+Style: sign_2102_46_High_School_Divi,Times New Roman,14,&H000D0720,&H000000FF,&H00D8F2FD,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0380,0030,0085,1
+Style: sign_2102_47_T_h_e___S_e_c_o_,Times New Roman,14,&H00A02846,&H000000FF,&H00CDE5F7,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0275,0350,0037,1
+Style: sign_2102_48_K_o_b_a_y_a_s_h_,Times New Roman,16,&H002C202A,&H000000FF,&H009E72E6,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0150,0465,0040,1
+Style: sign_2130_49_H_i_g_h___S_c_h_,Times New Roman,12,&H000D0720,&H000000FF,&H00D8F2FD,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0118,0510,0058,1
+Style: sign_2130_49_High_School_Divi,Times New Roman,20,&H0056545A,&H000000FF,&H00FEFEFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0105,0030,0060,1
+Style: sign_2166_50_T_h_e___F_i_r_s_,Times New Roman,18,&H00D949A1,&H000000FF,&H00FDFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0419,0210,0034,1
+Style: sign_2172_51_Tsukasa,Times New Roman,30,&H00525658,&H000000FF,&H00F6FDFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0050,0225,0018,1
+Style: sign_2178_52_Eishi,Times New Roman,30,&H00211F17,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,0060,0225,0125,1
+Style: sign_18575_266_Momiji_Meet_and_,Georgia,40,&H00343631,&H000000FF,&H00F3F6F3,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0020,1
+Style: sign_19363_282_Sigh___,Comic Sans MS,40,&H00D466B3,&H000000FF,&H00F3F6F3,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0020,1
+Style: sign_34621_499_Totsuki,Times New Roman,22,&H006EF0EB,&H000000FF,&H00133943,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0030,0030,0020,1
+Style: sign_34861_462_First_Seat,Times New Roman,14,&H00000000,&H000000FF,&H00133943,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.81,0:00:08.77,Signs,Blamo,0000,0000,0000,,{\an2\fs15\fad(921,973)}All rights for this production are reserved to the copyright holder, and distribution \Nis permitted only to its intended audience. Unauthorized reproduction, screening, \Ndisplay, or modification of this program's content is strictly prohibited \Nby law, and violation is grounds for criminal and civil prosecution.
+Dialogue: 0,0:00:10.00,0:00:12.01,Signs,Sign,0000,0000,0000,,{\c&HF8FFF7&\an7\bord0\pos(61,108)}Second Plate
+Dialogue: 0,0:00:10.00,0:00:12.01,Signs,Sign,0000,0000,0000,,{\c&HF8FFF7&\an1\bord0\pos(305,265)}Seconds 2
+Dialogue: 0,0:00:12.01,0:00:15.51,sign_30576_424_Stagiare_Complet,Sign,0000,0000,0000,,{\an2\pos(320,122)\blur4\fnTimes New Roman\fs38\3c&H000000&\3a&H32&\fad(480,480)}Stagiaire Schedule\NFully Completed
+Dialogue: 0,0:00:15.51,0:00:17.47,Main Dialogue,Megu,0000,0000,0000,,We're back!
+Dialogue: 0,0:00:17.47,0:00:18.47,sign_31589_444_Shokugeki,Sign,0000,0000,0000,,{\pos(320,20)\c&H484B3B&\3c&HE5E1E7&}Challenge\N Shokugeki\N Begin\N Yukihira Soma
+Dialogue: 0,0:00:34.14,0:00:35.15,Main Dialogue,Soma,0000,0000,0000,,Glad you liked it.
+Dialogue: 0,0:00:38.17,0:00:39.26,Main Dialogue,Soma,0000,0000,0000,,So, hey...
+Dialogue: 0,0:00:39.26,0:00:43.91,Main Dialogue,Soma,0000,0000,0000,,Are any of you guys out there the ones \Nwho sent me the challenge letters?
+Dialogue: 0,0:00:41.70,0:00:43.91,sign_31589_444_Shokugeki,Sign,0000,0000,0000,,{\pos(320,20)\c&H484B3B&\3c&HE5E1E7&}Challenge
+Dialogue: 0,0:00:43.91,0:00:45.45,Main Dialogue,Girl,0000,0000,0000,,Me.
+Dialogue: 0,0:00:45.45,0:00:46.37,Main Dialogue,Guy,0000,0000,0000,,Me, too.
+Dialogue: 0,0:00:46.37,0:00:47.88,Main Dialogue,Soma,0000,0000,0000,,Whoa, there're two of ya.
+Dialogue: 0,0:00:47.88,0:00:48.79,Main Dialogue,Soma,0000,0000,0000,,Sweet.
+Dialogue: 0,0:00:49.07,0:00:51.65,Main Dialogue,Soma,0000,0000,0000,,Perfect timing. Why don't we do it now?
+Dialogue: 0,0:00:52.35,0:00:53.80,Main Dialogue,Soma,0000,0000,0000,,You guys don't mind, right?
+Dialogue: 0,0:00:53.80,0:00:55.30,Main Dialogue,Niku,0000,0000,0000,,Hey, don't tell me...
+Dialogue: 0,0:00:55.67,0:00:56.76,Main Dialogue,Soma,0000,0000,0000,,Well?
+Dialogue: 0,0:00:56.76,0:00:59.14,Main Dialogue,Girl,0000,0000,0000,,My, aren't you a lively one.
+Dialogue: 0,0:00:59.42,0:01:01.43,Main Dialogue,Guy,0000,0000,0000,,Bring me my knife.
+Dialogue: 0,0:01:01.43,0:01:01.81,Main Dialogue,Guy,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:01:01.81,0:01:02.31,sign_31589_444_Shokugeki,Sign,0000,0000,0000,,Shokugeki
+Dialogue: 0,0:01:02.31,0:01:03.18,sign_31589_444_Shokugeki,Sign,0000,0000,0000,,Begin
+Dialogue: 0,0:01:03.18,0:01:04.84,Main Dialogue,Niku,0000,0000,0000,,He's doing multiple Shokugekis in a row?!
+Dialogue: 0,0:01:04.84,0:01:05.89,Default,Megu,0000,0000,0000,,What?!
+Dialogue: 0,0:01:08.47,0:01:09.56,Default,Guy,0000,0000,0000,,He's so fast!
+Dialogue: 0,0:01:11.23,0:01:13.23,Default,Girl,0000,0000,0000,,What is this rich aroma?
+Dialogue: 0,0:01:13.23,0:01:15.09,Default,Niku,0000,0000,0000,,He made two dishes at once?
+Dialogue: 0,0:01:15.09,0:01:16.07,Default,Megu,0000,0000,0000,,Wow...
+Dialogue: 0,0:01:16.47,0:01:18.71,Default,Soma,0000,0000,0000,,Well, dig in.
+Dialogue: 0,0:01:18.71,0:01:20.87,Default,Both,0000,0000,0000,,They look so good...
+Dialogue: 0,0:01:24.01,0:01:25.00,Default,Soma,0000,0000,0000,,Glad you liked it!
+Dialogue: 0,0:01:25.00,0:01:27.21,sign_31589_444_Shokugeki,Sign,0000,0000,0000,,{\3c&H463C46&}Yukihira Soma
+Dialogue: 0,0:01:27.46,0:01:28.39,Main Dialogue,Ryoko,0000,0000,0000,,Megumi!
+Dialogue: 0,0:01:28.39,0:01:29.73,Main Dialogue,Buns,0000,0000,0000,,Did Yukihira win?
+Dialogue: 0,0:01:29.73,0:01:30.33,Main Dialogue,Megu,0000,0000,0000,,Oh.
+Dialogue: 0,0:01:30.69,0:01:32.96,Main Dialogue,Megu,0000,0000,0000,,Yes. It was over before we knew it.
+Dialogue: 0,0:01:33.26,0:01:36.42,Main Dialogue,Soma,0000,0000,0000,,I guess I'll give the rest to \NFumio-san to enjoy with her drinks.
+Dialogue: 0,0:01:36.71,0:01:38.18,Main Dialogue,Soma,0000,0000,0000,,Or, well, I'm sure someone will eat it.
+Dialogue: 0,0:01:38.18,0:01:40.45,Main Dialogue,Rindo,0000,0000,0000,,Hey, that smells great!
+Dialogue: 0,0:01:40.45,0:01:40.80,Main Dialogue,Soma,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:41.71,0:01:45.02,Main Dialogue,Rindo,0000,0000,0000,,Hey, this is awesome.
+Dialogue: 0,0:01:45.29,0:01:47.94,Italics Dialogue,Soma,0000,0000,0000,,Who is this? I don't think \NI've seen her before.
+Dialogue: 0,0:01:47.94,0:01:50.36,Italics Dialogue,Soma,0000,0000,0000,,Is she a second-year? Maybe a third-year...
+Dialogue: 0,0:01:50.36,0:01:53.48,Main Dialogue,Rindo,0000,0000,0000,,Oh, my bad. It looked so good, \NI couldn't help myself.
+Dialogue: 0,0:01:53.72,0:01:55.40,Main Dialogue,Soma,0000,0000,0000,,No, it's fine...
+Dialogue: 0,0:01:56.99,0:02:00.12,Main Dialogue,Rindo,0000,0000,0000,,Thanks, Yukihira Soma!
+Dialogue: 0,0:02:00.12,0:02:01.92,Main Dialogue,Buns,0000,0000,0000,,He did three Shokugekis in a row?!
+Dialogue: 0,0:02:01.92,0:02:03.91,Main Dialogue,NIku,0000,0000,0000,,He even did two of them at once!
+Dialogue: 0,0:02:03.91,0:02:05.54,Main Dialogue,Ryoko,0000,0000,0000,,I guess that's not surprising...
+Dialogue: 0,0:02:06.50,0:02:09.37,Italics Dialogue,Megu,0000,0000,0000,,Huh? I guess Isshiki-senpai was here, too.
+Dialogue: 0,0:02:09.87,0:02:11.58,Italics Dialogue,Megu,0000,0000,0000,,Is he here with someone?
+Dialogue: 0,0:03:49.10,0:03:52.48,sign_30576_424_Stagiare_Complet,Sign,0000,0000,0000,,{\an2\blur4\fnTimes New Roman\fs21\3c&H000000&\fad(480,480)\pos(494,261)\c&HF4FFFB&}The Totsuki Elite Ten
+Dialogue: 0,0:03:49.10,0:03:52.48,sign_30576_424_Stagiare_Complet,Sign,0000,0000,0000,,{\an2\bord0\fnTimes New Roman\fs21\3c&H000000&\fad(480,480)\pos(494,261)\c&HF4FFFB&}The Totsuki Elite Ten
+Dialogue: 0,0:03:55.81,0:03:57.94,Main Dialogue,Gramps,0000,0000,0000,,I assume everyone is here.
+Dialogue: 0,0:03:58.69,0:04:00.82,Main Dialogue,Gramps,0000,0000,0000,,I'm getting straight to the point.
+Dialogue: 0,0:04:00.82,0:04:04.78,Main Dialogue,Gramps,0000,0000,0000,,Every year, the students conduct \Nthe Momiji Meet and Greet.
+Dialogue: 0,0:04:04.78,0:04:07.20,Main Dialogue,Gramps,0000,0000,0000,,And now, the flyer for that event...
+Dialogue: 0,0:04:07.20,0:04:09.37,Main Dialogue,Gramps,0000,0000,0000,,has been finished!
+Dialogue: 0,0:04:09.47,0:04:14.18,sign_5981_60_Super_fun__,Sign,0000,0000,0000,,{\frz17.99\move(210,75,210,-30)}Super fun!
+Dialogue: 0,0:04:09.47,0:04:15.12,sign_5981_61_Momiji_Meet_and_,Sign,0000,0000,0000,,{\move(345,115,345,-5)\fs13}Momiji Meet and Greet\N{\b0\c&H393D3A&\fs8} is happening\N Hosted by:\NTotsuki Tea House Culinary Academy\N Executive Committee
+Dialogue: 0,0:04:09.47,0:04:17.42,sign_5981_60_Super_fun__,Sign,0000,0000,0000,,{\fs8\an8\move(310,345,310,165)}Let's have fun!
+Dialogue: 0,0:04:09.47,0:04:17.42,sign_5981_60_Super_fun__,Sign,0000,0000,0000,,{\fs8\move(455,305,455,125)}Who are the\N Elite Ten, woof?
+Dialogue: 0,0:04:10.28,0:04:13.99,Main Dialogue,Gramps,0000,0000,0000,,I was in charge of the illustration \Nof this maple leaf right here.
+Dialogue: 0,0:04:13.99,0:04:17.44,Main Dialogue,Gramps,0000,0000,0000,,I'm rather pleased with how it \Ncame out. What do you think?
+Dialogue: 0,0:04:17.44,0:04:21.00,Main Dialogue,Guy,0000,0000,0000,,Yes. The colors are easy on \Nthe eye, and it's quite nice.
+Dialogue: 0,0:04:21.00,0:04:24.95,Main Dialogue,Guy,0000,0000,0000,,Personally, I would've \Npreferred a jazzier font.
+Dialogue: 0,0:04:24.95,0:04:29.55,Main Dialogue,Guy,0000,0000,0000,,We don't want to get too poppy, \Nor it'll have no dignity.
+Dialogue: 0,0:04:31.07,0:04:34.18,Main Dialogue,Gramps,0000,0000,0000,,This will be a very important \Nevent where those who will
+Dialogue: 0,0:04:34.18,0:04:37.73,Main Dialogue,Gramps,0000,0000,0000,,lead Totsuki in the future will be present.
+Dialogue: 0,0:04:37.73,0:04:41.48,Main Dialogue,Erina,0000,0000,0000,,"This Momiji Meet and Greet \Nis a long-standing tradition.
+Dialogue: 0,0:04:41.48,0:04:45.95,Main Dialogue,Erina,0000,0000,0000,,The highest-ranking first-years and \Nthe current members of the Elite Ten
+Dialogue: 0,0:04:46.30,0:04:48.53,Main Dialogue,Erina,0000,0000,0000,,will be meeting for the first time.
+Dialogue: 0,0:04:48.83,0:04:51.01,Main Dialogue,Erina,0000,0000,0000,,Please take this event seriously."
+Dialogue: 0,0:04:51.37,0:04:54.62,Main Dialogue,Erina,0000,0000,0000,,That's the message I received \Nfrom the director.
+Dialogue: 0,0:04:56.97,0:04:57.88,Main Dialogue,Niku,0000,0000,0000,,Wow.
+Dialogue: 0,0:04:57.88,0:05:00.17,Main Dialogue,Niku,0000,0000,0000,,That's some decent-looking saury.
+Dialogue: 0,0:05:00.17,0:05:02.01,Main Dialogue,Buns,0000,0000,0000,,I'm already drooling.
+Dialogue: 0,0:05:02.01,0:05:05.56,Main Dialogue,Megu,0000,0000,0000,,Apparently an acquaintance of \NFumio-san sent her a bunch.
+Dialogue: 0,0:05:05.56,0:05:08.26,Main Dialogue,Soma,0000,0000,0000,,All right. Order up!
+Dialogue: 0,0:05:08.26,0:05:10.99,Main Dialogue,Buns,0000,0000,0000,,Whoo! That smells tasty!
+Dialogue: 0,0:05:10.99,0:05:12.84,Main Dialogue,Ryoko,0000,0000,0000,,The char on them is so pretty.
+Dialogue: 0,0:05:12.84,0:05:14.12,Main Dialogue,Megu,0000,0000,0000,,Don't be shy, Mito-san.
+Dialogue: 0,0:05:14.12,0:05:15.14,Main Dialogue,Niku,0000,0000,0000,,S-Sure...
+Dialogue: 0,0:05:15.14,0:05:16.66,Main Dialogue,Guy,0000,0000,0000,,Don't mind if we do!
+Dialogue: 0,0:05:16.66,0:05:18.02,Main Dialogue,Guy,0000,0000,0000,,Woohoo!
+Dialogue: 0,0:05:18.02,0:05:19.66,Main Dialogue,All,0000,0000,0000,,Let's eat!
+Dialogue: 0,0:05:24.69,0:05:26.86,Italics Dialogue,Ryoko,0000,0000,0000,,So rich...
+Dialogue: 0,0:05:26.86,0:05:28.99,Italics Dialogue,Buns,0000,0000,0000,,So juicy...
+Dialogue: 0,0:05:28.99,0:05:32.24,Italics Dialogue,Megu,0000,0000,0000,,The umami only fresh saury can have!
+Dialogue: 0,0:05:32.24,0:05:35.47,Italics Dialogue,Niku,0000,0000,0000,,My boobs won't stop bouncing \Nfrom the intensity!
+Dialogue: 0,0:05:39.42,0:05:40.54,Main Dialogue,Soma,0000,0000,0000,,Oh, yeah.
+Dialogue: 0,0:05:40.54,0:05:42.67,Main Dialogue,Soma,0000,0000,0000,,That's saury with maple syrup.
+Dialogue: 0,0:05:42.67,0:05:44.67,Main Dialogue,Both,0000,0000,0000,,Stop ruining things!
+Dialogue: 0,0:05:46.38,0:05:48.15,Main Dialogue,Ryoko,0000,0000,0000,,You even have momiji oroshi.
+Dialogue: 0,0:05:48.15,0:05:49.09,Main Dialogue,Soma,0000,0000,0000,,Yup.
+Dialogue: 0,0:05:49.09,0:05:51.39,Main Dialogue,Soma,0000,0000,0000,,Help yourselves to as much as \Nyou'd like. There's also...
+Dialogue: 0,0:05:51.73,0:05:54.77,Main Dialogue,Soma,0000,0000,0000,,Chocolate sauce, condensed milk, \Nhabanero sauce, and ramune powder.
+Dialogue: 0,0:05:54.77,0:05:57.39,Main Dialogue,Buns,0000,0000,0000,,Right. We can get rid of these immediately.
+Dialogue: 0,0:05:57.71,0:06:01.73,Main Dialogue,Isshiki,0000,0000,0000,,I thought I smelled something tasty.\NI guess it's saury.
+Dialogue: 0,0:06:01.73,0:06:03.30,Main Dialogue,Soma,0000,0000,0000,,Isshiki-senpai!
+Dialogue: 0,0:06:03.86,0:06:06.77,Main Dialogue,Isshi,0000,0000,0000,,I'd like to talk to you, \NSoma-kun and Tadokoro-chan.
+Dialogue: 0,0:06:07.25,0:06:08.23,Main Dialogue,Isshi,0000,0000,0000,,You got a sec?
+Dialogue: 0,0:06:08.23,0:06:09.03,Main Dialogue,Megu,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:09.26,0:06:10.49,Main Dialogue,Megu,0000,0000,0000,,What?!
+Dialogue: 0,0:06:10.71,0:06:12.50,Main Dialogue,Megu,0000,0000,0000,,With the Elite Ten?!
+Dialogue: 0,0:06:12.50,0:06:14.27,Main Dialogue,Soma,0000,0000,0000,,The Momiji Meet and Greet?
+Dialogue: 0,0:06:14.27,0:06:14.95,Main Dialogue,Isshi,0000,0000,0000,,Yup.
+Dialogue: 0,0:06:15.21,0:06:19.62,Main Dialogue,Isshi,0000,0000,0000,,The current Elite Ten and the eight \Nfirst-years chosen for the elections
+Dialogue: 0,0:06:19.62,0:06:20.58,Main Dialogue,Isshi,0000,0000,0000,,have been invited.
+Dialogue: 0,0:06:20.58,0:06:25.81,Main Dialogue,Megu,0000,0000,0000,,Um... Is this like the training \Ncamp or Stagiaire where if we fail,
+Dialogue: 0,0:06:25.81,0:06:27.22,Main Dialogue,Megu,0000,0000,0000,,we get kicked out?
+Dialogue: 0,0:06:27.22,0:06:29.62,Main Dialogue,Isshi,0000,0000,0000,,It's not, Tadokoro-chan.
+Dialogue: 0,0:06:29.62,0:06:34.66,Main Dialogue,Isshi,0000,0000,0000,,The point of this is for you to meet the \Nupperclassmen and get to know them better.
+Dialogue: 0,0:06:34.66,0:06:37.81,Main Dialogue,Megu,0000,0000,0000,,So we're really just going to \Nadmire the autumn leaves?
+Dialogue: 0,0:06:38.22,0:06:40.65,Main Dialogue,Megu,0000,0000,0000,,But I'm not sure if I'll be \Nable to talk very well with
+Dialogue: 0,0:06:40.65,0:06:42.75,Main Dialogue,Megu,0000,0000,0000,,upperclassmen I'm meeting \Nfor the first time.
+Dialogue: 0,0:06:43.36,0:06:45.19,Main Dialogue,Isshi,0000,0000,0000,,Don't worry. You can take it easy.
+Dialogue: 0,0:06:45.19,0:06:47.49,Main Dialogue,Soma,0000,0000,0000,,We get to personally meet the Elite Ten...
+Dialogue: 0,0:06:47.49,0:06:49.40,Main Dialogue,Soma,0000,0000,0000,,Smirk...
+Dialogue: 0,0:06:49.40,0:06:50.90,Main Dialogue,Megu,0000,0000,0000,,S-S-S-Soma-kun?!
+Dialogue: 0,0:06:51.13,0:06:53.57,Main Dialogue,Megu,0000,0000,0000,,You've got sumthin' bad \Non yer mind, don't ya?
+Dialogue: 0,0:06:53.57,0:06:57.62,Main Dialogue,Soma,0000,0000,0000,,Well, I figured one of them might be \Nwilling to do a Shokugeki with me.
+Dialogue: 0,0:06:53.57,0:07:04.44,sign_31589_444_Shokugeki,Sign,0000,0000,0000,,Shokugeki
+Dialogue: 0,0:06:57.62,0:06:59.89,Main Dialogue,Megu,0000,0000,0000,,I knew it! You can't do that!
+Dialogue: 0,0:06:59.89,0:07:04.18,Main Dialogue,Soma,0000,0000,0000,,I'm just gonna ask. What's the harm in that?
+Dialogue: 0,0:07:04.18,0:07:06.29,Main Dialogue,Guy,0000,0000,0000,,You're willing to be kicked out if you lose?
+Dialogue: 0,0:07:06.29,0:07:07.47,Main Dialogue,Soma,0000,0000,0000,,Yeah, sure.
+Dialogue: 0,0:07:07.47,0:07:11.13,Main Dialogue,Megu,0000,0000,0000,,All I see is harm and more harm!
+Dialogue: 0,0:07:11.61,0:07:14.85,Main Dialogue,Soma,0000,0000,0000,,There are, like, six others \Nabove Isshiki-senpai, too.
+Dialogue: 0,0:07:15.07,0:07:17.11,Main Dialogue,Soma,0000,0000,0000,,I can't wait to see what they're like!
+Dialogue: 0,0:07:17.11,0:07:20.59,Main Dialogue,Megu,0000,0000,0000,,Oh, jeez! Soma-kun!
+Dialogue: 0,0:07:21.27,0:07:22.48,sign_5981_60_Super_fun__,Sign,0000,0000,0000,,{\move(120,10,120,45)\frz23.2\fax0.26}Super fun!
+Dialogue: 0,0:07:21.27,0:07:22.48,sign_5981_61_Momiji_Meet_and_,Sign,0000,0000,0000,,{\move(245,35,245,70)\fs13\frz10\fax0.26}Momiji Meet and Greet\N{\b0\c&H393D3A&\fs8}\h\his happening\N\h\h\hHosted by:\N\h\h\hTotsuki Tea House Culinary Academy\N\h\h\h\hExecutive Committee
+Dialogue: 0,0:07:21.27,0:07:22.48,sign_5981_60_Super_fun__,Sign,0000,0000,0000,,{\fs8\an8\move(310,185,310,220)\frz4.57\fax0.24}Let's have fun!
+Dialogue: 0,0:07:21.27,0:07:22.48,sign_5981_60_Super_fun__,Sign,0000,0000,0000,,{\move(490,205,490,240)\fs8\frz14.35\fax0.05}Who are the\N Elite Ten, woof?
+Dialogue: 0,0:07:47.17,0:07:51.98,Main Dialogue,Soma,0000,0000,0000,,Wow, we've got a great view of the \Nautumn leaves, huh, Tadokoro?
+Dialogue: 0,0:07:53.33,0:07:54.28,Main Dialogue,Soma,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:07:54.28,0:07:56.69,Main Dialogue,Megu,0000,0000,0000,,I'm starting to get nervous.
+Dialogue: 0,0:07:56.69,0:08:00.93,Main Dialogue,Megu,0000,0000,0000,,I'm not sure if I can talk to upperclassmen \NI'm meeting for the first time.
+Dialogue: 0,0:08:01.20,0:08:03.46,Main Dialogue,Ryo,0000,0000,0000,,Why are you sitting next to me?
+Dialogue: 0,0:08:03.46,0:08:04.69,Main Dialogue,Akira,0000,0000,0000,,That's my line.
+Dialogue: 0,0:08:05.09,0:08:09.12,Main Dialogue,Akira,0000,0000,0000,,I don't want to be next to those \Nwho placed second and third.
+Dialogue: 0,0:08:09.12,0:08:10.11,Main Dialogue,Ryo,0000,0000,0000,,What?!
+Dialogue: 0,0:08:10.81,0:08:14.48,Main Dialogue,Mima,0000,0000,0000,,You're not coming for revenge yet, Aldini?
+Dialogue: 0,0:08:14.48,0:08:18.33,Main Dialogue,Taku,0000,0000,0000,,You're so huge. You're making it \Nhard to admire the autumn leaves.
+Dialogue: 0,0:08:18.63,0:08:19.83,Italics Dialogue,Megu,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:08:20.16,0:08:22.15,Italics Dialogue,Megu,0000,0000,0000,,Before I even worry about the upperclassmen,
+Dialogue: 0,0:08:20.96,0:08:23.38,Main Dialogue Top,Alice,0000,0000,0000,,Oh, come on, Little Miss Secretary.
+Dialogue: 0,0:08:22.15,0:08:26.00,Italics Dialogue,Megu,0000,0000,0000,,the other first-years here \Ndon't even get along.
+Dialogue: 0,0:08:23.38,0:08:25.27,Main Dialogue Top,Hisa,0000,0000,0000,,Stop calling me that!
+Dialogue: 0,0:08:26.00,0:08:30.46,Main Dialogue,Taku,0000,0000,0000,,Yukihira, what's with your hair? \NIt's at an unruly length!
+Dialogue: 0,0:08:30.46,0:08:32.97,Main Dialogue,Soma,0000,0000,0000,,Oh, yeah. I guess I'll cut it soon.
+Dialogue: 0,0:08:33.29,0:08:37.21,Main Dialogue,Soma,0000,0000,0000,,I was so wrapped up with \NMaster Shinomiya's Stagiaire...
+Dialogue: 0,0:08:37.21,0:08:40.13,Main Dialogue,Taku,0000,0000,0000,,Chef Shinomiya? You mean SHINO's Tokyo?
+Dialogue: 0,0:08:40.13,0:08:40.72,Main Dialogue,Soma,0000,0000,0000,,Yup.
+Dialogue: 0,0:08:40.95,0:08:44.33,Main Dialogue,Taku,0000,0000,0000,,You continue to surpass my expectations.
+Dialogue: 0,0:08:44.33,0:08:47.48,Main Dialogue,Taku,0000,0000,0000,,To think you'd end up at the \Nrestaurant of a former first seat.
+Dialogue: 0,0:08:47.48,0:08:50.42,Main Dialogue,Taku,0000,0000,0000,,Excellent! I'm getting fired up, Yukihira!
+Dialogue: 0,0:08:50.42,0:08:53.14,Main Dialogue,Soma,0000,0000,0000,,Your hair style's pretty simple, Takumi.
+Dialogue: 0,0:08:53.83,0:08:57.78,Main Dialogue,Taku,0000,0000,0000,,Of course it is! I'm a chef! And chefs \Nshould always keep their hair shor—
+Dialogue: 0,0:08:57.78,0:08:59.56,Main Dialogue,Mima,0000,0000,0000,,Jeez, you're so rigid.
+Dialogue: 0,0:08:59.56,0:09:01.83,Main Dialogue,Mima,0000,0000,0000,,We're just here to admire \Nthe autumn leaves today.
+Dialogue: 0,0:09:01.83,0:09:05.63,Main Dialogue,Taku,0000,0000,0000,,Not only does your hair violate a chef's \Ndress code, but you're just sloppy!
+Dialogue: 0,0:09:05.63,0:09:07.04,Main Dialogue,Mima,0000,0000,0000,,Is that so?
+Dialogue: 0,0:09:07.04,0:09:10.58,Main Dialogue,Mima,0000,0000,0000,,Believe it or not, I spend \Na lot of time on my hair!
+Dialogue: 0,0:09:10.58,0:09:14.30,Main Dialogue,Soma,0000,0000,0000,,Man, your hair's silky smooth, Mimasaka!
+Dialogue: 0,0:09:14.30,0:09:14.81,Main Dialogue,Mima,0000,0000,0000,,Right?
+Dialogue: 0,0:09:14.81,0:09:16.17,Main Dialogue,Taku,0000,0000,0000,,Oh, knock it off!
+Dialogue: 0,0:09:16.79,0:09:18.01,Main Dialogue,Soma,0000,0000,0000,,Hey, Nakiri.
+Dialogue: 0,0:09:18.51,0:09:19.76,Main Dialogue,Soma,0000,0000,0000,,It's been a while.
+Dialogue: 0,0:09:21.04,0:09:23.67,Main Dialogue,Erina,0000,0000,0000,,I'd appreciate it if you didn't \Ntalk to me so casually.
+Dialogue: 0,0:09:23.67,0:09:25.09,Main Dialogue,Soma,0000,0000,0000,,By the way, Nakiri,
+Dialogue: 0,0:09:25.09,0:09:28.27,Main Dialogue,Soma,0000,0000,0000,,you're not sitting over there even \Nthough you're in the Elite Ten?
+Dialogue: 0,0:09:28.27,0:09:30.06,Main Dialogue,Erina,0000,0000,0000,,The purpose of this is for the first-years to
+Dialogue: 0,0:09:30.06,0:09:31.65,Main Dialogue,Erina,0000,0000,0000,,get to know their upperclassmen better,
+Dialogue: 0,0:09:31.65,0:09:33.90,Main Dialogue,Erina,0000,0000,0000,,which is why I'm also on this side.
+Dialogue: 0,0:09:33.90,0:09:36.53,Main Dialogue,Soma,0000,0000,0000,,Ah, I see.
+Dialogue: 0,0:09:36.77,0:09:41.16,Main Dialogue,Hisa,0000,0000,0000,,You're not going to thank him, Erina-sama? \NFor letting you borrow his manga.
+Dialogue: 0,0:09:41.52,0:09:45.00,Main Dialogue,Hisa,0000,0000,0000,,It's better if you don't \Nput off things like that.
+Dialogue: 0,0:09:45.00,0:09:49.19,Main Dialogue,Erina,0000,0000,0000,,W-Well, those books were payment \Nfor me since I tasted his dish,
+Dialogue: 0,0:09:45.00,0:09:55.13,sign_31411_460_With_Heart,Sign,0000,0000,0000,,With Heart
+Dialogue: 0,0:09:49.19,0:09:51.60,Main Dialogue,Erina,0000,0000,0000,,so I don't need to thank him!
+Dialogue: 0,0:09:51.60,0:09:53.29,Main Dialogue,Erina,0000,0000,0000,,Right, Yukihira-kun?
+Dialogue: 0,0:09:53.29,0:09:55.13,Main Dialogue,Soma,0000,0000,0000,,Uh, I guess so.
+Dialogue: 0,0:09:55.47,0:09:58.10,Main Dialogue,Soma,0000,0000,0000,,Also, I haven't seen you \Nin a while either, Arato.
+Dialogue: 0,0:09:58.10,0:09:59.05,Main Dialogue,Soma,0000,0000,0000,,You seem well.
+Dialogue: 0,0:09:59.42,0:10:01.43,Main Dialogue,Hisa,0000,0000,0000,,Yes, thank you.
+Dialogue: 0,0:10:01.43,0:10:05.60,Italics Dialogue,Erina,0000,0000,0000,,H-Huh? Hisako is acting \Nfriendly with Yukihira-kun?
+Dialogue: 0,0:10:06.48,0:10:11.61,Main Dialogue,Lady,0000,0000,0000,,The Totsuki Elite Ten have arrived.
+Dialogue: 0,0:10:14.07,0:10:16.74,Italics Dialogue,Soma,0000,0000,0000,,So they're the culinary \Nvirtuosos who stand out
+Dialogue: 0,0:10:17.13,0:10:19.20,Italics Dialogue,Soma,0000,0000,0000,,above all others at the pinnacle of Totsuki...
+Dialogue: 0,0:10:19.51,0:10:20.66,sign_1857_24_High_School_Divi,Sign 0118,0000,0000,0000,,High School Division, 2nd Year
+Dialogue: 0,0:10:19.51,0:10:20.66,sign_1857_25_T_h_e___N_i_n_t_,Sign 0118,0000,0000,0000,,T\Nh\Ne\N \NN\Ni\Nn\Nt\Nh\N \NS\Ne\Na\Nt
+Dialogue: 0,0:10:19.51,0:10:20.66,sign_1857_26_E_i_z_a_n___E_t_,Sign 0118,0000,0000,0000,,E\Ni\Nz\Na\Nn\N \NE\Nt\Ns\Nu\Ny\Na
+Dialogue: 0,0:10:20.97,0:10:22.12,sign_1892_27_High_School_Divi,Sign 0119,0000,0000,0000,,High School Division, 2nd Year
+Dialogue: 0,0:10:20.97,0:10:22.12,sign_1892_28_T_h_e___E_i_g_h_,Sign 0119,0000,0000,0000,,T\Nh\Ne\N \NE\Ni\Ng\Nh\Nt\Nh\N \NS\Ne\Na\Nt
+Dialogue: 0,0:10:20.97,0:10:22.12,sign_1892_29_K_u_g_a___T_e_r_,Sign 0119,0000,0000,0000,,K\Nu\Ng\Na\N \NT\Ne\Nr\Nu\Nn\No\Nr\Ni
+Dialogue: 0,0:10:22.43,0:10:23.58,sign_1927_30_High_School_Divi,SIgn 0121,0000,0000,0000,,High School Division, 2nd Year
+Dialogue: 0,0:10:22.43,0:10:23.58,sign_1927_31_T_h_e___S_e_v_e_,SIgn 0121,0000,0000,0000,,T\Nh\Ne\N \NS\Ne\Nv\Ne\Nn\Nt\Nh\N \N{\fs12}S\Ne\Na\Nt
+Dialogue: 0,0:10:22.43,0:10:23.58,sign_1927_32_I_s_s_h_i_k_i___,SIgn 0121,0000,0000,0000,,I\Ns\Ns\Nh\Ni\Nk\Ni\N \NS\Na\Nt\No\Ns\Nh\Ni
+Dialogue: 0,0:10:23.89,0:10:25.04,sign_1962_33_High_School_Divi,Sign 0122,0000,0000,0000,,High School Division, 2nd Year
+Dialogue: 0,0:10:23.89,0:10:25.04,sign_1962_34_T_h_e___S_i_x_t_,Sign 0122,0000,0000,0000,,T\Nh\Ne\N \NS\Ni\Nx\Nt\Nh\N \NS\Ne\Na\Nt
+Dialogue: 0,0:10:23.89,0:10:25.04,sign_1962_35__K_i_n_o_k_u_n_i,Sign 0122,0000,0000,0000,,\NK\Ni\Nn\No\Nk\Nu\Nn\Ni\N \N{\fs22}N\Ne\Nn\Ne
+Dialogue: 0,0:10:25.35,0:10:26.50,sign_1997_36_High_School_Divi,Sign 0124,0000,0000,0000,,High School Division, 3rd Year
+Dialogue: 0,0:10:25.35,0:10:26.50,sign_1997_37_T_h_e___F_i_f_t_,Sign 0124,0000,0000,0000,,T\Nh\Ne\N \N{\fs20}F\Ni\Nf\Nt\Nh\N \N{\fs16}S\Ne\Na\Nt
+Dialogue: 0,0:10:25.35,0:10:26.50,sign_1997_38_S_a_i_t_o___S_o_,Sign 0124,0000,0000,0000,,S\Na\Ni\Nt\No\N \N{\fs24}S\No\Nm\Ne\Ni
+Dialogue: 0,0:10:26.81,0:10:27.95,sign_2032_39_High_School_Divi,Sign 0125,0000,0000,0000,,High School Division, 3rd Year
+Dialogue: 0,0:10:26.81,0:10:27.95,sign_2032_40_T_h_e___F_o_u_r_,Sign 0125,0000,0000,0000,,T\Nh\Ne\N \N{\fs16}F\No\Nu\Nr\Nt\Nh\N \N{\fs12}S\Ne\Na\Nt
+Dialogue: 0,0:10:26.81,0:10:27.95,sign_2032_41_A_k_a_g_a_n_e_k_,Sign 0125,0000,0000,0000,,A\Nk\Na\Ng\Na\Nn\Ne\Nk\Nu\Nb\No
+Dialogue: 0,0:10:26.81,0:10:27.95,sign_2032_42_Momo,Sign 0125,0000,0000,0000,,Momo
+Dialogue: 0,0:10:28.27,0:10:29.41,sign_2067_43_High_School_Divi,Sign 0127,0000,0000,0000,,High School Division, 3rd Year
+Dialogue: 0,0:10:28.27,0:10:29.41,sign_2067_44_The_Third_Seat,Sign 0127,0000,0000,0000,,The Third Seat
+Dialogue: 0,0:10:28.27,0:10:29.41,sign_2067_45_Megishima_Tosuke,Sign 0127,0000,0000,0000,,Megishima Tosuke
+Dialogue: 0,0:10:29.73,0:10:30.87,sign_2102_46_High_School_Divi,Sign 0128,0000,0000,0000,,High School Division, 3rd Year
+Dialogue: 0,0:10:29.73,0:10:30.87,sign_2102_47_T_h_e___S_e_c_o_,Sign 0128,0000,0000,0000,,T\Nh\Ne\N \NS\Ne\Nc\No\Nn\Nd\N \NS\Ne\Na\Nt
+Dialogue: 0,0:10:29.73,0:10:30.87,sign_2102_48_K_o_b_a_y_a_s_h_,Sign 0128,0000,0000,0000,,K\No\Nb\Na\Ny\Na\Ns\Nh\Ni\N \N{\fs20}R\Ni\Nn\Nd\No
+Dialogue: 0,0:10:31.71,0:10:33.23,sign_2130_49_High_School_Divi,Sign 0130,0000,0000,0000,,High\NSchool\NDivision,\N\N3rd\N Year
+Dialogue: 0,0:10:33.23,0:10:34.67,sign_2166_50_T_h_e___F_i_r_s_,Sign 0131,0000,0000,0000,,T\Nh\Ne\N \NF\Ni\Nr\Ns\Nt\N \NS\Ne\Na\Nt
+Dialogue: 0,0:10:33.48,0:10:34.67,sign_2172_51_Tsukasa,Sign 0131,0000,0000,0000,,Tsukasa
+Dialogue: 0,0:10:33.73,0:10:34.67,sign_2178_52_Eishi,Sign 0131,0000,0000,0000,,Eishi
+Dialogue: 0,0:10:38.55,0:10:41.05,Italics Dialogue,Soma,0000,0000,0000,,The Totsuki Elite Ten...
+Dialogue: 0,0:10:41.28,0:10:43.51,Main Dialogue,Buns,0000,0000,0000,,Autumn means eating a bunch of yummy foods.
+Dialogue: 0,0:10:43.51,0:10:44.80,Main Dialogue,Ryoko,0000,0000,0000,,We're going to gain weight.
+Dialogue: 0,0:10:44.80,0:10:45.78,Main Dialogue,Niku,0000,0000,0000,,Really?
+Dialogue: 0,0:10:45.78,0:10:47.46,Main Dialogue,Buns,0000,0000,0000,,We're gonna get nice and jiggly.
+Dialogue: 0,0:10:47.46,0:10:49.12,Main Dialogue,Ryoko,0000,0000,0000,,I'll probably become even more popular.
+Dialogue: 0,0:10:49.12,0:10:50.35,Main Dialogue,Niku,0000,0000,0000,,Really?!
+Dialogue: 0,0:11:01.43,0:11:04.41,Italics Dialogue,Soma,0000,0000,0000,,So she's one of the Elite Ten...
+Dialogue: 0,0:11:05.30,0:11:06.79,Flashback Dialogue,Rindo,0000,0000,0000,,Oh, my bad.
+Dialogue: 0,0:11:06.79,0:11:09.66,Flashback Dialogue,Rindo,0000,0000,0000,,Thanks, Yukihira Soma!
+Dialogue: 0,0:11:10.08,0:11:12.17,Italics Dialogue,Soma,0000,0000,0000,,She's the second seat?
+Dialogue: 0,0:11:13.13,0:11:15.21,Main Dialogue,Kuga,0000,0000,0000,,So, hey, hey.
+Dialogue: 0,0:11:15.45,0:11:17.41,Main Dialogue,Kuga,0000,0000,0000,,Why don't we call it a day?
+Dialogue: 0,0:11:17.41,0:11:19.92,Main Dialogue,Kuga,0000,0000,0000,,And let's just not do this next year.
+Dialogue: 0,0:11:19.92,0:11:20.74,Main Dialogue,Soma,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:21.76,0:11:25.58,Main Dialogue,Kuga,0000,0000,0000,,This is such a pain in the ass and \Ntotally pointless, don't you think?
+Dialogue: 0,0:11:25.58,0:11:28.08,Main Dialogue,Kuga,0000,0000,0000,,So, well, well, well? \NWhat do you think, Miss Pigtails?
+Dialogue: 0,0:11:28.08,0:11:30.18,Main Dialogue,Megu,0000,0000,0000,,Huh?! Um, I, uh, er...
+Dialogue: 0,0:11:30.41,0:11:32.91,Main Dialogue,Nene,0000,0000,0000,,This was a direct order from the director.
+Dialogue: 0,0:11:32.91,0:11:34.84,Main Dialogue,Nene,0000,0000,0000,,We won't be able to get out of doing it,
+Dialogue: 0,0:11:34.84,0:11:36.59,Main Dialogue,Nene,0000,0000,0000,,much less get rid of it.
+Dialogue: 0,0:11:36.59,0:11:41.82,Main Dialogue,Kuga,0000,0000,0000,,You're not the Pigtails I was talking to. \NCould you not butt in?
+Dialogue: 0,0:11:41.82,0:11:44.66,Main Dialogue,Kuga,0000,0000,0000,,I'm talking to one of our juniors here.
+Dialogue: 0,0:11:44.90,0:11:46.41,Main Dialogue,Nene,0000,0000,0000,,You're so annoying.
+Dialogue: 0,0:11:46.41,0:11:50.79,Main Dialogue,Kuga,0000,0000,0000,,Wow, you're even more irritable \Nthan usual. You on your period?
+Dialogue: 0,0:11:50.79,0:11:51.54,Main Dialogue,Nene,0000,0000,0000,,Die.
+Dialogue: 0,0:11:51.77,0:11:54.82,Main Dialogue,Kuga,0000,0000,0000,,Too bad for you! I will not die!
+Dialogue: 0,0:11:54.82,0:11:59.73,Main Dialogue,Eizan,0000,0000,0000,,I see the thoughtless guy with the \Npermanently annoying voice is here.
+Dialogue: 0,0:11:59.73,0:12:04.25,Main Dialogue,Eizan,0000,0000,0000,,Our budget from Totsuki is limitless \Nthanks to Senzaemon-dono.
+Dialogue: 0,0:12:04.25,0:12:07.18,Main Dialogue,Eizan,0000,0000,0000,,Meaning I don't mind humoring \Nthe old man sometimes.
+Dialogue: 0,0:12:08.71,0:12:11.57,Main Dialogue,Kuga,0000,0000,0000,,Well, the only thing you \Never think about is money.
+Dialogue: 0,0:12:11.57,0:12:13.13,Main Dialogue,Kuga,0000,0000,0000,,Man, you're boring.
+Dialogue: 0,0:12:13.13,0:12:17.04,Main Dialogue,Kuga,0000,0000,0000,,Hurry up and leave Totsuki, \Nlike today, or maybe even now.
+Dialogue: 0,0:12:17.04,0:12:19.15,Main Dialogue,Kuga,0000,0000,0000,,Go! Three, two, o—
+Dialogue: 0,0:12:19.15,0:12:20.32,Main Dialogue,Eizan,0000,0000,0000,,Shut up, shrimp.
+Dialogue: 0,0:12:20.32,0:12:22.78,Main Dialogue,Kuga,0000,0000,0000,,You bastard!
+Dialogue: 0,0:12:22.78,0:12:26.20,Main Dialogue,Isshi,0000,0000,0000,,Ah, you're all so lively and chipper today.
+Dialogue: 0,0:12:26.20,0:12:28.45,Main Dialogue,Isshi,0000,0000,0000,,Why don't we make a toast?
+Dialogue: 0,0:12:28.45,0:12:32.98,Main Dialogue,Both,0000,0000,0000,,Who the hell died and put \Nyou in charge, Isshiki?!
+Dialogue: 0,0:12:32.98,0:12:37.33,Italics Dialogue,Megu,0000,0000,0000,,Th-They get along... like, 800 \Ntimes worse than the first-years!
+Dialogue: 0,0:12:38.30,0:12:41.55,Main Dialogue,Gramps,0000,0000,0000,,It appears they're having \Nfun again this year.
+Dialogue: 0,0:12:41.95,0:12:44.93,Main Dialogue,Gramps,0000,0000,0000,,They are the future candidates \Nof the Elite Ten.
+Dialogue: 0,0:12:44.93,0:12:48.89,Main Dialogue,Gramps,0000,0000,0000,,They will one day lead Totsuki.
+Dialogue: 0,0:12:49.23,0:12:54.73,Main Dialogue,Gramps,0000,0000,0000,,Interacting with the upperclassmen should \Ngive them the push they need as chefs.
+Dialogue: 0,0:12:54.73,0:12:57.69,sign_18575_266_Momiji_Meet_and_,Sign,0000,0000,0000,,{\move(125,80,45,-5)\frz20.4\fax0.13}Momiji Meet and Greet
+Dialogue: 0,0:12:54.73,0:12:57.69,sign_18575_266_Momiji_Meet_and_,Sign,0000,0000,0000,,{\fax0.13\move(380,95,298,10)\fs31\frz22.26}Totsuki Elite Ten
+Dialogue: 0,0:12:54.73,0:12:57.69,sign_18575_266_Momiji_Meet_and_,Sign,0000,0000,0000,,{\an1\fax0.13\frz25\move(265,275,180,190)\fs24}First Seat
+Dialogue: 0,0:12:54.73,0:12:57.69,sign_18575_266_Momiji_Meet_and_,Sign,0000,0000,0000,,{\an1\fax0.13\frz25\move(370,205,285,120)\fs26\fsp2}Tsukasa Eishi
+Dialogue: 0,0:12:54.73,0:12:57.69,sign_18575_266_Momiji_Meet_and_,Sign,0000,0000,0000,,{\an1\fax0.13\frz25\fs24\move(325,375,240,290)}Second Seat
+Dialogue: 0,0:12:54.73,0:12:57.69,sign_18575_266_Momiji_Meet_and_,Sign,0000,0000,0000,,{\an1\fax0.13\frz26\fs26\fsp2\move(440,280,355,195)}Kobayashi Rindo
+Dialogue: 0,0:12:54.73,0:12:57.69,Italics Dialogue,Soma,0000,0000,0000,,Huh... I guess you read her name as "Rindo."
+Dialogue: 0,0:12:58.41,0:13:01.17,Italics Dialogue,Soma,0000,0000,0000,,So that's Kobayashi-senpai, the Second Seat.
+Dialogue: 0,0:13:01.17,0:13:05.60,Italics Dialogue,Soma,0000,0000,0000,,And the guy sitting next to her is the \NFirst Seat of the Totsuki Elite Ten...
+Dialogue: 0,0:13:06.51,0:13:08.56,Italics Dialogue,Soma,0000,0000,0000,,Tsukasa Eishi-senpai.
+Dialogue: 0,0:13:08.56,0:13:09.87,Main Dialogue,Tsuka,0000,0000,0000,,Yukihira Soma,
+Dialogue: 0,0:13:10.74,0:13:12.98,Main Dialogue,Tsuka,0000,0000,0000,,and Takumi Aldini,
+Dialogue: 0,0:13:12.98,0:13:14.68,Main Dialogue,Tsuka,0000,0000,0000,,as well as Mimasaka Subaru.
+Dialogue: 0,0:13:15.21,0:13:17.79,Main Dialogue,Tsuka,0000,0000,0000,,At the Autumn Elections, you three...
+Dialogue: 0,0:13:24.31,0:13:27.25,Main Dialogue,Tsuka,0000,0000,0000,,I really wish you hadn't done Shokugekis.
+Dialogue: 0,0:13:27.25,0:13:28.30,Main Dialogue,Tsuka,0000,0000,0000,,Sigh...
+Dialogue: 0,0:13:27.61,0:13:28.30,sign_19363_282_Sigh___,Sign,0000,0000,0000,,{\fsp6\pos(265,180)\frz26.57\fad(592,1)\fscx50\t(1,690,\fscx100)}Sigh...
+Dialogue: 0,0:13:28.58,0:13:29.26,Main Dialogue,Both,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:29.26,0:13:33.53,Main Dialogue,Tsuka,0000,0000,0000,,I was slaving away to make sure the \NElection would end without a hitch,
+Dialogue: 0,0:13:33.53,0:13:36.00,Main Dialogue,Tsuka,0000,0000,0000,,but then there were two \NShokugekis in a row...
+Dialogue: 0,0:13:36.00,0:13:39.27,Main Dialogue,Tsuka,0000,0000,0000,,The audience was huge, \NI had so much paperwork,
+Dialogue: 0,0:13:39.27,0:13:41.39,Main Dialogue,Tsuka,0000,0000,0000,,and I just kept staring at the timetable.
+Dialogue: 0,0:13:41.39,0:13:43.73,Main Dialogue,Tsuka,0000,0000,0000,,I was scared to death.
+Dialogue: 0,0:13:43.73,0:13:46.52,Main Dialogue,Isshiki,0000,0000,0000,,Again, if you let us handle \Nthings behind the scenes,
+Dialogue: 0,0:13:46.52,0:13:49.19,Main Dialogue,Isshiki,0000,0000,0000,,you can just do work at the venue—
+Dialogue: 0,0:13:49.19,0:13:51.87,Main Dialogue,Tsuka,0000,0000,0000,,I'm not meant to speak in front of people!
+Dialogue: 0,0:13:51.87,0:13:55.08,Main Dialogue,Tsuka,0000,0000,0000,,I told you I'd leave all that to you guys.
+Dialogue: 0,0:13:55.08,0:13:58.02,Italics Dialogue,Soma,0000,0000,0000,,So I'm getting the sense that he's...
+Dialogue: 0,0:13:58.02,0:14:00.04,Italics Dialogue,Taku,0000,0000,0000,,...nothing like the other First Seats we've seen.
+Dialogue: 0,0:14:00.04,0:14:03.86,Main Dialogue Top,Tsuka,0000,0000,0000,,Cower, cower, cower, cower, cower, cower...
+Dialogue: 0,0:14:01.25,0:14:03.41,Main Dialogue,Soma,0000,0000,0000,,Um, so, uh...
+Dialogue: 0,0:14:03.41,0:14:05.01,Main Dialogue,Soma/taku,0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:14:05.01,0:14:08.17,Main Dialogue,Taku,0000,0000,0000,,We're sorry for all the \Ntrouble we caused you.
+Dialogue: 0,0:14:08.17,0:14:10.44,Main Dialogue,Taku,0000,0000,0000,,Hey, Mimasaka. You should apologize, too.
+Dialogue: 0,0:14:10.44,0:14:13.01,Main Dialogue,Taku,0000,0000,0000,,You're the one who set \Nup the first Shokugeki.
+Dialogue: 0,0:14:13.01,0:14:14.35,Main Dialogue,Mima,0000,0000,0000,,I guess.
+Dialogue: 0,0:14:14.74,0:14:17.21,Main Dialogue,Mima,0000,0000,0000,,We're sorry for all the \Ntrouble we caused you.
+Dialogue: 0,0:14:17.21,0:14:18.56,Main Dialogue,Taku,0000,0000,0000,,Don't mimic me!
+Dialogue: 0,0:14:19.86,0:14:22.44,Main Dialogue,Tsuka,0000,0000,0000,,I mean, it's in the past, so it's fine.
+Dialogue: 0,0:14:22.44,0:14:25.48,Main Dialogue,Tsuka,0000,0000,0000,,But it's such a hassle being the First Seat.
+Dialogue: 0,0:14:25.48,0:14:28.57,Main Dialogue,Tsuka,0000,0000,0000,,There are so many responsibilities \Nand pressures.
+Dialogue: 0,0:14:28.57,0:14:29.99,Main Dialogue,Tsuka,0000,0000,0000,,It's honestly weighing on me.
+Dialogue: 0,0:14:30.70,0:14:35.55,Main Dialogue,Kuga,0000,0000,0000,,Yikes, Tsukassan's in his doom-and-gloom \Nmode. Talk about a pain.
+Dialogue: 0,0:14:35.55,0:14:37.50,Main Dialogue,Kuga,0000,0000,0000,,Well, whatever. I'm gonna ignore him anyway.
+Dialogue: 0,0:14:37.81,0:14:40.96,Main Dialogue,Nene,0000,0000,0000,,Senpai, please learn to be more reliable.
+Dialogue: 0,0:14:41.34,0:14:45.38,Main Dialogue,Tsuka,0000,0000,0000,,Even I've noticed that \NI've been sighing a lot more.
+Dialogue: 0,0:14:46.05,0:14:49.51,Main Dialogue,Rindo,0000,0000,0000,,Come on, Tsukasa. Buck up, will ya?
+Dialogue: 0,0:14:49.89,0:14:52.68,Main Dialogue,Rindo,0000,0000,0000,,You're scaring the first-years.
+Dialogue: 0,0:14:53.01,0:14:58.64,Main Dialogue,Rindo,0000,0000,0000,,So yeah. He may be like this, \Nbut he makes some awesome food.
+Dialogue: 0,0:14:58.64,0:15:01.85,Main Dialogue,Rindo,0000,0000,0000,,I hope you guys will look out for him.\N I'll be counting on you.
+Dialogue: 0,0:15:01.85,0:15:04.83,Main Dialogue,Rindo,0000,0000,0000,,Anyway, Tsukasa, let's move this along.
+Dialogue: 0,0:15:04.83,0:15:06.70,Main Dialogue,Tsuka,0000,0000,0000,,Y-You're right.
+Dialogue: 0,0:15:06.70,0:15:08.40,Main Dialogue,Tsuka,0000,0000,0000,,Then we should get the tea and snacks...
+Dialogue: 0,0:15:08.40,0:15:11.49,Main Dialogue,Soma,0000,0000,0000,,Hey, uh, can I ask something first?
+Dialogue: 0,0:15:11.49,0:15:13.45,Main Dialogue,Tsuka,0000,0000,0000,,Sure, what is it?
+Dialogue: 0,0:15:13.45,0:15:16.86,Main Dialogue,Soma,0000,0000,0000,,I want to join the Elite Ten right now.
+Dialogue: 0,0:15:16.86,0:15:19.59,Main Dialogue,Soma,0000,0000,0000,,Would anyone be willing to accept \Na Shokugeki challenge from me?
+Dialogue: 0,0:15:19.59,0:15:20.91,Main Dialogue,Taku,0000,0000,0000,,Hey, Yukihira!
+Dialogue: 0,0:15:20.91,0:15:22.29,Main Dialogue,Megu,0000,0000,0000,,Eek!
+Dialogue: 0,0:15:23.49,0:15:26.96,Main Dialogue,Soma,0000,0000,0000,,So... if going up against third-years \Nis asking for too much,
+Dialogue: 0,0:15:26.96,0:15:28.21,Main Dialogue,Soma,0000,0000,0000,,maybe some second-years...
+Dialogue: 0,0:15:28.21,0:15:29.42,Main Dialogue,Eizan,0000,0000,0000,,No.
+Dialogue: 0,0:15:29.42,0:15:30.61,Main Dialogue,Nene,0000,0000,0000,,No.
+Dialogue: 0,0:15:30.61,0:15:32.99,Main Dialogue,Kuga,0000,0000,0000,,I mean, why would we?
+Dialogue: 0,0:15:32.99,0:15:37.76,Main Dialogue,Kuga,0000,0000,0000,,No one in the Elite Ten has time \Nto deal with a measly first-year.
+Dialogue: 0,0:15:38.06,0:15:39.65,Main Dialogue,Kuga,0000,0000,0000,,So yeah, sorry, dude.
+Dialogue: 0,0:15:41.76,0:15:46.68,Main Dialogue,Kuga,0000,0000,0000,,Hey, don't get mad. I apologize! \NFor real, for real, for real.
+Dialogue: 0,0:15:46.68,0:15:49.03,Main Dialogue,Kuga,0000,0000,0000,,I mean, we second-years are also...
+Dialogue: 0,0:15:49.40,0:15:52.99,Main Dialogue,Kuga,0000,0000,0000,,super busy trying to take \Nout the guys above us.
+Dialogue: 0,0:15:58.62,0:16:01.08,Main Dialogue,Kuga,0000,0000,0000,,Actually, Yukihira-chin.
+Dialogue: 0,0:16:01.08,0:16:01.83,Main Dialogue,Soma,0000,0000,0000,,"Chin"?
+Dialogue: 0,0:16:02.14,0:16:05.50,Main Dialogue,Kuga,0000,0000,0000,,You've already been at Totsuki \Nfor six months, right?
+Dialogue: 0,0:16:05.50,0:16:08.64,Main Dialogue,Kuga,0000,0000,0000,,Could you get a clue already about \Nhow important the Elite Ten are?
+Dialogue: 0,0:16:08.64,0:16:10.67,Main Dialogue,Kuga,0000,0000,0000,,It's not like you can just \Nchallenge us outta—
+Dialogue: 0,0:16:10.36,0:16:13.51,Main Dialogue Top,Soma,0000,0000,0000,,Then, if anything, you guys \Ndon't have to wager your seats.
+Dialogue: 0,0:16:13.51,0:16:14.01,Main Dialogue,Kuga,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:14.26,0:16:15.51,Main Dialogue,Soma,0000,0000,0000,,Basically, I just wanna go
+Dialogue: 0,0:16:15.51,0:16:18.05,Main Dialogue,Soma,0000,0000,0000,,head-to-head with as many \Nskilled people as I can right now.
+Dialogue: 0,0:16:18.05,0:16:22.18,Main Dialogue,Soma,0000,0000,0000,,So we can totally wager on one of \Nthe Elite Ten seats another time!
+Dialogue: 0,0:16:22.18,0:16:26.19,Main Dialogue,Kuga,0000,0000,0000,,See? You don't understand \Nat all, Yukihira-chin!
+Dialogue: 0,0:16:26.19,0:16:30.54,Main Dialogue,Kuga,0000,0000,0000,,I'm saying that there's no way any \Nof us would compete with you at all!
+Dialogue: 0,0:16:30.54,0:16:33.46,Main Dialogue,Kuga,0000,0000,0000,,The Elite Ten are way more \Nimportant than that!
+Dialogue: 0,0:16:33.46,0:16:35.66,Main Dialogue,Kuga,0000,0000,0000,,We're totally different \Nfrom normal students!
+Dialogue: 0,0:16:35.66,0:16:36.47,Main Dialogue,Soma,0000,0000,0000,,Ah...
+Dialogue: 0,0:16:36.47,0:16:38.22,Main Dialogue,Kuga,0000,0000,0000,,Listen up, Yukihira-chin!
+Dialogue: 0,0:16:38.22,0:16:43.66,Main Dialogue,Kuga,0000,0000,0000,,The Elite Ten has any and every \Nauthority that Totsuki has to offer!
+Dialogue: 0,0:16:43.66,0:16:47.25,Main Dialogue,Kuga,0000,0000,0000,,The ingredients that all the chefs \Naround Japan would die for,
+Dialogue: 0,0:16:47.25,0:16:48.99,Main Dialogue,Kuga,0000,0000,0000,,and the culinary equipment, and the facilities!
+Dialogue: 0,0:16:48.99,0:16:52.42,Main Dialogue,Kuga,0000,0000,0000,,It doesn't matter how new or expensive! \NWe can get our hands on all we want!
+Dialogue: 0,0:16:52.42,0:16:54.86,Main Dialogue,Kuga,0000,0000,0000,,Ancient culinary texts that \Nwere carefully preserved,
+Dialogue: 0,0:16:54.86,0:16:58.43,Main Dialogue,Kuga,0000,0000,0000,,super-rare recipes that only \Nhad a hundred copies printed...
+Dialogue: 0,0:16:58.43,0:16:59.74,Main Dialogue,Kuga,0000,0000,0000,,We have access to all of that!
+Dialogue: 0,0:16:59.74,0:17:02.43,Main Dialogue,Kuga,0000,0000,0000,,That's what it means to be in \Nthe Totsuki Elite Ten! Got it?!
+Dialogue: 0,0:17:02.93,0:17:05.98,Main Dialogue,Soma,0000,0000,0000,,Oh, I see. So it's that convenient \Nto be in the Elite Ten.
+Dialogue: 0,0:17:07.07,0:17:09.67,Main Dialogue,Kuga,0000,0000,0000,,It's clear from your use \Nof the word "convenient"
+Dialogue: 0,0:17:09.67,0:17:12.19,Main Dialogue,Kuga,0000,0000,0000,,that you still have no idea \Nwhat I'm talking about!
+Dialogue: 0,0:17:12.19,0:17:14.57,Main Dialogue,Isshi,0000,0000,0000,,Here, I'll sum it up for you, Soma-kun.
+Dialogue: 0,0:17:15.02,0:17:16.55,Main Dialogue,Isshi,0000,0000,0000,,Once you're a member of the Elite Ten,
+Dialogue: 0,0:17:16.55,0:17:18.54,Main Dialogue,Isshi,0000,0000,0000,,you can devote as much time to your studies
+Dialogue: 0,0:17:18.54,0:17:20.66,Main Dialogue,Isshi,0000,0000,0000,,as you'd like by using the \Nauthority given to you.
+Dialogue: 0,0:17:21.34,0:17:25.66,Main Dialogue,Isshi,0000,0000,0000,,You can learn much more, and much faster,\N than with normal studies.
+Dialogue: 0,0:17:26.09,0:17:29.94,Main Dialogue,Isshi,0000,0000,0000,,And that authority grows the \Nhigher you go up in rank.
+Dialogue: 0,0:17:29.94,0:17:33.59,Main Dialogue,Isshi,0000,0000,0000,,Because at this school, \Ncooking is everything.
+Dialogue: 0,0:17:33.59,0:17:36.47,Main Dialogue,Soma,0000,0000,0000,,Yeah, this school is messed up.
+Dialogue: 0,0:17:37.22,0:17:42.78,Main Dialogue,Tsuka,0000,0000,0000,,Life is too short, \Nand culinary knowledge is vast.
+Dialogue: 0,0:17:42.78,0:17:46.23,Main Dialogue,Tsuka,0000,0000,0000,,You can't learn all of it even if \Nyou devote your whole life to it.
+Dialogue: 0,0:17:46.64,0:17:51.19,Main Dialogue,Tsuka,0000,0000,0000,,But in the Elite Ten, you can \Nprogress through it much faster.
+Dialogue: 0,0:17:51.19,0:17:54.75,Main Dialogue,Tsuka,0000,0000,0000,,Giving those powerful enough all of the \Nauthority and fortune they deserve...
+Dialogue: 0,0:17:54.75,0:17:56.36,Main Dialogue,Tsuka,0000,0000,0000,,That's what Totsuki does.
+Dialogue: 0,0:17:55.15,0:17:56.36,sign_34621_499_Totsuki,Sign,0000,0000,0000,,{\move(315,75,315,80)\fs35\t(1,1210,\fs30)}Totsuki
+Dialogue: 0,0:17:56.36,0:18:01.12,Main Dialogue,Tsuka,0000,0000,0000,,And it's the Elite Ten that \Nare given everything.
+Dialogue: 0,0:18:04.63,0:18:08.50,Main Dialogue,Rindo,0000,0000,0000,,Hey, come on. Let's all have fun today.
+Dialogue: 0,0:18:08.50,0:18:11.27,Main Dialogue,Rindo,0000,0000,0000,,We've even got a surprise for you guys.
+Dialogue: 0,0:18:11.27,0:18:12.17,Main Dialogue,Rindo,0000,0000,0000,,Right, Momo?
+Dialogue: 0,0:18:12.64,0:18:15.09,Main Dialogue,Momo,0000,0000,0000,,Don't drag me into this.
+Dialogue: 0,0:18:16.51,0:18:20.05,Main Dialogue,Rindo,0000,0000,0000,,Akanegakubo Momo, \Nthe Fourth Seat of the Elite Ten,
+Dialogue: 0,0:18:20.05,0:18:22.51,Main Dialogue,Rindo,0000,0000,0000,,made us some tea snacks today.
+Dialogue: 0,0:18:22.74,0:18:26.08,Main Dialogue,Momo,0000,0000,0000,,It was honestly a huge pain in the butt,
+Dialogue: 0,0:18:26.08,0:18:29.39,Main Dialogue,Momo,0000,0000,0000,,but I made them because \Nyou wouldn't shut up.
+Dialogue: 0,0:18:29.39,0:18:31.48,Main Dialogue,Momo,0000,0000,0000,,Even though it was a huge pain in the butt.
+Dialogue: 0,0:18:31.48,0:18:35.77,Main Dialogue,Rindo,0000,0000,0000,,Aw, you didn't need to say that \Ntwice. You're making me blush!
+Dialogue: 0,0:18:36.75,0:18:39.77,Main Dialogue,Rindo,0000,0000,0000,,All right! If you'd set us up, please!
+Dialogue: 0,0:18:41.12,0:18:43.33,Main Dialogue,Hisa,0000,0000,0000,,Did you know about this, Erina-sama?
+Dialogue: 0,0:18:43.33,0:18:45.64,Main Dialogue,Erina,0000,0000,0000,,No, I wasn't informed.
+Dialogue: 0,0:18:45.64,0:18:48.86,Main Dialogue,Megu,0000,0000,0000,,Um, what kind of cuisine does \Nthe Fourth Seat specialize in?
+Dialogue: 0,0:18:48.86,0:18:53.21,Main Dialogue,Erina,0000,0000,0000,,Well, the cuisine Akanegakubo-senpai \Nspecializes in is Western sweets.
+Dialogue: 0,0:18:55.63,0:19:00.85,Main Dialogue,Erina,0000,0000,0000,,Her exquisite technique and her keen eye \Nfor elegance and beauty are unmatched.
+Dialogue: 0,0:19:01.17,0:19:04.89,Main Dialogue,Erina,0000,0000,0000,,She is the greatest pâtissier \Nof this generation at Totsuki.
+Dialogue: 0,0:19:04.89,0:19:06.89,Main Dialogue,Rindo,0000,0000,0000,,Yeah, pretty much.
+Dialogue: 0,0:19:07.19,0:19:12.12,Main Dialogue,Rindo,0000,0000,0000,,Don't you wanna taste something that \Nthe Fourth Seat made for real?
+Dialogue: 0,0:19:22.86,0:19:24.53,Main Dialogue,Soma,0000,0000,0000,,A maple leaf cake!
+Dialogue: 0,0:19:24.53,0:19:27.54,Main Dialogue,Taku,0000,0000,0000,,It's absolutely necessary for sweets \Nto be pleasing to the eye, too.
+Dialogue: 0,0:19:27.98,0:19:30.50,Main Dialogue,Taku,0000,0000,0000,,They're so exquisitely clear \Nthat they resemble glass.
+Dialogue: 0,0:19:31.04,0:19:32.50,Main Dialogue,Taku,0000,0000,0000,,Those are magnificently prepared candies.
+Dialogue: 0,0:19:32.50,0:19:35.01,Main Dialogue,Ryo,0000,0000,0000,,So the outside is cranberry.
+Dialogue: 0,0:19:35.01,0:19:36.04,Main Dialogue,Akira,0000,0000,0000,,This aroma...
+Dialogue: 0,0:19:36.30,0:19:38.55,Main Dialogue,Akira,0000,0000,0000,,The inside of the cake is cheese mousse.
+Dialogue: 0,0:19:38.55,0:19:39.96,Main Dialogue,Alice,0000,0000,0000,,Let's eat!
+Dialogue: 0,0:19:40.29,0:19:44.34,Main Dialogue,Alice,0000,0000,0000,,This is a low-calorie dessert in which \Nshe had the sugar react with enzymes.
+Dialogue: 0,0:19:46.68,0:19:51.14,Main Dialogue,Alice,0000,0000,0000,,Oh, it's so vividly delicious.
+Dialogue: 0,0:19:51.14,0:19:53.61,Main Dialogue,Hisa,0000,0000,0000,,Below the cranberry gelatin \Nis cheese mousse,
+Dialogue: 0,0:19:53.61,0:19:55.86,Main Dialogue,Hisa,0000,0000,0000,,and under that is an apple layer.
+Dialogue: 0,0:19:55.86,0:19:57.75,Main Dialogue,Erina,0000,0000,0000,,And the hidden ingredients are...
+Dialogue: 0,0:19:57.75,0:20:00.15,Main Dialogue,Megu,0000,0000,0000,,Blue cheese and walnuts.
+Dialogue: 0,0:20:00.15,0:20:03.67,Main Dialogue,All,0000,0000,0000,,I've never had a cake like this before!
+Dialogue: 0,0:20:04.53,0:20:08.58,Main Dialogue,Rindo,0000,0000,0000,,I can never get enough of Momo's sweets.
+Dialogue: 0,0:20:11.30,0:20:15.38,Main Dialogue,Akira,0000,0000,0000,,The cranberry sauce is the link that brings \Nout the best in every ingredient.
+Dialogue: 0,0:20:15.69,0:20:20.13,Main Dialogue,Ryo,0000,0000,0000,,The sponge cake is being held \Nup securely by the walnut base.
+Dialogue: 0,0:20:20.43,0:20:23.18,Main Dialogue,Mima,0000,0000,0000,,The perfect balance given by the cheese...
+Dialogue: 0,0:20:23.51,0:20:25.13,Main Dialogue,Mima,0000,0000,0000,,I can't trace it!
+Dialogue: 0,0:20:25.76,0:20:28.22,Main Dialogue,Soma,0000,0000,0000,,This isn't just some tea confection!
+Dialogue: 0,0:20:28.48,0:20:30.68,Main Dialogue,Taku,0000,0000,0000,,Within that tiny little cake...
+Dialogue: 0,0:20:31.16,0:20:32.53,Main Dialogue,Taku,0000,0000,0000,,is a whole new world!
+Dialogue: 0,0:20:35.05,0:20:39.69,Italics Dialogue,Soma,0000,0000,0000,,So this is a dish created by someone who \Nfought their way up the ranks at Totsuki...
+Dialogue: 0,0:20:40.11,0:20:41.65,Italics Dialogue,Soma,0000,0000,0000,,This is truly the Elite Ten.
+Dialogue: 0,0:20:42.01,0:20:43.61,Main Dialogue,Tsuka,0000,0000,0000,,I hope we've helped you understand.
+Dialogue: 0,0:20:44.32,0:20:46.41,Main Dialogue,Tsuka,0000,0000,0000,,There is a profound difference \Nbetween the abilities of
+Dialogue: 0,0:20:46.41,0:20:48.57,Main Dialogue,Tsuka,0000,0000,0000,,those who are the Elite\NTen and those who are not.
+Dialogue: 0,0:20:48.95,0:20:51.08,Main Dialogue,Tsuka,0000,0000,0000,,This is the undeniable truth.
+Dialogue: 0,0:20:58.38,0:21:01.36,Main Dialogue,Kuga,0000,0000,0000,,So yeah, that's how it is.
+Dialogue: 0,0:21:01.36,0:21:04.76,Main Dialogue,Kuga,0000,0000,0000,,I think you've figured out the nuances \Nof things, at least a little,
+Dialogue: 0,0:21:04.76,0:21:07.95,Main Dialogue,Kuga,0000,0000,0000,,but we really, seriously, and absolutely \Ndon't have any time to waste on you guys.
+Dialogue: 0,0:21:07.95,0:21:11.35,Main Dialogue,Kuga,0000,0000,0000,,So all of you small fry can keep \Nbutting heads with each other.
+Dialogue: 0,0:21:14.23,0:21:16.41,Main Dialogue,Kuga,0000,0000,0000,,But, well, I guess...
+Dialogue: 0,0:21:16.41,0:21:19.73,Main Dialogue,Kuga,0000,0000,0000,,If, for example, you guys have anything—\Nanything at all—
+Dialogue: 0,0:21:19.73,0:21:21.90,Main Dialogue,Kuga,0000,0000,0000,,cooking-wise that would \Nlet you guys win over me,
+Dialogue: 0,0:21:22.22,0:21:24.40,Main Dialogue,Kuga,0000,0000,0000,,I guess I could accept \Na Shokugeki challenge.
+Dialogue: 0,0:21:24.90,0:21:25.65,Main Dialogue,Nene,0000,0000,0000,,Their height.
+Dialogue: 0,0:21:25.65,0:21:28.66,Main Dialogue,Kuga,0000,0000,0000,,I said "cooking-wise," bitch!
+Dialogue: 0,0:21:28.66,0:21:31.33,Main Dialogue,Soma,0000,0000,0000,,Do you mean what you just said, Kuga-senpai?
+Dialogue: 0,0:21:31.33,0:21:34.67,Main Dialogue,Kuga,0000,0000,0000,,Yup, yup, yup, yup, trust me!
+Dialogue: 0,0:21:34.67,0:21:37.45,Main Dialogue,Kuga,0000,0000,0000,,I mean, it's never going to happen, but...
+Dialogue: 0,0:21:37.78,0:21:41.25,Main Dialogue,Kuga,0000,0000,0000,,Anyway, we had our tea, \Nso let's get outta here!
+Dialogue: 0,0:21:41.25,0:21:43.58,Main Dialogue,Eizan,0000,0000,0000,,It's me. Did you get the materials?
+Dialogue: 0,0:21:43.58,0:21:45.21,Main Dialogue,Eizan,0000,0000,0000,,Good. I'm heading over now.
+Dialogue: 0,0:21:45.21,0:21:49.52,Main Dialogue,Momo,0000,0000,0000,,I feel like I'm the only one who had to \Nwork for free, and it really pisses me off.
+Dialogue: 0,0:21:49.52,0:21:51.89,Main Dialogue,Tsuka,0000,0000,0000,,Oh, thank goodness it's over early.
+Dialogue: 0,0:21:59.52,0:22:02.15,Main Dialogue,Kuga,0000,0000,0000,,Yeah, I still say we should \Nscrap this next year!
+Dialogue: 0,0:22:05.46,0:22:06.94,Main Dialogue,Gramps,0000,0000,0000,,Continue improving.
+Dialogue: 0,0:22:07.98,0:22:09.52,Main Dialogue,Gramps,0000,0000,0000,,The more you improve,
+Dialogue: 0,0:22:09.95,0:22:12.51,Main Dialogue,Gramps,0000,0000,0000,,the more you will shine!
+Dialogue: 0,0:23:22.20,0:23:23.32,Main Dialogue,Megu,0000,0000,0000,,Soma-kun!
+Dialogue: 0,0:23:24.43,0:23:27.96,Main Dialogue,Megu,0000,0000,0000,,Were you thinking about the \NMomiji Meet and Greet?
+Dialogue: 0,0:23:27.96,0:23:29.24,Main Dialogue,Soma,0000,0000,0000,,Yeah.
+Dialogue: 0,0:23:29.46,0:23:34.13,Main Dialogue,Megu,0000,0000,0000,,Me, too. I was really floored by how \Namazing everyone in the Elite Ten is.
+Dialogue: 0,0:23:34.58,0:23:36.64,Main Dialogue,Megu,0000,0000,0000,,There's no way I'd ever stand a cha—
+Dialogue: 0,0:23:36.64,0:23:38.71,Main Dialogue,Soma,0000,0000,0000,,I'm pretty sure that's not true.
+Dialogue: 0,0:23:39.36,0:23:44.54,Main Dialogue,Soma,0000,0000,0000,,It's true that I'm nowhere near as good \Nas the guys in the Elite Ten right now.
+Dialogue: 0,0:23:44.76,0:23:49.13,Main Dialogue,Soma,0000,0000,0000,,But that doesn't mean I'll never \Nbe able to win against them.
+Dialogue: 0,0:23:49.42,0:23:53.43,Main Dialogue,Soma,0000,0000,0000,,Let's keep climbing one step at a time \Nup these stairs to get to the Elite Ten.
+Dialogue: 0,0:23:55.10,0:23:56.89,Main Dialogue,Megu,0000,0000,0000,,Yeah, you're right!
+Dialogue: 0,0:23:57.78,0:24:00.47,Main Dialogue,Megu,0000,0000,0000,,Though I might only be able to \Ntake a half-step at a time.
+Dialogue: 0,0:24:00.47,0:24:04.03,Main Dialogue,Soma,0000,0000,0000,,First, I'm gonna tackle the \Nrequirements Kuga-senpai gave us.
+Dialogue: 0,0:24:04.03,0:24:07.82,Main Dialogue,Soma,0000,0000,0000,,I'm gonna find something I can beat him at!
+Dialogue: 0,0:24:11.99,0:24:13.99,Signs,Sign,0000,0000,0000,,{\fs25}Glad You Liked It
+Dialogue: 0,0:24:13.99,0:24:19.99,sign_34861_462_First_Seat,Sign,0000,0000,0000,,{\pos(263,170)}Second Seat
+Dialogue: 0,0:24:13.99,0:24:19.99,sign_34861_462_First_Seat,Sign,0000,0000,0000,,{\an8\pos(590,35)\fs13}F\Ni\Nr\Ns\Nt\N \NS\Ne\Na\Nt
+Dialogue: 0,0:24:15.44,0:24:17.23,Main Dialogue,Rindo,0000,0000,0000,,Buck up, Tsukasa!
+Dialogue: 0,0:24:17.23,0:24:18.45,Main Dialogue,Tsuka,0000,0000,0000,,I am...
+Dialogue: 0,0:24:18.45,0:24:19.39,Main Dialogue,Rindo,0000,0000,0000,,Are not!
+

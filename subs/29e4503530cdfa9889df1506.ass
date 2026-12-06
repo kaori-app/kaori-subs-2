@@ -1,0 +1,511 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: OP_ED,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: Main Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0018,1
+Style: Main Dialogue Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: Italics Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Main Title 1,Arial,28,&H00767678,&H000000FF,&H00000000,&H0064594A,-1,0,0,0,100,100,0,0,1,3,0,8,0300,0020,0055,1
+Style: Main Title 2,Arial,28,&H00767678,&H000000FF,&H00000000,&H0064594A,-1,0,0,0,100,100,0,0,1,3,0,2,0300,0020,0070,1
+Style: Episode Title,Arial,28,&H00FFFFFF,&H000000FF,&H0064594A,&H0064594A,-1,0,0,0,100,100,0,0,1,3,0,7,0070,0020,0230,1
+Style: Flashback Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00643200,&H00643200,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Flashback Italics Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00643200,&H00643200,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: Black Signs,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0018,1
+Style: Preview Sign,Arial,24,&H004576AE,&H000000FF,&H0000006E,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0060,1
+Style: End Title,Arial,36,&H00251FD7,&H000000FF,&H00FFFFFF,&H00676777,-1,0,0,0,110,100,0,0,1,2,3,8,0020,0120,0040,1
+Style: End Title 2,Arial,18,&H004B8BB7,&H000000FF,&H00FFFFFF,&H003C2F8D,-1,0,0,0,100,100,0,0,1,2,2,8,0020,0120,0120,1
+Style: Next Episode,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0045,0060,0090,1
+Style: Days Later Sign,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0210,1
+Style: Italics Dialogue Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: sign_63_3_Missing_Missing_,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0028,0028,0195,1
+Style: sign_1615_30_A_Missing_Brown_,Arial,20,&H003D4B8B,&H000000FF,&H00B4DAEA,&H00000000,-1,0,0,0,100,100,0,7.66,1,3,0,8,0024,0380,0095,1
+Style: sign_5968_68_A_Missing_Title_,Arial,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0026,0380,0214,1
+Style: sign_5968_69_A_Missing_Title_,Arial,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0306,0110,0209,1
+Style: sign_6075_72_Another_Missing_,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0045,0300,0101,1
+Style: sign_6075_73_Another_Missing_,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0369,0037,0203,1
+Style: sign_6223_77_Oh__Look_It_s_An,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0278,0000,0211,1
+Style: sign_24457_329_Yukihira,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0066,0434,0025,1
+Style: sign_27599_374_It_s_a_Blue_Sign,Arial,20,&H00BA7A79,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0264,0216,0011,1
+Style: sign_30139_418_Shino_s_Tokyo__G,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0140,0140,0247,1
+Style: sign_31020_433_Challenge,Arial,24,&H00000000,&H000000FF,&H00F3F3ED,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0255,0255,0018,1
+Style: sign_31589_444_Shokugeki,Arial,20,&H004123C6,&H000000FF,&H00FEFDE6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0025,0501,0107,1
+Style: sign_31654_445_Start,Arial,20,&H004A3DBF,&H000000FF,&H00FBFEFD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0243,0345,0110,1
+Style: sign_33135_448_Online_Totsuki_S,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0390,0004,0022,1
+Style: sign_33962_456_Totsuki,Arial,20,&H009FABA3,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0289,0273,0015,1
+Style: sign_34611_463_Something,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0220,0200,0230,1
+Style: sign_30576_424_Stagiare_Complet,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0117,0117,0100,1
+Style: sign_31272_438_Missing_Second_Y,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0017,0341,0121,1
+Style: sign_9577_116_Megumi_Love,Arial,14,&H00FFFFFF,&H000000FF,&H00C459ED,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0205,0205,0018,1
+Style: sign_2494_37_We_rent_equipmen,Verdana,28,&H0031F2F1,&H000000FF,&H002415A0,&H002B1D43,-1,0,0,0,100,100,0,0,1,4,2,8,0030,0030,0020,1
+Style: sign_2494_38_Rods_____Bait___,Verdana,12,&H001E0C89,&H000000FF,&H00D9D3CC,&H002B1D43,-1,0,0,0,100,100,0,0,1,4,0,3,0030,0030,0020,1
+Style: sign_15825_204_Barrel_Baths,Georgia,17,&H00043C7A,&H000000FF,&H002A9EE8,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0030,0030,0020,1
+Style: sign_20077_263_The_Little_Red_R,Trebuchet MS,28,&H000061D4,&H000000FF,&H00FBFFF9,&H00000221,-1,0,0,0,100,100,0,0,1,4,2,2,0030,0030,0020,1
+Style: sign_20321_267_Meat_General,Times New Roman,24,&H000875BB,&H000000FF,&H00001A33,&H32FFFFFF,-1,0,0,0,100,100,0,0,1,2,1,8,0030,0030,0020,1
+Style: Disgusting Signs,Arial,34,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0040,0020,0120,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.81,0:00:08.77,Signs,Blamo,0000,0000,0000,,{\an2\fs15\fad(921,973)}All rights for this production are reserved to the copyright holder, and distribution \Nis permitted only to its intended audience. Unauthorized reproduction, screening, \Ndisplay, or modification of this program's content is strictly prohibited \Nby law, and violation is grounds for criminal and civil prosecution.
+Dialogue: 0,0:00:10.00,0:00:12.01,Signs,Sign,0000,0000,0000,,{\c&HF8FFF7&\an7\bord0\pos(61,108)}Second Plate
+Dialogue: 0,0:00:10.00,0:00:12.01,Signs,Sign,0000,0000,0000,,{\c&HF8FFF7&\an1\bord0\pos(305,265)}Seconds 1
+Dialogue: 0,0:00:14.61,0:00:15.76,Main Dialogue,Soma,0000,0000,0000,,Man...
+Dialogue: 0,0:00:16.18,0:00:19.47,Main Dialogue,Soma,0000,0000,0000,,I haven't been to a hot spring in forever.
+Dialogue: 0,0:00:20.02,0:00:22.59,Main Dialogue,Soma,0000,0000,0000,,Thanks for inviting us, Tadokoro.
+Dialogue: 0,0:00:22.59,0:00:25.60,Main Dialogue,Megu,0000,0000,0000,,Sure. It's the more the \Nmerrier in these situations.
+Dialogue: 0,0:00:25.83,0:00:26.94,Main Dialogue,Soma,0000,0000,0000,,But you know...
+Dialogue: 0,0:00:27.12,0:00:31.69,sign_9577_116_Megumi_Love,Sign,0000,0000,0000,,{\pos(222,300)}Megumi
+Dialogue: 0,0:00:27.77,0:00:30.60,Main Dialogue,Soma,0000,0000,0000,,Are you sure this isn't too many people?
+Dialogue: 0,0:00:30.60,0:00:35.59,Main Dialogue,Megu,0000,0000,0000,,Well... The matron said it was fine,\N so I think we'll be okay.
+Dialogue: 0,0:00:35.59,0:00:39.66,Main Dialogue,Guy,0000,0000,0000,,We're happy to have all of \Nyour friends, Megumi-chan.
+Dialogue: 0,0:00:39.66,0:00:43.49,Main Dialogue,Guy,0000,0000,0000,,You did a fabulous job at our \Ninn during the Stagiaire.
+Dialogue: 0,0:00:43.49,0:00:46.42,Main Dialogue,Megu,0000,0000,0000,,Y-Y-You're too kind! Thank you very much!
+Dialogue: 0,0:00:46.42,0:00:52.05,sign_9577_116_Megumi_Love,Sign,0000,0000,0000,,{\pos(408,288)}Megumi Love
+Dialogue: 0,0:00:46.66,0:00:49.02,Main Dialogue,Ryoko,0000,0000,0000,,I guess they really like Megumi.
+Dialogue: 0,0:00:49.02,0:00:52.05,Main Dialogue,Buns,0000,0000,0000,,Well, yeah. Megumi's our pride and joy!
+Dialogue: 0,0:00:52.05,0:00:55.25,Main Dialogue,Niku,0000,0000,0000,,Are you sure it was okay \Nfor me to come, too?
+Dialogue: 0,0:00:55.25,0:00:58.01,Main Dialogue,Taku,0000,0000,0000,,Yeah. Are we imposing at all?
+Dialogue: 0,0:00:58.28,0:01:02.71,Main Dialogue,Isa,0000,0000,0000,,But you two sure were happy when \NYukihira-kun invited you both.
+Dialogue: 0,0:01:02.71,0:01:05.85,Main Dialogue,Both,0000,0000,0000,,Th-Th-That's not... That's not—
+Dialogue: 0,0:01:05.85,0:01:11.16,Main Dialogue,Kuro,0000,0000,0000,,Yukihira told me to come, \Nso I figured it'd be a Shokugeki.
+Dialogue: 0,0:01:11.16,0:01:14.01,Main Dialogue,Akira,0000,0000,0000,,Is competing the only thing you think about?
+Dialogue: 0,0:01:14.52,0:01:17.32,Main Dialogue,Kuro,0000,0000,0000,,Then why the hell did you come along?
+Dialogue: 0,0:01:18.19,0:01:18.91,Main Dialogue,Akira,0000,0000,0000,,I...
+Dialogue: 0,0:01:19.14,0:01:20.89,Flashback Dialogue,Jun,0000,0000,0000,,You got invited on a hot spring trip?!
+Dialogue: 0,0:01:20.89,0:01:23.65,Flashback Dialogue,Jun,0000,0000,0000,,That means you made friends, right?
+Dialogue: 0,0:01:23.65,0:01:28.07,Flashback Dialogue,Jun,0000,0000,0000,,That's great, Hayama-kun! \NI'm so happy for you!
+Dialogue: 0,0:01:28.07,0:01:30.71,Flashback Dialogue,Jun,0000,0000,0000,,Make sure you have a blast!
+Dialogue: 0,0:01:31.24,0:01:33.21,Italics Dialogue,Akira,0000,0000,0000,,What else was I supposed to do?
+Dialogue: 0,0:01:33.21,0:01:35.80,Main Dialogue,Senpai,0000,0000,0000,,We've all gathered here to \Nhead to the hot spring.
+Dialogue: 0,0:01:35.80,0:01:37.13,Main Dialogue,Senpai,0000,0000,0000,,This is what it means to be students!
+Dialogue: 0,0:01:37.13,0:01:38.38,Main Dialogue,Senpai,0000,0000,0000,,This is friendship!
+Dialogue: 0,0:01:38.79,0:01:40.55,Main Dialogue,Senpai,0000,0000,0000,,This is youth!
+Dialogue: 0,0:01:40.55,0:01:43.20,Main Dialogue,Guy,0000,0000,0000,,We'll reach the inn in about five minutes.
+Dialogue: 0,0:01:44.01,0:01:46.77,sign_2494_37_We_rent_equipmen,Sign,0000,0000,0000,,{\frz-3.25\fax0.05\move(320,75,320,115)\fay.03}We rent equipment\N for river fishing!
+Dialogue: 0,0:01:44.01,0:01:46.77,sign_2494_38_Rods_____Bait___,Sign,0000,0000,0000,,{\move(445,205,445,245)}Rods • Bait • Rigs\N{\fs11}1 Day, 1000 Yen\N\N{\i1\b0\c&H001619&\3c&H2BD3D1&\fs12}Exactly!
+Dialogue: 0,0:01:44.26,0:01:46.77,Main Dialogue,Soma,0000,0000,0000,,Wow, you can fish around here, too?
+Dialogue: 0,0:01:46.77,0:01:55.07,sign_2494_37_We_rent_equipmen,Sign,0000,0000,0000,,{\frz-4.21\fax0.03\move(95,155,30,155)\fs13}We rent equipment\N for river fishing!
+Dialogue: 0,0:01:46.77,0:01:55.07,sign_2494_38_Rods_____Bait___,Sign,0000,0000,0000,,{\move(155,230,95,230)\fs9}Rods • Bait • Rigs\N{\fs8}1 Day, 1000 Yen\N\N{\i1\b0\c&H001619&\3c&H2BD3D1&\fs9}Exactly!
+Dialogue: 0,0:01:47.00,0:01:49.89,Main Dialogue,Guy,0000,0000,0000,,Yes, there's a great spot.
+Dialogue: 0,0:01:49.89,0:01:54.64,Main Dialogue,Guy,0000,0000,0000,,All the anglers come here looking for\Nthe so-called "Master of the River."
+Dialogue: 0,0:01:55.83,0:01:58.40,Italics Dialogue,Soma,0000,0000,0000,,The Master... of the River?
+Dialogue: 0,0:03:29.56,0:03:32.73,Episode Title,Sign,0000,0000,0000,,{\fad(459,459)\an9\pos(595,95)\fs14\3c&H0E120E&\bord2\blur4}A Fateful Encounter Under the Autumn Moon
+Dialogue: 0,0:03:30.09,0:03:34.41,Main Dialogue,Megu,0000,0000,0000,,Thank you so much for inviting \Nus here today, ma'am.
+Dialogue: 0,0:03:34.41,0:03:38.55,Main Dialogue,Matron,0000,0000,0000,,Welcome. You have this place \Nall to yourselves today.
+Dialogue: 0,0:03:38.98,0:03:40.88,Main Dialogue,Matron,0000,0000,0000,,You can enjoy yourselves to the fullest.
+Dialogue: 0,0:03:40.88,0:03:41.76,Main Dialogue,Megu,0000,0000,0000,,Thank you!
+Dialogue: 0,0:03:42.18,0:03:44.34,Main Dialogue,Shun,0000,0000,0000,,Special Move: Smoking Drive!
+Dialogue: 0,0:03:44.75,0:03:46.52,Main Dialogue,Glasses,0000,0000,0000,,Know-it-All Cut!
+Dialogue: 0,0:03:47.05,0:03:50.37,Main Dialogue,Guy,0000,0000,0000,,Hey, I actually saw a \Nsuper-thick book right now.
+Dialogue: 0,0:03:50.37,0:03:54.02,Main Dialogue,Guy,0000,0000,0000,,Being a know-it-all or into smoke really \Nhave nothing to do with ping-pong.
+Dialogue: 0,0:04:04.07,0:04:05.51,Main Dialogue,Niku,0000,0000,0000,,Hell yeah!
+Dialogue: 0,0:04:05.51,0:04:07.53,Main Dialogue,Ryoko,0000,0000,0000,,Aw, I lost.
+Dialogue: 0,0:04:07.78,0:04:09.87,Main Dialogue,Isshiki,0000,0000,0000,,Hey, I see you're already having a blast.
+Dialogue: 0,0:04:09.87,0:04:13.26,Main Dialogue,Soma,0000,0000,0000,,Yeah, that's one of the Seven Wonders \Nof the Polar Star Dormitory.
+Dialogue: 0,0:04:13.26,0:04:17.08,Main Dialogue,Soma,0000,0000,0000,,The "Before You Know It, \NIsshiki-senpai's in a Loincloth" illusion.
+Dialogue: 0,0:04:17.08,0:04:19.88,Main Dialogue,Kuro,0000,0000,0000,,So that's the special ability of the \NSeventh Seat of the Elite Ten.
+Dialogue: 0,0:04:19.88,0:04:20.63,Main Dialogue,Akira,0000,0000,0000,,No, it's not.
+Dialogue: 0,0:04:21.24,0:04:23.63,Main Dialogue,Isshiki,0000,0000,0000,,How about it, Tadokoro-chan?
+Dialogue: 0,0:04:23.87,0:04:26.16,Main Dialogue,Megu,0000,0000,0000,,Yes. I came prepared.
+Dialogue: 0,0:04:26.16,0:04:26.64,Main Dialogue,Soma,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:27.53,0:04:30.29,Main Dialogue,Soma,0000,0000,0000,,Tadokoro, why are you dressed like that?
+Dialogue: 0,0:04:30.29,0:04:32.89,Main Dialogue,Megu,0000,0000,0000,,Huh? Well, I can't wear a yukata...
+Dialogue: 0,0:04:34.35,0:04:36.89,Main Dialogue,Megu,0000,0000,0000,,when I'm gonna play some ping-pong.
+Dialogue: 0,0:04:45.41,0:04:47.61,Main Dialogue,,0000,0000,0000,,This is not the Tadokoro I know.
+Dialogue: 0,0:04:47.61,0:04:50.45,Main Dialogue,Ryoko,0000,0000,0000,,Megumi started playing table tennis \Nwhen she was in grade school.
+Dialogue: 0,0:04:50.71,0:04:53.38,Main Dialogue,Ryoko,0000,0000,0000,,She soon became undefeated in her age group,
+Dialogue: 0,0:04:53.38,0:04:55.91,Main Dialogue,Ryoko,0000,0000,0000,,and has won many tournaments.
+Dialogue: 0,0:04:56.87,0:04:59.24,Main Dialogue,Ryoko,0000,0000,0000,,I hear everyone in her hometown knows her
+Dialogue: 0,0:04:59.24,0:05:01.38,Main Dialogue,Ryoko,0000,0000,0000,,by her nickname, "The Tohoku Springhare."
+Dialogue: 0,0:05:01.86,0:05:03.21,Episode Title,Sign,0000,0000,0000,,{\an1\pos(92,283)\3c&H000000&\blur4\fs31}* "{\i1}Food Wars{\i0}" is a cooking anime
+Dialogue: 0,0:05:02.01,0:05:03.21,Main Dialogue Top,Megu,0000,0000,0000,,Yeah!
+Dialogue: 0,0:05:03.21,0:05:06.62,Main Dialogue,Buns,0000,0000,0000,,If anyone at Polar Star can actually \Npose a threat to Megumi,
+Dialogue: 0,0:05:06.62,0:05:09.60,Main Dialogue,Buns,0000,0000,0000,,it's none other than Isshiki-senpai!
+Dialogue: 0,0:05:14.39,0:05:15.37,Main Dialogue,Niku,0000,0000,0000,,Whoa!
+Dialogue: 0,0:05:15.37,0:05:20.46,Main Dialogue,Ryoko,0000,0000,0000,,Isshiki-senpai is using a long pips \Nrubber to keep Megumi on her toes.
+Dialogue: 0,0:05:20.46,0:05:23.09,Main Dialogue,Buns,0000,0000,0000,,But Megumi's totally gone \Nback to her neutral position,
+Dialogue: 0,0:05:23.09,0:05:25.21,Main Dialogue,Buns,0000,0000,0000,,and her forehand is still on point.
+Dialogue: 0,0:05:25.21,0:05:26.19,Main Dialogue,Buns,0000,0000,0000,,Way to go.
+Dialogue: 0,0:05:26.19,0:05:27.99,Main Dialogue,Soma,0000,0000,0000,,What did you even say just now?
+Dialogue: 0,0:05:31.37,0:05:32.49,Main Dialogue,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:05:32.49,0:05:34.12,Main Dialogue,Ryoko,0000,0000,0000,,Megumi's at match point!
+Dialogue: 0,0:05:34.12,0:05:36.25,Main Dialogue,Buns,0000,0000,0000,,Isshiki-senpai's through!
+Dialogue: 0,0:05:40.38,0:05:44.76,Italics Dialogue,Senpai,0000,0000,0000,,Is there nothing left for me to do?\N Come on, think... Think!
+Dialogue: 0,0:05:45.25,0:05:47.50,Italics Dialogue,Senpai,0000,0000,0000,,There must be a way I can turn the tables!
+Dialogue: 0,0:05:47.74,0:05:49.22,Episode Title,Sign,0000,0000,0000,,{\an1\3c&H000000&\blur4\fs30\pos(95,285)\3a&H32&}* "{\i1}Food Wars{\i0}" is a cooking anime
+Dialogue: 0,0:05:49.67,0:05:51.65,Main Dialogue,Matron,0000,0000,0000,,Huh? What was that?!
+Dialogue: 0,0:05:52.42,0:05:53.29,Main Dialogue,Megu,0000,0000,0000,,Matron?
+Dialogue: 0,0:05:53.29,0:05:53.59,Main Dialogue,Senpai,0000,0000,0000,,Go!
+Dialogue: 0,0:05:53.59,0:05:55.60,Main Dialogue,Megu,0000,0000,0000,,Sorry, I'm going to go see what's going on.
+Dialogue: 0,0:05:57.29,0:05:59.52,Main Dialogue,Senpai,0000,0000,0000,,Any of you want to take her place?
+Dialogue: 0,0:06:02.38,0:06:05.00,Main Dialogue,Alice,0000,0000,0000,,I'm so glad you could come with me, Erina.
+Dialogue: 0,0:06:05.00,0:06:05.36,Main Dialogue Top,Hisa,0000,0000,0000,,Yes.
+Dialogue: 0,0:06:05.36,0:06:06.80,Main Dialogue,Erina,0000,0000,0000,,You're as forceful as ever.
+Dialogue: 0,0:06:06.80,0:06:07.11,Main Dialogue Top,Hisa,0000,0000,0000,,Yes.
+Dialogue: 0,0:06:07.11,0:06:09.12,Main Dialogue,Erina,0000,0000,0000,,I told you that I have work.
+Dialogue: 0,0:06:09.12,0:06:10.70,Main Dialogue Top,Hisa,0000,0000,0000,,Thank you very much.
+Dialogue: 0,0:06:09.48,0:06:13.45,Main Dialogue,Alice,0000,0000,0000,,Well, Ryo-kun suddenly disappeared,\N and I was bored.
+Dialogue: 0,0:06:13.91,0:06:17.48,Main Dialogue,Hisa,0000,0000,0000,,Erina-sama, I was able to postpone \Neverything on your schedule today.
+Dialogue: 0,0:06:17.48,0:06:21.18,Main Dialogue,Erina,0000,0000,0000,,Thank you, Hisako. As for \Nthe rest of my work...
+Dialogue: 0,0:06:20.17,0:06:23.18,Main Dialogue Top,Alice,0000,0000,0000,,Ugh! You work too much, Erina!
+Dialogue: 0,0:06:23.18,0:06:27.09,Main Dialogue,Alice,0000,0000,0000,,The Autumn Elections and Stagiaire \Nare both done. It's time to relax!
+Dialogue: 0,0:06:27.56,0:06:28.15,Main Dialogue,Erina,0000,0000,0000,,But...
+Dialogue: 0,0:06:28.15,0:06:31.47,Main Dialogue,Hisa,0000,0000,0000,,For once, I agree with Miss Alice.
+Dialogue: 0,0:06:31.83,0:06:34.14,Main Dialogue,Hisa,0000,0000,0000,,It is important to rest sometimes.
+Dialogue: 0,0:06:34.57,0:06:38.87,Main Dialogue,Hisa,0000,0000,0000,,And... I'd like to enjoy the hot \Nspring with you, Erina-sama.
+Dialogue: 0,0:06:40.43,0:06:43.06,Main Dialogue,Erina,0000,0000,0000,,Indeed. If you insist, Hisako.
+Dialogue: 0,0:06:43.06,0:06:46.57,Main Dialogue,Hisa,0000,0000,0000,,And of course, I brought playing cards.
+Dialogue: 0,0:06:51.31,0:06:54.44,Main Dialogue,Buns,0000,0000,0000,,Today, I have to suffer because \Nof Ryoko {\i1}and{\i0} Nikumicchi...
+Dialogue: 0,0:06:54.44,0:06:56.98,Main Dialogue,Buns,0000,0000,0000,,This is just... It's just...
+Dialogue: 0,0:06:56.98,0:06:59.25,Main Dialogue,Buns,0000,0000,0000,,It's just not fair!
+Dialogue: 0,0:06:59.25,0:07:02.54,Main Dialogue,Buns,0000,0000,0000,,Is it because of meat? \NIs it the power of meat?!
+Dialogue: 0,0:07:02.54,0:07:07.38,Main Dialogue,Buns,0000,0000,0000,,But I have the power of gibier, too!
+Dialogue: 0,0:07:06.02,0:07:07.38,Main Dialogue,Niku,0000,0000,0000,,Uh...
+Dialogue: 0,0:07:07.38,0:07:09.04,Main Dialogue,Ryoko,0000,0000,0000,,Don't worry about it, Mito-san.
+Dialogue: 0,0:07:09.04,0:07:11.94,Main Dialogue,Ryoko,0000,0000,0000,,This is what it's always like \Nin the bath with Yuki.
+Dialogue: 0,0:07:11.94,0:07:14.51,Main Dialogue,Ryoko,0000,0000,0000,,Anyway, I wonder what's keeping Megumi.
+Dialogue: 0,0:07:16.69,0:07:20.86,Main Dialogue,Isa,0000,0000,0000,,We have hot springs back in Italy, \Nbut aren't Japanese hot springs great, Bro?
+Dialogue: 0,0:07:20.86,0:07:23.10,Main Dialogue,Isa,0000,0000,0000,,They have an elegance about them.
+Dialogue: 0,0:07:23.10,0:07:24.35,Main Dialogue,Taku,0000,0000,0000,,You're right, Isami.
+Dialogue: 0,0:07:27.28,0:07:28.11,Main Dialogue,Isa,0000,0000,0000,,What's the matter?
+Dialogue: 0,0:07:28.41,0:07:30.74,Main Dialogue,Taku,0000,0000,0000,,I don't see Yukihira.
+Dialogue: 0,0:07:31.19,0:07:35.62,Main Dialogue,Shun,0000,0000,0000,,Oh, Yukihira took off somewhere \Nwith Hayama and Kurokiba.
+Dialogue: 0,0:07:35.62,0:07:39.10,Main Dialogue,Glasses,0000,0000,0000,,Yeah, he said something about a competition.
+Dialogue: 0,0:07:39.10,0:07:40.08,Main Dialogue,Taku,0000,0000,0000,,A competition?!
+Dialogue: 0,0:07:40.36,0:07:42.28,Main Dialogue,Taku,0000,0000,0000,,How dare they leave me behind?!
+Dialogue: 0,0:07:42.28,0:07:46.12,Main Dialogue,Taku,0000,0000,0000,,I'm going to be the first\N to compete with Yukihira!
+Dialogue: 0,0:07:46.80,0:07:51.38,Main Dialogue,Isa,0000,0000,0000,,Oh, this happens all the time. \NDon't even worry about it.
+Dialogue: 0,0:07:52.23,0:07:55.76,Main Dialogue,Soma,0000,0000,0000,,Apparently, you can catch \Nchar and cherry salmon.
+Dialogue: 0,0:07:55.76,0:07:59.30,Main Dialogue,Soma,0000,0000,0000,,So why don't we have a cooking \Ncompetition with the fish we catch?
+Dialogue: 0,0:07:59.30,0:08:01.49,Main Dialogue,Kuro,0000,0000,0000,,I guess I'll be winning, then.
+Dialogue: 0,0:08:01.49,0:08:03.23,Main Dialogue,Akira,0000,0000,0000,,Who's going to judge the dishes?
+Dialogue: 0,0:08:03.23,0:08:05.73,Main Dialogue,Soma,0000,0000,0000,,Why don't we all just try \Neach other's dishes?
+Dialogue: 0,0:08:05.97,0:08:07.81,Main Dialogue,Akira,0000,0000,0000,,Can you really call that a competition?
+Dialogue: 0,0:08:08.05,0:08:10.28,Main Dialogue,Kuro,0000,0000,0000,,I guess I'll be winning, then.
+Dialogue: 0,0:08:10.28,0:08:13.19,Main Dialogue,Soma,0000,0000,0000,,Apparently there's a fish called \Nthe Master of the River, too.
+Dialogue: 0,0:08:13.19,0:08:16.50,Main Dialogue,Soma,0000,0000,0000,,Let's say if you catch that, \Nyou get ten points.
+Dialogue: 0,0:08:16.50,0:08:18.74,Main Dialogue,Akira,0000,0000,0000,,Again, what do these rules even mean?
+Dialogue: 0,0:08:19.58,0:08:22.22,Main Dialogue,Kuro,0000,0000,0000,,I guess I'll be winning, then.
+Dialogue: 0,0:08:20.01,0:08:22.22,Episode Title,Sign,0000,0000,0000,,{\an2\pos(330,270)\3c&H000000&\3a&H32&\blur4}Berserker Mode
+Dialogue: 0,0:08:22.76,0:08:25.49,Main Dialogue,Kuro,0000,0000,0000,,I'm on a whole different level than you two!
+Dialogue: 0,0:08:25.49,0:08:27.57,Main Dialogue,Kuro,0000,0000,0000,,For example, what do you call this?
+Dialogue: 0,0:08:27.57,0:08:28.85,Main Dialogue,Soma,0000,0000,0000,,Huh? A net?
+Dialogue: 0,0:08:28.85,0:08:29.93,Main Dialogue,Kuro,0000,0000,0000,,It's a tamo!
+Dialogue: 0,0:08:29.93,0:08:30.93,Main Dialogue,,0000,0000,0000,,And this?
+Dialogue: 0,0:08:30.93,0:08:31.67,Main Dialogue,Soma,0000,0000,0000,,A fishing rod?
+Dialogue: 0,0:08:31.67,0:08:32.96,Main Dialogue,Kuro,0000,0000,0000,,It's a cane rod!
+Dialogue: 0,0:08:32.96,0:08:34.47,Main Dialogue,Akira,0000,0000,0000,,This is just a silly quiz.
+Dialogue: 0,0:08:34.47,0:08:37.34,Main Dialogue,Akira,0000,0000,0000,,What does this prove about \Nyour fishing ability?
+Dialogue: 0,0:08:39.15,0:08:40.88,Main Dialogue,Kuro,0000,0000,0000,,Yeah, you've got a point.
+Dialogue: 0,0:08:40.88,0:08:42.58,Main Dialogue,Akira,0000,0000,0000,,You're not even going to fight that?
+Dialogue: 0,0:08:42.58,0:08:45.81,Main Dialogue,Soma,0000,0000,0000,,Man, you two are weird.
+Dialogue: 0,0:08:45.81,0:08:47.02,Main Dialogue,Akira,0000,0000,0000,,Don't lump me in with him.
+Dialogue: 0,0:08:47.02,0:08:48.40,Main Dialogue,Kuro,0000,0000,0000,,You're one to talk.
+Dialogue: 0,0:08:48.78,0:08:49.46,Main Dialogue,Soma,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:50.47,0:08:51.90,Main Dialogue,Niku,0000,0000,0000,,Hey, that's great.
+Dialogue: 0,0:08:51.90,0:08:54.65,Main Dialogue,Ryoko,0000,0000,0000,,This is homemade toner I made from koji.
+Dialogue: 0,0:08:54.65,0:08:55.50,Main Dialogue,Niku,0000,0000,0000,,Huh...
+Dialogue: 0,0:08:55.50,0:08:57.95,Main Dialogue,Buns,0000,0000,0000,,It makes your skin silky smooth.
+Dialogue: 0,0:08:57.95,0:08:59.70,Main Dialogue,Guy,0000,0000,0000,,Ow, ow, ow...
+Dialogue: 0,0:08:59.97,0:09:02.53,Main Dialogue,Megu,0000,0000,0000,,Are you all right? You shouldn't push yourself.
+Dialogue: 0,0:09:02.53,0:09:03.71,Main Dialogue,Niku,0000,0000,0000,,What happened?
+Dialogue: 0,0:09:04.13,0:09:05.09,Main Dialogue,Megu,0000,0000,0000,,Everyone...
+Dialogue: 0,0:09:05.09,0:09:07.17,Main Dialogue,Matron,0000,0000,0000,,I'm sorry for the ruckus.
+Dialogue: 0,0:09:07.50,0:09:09.77,Main Dialogue,Matron,0000,0000,0000,,Our head chef strained his back.
+Dialogue: 0,0:09:09.77,0:09:12.83,Main Dialogue,Chef,0000,0000,0000,,I'll get through this with \Nsheer will! Ow, ow, ow!
+Dialogue: 0,0:09:12.83,0:09:16.88,Main Dialogue,Megu,0000,0000,0000,,Please! Allow me to help you some way.
+Dialogue: 0,0:09:16.88,0:09:20.63,Main Dialogue,Matron,0000,0000,0000,,Well... The other chefs have \Nbeen stricken by sprained ankles,
+Dialogue: 0,0:09:20.63,0:09:23.86,Main Dialogue,Matron,0000,0000,0000,,pulled muscles, and falls, one after another,
+Dialogue: 0,0:09:23.86,0:09:26.35,Main Dialogue,Matron,0000,0000,0000,,so our kitchen staff has \Nbasically been wiped out.
+Dialogue: 0,0:09:26.74,0:09:27.95,Main Dialogue,Niku,0000,0000,0000,,Wiped out?
+Dialogue: 0,0:09:27.95,0:09:28.89,Main Dialogue,Buns,0000,0000,0000,,Is it a curse?
+Dialogue: 0,0:09:28.89,0:09:29.81,Main Dialogue,Ryoko,0000,0000,0000,,I'm sure it's a coincidence.
+Dialogue: 0,0:09:30.03,0:09:32.52,Main Dialogue,Matron,0000,0000,0000,,And then our current proprietor, \Nwho's third-generation,
+Dialogue: 0,0:09:32.52,0:09:34.15,Main Dialogue,Matron,0000,0000,0000,,accidentally booked another \Nreservation today.
+Dialogue: 0,0:09:34.15,0:09:38.78,Main Dialogue,Isa,0000,0000,0000,,Then this is probably the perfect \Ntime for us to help out.
+Dialogue: 0,0:09:39.04,0:09:42.72,Main Dialogue,Glasses,0000,0000,0000,,You have all these chefs present.\N Allow us to help.
+Dialogue: 0,0:09:42.72,0:09:46.38,Main Dialogue,Blonde,0000,0000,0000,,All of us managed to survive \Nthe Totsuki Stagiaire!
+Dialogue: 0,0:09:46.38,0:09:48.25,Main Dialogue,Spikes,0000,0000,0000,,Lo and behold, we're the \NPolar Star Dormitory!
+Dialogue: 0,0:09:48.25,0:09:49.52,Main Dialogue,Yuki,0000,0000,0000,,I'll help, too!
+Dialogue: 0,0:09:49.52,0:09:50.82,Main Dialogue,Ryoko,0000,0000,0000,,Please allow us to help.
+Dialogue: 0,0:09:50.82,0:09:52.19,Main Dialogue,Niku,0000,0000,0000,,Leave this to us!
+Dialogue: 0,0:09:53.32,0:09:55.21,Main Dialogue,Megu,0000,0000,0000,,Please, ma'am.
+Dialogue: 0,0:09:55.45,0:09:58.93,Main Dialogue,Matron,0000,0000,0000,,Absolutely. Thank you so much.
+Dialogue: 0,0:09:59.17,0:10:02.93,Main Dialogue,3rd,0000,0000,0000,,Welcome! Allow me to show you to your rooms.
+Dialogue: 0,0:10:02.93,0:10:04.14,Main Dialogue,Alice,0000,0000,0000,,Excellent.
+Dialogue: 0,0:10:04.37,0:10:05.82,Main Dialogue,Alice,0000,0000,0000,,A pleasure.
+Dialogue: 0,0:10:05.82,0:10:07.45,Main Dialogue,Hisa,0000,0000,0000,,Thank you for taking care of us.
+Dialogue: 0,0:10:07.45,0:10:09.10,Main Dialogue,Erina,0000,0000,0000,,What a lovely place.
+Dialogue: 0,0:10:09.10,0:10:13.48,Main Dialogue,Alice,0000,0000,0000,,It was super hard to get a reservation \Nat any of the hot spring inn around here.
+Dialogue: 0,0:10:14.11,0:10:17.11,Main Dialogue,Taku,0000,0000,0000,,Where are you? Where are you, Yukihira?!
+Dialogue: 0,0:10:17.34,0:10:21.88,Main Dialogue,Taku,0000,0000,0000,,Yukihira!
+Dialogue: 0,0:10:23.03,0:10:28.04,Main Dialogue Top,Isshi bg,0000,0000,0000,,Go, go, go, go, go, go...
+Dialogue: 0,0:10:23.92,0:10:27.44,Italics Dialogue,Isshi,0000,0000,0000,,No one's... coming back.
+Dialogue: 0,0:10:33.77,0:10:39.96,Main Dialogue,Alice,0000,0000,0000,,This feels so good!
+Dialogue: 0,0:10:39.96,0:10:43.88,Main Dialogue,Hisa,0000,0000,0000,,A hot spring that flows directly from the \Nsource really is the best, isn't it, Erina-sama?
+Dialogue: 0,0:10:43.88,0:10:48.04,Main Dialogue,Erina,0000,0000,0000,,Indeed. I don't remember the \Nlast time I felt this relaxed.
+Dialogue: 0,0:10:48.04,0:10:51.70,Main Dialogue,Alice,0000,0000,0000,,Apparently, this inn has several \Nother kinds of baths, too.
+Dialogue: 0,0:10:51.70,0:10:53.36,Main Dialogue,Alice,0000,0000,0000,,We'll definitely have to try them out.
+Dialogue: 0,0:10:53.36,0:10:56.32,Main Dialogue,Erina,0000,0000,0000,,I don't personally need to go in so many.
+Dialogue: 0,0:10:56.67,0:11:00.03,Main Dialogue,Alice,0000,0000,0000,,Oh, dear. As usual, you know \Nnothing of the world, Erina.
+Dialogue: 0,0:11:00.03,0:11:01.49,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\move(290,50,320,50)\frz-4.67\fax0.03}Barrel Baths
+Dialogue: 0,0:11:00.35,0:11:03.97,Main Dialogue,Alice,0000,0000,0000,,Experiencing different baths is a very \Ntraditional way of enjoying the hot springs.
+Dialogue: 0,0:11:01.49,0:11:02.95,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\an8\c&H23425B&\3c&H366498&\frz-9.85\fax0.17\move(420,65,398,65)\fs15}L{\3c&H356293&}ie{\3c&H345F8F&}-{\3c&H335C8A&}do{\3c&H325A85&}wn {\3c&H30557C&}B{\3c&H2F5277&}a{\3c&H2E5072&}t{\3c&H2D4E6E&}h{\3c&H2C4B69&}s
+Dialogue: 0,0:11:02.95,0:11:04.32,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\c&H4B8D9E&\3c&H68D0E9&\fs8\move(320,150,320,125)\fay.2}Waterfall\NShower\NBaths
+Dialogue: 0,0:11:03.97,0:11:05.58,Main Dialogue,Erina,0000,0000,0000,,R-Really?
+Dialogue: 0,0:11:05.58,0:11:09.25,Main Dialogue,Hisa,0000,0000,0000,,Erina-sama, before that, \Nour mealtime is approaching.
+Dialogue: 0,0:11:09.48,0:11:14.57,Main Dialogue,Alice,0000,0000,0000,,Oh, really? I wonder if their food will \Nbe delicious, Little Miss Secretary.
+Dialogue: 0,0:11:14.57,0:11:15.71,Main Dialogue,Hisa,0000,0000,0000,,"Little Miss Secretary"?!
+Dialogue: 0,0:11:15.99,0:11:18.67,Main Dialogue,Alice,0000,0000,0000,,I'm very curious to see if \Nthey can serve something
+Dialogue: 0,0:11:18.67,0:11:23.68,Main Dialogue,Alice,0000,0000,0000,,worthy of Erina's palate, since she has the \NGod Tongue and is one of the Elite Ten.
+Dialogue: 0,0:11:27.87,0:11:31.11,Main Dialogue,Soma,0000,0000,0000,,Heh, you caught another puny one.
+Dialogue: 0,0:11:31.11,0:11:33.77,Main Dialogue,Aki,0000,0000,0000,,The one you caught earlier \Nwas about the same.
+Dialogue: 0,0:11:34.09,0:11:36.69,Main Dialogue,Kuro,0000,0000,0000,,Fishing is a battle with nature!
+Dialogue: 0,0:11:36.69,0:11:39.78,Main Dialogue,Kuro,0000,0000,0000,,The fish won't bother with anyone \Nwho doesn't plan on winning!
+Dialogue: 0,0:11:40.08,0:11:43.07,Main Dialogue,Aki,0000,0000,0000,,Says the guy who hasn't \Ncaught a single one yet.
+Dialogue: 0,0:11:43.07,0:11:45.16,Main Dialogue,Soma,0000,0000,0000,,Didn't you grow up in a port town?
+Dialogue: 0,0:11:45.66,0:11:48.69,Main Dialogue,Kuro,0000,0000,0000,,Well, this is my first time river fishing.
+Dialogue: 0,0:11:48.69,0:11:50.16,Main Dialogue,Aki,0000,0000,0000,,What am I even supposed to say to that?
+Dialogue: 0,0:11:50.16,0:11:53.08,Main Dialogue,Soma,0000,0000,0000,,Don't you get tired of putting that \Nbandanna on and taking it off again?
+Dialogue: 0,0:11:54.89,0:11:57.25,Main Dialogue,Soma,0000,0000,0000,,That's a decent pull!
+Dialogue: 0,0:11:59.44,0:12:00.90,Main Dialogue,Akira,0000,0000,0000,,Be careful, Yukihira!
+Dialogue: 0,0:12:00.90,0:12:02.79,Main Dialogue,Soma,0000,0000,0000,,Hey, Hayama. Thanks.
+Dialogue: 0,0:12:02.79,0:12:05.01,Main Dialogue,Soma,0000,0000,0000,,Wait, is this thing...
+Dialogue: 0,0:12:06.97,0:12:08.89,Main Dialogue,Soma,0000,0000,0000,,the Master of the River?!
+Dialogue: 0,0:12:08.89,0:12:11.28,Main Dialogue,Akira,0000,0000,0000,,Kurokiba! Stop gawking and help us out!
+Dialogue: 0,0:12:11.28,0:12:12.18,Main Dialogue,Soma,0000,0000,0000,,Grab the net!
+Dialogue: 0,0:12:12.47,0:12:14.98,Main Dialogue,Kuro,0000,0000,0000,,Net? Oh. You mean the tamo.
+Dialogue: 0,0:12:14.98,0:12:16.90,Main Dialogue,Both,0000,0000,0000,,Put your damn bandanna back on!
+Dialogue: 0,0:12:20.33,0:12:22.69,Main Dialogue,Glasses,0000,0000,0000,,Hurry! It's almost time!
+Dialogue: 0,0:12:23.03,0:12:25.61,Main Dialogue,Shun,0000,0000,0000,,I'm almost done with this appetizer.
+Dialogue: 0,0:12:25.61,0:12:27.16,Main Dialogue,Ryoko,0000,0000,0000,,I'm almost done, too.
+Dialogue: 0,0:12:27.43,0:12:29.53,Main Dialogue,Niku,0000,0000,0000,,I'll show you what proper \Nroasting looks like.
+Dialogue: 0,0:12:29.83,0:12:34.03,Main Dialogue,3rd,0000,0000,0000,,I'm so sorry... This is all my fault.
+Dialogue: 0,0:12:34.03,0:12:37.21,Main Dialogue,Megu,0000,0000,0000,,Oh, no! It's all right! \NWe'll make it in time.
+Dialogue: 0,0:12:37.45,0:12:39.67,Main Dialogue,Guy,0000,0000,0000,,Leave the seasonal tempura to me!
+Dialogue: 0,0:12:39.67,0:12:42.13,Main Dialogue,Blonde,0000,0000,0000,,The sashimi side dishes are ready!
+Dialogue: 0,0:12:42.50,0:12:45.36,Main Dialogue,Buns,0000,0000,0000,,Ah, so that's what you're doing for dessert.
+Dialogue: 0,0:12:45.36,0:12:45.88,Main Dialogue,Isa,0000,0000,0000,,Yup.
+Dialogue: 0,0:12:46.63,0:12:49.63,Main Dialogue,Isa,0000,0000,0000,,I decided to use persimmons \Nsince it's autumn.
+Dialogue: 0,0:12:49.63,0:12:50.81,Main Dialogue,Buns,0000,0000,0000,,Looks yummy!
+Dialogue: 0,0:12:57.31,0:12:59.02,Main Dialogue,Kuro,0000,0000,0000,,Don't let your guard down!
+Dialogue: 0,0:13:00.86,0:13:05.95,Main Dialogue,Isshi,0000,0000,0000,,They're not in the baths, either. \NI wonder where everyone went...
+Dialogue: 0,0:13:11.83,0:13:15.71,Main Dialogue,Matron,0000,0000,0000,,Here are your appetizers. Please enjoy.
+Dialogue: 0,0:13:16.04,0:13:17.49,Main Dialogue,Alice,0000,0000,0000,,Let's eat!
+Dialogue: 0,0:13:18.47,0:13:22.28,Main Dialogue,Alice,0000,0000,0000,,Nothing beats a meal after \Nbeing in the hot springs.
+Dialogue: 0,0:13:22.28,0:13:23.34,Main Dialogue,Hisa,0000,0000,0000,,Let's eat.
+Dialogue: 0,0:13:24.11,0:13:25.34,Main Dialogue,Erina,0000,0000,0000,,Let's eat.
+Dialogue: 0,0:13:26.97,0:13:31.01,Main Dialogue,Alice,0000,0000,0000,,Oh, this is rather nice. \NSmoked cherry tomatoes.
+Dialogue: 0,0:13:31.64,0:13:34.02,Main Dialogue,Shun,0000,0000,0000,,Prince of Smoke.
+Dialogue: 0,0:13:31.87,0:13:34.02,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\an8\c&HD99C1F&\3c&HFFFFFF&\bord2\shad1\4c&HFFFFFF&\fs16\pos(55,45)\fad(1545,1)}P{\c&HD3971E&}\N{\c&HCE921D&}R{\c&HC88D1C&}\N{\c&HC2881B&}I{\c&HBC8319&}\N{\c&HB77E18&}N{\c&HB17917&}\N{\c&HAB7416&}C{\c&HA66F15&}\N{\c&HA06A14&}E{\c&H9A6513&}\N {\c&H8F5B11&}\N{\c&H895610&}O{\c&H83520E&}\N{\c&H7E4D0D&}F{\c&H78480C&}\N {\c&H6C3E0A&}\N{\c&H673909&}S{\c&H613408&}\N{\c&H5B2F07&}M{\c&H562A06&}\N{\c&H502504&}O{\c&H4A2003&}\N{\c&H441B02&}K{\c&H3F1601&}\N{\c&H391100&}E
+Dialogue: 0,0:13:34.27,0:13:36.02,Main Dialogue,Matron,0000,0000,0000,,Next is your bowl dish.
+Dialogue: 0,0:13:36.02,0:13:38.85,Main Dialogue,Hisa,0000,0000,0000,,Whoever made this is very knowledgeable \Nabout every ingredient
+Dialogue: 0,0:13:38.85,0:13:40.27,Main Dialogue,Hisa,0000,0000,0000,,in this shrimp dumpling soup.
+Dialogue: 0,0:13:41.00,0:13:43.28,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\pos(420,35)\fs19\c&HA9E7F6&\3c&H031F47&\bord2\fad(340,1)}The Know-It-All Professor of Tastes
+Dialogue: 0,0:13:41.13,0:13:43.28,Main Dialogue,Glasses,0000,0000,0000,,The Know-It-All Professor of Tastes.
+Dialogue: 0,0:13:43.60,0:13:46.20,Main Dialogue,Hisa,0000,0000,0000,,Erina-sama, how does it taste?
+Dialogue: 0,0:13:51.72,0:13:52.96,Main Dialogue,Soma,0000,0000,0000,,My arms...
+Dialogue: 0,0:13:52.96,0:13:54.72,Main Dialogue,Akira,0000,0000,0000,,Don't let your guard down, Yukihira!
+Dialogue: 0,0:13:54.72,0:13:56.62,Main Dialogue,Kuro,0000,0000,0000,,We're not done yet!
+Dialogue: 0,0:13:57.24,0:14:00.10,Main Dialogue Top,Buns,0000,0000,0000,,The Little Red Riding Hood \Nof the Gibier Forest!
+Dialogue: 0,0:13:57.39,0:14:00.10,sign_20077_263_The_Little_Red_R,Sign,0000,0000,0000,,{\pos(320,260)\fad(1217,492)}The Little Red Riding Hood of the Gibier Forest
+Dialogue: 0,0:14:00.10,0:14:03.25,Main Dialogue,erina,0000,0000,0000,,Red wine venison stew with \Na side of grape sauce.
+Dialogue: 0,0:14:04.28,0:14:06.72,Main Dialogue,Erina,0000,0000,0000,,A dish right out of a fairy tale.
+Dialogue: 0,0:14:07.57,0:14:09.15,Main Dialogue,Niku,0000,0000,0000,,Meat General.
+Dialogue: 0,0:14:07.57,0:14:09.70,sign_20321_267_Meat_General,Sign,0000,0000,0000,,{\pos(85,33)\c&H50CEE4&\fad(630,499)}M\NE\NA\NT\N \NG\NE\NN\NE\NR\NA\NL
+Dialogue: 0,0:14:09.92,0:14:13.97,Main Dialogue,Niku,0000,0000,0000,,This grilled dish... \NEverything's perfectly cooked.
+Dialogue: 0,0:14:13.97,0:14:16.92,Main Dialogue,Ryoko,0000,0000,0000,,The Fermentation Specialists: \NThe Sakaki Clan.
+Dialogue: 0,0:14:14.12,0:14:17.50,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\an9\c&H1B1BF1&\3c&HFFFFF6&\fad(1,499_}Fermentation
+Dialogue: 0,0:14:14.12,0:14:17.50,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\an7\c&H30396C&\3c&H64DEFA&)\fad(1,499)}Mikoshi
+Dialogue: 0,0:14:14.70,0:14:17.50,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\an8\c&H000000&\3c&HFFFFFF&\bord2\pos(505,230)\fs12\fad(382,499)}Fermentation\NSpecialists
+Dialogue: 0,0:14:15.33,0:14:17.50,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\pos(165,135)\c&H000000&\3c&HFFFFFF&\bord2\fad(1212,499)}The\NSakaki\N Clan
+Dialogue: 0,0:14:17.50,0:14:19.69,Main Dialogue,Hisa,0000,0000,0000,,Shio koji miso soup with mushrooms.
+Dialogue: 0,0:14:20.06,0:14:21.90,Main Dialogue,Hisa,0000,0000,0000,,Everything is nicely balanced.
+Dialogue: 0,0:14:26.55,0:14:31.50,Italics Dialogue,Megu,0000,0000,0000,,I hope that whoever eats \Nthis dish will feel happy.
+Dialogue: 0,0:14:38.13,0:14:39.46,Italics Dialogue,Erina,0000,0000,0000,,This almost feels like...
+Dialogue: 0,0:14:40.09,0:14:43.94,Italics Dialogue,Erina,0000,0000,0000,,being in a relaxing outdoor bath \Nwith fairies from Japan.
+Dialogue: 0,0:14:43.94,0:14:45.45,Main Dialogue,Fairies,0000,0000,0000,,Yay!
+Dialogue: 0,0:14:45.45,0:14:48.88,Italics Dialogue,Erina,0000,0000,0000,,Rice steamed with gingko nuts, \Nchestnuts, and yam.
+Dialogue: 0,0:14:53.36,0:14:55.26,Main Dialogue,Erina,0000,0000,0000,,They were all a little unrefined.
+Dialogue: 0,0:14:56.30,0:15:00.94,Main Dialogue,Erina,0000,0000,0000,,But they were all fun dishes \Nmade with great care.
+Dialogue: 0,0:15:01.23,0:15:02.47,Main Dialogue,Erina,0000,0000,0000,,If I had to compare it to something,
+Dialogue: 0,0:15:02.47,0:15:05.21,Main Dialogue,Erina,0000,0000,0000,,it's like watching the falling \Nmaple leaves under the moonlight
+Dialogue: 0,0:15:05.21,0:15:07.90,Main Dialogue,Erina,0000,0000,0000,,while enjoying the outdoor bath here.
+Dialogue: 0,0:15:10.71,0:15:14.87,Main Dialogue,Matron,0000,0000,0000,,They said the dishes were very refreshing.
+Dialogue: 0,0:15:15.13,0:15:16.88,Main Dialogue,All,0000,0000,0000,,Yeah!
+Dialogue: 0,0:15:19.16,0:15:28.24,Main Dialogue Top,Bg,0000,0000,0000,,Polar Star! Polar Star! Polar Star!\N Polar Star! Polar Star!
+Dialogue: 0,0:15:19.48,0:15:22.04,Main Dialogue,Isa,0000,0000,0000,,I'm all hungry now that I'm relaxed.
+Dialogue: 0,0:15:22.52,0:15:24.58,Main Dialogue,Shun,0000,0000,0000,,We should eat, too.
+Dialogue: 0,0:15:24.58,0:15:25.25,Main Dialogue,Glasses,0000,0000,0000,,Yeah.
+Dialogue: 0,0:15:25.25,0:15:27.24,Main Dialogue,Buns,0000,0000,0000,,I'm starving!
+Dialogue: 0,0:15:27.24,0:15:28.28,Main Dialogue,Niku,0000,0000,0000,,Great job.
+Dialogue: 0,0:15:28.28,0:15:29.71,Main Dialogue,Ryoko,0000,0000,0000,,We all worked really hard.
+Dialogue: 0,0:15:29.96,0:15:32.63,Main Dialogue,Isshi,0000,0000,0000,,I see. So that's what was going on.
+Dialogue: 0,0:15:32.92,0:15:34.68,Main Dialogue,Isshi,0000,0000,0000,,This is truly youth!
+Dialogue: 0,0:15:35.10,0:15:37.65,Main Dialogue,Glasses,0000,0000,0000,,Come on! Drink up that rice juice!
+Dialogue: 0,0:15:37.65,0:15:39.34,Main Dialogue,Shun,0000,0000,0000,,You guys are suffocating.
+Dialogue: 0,0:15:42.06,0:15:44.92,Main Dialogue,Megu,0000,0000,0000,,I finally got to go into the hot spring.
+Dialogue: 0,0:15:47.08,0:15:48.98,Main Dialogue,Megu,0000,0000,0000,,It's so pretty.
+Dialogue: 0,0:15:49.47,0:15:54.95,Italics Dialogue,Megu,0000,0000,0000,,I wonder if this is how the guests \Nfelt today after eating our dishes.
+Dialogue: 0,0:15:54.95,0:15:58.30,Main Dialogue,Buns,0000,0000,0000,,Woohoo! It sure is autumn!
+Dialogue: 0,0:15:58.30,0:15:59.90,Main Dialogue,Ryoko,0000,0000,0000,,How relaxing.
+Dialogue: 0,0:15:59.90,0:16:02.62,Main Dialogue,Niku,0000,0000,0000,,Just look at those autumn leaves!
+Dialogue: 0,0:16:04.08,0:16:05.41,Main Dialogue,Niku,0000,0000,0000,,Yukihira?!
+Dialogue: 0,0:16:05.41,0:16:07.55,Main Dialogue,Ryoko,0000,0000,0000,,And Kurokiba-kun and Hayama-kun?
+Dialogue: 0,0:16:07.55,0:16:09.96,Main Dialogue,Buns,0000,0000,0000,,Oh, yeah. They've been gone this whole time.
+Dialogue: 0,0:16:10.26,0:16:12.36,Main Dialogue,Soma,0000,0000,0000,,Oh, hey, Nikumi.
+Dialogue: 0,0:16:12.36,0:16:14.93,Main Dialogue,Niku,0000,0000,0000,,Where the hell have you been?!
+Dialogue: 0,0:16:15.30,0:16:17.39,Main Dialogue,Soma,0000,0000,0000,,Well, you see...
+Dialogue: 0,0:16:18.03,0:16:21.32,Main Dialogue,Soma,0000,0000,0000,,The fish they call the Master of \Nthe River was one hell of a fighter.
+Dialogue: 0,0:16:27.72,0:16:30.53,Main Dialogue,Soma,0000,0000,0000,,And yeah, it got away from us.
+Dialogue: 0,0:16:30.53,0:16:31.55,Main Dialogue,Buns,0000,0000,0000,,What?
+Dialogue: 0,0:16:31.55,0:16:33.27,Main Dialogue,Ryoko,0000,0000,0000,,That must've been rough.
+Dialogue: 0,0:16:34.29,0:16:35.34,Main Dialogue,Niku,0000,0000,0000,,Are you stupid?
+Dialogue: 0,0:16:35.34,0:16:36.95,Main Dialogue,Soma,0000,0000,0000,,Well...
+Dialogue: 0,0:16:36.95,0:16:40.30,Main Dialogue,Megu,0000,0000,0000,,Huh? Mr. Duckie? Mr. Duckie? Where'd you go?
+Dialogue: 0,0:16:40.30,0:16:42.74,Main Dialogue,Megu,0000,0000,0000,,Misfwer Dwuckie! Mr. Duckie!
+Dialogue: 0,0:16:42.74,0:16:46.12,Main Dialogue,Megu,0000,0000,0000,,Oh, no! What should I do? Mr. Duckie!
+Dialogue: 0,0:16:46.12,0:16:47.82,Main Dialogue,Erina,0000,0000,0000,,Are you talking about this?
+Dialogue: 0,0:16:50.67,0:16:51.82,Main Dialogue,Megu,0000,0000,0000,,Nakiri-san?!
+Dialogue: 0,0:16:51.82,0:16:55.26,Main Dialogue,Erina,0000,0000,0000,,Oh, Tadokoro-san. What a \Ncoincidence to see you here.
+Dialogue: 0,0:16:55.54,0:16:57.56,Main Dialogue,Megu,0000,0000,0000,,Yeah, what a surprise!
+Dialogue: 0,0:16:58.75,0:17:01.17,Italics Dialogue,Megu,0000,0000,0000,,Then the guests today were...
+Dialogue: 0,0:17:01.52,0:17:04.60,Main Dialogue,Erina,0000,0000,0000,,Are you all right? Have you \Nbeen in the bath too long?
+Dialogue: 0,0:17:04.60,0:17:06.66,Main Dialogue,Megu,0000,0000,0000,,Oh, I'm fine!
+Dialogue: 0,0:17:08.55,0:17:13.07,Italics Dialogue,Megu,0000,0000,0000,,I see. So she's the one who \Ncomplimented our dishes!
+Dialogue: 0,0:17:15.19,0:17:16.99,Main Dialogue,Megu,0000,0000,0000,,This feels nice.
+Dialogue: 0,0:17:16.99,0:17:20.99,Main Dialogue,Erina,0000,0000,0000,,Indeed. I feel like my \Nmind and body are free.
+Dialogue: 0,0:17:22.95,0:17:26.21,sign_15825_204_Barrel_Baths,Sign,0000,0000,0000,,{\an8\move(395,205,395,15)\c&H000000&\3c&H232421&\fay.5}Milk\NBath
+Dialogue: 0,0:17:23.65,0:17:26.21,Main Dialogue,Soma,0000,0000,0000,,We didn't get to do a cooking competition,
+Dialogue: 0,0:17:26.21,0:17:28.92,Main Dialogue,Soma,0000,0000,0000,,but I guess we have to fail sometimes, too.
+Dialogue: 0,0:17:29.34,0:17:30.94,Main Dialogue,Akira,0000,0000,0000,,We just ended up exhausted.
+Dialogue: 0,0:17:30.94,0:17:33.38,Main Dialogue,Kuro,0000,0000,0000,,Basically nothing happened today.
+Dialogue: 0,0:17:33.62,0:17:35.55,Main Dialogue,Soma,0000,0000,0000,,But hey, it was fun, right?
+Dialogue: 0,0:17:37.00,0:17:41.01,Main Dialogue,Soma,0000,0000,0000,,And this really sucks, \Nbut I lost to Hayama again.
+Dialogue: 0,0:17:41.46,0:17:42.96,Main Dialogue,Soma,0000,0000,0000,,In the fishing contest.
+Dialogue: 0,0:17:43.43,0:17:44.97,Main Dialogue,Akira,0000,0000,0000,,I can't say I feel like I won.
+Dialogue: 0,0:17:45.53,0:17:47.44,Main Dialogue,Kuro,0000,0000,0000,,I don't feel like I've lost, either.
+Dialogue: 0,0:17:47.44,0:17:49.88,Main Dialogue,Soma,0000,0000,0000,,I'm definitely winning next time!
+Dialogue: 0,0:17:51.22,0:17:51.90,Main Dialogue,Soma,0000,0000,0000,,What is it?
+Dialogue: 0,0:17:52.20,0:17:54.11,Main Dialogue,Kuro,0000,0000,0000,,I can hear Miss's voice.
+Dialogue: 0,0:17:54.11,0:17:54.75,Main Dialogue,Soma,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:54.75,0:17:58.99,Main Dialogue,Alice,0000,0000,0000,,Let go, Little Miss Secretary! \NI want to go in all of the baths!
+Dialogue: 0,0:17:58.99,0:18:02.70,Main Dialogue,Hisa,0000,0000,0000,,You mustn't! That bath has \Nswitched and is now for men!
+Dialogue: 0,0:18:02.70,0:18:04.22,Main Dialogue,Alice,0000,0000,0000,,I'm going in!
+Dialogue: 0,0:18:04.22,0:18:05.16,Main Dialogue,Hisa,0000,0000,0000,,Miss Alice!
+Dialogue: 0,0:18:05.75,0:18:09.12,Main Dialogue,Taku,0000,0000,0000,,Where is he? Where is he? \NWhere are you, Yukihira?!
+Dialogue: 0,0:18:09.12,0:18:14.15,Main Dialogue,Taku,0000,0000,0000,,Yukihira!
+Dialogue: 0,0:19:49.94,0:19:50.89,Main Dialogue,Soma,0000,0000,0000,,Takumi?
+Dialogue: 0,0:19:51.13,0:19:53.14,Main Dialogue,Taku,0000,0000,0000,,Yukihira!
+Dialogue: 0,0:19:53.14,0:19:53.81,Main Dialogue,Soma,0000,0000,0000,,Yeah?
+Dialogue: 0,0:19:53.81,0:19:55.86,Main Dialogue,Taku,0000,0000,0000,,I finally found you!
+Dialogue: 0,0:19:55.86,0:19:57.91,Main Dialogue,Isa,0000,0000,0000,,Welcome back, Bro.
+Dialogue: 0,0:19:57.91,0:20:00.12,Main Dialogue,Taku,0000,0000,0000,,Oh, hey, Isami. I'm back.
+Dialogue: 0,0:20:00.12,0:20:02.01,Main Dialogue,Soma,0000,0000,0000,,Where the hell did you go?
+Dialogue: 0,0:20:02.01,0:20:04.03,Main Dialogue,Taku,0000,0000,0000,,Where the hell were {\i1}you{\i0}, Yukihira?!
+Dialogue: 0,0:20:04.26,0:20:06.29,Main Dialogue,Taku,0000,0000,0000,,Don't make me worry so much!
+Dialogue: 0,0:20:06.29,0:20:11.83,Main Dialogue,Taku,0000,0000,0000,,First off, if you're having a cooking contest,\Nyou should obviously call me first!
+Dialogue: 0,0:20:11.83,0:20:15.96,Main Dialogue,Taku,0000,0000,0000,,Listen here, Yukihira! \NSomeday soon, you will face me!
+Dialogue: 0,0:20:16.59,0:20:17.92,Main Dialogue,Soma,0000,0000,0000,,S-Sure?
+Dialogue: 0,0:20:17.92,0:20:21.56,Main Dialogue,Taku,0000,0000,0000,,Do you have any idea how long I've been \Nwalking around looking for you, Yukihira?
+Dialogue: 0,0:20:21.56,0:20:24.54,Main Dialogue,Taku,0000,0000,0000,,Listen carefully! I'm very, very angry!
+Dialogue: 0,0:20:24.54,0:20:26.19,Main Dialogue,Soma,0000,0000,0000,,Okay, fine, jeez...
+Dialogue: 0,0:20:29.06,0:20:31.06,Signs,Sign,0000,0000,0000,,{\fs25}Glad You Liked It
+Dialogue: 0,0:20:31.74,0:20:35.10,Main Dialogue,Taku,0000,0000,0000,,Yukihira, did your hair get longer?
+Dialogue: 0,0:20:35.10,0:20:36.44,Main Dialogue,Soma,0000,0000,0000,,Did it?
+Dialogue: 0,0:20:36.44,0:20:38.02,Main Dialogue,Isshi,0000,0000,0000,,Ah, youth!
+Dialogue: 0,0:20:38.02,0:20:39.77,Disgusting Signs,Sign,0000,0000,0000,,{\an8\pos(320,20)}Disgusting
+Dialogue: 0,0:20:38.63,0:20:39.77,Main Dialogue,Soma,0000,0000,0000,,Disgusting!
+Dialogue: 0,0:20:39.77,0:20:42.40,Black Signs,Sign,0000,0000,0000,,{\an7\pos(115,118)\fs15\fsp6\fad(1,598)}Original Story: Tsukuda Yuto
+Dialogue: 0,0:20:39.77,0:20:42.40,Black Signs,Sign,0000,0000,0000,,{\an7\pos(115,215)\fs15\fsp6\fad(1,598)}Key Animation: Saeki Shun
+Dialogue: 0,0:20:39.77,0:20:42.40,Black Signs,Sign,0000,0000,0000,,{\an7\pos(115,310)\fs15\fsp6\fad(1,598)}Assistance: Morisaki Yuki
+Dialogue: 0,0:20:42.19,0:20:44.49,Black Signs,Sign,0000,0000,0000,,{\an2\pos(320,75)\fsp6\fad(1238,1)}Key Animation: Nakama Ryo
+Dialogue: 0,0:20:42.19,0:20:44.49,Black Signs,Sign,0000,0000,0000,,{\an8\pos(320,255)\fsp6\fad(1238,1)}Assistance: Nope
+Dialogue: 0,0:20:44.49,0:20:48.24,Signs,Sign,0000,0000,0000,,{\c&H1BA9EA&\3c&HFFFFFF&\3a&H32&\fad(398,1)}Food Wars!
+Dialogue: 0,0:20:45.17,0:20:48.24,Signs,Sign,0000,0000,0000,,{\fs12\pos(540,55)\c&H988225&\3c&HFFFFFF&\3a&H19&\fad(844,1)}N\NA\NK\NA\NM\NA\N \NR\NY\NO\N \NV\NE\NR\NS\NI\NO\NN
+Dialogue: 0,0:20:45.34,0:20:48.24,Signs,Sign,0000,0000,0000,,{\pos(145,195)\c&H8C7F24&\3c&HFFFFFF&\3a&H19&}~Ukiyo Is \Na Bad Idea~
+Dialogue: 0,0:20:48.71,0:20:52.48,Main Dialogue,Soma,0000,0000,0000,,Man... squid tentacles and peanut \Nbutter are just the worst.
+Dialogue: 0,0:20:53.45,0:20:56.50,Main Dialogue,Soma,0000,0000,0000,,It's so gross, I can only laugh.
+Dialogue: 0,0:20:58.30,0:21:00.46,Main Dialogue,Erina,0000,0000,0000,,This isn't funny at all, Yukihira-kun!
+Dialogue: 0,0:21:00.46,0:21:02.09,Main Dialogue,Erina,0000,0000,0000,,My tongue is sullied just by looking at you!
+Dialogue: 0,0:21:02.51,0:21:04.80,Main Dialogue,Erina,0000,0000,0000,,Make me an egg dish to \Natone for your behavior.
+Dialogue: 0,0:21:05.26,0:21:07.67,Main Dialogue,Erina,0000,0000,0000,,I'll forgive you if you \Ncan excite my palate.
+Dialogue: 0,0:21:07.67,0:21:09.46,Main Dialogue,Soma,0000,0000,0000,,What's even going on here?
+Dialogue: 0,0:21:09.46,0:21:11.10,Main Dialogue,Hisa,0000,0000,0000,,Shut your mouth, Yukihira Soma!
+Dialogue: 0,0:21:11.41,0:21:15.35,Main Dialogue,Hisa,0000,0000,0000,,It's not like I can write a story as good \Nas Tsukuda-sensei! Quit complaining!
+Dialogue: 0,0:21:15.35,0:21:16.98,Main Dialogue,Erina,0000,0000,0000,,Are you going to do it or not?
+Dialogue: 0,0:21:16.98,0:21:18.52,Main Dialogue,Soma,0000,0000,0000,,Okay, fine.
+Dialogue: 0,0:21:18.83,0:21:20.62,Main Dialogue,Soma,0000,0000,0000,,Anything's fine? Like nori bento?
+Dialogue: 0,0:21:20.62,0:21:22.98,Main Dialogue,Erina,0000,0000,0000,,I clearly told you to make \Nme a dish with eggs.
+Dialogue: 0,0:21:24.90,0:21:28.03,Main Dialogue,Soma,0000,0000,0000,,Hang on to your seat, Examiner Nakiri!
+Dialogue: 0,0:21:24.90,0:21:28.74,Black Signs,Sfx,0000,0000,0000,,{\bord0}Squeeze
+Dialogue: 0,0:21:29.25,0:21:31.14,Italics Dialogue,Hisa,0000,0000,0000,,Eggs are a fundamental ingredient
+Dialogue: 0,0:21:31.14,0:21:33.45,Italics Dialogue,Hisa,0000,0000,0000,,in Japanese, Western, and Chinese \Ncuisine, across all culinary genres.
+Dialogue: 0,0:21:33.78,0:21:35.96,Italics Dialogue,Hisa,0000,0000,0000,,What will he serve to Erina-sama,
+Dialogue: 0,0:21:35.96,0:21:39.83,Italics Dialogue,Hisa,0000,0000,0000,,who tastes haute egg \Ncuisine on a daily basis?
+Dialogue: 0,0:21:40.04,0:21:41.04,Main Dialogue,Soma,0000,0000,0000,,Chop!
+Dialogue: 0,0:21:40.15,0:21:41.04,Black Signs,Sfx,0000,0000,0000,,{\bord0}Chop
+Dialogue: 0,0:21:42.32,0:21:43.50,Black Signs,Sfx,0000,0000,0000,,{\bord0}Crack
+Dialogue: 0,0:21:42.32,0:21:43.50,Main Dialogue,Soma,0000,0000,0000,,Crack!
+Dialogue: 0,0:21:43.50,0:21:44.36,Main Dialogue,Soma,0000,0000,0000,,Open!
+Dialogue: 0,0:21:43.50,0:21:47.47,Black Signs,Sfx,0000,0000,0000,,{\bord0\an9\pos(565,20)}Open
+Dialogue: 0,0:21:44.36,0:21:47.47,Main Dialogue,Erina,0000,0000,0000,,This is so boring, I'd like to \Napologize to Saeki-sensei myself.
+Dialogue: 0,0:21:47.47,0:21:53.18,Main Dialogue Top,Soma,0000,0000,0000,,Chop, chop, chop, chop, chop...
+Dialogue: 0,0:21:47.47,0:21:53.18,Black Signs,Sfx,0000,0000,0000,,{\bord0\fs15\pos(130,104)}Chop Chop Chop\N Chop Chop Chop
+Dialogue: 0,0:21:47.78,0:21:50.62,Main Dialogue,Hisa,0000,0000,0000,,He's starting to look like \Nsomeone who can't cook.
+Dialogue: 0,0:21:50.62,0:21:53.18,Main Dialogue,Erina,0000,0000,0000,,He must not understand how \Nvaluable my tongue is.
+Dialogue: 0,0:21:53.47,0:21:54.87,Main Dialogue,Erina,0000,0000,0000,,He doesn't understand my noble pedigree,
+Dialogue: 0,0:21:54.87,0:21:56.64,Main Dialogue,Erina,0000,0000,0000,,as a stray dog could not\N comprehend a gemstone's value.
+Dialogue: 0,0:21:56.93,0:21:59.35,Main Dialogue,Erina,0000,0000,0000,,So, what are you making?
+Dialogue: 0,0:21:59.35,0:22:02.61,Main Dialogue,Soma,0000,0000,0000,,Lolz, you still can't tell?
+Dialogue: 0,0:22:02.62,0:22:03.50,Main Dialogue,Soma,0000,0000,0000,,Here you go.
+Dialogue: 0,0:22:03.50,0:22:04.86,Main Dialogue,Erina,0000,0000,0000,,What in the world is that?!
+Dialogue: 0,0:22:05.20,0:22:08.82,Main Dialogue,Erina,0000,0000,0000,,Stop fooling around! You really are \Na bottom-feeding cook, Yukihira-kun!
+Dialogue: 0,0:22:09.15,0:22:12.36,Main Dialogue,Soma,0000,0000,0000,,But this dish hasn't shown \Nits true form yet.
+Dialogue: 0,0:22:12.36,0:22:13.87,Main Dialogue,Erina,0000,0000,0000,,What do you mean by that?
+Dialogue: 0,0:22:13.87,0:22:15.27,Main Dialogue,Soma,0000,0000,0000,,Now for the finish!
+Dialogue: 0,0:22:15.27,0:22:16.83,Main Dialogue,Erina,0000,0000,0000,,And what's that supposed to be?!
+Dialogue: 0,0:22:17.43,0:22:18.86,Main Dialogue,Erina,0000,0000,0000,,But what is this?
+Dialogue: 0,0:22:18.86,0:22:22.51,Main Dialogue,Erina,0000,0000,0000,,The mellow aroma of this thing that's \Nbeen simmered slowly over time...
+Dialogue: 0,0:22:22.51,0:22:24.67,Main Dialogue,Erina,0000,0000,0000,,What is it? Chicken? Seriously, what?
+Dialogue: 0,0:22:24.91,0:22:27.76,Main Dialogue,Soma,0000,0000,0000,,Dig in! Eh? Eh? Eh? Eh? Eh?
+Dialogue: 0,0:22:28.68,0:22:29.72,Main Dialogue,,0000,0000,0000,,Splork.
+Dialogue: 0,0:22:28.78,0:22:29.72,Black Signs,Sfx,0000,0000,0000,,{\bord0}Splork
+Dialogue: 0,0:22:29.72,0:22:32.43,Main Dialogue,Erina,0000,0000,0000,,La...
+Dialogue: 0,0:22:32.43,0:22:33.18,Main Dialogue,Hisa,0000,0000,0000,,Erina-sama?!
+Dialogue: 0,0:22:34.95,0:22:37.52,Main Dialogue,Erina,0000,0000,0000,,A world of flavor I've never known...
+Dialogue: 0,0:22:37.52,0:22:39.74,Main Dialogue,Soma,0000,0000,0000,,I took, like, chicken wings and stock and stuff,
+Dialogue: 0,0:22:39.74,0:22:41.39,Main Dialogue,Soma,0000,0000,0000,,and did this and that with them,
+Dialogue: 0,0:22:41.39,0:22:44.68,Main Dialogue,Soma,0000,0000,0000,,because I remembered my dad said \Nthat'd make the flavors awesome.
+Dialogue: 0,0:22:44.68,0:22:46.82,Main Dialogue,Soma,0000,0000,0000,,Then I stuck them all in a \Ngiant pot and did something.
+Dialogue: 0,0:22:46.82,0:22:51.20,Main Dialogue,Soma,0000,0000,0000,,There was something about saltiness that \Nbrought out the eggs' flavor or something.
+Dialogue: 0,0:22:52.55,0:22:56.37,Main Dialogue,Hisa,0000,0000,0000,,You couldn't even include \NMorisaki-sensei's endless knowledge?!
+Dialogue: 0,0:22:56.85,0:23:01.17,Italics Dialogue,Erina,0000,0000,0000,,I can't... accept this.
+Dialogue: 0,0:23:01.87,0:23:06.84,Main Dialogue,Sfx,0000,0000,0000,,Tickle, tickle, tickle, tickle...
+Dialogue: 0,0:23:02.14,0:23:06.33,Main Dialogue,Erina,0000,0000,0000,,Go away!
+Dialogue: 0,0:23:06.84,0:23:09.30,Black Signs,Sfx,0000,0000,0000,,{\bord0\pos(460,20)\fs25}Bam
+Dialogue: 0,0:23:07.11,0:23:09.30,Main Dialogue,Soma,0000,0000,0000,,Glad you liked it... Actually, I'm sorry.
+Dialogue: 0,0:23:09.30,0:23:11.28,Main Dialogue,Megu,0000,0000,0000,,Great job, Soma-kun!
+Dialogue: 0,0:23:09.30,0:23:11.83,Main Dialogue Top,Bg,0000,0000,0000,,Crowd, crowd. Crowd, crowd, Crowd, crowd.
+Dialogue: 0,0:23:09.30,0:23:12.76,Black Signs,Sfx,0000,0000,0000,,{\bord0\pos(500,70)}Crowd Crowd\NCrowd Crowd
+Dialogue: 0,0:23:11.28,0:23:12.76,Main Dialogue,Soma,0000,0000,0000,,Tadokoro. Everyone.
+Dialogue: 0,0:23:11.83,0:23:12.76,Main Dialogue Top,Bgg,0000,0000,0000,,Crowd, crowd.
+Dialogue: 0,0:23:12.76,0:23:16.56,Main Dialogue,Megu,0000,0000,0000,,You sure did have a lot going on. \NWere you not at your best today?
+Dialogue: 0,0:23:16.56,0:23:18.74,Main Dialogue,Soma,0000,0000,0000,,Yeah, but that's okay.
+Dialogue: 0,0:23:18.91,0:23:26.07,Black Signs,Sign,0000,0000,0000,,{\pos(130,25)\bord1\fad(2551,1)\3c&HD4DDDE&}I guess we have to \Nfail sometimes, too!
+Dialogue: 0,0:23:19.07,0:23:21.81,Main Dialogue,Soma,0000,0000,0000,,I guess we have to fail sometimes, too!
+Dialogue: 0,0:23:21.81,0:23:26.07,Main Dialogue,Dad,0000,0000,0000,,Soma! Hurry up and get to my level!
+Dialogue: 0,0:23:48.05,0:23:50.01,Signs,Sign,0000,0000,0000,,{\c&H230ECC&\bord0\blur1}Seriously {\c&HBAF1F2&}Sorry
+
