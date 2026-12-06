@@ -1,0 +1,361 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Next_Ep_Number,Trebuchet MS,17,&H00000100,&H000000FF,&H00000000,&HA0FAFDFA,-1,0,0,0,120,120,0,0,1,0,1,2,0010,0010,0250,1
+Style: Next_Ep_Title,Trebuchet MS,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,120,120,0,0,1,2,1,5,0010,0010,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:18.29,0:00:21.83,Flashback_Italics,Sylpha,0000,0000,0000,,The straw mats on these posts have been \Ncompressed as much as possible with sorcery.
+Dialogue: 0,0:00:21.83,0:00:23.71,Flashback_Italics,Sylpha,0000,0000,0000,,I can cut them. And yet...
+Dialogue: 0,0:00:24.62,0:00:28.91,Flashback_Italics,Sylpha,0000,0000,0000,,If I put my real strength into \Nthe blow, the sword is bent.
+Dialogue: 0,0:00:36.81,0:00:39.91,Flashback_Italics,Sylpha,0000,0000,0000,,The mat shouldn't spin out like that.
+Dialogue: 0,0:00:40.31,0:00:43.00,Flashback_Italics,Sylpha,0000,0000,0000,,I can't fight at full strength \Nin battle at this rate...
+Dialogue: 0,0:00:43.41,0:00:44.91,Flashback_Italics,Sylpha,0000,0000,0000,,the swords won't be able to withstand it.
+Dialogue: 0,0:00:45.98,0:00:49.67,Flashback_Italics,Sylpha,0000,0000,0000,,I can restrain my strength, but...
+Dialogue: 0,0:00:50.08,0:00:52.55,Flashback_Italics,Sylpha,0000,0000,0000,,He was more durable than these posts.
+Dialogue: 0,0:00:53.20,0:00:56.67,Flashback_Italics,Sylpha,0000,0000,0000,,If I want to be able to \Nbisect a demon, then...
+Dialogue: 0,0:01:18.28,0:01:23.70,Sign_Basic,Sign,0000,0000,0000,,{\fad(2225,0)\an2\fnArial\be1\bord.5\c&H3902FC&\3c&HFDFDFC&\pos(320,37.5)\b1\shad0}I Was Reincarnated as the {\fnVerdana}7th Prince
+Dialogue: 1,0:01:18.28,0:01:23.70,Sign_Basic,Sign,0000,0000,0000,,{\q2\fad(2225,1)\fnTimes New Roman\b1\be1\bord.5\c&H060303&\3c&HFDFDFC&\pos(320,340)\shad0}so I Can Take My Time {\c&H3B03FF&\alpha&H00&}Perfecting {\c&H020204&}My Magical Ability
+Dialogue: 0,0:02:30.52,0:02:36.53,Sign_Basic,Episode title,0000,0000,0000,,{\fad(500,550)\pos(605,310)\an3\fnVerdana\b1\fs18\fscx86\c&H000100&\3c&HF2F3FE&\shad0\pos(34,313.333)}Episode 10:    {\c&H4128ED&\fscx100\fsp1.5}Sylpha's Blade
+Dialogue: 0,0:02:37.44,0:02:39.04,Main,Ren,0000,0000,0000,,The second prince!
+Dialogue: 0,0:02:40.30,0:02:43.02,Main,Crow,0000,0000,0000,,That maid... where have I seen her before?
+Dialogue: 0,0:02:43.76,0:02:45.86,Main,Ren,0000,0000,0000,,Help's here.
+Dialogue: 0,0:02:46.45,0:02:47.53,Main,Sylpha/Albert,0000,0000,0000,,Huh??
+Dialogue: 0,0:02:46.45,0:02:47.54,Main - Top,Sign,0000,0000,0000,,Huh??
+Dialogue: 0,0:02:49.12,0:02:51.62,Main,Albert,0000,0000,0000,,The first matter is to \Ndeal with these people.
+Dialogue: 0,0:02:51.62,0:02:55.21,Main,Dian,0000,0000,0000,,Wait, doesn't the demon mob come \Nfirst? They seem more important!
+Dialogue: 0,0:02:55.21,0:02:56.76,Main,Soldier A,0000,0000,0000,,This one was up in the tower.
+Dialogue: 0,0:02:57.66,0:02:58.92,Main,Sylpha,0000,0000,0000,,No.
+Dialogue: 0,0:02:59.48,0:03:01.82,Main,Sylpha,0000,0000,0000,,These people come first.
+Dialogue: 0,0:03:02.48,0:03:07.68,Main,Sylpha,0000,0000,0000,,Assassin Guild, your scheme \Nhas been laid bare...
+Dialogue: 0,0:03:07.99,0:03:09.72,Main,Sylpha,0000,0000,0000,,Now, where is Prince Lloyd?
+Dialogue: 0,0:03:09.72,0:03:10.57,Main,Guild,0000,0000,0000,,Not good!
+Dialogue: 0,0:03:11.09,0:03:13.12,Main,Sylpha,0000,0000,0000,,For every minute of silence,
+Dialogue: 0,0:03:13.55,0:03:16.45,Main,Sylpha,0000,0000,0000,,or every time you try to lie, \None of your heads will come off.
+Dialogue: 0,0:03:16.45,0:03:19.48,Main,Galilea,0000,0000,0000,,P-Prince Lloyd is fighting \Nin the lord's castle!
+Dialogue: 0,0:03:19.48,0:03:22.07,Main,Albert,0000,0000,0000,,Fighting? With whom? For what reason?
+Dialogue: 0,0:03:22.07,0:03:24.93,Main,Talia,0000,0000,0000,,For the sake of us, the Assassin's Guild.
+Dialogue: 0,0:03:24.93,0:03:28.28,Main,Ren,0000,0000,0000,,Yeah, he's up against \Nthe boss of the demons!
+Dialogue: 0,0:03:28.28,0:03:29.18,Main,Babylon,0000,0000,0000,,Wait!
+Dialogue: 0,0:03:29.18,0:03:31.73,Main,Babylon,0000,0000,0000,,Don't forget our promise to Prince Lloyd.
+Dialogue: 0,0:03:33.18,0:03:36.58,Flashback,Lloyd,0000,0000,0000,,Oh, right... I don't think it's likely, but,
+Dialogue: 0,0:03:36.97,0:03:41.35,Flashback,Lloyd,0000,0000,0000,,if you run into anyone from the castle,
+Dialogue: 0,0:03:41.35,0:03:44.65,Flashback,Lloyd,0000,0000,0000,,keep my strength and Grim a secret.
+Dialogue: 0,0:03:44.65,0:03:46.10,Flashback_Italics,Grim,0000,0000,0000,,He's about to conk out.
+Dialogue: 0,0:03:46.10,0:03:49.60,Flashback,Galilea,0000,0000,0000,,Okay... but why keep it a secret?
+Dialogue: 0,0:03:49.60,0:03:52.53,Flashback,Lloyd,0000,0000,0000,,The attention would be annoying...
+Dialogue: 0,0:03:52.53,0:03:57.01,Flashback,Lloyd,0000,0000,0000,,I just want to be able to \Nfocus on my magic studies...
+Dialogue: 0,0:03:57.01,0:04:00.70,Flashback,Lloyd,0000,0000,0000,,I'm being serious here... please.
+Dialogue: 0,0:04:01.56,0:04:05.90,Main,Babylon,0000,0000,0000,,The people from the castle can't find \Nout about Prince Lloyd's fight!
+Dialogue: 0,0:04:05.90,0:04:09.55,Main,Babylon,0000,0000,0000,,They'll see how strong he is, \Nand they'd get in the way!
+Dialogue: 0,0:04:09.55,0:04:11.91,Main,Ren,0000,0000,0000,,Then what do we say?!
+Dialogue: 0,0:04:11.91,0:04:15.43,Main,Sylpha,0000,0000,0000,,Right, it's time to have someone \Nsay goodbye to their head.
+Dialogue: 0,0:04:15.43,0:04:16.92,Main,Ren,0000,0000,0000,,W-Wait!
+Dialogue: 0,0:04:18.33,0:04:21.59,Main,Ren,0000,0000,0000,,Lloyd is fighting a total loser!
+Dialogue: 0,0:04:21.59,0:04:22.96,Main,Guild,0000,0000,0000,,Yeah!
+Dialogue: 0,0:04:25.74,0:04:28.31,Main,Sylpha,0000,0000,0000,,I suppose I can start with you.
+Dialogue: 0,0:04:29.14,0:04:30.47,Main,Albert,0000,0000,0000,,Wait, Sylpha.
+Dialogue: 0,0:04:31.32,0:04:35.58,Main,Galilea,0000,0000,0000,,Prince Albert is supposed to be the kindest \Nand most intellectual of all the princes!
+Dialogue: 0,0:04:35.58,0:04:38.82,Main,Talia,0000,0000,0000,,I'm sure he'll believe us!
+Dialogue: 0,0:04:38.82,0:04:41.98,Main,Babylon/Crow,0000,0000,0000,,Hooray for Albert! Hooray for Albert!
+Dialogue: 0,0:04:42.25,0:04:44.63,Main,Albert,0000,0000,0000,,I don't like starting with a child, \Nso let's do one of the adults first.
+Dialogue: 0,0:04:44.63,0:04:46.27,Main,Guild,0000,0000,0000,,Bwuhhh?
+Dialogue: 0,0:04:46.27,0:04:47.73,Main,Albert,0000,0000,0000,,Shut up, all of you.
+Dialogue: 0,0:04:48.21,0:04:49.23,Main,Albert,0000,0000,0000,,Look at this!
+Dialogue: 0,0:04:49.23,0:04:51.50,Main,Galilea,0000,0000,0000,,That's Prince Lloyd's!
+Dialogue: 0,0:04:51.50,0:04:58.02,Main,Albert,0000,0000,0000,,Why would Lloyd be fighting for the \Npeople who left this out as a threat?
+Dialogue: 0,0:04:58.02,0:05:00.87,Main,Albert,0000,0000,0000,,Don't try and feed us nonsense.
+Dialogue: 0,0:05:00.87,0:05:01.59,Main,Galilea,0000,0000,0000,,You've got it all wrong!
+Dialogue: 0,0:05:01.59,0:05:05.49,Main,Galilea,0000,0000,0000,,The clothes were just covered in my \Nfluids, so we left them out to dry...
+Dialogue: 0,0:05:05.49,0:05:08.55,Main,Albert/Sylpha,0000,0000,0000,,Covered in your fluids?!
+Dialogue: 0,0:05:05.76,0:05:10.76,Sign_Basic,Sign,0000,0000,0000,,{\fad(2250,0)\an9\pos(628,30)\fnTimes New Roman\b1\shad0\c&HDDC67F&\3c&HFFFFFD&}Covered in\Nyour fluids?!
+Dialogue: 0,0:05:08.55,0:05:10.76,Main,Galilea,0000,0000,0000,,Wow! Nothing I say is gonna help, is it?!
+Dialogue: 0,0:05:11.08,0:05:12.08,Main,Ren,0000,0000,0000,,Wait!
+Dialogue: 0,0:05:13.01,0:05:18.01,Main,Ren,0000,0000,0000,,It's only natural you \Ndon't believe us. But...
+Dialogue: 0,0:05:18.76,0:05:22.76,Main,Ren,0000,0000,0000,,Just like how you all are \Nworried about Lloyd,
+Dialogue: 0,0:05:23.16,0:05:29.19,Main,Ren,0000,0000,0000,,I'm grateful for how you've saved my family.
+Dialogue: 0,0:05:29.19,0:05:32.04,Main,Ren,0000,0000,0000,,I'll do whatever you want. \NI'll even be punished!
+Dialogue: 0,0:05:32.44,0:05:38.79,Main,Ren,0000,0000,0000,,But those demons... they took Jade... \Ntook one of my family!
+Dialogue: 0,0:05:38.79,0:05:41.46,Main,Ren,0000,0000,0000,,That's why Lloyd's fighting!
+Dialogue: 0,0:05:41.46,0:05:43.41,Main,Ren,0000,0000,0000,,You have to believe me!
+Dialogue: 0,0:05:50.30,0:05:52.68,Main,Citizen D,0000,0000,0000,,You damned humans!
+Dialogue: 0,0:05:56.40,0:05:58.19,Main,Galilea,0000,0000,0000,,A lesser fenrir?!
+Dialogue: 0,0:05:59.27,0:06:01.40,Main,Alieze,0000,0000,0000,,I think that...
+Dialogue: 0,0:06:02.63,0:06:05.01,Main,Alieze,0000,0000,0000,,we can believe the girl!
+Dialogue: 0,0:06:05.70,0:06:10.44,Main,Alieze,0000,0000,0000,,If nothing else, Liru would've gobbled \Nher up if she sensed any bad intentions.
+Dialogue: 0,0:06:10.80,0:06:12.17,Main,Albert,0000,0000,0000,,All right.
+Dialogue: 0,0:06:12.17,0:06:14.46,Main,Albert,0000,0000,0000,,I'll put our faith in her instinct for now.
+Dialogue: 0,0:06:14.92,0:06:18.12,Main,Albert,0000,0000,0000,,And that means dealing with \Nthis horde of demons...
+Dialogue: 0,0:06:19.21,0:06:23.48,Main,Albert,0000,0000,0000,,Sylpha, find Lloyd and retrieve him.
+Dialogue: 0,0:06:23.48,0:06:24.90,Main,Sylpha,0000,0000,0000,,Understood.
+Dialogue: 0,0:06:28.47,0:06:33.41,Main,Ren,0000,0000,0000,,Wait, wait! Lloyd's fighting a total \Nweakling, so he doesn't need any help!
+Dialogue: 0,0:06:33.41,0:06:35.22,Main,Sylpha,0000,0000,0000,,Shut up or die.
+Dialogue: 0,0:06:42.31,0:06:43.65,Main,Albert,0000,0000,0000,,What just happened?!
+Dialogue: 0,0:06:44.31,0:06:48.06,Main,Sylpha,0000,0000,0000,,I can't tell! The bridge just collapsed!
+Dialogue: 0,0:06:49.64,0:06:50.58,Main,Dian,0000,0000,0000,,Al!
+Dialogue: 0,0:06:51.19,0:06:54.57,Main,Dian,0000,0000,0000,,The demons are heading across \Nthe river and towards the bank!
+Dialogue: 0,0:06:54.88,0:06:58.05,Main,Albert,0000,0000,0000,,Not good! If they get around \Nus, we'll be trapped!
+Dialogue: 0,0:06:58.52,0:07:00.55,Main,Albert,0000,0000,0000,,Everyone, back to the riverbank!
+Dialogue: 0,0:07:01.83,0:07:06.40,Italics,Sylpha,0000,0000,0000,,But I'm so close... Prince \NLloyd is right there!
+Dialogue: 0,0:07:09.04,0:07:11.80,Main,Guisarme,0000,0000,0000,,And this is more convenient for you?
+Dialogue: 0,0:07:12.22,0:07:13.09,Main,Lloyd,0000,0000,0000,,Yep.
+Dialogue: 0,0:07:13.09,0:07:18.11,Main,Guisarme,0000,0000,0000,,It's so strange. There's a \Nconsiderable force down there,
+Dialogue: 0,0:07:18.11,0:07:21.11,Main,Guisarme,0000,0000,0000,,yet I find myself unable to \Npry my attention from you.
+Dialogue: 0,0:07:21.54,0:07:23.11,Main,Guisarme,0000,0000,0000,,I assume the feeling is mutual?
+Dialogue: 0,0:07:23.52,0:07:25.22,Main,Lloyd,0000,0000,0000,,Not exactly.
+Dialogue: 0,0:07:29.99,0:07:32.64,Main,Grim,0000,0000,0000,,I know you're worried about the gang,
+Dialogue: 0,0:07:32.64,0:07:35.15,Main,Grim,0000,0000,0000,,but you don't wanna take \Nyour eyes off this guy!
+Dialogue: 0,0:07:35.15,0:07:37.65,Main,Grim,0000,0000,0000,,And what's with the sword?
+Dialogue: 0,0:07:38.99,0:07:41.50,Main,Grim,0000,0000,0000,,Prince Lloyd, what're you...?
+Dialogue: 0,0:07:43.50,0:07:44.53,Main,Albert,0000,0000,0000,,Fire!
+Dialogue: 0,0:07:53.76,0:07:57.08,Main,Lloyd,0000,0000,0000,,Looks like I can let the others \Nhandle everything down there.
+Dialogue: 0,0:08:02.18,0:08:05.93,Italics,Lloyd,0000,0000,0000,,Which means I can focus.
+Dialogue: 0,0:08:05.93,0:08:09.69,Main,Citizen E,0000,0000,0000,,Quit spewing that crap everywhere! It's hot!
+Dialogue: 0,0:08:09.69,0:08:13.19,Main,Citizen F,0000,0000,0000,,Regenerating is a pain, so knock it off!
+Dialogue: 0,0:08:13.51,0:08:15.70,Italics,Albert,0000,0000,0000,,They definitely have resistance to magic...
+Dialogue: 0,0:08:16.43,0:08:19.45,Italics,Albert,0000,0000,0000,,But it's having some effect, at least.
+Dialogue: 0,0:08:20.04,0:08:22.67,Italics,Albert,0000,0000,0000,,I'm not sure what to do about \Ntheir bodies, though...
+Dialogue: 0,0:08:24.95,0:08:26.57,Main,Dian,0000,0000,0000,,DiLlord!
+Dialogue: 0,0:08:29.89,0:08:33.02,Main,Citizen E,0000,0000,0000,,One of them's got way more \Nfirepower than the rest!
+Dialogue: 0,0:08:33.02,0:08:35.97,Main,Dian,0000,0000,0000,,Damn it! They can still move after that?!
+Dialogue: 0,0:08:35.97,0:08:38.52,Main,Dian,0000,0000,0000,,It's gonna take major duty \Nmagic to take them down...
+Dialogue: 0,0:08:38.52,0:08:40.40,Main,Dian,0000,0000,0000,,What do we do, Al?!
+Dialogue: 0,0:08:41.82,0:08:44.25,Main,Dian,0000,0000,0000,,The Spellbound Swords use \Nup the wielder's mana.
+Dialogue: 0,0:08:44.25,0:08:46.96,Main,Dian,0000,0000,0000,,Fighting at this range, \Nour troops are gonna run out of mana
+Dialogue: 0,0:08:46.96,0:08:48.98,Main,Dian,0000,0000,0000,,before the demons stop regenerating!
+Dialogue: 0,0:08:49.52,0:08:52.42,Main,Dian,0000,0000,0000,,And if we keep blasting \Naway, the flaming smoke
+Dialogue: 0,0:08:52.42,0:08:56.03,Main,Dian,0000,0000,0000,,is gonna make it hard for our best melee \Nfighters, Liru and Sylpha, to get close!
+Dialogue: 0,0:08:56.03,0:08:58.02,Italics,Albert,0000,0000,0000,,He's right.
+Dialogue: 0,0:08:58.02,0:09:01.35,Italics,Albert,0000,0000,0000,,We have to arrange it so that Sylpha \Nand Liru can move freely...
+Dialogue: 0,0:09:02.67,0:09:04.33,Main,Albert,0000,0000,0000,,Wait, where is Sylpha?
+Dialogue: 0,0:09:05.71,0:09:09.41,Main,Sylpha,0000,0000,0000,,Go, Shiro! Take us to your master!
+Dialogue: 0,0:09:10.43,0:09:13.53,Main,Galilea,0000,0000,0000,,Come on, lady, I don't think that's doable!
+Dialogue: 0,0:09:13.53,0:09:15.17,Main,Talilea,0000,0000,0000,,It's too far!
+Dialogue: 0,0:09:17.44,0:09:20.81,Main,Sylpha,0000,0000,0000,,I suppose he won't be able to \Ncarry me that kind of distance...
+Dialogue: 0,0:09:21.40,0:09:24.48,Main,Sylpha,0000,0000,0000,,Maybe if he bites onto this rope...
+Dialogue: 0,0:09:24.48,0:09:26.81,Main,Galilea,0000,0000,0000,,No, no, that's not gonna work either!
+Dialogue: 0,0:09:27.20,0:09:30.31,Italics,Shiro,0000,0000,0000,,Master is over there, woof...
+Dialogue: 0,0:09:31.72,0:09:33.01,Italics,Lloyd,0000,0000,0000,,Shiro!
+Dialogue: 0,0:09:32.54,0:09:34.03,Italics - Top,Shiro,0000,0000,0000,,I wanna see him, woof!
+Dialogue: 0,0:09:35.31,0:09:36.80,Main,Galilea,0000,0000,0000,,The dumb dog jumped!
+Dialogue: 0,0:09:36.80,0:09:37.47,Main,Ren,0000,0000,0000,,Why?!
+Dialogue: 0,0:09:37.47,0:09:38.81,Main,Sylpha,0000,0000,0000,,Wait, the rope!
+Dialogue: 0,0:09:44.11,0:09:45.93,Italics,Shiro,0000,0000,0000,,I failed, woof...
+Dialogue: 0,0:09:47.95,0:09:49.58,Main,Sylpha,0000,0000,0000,,Maybe if I jump...
+Dialogue: 0,0:09:49.58,0:09:52.46,Main,Galilea,0000,0000,0000,,Come on, lady! \NJust work with Prince Albert!
+Dialogue: 0,0:09:52.46,0:09:55.46,Main,Sylpha,0000,0000,0000,,He'll be fine. He's got Liru with him.
+Dialogue: 0,0:10:02.30,0:10:04.26,Main,Polka,0000,0000,0000,,What impressive defense.
+Dialogue: 0,0:10:05.42,0:10:07.36,Main,Crow,0000,0000,0000,,What... was that?
+Dialogue: 0,0:10:07.36,0:10:09.28,Main,Galilea,0000,0000,0000,,I couldn't follow any of that.
+Dialogue: 0,0:10:09.62,0:10:15.02,Main,Polka,0000,0000,0000,,Maid... you seem to be rather \Nconfident in your sword skills.
+Dialogue: 0,0:10:15.02,0:10:18.86,Main,Polka,0000,0000,0000,,Allow me to share with you \Nsome devastating news...
+Dialogue: 0,0:10:18.86,0:10:21.78,Main,Polka,0000,0000,0000,,While my associates are tenth-class demons,
+Dialogue: 0,0:10:22.07,0:10:24.91,Main,Polka,0000,0000,0000,,I, myself, am eighth-class, as well as
+Dialogue: 0,0:10:25.78,0:10:31.46,Main,Polka,0000,0000,0000,,a practitioner of the Supreme Swords \Nof the Netherworld: Demon Blade Form!
+Dialogue: 0,0:10:31.46,0:10:32.93,Main,Sylpha,0000,0000,0000,,Classes?
+Dialogue: 0,0:10:33.61,0:10:36.25,Main,Sylpha,0000,0000,0000,,Then there are ranks to demons?
+Dialogue: 0,0:10:37.47,0:10:40.72,Main,Sylpha,0000,0000,0000,,I wonder what class he was?
+Dialogue: 0,0:10:41.33,0:10:46.71,Main,Sylpha,0000,0000,0000,,In that case, let me share some \Nequally devastating news...
+Dialogue: 0,0:10:46.71,0:10:49.23,Main,Polka,0000,0000,0000,,You must be a fool.
+Dialogue: 0,0:10:49.23,0:10:53.31,Main,Polka,0000,0000,0000,,It doesn't matter how much \Nnoise you make, insect.
+Dialogue: 0,0:10:53.31,0:10:56.47,Main,Polka,0000,0000,0000,,It's less distracting than \Na mosquito's buzzing.
+Dialogue: 0,0:10:56.79,0:10:58.16,Main,Sylpha,0000,0000,0000,,You...
+Dialogue: 0,0:10:58.82,0:11:01.49,Main,Sylpha,0000,0000,0000,,have a turd on your head.
+Dialogue: 0,0:11:01.49,0:11:03.81,Main,Polka,0000,0000,0000,,I do not!
+Dialogue: 0,0:11:02.45,0:11:04.99,Sign_Basic,Sign,0000,0000,0000,,{\fad(325,0)\pos(320,92)\c&H6D8DF2&\3c&H051C4F&\shad0\fs18\b1}Hat
+Dialogue: 0,0:11:07.16,0:11:10.00,Sign_Basic,Sign,0000,0000,0000,,{\fad(950,0)\an2\fnArial\be1\bord.5\c&H3902FC&\3c&HFDFDFC&\b1\shad0\fs18\pos(320,85)}I Was Reincarnated as the {\fnVerdana}7th Prince
+Dialogue: 0,0:11:07.16,0:11:10.00,Sign_Basic,Sign,0000,0000,0000,,{\q2\fad(950,0)\fnTimes New Roman\b1\be1\bord.5\c&H060303&\3c&HFDFDFC&\shad0\fs16\pos(320,290)}so I Can Take My Time {\c&H3B03FF&\alpha&H00&}Perfecting {\c&H020204&}My Magical Ability
+Dialogue: 0,0:11:17.18,0:11:22.13,Italics,Albert,0000,0000,0000,,It's clear that the citizens of Lordost have \Nhad their bodies stolen by the demons...
+Dialogue: 0,0:11:23.35,0:11:25.73,Italics,Albert,0000,0000,0000,,Is there no way to save them?
+Dialogue: 0,0:11:26.48,0:11:28.77,Main,Citizen F,0000,0000,0000,,Your head is mine!
+Dialogue: 0,0:11:28.77,0:11:31.07,Main,Dian,0000,0000,0000,,They got around us!
+Dialogue: 0,0:11:38.38,0:11:40.18,Main,Babylon,0000,0000,0000,,Hope you don't mind.
+Dialogue: 0,0:11:40.18,0:11:42.16,Main,Albert,0000,0000,0000,,No, I appreciate it.
+Dialogue: 0,0:11:42.54,0:11:43.98,Main,Babylon,0000,0000,0000,,The name's Babylon.
+Dialogue: 0,0:11:43.98,0:11:46.67,Main,Babylon,0000,0000,0000,,I take it you're willing to fight together?
+Dialogue: 0,0:11:46.67,0:11:51.20,Main,Citizen F,0000,0000,0000,,Damn it... Move, oafish body!
+Dialogue: 0,0:11:51.20,0:11:52.93,Main,Albert,0000,0000,0000,,You didn't hesitate at all.
+Dialogue: 0,0:11:53.98,0:11:55.92,Main,Babylon,0000,0000,0000,,You really are a nice guy.
+Dialogue: 0,0:11:56.72,0:11:59.69,Main,Babylon,0000,0000,0000,,You remind me of our former leader.
+Dialogue: 0,0:12:00.92,0:12:04.84,Main,Babylon,0000,0000,0000,,I know we're not exactly admirable.
+Dialogue: 0,0:12:04.84,0:12:09.92,Main,Babylon,0000,0000,0000,,And I'm not gonna make excuses about how we \Ndidn't have any other options of life...
+Dialogue: 0,0:12:10.43,0:12:13.93,Main,Babylon,0000,0000,0000,,but we don't take life lightly, either.
+Dialogue: 0,0:12:13.93,0:12:15.68,Main,Demon F,0000,0000,0000,,You little shit!
+Dialogue: 0,0:12:15.68,0:12:18.53,Main - Top,Demon F,0000,0000,0000,,Gimme your body!
+Dialogue: 0,0:12:16.12,0:12:20.11,Main,Babylon,0000,0000,0000,,Prince Albert, these people... \Nthey're done for.
+Dialogue: 0,0:12:18.53,0:12:23.00,Main - Top,Demon F,0000,0000,0000,,You puny humans better \Nnot look down on me...!
+Dialogue: 0,0:12:20.11,0:12:23.40,Main,Babylon,0000,0000,0000,,All that's left are demons with meat\Nsuits. There's no saving them.
+Dialogue: 0,0:12:24.09,0:12:25.57,Main,Babylon,0000,0000,0000,,Their minds are...
+Dialogue: 0,0:12:26.74,0:12:28.64,Main,Babylon,0000,0000,0000,,apparently long dead.
+Dialogue: 0,0:12:36.45,0:12:39.18,Main,Albert,0000,0000,0000,,Thank you for the advice, Babylon.
+Dialogue: 0,0:12:48.66,0:12:52.74,Italics,Albert,0000,0000,0000,,Brave and proud citizens of Lordost.
+Dialogue: 0,0:12:53.61,0:12:55.34,Main,Albert,0000,0000,0000,,Rising flames...
+Dialogue: 0,0:12:56.17,0:12:58.54,Italics,Albert,0000,0000,0000,,You've been stolen from. Humiliated.
+Dialogue: 0,0:12:58.98,0:13:00.85,Italics,Albert,0000,0000,0000,,I can only imagine how \Nhumiliating that's been.
+Dialogue: 0,0:13:02.53,0:13:04.39,Main,Albert,0000,0000,0000,,Raining flames...
+Dialogue: 0,0:13:04.39,0:13:06.10,Italics,Albert,0000,0000,0000,,I apologize for arriving too late.
+Dialogue: 0,0:13:06.67,0:13:09.41,Main,Albert,0000,0000,0000,,Flame that reduces all to oblivion...
+Dialogue: 0,0:13:10.61,0:13:13.73,Italics,Albert,0000,0000,0000,,Now, I'm going to set you free!
+Dialogue: 0,0:13:14.64,0:13:15.87,Main,Albert,0000,0000,0000,,Come forth!
+Dialogue: 0,0:13:15.87,0:13:17.85,Main,Albert,0000,0000,0000,,Infernum Immorcier!
+Dialogue: 0,0:13:22.01,0:13:24.95,Main,Albert,0000,0000,0000,,Cast aside your mercy, men!
+Dialogue: 0,0:13:25.35,0:13:29.73,Main,Albert,0000,0000,0000,,As of now, we are battling \Nto eradicate these invaders!
+Dialogue: 0,0:13:33.87,0:13:35.74,Main,Dian,0000,0000,0000,,You just had to overdo it!
+Dialogue: 0,0:13:39.04,0:13:42.86,Main,Albert,0000,0000,0000,,We fight... to avenge the \Nloss of our neighbors.
+Dialogue: 0,0:13:44.76,0:13:47.81,Main,Albert,0000,0000,0000,,Do not suffer these usurpers!
+Dialogue: 0,0:14:06.27,0:14:09.72,Main,Polka,0000,0000,0000,,Demon Blade Form: Nightwalker!
+Dialogue: 0,0:14:14.70,0:14:16.60,Main,Polka,0000,0000,0000,,Demon Blade Form...
+Dialogue: 0,0:14:16.98,0:14:18.85,Main,Sylpha,0000,0000,0000,,House of Langlis...
+Dialogue: 0,0:14:21.55,0:14:23.11,Main,Sylpha,0000,0000,0000,,Dragon Wing Rising!
+Dialogue: 0,0:14:23.11,0:14:24.82,Main,Polka,0000,0000,0000,,Unholy Centipede!
+Dialogue: 0,0:14:28.09,0:14:30.57,Main,Sylpha,0000,0000,0000,,House of Langlis, Wolf Fang!
+Dialogue: 0,0:14:31.03,0:14:34.75,Main,Polka,0000,0000,0000,,Demon Blade Form, Great Tengu!
+Dialogue: 0,0:14:39.20,0:14:40.83,Main,Talia,0000,0000,0000,,Amazing!
+Dialogue: 0,0:14:41.10,0:14:44.07,Main,Galilea,0000,0000,0000,,Who the hell is that maid?!
+Dialogue: 0,0:14:44.07,0:14:46.58,Main,Ren,0000,0000,0000,,How do you have to train to move like that?
+Dialogue: 0,0:14:54.48,0:14:55.84,Main,Galilea,0000,0000,0000,,Lady!
+Dialogue: 0,0:14:57.09,0:14:59.47,Main,Polka,0000,0000,0000,,An even match...
+Dialogue: 0,0:14:59.47,0:15:01.85,Main,Polka,0000,0000,0000,,would be a foolish assumption.
+Dialogue: 0,0:15:02.19,0:15:07.01,Main,Polka,0000,0000,0000,,We are able to exceed human limitations.
+Dialogue: 0,0:15:07.01,0:15:09.11,Main,Polka,0000,0000,0000,,That is our demonic right!
+Dialogue: 0,0:15:09.11,0:15:13.97,Main,Galilea,0000,0000,0000,,Damn it, if she can't kill him with one hit,\Nthe bastard will just regenerate!
+Dialogue: 0,0:15:14.45,0:15:18.78,Main,Plka,0000,0000,0000,,I've made up my mind. I don't \Nwant a Blighted body anymore...
+Dialogue: 0,0:15:18.78,0:15:20.49,Main,Plka,0000,0000,0000,,I'll take yours!
+Dialogue: 0,0:15:20.49,0:15:26.02,Main,Plka,0000,0000,0000,,That way my Demon Blade Form can \Nreach even greater heights!
+Dialogue: 0,0:15:26.29,0:15:30.80,Main,Plka,0000,0000,0000,,And I may as well make use of your \NHouse Langlis sword arts, as well.
+Dialogue: 0,0:15:31.75,0:15:34.51,Main,Plka,0000,0000,0000,,Just like... this.
+Dialogue: 0,0:15:34.88,0:15:37.77,Main,Plka,0000,0000,0000,,Lordost Style, Art of the Draw...
+Dialogue: 0,0:15:38.12,0:15:39.72,Main,Sylpha,0000,0000,0000,,His dominant hand changed?
+Dialogue: 0,0:15:39.72,0:15:40.52,Main,Polka,0000,0000,0000,,Winter Winds!
+Dialogue: 0,0:15:42.27,0:15:44.51,Main,Galilea,0000,0000,0000,,L-Lordost style?!
+Dialogue: 0,0:15:45.10,0:15:49.03,Main,Polka,0000,0000,0000,,The school of swordsmanship \Nthat this body's owner used.
+Dialogue: 0,0:15:49.03,0:15:53.08,Main,Polka,0000,0000,0000,,The people of Lordost were known \Nfor their martial interests.
+Dialogue: 0,0:15:53.08,0:15:55.90,Main,Polka,0000,0000,0000,,And this one was quite skilled!
+Dialogue: 0,0:15:55.90,0:15:59.16,Main,Polka,0000,0000,0000,,Look at these calloused hands.
+Dialogue: 0,0:15:59.16,0:16:02.16,Main,Polka,0000,0000,0000,,I can only imagine how much effort \Nhe sunk into his training.
+Dialogue: 0,0:16:03.87,0:16:07.44,Main,Polka,0000,0000,0000,,I remember there was some sort \Nof metal ring on this finger...
+Dialogue: 0,0:16:07.44,0:16:10.38,Main,Polka,0000,0000,0000,,But it was in the way, so I threw it out!
+Dialogue: 0,0:16:10.80,0:16:14.80,Main,Polka,0000,0000,0000,,He must've had quite a life... \NThe totality of his experiences...
+Dialogue: 0,0:16:14.80,0:16:19.28,Main,Polka,0000,0000,0000,,And now those memories, \Nand his body, all belong to me.
+Dialogue: 0,0:16:19.82,0:16:23.65,Main,Polka,0000,0000,0000,,You people are basically \Nlike clothing to us.
+Dialogue: 0,0:16:24.05,0:16:30.06,Main,Polka,0000,0000,0000,,And I'm going to wear you, maid! \NUntil you're in absolute tatters!
+Dialogue: 0,0:16:30.06,0:16:33.46,Main,Galilea,0000,0000,0000,,What do you freaks think humans are?!
+Dialogue: 0,0:16:33.46,0:16:36.55,Main,Polka,0000,0000,0000,,Why would I concern myself \Nwith the lives of insects?
+Dialogue: 0,0:16:37.80,0:16:39.77,Main,Sylpha,0000,0000,0000,,Demon Blade Form...
+Dialogue: 0,0:16:42.99,0:16:44.49,Main,Sylpha,0000,0000,0000,,Great Tengu!
+Dialogue: 0,0:16:47.59,0:16:48.83,Main,Ren,0000,0000,0000,,It's the move he used!
+Dialogue: 0,0:16:53.85,0:16:58.35,Main,Polka,0000,0000,0000,,You can use Demon Blade Forms?!
+Dialogue: 0,0:16:58.35,0:17:01.11,Main,Sylpha,0000,0000,0000,,No. I just learned it by watching.
+Dialogue: 0,0:17:02.71,0:17:07.60,Main,Sylpha,0000,0000,0000,,You can't even steal a technique, \Nwithout stealing the body of an insect?
+Dialogue: 0,0:17:07.60,0:17:09.35,Main,Galilea,0000,0000,0000,,Tell him off, lady!
+Dialogue: 0,0:17:09.35,0:17:13.10,Main,Sylpha,0000,0000,0000,,I suppose that waste has filled \Nthe inside of your head, as well.
+Dialogue: 0,0:17:16.10,0:17:17.13,Main,Sylpha,0000,0000,0000,,Shiro!
+Dialogue: 0,0:17:18.63,0:17:21.11,Main,Galilea,0000,0000,0000,,The dog climbed back up!
+Dialogue: 0,0:17:21.11,0:17:25.45,Main,Polka,0000,0000,0000,,Fighting with that bearwolf won't \Nmean your chances have improved!
+Dialogue: 0,0:17:29.91,0:17:33.75,Main,Sylpha,0000,0000,0000,,Prince Lloyd... I'm going \Nto make good use of this.
+Dialogue: 0,0:17:37.69,0:17:42.26,Main,Sylpha,0000,0000,0000,,A pilfered body cannot possibly compare...
+Dialogue: 0,0:17:42.88,0:17:46.39,Main,Sylpha,0000,0000,0000,,to the reaches that humanity's \Npursuit of wisdom can lead to.
+Dialogue: 0,0:17:47.96,0:17:49.91,Main,Sylpha,0000,0000,0000,,Allow me to demonstrate.
+Dialogue: 0,0:17:52.98,0:17:54.54,Flashback,Lloyd,0000,0000,0000,,Sylpha!
+Dialogue: 0,0:17:55.62,0:17:56.95,Flashback,Sylpha,0000,0000,0000,,Prince Lloyd?
+Dialogue: 0,0:18:02.67,0:18:04.40,Flashback,Sylpha,0000,0000,0000,,This sword...
+Dialogue: 0,0:18:04.80,0:18:06.83,Flashback,Dian,0000,0000,0000,,Lloyd and I made it!
+Dialogue: 0,0:18:06.83,0:18:09.51,Flashback,Dian,0000,0000,0000,,My thanks for him helping me \Nwith the Spellbound Swords.
+Dialogue: 0,0:18:12.11,0:18:16.02,Flashback,Lloyd,0000,0000,0000,,This one doesn't have any flashy \Nspells inscribed on it.
+Dialogue: 0,0:18:17.07,0:18:20.94,Flashback,Lloyd,0000,0000,0000,,It was made specifically to be as \Nstrong and flexible as possible!
+Dialogue: 0,0:18:21.75,0:18:24.72,Flashback,Lloyd,0000,0000,0000,,It can withstand your full power, Sylpha.
+Dialogue: 0,0:18:24.72,0:18:27.18,Flashback,Lloyd,0000,0000,0000,,I bet you can cut down a demon with it!
+Dialogue: 0,0:18:27.75,0:18:30.67,Flashback,Lloyd,0000,0000,0000,,Demons might be psychic entities,
+Dialogue: 0,0:18:30.67,0:18:32.89,Flashback,Lloyd,0000,0000,0000,,but they can't actually do much \Nwithout a physical body...
+Dialogue: 0,0:18:33.68,0:18:39.97,Flashback,Lloyd,0000,0000,0000,,Which is why they construct their \Nown, or possess humans for theirs.
+Dialogue: 0,0:18:40.77,0:18:46.05,Flashback,Lloyd,0000,0000,0000,,Still, even when hosting a demon, \Nthe construction is still the same.
+Dialogue: 0,0:18:49.16,0:18:52.19,Flashback,Lloyd,0000,0000,0000,,If the body dies, the demon \Ninside of it dies, too.
+Dialogue: 0,0:18:53.82,0:18:57.82,Flashback,Lloyd,0000,0000,0000,,The only problem is, when under demon \Ncontrol, a body can be really powerful;
+Dialogue: 0,0:18:57.82,0:19:00.32,Flashback,Lloyd,0000,0000,0000,,it takes a serious attack \Nto do any kind of damage,
+Dialogue: 0,0:19:00.32,0:19:03.06,Flashback,Lloyd,0000,0000,0000,,and even that damage can be \Nregenerated in an instant.
+Dialogue: 0,0:19:03.06,0:19:05.78,Flashback,Dian,0000,0000,0000,,How the hell do you beat them, then?
+Dialogue: 0,0:19:05.78,0:19:08.55,Flashback,Lloyd,0000,0000,0000,,You need to strike them down in a \Nsingle, seriously powerful attack!
+Dialogue: 0,0:19:09.05,0:19:11.11,Flashback,Sylpha,0000,0000,0000,,Strength and flexibility...
+Dialogue: 0,0:19:11.42,0:19:15.54,Flashback,Sylpha,0000,0000,0000,,Why did you choose those kinds of \Nsorcery for the sword, Prince Lloyd?
+Dialogue: 0,0:19:15.99,0:19:18.23,Flashback,Lloyd,0000,0000,0000,,Well, y'know...
+Dialogue: 0,0:19:18.23,0:19:20.91,Flashback,Lloyd,0000,0000,0000,,Whenever you swing a sword it's...
+Dialogue: 0,0:19:20.91,0:19:24.65,Flashback,Lloyd,0000,0000,0000,,like you're always holding back some.
+Dialogue: 0,0:19:24.65,0:19:28.25,Flashback,Lloyd,0000,0000,0000,,I thought, "Maybe she can't go all out \Nbecause she's worried about the sword?"
+Dialogue: 0,0:19:30.26,0:19:35.25,Flashback,Sylpha,0000,0000,0000,,House of Langlis, Flowing Maid Hug...!
+Dialogue: 0,0:19:32.29,0:19:35.13,Sign_Basic,Sign,0000,0000,0000,,{\fad(175,300)\pos(482,190)\fnComic Sans MS\b1\c&HE2C2EF&\bord.5\shad0\frz36.28\fs30\3c&HA79BAA&}Flowing
+Dialogue: 0,0:19:34.63,0:19:35.99,Sign_Basic,Sylpha,0000,0000,0000,,{\fnComic Sans MS\b1\be1\c&HC699F8&\bord0\shad0\frz36.28\fs30\3c&HA79BAA&\pos(162,68.667)}Hug♥
+Dialogue: 0,0:19:36.38,0:19:39.95,Flashback,Sylpha,0000,0000,0000,,You were paying... \Nthat kind of attention to me.
+Dialogue: 0,0:19:40.95,0:19:42.92,Flashback,Sylpha,0000,0000,0000,,I will cherish this sword!
+Dialogue: 0,0:19:43.27,0:19:45.59,Flashback,Dian,0000,0000,0000,,We oughta figure out what to call it!
+Dialogue: 0,0:19:45.59,0:19:48.27,Flashback,Dian,0000,0000,0000,,Let's take Lloyd, Sylpha, and my names...
+Dialogue: 0,0:19:48.31,0:19:50.52,Sign_Basic,Sign,0000,0000,0000,,{\fad(300,0)\pos(558,305)\fnTimes New Roman\b1\c&H1413AF&\3c&H6976FB&\bord1.5\4c&H4F66D1&}Dilopha
+Dialogue: 0,0:19:48.65,0:19:50.51,Flashback,Dian,0000,0000,0000,,And call it Dilopha!
+Dialogue: 0,0:19:50.64,0:19:54.27,Sign_Basic,Sign,0000,0000,0000,,{\fad(225,0)\fnTimes New Roman\b1\c&HDCB159&\3c&HFBFFD6&\bord1.5\4c&HEFEFC5&\pos(108,275)}Lloypha
+Dialogue: 0,0:19:51.22,0:19:52.93,Flashback,Sylpha,0000,0000,0000,,Lloypha you say?!
+Dialogue: 0,0:19:52.93,0:19:54.28,Flashback,Dian,0000,0000,0000,,Where'd my name go?
+Dialogue: 0,0:19:55.92,0:20:01.02,Flashback,Sylpha,0000,0000,0000,,While that name has its \Ncharm... I believe...
+Dialogue: 0,0:20:01.49,0:20:04.51,Flashback,Sylpha,0000,0000,0000,,I'm going to name it with an eye towards \Nredeeming my recent failure...
+Dialogue: 0,0:20:06.35,0:20:10.35,Main,Sylpha,0000,0000,0000,,I shall never disappoint \Nmy master ever again.
+Dialogue: 0,0:20:11.36,0:20:14.34,Main,Sylpha,0000,0000,0000,,The Spellbound Sword: Demonbane.
+Dialogue: 0,0:20:14.89,0:20:16.81,Main,Sylpha,0000,0000,0000,,I will now put it to use.
+Dialogue: 0,0:20:17.78,0:20:21.29,Main,Polka,0000,0000,0000,,Ridiculous... Whose bane \Nis that supposed to be?
+Dialogue: 0,0:20:21.29,0:20:24.65,Main,Polka,0000,0000,0000,,I can't believe you'd give the \Nsword such a fantastical name,
+Dialogue: 0,0:20:24.65,0:20:27.56,Main,Polka,0000,0000,0000,,especially considering your \Nfuture is already set in stone!
+Dialogue: 0,0:20:28.75,0:20:30.06,Main,Galilea,0000,0000,0000,,What the hell is he...?
+Dialogue: 0,0:20:30.06,0:20:32.37,Main,Polka,0000,0000,0000,,This country's future...
+Dialogue: 0,0:20:32.37,0:20:37.06,Main,Polka,0000,0000,0000,,is a nightmare onslaught! \NFor no rhyme or reason at all!
+Dialogue: 0,0:20:37.06,0:20:40.90,Main,Polka,0000,0000,0000,,A nation in ruins, simply to amuse us!
+Dialogue: 0,0:20:41.75,0:20:46.31,Main,Polka,0000,0000,0000,,This plan was originally \Nconcocted to lure Jade out.
+Dialogue: 0,0:20:46.31,0:20:52.46,Main,Polka,0000,0000,0000,,Once we had taken these bodies, \Nwe stirred up the tidings of war...
+Dialogue: 0,0:20:52.46,0:20:55.96,Main,Polka,0000,0000,0000,,And of course, Jade came running back home!
+Dialogue: 0,0:21:00.01,0:21:04.28,Main,Ren,0000,0000,0000,,You people knew that Jade hated war!
+Dialogue: 0,0:21:04.59,0:21:05.71,Italics,Ren,0000,0000,0000,,It really was...
+Dialogue: 0,0:21:06.28,0:21:08.97,Italics,Ren,0000,0000,0000,,all their fault!
+Dialogue: 0,0:21:08.97,0:21:10.98,Main,Ren,0000,0000,0000,,I won't let you
+Dialogue: 0,0:21:10.98,0:21:13.97,Main,Ren,0000,0000,0000,,wage a war!
+Dialogue: 0,0:21:14.58,0:21:15.99,Main,Sylpha,0000,0000,0000,,Don't get in the way.
+Dialogue: 0,0:21:16.75,0:21:18.36,Main,Sylpha,0000,0000,0000,,And don't worry.
+Dialogue: 0,0:21:19.51,0:21:21.37,Main,Sylpha,0000,0000,0000,,This nightmare onslaught...
+Dialogue: 0,0:21:28.61,0:21:30.46,Main,Sylpha,0000,0000,0000,,will not
+Dialogue: 0,0:21:33.25,0:21:34.82,Main,Sylpha,0000,0000,0000,,come to pass.
+Dialogue: 0,0:21:37.03,0:21:41.04,Main,Polka,0000,0000,0000,,Very well. Then I'll prove it to you...
+Dialogue: 0,0:21:41.40,0:21:46.00,Main,Polka,0000,0000,0000,,with my Demon Blade Form's ultimate secret!
+Dialogue: 0,0:21:56.19,0:21:58.07,Main,Sylpha,0000,0000,0000,,House of Langlis...
+Dialogue: 0,0:21:59.52,0:22:02.04,Main,Sylpha,0000,0000,0000,,Leading Tiger Bite.
+Dialogue: 0,0:21:59.65,0:22:04.99,Sign_Basic,Sylpha,0000,0000,0000,,{\fad(1425,0)\pos(542,60)\fnTimes New Roman\b1\shad0\bord1\c&HFFFFFF&\3c&HFFFFFF&\3a&H80&\blur1}Leading\NTiger Bite
+Dialogue: 0,0:23:35.51,0:23:38.90,Main,Guisarme,0000,0000,0000,,Fascinating. You've put on quite the show.
+Dialogue: 0,0:23:38.90,0:23:42.62,Main,Guisarme,0000,0000,0000,,Now, keep me entertained, Seventh Prince!
+Dialogue: 0,0:23:42.62,0:23:44.75,Main,Guisarme,0000,0000,0000,,Next time, Episode 11:
+Dialogue: 0,0:23:44.75,0:23:46.53,Main,Guisarme,0000,0000,0000,,"Jade's Last Words."
+Dialogue: 0,0:23:44.75,0:23:50.01,Next_Ep_Number,Next eptitle sign,0000,0000,0000,,{\xshad-1\yshad-.5}Episode 11
+Dialogue: 0,0:23:44.75,0:23:50.01,Sign_Basic,Next eptitle sign,0000,0000,0000,,{\p1\bord0\yshad-1\xshad-1\c&H000000&\4c&HFFFFFF&\4a&HA0&\be1\pos(320,258.667)\fscx87}m 0 0 l 436 0 l 456 24 l 436 48 l 20 48 l 0 24 l 20 0
+Dialogue: 1,0:23:44.75,0:23:50.01,Next_Ep_Title,Next eptitle sign,0000,0000,0000,,{\pos(320,234)}Jade's Last Words
+Dialogue: 0,0:23:46.53,0:23:49.78,Main,Guisarme,0000,0000,0000,,You will witness the depths of sorcery.
+
