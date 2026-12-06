@@ -1,0 +1,457 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q1,Arial Rounded MT Bold,34,&H00EDE8B7,&H00EDE8B7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q2,Arial,39,&H00C42BEA,&H00C42BEA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q3,Arial,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q4,Cambria,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q5,Cambria,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q6,Cambria,39,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q7,Arial,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q8,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q9,Freehand471 BT,34,&H0091BBBF,&H0091BBBF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q10,Arial,18,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q11,Arial,39,&H00C42BEA,&H00C42BEA,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q12,Cambria,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q13,Arial,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q14,Arial,34,&H00DA9BF8,&H00DA9BF8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q15,Arial,29,&H00DA9BF8,&H00DA9BF8,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q16,Arial,23,&H0053AE7F,&H0053AE7F,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q17,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:10.06,0:00:13.02,Q0,,0,0,0,,I'm Moyako Konoe,\Nthe oldest daughter of the Konoe family.
+Dialogue: 1,0:00:16.85,0:00:18.98,Q0,,0,0,0,,Good morning, Big Sis Moya.
+Dialogue: 1,0:00:19.56,0:00:21.06,Q0,,0,0,0,,Good morning, Akira.
+Dialogue: 1,0:00:22.52,0:00:25.27,Q0,,0,0,0,,And my younger brother...
+Dialogue: 1,0:00:29.65,0:00:30.98,Q0,,0,0,0,,...is a pervert.
+Dialogue: 1,0:00:36.73,0:00:40.77,Q0,,0,0,0,,Ane Log: Big Sister Moyako's\NNever-ending Monologue.
+Dialogue: 1,0:00:42.81,0:00:46.81,Q0,,0,0,0,,Without any explanation,\NI bet you're wondering,
+Dialogue: 1,0:00:46.81,0:00:49.90,Q0,,0,0,0,,"What's this high school girl talking about?"
+Dialogue: 1,0:00:49.90,0:00:51.15,Q0,,0,0,0,,My apologies.
+Dialogue: 1,0:00:51.15,0:00:54.73,Q0,,0,0,0,,His name is Akira Konoe,\Nand he's my little brother.
+Dialogue: 1,0:00:55.52,0:00:58.60,Q0,,0,0,0,,And, as his sister, I know...
+Dialogue: 1,0:00:58.60,0:01:00.98,Q0,,0,0,0,,That Akira... That my little brother...
+Dialogue: 1,0:01:01.60,0:01:05.02,Q0,,0,0,0,,possesses a grossly immoral sexual predilection.
+Dialogue: 1,0:01:05.65,0:01:07.02,Q0,,0,0,0,,This brother of mine...
+Dialogue: 1,0:01:07.02,0:01:09.90,Q0,,0,0,0,,is a mega perv who seeks the hand of\Nhis own sister in marriage
+Dialogue: 1,0:01:09.90,0:01:13.40,Q0,,0,0,0,,and who is attempting to get us\Nto exchange vows of love.
+Dialogue: 1,0:01:14.52,0:01:18.06,Q0,,0,0,0,,It all started 10 years ago...
+Dialogue: 1,0:01:18.69,0:01:20.94,Q0,,0,0,0,,Hey, Moyako!
+Dialogue: 1,0:01:21.31,0:01:23.35,Q0,,0,0,0,,Hm? What is it, Akira?
+Dialogue: 1,0:01:23.60,0:01:27.19,Q0,,0,0,0,,One day when we're older,\NI'm gonna marry you!
+Dialogue: 1,0:01:27.19,0:01:29.90,Q0,,0,0,0,,I'm gonna take you as my wife!
+Dialogue: 1,0:01:29.90,0:01:30.90,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:01:32.98,0:01:35.73,Q0,,0,0,0,,What a perv! What a freaking pervert!
+Dialogue: 1,0:01:35.73,0:01:39.60,Q0,,0,0,0,,I can't believe he had such a lewd disposition\Nfrom the time he was a young kid!
+Dialogue: 1,0:01:40.10,0:01:43.19,Q0,,0,0,0,,Seems that brother of mine\Nhas got quite the crush on his sister.
+Dialogue: 1,0:01:44.56,0:01:47.48,Q0,,0,0,0,,To begin with, my brother and I\Nare relatives in the second degree,
+Dialogue: 1,0:01:47.48,0:01:50.02,Q0,,0,0,0,,and in Article 734 of Japan's Civil Code...
+Dialogue: 1,0:01:50.02,0:01:55.23,Q0,,0,0,0,,it is stipulated by law that "blood relatives up to\Nthe third degree of relationship cannot marry."
+Dialogue: 1,0:01:56.31,0:01:58.60,Q0,,0,0,0,,Yeah, you bet I researched it!
+Dialogue: 1,0:01:58.60,0:02:01.40,Q0,,0,0,0,,After all, I can't fully disregard\Nthe possibility of "if by any chance..."
+Dialogue: 1,0:02:02.15,0:02:04.56,Q0,,0,0,0,,No matter the feelings\Nthe two of us share for each other,
+Dialogue: 1,0:02:04.56,0:02:09.02,Q0,,0,0,0,,what kind of happiness could be found in\Na marriage the state will not sanction?
+Dialogue: 1,0:02:09.65,0:02:14.40,Q0,,0,0,0,,That's why he must fully give up on pursuing me\Nand get back on the right path...
+Dialogue: 1,0:02:15.77,0:02:18.65,Q0,,0,0,0,,Wait! What do I mean\N"the two of us share for each other"?!
+Dialogue: 1,0:02:18.65,0:02:20.81,Q0,,0,0,0,,I want no such thing!
+Dialogue: 1,0:02:21.40,0:02:23.73,Q0,,0,0,0,,M-Moya?! What's wrong?!
+Dialogue: 1,0:02:24.40,0:02:26.52,Q0,,0,0,0,,I-it's nothing.
+Dialogue: 1,0:02:26.52,0:02:29.94,Q0,,0,0,0,,Anyway, Akira, what do you want\Nfor breakfast this morning?
+Dialogue: 1,0:02:31.40,0:02:33.52,Q0,,0,0,0,,Well, I'm good with anything.
+Dialogue: 1,0:02:34.31,0:02:35.77,Q0,,0,0,0,,"Anything"...
+Dialogue: 1,0:02:37.23,0:02:38.56,Q0,,0,0,0,,"Anything"?!
+Dialogue: 1,0:02:39.48,0:02:40.60,Q0,,0,0,0,,What gives?
+Dialogue: 1,0:02:40.60,0:02:44.10,Q0,,0,0,0,,That sounds like something a\Ndomineering husband would say to his wife!
+Dialogue: 1,0:02:44.65,0:02:48.85,Q0,,0,0,0,,Why would you utter such a stereotypical phrase\Na man must never say to his wife now of all times?
+Dialogue: 1,0:02:49.44,0:02:52.90,Q0,,0,0,0,,Besides, saying it to me, your own sister...
+Dialogue: 1,0:02:53.40,0:02:55.40,Q0,,0,0,0,,Wh-what are you trying to do?
+Dialogue: 1,0:02:56.02,0:02:57.73,Q0,,0,0,0,,D-don't tell me...
+Dialogue: 1,0:02:57.98,0:03:00.35,Q0,,0,0,0,,you're trying to outflank me?!
+Dialogue: 1,0:03:00.60,0:03:03.27,Q0,,0,0,0,,By naturally playing the part of a husband,
+Dialogue: 1,0:03:03.27,0:03:06.98,Q0,,0,0,0,,are you aiming to gradually build up our image\Nas a pseudo-married-couple?!
+Dialogue: 1,0:03:07.35,0:03:12.35,Q0,,0,0,0,,By getting the neighbors to think, "Boy, those\NKonoe siblings are just like husband and wife,"
+Dialogue: 1,0:03:12.35,0:03:17.98,Q0,,0,0,0,,you're trying to establish a relationship\Nbetween us that transcends even civil law?!
+Dialogue: 1,0:03:21.27,0:03:23.06,Q0,,0,0,0,,What a schemer you are!
+Dialogue: 1,0:03:23.06,0:03:26.15,Q0,,0,0,0,,You act like a tactician who could've\Nruled the world if only times hadn't changed!
+Dialogue: 1,0:03:27.40,0:03:29.23,Q0,,0,0,0,,Were you Komei in your previous life?
+Dialogue: 1,0:03:29.23,0:03:30.31,Q0,,0,0,0,,Were you?!
+Dialogue: 1,0:03:30.90,0:03:32.02,Q0,,0,0,0,,What?!
+Dialogue: 1,0:03:32.81,0:03:34.94,Q0,,0,0,0,,Ko...me...?
+Dialogue: 1,0:03:37.19,0:03:39.90,Q0,,0,0,0,,Ah, then something with o-kome, rice.
+Dialogue: 1,0:03:42.02,0:03:44.15,Q0,,0,0,0,,Wow, looks tasty!
+Dialogue: 1,0:03:44.15,0:03:45.90,Q0,,0,0,0,,Make sure to wash your hands.
+Dialogue: 1,0:03:49.35,0:03:52.06,Q0,,0,0,0,,Your miso soup is hard to beat.
+Dialogue: 1,0:03:52.06,0:03:54.06,Q0,,0,0,0,,Its flavor is so soothing, ya know?
+Dialogue: 1,0:03:55.35,0:03:57.44,Q0,,0,0,0,,Complimenting me like that\Nwon't get you anything.
+Dialogue: 1,0:04:03.56,0:04:08.40,Q0,,0,0,0,,By that, do you mean,\N"Always keep on making miso soup for me"?!
+Dialogue: 1,0:04:09.15,0:04:11.90,Q0,,0,0,0,,The message behind that is... Put simply...
+Dialogue: 1,0:04:12.35,0:04:14.02,Q0,,0,0,0,,It means...!
+Dialogue: 1,0:04:16.10,0:04:19.31,Q0,,0,0,0,,What's the matter, Moya? Your face is all red...
+Dialogue: 1,0:04:20.15,0:04:23.31,Q0,,0,0,0,,Don't you go proposing to me\Nfirst thing in the morning!
+Dialogue: 1,0:04:23.31,0:04:24.27,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:04:24.27,0:04:26.10,Q0,,0,0,0,,What're you even talking about?!
+Dialogue: 1,0:04:26.40,0:04:30.06,Q0,,0,0,0,,It was another peaceful morning\Nat the Konoe household.
+Dialogue: 1,0:04:32.31,0:04:35.65,Q0,,0,0,0,,My little brother is a pervert\Nwho has a thing for his own sister.
+Dialogue: 1,0:04:36.10,0:04:38.52,Q0,,0,0,0,,However, leaving that aside,
+Dialogue: 1,0:04:38.52,0:04:40.60,Q0,,0,0,0,,I'm a 2nd-year high school student,
+Dialogue: 1,0:04:40.60,0:04:42.69,Q0,,0,0,0,,and Akira is a 1st-year at the same school.
+Dialogue: 1,0:04:45.69,0:04:47.48,Q0,,0,0,0,,Oh, that Akira...
+Dialogue: 1,0:04:47.81,0:04:51.35,Q0,,0,0,0,,lusting after me and trying to woo me again today-
+Dialogue: 1,0:04:51.35,0:04:53.27,Q0,,0,0,0,,he's really made things hard for me.
+Dialogue: 1,0:04:55.77,0:04:56.85,Q0,,0,0,0,,You a dummy?
+Dialogue: 1,0:04:56.85,0:04:59.06,Q0,,0,0,0,,What do you mean by that, Kasumi?!
+Dialogue: 1,0:04:59.06,0:05:01.19,Q0,,0,0,0,,That's too short and simple a response!
+Dialogue: 1,0:05:01.19,0:05:03.81,Q0,,0,0,0,,You should be happy I gave you\Neven a three-word reply!
+Dialogue: 1,0:05:03.81,0:05:05.02,Q0,,0,0,0,,Dummy-Moyako!
+Dialogue: 1,0:05:05.69,0:05:07.31,Q0,,0,0,0,,Oh, good grief...
+Dialogue: 1,0:05:07.98,0:05:10.02,Q0,,0,0,0,,That girl is Kasumi Kurose.
+Dialogue: 1,0:05:07.98,0:05:10.02,Q8,,0,0,0,,Ah, thank you, Moyako.
+Dialogue: 1,0:05:10.02,0:05:13.94,Q0,,0,0,0,,I've know her since we were little kids,\Nand she's one of my best friends.
+Dialogue: 1,0:05:14.40,0:05:16.44,Q0,,0,0,0,,But, you know, Moyako...
+Dialogue: 1,0:05:16.81,0:05:21.94,Q0,,0,0,0,,Think about how I feel after all these years of listening\Nto these odd and reckless ramblings of yours.
+Dialogue: 1,0:05:21.94,0:05:24.94,Q0,,0,0,0,,There's bound to come a day\Nwhen I'm unable to make a good quip, right?
+Dialogue: 1,0:05:24.94,0:05:27.19,Q0,,0,0,0,,Well, that's a rude thing to say.
+Dialogue: 1,0:05:27.19,0:05:30.85,Q0,,0,0,0,,I'm speaking on the basis of reality\Nand things I've experienced firsthand, you know?
+Dialogue: 1,0:05:30.85,0:05:32.65,Q0,,0,0,0,,Yeah, sure, sure.
+Dialogue: 1,0:05:32.65,0:05:36.90,Q0,,0,0,0,,This morning he was half asleep\Nand almost ended up using my toothbrush!
+Dialogue: 1,0:05:37.35,0:05:39.31,Q0,,0,0,0,,But... he was half asleep?
+Dialogue: 1,0:05:40.73,0:05:42.56,Q0,,0,0,0,,Obviously, he was faking it!
+Dialogue: 1,0:05:43.40,0:05:44.60,Q0,,0,0,0,,Akira was...
+Dialogue: 1,0:05:44.60,0:05:45.73,Q0,,0,0,0,,My brother was...
+Dialogue: 1,0:05:45.73,0:05:48.35,Q0,,0,0,0,,M-my sister's toothbrush...
+Dialogue: 1,0:05:50.19,0:05:51.60,Q0,,0,0,0,,I just know it!
+Dialogue: 1,0:05:51.60,0:05:56.40,Q0,,0,0,0,,I'm half sure he was trying to thoroughly enjoy\Nthat toothbrush that'd been
+Dialogue: 1,0:05:56.40,0:05:59.81,Q0,,0,0,0,,inside my mouth countless times!
+Dialogue: 1,0:06:00.02,0:06:02.40,Q0,,0,0,0,,J-just calm down, Moyako.
+Dialogue: 1,0:06:02.73,0:06:07.06,Q0,,0,0,0,,People who are still groggy from waking up\Nuse toiletries all the time, right?
+Dialogue: 1,0:06:07.06,0:06:08.81,Q0,,0,0,0,,You're overthinking it.
+Dialogue: 1,0:06:08.81,0:06:14.35,Q0,,0,0,0,,This whole Akira lusting after you thing\Nis all in your imagination, Moyako.
+Dialogue: 1,0:06:15.19,0:06:18.81,Q0,,0,0,0,,Kasumi sure stands up for Akira an awful lot...
+Dialogue: 1,0:06:20.23,0:06:22.02,Q0,,0,0,0,,Has Kasumi already been...
+Dialogue: 1,0:06:22.02,0:06:24.23,Q0,,0,0,0,,won over by Akira?!
+Dialogue: 1,0:06:25.27,0:06:27.52,Q0,,0,0,0,,Kasumi and I are childhood friends...
+Dialogue: 1,0:06:27.52,0:06:29.85,Q0,,0,0,0,,Which means that she and Akira are, too.
+Dialogue: 1,0:06:29.85,0:06:31.10,Q0,,0,0,0,,Which means that she and Akira are, too.
+Dialogue: 1,0:06:29.85,0:06:31.10,Q8,,0,0,0,,Moyako?
+Dialogue: 1,0:06:32.06,0:06:35.02,Q0,,0,0,0,,For Akira, she'd be the easiest person to win over...
+Dialogue: 1,0:06:35.31,0:06:36.65,Q0,,0,0,0,,I slipped up!
+Dialogue: 1,0:06:36.65,0:06:41.31,Q0,,0,0,0,,To think that Kasumi got caught in\NAkira's clutches without me even noticing!
+Dialogue: 1,0:06:42.48,0:06:44.15,Q0,,0,0,0,,By how come?
+Dialogue: 1,0:06:44.15,0:06:47.02,Q0,,0,0,0,,Why did he direct his attack\Non Kasumi and not me...?
+Dialogue: 1,0:06:47.02,0:06:48.65,Q8,,0,0,0,,Hey, Moyako.
+Dialogue: 1,0:06:48.65,0:06:49.15,Q0,,0,0,0,,Is his game plan to first get rid of any obstacles?!
+Dialogue: 1,0:06:48.65,0:06:49.15,Q8,,0,0,0,,Hey, Moyako.
+Dialogue: 1,0:06:49.15,0:06:49.48,Q0,,0,0,0,,Is his game plan to first get rid of any obstacles?!
+Dialogue: 1,0:06:49.48,0:06:50.90,Q0,,0,0,0,,Is his game plan to first get rid of any obstacles?!
+Dialogue: 1,0:06:49.48,0:06:50.90,Q8,,0,0,0,,It's no use. It seems my voice\Nis no longer reaching her.
+Dialogue: 1,0:06:50.90,0:06:53.48,Q8,,0,0,0,,It's no use. It seems my voice\Nis no longer reaching her.
+Dialogue: 1,0:06:54.35,0:06:57.40,Q0,,0,0,0,,Is his strategy to first ensnare\Nall of those around me,
+Dialogue: 1,0:06:57.40,0:07:00.48,Q0,,0,0,0,,surround me on all sides\Nand drive me into a corner,
+Dialogue: 1,0:07:00.48,0:07:03.98,Q0,,0,0,0,,and gradually wear down me down\Nso that I raise the flag of surrender?!
+Dialogue: 1,0:07:05.06,0:07:07.56,Q0,,0,0,0,,It is my sister's stronghold that we are after!
+Dialogue: 1,0:07:09.02,0:07:10.90,Q0,,0,0,0,,Forward march!
+Dialogue: 1,0:07:10.90,0:07:12.48,Q0,,0,0,0,,Sister!
+Dialogue: 1,0:07:18.56,0:07:21.73,Q0,,0,0,0,,His methods are like those of a\NWarring States-period military commander!
+Dialogue: 1,0:07:22.27,0:07:25.40,Q0,,0,0,0,,Does he intend to conquer me like one would\Ngain supremacy over a country?
+Dialogue: 1,0:07:25.40,0:07:28.02,Q0,,0,0,0,,Oh, little brother!
+Dialogue: 1,0:07:29.44,0:07:30.98,Q0,,0,0,0,,Uh, Moyako?!
+Dialogue: 1,0:07:30.98,0:07:32.81,Q0,,0,0,0,,What the...? What's up with you?
+Dialogue: 1,0:07:33.23,0:07:34.19,Q0,,0,0,0,,...Never.
+Dialogue: 1,0:07:34.19,0:07:36.23,Q0,,0,0,0,,Huh? Come again?
+Dialogue: 1,0:07:39.06,0:07:42.23,Q0,,0,0,0,,I'll never let him capture my castle!
+Dialogue: 1,0:07:42.48,0:07:44.69,Q0,,0,0,0,,How in the hell did that come about?!
+Dialogue: 1,0:07:45.90,0:07:50.40,Q0,,0,0,0,,Moyako Konoe spent yet another\Nenjoyable day at school.
+Dialogue: 1,0:07:58.73,0:08:02.15,Q0,,0,0,0,,My brother is a student in a lower grade\Nas well as a pervert.
+Dialogue: 1,0:08:02.98,0:08:06.02,Q0,,0,0,0,,And together with that brother of mine,\Nthe three of us childhood friends
+Dialogue: 1,0:08:06.02,0:08:08.44,Q0,,0,0,0,,are going to spend lunchtime in the courtyard.
+Dialogue: 1,0:08:09.48,0:08:11.56,Q0,,0,0,0,,So you're eating with us today, huh, Akira?
+Dialogue: 1,0:08:11.56,0:08:12.69,Q0,,0,0,0,,Not often that happens.
+Dialogue: 1,0:08:12.69,0:08:14.77,Q0,,0,0,0,,I invited him to join us.
+Dialogue: 1,0:08:14.77,0:08:18.52,Q0,,0,0,0,,Told him it's nice to hang out\Njust us childhood friends once in a while!
+Dialogue: 1,0:08:18.52,0:08:19.81,Q0,,0,0,0,,You've been strong-arming me\Ninto stuff for years, Kasumi.
+Dialogue: 1,0:08:19.81,0:08:20.81,Q0,,0,0,0,,You've been strong-arming me\Ninto stuff for years, Kasumi.
+Dialogue: 1,0:08:19.81,0:08:20.81,Q8,,0,0,0,,What? What?
+Dialogue: 1,0:08:20.81,0:08:21.69,Q0,,0,0,0,,You've been strong-arming me\Ninto stuff for years, Kasumi.
+Dialogue: 1,0:08:20.81,0:08:21.69,Q8,,0,0,0,,What do we have here?
+Dialogue: 1,0:08:21.69,0:08:23.02,Q8,,0,0,0,,What do we have here?
+Dialogue: 1,0:08:26.56,0:08:27.85,Q0,,0,0,0,,Come on, let's go.
+Dialogue: 1,0:08:29.06,0:08:33.60,Q0,,0,0,0,,Sure enough, having lunch in the courtyard together\Nwith two older girls is no walk in the park...
+Dialogue: 1,0:08:33.60,0:08:36.10,Q0,,0,0,0,,What're you so embarrassed about, Aki?
+Dialogue: 1,0:08:36.56,0:08:38.06,Q0,,0,0,0,,It's not that I'm embarrassed!
+Dialogue: 1,0:08:38.52,0:08:40.19,Q0,,0,0,0,,Your face is beet red.
+Dialogue: 1,0:08:42.19,0:08:45.69,Q0,,0,0,0,,A young gigolo who has\Ntwo older girls wait on him!
+Dialogue: 1,0:08:45.98,0:08:49.27,Q0,,0,0,0,,Right now... doesn't Akira look that kind of\Nstylish guy to all the onlookers?!
+Dialogue: 1,0:08:57.10,0:08:58.60,Q0,,0,0,0,,Ah, it's just as I thought...
+Dialogue: 1,0:08:59.23,0:09:02.98,Q0,,0,0,0,,I can sense the sheer number of\Ncurious glances we're getting...
+Dialogue: 1,0:09:04.19,0:09:07.56,Q0,,0,0,0,,To the other students who know\Nnothing of our relation to each other,
+Dialogue: 1,0:09:07.56,0:09:09.60,Q0,,0,0,0,,Akira's sure to look like a guy who's got
+Dialogue: 1,0:09:09.60,0:09:12.98,Q0,,0,0,0,,two of the older girls at school\Nwaiting on him hand and foot!
+Dialogue: 1,0:09:13.35,0:09:16.44,Q0,,0,0,0,,What a player he is, that brother of mine!
+Dialogue: 1,0:09:16.44,0:09:18.48,Q0,,0,0,0,,A knight in shining armor!
+Dialogue: 1,0:09:21.06,0:09:24.19,Q0,,0,0,0,,I get the feeling she's caught up\Nin some unsavory thoughts...
+Dialogue: 1,0:09:24.19,0:09:25.02,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:09:25.81,0:09:30.85,Q0,,0,0,0,,Kasumi's kind gesture of inviting Akira to lunch\Nhas resulted in an unforeseen misunderstanding...
+Dialogue: 1,0:09:30.85,0:09:32.73,Q0,,0,0,0,,and given rise to rumors.
+Dialogue: 1,0:09:33.60,0:09:34.90,Q0,,0,0,0,,Can I have a piece of fried chicken?
+Dialogue: 1,0:09:34.90,0:09:35.94,Q0,,0,0,0,,Nope.
+Dialogue: 1,0:09:36.15,0:09:37.35,Q0,,0,0,0,,Mine now!
+Dialogue: 1,0:09:37.35,0:09:38.02,Q8,,0,0,0,,Hey, cut it out!
+Dialogue: 1,0:09:38.02,0:09:38.60,Q0,,0,0,0,,Kasumi is already acting carelessly...
+Dialogue: 1,0:09:38.02,0:09:38.60,Q8,,0,0,0,,Hey, cut it out!
+Dialogue: 1,0:09:38.60,0:09:41.06,Q0,,0,0,0,,Kasumi is already acting carelessly...
+Dialogue: 1,0:09:41.48,0:09:44.40,Q0,,0,0,0,,Wait, could this all be part of Akira's plot?
+Dialogue: 1,0:09:44.94,0:09:48.85,Q0,,0,0,0,,He won Kasumi over for the very purpose of\Ncreating this kind of gigolo-esque situation,
+Dialogue: 1,0:09:49.15,0:09:52.44,Q0,,0,0,0,,and then he made her falsely testify\Nthat she actually invited him?
+Dialogue: 1,0:09:52.44,0:09:53.85,Q0,,0,0,0,,I invited him.
+Dialogue: 1,0:09:54.35,0:09:56.35,Q0,,0,0,0,,But, to what end...?
+Dialogue: 1,0:09:58.15,0:10:02.15,Q0,,0,0,0,,Oh? Moya, you haven't even\Nopened your lunchbox.
+Dialogue: 1,0:10:02.48,0:10:04.44,Q0,,0,0,0,,Lunch break'll be over soon.
+Dialogue: 1,0:10:05.40,0:10:08.40,Q0,,0,0,0,,G-good point. I'll open it up right n-
+Dialogue: 1,0:10:10.90,0:10:14.85,Q0,,0,0,0,,My lunch is exactly the same as Akira's!
+Dialogue: 1,0:10:15.52,0:10:17.52,Q0,,0,0,0,,We're family, so that's only natural...
+Dialogue: 1,0:10:17.52,0:10:19.90,Q0,,0,0,0,,I prepare them myself every morning,\Nso it's only natural...
+Dialogue: 1,0:10:20.90,0:10:23.27,Q0,,0,0,0,,But even so, as I mentioned earlier,
+Dialogue: 1,0:10:23.27,0:10:26.27,Q0,,0,0,0,,the typical student around here is\Nunaware of our relationship to each other...
+Dialogue: 1,0:10:26.60,0:10:30.94,Q0,,0,0,0,,And what'd happen if I was open the lid of\Nan identical lunch under those circumstances?
+Dialogue: 1,0:10:31.40,0:10:33.19,Q0,,0,0,0,,It goes without saying...
+Dialogue: 1,0:10:33.19,0:10:34.10,Q0,,0,0,0,,Darling!
+Dialogue: 1,0:10:34.10,0:10:39.77,Q0,,0,0,0,,Right, we'd been mistaken for a lovely-dovey\N"darling and honey" kinda couple!
+Dialogue: 1,0:10:40.60,0:10:43.73,Q0,,0,0,0,,I'm getting the sense she's lost\Nin depraved thoughts...
+Dialogue: 1,0:10:43.98,0:10:45.40,Q0,,0,0,0,,Y-yes, that's it...
+Dialogue: 1,0:10:45.40,0:10:45.85,Q8,,0,0,0,,Eek! Look how lovely-dovey they are!
+Dialogue: 1,0:10:45.85,0:10:48.40,Q0,,0,0,0,,Akira cooked up a scheme to ensure everyone'd\Ncatch sight of the three of us eating together...
+Dialogue: 1,0:10:45.85,0:10:48.40,Q8,,0,0,0,,Eek! Look how lovely-dovey they are!
+Dialogue: 1,0:10:48.40,0:10:51.10,Q0,,0,0,0,,Akira cooked up a scheme to ensure everyone'd\Ncatch sight of the three of us eating together...
+Dialogue: 1,0:10:51.98,0:10:54.77,Q0,,0,0,0,,I can't do it. I can't open this lunchbox!
+Dialogue: 1,0:10:54.77,0:10:57.77,Q0,,0,0,0,,B-but, I am hungry...
+Dialogue: 1,0:10:57.77,0:10:59.60,Q0,,0,0,0,,Wh-what can I do?!
+Dialogue: 1,0:11:00.23,0:11:01.81,Q0,,0,0,0,,Gimme one more piece of fried chicken.
+Dialogue: 1,0:11:01.81,0:11:03.19,Q0,,0,0,0,,Not a chance!
+Dialogue: 1,0:11:03.65,0:11:07.15,Q0,,0,0,0,,Hmm, bread alone just isn't cutting it for me...
+Dialogue: 1,0:11:07.48,0:11:09.81,Q0,,0,0,0,,Why not have Moya give you some of her lunch?
+Dialogue: 1,0:11:09.81,0:11:12.06,Q0,,0,0,0,,I mean, she's got the same stuff in hers, anyway.
+Dialogue: 1,0:11:12.06,0:11:13.69,Q0,,0,0,0,,Oh, that so?
+Dialogue: 1,0:11:14.02,0:11:16.44,Q0,,0,0,0,,Now they're trying to force it open!
+Dialogue: 1,0:11:17.31,0:11:19.35,Q0,,0,0,0,,Well, now that's come to this...
+Dialogue: 1,0:11:20.31,0:11:22.85,Q0,,0,0,0,,Moyako, can you share a bit of your lunch with-
+Dialogue: 1,0:11:35.02,0:11:36.85,Q0,,0,0,0,,That really hit the spot.
+Dialogue: 1,0:11:36.85,0:11:38.19,Q0,,0,0,0,,In a single mouthful...?!
+Dialogue: 1,0:11:38.73,0:11:43.44,Q0,,0,0,0,,The three childhood friends had\Na very lively lunchtime together.
+Dialogue: 1,0:11:45.19,0:11:49.15,Q0,,0,0,0,,My brother is pervert who tails his big sister.
+Dialogue: 1,0:11:49.77,0:11:54.19,Q0,,0,0,0,,And, right now, that perv is walking\Na few meters behind me.
+Dialogue: 1,0:11:58.98,0:12:01.77,Q0,,0,0,0,,Oh, you heading home now, Moya?
+Dialogue: 1,0:12:02.10,0:12:05.77,Q0,,0,0,0,,Yeah. Why not head home\Nalongside each other for a change?
+Dialogue: 1,0:12:05.77,0:12:08.15,Q0,,0,0,0,,What? "Alongside each other"?
+Dialogue: 1,0:12:08.15,0:12:09.98,Q0,,0,0,0,,Side by side, huh?
+Dialogue: 1,0:12:10.65,0:12:13.65,Q0,,0,0,0,,My brother claims he would be\Nembarrassed to have
+Dialogue: 1,0:12:13.65,0:12:16.65,Q0,,0,0,0,,a classmate see him walking home\Nalongside his sister.
+Dialogue: 1,0:12:17.27,0:12:22.40,Q0,,0,0,0,,And that feeling of his has resulted in him keeping\Nsix-person's-worth of distance between us.
+Dialogue: 1,0:12:22.85,0:12:25.44,Q0,,0,0,0,,Jeez, he's such a little kid, that Akira...
+Dialogue: 1,0:12:35.77,0:12:38.85,Q0,,0,0,0,,Could it be that... he's perving on me?
+Dialogue: 1,0:12:38.85,0:12:40.69,Q0,,0,0,0,,Like looking me over head to toe...
+Dialogue: 1,0:12:41.06,0:12:46.77,Q0,,0,0,0,,Is Akira's true aim to get his fill\Nof ogling me from behind?!
+Dialogue: 1,0:12:47.27,0:12:49.77,Q0,,0,0,0,,Positively speaking, he could be thought of\Nas a boy who's in love.
+Dialogue: 1,0:12:49.77,0:12:53.77,Q0,,0,0,0,,Negatively speaking, he could be thought of\Nas a stalker who has a twisted predilection.
+Dialogue: 1,0:12:54.73,0:12:57.65,Q0,,0,0,0,,His strategy is to unassumingly follow behind me
+Dialogue: 1,0:12:57.65,0:13:02.65,Q0,,0,0,0,,by offering the reasonable excuse that it's\Nembarrassing to walk home alongside his sister.
+Dialogue: 1,0:13:04.06,0:13:07.40,Q0,,0,0,0,,I can't believe I was unable\Nto see through his ruse!
+Dialogue: 1,0:13:08.15,0:13:11.73,Q0,,0,0,0,,I'm an older sister who's fallen into\Nher brother's trap and left her butt exposed!
+Dialogue: 1,0:13:13.48,0:13:15.19,Q0,,0,0,0,,How shameful! How humiliating!
+Dialogue: 1,0:13:16.85,0:13:21.06,Q0,,0,0,0,,It's become hard to take another step\Nnow that I've realized he's leering at me.
+Dialogue: 1,0:13:21.77,0:13:25.52,Q0,,0,0,0,,Huh? How do I normally walk again?
+Dialogue: 1,0:13:25.52,0:13:28.94,Q0,,0,0,0,,Moya, why are you trembling like that?
+Dialogue: 1,0:13:30.65,0:13:32.60,Q0,,0,0,0,,Hyaa!
+Dialogue: 1,0:13:32.60,0:13:34.02,Q0,,0,0,0,,That was close!
+Dialogue: 1,0:13:34.02,0:13:35.60,Q0,,0,0,0,,Pervert!
+Dialogue: 1,0:13:35.60,0:13:36.52,Q0,,0,0,0,,Oh my, a pervert?
+Dialogue: 1,0:13:36.52,0:13:37.52,Q0,,0,0,0,,Look, a pervert.
+Dialogue: 1,0:13:37.52,0:13:38.77,Q0,,0,0,0,,Wow, a real pervert!
+Dialogue: 1,0:13:40.31,0:13:43.44,Q0,,0,0,0,,M-mind your own business!\NI-I'm her brother, okay?!
+Dialogue: 1,0:13:45.06,0:13:47.19,Q0,,0,0,0,,Are you feeling unwell or something?
+Dialogue: 1,0:13:47.19,0:13:49.40,Q0,,0,0,0,,If that's it, I'll carry your bag for you.
+Dialogue: 1,0:13:51.73,0:13:53.56,Q0,,0,0,0,,Well then, let's head on home.
+Dialogue: 1,0:13:55.85,0:14:00.77,Q0,,0,0,0,,Weren't you embarrassed to\Nwalk home side by side with me?
+Dialogue: 1,0:14:00.77,0:14:01.73,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:14:02.27,0:14:04.10,Q0,,0,0,0,,Yeah, well...
+Dialogue: 1,0:14:04.44,0:14:07.77,Q0,,0,0,0,,But it's a different matter if you're feeling sick.
+Dialogue: 1,0:14:08.15,0:14:11.06,Q0,,0,0,0,,Plus, I'm worried about you...\Nas your brother.
+Dialogue: 1,0:14:12.73,0:14:15.77,Q0,,0,0,0,,W-well, if you insist...
+Dialogue: 1,0:14:16.27,0:14:19.73,Q0,,0,0,0,,Sure, I don't mind heading home together with you.
+Dialogue: 1,0:14:19.98,0:14:24.90,Q0,,0,0,0,,Er, weren't you the one who first suggested\Nwe head home together?
+Dialogue: 1,0:14:25.77,0:14:27.15,Q0,,0,0,0,,Well, whatever.
+Dialogue: 1,0:14:27.81,0:14:29.40,Q0,,0,0,0,,Let's just get going.
+Dialogue: 1,0:14:29.40,0:14:32.52,Q0,,0,0,0,,If I'm someone sees me carrying two bags,
+Dialogue: 1,0:14:32.52,0:14:35.65,Q0,,0,0,0,,people'll start saying that my sister\Nwears the pants in the relationship.
+Dialogue: 1,0:14:38.23,0:14:40.40,Q0,,0,0,0,,His sister wears the pants in the relationship...
+Dialogue: 1,0:14:41.65,0:14:42.81,Q0,,0,0,0,,Sister's pants!
+Dialogue: 1,0:14:43.27,0:14:47.23,Q0,,0,0,0,,So Akira is crazy about my butt, after all?!
+Dialogue: 1,0:14:48.90,0:14:52.31,Q0,,0,0,0,,You alright, Moya?\NWant me to lend you my shoulder?
+Dialogue: 1,0:14:53.27,0:14:54.31,Q0,,0,0,0,,Don't stand there.
+Dialogue: 1,0:14:54.60,0:14:55.44,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:14:55.90,0:14:58.15,Q0,,0,0,0,,Don't you dare stand behind me!
+Dialogue: 1,0:14:58.15,0:14:59.90,Q0,,0,0,0,,Wh-who are you?!
+Dialogue: 1,0:15:00.19,0:15:04.85,Q0,,0,0,0,,Somehow or other, the Konoe siblings\Nmanaged to harmoniously return home from school.
+Dialogue: 1,0:15:07.15,0:15:09.90,Q0,,0,0,0,,Well then, I better start getting dinner ready.
+Dialogue: 1,0:15:11.44,0:15:12.31,Q0,,0,0,0,,Oh?
+Dialogue: 1,0:15:12.69,0:15:16.23,Q0,,0,0,0,,This milk is about to expire.
+Dialogue: 1,0:15:16.23,0:15:17.69,Q0,,0,0,0,,Better drink it while I can.
+Dialogue: 1,0:15:18.06,0:15:20.85,Q0,,0,0,0,,I'll give you a hand with that. Gimme a glass.
+Dialogue: 1,0:15:20.85,0:15:23.60,Q0,,0,0,0,,Really? That'll be a big help, Akira.
+Dialogue: 1,0:15:25.06,0:15:26.73,Q0,,0,0,0,,Thank you, Moya.
+Dialogue: 1,0:15:30.60,0:15:33.27,Q0,,0,0,0,,He's drinking cow milk his big sister poured for him.
+Dialogue: 1,0:15:33.60,0:15:35.52,Q0,,0,0,0,,Sister's cow milk...
+Dialogue: 1,0:15:35.52,0:15:36.65,Q0,,0,0,0,,Milk...
+Dialogue: 1,0:15:37.10,0:15:38.60,Q0,,0,0,0,,Sister's milk...
+Dialogue: 1,0:15:38.98,0:15:39.98,Q0,,0,0,0,,Sister...
+Dialogue: 1,0:15:40.73,0:15:41.73,Q0,,0,0,0,,milk...
+Dialogue: 1,0:15:51.23,0:15:53.69,Q0,,0,0,0,,A little brother who drinks his sister's milk?!
+Dialogue: 1,0:15:58.35,0:16:00.85,Q0,,0,0,0,,Talk about living on the edge!
+Dialogue: 1,0:16:01.56,0:16:05.10,Q0,,0,0,0,,No mooooo-re of this!
+Dialogue: 1,0:16:07.94,0:16:09.65,Q0,,0,0,0,,Well, that really hit the spot!
+Dialogue: 1,0:16:09.90,0:16:14.44,Q0,,0,0,0,,A single glass of milk sent Moyako's\Npower of imagination off the charts.
+Dialogue: 1,0:16:19.31,0:16:22.94,Q0,,0,0,0,,My brother is a pervert who espouses\Ncrushing on one's sister.
+Dialogue: 1,0:16:24.15,0:16:26.69,Q0,,0,0,0,,Akira, the bath is ready!
+Dialogue: 1,0:16:27.02,0:16:28.73,Q0,,0,0,0,,Say what? The bath?
+Dialogue: 1,0:16:28.73,0:16:31.73,Q0,,0,0,0,,There's no good place to stop\Nin my game right now,
+Dialogue: 1,0:16:31.73,0:16:33.48,Q0,,0,0,0,,so you go ahead and take a bath first.
+Dialogue: 1,0:16:33.65,0:16:34.77,Q0,,0,0,0,,That so?
+Dialogue: 1,0:16:34.77,0:16:36.48,Q0,,0,0,0,,Alright, I'll head in first, then.
+Dialogue: 1,0:16:40.73,0:16:43.19,Q0,,0,0,0,,My brother is madly in the love with me
+Dialogue: 1,0:16:43.19,0:16:45.69,Q0,,0,0,0,,to the point he's thinking about\Nasking for my hand in marriage.
+Dialogue: 1,0:16:46.60,0:16:49.48,Q0,,0,0,0,,He's the type who has the hots for\Nhis sister and takes it too far.
+Dialogue: 1,0:16:49.73,0:16:51.19,Q0,,0,0,0,,As his sister,
+Dialogue: 1,0:16:51.19,0:16:55.90,Q0,,0,0,0,,I must seek to straighten out that kind of outrageous\Nand unworthy younger brother of mine.
+Dialogue: 1,0:16:55.90,0:16:58.94,Q0,,0,0,0,,I spend my days with that thought in mind.
+Dialogue: 1,0:16:59.98,0:17:03.15,Q0,,0,0,0,,And here I was letting him\Nuse the freshly-drawn bath first...
+Dialogue: 1,0:17:03.15,0:17:04.48,Q0,,0,0,0,,Oh, that Akira...
+Dialogue: 1,0:17:06.27,0:17:08.44,Q0,,0,0,0,,W-wait a minute,
+Dialogue: 1,0:17:08.44,0:17:12.85,Q0,,0,0,0,,could it be Akira let me go first\Nbecause he intends to peep on me?
+Dialogue: 1,0:17:14.69,0:17:17.19,Q0,,0,0,0,,He says there's no good place\Nto stop playing his game?
+Dialogue: 1,0:17:17.19,0:17:19.40,Q0,,0,0,0,,All he needs to do is put the system\Nin sleep mode, right?
+Dialogue: 1,0:17:19.81,0:17:23.10,Q0,,0,0,0,,It's all just an excuse to\Nput off his bath until later on.
+Dialogue: 1,0:17:23.65,0:17:25.52,Q0,,0,0,0,,For a Komei type of guy like Akira,
+Dialogue: 1,0:17:25.52,0:17:27.77,Q0,,0,0,0,,devising a strategy of this sort\Nis just a matter of course.
+Dialogue: 1,0:17:28.31,0:17:30.56,Q0,,0,0,0,,That was a close call. I got complacent.
+Dialogue: 1,0:17:33.31,0:17:35.19,Q0,,0,0,0,,Got you. Can't fool me.
+Dialogue: 1,0:17:35.65,0:17:38.60,Q0,,0,0,0,,Don't underestimate your big sis, Little Brother!
+Dialogue: 1,0:17:43.85,0:17:45.44,Q0,,0,0,0,,The water feels great.
+Dialogue: 1,0:17:47.02,0:17:48.48,Q0,,0,0,0,,That Akira...
+Dialogue: 1,0:17:48.48,0:17:51.15,Q0,,0,0,0,,He sure has a roundabout way of doing things.
+Dialogue: 1,0:17:51.69,0:17:54.69,Q0,,0,0,0,,I mean, until starting middle school\Nwe took baths together, right?
+Dialogue: 1,0:17:55.10,0:17:59.31,Q0,,0,0,0,,If he simply said he wanted to take baths\Ntogether again, I would be happy to...
+Dialogue: 1,0:18:05.65,0:18:07.31,Q0,,0,0,0,,I-i-it's not like that!
+Dialogue: 1,0:18:07.31,0:18:09.85,Q0,,0,0,0,,It's not like I actually wanna\Ntake a bath with him or anything...
+Dialogue: 1,0:18:14.27,0:18:17.81,Q0,,0,0,0,,No... I jumped to the wrong conclusion.
+Dialogue: 1,0:18:18.56,0:18:21.06,Q0,,0,0,0,,Akira isn't trying to peep on me.
+Dialogue: 1,0:18:21.06,0:18:22.60,Q0,,0,0,0,,He never intended to peep!
+Dialogue: 1,0:18:23.10,0:18:24.73,Q0,,0,0,0,,The water his sister bathed in...
+Dialogue: 1,0:18:24.73,0:18:26.15,Q0,,0,0,0,,That's what he's really after!
+Dialogue: 1,0:18:27.35,0:18:28.77,Q0,,0,0,0,,Peeping?
+Dialogue: 1,0:18:28.77,0:18:30.65,Q0,,0,0,0,,Such a thing is trifling...
+Dialogue: 1,0:18:30.65,0:18:33.31,Q0,,0,0,0,,That was just a false objective\Nhe assumed I'd be able to detect.
+Dialogue: 1,0:18:33.73,0:18:38.77,Q0,,0,0,0,,Akira's true goal is to get his hands on\Nthe bath water I've bathed in!
+Dialogue: 1,0:18:39.65,0:18:41.48,Q0,,0,0,0,,What a fiendish boy...
+Dialogue: 1,0:18:41.60,0:18:44.73,Q0,,0,0,0,,Putting aside us being siblings,\Njust as a human being
+Dialogue: 1,0:18:44.73,0:18:47.23,Q0,,0,0,0,,I take exception with such a deed!
+Dialogue: 1,0:18:47.65,0:18:49.69,Q0,,0,0,0,,Wh-wh-what should I do?
+Dialogue: 1,0:18:49.69,0:18:51.56,Q0,,0,0,0,,Just drain all the water?
+Dialogue: 1,0:18:51.85,0:18:55.10,Q0,,0,0,0,,No, that would be so wasteful...
+Dialogue: 1,0:18:56.27,0:19:00.27,Q0,,0,0,0,,Being mindful of wastefulness is a virtue that Japan\Ncan hold up to the world as a point of pride.
+Dialogue: 1,0:19:00.27,0:19:02.40,Q0,,0,0,0,,That's how I feel about it, anyway.
+Dialogue: 1,0:19:10.31,0:19:13.56,Q0,,0,0,0,,I mulled it over for too long and now I feel dizzy...
+Dialogue: 1,0:19:14.19,0:19:16.15,Q0,,0,0,0,,You must find a way, Moyako!
+Dialogue: 1,0:19:16.15,0:19:17.90,Q0,,0,0,0,,It need not be zero-one-hundred...
+Dialogue: 1,0:19:17.90,0:19:20.31,Q0,,0,0,0,,Find a way where both\Nmy brother and me can be happy
+Dialogue: 1,0:19:20.77,0:19:24.60,Q0,,0,0,0,,and split the level of satisfaction fifty-fifty.
+Dialogue: 1,0:19:25.52,0:19:29.65,Q0,,0,0,0,,Wait, how safe is this water from\Na sanitary standpoint anyway?
+Dialogue: 1,0:19:30.06,0:19:34.85,Q0,,0,0,0,,Though we did just refinish the tub,\Nthere must still be a least some germs in there.
+Dialogue: 1,0:19:35.40,0:19:38.15,Q0,,0,0,0,,If he drinks many gallons of that kinda water,
+Dialogue: 1,0:19:38.15,0:19:41.23,Q0,,0,0,0,,he's gonna have major bowel trouble...
+Dialogue: 1,0:19:42.23,0:19:44.98,Q0,,0,0,0,,And supposing that does happen,
+Dialogue: 1,0:19:44.98,0:19:49.73,Q0,,0,0,0,,there's a chance he has a foolhardy proclivity\Nsuch that it leaves him feeling very satisfied...
+Dialogue: 1,0:20:02.81,0:20:05.69,Q0,,0,0,0,,Zero, 50, 100...
+Dialogue: 1,0:20:06.19,0:20:07.19,Q0,,0,0,0,,No, 200!
+Dialogue: 1,0:20:07.90,0:20:10.10,Q0,,0,0,0,,I can let him have up to 200 ml!
+Dialogue: 1,0:20:11.69,0:20:14.02,Q0,,0,0,0,,Moya, you took forever in th-
+Dialogue: 1,0:20:15.40,0:20:17.06,Q0,,0,0,0,,What's with that getup?!
+Dialogue: 1,0:20:19.60,0:20:21.85,Q0,,0,0,0,,Wh-what's with that glass?
+Dialogue: 1,0:20:22.77,0:20:24.56,Q0,,0,0,0,,This is sister juice.
+Dialogue: 1,0:20:24.94,0:20:27.56,Q0,,0,0,0,,Here, drink it all up!
+Dialogue: 1,0:20:27.90,0:20:30.44,Q0,,0,0,0,,What the hell are you on about?!
+Dialogue: 1,0:20:30.44,0:20:33.69,Q0,,0,0,0,,It was once again a lively night\Nat the Konoe household.
+Dialogue: 1,0:20:38.06,0:20:41.44,Q17,,0,0,0,,My little brother is a pervert
+Dialogue: 1,0:20:41.44,0:20:44.27,Q17,,0,0,0,,That brother of mine loves his big sister
+Dialogue: 1,0:20:44.27,0:20:47.23,Q17,,0,0,0,,(Busted, busted, busted, busted, busted, whoo!)
+Dialogue: 1,0:20:47.23,0:20:49.90,Q17,,0,0,0,,(Busted, busted, busted, busted, yay)
+Dialogue: 1,0:20:49.90,0:20:53.02,Q17,,0,0,0,,Hidden gazes, outrageous thoughts
+Dialogue: 1,0:20:53.02,0:20:56.02,Q17,,0,0,0,,That's right, he always has designs on his big sister
+Dialogue: 1,0:20:56.02,0:20:58.85,Q17,,0,0,0,,(Busted, busted, busted, busted, busted, whoo!)
+Dialogue: 1,0:20:58.85,0:21:01.65,Q17,,0,0,0,,(Busted, busted, busted, busted, yay)
+Dialogue: 1,0:21:09.10,0:21:11.85,Q17,,0,0,0,,Passionate but immoral
+Dialogue: 1,0:21:11.85,0:21:15.19,Q17,,0,0,0,,All the more passion because of the impropriety
+Dialogue: 1,0:21:15.19,0:21:20.73,Q17,,0,0,0,,Day after day, the Konoe household is chaotic
+Dialogue: 1,0:21:20.73,0:21:23.73,Q17,,0,0,0,,Wooing, courtship, madly in love with Big Sister
+Dialogue: 1,0:21:23.73,0:21:26.65,Q17,,0,0,0,,A young man who crushes on his big sister\Nand can't stop suddenly
+Dialogue: 1,0:21:26.65,0:21:29.48,Q17,,0,0,0,,Turning a blind eye to civil law
+Dialogue: 1,0:21:29.48,0:21:32.35,Q17,,0,0,0,,Love you, Big Sis, oh Jesus
+Dialogue: 1,0:21:32.35,0:21:35.40,Q17,,0,0,0,,Wooing, courtship, a sister complex toward Big Sis
+Dialogue: 1,0:21:35.40,0:21:38.31,Q17,,0,0,0,,A supremely unhinged young man\Nwho crushes on his big sister
+Dialogue: 1,0:21:38.31,0:21:41.10,Q17,,0,0,0,,Give common sense the boot
+Dialogue: 1,0:21:41.10,0:21:44.27,Q17,,0,0,0,,Need you, Big Sis, oh my girl
+Dialogue: 1,0:21:45.65,0:21:51.69,Q17,,0,0,0,,Nevertheless, I will rehabilitate him
+Dialogue: 1,0:21:51.69,0:21:57.10,Q17,,0,0,0,,Because beyond the landscape\Nwhere the haze has cleared
+Dialogue: 1,0:21:57.35,0:22:02.81,Q17,,0,0,0,,Surely a sparkling future is waiting
+Dialogue: 1,0:22:10.81,0:22:13.73,Q0,,0,0,0,,I'm Moyako Konoe,\Nthe oldest daughter of the Konoe family.
+Dialogue: 1,0:22:18.65,0:22:22.52,Q0,,0,0,0,,My younger brother is a pervert\Nwho seeks his sister's hand in marriage.
+Dialogue: 1,0:22:24.02,0:22:27.69,Q0,,0,0,0,,And now, yet another day with that\Nbrother of mine is about to begin.
+Dialogue: 1,0:22:29.60,0:22:32.35,Q0,,0,0,0,,Akira! It's morning! Get up!
+Dialogue: 1,0:22:33.27,0:22:34.65,Q0,,0,0,0,,Akira!
+Dialogue: 0,0:00:31.31,0:00:33.06,Q1,,0,0,0,,{\pos(102.4,295.2)}{\an7}My younger brother
+Dialogue: 0,0:00:31.31,0:00:33.06,Q1,,0,0,0,,{\pos(179.2,345.6)}{\an7}is a pervert.
+Dialogue: 0,0:00:36.19,0:00:40.77,Q2,,0,0,0,,{\pos(563.2,288)}{\an7}Ane Log
+Dialogue: 0,0:00:36.19,0:00:40.77,Q3,,0,0,0,,{\pos(563.2,338.4)}{\an7}Big Sister Moyako's Never-ending Monologue
+Dialogue: 0,0:01:43.60,0:01:44.27,Q4,,0,0,0,,{\pos(460.8,86.4)}{\an7}Wild Fantasy Begins
+Dialogue: 0,0:01:44.27,0:01:50.02,Q5,,0,0,0,,{\pos(409.6,115.2)}{\an7}Compendium of Laws
+Dialogue: 0,0:03:00.35,0:03:00.60,Q6,,0,0,0,,{\pos(435.2,86.4)}{\an7}Gah!
+Dialogue: 0,0:04:30.85,0:04:35.65,Q7,,0,0,0,,{\pos(345.6,396)}{\an7}Koten Private Academy
+Dialogue: 0,0:06:24.31,0:06:24.77,Q4,,0,0,0,,{\pos(640,86.4)}{\an7}Wild Fantasy Begins
+Dialogue: 0,0:07:10.56,0:07:12.48,Q9,,0,0,0,,{\pos(153.6,144)}{\an7}Crushing on sister
+Dialogue: 0,0:07:10.56,0:07:12.48,Q9,,0,0,0,,{\pos(844.8,201.6)}{\an7}I love sister
+Dialogue: 0,0:07:25.94,0:07:28.02,Q10,,0,0,0,,{\pos(512,309.6)}{\an7}Brother
+Dialogue: 0,0:07:25.94,0:07:28.02,Q10,,0,0,0,,{\pos(627.2,360)}{\an7}Sister
+Dialogue: 0,0:07:25.94,0:07:28.02,Q10,,0,0,0,,{\pos(704,410.4)}{\an7}Brother
+Dialogue: 0,0:07:51.35,0:07:54.35,Q11,,0,0,0,,{\pos(460.8,230.4)}{\an7}Ane
+Dialogue: 0,0:07:54.35,0:07:57.31,Q11,,0,0,0,,{\pos(460.8,230.4)}{\an7}Log
+Dialogue: 0,0:08:41.27,0:08:41.77,Q4,,0,0,0,,{\pos(332.8,86.4)}{\an7}Wild Fantasy Begins
+Dialogue: 0,0:09:16.69,0:09:18.73,Q12,,0,0,0,,{\pos(934.4,223.2)}{\an7}Sophisticated
+Dialogue: 0,0:09:16.69,0:09:18.73,Q12,,0,0,0,,{\pos(960,273.6)}{\an7}and stylish
+Dialogue: 0,0:10:09.52,0:10:10.90,Q13,,0,0,0,,{\pos(102.4,172.8)}{\an7}Ah...!
+Dialogue: 0,0:11:22.85,0:11:23.44,Q14,,0,0,0,,{\pos(985.6,424.8)}{\an7}Munch
+Dialogue: 0,0:11:23.85,0:11:24.44,Q15,,0,0,0,,{\pos(294.4,57.6)}{\an7}Munch
+Dialogue: 0,0:11:24.85,0:11:25.44,Q15,,0,0,0,,{\pos(857.6,72)}{\an7}Munch
+Dialogue: 0,0:11:25.85,0:11:26.44,Q15,,0,0,0,,{\pos(294.4,554.4)}{\an7}Munch
+Dialogue: 0,0:11:26.85,0:11:27.48,Q15,,0,0,0,,{\pos(486.4,316.8)}{\an7}Munch
+Dialogue: 0,0:11:27.90,0:11:28.48,Q15,,0,0,0,,{\pos(1062.4,309.6)}{\an7}Munch
+Dialogue: 0,0:11:28.90,0:11:29.48,Q15,,0,0,0,,{\pos(1062.4,439.2)}{\an7}Munch
+Dialogue: 0,0:11:29.94,0:11:30.52,Q15,,0,0,0,,{\pos(153.6,453.6)}{\an7}Munch
+Dialogue: 0,0:12:34.77,0:12:35.19,Q4,,0,0,0,,{\pos(371.2,86.4)}{\an7}Wild Fantasy Begins
+Dialogue: 0,0:15:49.06,0:15:50.69,Q16,,0,0,0,,{\pos(524.8,604.8)}{\an7}Dream of the Farm
+Dialogue: 0,0:15:50.69,0:15:51.44,Q4,,0,0,0,,{\pos(448,86.4)}{\an7}Wild Fantasy Begins
+Dialogue: 0,0:17:08.31,0:17:08.56,Q4,,0,0,0,,{\pos(716.8,86.4)}{\an7}Wild Fantasy Begins
+Dialogue: 0,0:17:23.10,0:17:23.31,Q4,,0,0,0,,{\pos(524.8,86.4)}{\an7}Komei Type
+Dialogue: 0,0:18:26.15,0:18:26.60,Q4,,0,0,0,,{\pos(448,86.4)}{\an7}Wild Fantasy Begins
+Dialogue: 0,0:18:55.77,0:19:02.77,Q12,,0,0,0,,{\pos(806.4,475.2)}{\an7}Sense of Wastefulness
+Dialogue: 0,0:19:08.81,0:19:09.52,Q4,,0,0,0,,{\pos(512,79.2)}{\an7}One hour later
+Dialogue: 0,0:22:23.77,0:22:26.10,Q13,,0,0,0,,{\pos(601.6,309.6)}{\an7}Akira
+

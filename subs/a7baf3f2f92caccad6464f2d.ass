@@ -1,0 +1,310 @@
+[Script Info]
+Title: Go! Princess Precure
+Original Script: Doremi-fansubs
+Synch Point: 0
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0000
+Video Aspect Ratio: 0
+Video Zoom: 6
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: aria_standard,Chiaki,62,&H00FFFFFF,&H0000FFFF,&H00643D0D,&H004D4D4D,-1,0,0,0,100,100,0,0,1,3,0,2,12,12,55,1
+Style: aria_standard_italic,Chiaki,62,&H00FFFFFF,&H0000FFFF,&H00643D0D,&H004D4D4D,-1,-1,0,0,100,100,0,0,1,3,0,2,12,12,55,1
+Style: aria_standard_top,Chiaki,62,&H00FFFFFF,&H0000FFFF,&H00643D0D,&H004D4D4D,-1,0,0,0,100,100,0,0,1,3,0,8,12,12,55,1
+Style: aria_signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: aria_episode_titles,Candela Book,75,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: aria_02_opening_jap,Merienda,64,&H00F8F8F8,&H000000FF,&H00845200,&H0099958A,0,0,0,0,100,85,0,0,1,2.5,1,8,45,45,40,1
+Style: aria_02_opening_eng,Merienda,64,&H00F8F8F8,&H000000FF,&H00845200,&H0099958A,0,0,0,0,100,85,0,0,1,2.5,1,2,45,45,40,1
+Style: aria_avennire_ed2_jap,Jesper,68,&H0AF8F8F8,&H00000000,&HB44B4C50,&H00B8B3A6,0,0,0,0,100,85,0,0,1,7,0,9,45,60,40,1
+Style: aria_avennire_ed2_eng,Jesper,68,&H14F8F8F8,&H0000FFFF,&HB44B4C50,&H00B8B3A6,0,0,0,0,100,85,0,0,1,7,0,3,45,60,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:00:10.28,0:00:12.31,aria_standard,Akari,0,0,0,,Thank you so much!
+Dialogue: 10,0:00:12.31,0:00:13.52,aria_standard,Akari,0,0,0,,That was great!
+Dialogue: 10,0:00:13.52,0:00:15.30,aria_standard,Akari,0,0,0,,Gondolas are the best!
+Dialogue: 10,0:00:15.30,0:00:16.64,aria_standard,Ai,0,0,0,,Akari-san!
+Dialogue: 10,0:00:18.22,0:00:20.47,aria_standard,Ai,0,0,0,,Big news! It's a miracle!
+Dialogue: 10,0:00:20.47,0:00:22.94,aria_standard,Akari,0,0,0,,Ai-chan, there are customers here...
+Dialogue: 10,0:00:22.94,0:00:24.89,aria_standard,Ai,0,0,0,,Oh! Sorry about that!
+Dialogue: 10,0:00:25.36,0:00:27.72,aria_standard,Ai,0,0,0,,Thank you for your patronage. Please, take my hand.
+Dialogue: 10,0:00:27.72,0:00:31.08,aria_standard,Girl 1,0,0,0,,Thank you. So did something good happen?
+Dialogue: 10,0:00:31.08,0:00:35.46,aria_standard,Ai,0,0,0,,Yes, something very good. \NThis city is overflowing with miracles!
+Dialogue: 10,0:00:35.46,0:00:36.95,aria_standard,Girl 2,0,0,0,,I know, right?
+Dialogue: 10,0:00:36.95,0:00:40.45,aria_standard,Girl 1,0,0,0,,I hope we will encounter a miracle one day!
+Dialogue: 10,0:00:40.45,0:00:44.55,aria_standard,Girl 2,0,0,0,,That's why we're gonna be\Nwalking all over town tomorrow.
+Dialogue: 10,0:00:45.58,0:00:47.04,aria_standard,Girls,0,0,0,,Thank you very much!
+Dialogue: 10,0:00:47.04,0:00:49.18,aria_standard,Undines,0,0,0,,Thank you for your patronage!
+Dialogue: 10,0:00:49.18,0:00:50.25,aria_standard,Girl 1,0,0,0,,So what do you wanna eat?
+Dialogue: 10,0:00:50.81,0:00:52.85,aria_standard,Girl 2,0,0,0,,I'd like some sandwiches.
+Dialogue: 10,0:00:52.85,0:00:54.22,aria_standard,Girl 1,0,0,0,,Hmm, sounds good!
+Dialogue: 10,0:00:54.22,0:00:57.07,aria_standard,Akari,0,0,0,,So, you were saying something about a miracle?
+Dialogue: 10,0:00:57.07,0:00:58.80,aria_standard,Ai,0,0,0,,Oh, right!
+Dialogue: 10,0:00:58.80,0:01:04.51,aria_standard,Ai,0,0,0,,Listen, Akari-san! It was incredible! It's a miracle!
+Dialogue: 10,0:01:04.51,0:01:06.15,aria_standard,Akari,0,0,0,,Wow, what could it be?
+Dialogue: 10,0:01:06.15,0:01:07.89,aria_standard,Ai,0,0,0,,Right, President Aria?
+Dialogue: 10,0:01:08.76,0:01:11.06,aria_standard,Akari,0,0,0,,Well, looks like someone's excited.
+Dialogue: 10,0:01:11.06,0:01:15.01,aria_standard,Ai,0,0,0,,Of course he is. It was just that mysterious! {ED}
+Dialogue: 10,0:01:15.01,0:01:20.39,aria_standard,Ai,0,0,0,,It's possible I found a hidden entrance\Nto the source of Aqua's miracles!
+Dialogue: 10,0:01:20.39,0:01:23.35,aria_standard,Akari,0,0,0,,Oh, really? Tell me what happened!
+Dialogue: 10,0:01:37.76,0:01:39.25,aria_standard,Ai,0,0,0,,Good afternoon!
+Dialogue: 10,0:01:39.25,0:01:42.52,aria_standard,Man,0,0,0,,Hey! Looks like you're really\Nstarting to get the hang of it!
+Dialogue: 10,0:01:42.52,0:01:44.01,aria_standard,Ai,0,0,0,,Really?
+Dialogue: 10,0:01:44.01,0:01:45.22,aria_standard,Man,0,0,0,,Keep up the good work!
+Dialogue: 10,0:01:45.22,0:01:46.83,aria_standard,Ai,0,0,0,,Thank you!
+Dialogue: 10,0:01:46.83,0:01:49.70,aria_standard,Ai,0,0,0,,You be sure to work hard, too!
+Dialogue: 10,0:01:49.70,0:01:50.65,aria_standard,Man,0,0,0,,Sure thing!
+Dialogue: 10,0:01:55.43,0:01:59.16,aria_standard,Ai,0,0,0,,I bet today's going to be a good day.
+Dialogue: 10,0:02:00.15,0:02:03.40,aria_standard,Ai,0,0,0,,Wait, no! I shouldn't get carried away!
+Dialogue: 10,0:02:03.40,0:02:05.22,aria_standard,Ai,0,0,0,,Back to practicing!
+Dialogue: 10,0:02:20.96,0:02:24.56,aria_standard,Ai,0,0,0,,Has there always been an alley here?
+Dialogue: 10,0:02:30.03,0:02:31.73,aria_standard,Ai,0,0,0,,A cat...?
+Dialogue: 10,0:02:33.69,0:02:37.78,aria_standard,Ai,0,0,0,,No, I think that was...Cait-Sith!
+Dialogue: 10,0:04:27.35,0:04:30.06,aria_standard,Ai,0,0,0,,Where is this?
+Dialogue: 10,0:04:33.59,0:04:36.31,aria_standard,Ai,0,0,0,,I had no idea that alley led to a place like this.
+Dialogue: 10,0:04:36.31,0:04:38.50,aria_standard,Ai,0,0,0,,Did you know, President Aria?
+Dialogue: 10,0:04:48.64,0:04:52.13,aria_standard,Azusa,0,0,0,,Nothing here either. I think we've lost it.
+Dialogue: 10,0:04:54.25,0:04:59.46,aria_standard,Anya,0,0,0,,That cat must have some\Nserious skill to escape both of us.
+Dialogue: 10,0:05:00.79,0:05:04.51,aria_standard,Ai,0,0,0,,Could it be you're looking for Cait-Sith?
+Dialogue: 10,0:05:04.51,0:05:07.68,aria_standard,Azusa,0,0,0,,Huh? Where'd that come from?
+Dialogue: 10,0:05:07.68,0:05:11.18,aria_standard,Anya,0,0,0,,Oh, you're the new girl at Aria Company.
+Dialogue: 10,0:05:12.35,0:05:15.14,aria_standard,Ai,0,0,0,,Wait, you're...
+Dialogue: 10,0:05:21.23,0:05:27.88,aria_standard,Azusa,0,0,0,,My name is Azusa B. McLaren. I'm an apprentice\Nof a manager of one of Himeya's branches.
+Dialogue: 10,0:05:27.88,0:05:31.41,aria_standard,Azusa,0,0,0,,Not to brag or anything,\Nbut I'm a diamond just waiting to be polished!
+Dialogue: 10,0:05:31.41,0:05:37.25,aria_standard,Anya,0,0,0,,My name is Anya Dostoevskaya.\NAlice-senpai is training me at Orange Planet.
+Dialogue: 10,0:05:38.09,0:05:40.00,aria_standard,Ai,0,0,0,,My name is Aino Ai.
+Dialogue: 10,0:05:40.00,0:05:41.63,aria_standard,Azusa and Anya,0,0,0,,We know.
+Dialogue: 10,0:05:42.48,0:05:43.92,aria_standard,Ai,0,0,0,,You do?
+Dialogue: 10,0:05:43.92,0:05:48.92,aria_standard,Azusa,0,0,0,,Well, you're an apprentice\Nat Grandma's famous Aria Company.
+Dialogue: 10,0:05:48.92,0:05:51.12,aria_standard,Azusa,0,0,0,,That's enough to make people want to look into you.
+Dialogue: 10,0:05:51.12,0:05:56.40,aria_standard,Anya,0,0,0,,Yeah. If an apprentice is weird enough,\NI hear they get Siberia duty.
+Dialogue: 10,0:05:57.43,0:05:59.54,aria_standard,Azusa,0,0,0,,Wait, where's Siberia?
+Dialogue: 10,0:05:59.54,0:06:01.70,aria_standard,Anya,0,0,0,,I don't know, actually.
+Dialogue: 10,0:06:01.70,0:06:04.82,aria_standard,Ai,0,0,0,,Um, how did you investigate me?
+Dialogue: 10,0:06:04.82,0:06:07.49,aria_standard,Azusa,0,0,0,,With your data at the Gondola Association.
+Dialogue: 10,0:06:07.49,0:06:09.14,aria_standard,Ai,0,0,0,,Oh, of course.
+Dialogue: 10,0:06:09.14,0:06:14.74,aria_standard,Azusa,0,0,0,,Furthermore, according to the manager, \Nyou used to get people to give you free tours.
+Dialogue: 10,0:06:15.56,0:06:19.91,aria_standard,Azusa,0,0,0,,However, this all changed thanks to\NAria Company's downright miraculous powers.
+Dialogue: 10,0:06:19.91,0:06:22.63,aria_standard,Ai,0,0,0,,Um, weren't you looking for a cat?
+Dialogue: 10,0:06:22.63,0:06:27.63,aria_standard,Anya,0,0,0,,That's right, there's been rumors\Nof a blue-eyed cat lurking around here.
+Dialogue: 10,0:06:27.63,0:06:31.24,aria_standard,Azusa,0,0,0,,Himeya's headquarters needs a new president. {ED}
+Dialogue: 10,0:06:31.24,0:06:32.39,aria_standard,Ai,0,0,0,,Oh, I see.
+Dialogue: 10,0:06:32.68,0:06:37.19,aria_standard,Anya,0,0,0,,And Ai-san was looking for Cait-Sith?
+Dialogue: 10,0:06:38.28,0:06:39.23,aria_standard,Azusa,0,0,0,,Yeah, right!
+Dialogue: 10,0:06:39.23,0:06:46.66,aria_standard,Anya,0,0,0,,Is what Alice-senpai mentioned true? Are you also very likely\Nto encounter lots of wonderful mysteries, just like Akari-san? {ED}
+Dialogue: 10,0:06:47.34,0:06:49.24,aria_standard,Anya,0,0,0,,Because if that's so...
+Dialogue: 10,0:06:49.24,0:06:52.54,aria_standard,Ai,0,0,0,,I'm pretty sure I saw his shadow a little while ago.
+Dialogue: 10,0:06:52.54,0:06:56.87,aria_standard,Ai,0,0,0,,It made me happy, so I followed it,\Nand that's how I wound up here.
+Dialogue: 10,0:06:56.87,0:07:00.16,aria_standard,Ai,0,0,0,,Wait, now that I think about it,\Nthat sounds really weird...
+Dialogue: 10,0:07:00.16,0:07:02.55,aria_standard,Azusa,0,0,0,,Ah ha! I knew it!
+Dialogue: 10,0:07:03.46,0:07:06.86,aria_standard,Azusa,0,0,0,,All right then! We'll help you look!
+Dialogue: 10,0:07:06.86,0:07:07.69,aria_standard,Azusa,0,0,0,,Right?
+Dialogue: 10,0:07:07.69,0:07:09.97,aria_standard,Anya,0,0,0,,Yes, it definitely would not be a pain. {ED}
+Dialogue: 10,0:07:09.97,0:07:11.66,aria_standard,Azusa,0,0,0,,This is my chance to see it!{ED}
+Dialogue: 10,0:07:11.66,0:07:15.97,aria_standard,Azusa,0,0,0,,A miraculous wonder barreling at us\Nwith its engines at full throttle!{ED}
+Dialogue: 10,0:07:15.97,0:07:19.68,aria_standard,Anya,0,0,0,,Let's let the possibilities of this wonderful,\Nyet fleeting moment toy with us until its sated! {ED}
+Dialogue: 10,0:07:21.05,0:07:22.42,aria_standard,Azusa,0,0,0,,Nothing here either.
+Dialogue: 10,0:07:22.42,0:07:25.17,aria_standard,Ai,0,0,0,,Let's try looking over here again.
+Dialogue: 10,0:07:25.17,0:07:26.90,aria_standard,Azusa,0,0,0,,Seriously?
+Dialogue: 10,0:07:26.90,0:07:28.34,aria_standard,Anya,0,0,0,,Wait up...
+Dialogue: 10,0:07:35.93,0:07:37.79,aria_standard,Anya,0,0,0,,My feet are killing me.
+Dialogue: 10,0:07:37.79,0:07:41.73,aria_standard,Azusa,0,0,0,,Don't you dreamers know the word "rest?"
+Dialogue: 10,0:07:41.73,0:07:43.08,aria_standard,Ai,0,0,0,,Sorry...
+Dialogue: 10,0:07:43.45,0:07:45.30,aria_standard,Anya,0,0,0,,A dreamer, through and through.
+Dialogue: 10,0:07:45.30,0:07:46.61,aria_standard,Azusa,0,0,0,,Fearsome indeed.
+Dialogue: 10,0:07:46.61,0:07:49.00,aria_standard,Ai,0,0,0,,Um, how about we get some tea?
+Dialogue: 10,0:07:49.00,0:07:50.74,aria_standard,Azusa,0,0,0,,I'm in! Let's go!
+Dialogue: 10,0:07:50.74,0:07:51.92,aria_standard,Anya,0,0,0,,Finally...
+Dialogue: 10,0:07:54.45,0:07:56.63,aria_standard,Ai,0,0,0,,Here's your straw, President Aria.
+Dialogue: 10,0:08:00.43,0:08:03.08,aria_standard,Azusa,0,0,0,,Whew, talk about a well earned breather. {ED}
+Dialogue: 10,0:08:03.08,0:08:07.51,aria_standard,Anya,0,0,0,,You know, Azusa-chan,\Nwe've barely practiced at all today.
+Dialogue: 10,0:08:07.51,0:08:09.62,aria_standard,Anya,0,0,0,,Won't Aika-san get mad at you?
+Dialogue: 10,0:08:11.01,0:08:16.45,aria_standard,Azusa,0,0,0,,W-well, it will probably be okay since I've been\Nlooking for a new president and all that...
+Dialogue: 10,0:08:16.45,0:08:18.55,aria_standard,Anya,0,0,0,,We were looking for Cait-Sith, though, not a cat.
+Dialogue: 10,0:08:18.55,0:08:19.75,aria_standard,Azusa,0,0,0,,Uh...
+Dialogue: 10,0:08:19.75,0:08:22.89,aria_standard,Anya,0,0,0,,Unlike Alice-senpai, Aika-san is really harsh.
+Dialogue: 10,0:08:22.89,0:08:25.10,aria_standard,Anya,0,0,0,,You might have some\Nserious punishment waiting for you.
+Dialogue: 10,0:08:25.10,0:08:27.66,aria_standard,Azusa,0,0,0,,Yeah, this might not turn out well...
+Dialogue: 10,0:08:27.66,0:08:32.02,aria_standard,Ai,0,0,0,,Say, do you two practice together?
+Dialogue: 10,0:08:32.02,0:08:33.41,aria_standard,Azusa,0,0,0,,Yeah.
+Dialogue: 10,0:08:33.41,0:08:34.68,aria_standard,Anya,0,0,0,,Usually, yes.
+Dialogue: 10,0:08:36.47,0:08:39.56,aria_standard,Ai,0,0,0,,U-Um, would it be okay if I joined you?
+Dialogue: 10,0:08:40.43,0:08:41.60,aria_standard,Ai,0,0,0,,Please?
+Dialogue: 10,0:08:44.39,0:08:45.70,aria_standard,Azusa and Anya,0,0,0,,Of course!
+Dialogue: 10,0:08:50.11,0:08:55.80,aria_standard,Ai,0,0,0,,Akari-san, do you think that\N could have been a miracle from Cait-Sith?
+Dialogue: 10,0:08:55.80,0:08:58.05,aria_standard,Akari,0,0,0,,Yes, it very well could be!
+Dialogue: 10,0:08:58.05,0:08:59.82,aria_standard,Ai,0,0,0,,Right?
+Dialogue: 10,0:09:01.12,0:09:03.06,aria_standard,Akari,0,0,0,,Cait-Sith...
+Dialogue: 10,0:09:03.75,0:09:06.79,aria_standard,Akari,0,0,0,,He must still be watching over us from somewhere.{ED}
+Dialogue: 10,0:09:07.82,0:09:11.80,aria_standard,Ai,0,0,0,,Now that I think about it,\Nwere you ever able to see him again?
+Dialogue: 10,0:09:17.95,0:09:21.57,aria_standard,Akari,0,0,0,,Unfortunately that was my last time.
+Dialogue: 10,0:09:27.57,0:09:29.69,aria_standard,Aika,0,0,0,,Cait-Sith?
+Dialogue: 10,0:09:29.69,0:09:33.78,aria_standard,Akari,0,0,0,,Yeah, I haven't seen him at all lately.
+Dialogue: 10,0:09:33.78,0:09:35.49,aria_standard,Alice,0,0,0,,That's really unfortunate.
+Dialogue: 10,0:09:37.40,0:09:40.12,aria_standard,Aika,0,0,0,,Maybe you won't be able to again?
+Dialogue: 10,0:09:43.44,0:09:49.33,aria_standard,Aika,0,0,0,,We want to be Primas,\Nwhich means we'd be real adults, right?
+Dialogue: 10,0:09:49.33,0:09:55.77,aria_standard,Aika,0,0,0,,That means we'll be graduating from the world\Nthat only innocent children can see.
+Dialogue: 10,0:09:59.49,0:10:04.75,aria_standard,Akari,0,0,0,,If that's the case I wish\NI could see him one last time.
+Dialogue: 10,0:10:15.33,0:10:16.23,aria_standard,Alice,0,0,0,,Wait, just maybe...
+Dialogue: 10,0:10:22.60,0:10:24.27,aria_standard,Alice,0,0,0,,Let's give it a shot.
+Dialogue: 10,0:10:29.09,0:10:30.78,aria_standard,Alice,0,0,0,,See? There it is over there...
+Dialogue: 10,0:10:31.46,0:10:35.30,aria_standard,Alice,0,0,0,,one of the seven wonders of Neo-Venezia,\Nknown as the Stone of Misfortune.
+Dialogue: 10,0:10:35.30,0:10:36.99,aria_standard,Akari,0,0,0,,Stone of Misfortune?
+Dialogue: 10,0:10:36.99,0:10:39.23,aria_standard,Aika,0,0,0,,Yeah, I've heard of it.
+Dialogue: 10,0:10:39.23,0:10:44.60,aria_standard,Aika,0,0,0,,It's a replica of a rather famous stone\Nfrom the Venice on Manhome.{ED}
+Dialogue: 10,0:10:46.51,0:10:48.45,aria_standard,Akari,0,0,0,,Oh? People are walking around it.
+Dialogue: 10,0:10:48.45,0:10:51.56,aria_standard,Alice,0,0,0,,Correct. The rumor says that if you step on it\Nbad things will happen to you.
+Dialogue: 10,0:10:51.87,0:10:53.42,aria_standard,Akari,0,0,0,,Bad things? Like what?
+Dialogue: 10,0:10:53.42,0:10:56.59,aria_standard,Alice,0,0,0,,I don't know. Just bad things.
+Dialogue: 10,0:10:56.59,0:10:58.55,aria_standard,Akari,0,0,0,,That's one scary stone. {ED}
+Dialogue: 10,0:10:58.55,0:10:59.95,aria_standard,Alice,0,0,0,,And now, I'm off!
+Dialogue: 10,0:10:59.95,0:11:01.53,aria_standard,Aika,0,0,0,,What are you doing?
+Dialogue: 10,0:11:01.53,0:11:02.67,aria_standard,Alice,0,0,0,,Hi-yah!
+Dialogue: 10,0:11:05.23,0:11:06.56,aria_standard,Aika,0,0,0,,She stepped on it... {ED}
+Dialogue: 10,0:11:06.56,0:11:07.74,aria_standard,Akari,0,0,0,,She stomped on it... {ED}
+Dialogue: 10,0:11:07.74,0:11:10.75,aria_standard,Aika,0,0,0,,What are you thinking, you dumb kid?!
+Dialogue: 10,0:11:11.21,0:11:13.52,aria_standard,Undine 2,0,0,0,,Figures nothing would happen.
+Dialogue: 10,0:11:13.52,0:11:16.55,aria_standard,Undine 2,0,0,0,,I was hoping something would, but oh well.
+Dialogue: 10,0:11:16.55,0:11:20.08,aria_standard,Undine 2,0,0,0,,Don't worry about it, I used to step on it\Nall the time when I was a child,
+Dialogue: 10,0:11:20.08,0:11:22.22,aria_standard,Undine 2,0,0,0,,and nothing ever happened.
+Dialogue: 10,0:11:22.22,0:11:24.88,aria_standard,Aika,0,0,0,,Oh. Geez, don't scare us like that!
+Dialogue: 10,0:11:24.88,0:11:28.42,aria_standard,Alice,0,0,0,,However, I thought that maybe something\N{\i1}might{\i0} happen if I was with Akari-senpai.
+Dialogue: 10,0:11:28.42,0:11:30.23,aria_standard,Aika,0,0,0,,Scary experiments are forbidden!
+Dialogue: 10,0:11:33.06,0:11:35.26,aria_standard,Aika,0,0,0,,Wow, it's this late already?
+Dialogue: 10,0:11:35.26,0:11:38.76,aria_standard,Akari,0,0,0,,Aika-chan, aren't you supposed to be\Nteaching the apprentices today? {ED}
+Dialogue: 10,0:11:38.76,0:11:40.64,aria_standard,Aika,0,0,0,,Wha-! I totally forgot!
+Dialogue: 10,0:11:40.64,0:11:43.03,aria_standard,Alice,0,0,0,,And I have school.
+Dialogue: 10,0:11:43.03,0:11:44.26,aria_standard,Aika,0,0,0,,See you later then.
+Dialogue: 10,0:11:44.26,0:11:45.42,aria_standard,Alice,0,0,0,,Bye.
+Dialogue: 10,0:11:45.42,0:11:47.82,aria_standard,Akari,0,0,0,,Go get 'em! And see you later.
+Dialogue: 10,0:11:49.89,0:11:54.41,aria_standard,Akari,0,0,0,,Well then, I probably should start\Nheading back to the company.{ED}
+Dialogue: 10,0:11:58.59,0:12:03.56,aria_standard,Akari,0,0,0,,The Stone of Misfortune, \None of the seven wonders of Neo-Venezia...
+Dialogue: 10,0:12:17.81,0:12:19.66,aria_standard,Akari,0,0,0,,I'll think I'll try stepping on it...
+Dialogue: 10,0:12:21.03,0:12:24.49,aria_standard,Akari,0,0,0,,I might get to see Cait-Sith one last time...
+Dialogue: 10,0:12:40.55,0:12:41.67,aria_standard,Akari,0,0,0,,Well...
+Dialogue: 10,0:12:43.87,0:12:44.51,aria_standard,Akari,0,0,0,,here goes!
+Dialogue: 10,0:13:06.24,0:13:10.03,aria_standard,Akari,0,0,0,,Doesn't look like anything's happening, huh, President Aria?
+Dialogue: 10,0:13:14.56,0:13:18.40,aria_standard,Akari,0,0,0,,Well, I guess I just can't see Cait-Sith anymore.
+Dialogue: 10,0:13:22.73,0:13:24.92,aria_standard,Akari,0,0,0,,Even so, it makes me a little sad.
+Dialogue: 10,0:14:03.77,0:14:05.17,aria_standard,Akari,0,0,0,,I'm so happy!
+Dialogue: 10,0:14:05.45,0:14:07.21,aria_standard,Akari,0,0,0,,I was finally able to see you again!
+Dialogue: 10,0:14:07.88,0:14:10.84,aria_standard,Akari,0,0,0,,I've been looking for you forever.
+Dialogue: 10,0:14:10.84,0:14:14.93,aria_standard,Akari,0,0,0,,I'm so, so glad I can see you again!
+Dialogue: 10,0:14:22.91,0:14:26.15,aria_standard,Akari,0,0,0,,Next time, I'll come to you, okay?
+Dialogue: 10,0:14:27.13,0:14:29.71,aria_standard,Akari,0,0,0,,Where do I have to go to find you?
+Dialogue: 10,0:14:29.71,0:14:32.39,aria_standard,Akari,0,0,0,,Should I just step on that stone again?
+Dialogue: 10,0:14:37.92,0:14:42.86,aria_standard,Akari,0,0,0,,Is... this the last time I can see you?
+Dialogue: 10,0:14:44.41,0:14:47.15,aria_standard,Akari,0,0,0,,No, please no...
+Dialogue: 10,0:14:59.65,0:15:01.19,aria_standard,Akari,0,0,0,,You'll always be here?
+Dialogue: 10,0:15:24.92,0:15:31.34,aria_standard,Akari,0,0,0,,I'll never forget you, as long as I live.
+Dialogue: 10,0:15:40.06,0:15:45.73,aria_standard,Akari,0,0,0,,After all... you'll always be right here with me, right?
+Dialogue: 10,0:16:27.69,0:16:29.32,aria_standard,Akari,0,0,0,,President Aria...
+Dialogue: 10,0:16:53.63,0:16:55.83,aria_standard,Ai,0,0,0,,It's so pretty.
+Dialogue: 10,0:16:55.83,0:16:56.79,aria_standard,Akari,0,0,0,,Yeah.
+Dialogue: 10,0:16:57.39,0:17:02.31,aria_standard,Ai,0,0,0,,Maybe the light in it is a miracle,
+Dialogue: 10,0:17:02.67,0:17:05.83,aria_standard,Ai,0,0,0,,and that's why it glitters and sparkles so.
+Dialogue: 10,0:17:07.72,0:17:10.73,aria_standard,Akari,0,0,0,,Yeah, that's probably true.
+Dialogue: 10,0:17:13.79,0:17:18.48,aria_standard,Akari,0,0,0,,Your miracle today was also a sparkling encounter.{ED}
+Dialogue: 10,0:17:18.48,0:17:24.08,aria_standard,Ai,0,0,0,,The three of us are gonna practice hard\Nand be Prima Undines one day.
+Dialogue: 10,0:17:24.08,0:17:28.90,aria_standard,Ai,0,0,0,,But I want to see Cait-Sith sometime again, too.
+Dialogue: 10,0:17:31.09,0:17:35.10,aria_standard_italic,Akari,0,0,0,,Sooner or later, you have to say\Nfarewell to everyone you meet.
+Dialogue: 10,0:17:35.97,0:17:43.14,aria_standard_italic,Akari,0,0,0,,But even though I said goodbye to Cait-Sith that day, \Nit feels like I've met him again thanks to Ai-chan.{ED}
+Dialogue: 10,0:17:44.04,0:17:50.16,aria_standard_italic,Akari,0,0,0,,Maybe love is what calls forth miracles.
+Dialogue: 0,0:04:22.88,0:04:26.88,aria_episode_titles,,0,0,0,,{\blur7\bord5\alpha&HFF&\t(0,1027,1,\alpha&H00&)\c&HFDF6E8&\3c&HFDF6E8&\t(0,1275,1,\c&HECBD5A&\3c&HF6CE7B&)\fscx115\fscy115\pos(960.667,680)}{TS 04:57}An Ode to You, Who Saw Me Off So Gently
+Dialogue: 0,0:04:22.88,0:04:26.88,aria_episode_titles,,0,0,0,,{\blur0.5\bord0\1a&HFF&\3a&HFF&\4a&HFF&\t(0,1027,1,\1a&H00&\3a&H00&\4a&HFF&)\c&HFDF6E8&\t(0,1275,1,\c&HF8FEFF&)\fscx115\fscy115\pos(960.667,680)}{TS 04:57}An Ode to You, Who Saw Me Off So Gently
+Dialogue: 0,0:02:47.34,0:02:53.02,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}mado kara sotto
+Dialogue: 0,0:02:54.69,0:03:00.63,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}asahi ga nobite
+Dialogue: 0,0:03:01.82,0:03:13.68,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}madoromu matsuge ni koboreteku yo
+Dialogue: 0,0:03:14.71,0:03:28.80,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}soyofuku kaze heya e to maneite
+Dialogue: 0,0:03:30.53,0:03:36.19,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}komorebi ni kimi no negao
+Dialogue: 0,0:03:36.19,0:03:41.39,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}yasashikute euforia
+Dialogue: 0,0:03:41.39,0:03:47.99,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}itsumo no arifureta asa dakedo
+Dialogue: 0,0:03:49.33,0:03:55.48,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}azayaka ni irozuiteru yo
+Dialogue: 0,0:03:55.48,0:04:03.17,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}sore wa kimi to meguriaeta kiseki
+Dialogue: 0,0:04:03.17,0:04:06.77,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}hitori janai
+Dialogue: 0,0:04:06.77,0:04:13.33,aria_02_opening_jap,OP - KARAOKE - J,0,0,0,,{\fad(250,250)\blur2.5\}kimi to issho ni iru kara
+Dialogue: 0,0:02:47.34,0:02:53.02,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}Softly, through the window
+Dialogue: 0,0:02:54.69,0:03:00.63,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}the rays of the morning sun flow inside
+Dialogue: 0,0:03:01.82,0:03:13.68,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}quietly brushing past your sleepy eyelashes
+Dialogue: 0,0:03:14.71,0:03:28.80,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}As you invite the gentle breeze into your room
+Dialogue: 0,0:03:30.53,0:03:36.19,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}the leaf-dappled sunlight illumines your sleeping face
+Dialogue: 0,0:03:36.19,0:03:41.39,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}What a tender bliss this is
+Dialogue: 0,0:03:41.39,0:03:47.99,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}Even though it's like any other morning
+Dialogue: 0,0:03:49.33,0:03:55.48,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}it's colors shine vivid and bright
+Dialogue: 0,0:03:55.48,0:04:03.17,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}reflecting the miracle of our chance encounter
+Dialogue: 0,0:04:03.17,0:04:06.77,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}I'm not here alone
+Dialogue: 0,0:04:06.77,0:04:13.33,aria_02_opening_eng,OP - KARAOKE - E,0,0,0,,{\fad(250,250)\blur2.5\}for you're close by my side
+Dialogue: 0,0:17:57.34,0:18:01.93,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}shizuka na ao
+Dialogue: 1,0:17:57.34,0:18:01.93,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}shizuka na ao
+Dialogue: 0,0:18:02.55,0:18:12.89,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}haruka kieru kumo ni negau no
+Dialogue: 1,0:18:02.55,0:18:12.89,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}haruka kieru kumo ni negau no
+Dialogue: 0,0:18:12.89,0:18:17.23,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}futari no asa
+Dialogue: 1,0:18:12.89,0:18:17.23,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}futari no asa
+Dialogue: 0,0:18:17.90,0:18:25.70,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}saa shuppatsushimashou
+Dialogue: 1,0:18:17.90,0:18:25.70,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}saa shuppatsushimashou
+Dialogue: 0,0:18:26.16,0:18:31.29,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}tabidachi no toki
+Dialogue: 1,0:18:26.16,0:18:31.29,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}tabidachi no toki
+Dialogue: 0,0:18:32.41,0:18:43.80,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}saa tomo ni kogidasu no
+Dialogue: 1,0:18:32.41,0:18:43.80,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}saa tomo ni kogidasu no
+Dialogue: 0,0:18:43.80,0:18:52.31,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}sukoshizutsu sukoshizutsu yukimashou
+Dialogue: 1,0:18:43.80,0:18:52.31,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}sukoshizutsu sukoshizutsu yukimashou
+Dialogue: 0,0:18:52.31,0:19:02.74,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}sou kizuita itsumo mimamottekureta
+Dialogue: 1,0:18:52.31,0:19:02.74,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}sou kizuita itsumo mimamottekureta
+Dialogue: 0,0:19:02.74,0:19:12.75,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}ima wa sugata koko ni wa nakutemo
+Dialogue: 1,0:19:02.74,0:19:12.75,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}ima wa sugata koko ni wa nakutemo
+Dialogue: 0,0:19:12.75,0:19:26.68,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}sou shiawase sore wa anata ga oshietekureta no
+Dialogue: 1,0:19:12.75,0:19:26.68,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}sou shiawase sore wa anata ga oshietekureta no
+Dialogue: 0,0:19:26.68,0:19:33.43,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}wasurenai ima
+Dialogue: 1,0:19:26.68,0:19:33.43,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}wasurenai ima
+Dialogue: 0,0:19:33.43,0:19:45.99,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur6}omoi todoku towa e
+Dialogue: 1,0:19:33.43,0:19:45.99,aria_avennire_ed2_jap,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}omoi todoku towa e
+Dialogue: 0,0:17:57.34,0:18:01.93,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}I make a wish
+Dialogue: 1,0:17:57.34,0:18:01.93,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}I make a wish
+Dialogue: 0,0:18:02.55,0:18:12.89,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}to the clouds vanishing beyond the calm blue
+Dialogue: 1,0:18:02.55,0:18:12.89,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}to the clouds vanishing beyond the calm blue
+Dialogue: 0,0:18:12.89,0:18:17.23,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}hoping for a new day to dawn on us
+Dialogue: 1,0:18:12.89,0:18:17.23,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}hoping for a new day to dawn on us
+Dialogue: 0,0:18:17.90,0:18:25.70,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}Now, let's be on our way
+Dialogue: 1,0:18:17.90,0:18:25.70,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}Now, let's be on our way
+Dialogue: 0,0:18:26.16,0:18:31.29,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}it's time for our journey to begin
+Dialogue: 1,0:18:26.16,0:18:31.29,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}it's time for our journey to begin
+Dialogue: 0,0:18:32.41,0:18:43.80,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}Let's set sail together
+Dialogue: 1,0:18:32.41,0:18:43.80,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}Let's set sail together
+Dialogue: 0,0:18:43.80,0:18:52.31,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}and little by little, head toward our goal
+Dialogue: 1,0:18:43.80,0:18:52.31,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}and little by little, head toward our goal
+Dialogue: 0,0:18:52.31,0:19:02.74,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}I realized that you always watched over me
+Dialogue: 1,0:18:52.31,0:19:02.74,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}I realized that you always watched over me
+Dialogue: 0,0:19:02.74,0:19:12.75,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5}though you might not be by my side anymore
+Dialogue: 1,0:19:02.74,0:19:12.75,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}though you might not be by my side anymore
+Dialogue: 0,0:19:12.75,0:19:26.68,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}You taught me what happiness means
+Dialogue: 1,0:19:12.75,0:19:26.68,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}You taught me what happiness means
+Dialogue: 0,0:19:26.68,0:19:33.43,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}I will never forget that
+Dialogue: 1,0:19:26.68,0:19:33.43,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}I will never forget that
+Dialogue: 0,0:19:33.43,0:19:45.99,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur6}and these feelings will shine eternal
+Dialogue: 1,0:19:33.43,0:19:45.99,aria_avennire_ed2_eng,,0,0,0,,{\fad(250,250)\blur2.5\bord2\3c&H4B4C50&\}and these feelings will shine eternal
+Dialogue: 0,0:19:45.99,0:19:47.99,aria_avennire_ed2_eng,,0,0,0,,
+Comment: 0,0:04:59.44,0:04:59.88,aria_signs,,0,0,0,,
+Comment: 0,0:02:42.50,0:02:47.50,aria_standard,,0,0,0,,
+Comment: 0,0:02:42.50,0:02:47.50,aria_standard,,0,0,0,,
+Comment: 10,0:01:11.04,0:01:14.99,aria_standard,Ai,0,0,0,,Of course he is. It was just that fantastic!{so mysterious, rather than fantastic - TLC}
+Comment: 10,0:06:27.61,0:06:31.22,aria_standard,Azusa,0,0,0,,Himeya's main store needs a new president.{store? I'd go for headquarters? - TLC}
+Comment: 10,0:06:39.21,0:06:46.64,aria_standard,Anya,0,0,0,,Alice-senpai mentioned it before, but is it true that you\Nstumble across a lot of miracles, just like Akari-san?{"have a high probability of encountering a lot of wonderful mysteries" , the lines is tooooooo simplified - TLC}
+Comment: 10,0:07:07.67,0:07:09.95,aria_standard,Anya,0,0,0,,Yes, absolutely.{"Yes, it'd not be a pain definitely" she has a unique "word quirk" just as alice do with "dekkai" gotta establish that - TLC}
+Comment: 10,0:07:09.95,0:07:11.64,aria_standard,Azusa,0,0,0,,My manager talks about this kind of thing often.{too wordy. and it should connect the next line"this is my chance to see....... the wonder coming right at us with it's engines throttled up that my manager often speaks about! - TLC}
+Comment: 10,0:07:11.64,0:07:15.95,aria_standard,Azusa,0,0,0,,This is my chance to see a super-powerful miracle!{again, not miracle, but wonder I'd say, "this is my chance to see a wonder coming right at us with it's engines throttled up!" - TLC}
+Comment: 10,0:07:15.95,0:07:19.66,aria_standard,Anya,0,0,0,,This wondrous adventure is quite exciting.{this line is absolutely random stuff, it should be "Let ourselves get played within this wonderful yet fleeting moment" - TLC}
+Comment: 10,0:08:00.41,0:08:03.06,aria_standard,Azusa,0,0,0,,Whew, I needed this.{too liberal? Here is our well earned breather kinda would be more explicit}
+Comment: 10,0:09:03.73,0:09:06.77,aria_standard,Akari,0,0,0,,He must still be watching over you from somewhere.{over us - TLC}
+Comment: 10,0:10:39.21,0:10:44.58,aria_standard,Aika,0,0,0,,It's a replica of a famous stone from the Venice on Manhome.{a rather famous - TLC}
+Comment: 10,0:10:56.57,0:10:58.53,aria_standard,Akari,0,0,0,,Sounds kind of scary.{That's one scary stone - TLC}
+Comment: 10,0:11:06.54,0:11:07.72,aria_standard,Akari,0,0,0,,The Stone of Misfortune!{"She just stomped!", completely different - TLC}
+Comment: 10,0:11:35.24,0:11:38.74,aria_standard,Akari,0,0,0,,Aika-chan, aren't you supposed\Nto be teaching some of your kouhais today?{I don't like kouhai here even as a honorifics fan, the apprentices - TLC}
+Comment: 10,0:11:49.87,0:11:54.39,aria_standard,Akari,0,0,0,,Well then, we probably should start\Nheading back to the company.{I, not we - TLC}
+Comment: 10,0:17:13.77,0:17:18.46,aria_standard,Akari,0,0,0,,Your miracle today sparkled as well.{your miracle today was also a sparkling encounter - TLC}
+Comment: 10,0:17:35.95,0:17:43.12,aria_standard_italic,Akari,0,0,0,,But even though I said goodbye to Cait-Sith that day, \NI think Ai-chan has helped me see him again.{I felt as if I met him thanks to Ai-chan, it's like a proxy - TLC}
+
+

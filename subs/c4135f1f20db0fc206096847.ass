@@ -1,0 +1,338 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: English
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sakkal majalla,25,&H00B8B870,&H00008000,&H00000000,&H00222200,0,0,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: Default Under,superfrench,10,&H00FF8C8C,&H00400040,&H00000000,&H00914800,0,1,0,0,100,100,0,0,1,1,0,2,10,10,10,1
+Style: Signs,nyala,15,&H0071B8FF,&H00008000,&H00000000,&H00002953,0,1,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+
+
+[Events]
+Format: Layer, Start, End, Style, Actor, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:13.80,0:00:17.18,Default,NTP,0,0,0,!Effect,I think I misjudged the way.
+Dialogue: 0,0:00:17.46,0:00:19.94,Default,NTP,0,0,0,!Effect,I am going to be late on my first day.
+Dialogue: 0,0:00:27.58,0:00:30.72,Default,NTP,0,0,0,!Effect,I'm so sorry. Are you okay?
+Dialogue: 0,0:00:31.58,0:00:32.72,Default,NTP,0,0,0,!Effect,Yeah...
+Dialogue: 0,0:00:32.72,0:00:34.02,Default,NTP,0,0,0,!Effect,Give me your hand.
+Dialogue: 0,0:00:36.82,0:00:41.84,Default,NTP,0,0,0,!Effect,That uniform. Do you go to Shin-Nakamachi High like me?
+Dialogue: 0,0:00:43.30,0:00:44.83,Default,NTP,0,0,0,!Effect,Today is my first day.
+Dialogue: 0,0:00:44.83,0:00:47.36,Default,NTP,0,0,0,!Effect,Marvelous. It is a new student.
+Dialogue: 0,0:00:47.36,0:00:48.30,Default,NTP,0,0,0,!Effect,Yup.
+Dialogue: 0,0:00:48.30,0:00:53.09,Default,NTP,0,0,0,!Effect,Then let's hurry, we have school assembly today.
+Dialogue: 0,0:00:56.84,0:00:58.48,Default,NTP,0,0,0,!Effect,Sorry, I have not introduced myself.
+Dialogue: 0,0:00:58.86,0:01:01.85,Default,NTP,0,0,0,!Effect,I'm Jinbei Tsukishima.
+Dialogue: 0,0:01:09.33,0:01:11.71,Signs,NTP,0,0,0,!Effect,{\a6}Mushibugyou
+Dialogue: 0,0:01:11.77,0:01:16.02,Signs,NTP,0,0,0,!Effect,{\a6}Mushibugyou Academy
+Dialogue: 0,0:01:16.94,0:01:21.18,Default,NTP,0,0,0,!Effect,As you know already, soon it will be the cultural festival.
+Dialogue: 0,0:01:21.64,0:01:26.22,Default,NTP,0,0,0,!Effect,I, Student Council President, I want the festival to be as lively as possible.
+Dialogue: 0,0:01:27.06,0:01:28.68,Default,NTP,0,0,0,!Effect,Then it occurred to me!
+Dialogue: 0,0:01:28.68,0:01:32.71,Default,NTP,0,0,0,!Effect,There should be a ballot to decide the best performance of the festival!
+Dialogue: 0,0:01:33.42,0:01:35.74,Default,NTP,0,0,0,!Effect,What useless nonsense.
+Dialogue: 0,0:01:38.10,0:01:39.72,Default,NTP,0,0,0,!Effect,It seems interesting!
+Dialogue: 0,0:01:39.72,0:01:44.68,Default,NTP,0,0,0,!Effect,As it is my idea, it will not be no ordinary vote!
+Dialogue: 0,0:01:44.68,0:01:50.48,Default,NTP,0,0,0,!Effect,The poll will be decided by visitors of the festival and the winner will receive a prize!
+Dialogue: 0,0:01:50.76,0:01:52.60,Default,NTP,0,0,0,!Effect,What kind of prize?
+Dialogue: 0,0:02:18.02,0:02:38.78,Signs,NTP,0,0,0,!Effect,{\a6}Luxury Cruise with all expenses paid\NNight Cruising \N- Book your ticket -
+Dialogue: 0,0:02:19.44,0:02:25.51,Default,NTP,0,0,0,!Effect,A platinum ticket for a night, all-inclusive cruise!
+Dialogue: 0,0:02:26.44,0:02:32.80,Default,NTP,0,0,0,!Effect,The winner may choose another student to go together with.
+Dialogue: 0,0:02:32.80,0:02:38.78,Default,NTP,0,0,0,!Effect,On such a great night, it will be rare that nothing romantic happens.
+Dialogue: 0,0:02:38.78,0:02:42.56,Default,NTP,0,0,0,!Effect,And the person chosen is not entitled to decline the invitation!
+Dialogue: 0,0:02:42.56,0:02:44.18,Default,NTP,0,0,0,!Effect,I understand...
+Dialogue: 0,0:02:47.26,0:02:48.79,Default,NTP,0,0,0,!Effect,{\i1}Irori-Chan.{\i0}
+Dialogue: 0,0:02:48.79,0:02:54.17,Default,NTP,0,0,0,!Effect,Obviously, if you win as a  girl, you can choose a boy!
+Dialogue: 0,0:02:55.67,0:03:00.05,Default,NTP,0,0,0,!Effect,And naturally a guy can choose another boy!
+Dialogue: 0,0:03:00.90,0:03:02.68,Default,NTP,0,0,0,!Effect,Who would do that?
+Dialogue: 0,0:03:04.12,0:03:05.44,Default,NTP,0,0,0,!Effect,Come on, it's this way.
+Dialogue: 0,0:03:05.44,0:03:06.86,Default,NTP,0,0,0,!Effect,Ah, Jinbei.
+Dialogue: 0,0:03:07.46,0:03:08.43,Default,NTP,0,0,0,!Effect,Yes?
+Dialogue: 0,0:03:08.60,0:03:11.44,Default,NTP,0,0,0,!Effect,I can choose you!
+Dialogue: 0,0:03:11.44,0:03:13.19,Default,NTP,0,0,0,!Effect,You would do that?
+Dialogue: 0,0:03:13.46,0:03:15.62,Default,NTP,0,0,0,!Effect,Is he also going to participate?
+Dialogue: 0,0:03:15.62,0:03:17.07,Default,NTP,0,0,0,!Effect,So it seems.
+Dialogue: 0,0:03:17.40,0:03:20.07,Default,NTP,0,0,0,!Effect,A cruise for two, Jinbei!
+Dialogue: 0,0:03:20.07,0:03:21.32,Default,NTP,0,0,0,!Effect,What are you talking about?
+Dialogue: 0,0:03:21.72,0:03:24.34,Default,NTP,0,0,0,!Effect,Something very funny.
+Dialogue: 0,0:03:24.96,0:03:28.08,Default,NTP,0,0,0,!Effect,Jinbei, I'm very excited.
+Dialogue: 0,0:03:28.08,0:03:30.96,Default,NTP,0,0,0,!Effect,I think Jinbei-kun already knows who he will choose.
+Dialogue: 0,0:03:31.44,0:03:34.22,Default,NTP,0,0,0,!Effect,We're going to go stupendously together, Jinbei!
+Dialogue: 0,0:03:34.22,0:03:40.46,Default,NTP,0,0,0,!Effect,Yes. Although I don't quite understand what he's talking, I'm also excited.
+Dialogue: 0,0:03:40.72,0:03:45.47,Default,NTP,0,0,0,!Effect,Well, ladies and gentlemen, strive to be first!
+Dialogue: 0,0:03:53.32,0:03:55.23,Default,NTP,0,0,0,!Effect,I present to you a new student.
+Dialogue: 0,0:03:55.80,0:03:59.08,Default,NTP,0,0,0,!Effect,Your new classmate known as Mushibugyou-san.
+Dialogue: 0,0:04:00.68,0:04:02.74,Default,NTP,0,0,0,!Effect,Can you introduce yourself?
+Dialogue: 0,0:04:04.64,0:04:06.58,Default,NTP,0,0,0,!Effect,I'm Mushibugyou.
+Dialogue: 0,0:04:09.24,0:04:11.04,Default,NTP,0,0,0,!Effect,I am honored to meet you all.
+Dialogue: 0,0:04:11.04,0:04:12.00,Default,NTP,0,0,0,!Effect,Agreed!
+Dialogue: 0,0:04:14.62,0:04:18.32,Default,NTP,0,0,0,!Effect,Then, do you want to sit next to Jinbei-kun?
+Dialogue: 0,0:04:18.32,0:04:19.88,Default,NTP,0,0,0,!Effect,How sudden!
+Dialogue: 0,0:04:23.14,0:04:24.98,Default,NTP,0,0,0,!Effect,Come on, sit down.
+Dialogue: 0,0:04:25.30,0:04:25.88,Default,NTP,0,0,0,!Effect,Yes.
+Dialogue: 0,0:04:26.10,0:04:28.62,Default,NTP,0,0,0,!Effect,As friendly as ever.
+Dialogue: 0,0:04:28.62,0:04:31.14,Default,NTP,0,0,0,!Effect,But that is just how Jinbei-kun is.
+Dialogue: 0,0:04:34.66,0:04:35.77,Default,NTP,0,0,0,!Effect,You don't want leave?
+Dialogue: 0,0:04:35.77,0:04:38.77,Default,NTP,0,0,0,!Effect,N-No. I will be at my club for a while.
+Dialogue: 0,0:04:38.94,0:04:44.46,Default,NTP,0,0,0,!Effect,Oh? You want to win the ticket for the cruise to invite a gal?
+Dialogue: 0,0:04:44.46,0:04:45.70,Default,NTP,0,0,0,!Effect,Wh-What! Not at all!
+Dialogue: 0,0:04:47.44,0:04:50.55,Default,NTP,0,0,0,!Effect,I also have to go to my club.
+Dialogue: 0,0:04:51.70,0:04:52.96,Default,NTP,0,0,0,!Effect,And me too.
+Dialogue: 0,0:04:54.90,0:04:57.66,Default,NTP,0,0,0,!Effect,Everybody is deathly eager.
+Dialogue: 0,0:04:57.66,0:04:59.29,Default,NTP,0,0,0,!Effect,Well then, I'm going.
+Dialogue: 0,0:05:02.04,0:05:04.30,Default,NTP,0,0,0,!Effect,I'll be the first.
+Dialogue: 0,0:05:08.14,0:05:09.55,Default,NTP,0,0,0,!Effect,This is going to be fun.
+Dialogue: 0,0:05:10.58,0:05:12.42,Default,NTP,0,0,0,!Effect,Mushibugyou-dono!
+Dialogue: 0,0:05:13.04,0:05:16.66,Default,NTP,0,0,0,!Effect,You still don't know the school well, right?
+Dialogue: 0,0:05:16.66,0:05:18.56,Default,NTP,0,0,0,!Effect,I'll show you.
+Dialogue: 0,0:05:18.82,0:05:20.69,Default,NTP,0,0,0,!Effect,We go for a walk.
+Dialogue: 0,0:05:20.94,0:05:22.82,Default,NTP,0,0,0,!Effect,Come on, let's go.
+Dialogue: 0,0:05:23.88,0:05:24.80,Default,NTP,0,0,0,!Effect,Yeah...
+Dialogue: 0,0:05:31.78,0:05:35.08,Default,NTP,0,0,0,!Effect,Ji-Jinbei, what are you doing ?!
+Dialogue: 0,0:05:37.12,0:05:38.83,Default,NTP,0,0,0,!Effect,Jinbei!
+Dialogue: 0,0:05:39.00,0:05:41.46,Default,NTP,0,0,0,!Effect,Jinbei!
+Dialogue: 0,0:05:42.72,0:05:44.12,Default,NTP,0,0,0,!Effect,Nagatomimaru-dono?
+Dialogue: 0,0:05:45.22,0:05:46.98,Default,NTP,0,0,0,!Effect,What do you think you are doing!?
+Dialogue: 0,0:05:46.98,0:05:51.26,Default,NTP,0,0,0,!Effect,I was showing the high school to Mushibugyou-dono.
+Dialogue: 0,0:05:53.08,0:05:55.64,Default,NTP,0,0,0,!Effect,Well, then I understand.
+Dialogue: 0,0:05:56.06,0:05:58.44,Default,NTP,0,0,0,!Effect,Then we will all go together.
+Dialogue: 0,0:05:58.44,0:06:02.96,Default,NTP,0,0,0,!Effect,Right now, all students are making preparations for the festival.
+Dialogue: 0,0:06:03.52,0:06:08.65,Default,NTP,0,0,0,!Effect,Yes, everyone is striving to get the top spot.
+Dialogue: 0,0:06:10.98,0:06:13.08,Default,NTP,0,0,0,!Effect,So first we start at the Cooking Club.
+Dialogue: 0,0:06:10.68,0:06:13.08,Signs,NTP,0,0,0,!Effect,{\a6}Kitchen Classroom
+Dialogue: 0,0:06:13.40,0:06:14.83,Default,NTP,0,0,0,!Effect,Jinbei-kun.
+Dialogue: 0,0:06:14.98,0:06:16.82,Default,NTP,0,0,0,!Effect,Oh, Oharu-dono.
+Dialogue: 0,0:06:16.82,0:06:20.22,Default,NTP,0,0,0,!Effect,Marvelous, you will participate by selling dango?
+Dialogue: 0,0:06:20.22,0:06:21.10,Default,NTP,0,0,0,!Effect,Yes.
+Dialogue: 0,0:06:21.10,0:06:25.48,Default,NTP,0,0,0,!Effect,Oharu-dono lives in a tea house that sells delicious dumplings.
+Dialogue: 0,0:06:25.48,0:06:26.84,Default,NTP,0,0,0,!Effect,I see.
+Dialogue: 0,0:06:27.72,0:06:29.28,Default,NTP,0,0,0,!Effect,This thing...
+Dialogue: 0,0:06:33.35,0:06:34.74,Default,NTP,0,0,0,!Effect,It's delicious!
+Dialogue: 0,0:06:35.44,0:06:37.31,Default,NTP,0,0,0,!Effect,This will be a tough rival.
+Dialogue: 0,0:06:37.60,0:06:39.14,Default,NTP,0,0,0,!Effect,You want to try?
+Dialogue: 0,0:06:39.14,0:06:40.23,Default,NTP,0,0,0,!Effect,Thanks for the food!
+Dialogue: 0,0:06:43.15,0:06:45.27,Default,NTP,0,0,0,!Effect,Marvelous...!
+Dialogue: 0,0:06:48.40,0:06:51.68,Default,NTP,0,0,0,!Effect,Get off! Awake, Jinbei, get up!
+Dialogue: 0,0:06:51.68,0:06:53.37,Default,NTP,0,0,0,!Effect,Jinbei, wake up!
+Dialogue: 0,0:06:54.48,0:06:56.70,Default,NTP,0,0,0,!Effect,This is the Chemistry Lab.
+Dialogue: 0,0:06:54.08,0:06:56.68,Signs,NTP,0,0,0,!Effect,{\a6}Chemistry Laboratory
+Dialogue: 0,0:07:04.48,0:07:06.34,Default,NTP,0,0,0,!Effect,What are you doing, woman?
+Dialogue: 0,0:07:07.40,0:07:09.26,Default,NTP,0,0,0,!Effect,I think it's obvious.
+Dialogue: 0,0:07:09.78,0:07:12.76,Default,NTP,0,0,0,!Effect,I'm preparing something to win first place.
+Dialogue: 0,0:07:13.12,0:07:15.28,Default,NTP,0,0,0,!Effect,Have you guys not have noticed?
+Dialogue: 0,0:07:16.83,0:07:20.52,Default,NTP,0,0,0,!Effect,Marvelous! Fireworks Chinpou Style?
+Dialogue: 0,0:07:16.28,0:07:20.48,Signs,NTP,0,0,0,!Effect,{\a6}Authentic!! Treasure Chinpou Style\N Fireworks!\N Secret
+Dialogue: 0,0:07:21.56,0:07:23.90,Default,NTP,0,0,0,!Effect,So those are real fireworks.
+Dialogue: 0,0:07:24.18,0:07:25.36,Default,NTP,0,0,0,!Effect,Yes, it is so.
+Dialogue: 0,0:07:26.42,0:07:28.82,Default,NTP,0,0,0,!Effect,This amount can make a big impact.
+Dialogue: 0,0:07:28.82,0:07:30.90,Default,NTP,0,0,0,!Effect,She could be a tough rival.
+Dialogue: 0,0:07:31.10,0:07:32.91,Default,NTP,0,0,0,!Effect,If you have already finished looking, then...
+Dialogue: 0,0:07:33.06,0:07:38.92,Default,NTP,0,0,0,!Effect,Get out before you get blown up!
+Dialogue: 0,0:07:38.92,0:07:40.62,Default,NTP,0,0,0,!Effect,Okay!
+Dialogue: 0,0:07:41.92,0:07:42.92,Signs,NTP,0,0,0,!Effect,{\a6}Manga Club
+Dialogue: 0,0:07:43.62,0:07:45.02,Default,NTP,0,0,0,!Effect,Be careful, Jinbei.
+Dialogue: 0,0:07:45.54,0:07:49.00,Default,NTP,0,0,0,!Effect,They might be doing something dangerous like the woman before.
+Dialogue: 0,0:07:49.00,0:07:50.38,Default,NTP,0,0,0,!Effect,Understood.
+Dialogue: 0,0:08:04.28,0:08:05.66,Default,NTP,0,0,0,!Effect,Marvelous!
+Dialogue: 0,0:08:06.72,0:08:09.44,Default,NTP,0,0,0,!Effect,Hold it, don't enter without permission!
+Dialogue: 0,0:08:09.82,0:08:13.32,Default,NTP,0,0,0,!Effect,Hey, what are you doing reading dirty magazines in the club?!
+Dialogue: 0,0:08:13.88,0:08:16.36,Default,NTP,0,0,0,!Effect,It's for the festival.
+Dialogue: 0,0:08:16.36,0:08:19.46,Default,NTP,0,0,0,!Effect,I'm in charge of the figures and the magna of the 2-D world.
+Dialogue: 0,0:08:20.12,0:08:21.20,Default,NTP,0,0,0,!Effect,Figures?
+Dialogue: 0,0:08:21.78,0:08:23.04,Default,NTP,0,0,0,!Effect,2-D?
+Dialogue: 0,0:08:24.52,0:08:25.71,Default,NTP,0,0,0,!Effect,Marvelous...
+Dialogue: 0,0:08:26.28,0:08:29.46,Default,NTP,0,0,0,!Effect,I can get first place if I put my mind to it!
+Dialogue: 0,0:08:29.70,0:08:31.26,Default,NTP,0,0,0,!Effect,Now, leave me alone already!
+Dialogue: 0,0:08:34.62,0:08:38.42,Default,NTP,0,0,0,!Effect,It's a silly presentation, but manga strips could...
+Dialogue: 0,0:08:39.34,0:08:42.80,Default,NTP,0,0,0,!Effect,By the way, Nagatomimaru-dono, what will you do?
+Dialogue: 0,0:08:43.60,0:08:45.23,Default,NTP,0,0,0,!Effect,Good question, Jinbei!
+Dialogue: 0,0:08:45.23,0:08:48.39,Default,NTP,0,0,0,!Effect,But it's a secret for the festival!
+Dialogue: 0,0:08:48.39,0:08:50.48,Default,NTP,0,0,0,!Effect,I'll get first place!
+Dialogue: 0,0:08:50.48,0:08:53.70,Default,NTP,0,0,0,!Effect,Jinbei, wait impatiently!
+Dialogue: 0,0:08:54.78,0:08:58.12,Default,NTP,0,0,0,!Effect,Everyone is striving for the festival.
+Dialogue: 0,0:08:58.64,0:09:01.37,Default,NTP,0,0,0,!Effect,What are you going to do?
+Dialogue: 0,0:09:01.66,0:09:04.88,Default,NTP,0,0,0,!Effect,I am going to display some kendo.
+Dialogue: 0,0:09:04.88,0:09:07.48,Default,NTP,0,0,0,!Effect,Though, I still have to win the match.
+Dialogue: 0,0:09:07.48,0:09:10.38,Default,NTP,0,0,0,!Effect,Do you also want the cruise ticket?
+Dialogue: 0,0:09:10.76,0:09:12.50,Default,NTP,0,0,0,!Effect,No, that's not it.
+Dialogue: 0,0:09:12.94,0:09:15.42,Default,NTP,0,0,0,!Effect,I have a goal.
+Dialogue: 0,0:09:15.42,0:09:18.64,Default,NTP,0,0,0,!Effect,To do this, I must improve my skills.
+Dialogue: 0,0:09:18.82,0:09:20.18,Default,NTP,0,0,0,!Effect,A goal?
+Dialogue: 0,0:09:20.18,0:09:21.00,Default,NTP,0,0,0,!Effect,Yes!
+Dialogue: 0,0:09:21.32,0:09:24.12,Default,NTP,0,0,0,!Effect,Well, I'm going to train!
+Dialogue: 0,0:09:28.22,0:09:31.26,Default,NTP,0,0,0,!Effect,What is your goal?
+Dialogue: 0,0:09:37.26,0:09:40.06,Signs,NTP,0,0,0,!Effect,{\a6}Everything will change!
+Dialogue: 0,0:09:40.09,0:09:42.07,Signs,NTP,0,0,0,!Effect,{\a6}The Important Major vote!
+Dialogue: 0,0:09:42.10,0:09:44.07,Signs,NTP,0,0,0,!Effect,{\a6}The Biggest Event in History!
+Dialogue: 0,0:09:44.09,0:09:46.94,Signs,NTP,0,0,0,!Effect,{\a6}Suggestion Box
+Dialogue: 0,0:09:46.96,0:09:49.03,Signs,NTP,0,0,0,!Effect,{\a6}First Round\NOpen Vote Begins
+Dialogue: 0,0:09:50.18,0:09:55.02,Default,NTP,0,0,0,!Effect,The Shin-Nakamachi High festival will begin!
+Dialogue: 0,0:10:00.18,0:10:01.93,Default,NTP,0,0,0,!Effect,Oharu-Chan!
+Dialogue: 0,0:10:08.36,0:10:09.86,Default,NTP,0,0,0,!Effect,Amazing.
+Dialogue: 0,0:10:09.86,0:10:10.66,Default,NTP,0,0,0,!Effect,Yup.
+Dialogue: 0,0:10:16.04,0:10:17.44,Default,NTP,0,0,0,!Effect,Thousand cuts.
+Dialogue: 0,0:10:20.46,0:10:21.74,Default,NTP,0,0,0,!Effect,Koikawa-dono.
+Dialogue: 0,0:10:21.74,0:10:23.90,Default,NTP,0,0,0,!Effect,Hey, Ni-chan, come eat.
+Dialogue: 0,0:10:23.90,0:10:25.20,Default,NTP,0,0,0,!Effect,Thank you very much.
+Dialogue: 0,0:10:26.58,0:10:29.44,Default,NTP,0,0,0,!Effect,Look at all the Thousand Cuts used to prepare this yakisoba.
+Dialogue: 0,0:10:30.38,0:10:32.33,Default,NTP,0,0,0,!Effect,Don't you worry about this mere trifle.
+Dialogue: 0,0:10:32.35,0:10:34.15,Signs,NTP,0,0,0,!Effect,{\a5}Chemistry Club Display
+Dialogue: 0,0:10:39.04,0:10:42.05,Default,NTP,0,0,0,!Effect,Huh? Was I wrong with the amount of gunpowder?
+Dialogue: 0,0:10:42.62,0:10:45.31,Default,NTP,0,0,0,!Effect,Hey? These things are real, right?
+Dialogue: 0,0:10:45.33,0:10:46.54,Signs,NTP,0,0,0,!Effect,{\a6}Careful Treatment of Hazardous Materials!
+Dialogue: 0,0:10:46.54,0:10:47.76,Signs,NTP,0,0,0,!Effect,{\a6}Do not Ignite!
+Dialogue: 0,0:10:50.82,0:10:52.62,Default,NTP,0,0,0,!Effect,What if this explodes?
+Dialogue: 0,0:10:58.22,0:11:00.62,Default,NTP,0,0,0,!Effect,It's not that bad.
+Dialogue: 0,0:11:01.61,0:11:03.33,Signs,NTP,0,0,0,!Effect,Ultra Rare Fantastic Exhibition\NTwo Dimensional Figurines \Nand Manga Club
+Dialogue: 0,0:11:03.70,0:11:04.57,Default,NTP,0,0,0,!Effect,Mapei!
+Dialogue: 0,0:11:04.92,0:11:05.83,Default,NTP,0,0,0,!Effect,Tamepei!
+Dialogue: 0,0:11:06.46,0:11:08.08,Default,NTP,0,0,0,!Effect,Slap at full power!
+Dialogue: 0,0:11:08.66,0:11:10.04,Default,NTP,0,0,0,!Effect,Tenma-dono, what are those?
+Dialogue: 0,0:11:10.68,0:11:12.83,Default,NTP,0,0,0,!Effect,These are Mapei and Tamepei.
+Dialogue: 0,0:11:13.22,0:11:15.38,Default,NTP,0,0,0,!Effect,I see, though these are the same.
+Dialogue: 0,0:11:15.62,0:11:19.02,Default,NTP,0,0,0,!Effect,Those are for display and these are to be use.
+Dialogue: 0,0:11:19.02,0:11:20.70,Default,NTP,0,0,0,!Effect,I see.
+Dialogue: 0,0:11:21.88,0:11:25.72,Default,NTP,0,0,0,!Effect,Marvelous! Tenma-dono, is totally motivated!
+Dialogue: 0,0:11:28.58,0:11:32.54,Default,NTP,0,0,0,!Effect,This is the Singing Club. There is a very high-pitched voice inside.
+Dialogue: 0,0:11:32.54,0:11:34.66,Default,NTP,0,0,0,!Effect,Is it Soprano?
+Dialogue: 0,0:11:27.98,0:11:36.78,Signs,NTP,0,0,0,!Effect,{\a6}Music Room
+Dialogue: 0,0:11:36.86,0:11:40.28,Default,NTP,0,0,0,!Effect,Well, justice, have you come to hear me?
+Dialogue: 0,0:11:40.60,0:11:43.53,Default,NTP,0,0,0,!Effect,Marvelous! Her speaking voice is more acute.
+Dialogue: 0,0:11:45.08,0:11:46.32,Default,NTP,0,0,0,!Effect,This is...
+Dialogue: 0,0:11:46.32,0:11:48.29,Default,NTP,0,0,0,!Effect,A haunted house...
+Dialogue: 0,0:11:46.31,0:11:48.28,Signs,NTP,0,0,0,!Effect,{\a6}Sanada Excellent Ten Haunted House
+Dialogue: 0,0:11:48.29,0:11:52.08,Default,NTP,0,0,0,!Effect,Welcome to Sanada Jikketsu haunted house.
+Dialogue: 0,0:11:52.08,0:11:56.42,Default,NTP,0,0,0,!Effect,You do not have to be afraid, I will protect you, Mushibugyou-dono.
+Dialogue: 0,0:11:56.60,0:12:01.17,Default,NTP,0,0,0,!Effect,This house exists for students to bow down to me.
+Dialogue: 0,0:12:03.56,0:12:09.28,Default,NTP,0,0,0,!Effect,If you've been afraid, you must give me your vote.
+Dialogue: 0,0:12:12.82,0:12:15.06,Default,NTP,0,0,0,!Effect,You shall vote!
+Dialogue: 0,0:12:19.94,0:12:21.38,Default,NTP,0,0,0,!Effect,Were you scared?
+Dialogue: 0,0:12:22.32,0:12:25.18,Default,NTP,0,0,0,!Effect,No way! Not at all.
+Dialogue: 0,0:12:25.18,0:12:27.06,Default,NTP,0,0,0,!Effect,Pinponponpon!
+Dialogue: 0,0:12:27.78,0:12:29.62,Default,NTP,0,0,0,!Effect,This is an announcement for all students.
+Dialogue: 0,0:12:29.62,0:12:32.25,Default,NTP,0,0,0,!Effect,With the end the festival near...
+Dialogue: 0,0:12:32.52,0:12:37.48,Default,NTP,0,0,0,!Effect,before the stage performances, I will announce the feedback so far.
+Dialogue: 0,0:12:37.48,0:12:41.32,Default,NTP,0,0,0,!Effect,Present yourselves in the gymnasie right now.
+Dialogue: 0,0:12:48.64,0:12:51.38,Default,NTP,0,0,0,!Effect,At third place...
+Dialogue: 0,0:12:53.40,0:12:58.04,Default,NTP,0,0,0,!Effect,The {\i1}Yakisoba{\i0} Stand of  Shungiku-kun of class 2-B, with 1650 votes.
+Dialogue: 0,0:12:59.42,0:13:01.34,Default,NTP,0,0,0,!Effect,I didn't expect anything less of you, Koikawa-dono.
+Dialogue: 0,0:13:02.54,0:13:09.12,Default,NTP,0,0,0,!Effect,Aside from its spectacular preparation, the favoring leaves customers very happy.
+Dialogue: 0,0:13:09.12,0:13:11.60,Default,NTP,0,0,0,!Effect,What did you throw into that yakisoba?
+Dialogue: 0,0:13:14.14,0:13:15.92,Default,NTP,0,0,0,!Effect,The second goes to...
+Dialogue: 0,0:13:17.36,0:13:20.79,Default,NTP,0,0,0,!Effect,The Animals Stand, with 2380 votes.
+Dialogue: 0,0:13:21.22,0:13:22.86,Default,NTP,0,0,0,!Effect,Animals?
+Dialogue: 0,0:13:22.86,0:13:24.30,Default,NTP,0,0,0,!Effect,Was there such a thing?
+Dialogue: 0,0:13:24.70,0:13:27.55,Default,NTP,0,0,0,!Effect,This panel was not in the program...
+Dialogue: 0,0:13:27.76,0:13:32.70,Default,NTP,0,0,0,!Effect,but he had caught lots of attention from the visitors since animals surrounded him.
+Dialogue: 0,0:13:33.22,0:13:36.96,Default,NTP,0,0,0,!Effect,Although it is not known why animals appeared.
+Dialogue: 0,0:13:40.10,0:13:41.94,Default,NTP,0,0,0,!Effect,And the first place goes to...
+Dialogue: 0,0:13:44.74,0:13:48.02,Default,NTP,0,0,0,!Effect,The Recreation Zone, with 8196 votes.
+Dialogue: 0,0:13:51.34,0:14:00.24,Default,NTP,0,0,0,!Effect,A recreational area where you are served by handsome boys and pretty girls.
+Dialogue: 0,0:14:05.14,0:14:07.08,Default,NTP,0,0,0,!Effect,Vote for us, alright?
+Dialogue: 0,0:14:07.08,0:14:08.34,Default,NTP,0,0,0,!Effect,Yes!
+Dialogue: 0,0:14:09.82,0:14:12.00,Default,NTP,0,0,0,!Effect,{\i1}Only two performances left.{\i0}
+Dialogue: 0,0:14:12.00,0:14:15.30,Default,NTP,0,0,0,!Effect,{\i1}If I keep this up, I can go with Jinbei.{\i0}
+Dialogue: 0,0:14:17.80,0:14:19.14,Default,NTP,0,0,0,!Effect,{\i1}"Mon amour."{\i0}
+Dialogue: 0,0:14:19.94,0:14:21.82,Default,NTP,0,0,0,!Effect,Now on to the second last performance.
+Dialogue: 0,0:14:22.84,0:14:26.02,Default,NTP,0,0,0,!Effect,Dango Preparation by Oharu-San class 2-B.
+Dialogue: 0,0:14:28.20,0:14:30.82,Default,NTP,0,0,0,!Effect,Give it your all, Oharu-dono!
+Dialogue: 0,0:14:31.06,0:14:33.20,Default,NTP,0,0,0,!Effect,Yes, I will strive!
+Dialogue: 0,0:14:37.04,0:14:38.58,Default,NTP,0,0,0,!Effect,Oharu-dono!
+Dialogue: 0,0:14:55.88,0:14:57.96,Default,NTP,0,0,0,!Effect,Is this worth a vote?
+Dialogue: 0,0:14:58.28,0:15:00.06,Default,NTP,0,0,0,!Effect,What-huh? Definitely!
+Dialogue: 0,0:15:00.06,0:15:01.60,Default,NTP,0,0,0,!Effect,Let's vote on it.
+Dialogue: 0,0:15:05.72,0:15:06.66,Default,NTP,0,0,0,!Effect,What?
+Dialogue: 0,0:15:06.86,0:15:09.61,Default,NTP,0,0,0,!Effect,Dango Preparation is in second place?
+Dialogue: 0,0:15:10.80,0:15:12.11,Default,NTP,0,0,0,!Effect,What a shame!
+Dialogue: 0,0:15:12.88,0:15:16.06,Default,NTP,0,0,0,!Effect,{\i1}She had only fallen on her ass and nothing else!{\i0}
+Dialogue: 0,0:15:16.58,0:15:20.72,Default,NTP,0,0,0,!Effect,{\i1}Nevermind, anyways the first place is still mine.{\i0}
+Dialogue: 0,0:15:23.16,0:15:26.38,Default,NTP,0,0,0,!Effect,Now the last performance!
+Dialogue: 0,0:15:26.78,0:15:29.04,Default,NTP,0,0,0,!Effect,An exhibition match of the Kendo Club.
+Dialogue: 0,0:15:30.96,0:15:35.88,Default,NTP,0,0,0,!Effect,The Star Pupil, Jinbei will face, against his teacher, Genjuurou-dono.
+Dialogue: 0,0:15:38.34,0:15:40.64,Default,NTP,0,0,0,!Effect,I will not show any mercy!
+Dialogue: 0,0:15:40.64,0:15:43.40,Default,NTP,0,0,0,!Effect,I'll try to see how much you've improved!
+Dialogue: 0,0:15:43.64,0:15:45.96,Default,NTP,0,0,0,!Effect,Yes please, if you will!
+Dialogue: 0,0:15:45.96,0:15:47.28,Default,NTP,0,0,0,!Effect,Begin!
+Dialogue: 0,0:16:09.84,0:16:12.98,Default,NTP,0,0,0,!Effect,Technique! Tsukishima: Fugakuwari!
+Dialogue: 0,0:16:23.50,0:16:24.86,Default,NTP,0,0,0,!Effect,Not yet...
+Dialogue: 0,0:16:25.44,0:16:28.02,Default,NTP,0,0,0,!Effect,I still can not...
+Dialogue: 0,0:16:31.20,0:16:32.69,Default,NTP,0,0,0,!Effect,lose!
+Dialogue: 0,0:16:35.68,0:16:36.84,Default,NTP,0,0,0,!Effect,Very weak!
+Dialogue: 0,0:16:38.22,0:16:40.26,Default,NTP,0,0,0,!Effect,Is that all you can do?
+Dialogue: 0,0:16:43.90,0:16:45.21,Default,NTP,0,0,0,!Effect,What's wrong, Jinbei?
+Dialogue: 0,0:16:45.78,0:16:48.32,Default,NTP,0,0,0,!Effect,Have you forgotten your goal?
+Dialogue: 0,0:16:49.96,0:16:51.32,Default,NTP,0,0,0,!Effect,{\i1}Your goal...{\i0}
+Dialogue: 0,0:16:55.12,0:16:56.47,Default,NTP,0,0,0,!Effect,I have never...
+Dialogue: 0,0:16:57.66,0:16:58.88,Default,NTP,0,0,0,!Effect,forgotten...
+Dialogue: 0,0:16:59.66,0:17:01.86,Default,NTP,0,0,0,!Effect,My goal!
+Dialogue: 0,0:17:07.10,0:17:09.40,Default,NTP,0,0,0,!Effect,"I have a goal."
+Dialogue: 0,0:17:10.84,0:17:18.11,Default,NTP,0,0,0,!Effect,My goal is to help anyone who needs help!
+Dialogue: 0,0:17:18.38,0:17:19.99,Default,NTP,0,0,0,!Effect,For that...
+Dialogue: 0,0:17:20.28,0:17:26.37,Default,NTP,0,0,0,!Effect,I must improve my skills here and now!
+Dialogue: 0,0:17:28.66,0:17:30.52,Default,NTP,0,0,0,!Effect,Well said, Jinbei!
+Dialogue: 0,0:17:30.88,0:17:32.75,Default,NTP,0,0,0,!Effect,Technique! Tsukishima:
+Dialogue: 0,0:17:33.13,0:17:35.76,Default,NTP,0,0,0,!Effect,Fugakudzuki!
+Dialogue: 0,0:17:40.86,0:17:44.52,Default,NTP,0,0,0,!Effect,I received your feelings in a heart-beat!
+Dialogue: 0,0:17:44.74,0:17:45.76,Default,NTP,0,0,0,!Effect,Bring it!
+Dialogue: 0,0:17:46.06,0:17:47.02,Default,NTP,0,0,0,!Effect,Yes!
+Dialogue: 0,0:17:53.08,0:17:54.18,Default,NTP,0,0,0,!Effect,Incredible!
+Dialogue: 0,0:17:54.18,0:17:55.46,Default,NTP,0,0,0,!Effect,Look at the votes!
+Dialogue: 0,0:17:57.32,0:17:58.12,Default,NTP,0,0,0,!Effect,What!?
+Dialogue: 0,0:17:58.45,0:17:59.35,Default,NTP,0,0,0,!Effect,When did...!?
+Dialogue: 0,0:17:59.36,0:18:02.34,Default,NTP,0,0,0,!Effect,At this rate it will reach the first place.
+Dialogue: 0,0:18:04.40,0:18:05.79,Default,NTP,0,0,0,!Effect,What did you say?
+Dialogue: 0,0:18:06.14,0:18:08.29,Default,NTP,0,0,0,!Effect,Come on, Jinbei!
+Dialogue: 0,0:18:08.46,0:18:09.32,Default,NTP,0,0,0,!Effect,Yes!
+Dialogue: 0,0:18:10.94,0:18:14.67,Default,NTP,0,0,0,!Effect, Technique! Tsukishima: Fugaku...!
+Dialogue: 0,0:18:14.67,0:18:18.05,Default,NTP,0,0,0,!Effect,Justice!!
+Dialogue: 0,0:18:20.04,0:18:21.40,Default,NTP,0,0,0,!Effect,How pathetic.
+Dialogue: 0,0:18:22.98,0:18:26.38,Default,NTP,0,0,0,!Effect,I'm not going to waste any more time.
+Dialogue: 0,0:18:27.20,0:18:30.10,Default,NTP,0,0,0,!Effect,Hear me well, students of Shin-Nakamachi High.
+Dialogue: 0,0:18:30.10,0:18:32.56,Default,NTP,0,0,0,!Effect,If want to avoid fear, you have to vote for us or else...!
+Dialogue: 0,0:18:33.02,0:18:36.00,Default,NTP,0,0,0,!Effect,Over my dead body! The first place will be mine!
+Dialogue: 0,0:18:36.00,0:18:36.86,Default,NTP,0,0,0,!Effect,It will be mine!
+Dialogue: 0,0:18:36.86,0:18:37.58,Default,NTP,0,0,0,!Effect,No, mine.
+Dialogue: 0,0:18:37.58,0:18:39.78,Default,NTP,0,0,0,!Effect,No, it will be ours!
+Dialogue: 0,0:18:49.00,0:18:50.42,Default,NTP,0,0,0,!Effect,Don't get in my way!
+Dialogue: 0,0:18:50.42,0:18:51.42,Default,NTP,0,0,0,!Effect,Ajisaidama!
+Dialogue: 0,0:18:51.42,0:18:53.84,Default,NTP,0,0,0,!Effect,Fireworks Festival version!
+Dialogue: 0,0:18:56.12,0:18:57.84,Default,NTP,0,0,0,!Effect,Mapei! Tamepei!
+Dialogue: 0,0:18:57.84,0:18:59.42,Default,NTP,0,0,0,!Effect,Obey my will!
+Dialogue: 0,0:19:02.88,0:19:05.38,Default,NTP,0,0,0,!Effect,Slap at full power!
+Dialogue: 0,0:19:07.72,0:19:12.48,Default,NTP,0,0,0,!Effect,Hey, people, do not you want me vote for me?! You will not regret it!
+Dialogue: 0,0:19:30.24,0:19:33.79,Default,NTP,0,0,0,!Effect,You people, what have you done?
+Dialogue: 0,0:19:35.92,0:19:41.05,Default,NTP,0,0,0,!Effect,I was having fun watching Jinbei's performance.
+Dialogue: 0,0:19:59.84,0:20:01.06,Default,NTP,0,0,0,!Effect,First place.
+Dialogue: 0,0:20:01.06,0:20:02.44,Default,NTP,0,0,0,!Effect,Definitely.
+Dialogue: 0,0:20:02.44,0:20:04.16,Default,NTP,0,0,0,!Effect,Yes, first place.
+Dialogue: 0,0:20:05.90,0:20:22.64,Default,NTP,0,0,0,!Effect,First place!
+Dialogue: 0,0:20:15.82,0:20:18.25,Default,NTP,0,0,0,!Effect,{\an8}Well done, Mushibugyou-dono!
+Dialogue: 0,0:20:43.06,0:20:47.41,Default,NTP,0,0,0,!Effect,You make me dream of such fun things, Jinbei.
+Dialogue: 0,0:21:00.92,0:21:10.64,Default Under,NTP,0,0,0,!Effect,{\a6}Itsu no hi ka ima yori mo tsuyoku naritai
+Dialogue: 0,0:21:00.92,0:21:10.64,Default Under,NTP,0,0,0,!Effect,Someday I want to be stronger than I am now
+Dialogue: 0,0:21:10.64,0:21:23.24,Default Under,NTP,0,0,0,!Effect,{\a6}tada hitotsu no negai mune ni saku honoo
+Dialogue: 0,0:21:10.64,0:21:23.24,Default Under,NTP,0,0,0,!Effect,This one wish ignites a flame inside my heart
+Dialogue: 0,0:21:32.99,0:21:42.34,Default Under,NTP,0,0,0,!Effect,{\a6}nanimo dekinakatta hi ni mune no chikai wa umareta
+Dialogue: 0,0:21:32.99,0:21:42.34,Default Under,NTP,0,0,0,!Effect,On that day when I was too weak to do anything I swore an oath
+Dialogue: 0,0:21:42.80,0:21:53.27,Default Under,NTP,0,0,0,!Effect,{\a6}keshite mou nigedasanai to tada hitasura mae o muku to
+Dialogue: 0,0:21:42.80,0:21:53.27,Default Under,NTP,0,0,0,!Effect,To stop running away and just keep going forward
+Dialogue: 0,0:21:53.52,0:21:58.14,Default Under,NTP,0,0,0,!Effect,{\a6}kizutsuki taore mata tachiagaru
+Dialogue: 0,0:21:53.52,0:21:58.14,Default Under,NTP,0,0,0,!Effect,Those who get hurt, fall, but still keep getting up
+Dialogue: 0,0:21:58.44,0:22:02.11,Default Under,NTP,0,0,0,!Effect,{\a6}akirame nado shiranu mono ni
+Dialogue: 0,0:21:58.44,0:22:02.11,Default Under,NTP,0,0,0,!Effect,Those who do not know how to give up
+Dialogue: 0,0:22:02.11,0:22:07.03,Default Under,NTP,0,0,0,!Effect,{\a6}haru wa nando demo
+Dialogue: 0,0:22:02.11,0:22:07.03,Default Under,NTP,0,0,0,!Effect,Spring will always come again
+Dialogue: 0,0:22:07.03,0:22:16.83,Default Under,NTP,0,0,0,!Effect,{\a6}kono saki ni nani ga aru mienakute ii
+Dialogue: 0,0:22:07.03,0:22:16.83,Default Under,NTP,0,0,0,!Effect,What lies ahead, I do not need to know
+Dialogue: 0,0:22:16.83,0:22:29.43,Default Under,NTP,0,0,0,!Effect,{\a6}ichizu na manazashi ga honoo o tomosu yo
+Dialogue: 0,0:22:16.83,0:22:29.43,Default Under,NTP,0,0,0,!Effect,That wholehearted look gives me the courage to keep going
+Dialogue: 0,0:22:31.72,0:22:33.90,Default,NTP,0,0,0,!Effect,I bring important news, Hibachi-dono!
+Dialogue: 0,0:22:33.90,0:22:35.01,Default,NTP,0,0,0,!Effect,What is it Tsukishima?
+Dialogue: 0,0:22:35.01,0:22:40.73,Default,NTP,0,0,0,!Effect,The first and second Mushibugyou OADs have been highly acclaimed!
+Dialogue: 0,0:22:41.76,0:22:44.36,Default,NTP,0,0,0,!Effect,But what matters is the content, right?
+Dialogue: 0,0:22:44.36,0:22:49.88,Default,NTP,0,0,0,!Effect,In the first one, there is fanservice of Mushibugyou-dono and female bathroom.
+Dialogue: 0,0:22:49.88,0:22:53.86,Default,NTP,0,0,0,!Effect,And in the second one, Hibachi-dono and Oharu-dono are exposed...
+Dialogue: 0,0:22:53.86,0:22:55.92,Default,NTP,0,0,0,!Effect,I do not know how to explain it!
+Dialogue: 0,0:22:55.92,0:22:58.58,Default,NTP,0,0,0,!Effect,Don't announce something out of nowhere! You pervert!
