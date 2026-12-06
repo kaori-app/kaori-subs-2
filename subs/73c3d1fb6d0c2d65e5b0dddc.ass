@@ -1,0 +1,130 @@
+[Script Info]
+Title: Ojamajo Doremi: Heartwarming Theater - 03 - Rainy Magic
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+Timer: 100.0000
+Video Aspect Ratio: 0
+Video Zoom: 6
+YCbCr Matrix: TV.709
+WrapStyle: 0
+ScaledBorderAndShadow: no
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Tempus Sans ITC,45,&H00FFFFFF,&H0000FFFF,&H00000008,&H80000008,-1,0,0,0,100,100,0,0,1,4.5,0,2,27,27,45,0
+Style: Unvoiced thought,Tempus Sans ITC,45,&H00FFFFFF,&H0000FFFF,&H00000008,&H80000008,-1,-1,0,0,100,100,0,0,1,4.5,1.5,2,30,30,45,0
+Style: Credits,Mouser,25,&H00FFFFFF,&H0000FFFF,&H00000008,&H80000008,-1,0,0,0,100,100,0,0,1,4.5,0,2,45,45,45,0
+Style: Typeset: TitlecardHonobono3,FZFW TongQu POPTiS,90,&H00FBFDFD,&H00FFFFFF,&H00916435,&H00916435,-1,0,0,0,100,100,3,0,1,2,3,5,2,2,15,0
+Style: HonobonoPop,FZFW TongQu POPTiS,90,&H00FBFDFD,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,2,3,5,2,2,15,0
+Style: OPED Romaji_POP,FZFW TongQu POPTiS,45,&H00FB95FF,&H007878FE,&H00C000A8,&HC0000000,-1,-1,0,0,100,100,0,0,1,3,1.5,8,15,15,30,1
+Style: OPED Romaji_POP - Kanji,FZFW TongQu POPTiS,45,&H00FB95FF,&H006969FE,&H00C000A8,&HC0000000,-1,-1,0,0,100,100,0,0,1,3,1.5,8,15,15,30,1
+Style: OPED Romaji_POP-Eng,FZFW TongQu POPTiS,45,&H00FFFFFF,&H00000000,&H00000000,&HC0000000,-1,-1,0,0,100,100,0,0,1,3,1.5,2,15,15,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.22,0:00:09.18,Default,Aiko,0,0,0,,The rain's really comin' down hard.
+Dialogue: 0,0:00:10.83,0:00:13.64,Default,Aiko,0,0,0,,The Maho-dou's not gonna get a lot of customers today.
+Dialogue: 0,0:00:13.64,0:00:16.42,Default,Aiko,0,0,0,,Majo Rika's not gonna be happy.
+Dialogue: 0,0:00:17.47,0:00:22.01,Default,Aiko,0,0,0,,So weird for a frog to not like the rain.
+Dialogue: 0,0:00:24.00,0:00:25.94,Default,Aiko,0,0,0,,It's a snail!
+Dialogue: 0,0:00:30.51,0:00:31.84,Default,Aiko,0,0,0,,That girl...
+Dialogue: 0,0:00:41.15,0:00:44.40,OPED Romaji_POP,Quintet,0,0,0,,{\fad(140,0)\kf38}O{\kf24}ja{\kf11}ma{\kf15} {\kf33}O{\kf20}ja{\kf18}ma {\kf22}O{\kf33}ja{\kf53}ma {\kf15}da{\kf21}ke{\kf22}do
+Dialogue: 0,0:00:41.15,0:00:44.40,OPED Romaji_POP-Eng,Quintet,0,0,0,,{\fad(140,0)\c&HFFFFFF&}Bothersome bothersome, bothersome, however
+Dialogue: 0,0:00:44.40,0:00:47.07,OPED Romaji_POP,Quintet,0,0,0,,{\kf44}yu{\kf18}me {\kf22}mi{\kf41}tai {\kf20}no {\kf20}mo {\kf18}I{\kf44}CHI{\kf39}BAN
+Dialogue: 0,0:00:44.40,0:00:47.07,OPED Romaji_POP-Eng,Quintet,0,0,0,,We also dream of being number one
+Dialogue: 0,0:00:47.07,0:00:47.86,OPED Romaji_POP,Quintet,0,0,0,,{\fad(140,140)\k16}da{\k21}ka{\k25}ra
+Dialogue: 0,0:00:47.07,0:00:47.86,OPED Romaji_POP-Eng,Quintet,0,0,0,,{\fad(140,140)}So that's why,
+Dialogue: 0,0:00:47.86,0:00:50.66,OPED Romaji_POP,Quintet,0,0,0,,{\fad(140,140)\k19}Ma{\k21}ka{\kf77}se{\k48}{\k14}to{\k24}i{\kf44}te{\kf32}
+Dialogue: 0,0:00:47.86,0:00:50.66,OPED Romaji_POP-Eng,Quintet,0,0,0,,{\fad(140,140)}Just let us solve it
+Dialogue: 0,0:00:50.66,0:00:51.53,OPED Romaji_POP,Quintet,0,0,0,,{\k25}BAN{\k20}BAN! {\k21}(BAN{\k22}BAN!)
+Dialogue: 0,0:00:50.66,0:00:51.53,OPED Romaji_POP-Eng,Quintet,0,0,0,,BANBAN (BANBAN!)
+Dialogue: 0,0:00:51.53,0:00:52.32,OPED Romaji_POP,Quintet,0,0,0,,{\k24}BAN{\k21}BAN! {\k18}(BAN{\k17}BAN!)
+Dialogue: 0,0:00:51.53,0:00:52.32,OPED Romaji_POP-Eng,Quintet,0,0,0,,BANBAN (BANBAN!)
+Dialogue: 0,0:00:52.32,0:00:55.95,OPED Romaji_POP,Quintet,0,0,0,,{\fad(140,220)\kf18}ko{\kf22}re {\kf19}de{\kf19}mo {\kf18}ma{\kf22}jo {\kf21}da{\kf17}mo{\kf25}n {\kf65}ne... {\kf64}{\k31}(HEY!)
+Dialogue: 0,0:00:52.32,0:00:55.95,OPED Romaji_POP-Eng,Quintet,0,0,0,,{\fad(140,220)}That's just the way us witches are (Hey!)
+Dialogue: 0,0:00:57.42,0:01:00.71,Default,,0,0,0,,Ojamajo Doremi Heartwarming Theater!
+Dialogue: 0,0:01:07.21,0:01:12.51,Typeset: TitlecardHonobono3,Typeset,0,0,0,,{\an5\pos(545,215)\3c&H916435&\c&H916435&\fs90\alpha&HFF&\t(0,479,1,\alpha&H00&)}Rainy
+Dialogue: 1,0:01:07.21,0:01:12.51,Typeset: TitlecardHonobono3,Typeset,0,0,0,,{\an5\pos(545,215)\bord0\fs90\alpha&HDC&\t(0,42,1,\alphaH80&)\t(0,437,0.6,\alpha&H00&)\shad3\4a&HFF&}Rainy
+Dialogue: 0,0:01:07.21,0:01:12.51,Typeset: TitlecardHonobono3,Typeset,0,0,0,,{\an5\pos(750,555)\3c&H916435&\c&H916435&\fs90\alpha&HFF&\t(0,479,1.25,\alpha&H00&)}Magic
+Dialogue: 0,0:01:07.21,0:01:12.51,Typeset: TitlecardHonobono3,Typeset,0,0,0,,{\an5\pos(750,555)\bord0\fs90\alpha&HDC&\t(0,42,1,\alphaH80&)\t(0,437,0.6,\alpha&H00&)\shad3\4a&HFF&}Magic
+Dialogue: 0,0:01:08.24,0:01:10.55,Default,Aiko,0,0,0,,Episode 3: Rainy Magic.
+Dialogue: 0,0:01:17.76,0:01:20.58,Default,Ayumi,0,0,0,,It sucks that I can't play outside.
+Dialogue: 0,0:01:25.46,0:01:27.78,Default,Aiko,0,0,0,,I wonder if she's stuck at home by herself?
+Dialogue: 0,0:01:30.50,0:01:32.22,Default,Aiko,0,0,0,,Just like me when I was little.
+Dialogue: 0,0:01:34.64,0:01:35.37,Default,Aiko,0,0,0,,Okay!
+Dialogue: 0,0:01:38.47,0:01:40.11,Default,Aiko,0,0,0,,Take a grand look!
+Dialogue: 0,0:01:42.88,0:01:44.50,Default,Aiko,0,0,0,,Spin spin spin!
+Dialogue: 0,0:01:46.47,0:01:48.71,Default,Aiko,0,0,0,,I've got more tricks coming!
+Dialogue: 0,0:02:10.19,0:02:12.07,Default,Aiko,0,0,0,,That was close.
+Dialogue: 0,0:02:16.88,0:02:18.27,Default,Aiko,0,0,0,,Whoops.
+Dialogue: 0,0:02:18.91,0:02:21.85,Default,Aiko,0,0,0,,Now my clothes and shoes are all soaked.
+Dialogue: 0,0:02:24.64,0:02:25.54,Default,Aiko,0,0,0,,But...
+Dialogue: 0,0:02:27.43,0:02:30.77,Default,Aiko,0,0,0,,I'm having tons of fun!
+Dialogue: 0,0:02:31.73,0:02:33.67,Default,Aiko,0,0,0,,Yeah, yeah! Yay, yay!
+Dialogue: 0,0:02:34.51,0:02:36.05,Default,Ayumi,0,0,0,,Onee-chan?
+Dialogue: 0,0:02:37.24,0:02:38.49,Default,Aiko,0,0,0,,Here I go.
+Dialogue: 0,0:02:38.76,0:02:39.86,Default,Aiko,0,0,0,,Watch this.
+Dialogue: 0,0:02:42.54,0:02:44.27,Default,Aiko,0,0,0,,Forget about that bored face.
+Dialogue: 0,0:02:44.27,0:02:45.51,Default,Aiko,0,0,0,,Just laugh it off!
+Dialogue: 0,0:02:48.22,0:02:51.80,Default,Aiko,0,0,0,,Even a rainy day like this...
+Dialogue: 0,0:02:51.80,0:02:56.72,Default,Aiko,0,0,0,,...can be super fun and wet!
+Dialogue: 0,0:03:09.18,0:03:11.71,Default,Ayumi,0,0,0,,Onee-chan, you're amazing!
+Dialogue: 0,0:03:12.26,0:03:14.11,Default,Ayumi,0,0,0,,Hey Mom!
+Dialogue: 0,0:03:17.83,0:03:19.14,Default,Aiko,0,0,0,,Her mom...
+Dialogue: 0,0:03:25.74,0:03:29.02,Default,Aiko,0,0,0,,So she wasn't alone.
+Dialogue: 0,0:03:31.60,0:03:34.01,Default,Aiko,0,0,0,,Thank goodness her mother was home.
+Dialogue: 0,0:03:40.32,0:03:41.79,Default,Aiko,0,0,0,,Bye-bye!
+Dialogue: 0,0:03:47.93,0:03:50.34,Default,Aiko,0,0,0,,I wonder if Mom's doing okay?
+Dialogue: 0,0:03:56.66,0:03:59.38,Default,Aiko,0,0,0,,All of a sudden the rain stopped.
+Dialogue: 0,0:04:09.20,0:04:11.38,Default,Aiko,0,0,0,,The rain's nice.
+Dialogue: 2,0:04:30.58,0:04:37.42,OPED Romaji_POP,Kara,0,0,0,,{\fad(140,140)\kf77}Fu{\kf77}ta{\kf38}tsu {\kf30}no {\kf43}o{\kf45}mo{\kf36}i {\kf34}ga {\kf44}to{\kf38}ke {\kf108}a{\kf83}ttara{\kf14}
+Dialogue: 0,0:04:30.58,0:04:37.42,OPED Romaji_POP-Eng,,0,0,0,,{\fad(140,140)}When these two feelings mix together
+Dialogue: 1,0:04:37.42,0:04:43.43,OPED Romaji_POP,Kara,0,0,0,,{\fad(140,200)\kf33}Ki{\kf43}se{\kf57}ki {\kf58}sa{\kf40}e {\kf68}yo{\kf44}bi {\kf39}o{\kf57}ko{\kf57}se{\kf30}ru {\kf48}no{\kf27}
+Dialogue: 0,0:04:37.42,0:04:43.43,OPED Romaji_POP-Eng,,0,0,0,,{\fad(140,200)}They are able to create a miracle
+Dialogue: 1,0:04:43.47,0:04:49.35,OPED Romaji_POP,Kara,0,0,0,,{\fad(140,140)\kf50}Ha{\kf37}ru{\kf30}ka {\kf31}na {\kf49}mi{\kf35}chi {\kf40}a{\kf32}ru{\kf37}i{\kf44}te {\kf59}yu{\kf55}ke{\kf42}ru{\kf33}ne{\kf14}
+Dialogue: 0,0:04:43.47,0:04:49.35,OPED Romaji_POP-Eng,,0,0,0,,{\fad(140,140)}Walking along far away roads yet still
+Dialogue: 1,0:04:49.56,0:04:57.15,OPED Romaji_POP,Kara,0,0,0,,{\fad(140,200)\kf40}Sa{\kf32}sa{\kf39}e{\kf50}{\kf38}a{\kf25}e{\kf40}ru{\kf45} {\kf42}a{\kf37}na{\kf114}ta {\kf37}wa {\kf40}ta{\kf73}kara{\kf31}mo{\kf45}no
+Dialogue: 0,0:04:49.56,0:04:57.15,OPED Romaji_POP-Eng,,0,0,0,,{\fad(140,140)}Supporting each other, you are my treasure
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,112.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Translator:
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,112.5)\fad(140,0)\bord0\4a&HFF&}Translator:
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(228.5,112.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Ladholyman
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(228.5,112.5)\fad(140,0)\bord0\4a&HFF&}Ladholyman
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,137.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Timer:
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,137.5)\fad(140,0)\bord0\4a&HFF&}Timer:
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(181.5,137.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Maceart
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(181.5,137.5)\fad(140,0)\bord0\4a&HFF&}Maceart
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,162.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Typesetting:
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,162.5)\fad(140,0)\bord0\4a&HFF&}Typesetting:
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(255.5,162.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}rctgamer3
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(255.5,162.5)\fad(140,0)\bord0\4a&HFF&}rctgamer3
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,187.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}QC:
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,187.5)\fad(140,0)\bord0\4a&HFF&}QC:
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(152,187.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}PsychicKid
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(152,187.5)\fad(140,0)\bord0\4a&HFF&}PsychicKid
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,212.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Raw:
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,212.5)\fad(140,0)\bord0\4a&HFF&}Raw:
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(165.25,212.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}rctgamer3
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(165.25,212.5)\fad(140,0)\bord0\4a&HFF&}rctgamer3
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,237.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Encoding:
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(100,237.5)\fad(140,0)\bord0\4a&HFF&}Encoding:
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(219,237.5)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Puto
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an4\pos(219,237.5)\fad(140,0)\bord0\4a&HFF&}Puto
+Dialogue: 0,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an7\pos(100,565)\fad(140,0)\c&H000008&\t(873,0,1,\c&H000000&\3c&H000000&)}Presented by Doremi-fansubs\Nwww.doremi-fansubs.com\N#doremi@irc.rizon.net\Nwww.doremi-fansubs.com/discord
+Dialogue: 1,0:05:04.28,0:05:06.99,Credits,,0,0,0,,{\an7\pos(100,565)\fad(140,0)\bord0\4a&HFF&}Presented by Doremi-fansubs\Nwww.doremi-fansubs.com\N#doremi@irc.rizon.net\Nwww.doremi-fansubs.com/discord
+Comment: 0,0:00:32.89,0:01:05.50,Default,Timing Reference,0,0,0,,OP
+Comment: 0,0:00:41.15,0:00:44.40,OPED Romaji_POP - Kanji,Quintet,0,0,0,,{\fad(140,0)}おーじゃまおーじゃまおじゃま　だけど
+Comment: 0,0:00:44.40,0:00:47.07,OPED Romaji_POP - Kanji,Quintet,0,0,0,,夢見たいのもイチバン
+Comment: 0,0:00:47.07,0:00:47.86,OPED Romaji_POP - Kanji,Quintet,0,0,0,,{\fad(140,140)}だから
+Comment: 0,0:00:47.86,0:00:50.66,OPED Romaji_POP - Kanji,Quintet,0,0,0,,{\fad(140,140)}任せといて
+Comment: 0,0:00:50.66,0:00:51.53,OPED Romaji_POP - Kanji,Quintet,0,0,0,,バンバン
+Comment: 0,0:00:51.53,0:00:52.32,OPED Romaji_POP - Kanji,Quintet,0,0,0,,バンバン
+Comment: 0,0:00:52.32,0:00:55.95,OPED Romaji_POP - Kanji,Quintet,0,0,0,,{\fad(140,220)}これでも魔女だもんね　... ハイ！
+Comment: 0,0:01:05.50,0:01:12.55,Default,Timing Reference,0,0,0,,Titlecard
+Comment: 0,0:01:12.51,0:04:22.99,Default,Timing Reference,0,0,0,,Episode
+Comment: 0,0:04:23.03,0:04:24.49,Default,Timing Reference,0,0,0,,ED ('Takaramono' with 'Kitto Ashita wa' animation - Aiko version)
+Comment: 2,0:04:30.58,0:04:37.42,OPED Romaji_POP - Kanji,,0,0,0,,{\fad(140,140)}2つの想いが　溶けあったら
+Comment: 1,0:04:37.42,0:04:43.43,OPED Romaji_POP - Kanji,,0,0,0,,{\fad(140,200)}奇跡さえ　呼びおこせるの
+Comment: 1,0:04:43.47,0:04:49.35,OPED Romaji_POP - Kanji,,0,0,0,,{\fad(140,140)}遥かな道　歩いて　ゆけるね
+Comment: 1,0:04:49.56,0:04:57.15,OPED Romaji_POP - Kanji,,0,0,0,,{\fad(140,140)}支えあえるあなたはたからもの
+

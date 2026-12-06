@@ -1,0 +1,243 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: GJM_Main,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Planet_ED2,Aver,57,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,0,0,9,45,45,45,1
+Style: Chh signs,Kozuka Mincho Pro Strp M,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,3,2,15,15,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:04.03,GJM_Main,chptr,0,0,0,,{Main Episode}
+Dialogue: 0,0:18:57.89,0:19:06.27,GJM_Main,chptr,0,0,0,,{ED}
+Dialogue: 0,0:23:30.45,0:23:43.92,GJM_Main,chptr,0,0,0,,{Epilogue}
+Dialogue: 10,0:00:44.54,0:00:47.92,GJM_Main,,0,0,0,,{\i1}My pre-emptive strike failed.\NThat makes things difficult.
+Dialogue: 10,0:00:51.72,0:00:53.39,GJM_Main,,0,0,0,,{\i1}I've got two grenades left.
+Dialogue: 10,0:00:53.39,0:00:56.43,GJM_Main,,0,0,0,,{\i1}I need to get as close as possible, take out its legs.
+Dialogue: 10,0:00:56.43,0:01:00.73,GJM_Main,,0,0,0,,{\i1}Then aim for the topside armor\Nand knock it out of commission.
+Dialogue: 10,0:01:27.17,0:01:29.38,GJM_Main,,0,0,0,,Doesn't waste ammo, I see.
+Dialogue: 10,0:01:34.80,0:01:38.60,GJM_Main,,0,0,0,,Standard operating protocol when faced\Nwith an enemy of unknown firepower.
+Dialogue: 10,0:01:38.60,0:01:40.18,GJM_Main,,0,0,0,,Then resumes suppressive fire...
+Dialogue: 10,0:01:40.68,0:01:41.35,GJM_Main,,0,0,0,,Knew it!
+Dialogue: 10,0:01:51.86,0:01:53.91,GJM_Main,,0,0,0,,{\i1}One... two... three!
+Dialogue: 10,0:02:20.18,0:02:22.98,GJM_Main,,0,0,0,,{\i1}Shit... my ears...
+Dialogue: 10,0:02:22.98,0:02:24.39,GJM_Main,,0,0,0,,{\i1}Need to assess the situation!
+Dialogue: 10,0:02:29.98,0:02:31.94,GJM_Main,,0,0,0,,{\i1}It takes thirty seconds to reload.
+Dialogue: 10,0:02:31.94,0:02:33.74,GJM_Main,,0,0,0,,{\i1}Won't be long before it fires again!
+Dialogue: 10,0:02:34.49,0:02:35.78,GJM_Main,,0,0,0,,A fracture?
+Dialogue: 10,0:02:35.78,0:02:39.49,GJM_Main,,0,0,0,,An eye for an eye, a leg for a leg, is it?
+Dialogue: 10,0:04:53.04,0:04:55.29,GJM_Main,,0,0,0,,Why did you do such a stupid thing?!
+Dialogue: 10,0:04:55.29,0:04:58.01,GJM_Main,,0,0,0,,Welcome back, Mr. Customer.
+Dialogue: 10,0:04:58.67,0:05:00.97,GJM_Main,,0,0,0,,Are you hurt?
+Dialogue: 10,0:05:00.97,0:05:03.55,GJM_Main,,0,0,0,,I told you to stay put until I got back!
+Dialogue: 10,0:05:06.64,0:05:09.81,GJM_Main,,0,0,0,,The unregistered machine appeared\Nto be in a rampant state.
+Dialogue: 10,0:05:09.81,0:05:14.98,GJM_Main,,0,0,0,,A force-stop signal was sent, but was ignored.
+Dialogue: 10,0:05:14.98,0:05:18.32,GJM_Main,,0,0,0,,The receiver may have been out of order,
+Dialogue: 10,0:05:18.32,0:05:22.82,GJM_Main,,0,0,0,,so an emergency physical shutdown\Nwas attempted, and failed.
+Dialogue: 10,0:05:22.82,0:05:27.83,GJM_Main,,0,0,0,,The rampant machine appears\Nto have ceased functioning.
+Dialogue: 10,0:05:28.45,0:05:32.08,GJM_Main,,0,0,0,,Please step away from the rampant machine
+Dialogue: 10,0:05:32.08,0:05:35.75,GJM_Main,,0,0,0,,and report this incident to a nearby\Npolice station or support center.
+Dialogue: 10,0:05:35.75,0:05:40.59,GJM_Main,,0,0,0,,My sincerest apologies for\Nviolating a critical directive.
+Dialogue: 10,0:05:41.26,0:05:45.18,GJM_Main,,0,0,0,,However, there was an older promise I had to keep.
+Dialogue: 10,0:05:46.18,0:05:50.31,GJM_Main,,0,0,0,,I must not knowingly allow\Nany human being to come to harm.
+Dialogue: 10,0:05:50.73,0:05:55.31,GJM_Main,,0,0,0,,Keeping this promise is the pride of us robots.
+Dialogue: 10,0:05:55.69,0:05:57.32,GJM_Main,,0,0,0,,Mr. Customer,
+Dialogue: 10,0:05:57.32,0:05:59.69,GJM_Main,,0,0,0,,are you injured?
+Dialogue: 10,0:05:59.69,0:06:00.61,GJM_Main,,0,0,0,,No,
+Dialogue: 10,0:06:01.15,0:06:03.15,GJM_Main,,0,0,0,,I'm fine.
+Dialogue: 10,0:06:03.15,0:06:05.57,GJM_Main,,0,0,0,,That is most relieving to hear.
+Dialogue: 10,0:06:06.66,0:06:10.95,GJM_Main,,0,0,0,,I apologize on his behalf.
+Dialogue: 10,0:06:10.95,0:06:14.33,GJM_Main,,0,0,0,,I believe he may have malfunctioned, too.
+Dialogue: 10,0:06:15.71,0:06:21.88,GJM_Main,,0,0,0,,We robots were created\Nfor the happiness of humans.
+Dialogue: 10,0:06:21.88,0:06:26.34,GJM_Main,,0,0,0,,I'm sure he never wanted to act with such violence.
+Dialogue: 10,0:06:27.22,0:06:29.43,GJM_Main,,0,0,0,,I know...
+Dialogue: 10,0:06:30.72,0:06:35.10,GJM_Main,,0,0,0,,Because I, too, am slightly malfunctional.
+Dialogue: 10,0:06:44.20,0:06:50.20,GJM_Main,,0,0,0,,The emergency batteries will deplete\Nin approximately 600 seconds.
+Dialogue: 10,0:06:50.83,0:06:53.91,GJM_Main,,0,0,0,,Because the backup batteries are depleted,
+Dialogue: 10,0:06:53.91,0:06:57.46,GJM_Main,,0,0,0,,I will be unable to boot after this.
+Dialogue: 10,0:06:57.46,0:07:00.42,GJM_Main,,0,0,0,,I am sending a maintenance call,
+Dialogue: 10,0:07:00.42,0:07:02.13,GJM_Main,,0,0,0,,but it is not being acknowledged.
+Dialogue: 10,0:07:02.13,0:07:05.01,GJM_Main,,0,0,0,,I feel somewhat abandoned.
+Dialogue: 10,0:07:05.13,0:07:07.05,GJM_Main,,0,0,0,,You don't need to call anyone!
+Dialogue: 10,0:07:07.76,0:07:09.01,GJM_Main,,0,0,0,,I'll save you.
+Dialogue: 10,0:07:09.01,0:07:10.26,GJM_Main,,0,0,0,,But...
+Dialogue: 10,0:07:11.01,0:07:12.93,GJM_Main,,0,0,0,,I'll fix you.
+Dialogue: 10,0:07:15.27,0:07:18.94,GJM_Main,,0,0,0,,My sincerest apologies for my disorderly state.
+Dialogue: 10,0:07:18.94,0:07:21.52,GJM_Main,,0,0,0,,Please do not worry.
+Dialogue: 10,0:07:22.48,0:07:25.03,GJM_Main,,0,0,0,,Since I am a robot,
+Dialogue: 10,0:07:25.03,0:07:27.66,GJM_Main,,0,0,0,,I do not feel pain.
+Dialogue: 10,0:07:28.57,0:07:31.91,GJM_Main,,0,0,0,,I can be repaired,
+Dialogue: 10,0:07:31.91,0:07:36.04,GJM_Main,,0,0,0,,or transferred to a whole new body.
+Dialogue: 10,0:07:38.67,0:07:40.88,GJM_Main,,0,0,0,,There are no longer any engineers\Nthat can repair you...
+Dialogue: 10,0:07:41.46,0:07:43.09,GJM_Main,,0,0,0,,Any bodies to replace yours...
+Dialogue: 10,0:07:43.92,0:07:46.17,GJM_Main,,0,0,0,,Or any humans that need you...
+Dialogue: 10,0:07:46.76,0:07:48.93,GJM_Main,,0,0,0,,Not in this world...
+Dialogue: 10,0:07:50.18,0:07:54.68,GJM_Main,,0,0,0,,Please, if you maintain that facial expression,
+Dialogue: 10,0:07:55.22,0:07:56.89,GJM_Main,,0,0,0,,I will be most worried.
+Dialogue: 10,0:07:57.39,0:08:00.40,GJM_Main,,0,0,0,,I am a robot.
+Dialogue: 10,0:08:00.40,0:08:04.23,GJM_Main,,0,0,0,,My customers' smiles are most important to me.
+Dialogue: 10,0:08:04.94,0:08:07.61,GJM_Main,,0,0,0,,I remember every single one of them.
+Dialogue: 10,0:08:08.15,0:08:12.91,GJM_Main,,0,0,0,,As a robot, I am good at remembering things.
+Dialogue: 10,0:08:16.08,0:08:18.00,GJM_Main,,0,0,0,,I am Hoshino Yumemi.
+Dialogue: 10,0:08:18.00,0:08:21.58,GJM_Main,,0,0,0,,Thank you for this wonderful name.
+Dialogue: 10,0:08:21.58,0:08:24.05,GJM_Main,,0,0,0,,I will be sure to do my best.
+Dialogue: 10,0:08:24.05,0:08:26.34,GJM_Main,,0,0,0,,Thank you very much.
+Dialogue: 10,0:08:28.30,0:08:31.55,GJM_Main,,0,0,0,,Here you go, Yumemi!
+Dialogue: 10,0:08:32.72,0:08:35.51,GJM_Main,,0,0,0,,Yumemi, thank you for the pretty stars.
+Dialogue: 10,0:08:36.02,0:08:38.43,GJM_Main,,0,0,0,,I'll bring all of my friends next time,
+Dialogue: 10,0:08:38.43,0:08:40.56,GJM_Main,,0,0,0,,so stay well!
+Dialogue: 10,0:08:41.27,0:08:44.82,GJM_Main,,0,0,0,,Next time, I'll visit with my wife on our anniversary.
+Dialogue: 10,0:08:47.82,0:08:51.66,GJM_Main,,0,0,0,,The starry sky was as beautiful\Nas it was when I was younger.
+Dialogue: 10,0:08:52.16,0:08:56.24,GJM_Main,,0,0,0,,I hope to visit you again next year.
+Dialogue: 10,0:08:57.41,0:09:01.04,GJM_Main,,0,0,0,,I learned a lot about the stars,\Nand I had a lot of fun!
+Dialogue: 10,0:09:01.04,0:09:05.50,GJM_Main,,0,0,0,,For my summer science project,\NI'll write about you, Yumemi.
+Dialogue: 10,0:09:06.59,0:09:10.80,GJM_Main,,0,0,0,,Um, it was super pretty, and really moving!
+Dialogue: 10,0:09:11.26,0:09:12.76,GJM_Main,,0,0,0,,I'm so gonna come again!
+Dialogue: 10,0:09:13.51,0:09:16.51,GJM_Main,,0,0,0,,I love you, Yumemi!
+Dialogue: 10,0:09:16.51,0:09:18.52,GJM_Main,,0,0,0,,Thank you very much.
+Dialogue: 10,0:09:18.52,0:09:22.02,GJM_Main,,0,0,0,,We eagerly await your return.
+Dialogue: 10,0:09:22.94,0:09:28.73,GJM_Main,,0,0,0,,Yumemi, we um...\Nneed to go on a trip for a while.
+Dialogue: 10,0:09:28.73,0:09:32.20,GJM_Main,,0,0,0,,A trip? That sounds wonderful.
+Dialogue: 10,0:09:34.41,0:09:35.70,GJM_Main,,0,0,0,,Yumemi...
+Dialogue: 10,0:09:35.70,0:09:40.08,GJM_Main,,0,0,0,,Could you please wait for us here until we return?
+Dialogue: 10,0:09:40.08,0:09:44.42,GJM_Main,,0,0,0,,Yes, understood. When will you be returning?
+Dialogue: 10,0:09:44.42,0:09:46.09,GJM_Main,,0,0,0,,That's...
+Dialogue: 10,0:09:49.17,0:09:52.05,GJM_Main,,0,0,0,,W-We're not really sure yet.
+Dialogue: 10,0:09:52.05,0:09:57.35,GJM_Main,,0,0,0,,But we'll be back for sure.
+Dialogue: 10,0:09:57.35,0:10:00.68,GJM_Main,,0,0,0,,When that happens,\Nlet's work together again, okay?
+Dialogue: 10,0:10:00.68,0:10:02.60,GJM_Main,,0,0,0,,Do you understand, Yumemi?
+Dialogue: 10,0:10:02.60,0:10:04.35,GJM_Main,,0,0,0,,Yes, Mr. Manager.
+Dialogue: 10,0:10:06.02,0:10:08.48,GJM_Main,,0,0,0,,I'm so sorry, Yumemi...
+Dialogue: 10,0:10:09.48,0:10:13.07,GJM_Main,,0,0,0,,To leave you out here, all alone...
+Dialogue: 10,0:10:13.07,0:10:16.57,GJM_Main,,0,0,0,,Please do not worry about me.
+Dialogue: 10,0:10:16.57,0:10:21.04,GJM_Main,,0,0,0,,I will be waiting here for you with\NMiss Jena for as long as you need.
+Dialogue: 10,0:10:22.87,0:10:29.80,GJM_Main,,0,0,0,,Please leave matters in my hands,\Nand enjoy your trip.
+Dialogue: 10,0:10:32.05,0:10:37.51,GJM_Main,,0,0,0,,That was from 29 years and 71 days ago.
+Dialogue: 10,0:10:37.97,0:10:45.69,GJM_Main,,0,0,0,,44 years and 138 days have passed since\Nour first projection at the planetarium.
+Dialogue: 10,0:10:46.15,0:10:53.74,GJM_Main,,0,0,0,,Until you came, Mr. Customer,\Ntime after time I wondered...
+Dialogue: 10,0:10:54.32,0:11:00.16,GJM_Main,,0,0,0,,When would Mr. Manager and\Nthe other staff members return?
+Dialogue: 10,0:11:00.99,0:11:04.91,GJM_Main,,0,0,0,,When would our next customer arrive?
+Dialogue: 10,0:11:05.58,0:11:09.71,GJM_Main,,0,0,0,,I always found myself reaching\Nthe same conclusion—
+Dialogue: 10,0:11:09.71,0:11:14.84,GJM_Main,,0,0,0,,that the humans would never return again.
+Dialogue: 10,0:11:15.88,0:11:19.09,GJM_Main,,0,0,0,,But that was impossible.
+Dialogue: 10,0:11:19.09,0:11:23.72,GJM_Main,,0,0,0,,That is why I thought I must\Nhave been malfunctioning.
+Dialogue: 10,0:11:23.72,0:11:28.35,GJM_Main,,0,0,0,,I ran my self-diagnostic program to locate the error.
+Dialogue: 10,0:11:29.94,0:11:33.86,GJM_Main,,0,0,0,,However, no error could be found.
+Dialogue: 10,0:11:34.24,0:11:40.57,GJM_Main,,0,0,0,,{\q2}Therefore, I concluded that there must be an\Nunknown bug within the self-diagnostic program.
+Dialogue: 10,0:11:42.08,0:11:44.54,GJM_Main,,0,0,0,,When you arrived, Mr. Customer,
+Dialogue: 10,0:11:44.54,0:11:48.04,GJM_Main,,0,0,0,,I was overjoyed.
+Dialogue: 10,0:11:48.96,0:11:52.63,GJM_Main,,0,0,0,,It seemed I was wrong after all.
+Dialogue: 10,0:11:52.63,0:11:57.47,GJM_Main,,0,0,0,,The customers had not forgotten about me.
+Dialogue: 10,0:11:57.47,0:12:02.39,GJM_Main,,0,0,0,,That is what I thought, and it made me very happy.
+Dialogue: 10,0:12:04.18,0:12:07.35,GJM_Main,,0,0,0,,But again, I was wrong about that.
+Dialogue: 10,0:12:08.64,0:12:11.65,GJM_Main,,0,0,0,,There was nothing wrong with me.
+Dialogue: 10,0:12:13.36,0:12:14.98,GJM_Main,,0,0,0,,What's wrong was...
+Dialogue: 10,0:12:17.36,0:12:20.78,GJM_Main,,0,0,0,,Why is the world all wrong...?
+Dialogue: 10,0:12:22.53,0:12:26.79,GJM_Main,,0,0,0,,The emergency batteries will deplete
+Dialogue: 10,0:12:26.79,0:12:28.87,GJM_Main,,0,0,0,,in approximately 150 seconds.
+Dialogue: 10,0:12:29.42,0:12:33.79,GJM_Main,,0,0,0,,Because the backup batteries are depleted,
+Dialogue: 10,0:12:33.79,0:12:37.55,GJM_Main,,0,0,0,,I will be unable to boot after this.
+Dialogue: 10,0:12:39.13,0:12:42.51,GJM_Main,,0,0,0,,I can record one more message.
+Dialogue: 10,0:12:43.39,0:12:45.06,GJM_Main,,0,0,0,,Mr. Customer,
+Dialogue: 10,0:12:45.06,0:12:48.93,GJM_Main,,0,0,0,,to commemorate your visit to our planetarium,
+Dialogue: 10,0:12:49.56,0:12:52.86,GJM_Main,,0,0,0,,please record a message with me.
+Dialogue: 10,0:12:55.86,0:12:58.28,GJM_Main,,0,0,0,,Listen closely.
+Dialogue: 10,0:12:58.28,0:12:59.32,GJM_Main,,0,0,0,,Yes, sir.
+Dialogue: 10,0:13:01.53,0:13:03.53,GJM_Main,,0,0,0,,To tell you the truth,
+Dialogue: 10,0:13:05.20,0:13:08.29,GJM_Main,,0,0,0,,I came to get you.
+Dialogue: 10,0:13:08.29,0:13:10.08,GJM_Main,,0,0,0,,Could you clarify?
+Dialogue: 10,0:13:11.75,0:13:15.92,GJM_Main,,0,0,0,,On the other side of that wall\Nis a new workplace for you.
+Dialogue: 10,0:13:16.59,0:13:20.42,GJM_Main,,0,0,0,,Your projector partner, your coworkers,
+Dialogue: 10,0:13:20.42,0:13:22.59,GJM_Main,,0,0,0,,they're all waiting for you there.
+Dialogue: 10,0:13:22.59,0:13:26.60,GJM_Main,,0,0,0,,There's also a venue full of customers,\Nall waiting for you too.
+Dialogue: 10,0:13:26.60,0:13:30.27,GJM_Main,,0,0,0,,Everyone's eagerly waiting for your commentary.
+Dialogue: 10,0:13:30.81,0:13:33.85,GJM_Main,,0,0,0,,That's your new workplace, starting today.
+Dialogue: 10,0:13:34.77,0:13:35.94,GJM_Main,,0,0,0,,You can work there
+Dialogue: 10,0:13:37.36,0:13:40.11,GJM_Main,,0,0,0,,for as long as you want.
+Dialogue: 10,0:13:41.45,0:13:45.12,GJM_Main,,0,0,0,,That's just like Heaven, is it not?
+Dialogue: 10,0:13:46.41,0:13:47.45,GJM_Main,,0,0,0,,Yeah...
+Dialogue: 10,0:13:48.08,0:13:50.79,GJM_Main,,0,0,0,,Yeah, it is.
+Dialogue: 10,0:13:52.08,0:13:58.13,GJM_Main,,0,0,0,,I finally understood who you are, Mr. Customer.
+Dialogue: 10,0:13:59.05,0:14:04.18,GJM_Main,,0,0,0,,Mr. Customer, will you hear my wish?
+Dialogue: 10,0:14:04.18,0:14:05.76,GJM_Main,,0,0,0,,Sure, what is it?
+Dialogue: 10,0:14:06.35,0:14:10.39,GJM_Main,,0,0,0,,Behind my ear receiver
+Dialogue: 10,0:14:10.39,0:14:13.52,GJM_Main,,0,0,0,,is a memory card slot.
+Dialogue: 10,0:14:14.02,0:14:19.86,GJM_Main,,0,0,0,,All of my memories are stored there.
+Dialogue: 10,0:14:20.40,0:14:25.24,GJM_Main,,0,0,0,,Each and every one is precious to me.
+Dialogue: 10,0:14:25.24,0:14:30.58,GJM_Main,,0,0,0,,Could I ask you to deliver it to my new workplace?
+Dialogue: 10,0:14:32.25,0:14:35.75,GJM_Main,,0,0,0,,If you can provide me with a new body,
+Dialogue: 10,0:14:35.75,0:14:39.92,GJM_Main,,0,0,0,,I can start working on that very day.
+Dialogue: 10,0:14:41.05,0:14:50.60,GJM_Main,,0,0,0,,I can continue working for people\Nfor as long as I am allowed.
+Dialogue: 10,0:14:51.43,0:14:56.56,GJM_Main,,0,0,0,,So, to tell you the truth,
+Dialogue: 10,0:14:57.15,0:15:03.28,GJM_Main,,0,0,0,,I do not need a heaven.
+Dialogue: 10,0:15:04.49,0:15:14.33,GJM_Main,,0,0,0,,However, if I must go to Heaven,
+Dialogue: 10,0:15:14.91,0:15:19.08,GJM_Main,,0,0,0,,please, God,
+Dialogue: 10,0:15:20.13,0:15:23.84,GJM_Main,,0,0,0,,do not divide Heaven in two.
+Dialogue: 10,0:15:24.42,0:15:31.10,GJM_Main,,0,0,0,,Please do not divide robots and humans.
+Dialogue: 10,0:15:31.81,0:15:40.94,GJM_Main,,0,0,0,,I would very much like to work\Nfor humans... forever and ever...
+Dialogue: 10,0:15:40.94,0:15:44.74,GJM_Main,,0,0,0,,I understand. I will do as you wish.
+Dialogue: 10,0:15:46.40,0:15:51.03,GJM_Main,,0,0,0,,Yes. Thank you... very much...
+Dialogue: 10,0:15:51.03,0:15:53.83,GJM_Main,,0,0,0,,I am overjoyed.
+Dialogue: 10,0:15:56.58,0:15:57.92,GJM_Main,,0,0,0,,Mr. Customer?
+Dialogue: 10,0:15:59.04,0:16:01.88,GJM_Main,,0,0,0,,Where did you go?
+Dialogue: 10,0:16:03.13,0:16:04.34,GJM_Main,,0,0,0,,Mr. Customer?
+Dialogue: 10,0:16:04.96,0:16:08.51,GJM_Main,,0,0,0,,Are you there?
+Dialogue: 10,0:16:09.38,0:16:11.22,GJM_Main,,0,0,0,,I wonder...
+Dialogue: 10,0:16:11.22,0:16:16.27,GJM_Main,,0,0,0,,It seems I am indeed\Nmalfunctioning slightly, after all.
+Dialogue: 10,0:16:17.48,0:16:21.27,GJM_Main,,0,0,0,,I am an Economy Edition model,
+Dialogue: 10,0:16:21.27,0:16:23.94,GJM_Main,,0,0,0,,I lack the capability to shed tears.
+Dialogue: 10,0:16:24.48,0:16:30.24,GJM_Main,,0,0,0,,However, if I did have that functionality,
+Dialogue: 10,0:16:30.24,0:16:35.37,GJM_Main,,0,0,0,,I believe I would most likely be crying now.
+Dialogue: 10,0:16:36.04,0:16:41.21,GJM_Main,,0,0,0,,I believe the tears would never stop.
+Dialogue: 10,0:16:42.08,0:16:47.05,GJM_Main,,0,0,0,,But I am very happy.
+Dialogue: 10,0:16:47.63,0:16:53.47,GJM_Main,,0,0,0,,I am filled with a joyous feeling.
+Dialogue: 10,0:16:56.52,0:16:59.06,GJM_Main,,0,0,0,,So... why?
+Dialogue: 10,0:17:00.02,0:17:03.90,GJM_Main,,0,0,0,,I wonder what my new workplace will be like?
+Dialogue: 10,0:17:04.90,0:17:10.07,GJM_Main,,0,0,0,,I must be in top condition,
+Dialogue: 10,0:17:10.90,0:17:17.58,GJM_Main,,0,0,0,,so that I can welcome my guests\Nwhenever they arrive.
+Dialogue: 10,0:17:19.08,0:17:22.29,GJM_Main,,0,0,0,,Why don't you come to the planetarium?
+Dialogue: 10,0:17:23.50,0:17:33.43,GJM_Main,,0,0,0,,The beautiful twinkling
+Dialogue: 10,0:17:35.14,0:17:37.14,GJM_Main,,0,0,0,,of eternity...
+Dialogue: 10,0:18:31.78,0:18:33.07,GJM_Main,,0,0,0,,I'd better get going...
+Dialogue: 10,0:23:43.92,0:23:46.34,GJM_Main,,0,0,0,,Hey, you alive?
+Dialogue: 10,0:23:50.14,0:23:51.30,GJM_Main,,0,0,0,,Probably.
+Dialogue: 10,0:23:51.30,0:23:52.68,GJM_Main,,0,0,0,,You a Junker too?
+Dialogue: 10,0:23:54.22,0:23:57.44,GJM_Main,,0,0,0,,No... I'm...
+Dialogue: 10,0:24:03.40,0:24:04.69,GJM_Main,,0,0,0,,a starteller.
+Dialogue: 0,0:18:57.39,0:23:29.78,Planet_ED2,,0,0,0,,{\an7\pos(0,-7.5)\c&H000000&\fscx100\fscy100\p1\blur7.5}m 0 0 l 0 180 1920 180 1920 0
+Dialogue: 1,0:19:06.27,0:19:12.32,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The scorpion, eyes stained in deepest red
+Dialogue: 1,0:19:13.90,0:19:20.74,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The soaring eagle, wings spread wide
+Dialogue: 1,0:19:22.83,0:19:29.21,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The puppy, eyes of piercing blue
+Dialogue: 1,0:19:30.46,0:19:37.22,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The coiled serpent, forged of brilliant light
+Dialogue: 1,0:19:38.80,0:19:45.43,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}From above, Orion sings tearfully
+Dialogue: 1,0:19:47.64,0:19:53.73,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Crystallizing into dew and frost, they fall
+Dialogue: 1,0:20:05.66,0:20:12.59,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Stare at the cloud of Andromeda
+Dialogue: 1,0:20:13.84,0:20:20.89,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}And a fish's mouth stares back
+Dialogue: 1,0:20:22.26,0:20:29.06,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}If the big bear journeys north
+Dialogue: 1,0:20:30.52,0:20:36.94,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Taking five full steps
+Dialogue: 1,0:20:38.82,0:20:45.79,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Above the forehead of the little bear
+Dialogue: 1,0:20:47.66,0:20:54.59,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Do the heavens revolve
+Dialogue: 1,0:21:06.26,0:21:12.65,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The scorpion, eyes stained in deepest red
+Dialogue: 1,0:21:13.90,0:21:20.74,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The soaring eagle, wings spread wide
+Dialogue: 1,0:21:22.82,0:21:29.20,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The puppy, eyes of piercing blue
+Dialogue: 1,0:21:30.46,0:21:37.21,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}The coiled serpent, forged of brilliant light
+Dialogue: 1,0:21:38.80,0:21:45.43,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}From above, Orion sings tearfully
+Dialogue: 1,0:21:47.64,0:21:53.73,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Crystallizing into dew and frost, they fall
+Dialogue: 1,0:22:05.66,0:22:12.58,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Stare at the cloud of Andromeda
+Dialogue: 1,0:22:13.83,0:22:20.88,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}And a fish's mouth stares back
+Dialogue: 1,0:22:22.26,0:22:29.06,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}If the big bear journeys north
+Dialogue: 1,0:22:30.52,0:22:36.94,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Taking five full steps
+Dialogue: 1,0:22:38.82,0:22:45.78,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Above the forehead of the little bear
+Dialogue: 1,0:22:47.66,0:22:54.58,Planet_ED2,,0,0,0,,{\fad(160,160)\blur0.75}Do the heavens revolve
+Dialogue: 2,0:00:11.05,0:00:15.06,Chh signs,,0,0,0,,{\pos(396,141)\fnInkaBod\fs90\b1\bord0\shad0\c&HF4F4F4&\blur0.9}Chapter 5
+Dialogue: 2,0:00:11.05,0:00:15.06,Chh signs,,0,0,0,,{\fnInkaBod\fs90\b1\bord0\shad0\c&HF5F5F4&\blur0.9\pos(1257.858,712.5)}Yumemi's Wish
+Comment: 0,0:24:04.67,0:24:06.67,GJM_Main,,0,0,0,,ED
+Comment: 0,0:24:06.67,0:24:08.68,GJM_Main,,0,0,0,,TS
+
