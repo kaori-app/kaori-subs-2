@@ -1,0 +1,61 @@
+[Script Info]
+
+;-----------------------------------;
+; Advanced Sub Station Alpha script ;
+;-----------------------------------;
+;                                   ;
+; This script has been created with ;
+;    MEDUSA - Subtitling Station    ;
+;-----------------------------------;
+
+Title: 
+Original Script: 
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 800
+PlayResY: 600
+PlayDepth: 0
+Timer: 100.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Takayuki (KGNE Gundam),1st Sortie,32,&H00C9F0F8,&H00C9F0F8,&H0013161A,&HA013161A,0,0,0,0,100,100,0,0,1,2.9,3,2,8,8,8,0
+Style: Hayase (KGNE Gundam),1st Sortie,32,&H00FCB6C8,&H00FCB6C8,&H002D020D,&HA02D020D,0,0,0,0,100,100,0,0,1,2.9,3,2,8,8,8,0
+Style: Haruka (KGNE Gundam),1st Sortie,32,&H007C95F8,&H007C95F8,&H00020C33,&HA0020C33,0,0,0,0,100,100,0,0,1,2.9,3,2,8,8,8,0
+Style: Akane (KGNE Gundam),1st Sortie,32,&H00C9B5F9,&H00C9B5F9,&H00120433,&HA0120433,0,0,0,0,100,100,0,0,1,2.9,3,2,8,8,8,0
+Style: Shinji (KGNE Gundam),1st Sortie,32,&H007AC0F3,&H007AC0F3,&H00031421,&HA0031421,0,0,0,0,100,100,0,0,1,2.9,3,2,8,8,8,0
+
+[Events]
+Format: Layer, Start, End, Style, Actor, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.87,0:00:03.87,Takayuki (KGNE Gundam),,0000,0000,0000,,The new type high speed transport, SkyTemple.
+Dialogue: 0,0:00:04.14,0:00:06.32,Takayuki (KGNE Gundam),,0000,0000,0000,,During a covert op mission they were attacked by the enemy.
+Dialogue: 0,0:00:07.77,0:00:10.44,Takayuki (KGNE Gundam),,0000,0000,0000,,Because of the massive enemy attack,\Nthe ship suffered tremendous damage.
+Dialogue: 0,0:00:10.87,0:00:12.93,Takayuki (KGNE Gundam),,0000,0000,0000,,The crew's will to survive began to fade away
+Dialogue: 0,0:00:13.29,0:00:15.87,Takayuki (KGNE Gundam),,0000,0000,0000,,And the trip back to earth is going to be a hard one
+Dialogue: 0,0:00:16.87,0:00:17.61,Takayuki (KGNE Gundam),,0000,0000,0000,,But...
+Dialogue: 0,0:00:17.87,0:00:19.26,Takayuki (KGNE Gundam),,0000,0000,0000,,On this ship
+Dialogue: 0,0:00:19.64,0:00:22.27,Takayuki (KGNE Gundam),,0000,0000,0000,,There is someone that we must protect.
+Dialogue: 0,0:00:23.06,0:00:25.02,Takayuki (KGNE Gundam),,0000,0000,0000,,Mitsuki is coming...
+Dialogue: 0,0:00:28.06,0:00:29.28,Hayase (KGNE Gundam),,0000,0000,0000,,Hayase Mitsuki, departing.
+Dialogue: 0,0:00:32.93,0:00:35.43,Hayase (KGNE Gundam),,0000,0000,0000,,Takayuki, I will...
+Dialogue: 0,0:00:35.87,0:00:37.14,Takayuki (KGNE Gundam),,0000,0000,0000,,Take care of Haruka.
+Dialogue: 0,0:00:37.37,0:00:38.24,Akane (KGNE Gundam),,0000,0000,0000,,Narumi-san...
+Dialogue: 0,0:00:39.97,0:00:42.68,Hayase (KGNE Gundam),,0000,0000,0000,,If you're not gonna be mine, then die with me!
+Dialogue: 0,0:00:42.77,0:00:44.25,Takayuki (KGNE Gundam),,0000,0000,0000,,Stop it, Mitsuki!
+Dialogue: 0,0:00:49.56,0:00:50.97,Akane (KGNE Gundam),,0000,0000,0000,,It's impossible, sister!
+Dialogue: 0,0:00:51.02,0:00:53.97,Haruka (KGNE Gundam),,0000,0000,0000,,But you have to understand...\NIf I don't go, Takayuki is going to die.
+Dialogue: 0,0:00:56.06,0:00:57.93,Haruka (KGNE Gundam),,0000,0000,0000,,Please wait for me, Takayuki-kun...
+Dialogue: 0,0:01:00.77,0:01:02.43,Haruka (KGNE Gundam),,0000,0000,0000,,Give Takayuki-kun back to me!
+Dialogue: 0,0:01:02.71,0:01:03.60,Hayase (KGNE Gundam),,0000,0000,0000,,Why are you showing up now?
+Dialogue: 0,0:01:05.14,0:01:07.63,Takayuki (KGNE Gundam),,0000,0000,0000,,Stop it please, I'm the bad guy!
+Dialogue: 0,0:01:14.81,0:01:16.27,Shinji (KGNE Gundam),,0000,0000,0000,,What are you going to do about it!?
+Dialogue: 0,0:01:16.35,0:01:18.77,Takayuki (KGNE Gundam),,0000,0000,0000,,I... I will...
+Dialogue: 0,0:01:18.77,0:01:23.77,Takayuki (KGNE Gundam),,0000,0000,0000,,
+
