@@ -1,0 +1,304 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Title-underL,Arial,40,&HFFFEFFFF,&H000000FF,&H00545454,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0017,0020,0027,1
+Style: Title-underR,Arial,40,&HFFFEFFFF,&H000000FF,&H006B6B6B,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0025,0020,0027,1
+Style: Title,Arial,40,&H00FEFFFF,&H000000FF,&H00545454,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0020,0020,0030,1
+Style: Ep Title,Verdana,17,&H00E3F7FD,&H0000FFFF,&H005795A6,&H7F404040,-1,0,0,0,100,110,0,0,1,1,0,3,0020,0170,0021,0
+Style: Next Ep,Verdana,18,&H008E385D,&H0000FFFF,&H0007BB70,&H7F404040,-1,0,0,0,100,110,0,0,1,4,0,7,0045,0020,0045,0
+Style: Next Ep title,Verdana,24,&H00E3F1F6,&H0000FFFF,&H00E1B03F,&H7F404040,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0030,0130,0
+Style: come again bord1,Verdana,28,&HFFF5E370,&H0000FFFF,&H00FFFFFF,&H7F404040,-1,0,0,0,100,110,0,0,1,2,0,7,0038,0030,0030,0
+Style: come again,Verdana,28,&H00F5E370,&H0000FFFF,&H00E1B03F,&H00FFFFFF,-1,0,0,0,100,110,0,0,1,0,2,7,0040,0030,0030,0
+Style: info1,Verdana,19,&H00000000,&H000000FF,&H00D2EDF2,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0553,0020,0032,1
+Style: info1b,Verdana,19,&H00000000,&H000000FF,&H00D2EDF2,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0430,0020,0150,1
+Style: info2,Verdana,15,&H00000000,&H000000FF,&H00D2EDF2,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,0020,0020,0100,1
+Style: Cringe,Verdana,30,&H00000100,&H000000FF,&H00CDD0C4,&H00000000,-1,0,0,0,100,100,0,8,1,1,0,8,0020,0020,0040,1
+Style: click,Verdana,16,&H0050191B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,14,1,0,0,3,0020,0195,0025,1
+Style: info3,Verdana,18,&H002F3335,&H000000FF,&H008EECF1,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,1,0030,0020,0020,1
+Style: chalk,Verdana,16,&H00A3A194,&H000000FF,&H00555749,&H00000000,-1,0,0,0,100,100,0,0,3,4,0,8,0020,0020,0020,1
+Style: chalk2,Verdana,30,&H00DDE3D9,&H000000FF,&H00979C87,&H00000000,-1,0,0,0,100,100,0,0,3,4,0,8,0020,0020,0020,1
+Style: red1,Verdana,30,&H002B42CC,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0020,0050,0125,1
+Style: orange,Comic Sans MS,30,&H003EA1D9,&H000000FF,&H00F4FFF3,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,1
+Style: pass,Verdana,35,&H001EFAF5,&H000000FF,&H003EA1D9,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0080,0020,1
+Style: chat1,Arial,17,&H0097A8B2,&H000000FF,&H009AEBF4,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,1
+Style: chat2,Arial,15,&H00FFFFFF,&H000000FF,&H00A5E1B8,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0050,0020,0085,1
+Style: info4,Arial,15,&H002A8DD9,&H000000FF,&H00E7FAF7,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,7,0170,0020,0024,1
+Style: stretch,Verdana,14,&H001EFAF5,&H000000FF,&H004574BD,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,0020,0020,0080,1
+Style: info3b,Verdana,18,&H002F3335,&H000000FF,&H00FBFFF9,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0020,0020,1
+Style: stretttch,Verdana,24,&H00D3C4AA,&H000000FF,&H002A8DD9,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0120,0020,0020,1
+Style: meals,Comic Sans MS,19,&H00C08348,&H000000FF,&H00ECEFEC,&H00000000,-1,0,0,0,100,100,0,35,1,4,0,7,0020,0020,0107,1
+Style: career2,Arial,14,&H00515943,&H000000FF,&H00FCF9F5,&H00000000,-1,0,0,0,100,100,0,25,1,0,0,7,0060,0020,0180,1
+Style: career3,Arial,14,&H00515943,&H000000FF,&H00FCF9F5,&H00000000,-1,0,0,0,100,100,0,27,1,0,0,1,0135,0020,0090,1
+Style: turn,Verdana,32,&H00000100,&H000000FF,&H00DCDCDC,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0020,0020,0080,1
+Style: H-U,Verdana,25,&H00000100,&H000000FF,&H00DCDCDC,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,1
+Style: phone2,Verdana,12,&H00595C59,&H000000FF,&H00F6F9F6,&H00000000,0,0,0,0,100,100,0,0,3,4,0,7,0020,0020,0020,1
+Style: badump,Verdana,17,&H00977FEA,&H000000FF,&H00534086,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,4,0180,0020,0020,1
+Style: lean,Verdana,17,&H00E1D7AA,&H000000FF,&H00A1A7A7,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,0020,0020,0020,1
+Style: badump2,Verdana,17,&H003633BB,&H000000FF,&H00534086,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,9,0020,0020,0100,1
+Style: throb,Verdana,25,&H00606BE5,&H000000FF,&H00252F51,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0125,0020,1
+Style: pub,Times New Roman,12,&H00708384,&H000000FF,&H00252F51,&H00000000,-1,0,0,0,100,100,0,-4,1,0,0,7,0325,0020,0072,1
+Style: new,Comic Sans MS,13,&H00E3E2EE,&H000000FF,&H006B61BA,&H00000000,-1,0,0,0,100,100,0,-5,1,4,0,5,0180,0020,0020,1
+Style: new2,Comic Sans MS,15,&H006B61BA,&H000000FF,&H00E9F5F0,&H00000000,-1,0,0,0,100,100,0,-9,1,4,0,5,0180,0020,0020,1
+Style: stars,Verdana,28,&H00813CCC,&H0000FFFF,&H00EDF5F3,&H00FFFFFF,-1,0,0,0,100,110,0,0,1,2,0,8,0020,0020,0070,0
+Style: stars2,Arial,20,&H009C5E2D,&H0000FFFF,&H00E5C8C1,&H00FFFFFF,-1,0,0,0,100,110,0,0,1,2,0,2,0020,0020,0050,0
+Style: instant,Verdana,18,&H00000100,&H000000FF,&H00E9FAF7,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,9,0020,0020,0020,1
+Style: push,Arial,14,&H00838998,&H0000FFFF,&H00E5C8C1,&H00FFFFFF,0,0,0,0,100,110,0,0,1,0,0,8,0100,0020,0046,0
+Style: push2,Verdana,23,&H003B4596,&H000000FF,&H003C3E3A,&H00000000,-1,0,0,0,100,100,0,0,3,2,0,2,0020,0060,0160,1
+Style: sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.08,0:00:05.32,Italics-Top,Shun,0000,0000,0000,,Yesterday, I stretched more \Nthoroughly than usual.
+Dialogue: 0,0:00:05.55,0:00:08.57,Italics-Top,Shun,0000,0000,0000,,This morning, I ran twice as far as usual.
+Dialogue: 0,0:00:09.23,0:00:11.22,Italics-Top,Shun,0000,0000,0000,,Once I become a third-year, \Nit won't be there anymore.
+Dialogue: 0,0:00:11.22,0:00:15.66,Italics-Top,Shun,0000,0000,0000,,This means today is the last ball-game \Ncompetition... of my life!
+Dialogue: 0,0:00:16.10,0:00:17.87,Italics-Top,Shun,0000,0000,0000,,I'm going to win it!
+Dialogue: 0,0:00:18.42,0:00:22.04,Italics-Top,Shun,0000,0000,0000,,I've pushed myself to my \Ntop form for this day.
+Dialogue: 0,0:00:22.44,0:00:26.22,Italics-Top,Shun,0000,0000,0000,,Now all I can do is listen to my regular \Npre-game song to sharpen my concentration.
+Dialogue: 0,0:00:27.39,0:00:28.53,Default,Girl,0000,0000,0000,,Excuse me?
+Dialogue: 0,0:00:30.37,0:00:33.00,Default,Girl,0000,0000,0000,,That's beyond sound leakage!
+Dialogue: 0,0:02:03.47,0:02:06.89,Ep Title,titl,0000,0000,0000,,{\fad(250,1)}#02\N Futami Shun
+Dialogue: 0,0:02:09.06,0:02:10.85,Default,Girl,0000,0000,0000,,Umm...
+Dialogue: 0,0:02:11.35,0:02:11.69,click,sfx,0000,0000,0000,,Click
+Dialogue: 0,0:02:11.35,0:02:11.69,sign,Text,0000,0000,0000,,{\fs12\frz352.1\pos(333,50)\3c&H3F3704&}Even someone like me.
+Dialogue: 0,0:02:11.82,0:02:13.16,Default-Top,Con,0000,0000,0000,,Shinjuku.
+Dialogue: 0,0:02:13.16,0:02:14.27,Default-Top,Con,0000,0000,0000,,We have arrived at Shinjuku.
+Dialogue: 0,0:02:13.33,0:02:14.27,Default,Guy,0000,0000,0000,,It was on purpose.
+Dialogue: 0,0:02:14.49,0:02:15.16,Default,Girl,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:15.69,0:02:17.22,Default,Guy,0000,0000,0000,,It was on purpose.
+Dialogue: 0,0:02:17.22,0:02:18.37,Default,Guy,0000,0000,0000,,Sorry about that.
+Dialogue: 0,0:02:20.59,0:02:23.43,Default-Top,Train,0000,0000,0000,,The doors are closing. Please step back.
+Dialogue: 0,0:02:20.93,0:02:21.86,Default,Girl,0000,0000,0000,,What?
+Dialogue: 0,0:02:21.86,0:02:23.17,Italics,Girl,0000,0000,0000,,Such a blatant lie.
+Dialogue: 0,0:02:23.17,0:02:25.15,Italics,Girl,0000,0000,0000,,Even if it was on purpose, that's crazy, too.
+Dialogue: 0,0:02:25.54,0:02:29.50,Cringe,txt,0000,0000,0000,,Silence...
+Dialogue: 0,0:02:27.06,0:02:29.49,Italics,All,0000,0000,0000,,Now that song is stuck in my head.
+Dialogue: 0,0:02:31.75,0:02:34.92,info1,Text,0000,0000,0000,,{\fad(700,1)}Futami\NShun
+Dialogue: 0,0:02:32.03,0:02:33.62,Italics,Shun,0000,0000,0000,,That was close!
+Dialogue: 0,0:02:32.76,0:02:34.92,info1b,Text,0000,0000,0000,,{\fad(900,1)}Born July 7th\N17 yrs / High school student
+Dialogue: 0,0:02:33.62,0:02:34.92,Italics,Shun,0000,0000,0000,,But I covered it up pretty good.
+Dialogue: 0,0:02:34.96,0:02:39.72,info2,txt,0000,0000,0000,,{\fad(1000,430)\pos(54,29)}Cool and Awkward Files 02
+Dialogue: 0,0:02:35.17,0:02:37.76,Italics,Shun,0000,0000,0000,,If you act like your pathetic \Nmistake was intentional,
+Dialogue: 0,0:02:36.97,0:02:39.72,info2,txt,0000,0000,0000,,{\fad(1200,430)\pos(22,90)}The stoic type who pretends to be tough
+Dialogue: 0,0:02:37.76,0:02:39.18,Italics,Shun,0000,0000,0000,,it should look cool!
+Dialogue: 0,0:02:39.47,0:02:43.91,Italics,Shun,0000,0000,0000,,Just keep this up, and that \Nball-game competition is in the bag.
+Dialogue: 0,0:02:45.01,0:02:50.02,chalk,txt,0000,0000,0000,,Ball-game Competition!!\N Let's cruh it\N {\c&HB8A5BE&}-> {\c&HA3A194&}crush
+Dialogue: 0,0:02:45.01,0:02:50.02,chalk,txt,0000,0000,0000,,{\an7\pos(480,82)\b0}- boys' basketball \N- girls' basketball\N- baseball\N- softball
+Dialogue: 0,0:02:45.01,0:02:50.02,chalk2,txt,0000,0000,0000,,{\fs12\frz2\pos(341,260)}Everybody cheer for each other!!   Don't lose!!    Stick together! {\3c&H555749&\c&HA3A194&}Don't give up until the end
+Dialogue: 0,0:02:45.23,0:02:49.68,Default,Girl,0000,0000,0000,,Our teacher's buying us all soft drinks if the \Nguys or the girls take first place!
+Dialogue: 0,0:02:49.68,0:02:50.52,Default,Girl2,0000,0000,0000,,For real?
+Dialogue: 0,0:02:50.02,0:02:51.89,chalk2,txt,0000,0000,0000,,Let's cruh it\N {\c&HCAB2D5&}-> {\c&HDDE3D9&}crush
+Dialogue: 0,0:02:50.52,0:02:51.89,Default,Girl2,0000,0000,0000,,Yes!
+Dialogue: 0,0:02:51.89,0:02:55.43,Default,Girl3,0000,0000,0000,,We've got Futami-kun, so our boys \Nwill win basketball for sure.
+Dialogue: 0,0:02:55.43,0:02:59.45,Default,Girl4,0000,0000,0000,,Having him on our side for\N sports events sure is reassuring.
+Dialogue: 0,0:02:59.45,0:03:01.70,Default,Girl2,0000,0000,0000,,Yeah. He's so solid.
+Dialogue: 0,0:03:01.91,0:03:05.19,Default,Girl3,0000,0000,0000,,He's so cool, but he never talks to girls.
+Dialogue: 0,0:03:05.19,0:03:07.40,Default,Girl3,0000,0000,0000,,It's kind of a shame that \Nhe's so unapproachable.
+Dialogue: 0,0:03:07.40,0:03:08.38,Default,Girl4,0000,0000,0000,,Yeah.
+Dialogue: 0,0:03:08.38,0:03:09.59,Default,Akai,0000,0000,0000,,Hey, Shun.
+Dialogue: 0,0:03:10.15,0:03:12.01,Default,Akai,0000,0000,0000,,Your jersey's inside out.
+Dialogue: 0,0:03:12.30,0:03:14.63,Default,Akai,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:03:15.67,0:03:17.60,Default,Shun,0000,0000,0000,,It's on purpose.
+Dialogue: 0,0:03:18.21,0:03:19.96,Default,Aka,0000,0000,0000,,Oh, so it's on purpose!
+Dialogue: 0,0:03:20.19,0:03:21.71,Italics,Aka,0000,0000,0000,,He's cute.
+Dialogue: 0,0:03:20.48,0:03:23.52,Default-Top,Aka,0000,0000,0000,,All right, let's win this!
+Dialogue: 0,0:03:21.96,0:03:24.73,Italics,Shun,0000,0000,0000,,Fooled him, but that was close.
+Dialogue: 0,0:03:25.26,0:03:29.86,Default,Girl3,0000,0000,0000,,The cutest thing about Futami-kun \Nis that he acts so tough.
+Dialogue: 0,0:03:29.86,0:03:31.18,Default,Girl4,0000,0000,0000,,I feel you.
+Dialogue: 0,0:03:31.18,0:03:39.97,Default-Top,Shun,0000,0000,0000,,1, 2, 3, 4, 5, 6, 7, 8....
+Dialogue: 0,0:03:32.28,0:03:34.78,Default,Shun,0000,0000,0000,,So we're up against Team B first?
+Dialogue: 0,0:03:35.23,0:03:38.56,Default,Shun,0000,0000,0000,,I've just got to watch out \Nfor that one tall guy.
+Dialogue: 0,0:03:38.96,0:03:39.95,Default,Aka,0000,0000,0000,,Shun.
+Dialogue: 0,0:03:40.66,0:03:43.78,Default,Shun,0000,0000,0000,,There's a pretty high chance we'll be \Nup against Team D in the finals.
+Dialogue: 0,0:03:43.78,0:03:46.15,Default,Shun,0000,0000,0000,,Kida will probably come out and mark me.
+Dialogue: 0,0:03:46.15,0:03:46.83,Default,Aka,0000,0000,0000,,Shun!
+Dialogue: 0,0:03:46.83,0:03:47.75,Default,Aka,0000,0000,0000,,Hey! I'm talking to you!
+Dialogue: 0,0:03:49.21,0:03:51.18,Default,Aka,0000,0000,0000,,Enough! I can't take anymore!
+Dialogue: 0,0:03:51.18,0:03:51.74,Default,Shun,0000,0000,0000,,Oh.
+Dialogue: 0,0:03:53.52,0:03:55.15,Default,Aka,0000,0000,0000,,I thought I'd break.
+Dialogue: 0,0:03:55.41,0:03:56.16,Default,Shun,0000,0000,0000,,Sorry.
+Dialogue: 0,0:03:56.16,0:03:59.99,Default,Aka,0000,0000,0000,,You're probably preoccupied with the game.
+Dialogue: 0,0:03:59.99,0:04:01.37,Default,Shun,0000,0000,0000,,Nah.
+Dialogue: 0,0:04:02.99,0:04:04.06,Default,Shun,0000,0000,0000,,It was on purpose.
+Dialogue: 0,0:04:05.39,0:04:06.47,Default,Aka,0000,0000,0000,,On purpose?
+Dialogue: 0,0:04:07.17,0:04:08.11,Default,Shun,0000,0000,0000,,That's right.
+Dialogue: 0,0:04:08.11,0:04:10.10,Default,Aka,0000,0000,0000,,You tried to destroy me on purpose?
+Dialogue: 0,0:04:11.01,0:04:12.27,Default,Aka,0000,0000,0000,,Uh huh.
+Dialogue: 0,0:04:12.85,0:04:13.86,Default,Shun,0000,0000,0000,,What?
+Dialogue: 0,0:04:14.34,0:04:15.83,Default,Aka,0000,0000,0000,,Nothing.
+Dialogue: 0,0:04:15.83,0:04:17.22,Default,Aka,0000,0000,0000,,I'm all stretched now.
+Dialogue: 0,0:04:17.22,0:04:18.27,Default,Aka,0000,0000,0000,,Let's do our best!
+Dialogue: 0,0:04:18.27,0:04:19.36,Default,Shun,0000,0000,0000,,Of course.
+Dialogue: 0,0:04:20.48,0:04:22.56,Default,Ref,0000,0000,0000,,The first game is starting!
+Dialogue: 0,0:04:23.63,0:04:26.66,Default,Girl,0000,0000,0000,,So it looks like the male basketball finals \Nwill be between Team A and Team D.
+Dialogue: 0,0:04:26.66,0:04:28.01,Default,Girl2,0000,0000,0000,,Hey, that's our class!
+Dialogue: 0,0:04:28.01,0:04:28.79,Default,Girl2,0000,0000,0000,,Let's go cheer.
+Dialogue: 0,0:04:28.79,0:04:29.23,Default,Girl1,0000,0000,0000,,Yeah!
+Dialogue: 0,0:04:29.23,0:04:30.42,Default,Guys,0000,0000,0000,,Come on!
+Dialogue: 0,0:04:29.61,0:04:30.97,Default-Top,Guys,0000,0000,0000,,Good luck!
+Dialogue: 0,0:04:30.37,0:04:33.53,Default,Girls,0000,0000,0000,,Go, Futami-kun!
+Dialogue: 0,0:04:30.97,0:04:32.39,Default-Top,Guys,0000,0000,0000,,Go get 'em!
+Dialogue: 0,0:04:33.53,0:04:35.46,Default,Guy,0000,0000,0000,,Team A, go win this!
+Dialogue: 0,0:04:36.00,0:04:38.73,Default,Girl1,0000,0000,0000,,Looks like Futami-kun is in \Nperfect shape again this year.
+Dialogue: 0,0:04:38.73,0:04:40.72,Default,Girl2,0000,0000,0000,,Even though he's not in the basketball club?
+Dialogue: 0,0:04:41.23,0:04:46.07,Default,Girl3,0000,0000,0000,,I wonder what people who are great at all \Nsports think about when they're playing a game.
+Dialogue: 0,0:04:46.07,0:04:47.46,Default,Girls,0000,0000,0000,,Hmmm.
+Dialogue: 0,0:04:48.34,0:04:49.48,Italics,Shun,0000,0000,0000,,Crap.
+Dialogue: 0,0:04:49.48,0:04:50.02,red1,Shun,0000,0000,0000,,Wha-
+Dialogue: 0,0:04:49.91,0:04:52.84,Italics,Shun,0000,0000,0000,,I never had a good opportunity \Nto fix my jersey.
+Dialogue: 0,0:04:50.27,0:04:52.44,red1,Shun,0000,0000,0000,,{\an7\pos(20,20)\fad(1,900)}Bam
+Dialogue: 0,0:04:53.22,0:04:54.82,Default,Kida,0000,0000,0000,,Yo, Futami!
+Dialogue: 0,0:04:54.82,0:04:56.29,Default,Kida,0000,0000,0000,,Last year we were in the same class,
+Dialogue: 0,0:04:55.10,0:04:57.77,orange,txt,0000,0000,0000,,{\fad(110,110)}I will                              NOT lose
+Dialogue: 0,0:04:56.29,0:04:58.13,Default,Kida,0000,0000,0000,,but this year we're enemies!
+Dialogue: 0,0:04:58.13,0:04:59.12,Italics,Shun,0000,0000,0000,,Damn it.
+Dialogue: 0,0:04:59.12,0:05:02.07,Italics,Shun,0000,0000,0000,,I want to casually fix it after this, \Nso it's right for the picture.
+Dialogue: 0,0:05:02.63,0:05:04.57,Italics,Shun,0000,0000,0000,,This is too cringe!
+Dialogue: 0,0:05:06.08,0:05:07.00,Default,Guy,0000,0000,0000,,Go!
+Dialogue: 0,0:05:07.27,0:05:08.64,Default,Aoya,0000,0000,0000,,Shun-chan, over here!
+Dialogue: 0,0:05:08.64,0:05:09.49,Default,Shun,0000,0000,0000,,Aoyama.
+Dialogue: 0,0:05:09.87,0:05:10.37,pass,Text,0000,0000,0000,,{\fad(1,200)}Pass
+Dialogue: 0,0:05:11.25,0:05:12.59,Default,Roi,0000,0000,0000,,Thanks!
+Dialogue: 0,0:05:12.81,0:05:15.49,Default-Top,Aka,0000,0000,0000,,Shuuuuun, he's playing for the other team!
+Dialogue: 0,0:05:15.33,0:05:18.42,info3,txt,0000,0000,0000,,{\3c&H2F3335&\bord4}They're teammates\N in their handball club
+Dialogue: 1,0:05:15.33,0:05:18.42,info3,txt,0000,0000,0000,,They're teammates\N in their handball club
+Dialogue: 0,0:05:15.49,0:05:16.60,Italics-Top,Shun,0000,0000,0000,,Oh crap.
+Dialogue: 0,0:05:16.60,0:05:18.43,Default-Top,Aka,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:05:19.26,0:05:20.79,Default,Guys,0000,0000,0000,,Nice shot, Aoyama!
+Dialogue: 0,0:05:20.79,0:05:21.82,Default,Guy,0000,0000,0000,,What was that?!
+Dialogue: 0,0:05:21.82,0:05:24.63,Default,Aka,0000,0000,0000,,Look, now they've caught up to us.
+Dialogue: 0,0:05:24.63,0:05:25.60,Default,Aka,0000,0000,0000,,Did you hear me, Shun?
+Dialogue: 0,0:05:26.46,0:05:29.44,Default,Shun,0000,0000,0000,,It's just a handicap.
+Dialogue: 0,0:05:26.76,0:05:29.43,Cringe,txt,0000,0000,0000,,{\fad(1500,1)}Bluff!
+Dialogue: 0,0:05:32.02,0:05:33.54,Default,Shun,0000,0000,0000,,Just chill.
+Dialogue: 0,0:05:33.54,0:05:35.59,Default,Shun,0000,0000,0000,,I've never lost at a ball-game competition.
+Dialogue: 0,0:05:36.78,0:05:39.77,Default,Aka,0000,0000,0000,,Yeah, suckers, we gave you a handicap!
+Dialogue: 0,0:05:39.77,0:05:41.19,Default,Both,0000,0000,0000,,What did you say?!
+Dialogue: 0,0:05:41.19,0:05:42.37,Italics,Shun,0000,0000,0000,,Survived another one.
+Dialogue: 0,0:05:42.37,0:05:44.81,Italics,Aka,0000,0000,0000,,That was obviously a dumb mistake!
+Dialogue: 0,0:05:44.81,0:05:47.28,Italics,Aka,0000,0000,0000,,But it's also fact that \Nyou're really good.
+Dialogue: 0,0:05:47.28,0:05:49.23,Italics,Aka,0000,0000,0000,,I'm going to believe in you!
+Dialogue: 0,0:05:49.95,0:05:58.41,orange,txt,0000,0000,0000,,{\bord2}Sparkle, sparkle, sparkle
+Dialogue: 0,0:05:50.16,0:05:54.19,Italics,Aka,0000,0000,0000,,But the number looks so stupid, it \Nreally throws the whole picture off.
+Dialogue: 0,0:05:54.51,0:05:55.89,Italics,Aka,0000,0000,0000,,It is very you, though.
+Dialogue: 0,0:05:55.89,0:05:58.67,Italics,Shun,0000,0000,0000,,I will fix my jersey as \Nsoon as this game is over.
+Dialogue: 0,0:06:05.97,0:06:07.28,Default,Coa,0000,0000,0000,,Game over!
+Dialogue: 0,0:06:07.28,0:06:08.91,Default,Coa,0000,0000,0000,,Team A wins the tournament!
+Dialogue: 0,0:06:07.97,0:06:09.66,Default-Top,Aka,0000,0000,0000,,We did it, Shun!
+Dialogue: 0,0:06:09.66,0:06:10.98,Default,Guy,0000,0000,0000,,I knew it!
+Dialogue: 0,0:06:14.43,0:06:16.64,chat1,txt,0000,0000,0000,,{\fad(250,1)}Our boys won the basketball tournament!\N We'll be taking a class photo,\N so everyone please come to the gym!
+Dialogue: 0,0:06:14.43,0:06:16.64,chat2,txt,0000,0000,0000,,{\fad(250,1)}The class group chat
+Dialogue: 0,0:06:19.63,0:06:21.41,Italics,Shun,0000,0000,0000,,Another victory this year!
+Dialogue: 0,0:06:20.80,0:06:22.00,sign,Song,0000,0000,0000,,{\frz17.77\3c&H6B87C8&\pos(278.858,83.714)}Even someone like {\c&H61D8EB&}me{\c&HFFFFFF&}.
+Dialogue: 0,0:06:20.80,0:06:22.00,sign,Song,0000,0000,0000,,{\frz17.91\pos(320,202.572)\3c&H3F3704&}Even someone like me.
+Dialogue: 0,0:06:21.98,0:06:23.82,info4,txt,0000,0000,0000,,{\3c&H000000&\bord4}Since there's no club, \Nhe trains by himself
+Dialogue: 1,0:06:21.98,0:06:23.82,info4,txt,0000,0000,0000,,Since there's no club, \Nhe trains by himself
+Dialogue: 0,0:06:21.98,0:06:23.82,stretch,sfx,0000,0000,0000,,Blare, blare
+Dialogue: 0,0:06:22.59,0:06:25.80,Italics,Shun,0000,0000,0000,,I covered up my goof, and it was fun.
+Dialogue: 0,0:06:25.23,0:06:28.32,stretttch,sfx,0000,0000,0000,,{\3c&HFFFFFF&\bord4\fad(100,100)}Stretch, stretch
+Dialogue: 1,0:06:25.23,0:06:28.32,stretttch,sfx,0000,0000,0000,,{\fad(100,100)}Stretch, stretch
+Dialogue: 0,0:06:25.80,0:06:27.38,Italics,Shun,0000,0000,0000,,Things are good.
+Dialogue: 0,0:06:27.38,0:06:28.73,Italics,Shun,0000,0000,0000,,Just keep going like this, and—
+Dialogue: 0,0:06:30.57,0:06:35.91,info1b,sfx,0000,0000,0000,,{\3c&HDDDEDB&\b1\pos(486,49)}Blare
+Dialogue: 0,0:06:30.57,0:06:35.91,info1b,sfx,0000,0000,0000,,{\3c&HDDDEDB&\b1\pos(85,290)}Blare
+Dialogue: 0,0:06:31.05,0:06:33.52,Italics,Shun,0000,0000,0000,,Sometimes the sound seems \Ndistant with these earphones.
+Dialogue: 0,0:06:33.87,0:06:35.35,Default,Girl,0000,0000,0000,,Futami-kun!
+Dialogue: 0,0:06:35.91,0:06:37.94,Default,Girl,0000,0000,0000,,They're not plugged in!
+Dialogue: 0,0:06:38.67,0:06:41.78,Default,Girl,0000,0000,0000,,You know, I saw him doing that \Non the train this morning.
+Dialogue: 0,0:06:41.78,0:06:42.99,Default,Girl2,0000,0000,0000,,Really?
+Dialogue: 0,0:06:42.99,0:06:45.17,Default,Girl2,0000,0000,0000,,Yeah, sometimes he's out of it.
+Dialogue: 0,0:06:45.65,0:06:46.86,Default,Girl,0000,0000,0000,,I love the contrast.
+Dialogue: 0,0:06:46.86,0:06:47.93,Default,Girl,0000,0000,0000,,So cute.
+Dialogue: 0,0:06:50.49,0:06:52.95,Default,Girl2,0000,0000,0000,,His jersey's inside out \Nin the winners' photo.
+Dialogue: 0,0:06:52.95,0:06:54.48,Default,Girl,0000,0000,0000,,It is!
+Dialogue: 0,0:06:54.51,0:06:54.80,red1,sfx,0000,0000,0000,,{\fad(1,200)\c&H1099D3&}Tap
+Dialogue: 0,0:06:55.61,0:06:57.07,Italics,Shun,0000,0000,0000,,It really is.
+Dialogue: 0,0:06:57.07,0:06:59.32,Italics,Shun,0000,0000,0000,,I was so caught up in the \Nwin, I forgot to fix it.
+Dialogue: 0,0:06:59.62,0:07:01.27,Default,Girl,0000,0000,0000,,That's so cute!
+Dialogue: 0,0:07:01.68,0:07:03.42,Default,Girl2,0000,0000,0000,,Shh, he'll hear you.
+Dialogue: 0,0:07:03.42,0:07:06.37,Italics,Shun,0000,0000,0000,,I haven't been fooling anyone!
+Dialogue: 0,0:07:07.26,0:07:11.03,Default,Shun,0000,0000,0000,,"That's so cute, hahaha."\NWhat's that supposed to mean?
+Dialogue: 0,0:07:13.40,0:07:17.56,Default,Sis,0000,0000,0000,,Girls are always saying stuff like that.
+Dialogue: 0,0:07:17.56,0:07:18.94,Default,Sis,0000,0000,0000,,You don't need to worry about it.
+Dialogue: 0,0:07:19.16,0:07:21.61,Default,Shun,0000,0000,0000,,You wouldn't understand.
+Dialogue: 0,0:07:21.61,0:07:24.13,Default,Shun,0000,0000,0000,,I'd rather someone called me lame.
+Dialogue: 0,0:07:24.13,0:07:25.08,Default,Sis,0000,0000,0000,,Oh, puberty.
+Dialogue: 0,0:07:25.27,0:07:27.61,Default,Sis,0000,0000,0000,,Why don't you stop listening \Nto music outside?
+Dialogue: 0,0:07:27.61,0:07:29.84,Default,Sis,0000,0000,0000,,The stuff you listen to is weird, anyway.
+Dialogue: 0,0:07:29.84,0:07:30.96,Default,Shun,0000,0000,0000,,It's not.
+Dialogue: 0,0:07:30.96,0:07:32.17,Default,Shun,0000,0000,0000,,It's god-tier music.
+Dialogue: 0,0:07:33.27,0:07:34.63,Default,Sis,0000,0000,0000,,Fine, then.
+Dialogue: 0,0:07:35.84,0:07:36.68,Default,Sis,0000,0000,0000,,Here you go.
+Dialogue: 0,0:07:39.80,0:07:41.12,Default,Shun,0000,0000,0000,,Wireless earphones?
+Dialogue: 0,0:07:41.12,0:07:43.24,Default,Sis,0000,0000,0000,,I won them at a raffle in \Nthe shopping district,
+Dialogue: 0,0:07:43.24,0:07:45.56,Default,Sis,0000,0000,0000,,so I was going to give them to a friend.
+Dialogue: 0,0:07:46.02,0:07:48.92,Default,Sis,0000,0000,0000,,But with these, you can't forget \Nto plug them in, right?
+Dialogue: 0,0:07:49.45,0:07:50.40,Default,Shun,0000,0000,0000,,I see.
+Dialogue: 0,0:07:51.33,0:07:52.50,Default,Shun,0000,0000,0000,,My sweet, sweet sister.
+Dialogue: 0,0:07:52.50,0:07:55.01,Default,Sis,0000,0000,0000,,I don't mind that attitude change of yours.
+Dialogue: 0,0:07:56.23,0:07:57.19,Default,Shun,0000,0000,0000,,Thanks for the food.
+Dialogue: 0,0:07:57.50,0:07:58.98,Default,Sis,0000,0000,0000,,Wait, Shun?
+Dialogue: 0,0:07:59.43,0:08:03.35,Default,Sis,0000,0000,0000,,Before you leave, can you put up this \Nhelp-wanted flyer on the door?
+Dialogue: 0,0:08:03.35,0:08:03.99,Default,Shun,0000,0000,0000,,'Kay.
+Dialogue: 0,0:08:06.13,0:08:06.58,come again,sfx,0000,0000,0000,,{\shad0\bord3\c&H8C8DE6&\3c&HE3E9EE&\fad(1,200)}Freeze
+Dialogue: 1,0:08:06.13,0:08:06.58,come again,sfx,0000,0000,0000,,{\shad0\bord1\c&H8C8DE6&\3c&H000000&\fad(1,200)}Freeze
+Dialogue: 0,0:08:07.22,0:08:08.71,Default,Sis,0000,0000,0000,,Is something wrong?
+Dialogue: 0,0:08:09.91,0:08:11.52,Default,Shun,0000,0000,0000,,Umm...
+Dialogue: 0,0:08:12.21,0:08:14.91,Default,Shun,0000,0000,0000,,Thanks for the earphones.
+Dialogue: 0,0:08:15.29,0:08:16.57,Default,Shun,0000,0000,0000,,I'll use them often.
+Dialogue: 0,0:08:18.39,0:08:21.11,Default,Sis,0000,0000,0000,,You're so cute!
+Dialogue: 0,0:08:20.57,0:08:22.35,Default-Top,Shun,0000,0000,0000,,Knock it off!
+Dialogue: 0,0:08:22.35,0:08:23.34,Default,Shun,0000,0000,0000,,What even {\i1}is{\i0} this?!
+Dialogue: 0,0:08:23.34,0:08:25.36,Default,Shun,0000,0000,0000,,What is cute supposed to {\i1}mean{\i0}?!
+Dialogue: 0,0:08:25.44,0:08:28.06,info3,txt,0000,0000,0000,,{\pos(50,66)\3c&H000000&\bord4}His trials continue...
+Dialogue: 1,0:08:25.44,0:08:28.06,info3,txt,0000,0000,0000,,{\pos(50,66)\3c&HB3B6E9&\bord2}His trials continue...
+Dialogue: 2,0:08:25.44,0:08:28.06,info3b,txt,0000,0000,0000,,{\pos(50,66)}His trials continue...
+Dialogue: 0,0:08:28.80,0:08:31.29,Default,Sis,0000,0000,0000,,Take care on your way home!
+Dialogue: 0,0:08:33.15,0:08:36.43,Default,Sis,0000,0000,0000,,He's really so awkward.
+Dialogue: 0,0:08:36.43,0:08:37.11,Default,Sis,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:37.94,0:08:39.37,Default,Sis,0000,0000,0000,,He forgot to take them!
+Dialogue: 0,0:08:41.13,0:08:43.66,Italics,Shun,0000,0000,0000,,I feel like I'm missing something.
+Dialogue: 0,0:08:45.29,0:08:45.50,meals,pamp,0000,0000,0000,,{\fs29\t(\fs8)\move(515,295,360,154,0,192)}Our staff meals\N are yummy!
+Dialogue: 0,0:08:45.50,0:08:50.50,meals,pamp,0000,0000,0000,,{\fs10\pos(357,155)}Our staff meals\N are yummy!
+Dialogue: 0,0:08:45.63,0:08:48.31,Italics,Shun,0000,0000,0000,,I forgot to put up the flyer!
+Dialogue: 0,0:08:47.79,0:08:49.00,info3,txt,0000,0000,0000,,{\3c&H000000&\bord4\an9\pos(594,14)}That's not it
+Dialogue: 1,0:08:47.79,0:08:49.00,info3,txt,0000,0000,0000,,{\3c&HB3B6E9&\bord2\an9\pos(594,14)}That's not it
+Dialogue: 2,0:08:47.79,0:08:49.00,info3b,txt,0000,0000,0000,,{\an9\pos(594,14)}That's not it
+Dialogue: 0,0:08:48.91,0:08:50.51,Default,Sis,0000,0000,0000,,Actually, that too!
+Dialogue: 0,0:08:51.85,0:08:52.95,Default,Shun,0000,0000,0000,,I'm such a...
+Dialogue: 0,0:08:53.46,0:08:55.41,Default,Mima,0000,0000,0000,,Oh, sorry.
+Dialogue: 0,0:08:55.41,0:08:57.67,Default,Shun,0000,0000,0000,,No, I'm sorry.
+Dialogue: 0,0:08:58.58,0:09:00.63,Default,Shun,0000,0000,0000,,Huh? The flyer.
+Dialogue: 0,0:09:01.40,0:09:02.13,Default,Mima,0000,0000,0000,,Here you go.
+Dialogue: 0,0:09:03.83,0:09:05.06,Default,Mima,0000,0000,0000,,You dropped this.
+Dialogue: 0,0:09:08.35,0:09:09.22,Default,Mima,0000,0000,0000,,Is something wrong?
+Dialogue: 0,0:09:09.22,0:09:12.17,Default,Shun,0000,0000,0000,,Oh, no. Thank you so much.
+Dialogue: 0,0:09:13.44,0:09:15.73,Italics,Shun,0000,0000,0000,,That guy looks like a competent adult.
+Dialogue: 0,0:09:17.66,0:09:21.98,Italics,Shun,0000,0000,0000,,I bet he doesn't forget stuff \Nleft and right like I do.
+Dialogue: 0,0:09:24.83,0:09:28.77,Italics,Guy,0000,0000,0000,,That made me forget what \NI was going to buy.
+Dialogue: 0,0:09:29.26,0:09:30.58,Italics,Guy,0000,0000,0000,,Hmmm.
+Dialogue: 0,0:11:00.97,0:11:05.97,Next Ep,txt,0000,0000,0000,,Coming up next
+Dialogue: 0,0:11:00.97,0:11:05.97,Next Ep title,txt,0000,0000,0000,,Mima Takayuki
+Dialogue: 0,0:11:05.98,0:11:11.01,come again bord1,txt,0000,0000,0000,,We hope you'll tune in again!
+Dialogue: 2,0:11:05.98,0:11:11.01,come again,txt,0000,0000,0000,,We hope you'll tune in again!
+

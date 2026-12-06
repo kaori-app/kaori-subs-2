@@ -1,0 +1,318 @@
+[Script Info]
+Title: English (US)
+Original Script: toho  [http://www.crunchyroll.com/user/toho]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: main,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,0
+Style: main - top,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,10,10,20,0
+Style: main - italics,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,0
+Style: main - flashback,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00600003,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,0
+Style: main - flashback - top,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00600003,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,10,10,20,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.67,0:00:55.84,main - top,TITLE,0,0,0,,SAKUNA: OF RICE AND RUIN
+Dialogue: 0,0:00:58.13,0:00:59.26,main,KOKOROWA,0,0,0,,I cannot write.
+Dialogue: 0,0:01:07.57,0:01:11.10,main - flashback - top,SAKUNA,0,0,0,,I knew Koushi Oborozuki could do it. \NThey're a real genius.
+Dialogue: 0,0:01:12.78,0:01:14.06,main - flashback,SAKUNA,0,0,0,,Why are you laughing?
+Dialogue: 0,0:01:14.06,0:01:15.35,main - flashback,KOKOROWA,0,0,0,,No reason.
+Dialogue: 0,0:01:15.65,0:01:19.86,main - flashback,SAKUNA,0,0,0,,Anyway, has Koushi Oborozuki \Nput out a new book?
+Dialogue: 0,0:01:20.15,0:01:23.74,main - flashback,KOKOROWA,0,0,0,,Unfortunately, I've been \Nbusy with my duties...
+Dialogue: 0,0:01:23.96,0:01:24.78,main - flashback,SAKUNA,0,0,0,,Duties?
+Dialogue: 0,0:01:24.78,0:01:30.66,main - flashback - top,KOKOROWA,0,0,0,,I-I mean, I'm sure the author \NKoushi Oborozuki is busy as well.
+Dialogue: 0,0:01:31.02,0:01:35.04,main - flashback,SAKUNA,0,0,0,,I see. I'd love to meet them.
+Dialogue: 0,0:01:35.76,0:01:39.09,main - italics,KOKOROWA/ID,0,0,0,,I am the one and only Koushi Oborozuki.
+Dialogue: 0,0:01:39.88,0:01:45.17,main - italics,KOKOROWA/ID,0,0,0,,I took up the pen once more \Nbecause it's what Sakuna wants, but...
+Dialogue: 0,0:01:48.15,0:01:49.99,main,KOKOROWA,0,0,0,,I can't write anything at all.
+Dialogue: 0,0:01:51.77,0:01:54.78,main - top,SIGN,0,0,0,,SHIKI ZOUSHI
+Dialogue: 0,0:01:53.77,0:01:59.30,main,KOKOROWA,0,0,0,,Would it be better to write based on \Nmy experiences, like this {\i1}Shiki Zoushi{\i0}?
+Dialogue: 0,0:01:59.78,0:02:02.28,main - top,SIGN,0,0,0,,UKETAMA
+Dialogue: 0,0:02:01.36,0:02:05.50,main,KOKOROWA,0,0,0,,If I'm to write something based on my \Nexperiences that Sakuna would enjoy,
+Dialogue: 0,0:02:06.00,0:02:07.16,main,KOKOROWA,0,0,0,,then...
+Dialogue: 0,0:02:16.88,0:02:19.02,main - top,MOB,0,0,0,,Lady Uketama!
+Dialogue: 0,0:02:18.21,0:02:19.81,main,UKETAMA,0,0,0,,Please, don't push.
+Dialogue: 0,0:02:20.06,0:02:21.88,main,UKETAMA,0,0,0,,Don't push.
+Dialogue: 0,0:02:23.42,0:02:24.81,main,KOKOROWA,0,0,0,,That's...
+Dialogue: 0,0:02:24.81,0:02:28.11,main,UKETAMA,0,0,0,,No need to rush. I won't run away.
+Dialogue: 0,0:02:28.46,0:02:32.91,main,MOB,0,0,0,,How did you write a book \Nas marvelous as {\i1}Shiki Zoushi{\i0}?
+Dialogue: 0,0:02:33.37,0:02:36.61,main,UKETAMA,0,0,0,,Oh, I didn't do anything special.
+Dialogue: 0,0:02:36.98,0:02:42.18,main,UKETAMA,0,0,0,,I simply wrote what I perceived \Nwith my own eyes and ears.
+Dialogue: 0,0:02:43.86,0:02:47.71,main,UKETAMA,0,0,0,,Yes, the key is experiencing \Nthings for oneself.
+Dialogue: 0,0:02:48.27,0:02:51.47,main,UKETAMA,0,0,0,,It allows one to write the truth,
+Dialogue: 0,0:02:51.47,0:02:54.50,main,UKETAMA,0,0,0,,unlike stories that are \Nthe product of imagination.
+Dialogue: 0,0:02:56.12,0:03:00.26,main,UKETAMA,0,0,0,,You're familiar with \N{\i1}The Unrequited Love Story{\i0}, aren't you?
+Dialogue: 0,0:03:00.74,0:03:05.40,main,UKETAMA,0,0,0,,That story is pure fantasy.
+Dialogue: 0,0:03:05.40,0:03:08.23,main,UKETAMA,0,0,0,,It's nothing like my own works.
+Dialogue: 0,0:03:11.26,0:03:14.07,main,UKETAMA,0,0,0,,Oh, you're not familiar with it?
+Dialogue: 0,0:03:14.53,0:03:16.98,main,UKETAMA,0,0,0,,You should compare our works.
+Dialogue: 0,0:03:22.32,0:03:26.83,main - top,TITLE,0,0,0,,KOKOROWA’S RICE-FARMING DIARY\NPART ONE
+Dialogue: 0,0:03:28.57,0:03:33.02,main - italics,KOKOROWA/ID,0,0,0,,Sakuna is looking forward to more works \Nfrom me. I must write something.
+Dialogue: 0,0:03:33.87,0:03:38.87,main - italics,KOKOROWA/ID,0,0,0,,But I can't publish anything as\Nsloppy as Koushi Oborozuki...
+Dialogue: 0,0:03:39.21,0:03:42.14,main,SAKUNA,0,0,0,,Kokorowa! Kokorowa!
+Dialogue: 0,0:03:44.08,0:03:45.06,main,SAKUNA,0,0,0,,Kokorowa!
+Dialogue: 0,0:03:45.59,0:03:48.93,main,KOKOROWA,0,0,0,,S-Sakuna and Tama.
+Dialogue: 0,0:03:49.22,0:03:52.02,main,SAKUNA,0,0,0,,I've been calling you.
+Dialogue: 0,0:03:52.24,0:03:56.73,main,TAMA,0,0,0,,Lady Kokorowa, you seem rather tired.
+Dialogue: 0,0:03:56.73,0:04:01.02,main,KOKOROWA,0,0,0,,N-Not at all. Anyway, \Nyou've returned to the capital?
+Dialogue: 0,0:04:01.02,0:04:04.74,main,SAKUNA,0,0,0,,Indeed. I was on my way to your place.
+Dialogue: 0,0:04:05.28,0:04:07.07,main,SAKUNA,0,0,0,,I even brought you a gift. Look.
+Dialogue: 0,0:04:07.77,0:04:09.68,main,KOKOROWA,0,0,0,,You have my gratitude.
+Dialogue: 0,0:04:10.99,0:04:12.70,main,KOKOROWA,0,0,0,,What is that, Sakuna?
+Dialogue: 0,0:04:12.90,0:04:17.76,main,SAKUNA,0,0,0,,I came to purchase Koushi's \Nnew book, but it's not out yet.
+Dialogue: 0,0:04:18.06,0:04:20.34,main,SAKUNA,0,0,0,,These were on display, \Nso I bought a copy.
+Dialogue: 0,0:04:20.62,0:04:21.50,main,KOKOROWA,0,0,0,,What?
+Dialogue: 0,0:04:21.50,0:04:23.95,main,SAKUNA,0,0,0,,It's a journal called {\i1}Shiki Zoushi{\i0}.
+Dialogue: 0,0:04:23.95,0:04:26.46,main,SAKUNA,0,0,0,,I've only read the beginning, \Nbut it's interesting.
+Dialogue: 0,0:04:26.97,0:04:29.59,main,KOKOROWA,0,0,0,,I must experience it \Nfor myself after all...
+Dialogue: 0,0:04:30.49,0:04:31.21,main,SAKUNA,0,0,0,,What's that?
+Dialogue: 0,0:04:32.14,0:04:35.63,main,KOKOROWA,0,0,0,,Sakuna, I have a request.
+Dialogue: 0,0:04:36.10,0:04:38.61,main,SAKUNA,0,0,0,,Why so formal?
+Dialogue: 0,0:04:38.83,0:04:44.99,main,KOKOROWA,0,0,0,,May I help you grow rice this spring?
+Dialogue: 0,0:04:44.99,0:04:48.90,main,SAKUNA,0,0,0,,Really? But you must be busy.
+Dialogue: 0,0:04:48.90,0:04:53.54,main,KOKOROWA,0,0,0,,I'd like to experience everything, \Nfrom planting to harvest.
+Dialogue: 0,0:04:53.71,0:04:54.96,main,SAKUNA,0,0,0,,I see.
+Dialogue: 0,0:04:56.31,0:04:58.91,main,SAKUNA,0,0,0,,I don't think you should.
+Dialogue: 0,0:04:59.07,0:04:59.64,main,KOKOROWA,0,0,0,,What?
+Dialogue: 0,0:05:00.21,0:05:03.68,main,SAKUNA,0,0,0,,You've never performed farm work \Nbefore. You can't do it alone.
+Dialogue: 0,0:05:04.01,0:05:07.42,main,SAKUNA,0,0,0,,Just let us handle it.
+Dialogue: 0,0:05:07.42,0:05:09.58,main,SAKUNA,0,0,0,,Anyway, let's go to your place.
+Dialogue: 0,0:05:09.58,0:05:12.50,main,SAKUNA,0,0,0,,These pickles are exquisite.
+Dialogue: 0,0:05:13.91,0:05:14.72,main,SAKUNA,0,0,0,,What's wrong?
+Dialogue: 0,0:05:15.10,0:05:16.49,main,KOKOROWA,0,0,0,,You, too?
+Dialogue: 0,0:05:17.66,0:05:21.48,main,KOKOROWA,0,0,0,,You don't think I can do it either?
+Dialogue: 0,0:05:21.77,0:05:25.34,main,SAKUNA,0,0,0,,Kokorowa? Why are you so upset?
+Dialogue: 0,0:05:25.34,0:05:26.49,main,KOKOROWA,0,0,0,,I'm not upset.
+Dialogue: 0,0:05:27.32,0:05:28.74,main,SAKUNA,0,0,0,,You're definitely upset.
+Dialogue: 0,0:05:28.89,0:05:30.82,main,KOKOROWA,0,0,0,,I am not upset!
+Dialogue: 0,0:05:31.26,0:05:32.54,main,KOKOROWA,0,0,0,,I've made my decision.
+Dialogue: 0,0:05:32.54,0:05:35.31,main,KOKOROWA,0,0,0,,I will grow rice on Hinoe Island.
+Dialogue: 0,0:05:35.79,0:05:39.07,main,KOKOROWA,0,0,0,,I'll do everything from harvesting \Nto planting—no, to tilling.
+Dialogue: 0,0:05:39.07,0:05:42.10,main,SAKUNA,0,0,0,,Tilling? But you can't.
+Dialogue: 0,0:05:42.10,0:05:44.07,main,SAKUNA,0,0,0,,You have work to do in the capital.
+Dialogue: 0,0:05:44.07,0:05:45.69,main,KOKOROWA,0,0,0,,There you go again, telling me I can't.
+Dialogue: 0,0:05:45.99,0:05:48.83,main,KOKOROWA,0,0,0,,It's just growing rice! I can handle it!
+Dialogue: 0,0:05:49.50,0:05:50.46,main,SAKUNA,0,0,0,,"Just"?
+Dialogue: 0,0:05:52.26,0:05:56.54,main,SAKUNA,0,0,0,,Growing rice is far more \Ndifficult than you imagine.
+Dialogue: 0,0:05:56.96,0:05:58.48,main,SAKUNA,0,0,0,,Even I struggled at first.
+Dialogue: 0,0:05:59.18,0:06:03.58,main,SAKUNA,0,0,0,,I couldn't harvest any rice. \NI still struggle sometimes.
+Dialogue: 0,0:06:04.13,0:06:05.74,main,SAKUNA,0,0,0,,Don't underestimate it.
+Dialogue: 0,0:06:05.74,0:06:07.55,main,KOKOROWA,0,0,0,,I'm not.
+Dialogue: 0,0:06:08.04,0:06:11.94,main,KOKOROWA,0,0,0,,I just want to prove I can do it, too.
+Dialogue: 0,0:06:11.94,0:06:14.78,main,TAMA,0,0,0,,Why don't you both calm down?
+Dialogue: 0,0:06:18.38,0:06:19.57,main,SAKUNA,0,0,0,,Fine.
+Dialogue: 0,0:06:19.57,0:06:20.11,main,KOKOROWA,0,0,0,,What?
+Dialogue: 0,0:06:20.66,0:06:23.42,main,SAKUNA,0,0,0,,I won't say another word. \NDo as you please.
+Dialogue: 0,0:06:25.86,0:06:27.00,main,TAMA,0,0,0,,Your Highness.
+Dialogue: 0,0:06:30.54,0:06:33.32,main,KOKOROWA,0,0,0,,Oh, I will.
+Dialogue: 0,0:06:33.91,0:06:35.63,main,KOKOROWA,0,0,0,,I will.
+Dialogue: 0,0:07:19.97,0:07:20.91,main,SAKUNA,0,0,0,,Kokorowa?
+Dialogue: 0,0:07:21.76,0:07:22.89,main,SAKUNA,0,0,0,,Kokorowa!
+Dialogue: 0,0:07:23.83,0:07:24.85,main,SAKUNA,0,0,0,,What are you...?
+Dialogue: 0,0:07:25.67,0:07:28.81,main,KOKOROWA,0,0,0,,Forgive me for not \Nnotifying you in advance.
+Dialogue: 0,0:07:29.30,0:07:31.40,main,KOKOROWA,0,0,0,,I came to fulfill my promise.
+Dialogue: 0,0:07:31.82,0:07:35.16,main,SAKUNA,0,0,0,,About growing rice?
+Dialogue: 0,0:07:35.37,0:07:36.02,main,KOKOROWA,0,0,0,,Yes.
+Dialogue: 0,0:07:36.46,0:07:40.59,main,KOKOROWA,0,0,0,,I shall prove I can successfully \Ngrow rice by myself.
+Dialogue: 0,0:07:42.08,0:07:46.60,main,KOKOROWA,0,0,0,,Anyway, could I borrow \Na field you're not using?
+Dialogue: 0,0:07:57.85,0:08:01.76,main,TAUEMON,0,0,0,,Your situation seems rather \Ncomplicated, Lady Kokorowa,
+Dialogue: 0,0:08:02.13,0:08:04.78,main,TAUEMON,0,0,0,,but we'll do everything we can to help.
+Dialogue: 0,0:08:05.07,0:08:08.05,main,KOKOROWA,0,0,0,,Thank you, Tauemon.
+Dialogue: 0,0:08:08.43,0:08:09.64,main,KOKOROWA,0,0,0,,And you, Sakuna.
+Dialogue: 0,0:08:09.64,0:08:10.90,main,SAKUNA,0,0,0,,Uh, sure.
+Dialogue: 0,0:08:11.36,0:08:13.33,main,SAKUNA,0,0,0,,You can use one of \Nthe unused fields here.
+Dialogue: 0,0:08:13.33,0:08:17.62,main,KOKOROWA,0,0,0,,Haven't you begun work on this one?
+Dialogue: 0,0:08:17.97,0:08:18.82,main,SAKUNA,0,0,0,,Uh...
+Dialogue: 0,0:08:19.05,0:08:24.15,main,KOKOROWA,0,0,0,,I'd prefer a field that's \Nhad less work performed on it.
+Dialogue: 0,0:08:25.43,0:08:27.80,main,TAUEMON,0,0,0,,Then perhaps an abandoned \Nfield would be better.
+Dialogue: 0,0:08:28.46,0:08:31.17,main,TAUEMON,0,0,0,,I'm not sure that \NI've seen one around here.
+Dialogue: 0,0:08:31.17,0:08:32.58,main,ASHIGUMO,0,0,0,,In that case...
+Dialogue: 0,0:08:34.70,0:08:36.42,main,SAKUNA,0,0,0,,Oh, Ashigumo.
+Dialogue: 0,0:08:36.73,0:08:39.27,main,ASHIGUMO,0,0,0,,There should be an \Nabandoned field east of here.
+Dialogue: 0,0:08:39.63,0:08:41.30,main,ASHIGUMO,0,0,0,,It's rather neglected, though.
+Dialogue: 0,0:08:52.78,0:08:53.53,main,TAUEMON,0,0,0,,Oh?
+Dialogue: 0,0:08:54.24,0:08:58.04,main,TAUEMON,0,0,0,,Lady Sakuna and Lady \NKokorowa, take a look.
+Dialogue: 0,0:08:58.73,0:08:59.94,main,SAKUNA,0,0,0,,This is it, huh?
+Dialogue: 0,0:09:01.34,0:09:03.93,main,SAKUNA,0,0,0,,Looks like it hasn't \Nbeen used in a while.
+Dialogue: 0,0:09:04.28,0:09:06.20,main,TAUEMON,0,0,0,,There's even a stream.
+Dialogue: 0,0:09:06.20,0:09:07.94,main,TAUEMON,0,0,0,,You'll be able to irrigate it right away.
+Dialogue: 0,0:09:11.54,0:09:12.48,main,KOKOROWA,0,0,0,,It's cold.
+Dialogue: 0,0:09:13.27,0:09:15.94,main,SAKUNA,0,0,0,,It's not perfect, \Nbut the soil seems fertile.
+Dialogue: 0,0:09:16.70,0:09:19.31,main,SAKUNA,0,0,0,,It should make an adequate field.
+Dialogue: 0,0:09:33.41,0:09:34.48,main,TAUEMON,0,0,0,,Lady Sakuna!
+Dialogue: 0,0:09:41.43,0:09:43.52,main,TAUEMON,0,0,0,,This shed has all \Nthe equipment she'll need.
+Dialogue: 0,0:09:43.52,0:09:46.12,main,TAUEMON,0,0,0,,With a little dusting, \Nit should be usable.
+Dialogue: 0,0:09:47.92,0:09:50.34,main,SAKUNA,0,0,0,,I'm worried about weeds, though.
+Dialogue: 0,0:09:50.34,0:09:54.00,main,SAKUNA,0,0,0,,They've taken root, so it \Nwon't be easy to prepare the field.
+Dialogue: 0,0:09:54.42,0:10:00.01,main,KOKOROWA,0,0,0,,Sakuna, may I use this shed \Nand abandoned field?
+Dialogue: 0,0:10:00.18,0:10:03.26,main,SAKUNA,0,0,0,,Kokorowa, have you been listening?
+Dialogue: 0,0:10:03.50,0:10:05.14,main,KOKOROWA,0,0,0,,That's why I want to use this field.
+Dialogue: 0,0:10:05.78,0:10:07.71,main,KOKOROWA,0,0,0,,It'll be worth the effort.
+Dialogue: 0,0:10:10.20,0:10:13.03,main,SAKUNA,0,0,0,,But how are you going to \Nremove all this wilted grass?
+Dialogue: 0,0:10:13.44,0:10:15.46,main,KOKOROWA,0,0,0,,Don't worry about that.
+Dialogue: 0,0:10:28.64,0:10:29.83,main,SAKUNA,0,0,0,,What are these?
+Dialogue: 0,0:10:30.09,0:10:31.34,main,KOKOROWA,0,0,0,,They're only prototypes,
+Dialogue: 0,0:10:31.34,0:10:36.01,main,KOKOROWA,0,0,0,,but when equipped with farming tools, \Nthey can till, plow, and irrigate.
+Dialogue: 0,0:10:36.01,0:10:39.54,main,SAKUNA,0,0,0,,You've made something \Nrather convenient again.
+Dialogue: 0,0:10:39.54,0:10:42.67,main,TAUEMON,0,0,0,,I wish we had one of our own.
+Dialogue: 0,0:10:44.23,0:10:47.35,main,KOKOROWA,0,0,0,,I have the scroll on agriculture \Nand my automatons.
+Dialogue: 0,0:10:47.68,0:10:48.68,main,KOKOROWA,0,0,0,,I'll be fine.
+Dialogue: 0,0:10:52.00,0:10:57.98,main,SAKUNA,0,0,0,,Okay. Kokorowa, I leave \Nthis field in your hands.
+Dialogue: 0,0:10:58.62,0:11:00.02,main,KOKOROWA,0,0,0,,Thank you.
+Dialogue: 0,0:11:00.66,0:11:03.19,main,KOKOROWA,0,0,0,,I shall grow some fantastic rice.
+Dialogue: 0,0:11:07.62,0:11:08.99,main,SAKUNA,0,0,0,,Where's Kokorowa?
+Dialogue: 0,0:11:09.66,0:11:11.26,main,TAUEMON,0,0,0,,I invited her,
+Dialogue: 0,0:11:11.54,0:11:15.16,main,TAUEMON,0,0,0,,but she said she'd have food brought \Nfrom the capital on the regular ships.
+Dialogue: 0,0:11:15.46,0:11:19.33,main,MYRTHE,0,0,0,,But I put in extra effort \N to welcome Kokorowa.
+Dialogue: 0,0:11:19.87,0:11:21.17,main,MYRTHE,0,0,0,,That is a shame.
+Dialogue: 0,0:11:21.47,0:11:22.49,main,SAKUNA,0,0,0,,I see.
+Dialogue: 0,0:11:22.49,0:11:25.30,main,KINTA,0,0,0,,She could at least eat with us.
+Dialogue: 0,0:11:25.30,0:11:26.55,main,YUI,0,0,0,,Yeah.
+Dialogue: 0,0:11:39.68,0:11:44.98,main - italics,KOKOROWA/ID,0,0,0,,If I can successfully grow rice by myself, \Nthen surely Sakuna will admit...
+Dialogue: 0,0:12:28.61,0:12:29.86,main,KOKOROWA,0,0,0,,It's done.
+Dialogue: 0,0:12:31.28,0:12:33.72,main,KOKOROWA,0,0,0,,It's time to plant the rice.
+Dialogue: 0,0:13:03.95,0:13:06.95,main,KOKOROWA,0,0,0,,Are those bags of seed rice? What?
+Dialogue: 0,0:13:08.14,0:13:11.28,main,KOKOROWA,0,0,0,,They're putting them in hot water? \NWhat are they doing?
+Dialogue: 0,0:13:37.69,0:13:39.11,main,KOKOROWA,0,0,0,,Looks good.
+Dialogue: 0,0:13:57.39,0:14:02.28,main,KOKOROWA,0,0,0,,They've taken on more strain \Nand muddy water than expected.
+Dialogue: 0,0:14:36.89,0:14:39.28,main,KOKOROWA,0,0,0,,I can't believe how \Nlittle progress I've made.
+Dialogue: 0,0:14:47.66,0:14:50.12,main,KOKOROWA,0,0,0,,My body feels so heavy.
+Dialogue: 0,0:14:51.65,0:14:52.90,main,KOKOROWA,0,0,0,,Tauemon?
+Dialogue: 0,0:14:54.41,0:14:55.08,main,KOKOROWA,0,0,0,,What?
+Dialogue: 0,0:14:59.37,0:15:01.34,main,KOKOROWA,0,0,0,,My seedlings...
+Dialogue: 0,0:15:04.82,0:15:07.66,main,KOKOROWA,0,0,0,,Did Tauemon do this?
+Dialogue: 0,0:15:35.68,0:15:43.88,main,KOKOROWA,0,0,0,,I'll never be able to write \Na new book for Sakuna like this.
+Dialogue: 0,0:16:00.00,0:16:00.97,main,SAKUNA,0,0,0,,Kokorowa.
+Dialogue: 0,0:16:02.28,0:16:03.61,main,KOKOROWA,0,0,0,,Sakuna?
+Dialogue: 0,0:16:06.01,0:16:07.14,main,KOKOROWA,0,0,0,,Everyone...
+Dialogue: 0,0:16:12.03,0:16:15.17,main,KOKOROWA,0,0,0,,I see. You were stressing the seedlings.
+Dialogue: 0,0:16:15.78,0:16:17.90,main,TAUEMON,0,0,0,,They were looking spindly.
+Dialogue: 0,0:16:19.45,0:16:24.82,main,TAUEMON,0,0,0,,Lady Sakuna told me to do it, \Nbut I should've told you as well.
+Dialogue: 0,0:16:25.36,0:16:31.42,main,KOKOROWA,0,0,0,,It's quite all right. You crushed \Nmy seedlings to help them.
+Dialogue: 0,0:16:32.64,0:16:34.85,main,KOKOROWA,0,0,0,,I'd like to ask you something else.
+Dialogue: 0,0:16:35.12,0:16:38.04,main,KOKOROWA,0,0,0,,Why did you dunk your \Nseed rice in hot water?
+Dialogue: 0,0:16:39.82,0:16:44.17,main,SAKUNA,0,0,0,,That makes the seedlings \Nmore resistant to plague.
+Dialogue: 0,0:16:44.58,0:16:46.95,main,KOKOROWA,0,0,0,,I had no idea.
+Dialogue: 0,0:16:47.62,0:16:50.23,main,KOKOROWA,0,0,0,,I assumed I could \Neasily grow rice as well,
+Dialogue: 0,0:16:50.77,0:16:53.58,main,KOKOROWA,0,0,0,,but it's not something a novice can do.
+Dialogue: 0,0:16:53.81,0:16:56.34,main,SAKUNA,0,0,0,,You did well, Kokorowa.
+Dialogue: 0,0:16:56.60,0:16:59.98,main,KOKOROWA,0,0,0,,What? But I haven't \Naccomplished a single thing.
+Dialogue: 0,0:16:59.98,0:17:03.51,main,SAKUNA,0,0,0,,Still, you've been working hard.
+Dialogue: 0,0:17:03.95,0:17:04.80,main,SAKUNA,0,0,0,,That's commendable.
+Dialogue: 0,0:17:05.42,0:17:08.18,main,KOKOROWA,0,0,0,,But I...
+Dialogue: 0,0:17:09.36,0:17:12.49,main,SAKUNA,0,0,0,,Kokorowa, I'm sorry \Nfor what I said at the capital.
+Dialogue: 0,0:17:13.37,0:17:15.87,main,SAKUNA,0,0,0,,For assuming you couldn't do it.
+Dialogue: 0,0:17:16.63,0:17:19.37,main,SAKUNA,0,0,0,,I'm sorry. Please forgive me.
+Dialogue: 0,0:17:20.54,0:17:22.98,main,KOKOROWA,0,0,0,,I should be apologizing to you.
+Dialogue: 0,0:17:24.08,0:17:28.14,main,KOKOROWA,0,0,0,,It was arrogant of me to think \NI could grow rice on my own.
+Dialogue: 0,0:17:29.04,0:17:30.14,main,KOKOROWA,0,0,0,,However...
+Dialogue: 0,0:17:31.26,0:17:35.82,main,KOKOROWA,0,0,0,,I'd like to learn more about \Ngrowing rice on Hinoe Island.
+Dialogue: 0,0:17:37.01,0:17:39.22,main,KOKOROWA,0,0,0,,So please, Sakuna,
+Dialogue: 0,0:17:39.86,0:17:43.18,main,KOKOROWA,0,0,0,,will you help me grow rice?
+Dialogue: 0,0:17:46.14,0:17:47.75,main,SAKUNA,0,0,0,,Of course.
+Dialogue: 0,0:17:47.75,0:17:52.39,main,SAKUNA,0,0,0,,I, Sakuna the harvest goddess, \Nwill help you for the next year.
+Dialogue: 0,0:17:53.85,0:17:54.81,main,KOKOROWA,0,0,0,,Thank you.
+Dialogue: 0,0:17:56.78,0:17:59.28,main,YUI,0,0,0,,Lady Kokorowa, here.
+Dialogue: 0,0:17:59.94,0:18:02.07,main,KOKOROWA,0,0,0,,Is this for me?
+Dialogue: 0,0:18:02.21,0:18:06.93,main,YUI,0,0,0,,You seemed to be struggling in the \Nkimono you brought from the capital,
+Dialogue: 0,0:18:06.93,0:18:07.96,main,YUI,0,0,0,,so I made it for you.
+Dialogue: 0,0:18:08.23,0:18:09.57,main,YUI,0,0,0,,Try it on.
+Dialogue: 0,0:18:09.98,0:18:12.59,main,KOKOROWA,0,0,0,,Thank you, Yui.
+Dialogue: 0,0:18:12.78,0:18:16.78,main,MYRTHE,0,0,0,,You should eat with us from now on.
+Dialogue: 0,0:18:16.78,0:18:19.79,main,MYRTHE,0,0,0,,That will make the food taste better.
+Dialogue: 0,0:18:19.79,0:18:21.26,main,KINTA,0,0,0,,She's right.
+Dialogue: 0,0:18:21.50,0:18:26.20,main,TAUEMON,0,0,0,,We'd be glad to help \Nyou grow rice as well.
+Dialogue: 0,0:18:28.20,0:18:29.68,main,KOKOROWA,0,0,0,,You will?
+Dialogue: 0,0:18:30.11,0:18:32.78,main,KOKOROWA,0,0,0,,I appreciate it.
+Dialogue: 0,0:18:32.78,0:18:34.79,main - top,SAKUNA,0,0,0,,Kokorowa!
+Dialogue: 0,0:18:33.94,0:18:34.78,main,KOKOROWA,0,0,0,,What?
+Dialogue: 0,0:18:34.78,0:18:37.53,main,KOKOROWA,0,0,0,,You're crying first?
+Dialogue: 0,0:18:38.66,0:18:40.68,main,SAKUNA,0,0,0,,I missed you!
+Dialogue: 0,0:18:40.68,0:18:44.28,main,SAKUNA,0,0,0,,We haven't spoken in forever!
+Dialogue: 0,0:18:44.71,0:18:47.27,main,KOKOROWA,0,0,0,,I missed you, too.
+Dialogue: 0,0:18:47.27,0:18:48.90,main,SAKUNA,0,0,0,,We'll be together now!
+Dialogue: 0,0:19:02.50,0:19:03.44,main,KOKOROWA,0,0,0,,Sakuna.
+Dialogue: 0,0:19:04.68,0:19:06.79,main,SAKUNA,0,0,0,,Kokorowa, you came.
+Dialogue: 0,0:19:07.13,0:19:08.59,main,KOKOROWA,0,0,0,,Yes, since you offered.
+Dialogue: 0,0:19:08.90,0:19:11.26,main,MYRTHE,0,0,0,,I shall prepare dinner right away.
+Dialogue: 0,0:19:14.27,0:19:18.61,main - top,SIGN,0,0,0,,PEST CONTROL
+Dialogue: 0,0:19:14.54,0:19:18.24,main,SAKUNA,0,0,0,,I had no idea my mother's scrolls \Nwere in that shed.
+Dialogue: 0,0:19:18.82,0:19:19.54,main,KOKOROWA,0,0,0,,Yes.
+Dialogue: 0,0:19:20.22,0:19:25.19,main,KOKOROWA,0,0,0,,Sakuna, may I read these scrolls?
+Dialogue: 0,0:19:25.38,0:19:29.46,main,SAKUNA,0,0,0,,That's fine, but are they \Nlegible in this state?
+Dialogue: 0,0:19:29.83,0:19:33.90,main,KOKOROWA,0,0,0,,I shall decipher Lady Toyohana's \Nprecious scrolls on agriculture.
+Dialogue: 0,0:19:34.42,0:19:36.17,main,TAMA,0,0,0,,Lady Kokorowa.
+Dialogue: 0,0:19:40.92,0:19:43.63,main,KOKOROWA,0,0,0,,The automatons in the capital \Nare acting strangely?
+Dialogue: 0,0:19:43.63,0:19:47.06,main,TAMA,0,0,0,,They'd like you to return \Nas soon as possible.
+Dialogue: 0,0:19:47.38,0:19:50.79,main,KOKOROWA,0,0,0,,But I inspected them \Nthoroughly before I left.
+Dialogue: 0,0:19:50.79,0:19:52.90,main,KOKOROWA,0,0,0,,There shouldn't be \Nanything wrong with them.
+Dialogue: 0,0:19:53.49,0:19:54.54,main,KOKOROWA,0,0,0,,Besides...
+Dialogue: 0,0:19:55.36,0:19:57.24,main,SAKUNA,0,0,0,,Don't worry about the rice.
+Dialogue: 0,0:19:57.66,0:20:00.78,main,SAKUNA,0,0,0,,I promise we'll look after it.
+Dialogue: 0,0:20:01.30,0:20:04.08,main,TAUEMON,0,0,0,,Yes, you can count on us.
+Dialogue: 0,0:20:04.96,0:20:06.11,main,KOKOROWA,0,0,0,,Very well.
+Dialogue: 0,0:20:06.66,0:20:10.93,main,KOKOROWA,0,0,0,,Then I will leave my rice \Nin your hands for a while.
+Dialogue: 0,0:20:22.07,0:20:24.18,main - italics,KOKOROWA/ID,0,0,0,,They're all leaking oil.
+Dialogue: 0,0:20:24.89,0:20:26.86,main - italics,KOKOROWA/ID,0,0,0,,There isn't a scratch on any of them.
+Dialogue: 0,0:20:26.86,0:20:29.14,main - italics,KOKOROWA/ID,0,0,0,,Once their oil is replenished, \Nthey're back to normal.
+Dialogue: 0,0:20:29.52,0:20:31.64,main - italics,KOKOROWA/ID,0,0,0,,What happened here?
+Dialogue: 0,0:20:40.22,0:20:42.01,main,KOKOROWA,0,0,0,,Steamed yokan and green tea, please.
+Dialogue: 0,0:20:53.25,0:20:54.26,main,KOKOROWA,0,0,0,,I knew it.
+Dialogue: 0,0:20:59.55,0:21:07.02,main - italics,KOKOROWA/ID,0,0,0,,Long ago, I used to write my stories \Nand enjoy them by myself.
+Dialogue: 0,0:21:07.43,0:21:10.51,main - top,SIGN,0,0,0,,TEA SHOP
+Dialogue: 0,0:21:08.06,0:21:10.50,main - italics,KOKOROWA/ID,0,0,0,,I forgot one of my books at the tea shop.
+Dialogue: 0,0:21:19.63,0:21:22.57,main - italics,KOKOROWA/ID,0,0,0,,Alongside my book, \Nthere was a strip of paper.
+Dialogue: 0,0:21:23.94,0:21:29.60,main - italics,KOKOROWA/ID,0,0,0,,It said, "Why don't \Nyou publish your books?"
+Dialogue: 0,0:21:31.08,0:21:33.75,main - italics,KOKOROWA/ID,0,0,0,,I responded saying I wouldn't,
+Dialogue: 0,0:21:33.75,0:21:37.98,main - italics,KOKOROWA/ID,0,0,0,,but we exchanged messages \Nseveral times after that.
+Dialogue: 0,0:21:38.54,0:21:40.50,main - italics,KOKOROWA/ID,0,0,0,,Eventually, I gave in.
+Dialogue: 0,0:21:46.40,0:21:51.11,main - italics,KOKOROWA/ID,0,0,0,,That's how I came to publish \N{\i0}The Unrequited Love Story{\i1}
+Dialogue: 0,0:21:51.41,0:21:56.47,main - italics,KOKOROWA/ID,0,0,0,,that Sakuna loves under \Nthe name Koushi Oborozuki.
+Dialogue: 0,0:21:57.58,0:22:00.53,main - italics,KOKOROWA/ID,0,0,0,,You must be waiting for me, too.
+Dialogue: 0,0:22:01.48,0:22:04.42,main - italics,KOKOROWA/ID,0,0,0,,But I can't do two things \Nat the same time.
+Dialogue: 0,0:22:05.03,0:22:07.36,main - italics,KOKOROWA/ID,0,0,0,,This year, I'll focus on growing rice.
+Dialogue: 0,0:22:11.25,0:22:12.24,main,KOKOROWA,0,0,0,,What?!
+Dialogue: 0,0:22:12.24,0:22:14.67,main,UKETAMA,0,0,0,,Oh, forgive me.
+Dialogue: 0,0:22:15.02,0:22:16.26,main,UKETAMA,0,0,0,,Are you hurt?
+Dialogue: 0,0:22:16.45,0:22:17.95,main,KOKOROWA,0,0,0,,Lady Uketama...
+Dialogue: 0,0:22:18.18,0:22:21.86,main,UKETAMA,0,0,0,,Isn't that my new book?
+Dialogue: 0,0:22:22.13,0:22:25.13,main,KOKOROWA,0,0,0,,What? Oh...
+Dialogue: 0,0:22:25.13,0:22:27.15,main,UKETAMA,0,0,0,,I shall sign it for you.
+Dialogue: 0,0:22:27.56,0:22:28.75,main,UKETAMA,0,0,0,,Scribble, scribble.
+Dialogue: 0,0:22:29.51,0:22:30.14,main,UKETAMA,0,0,0,,Here you are.
+Dialogue: 0,0:22:30.75,0:22:33.92,main,UKETAMA,0,0,0,,Do you read often?
+Dialogue: 0,0:22:33.92,0:22:37.93,main,KOKOROWA,0,0,0,,Yes. Well, only a little.
+Dialogue: 0,0:22:38.10,0:22:39.08,main,UKETAMA,0,0,0,,I see.
+Dialogue: 0,0:22:39.08,0:22:42.73,main,UKETAMA,0,0,0,,Then have you read \N{\i1}The Unrequited Love Story{\i0}?
+Dialogue: 0,0:22:43.59,0:22:47.44,main,UKETAMA,0,0,0,,The author, Koushi Oborozuki, \Nmust be a dreamer.
+Dialogue: 0,0:22:47.62,0:22:51.54,main,UKETAMA,0,0,0,,It's quite different from my book.
+Dialogue: 0,0:22:52.96,0:22:56.38,main,UKETAMA,0,0,0,,They haven't published \Na new book recently.
+Dialogue: 0,0:22:56.38,0:22:58.54,main,UKETAMA,0,0,0,,Perhaps they've given up writing.
+Dialogue: 0,0:22:58.92,0:23:00.07,main,KOKOROWA,0,0,0,,I'm sure...
+Dialogue: 0,0:23:01.31,0:23:05.10,main,KOKOROWA,0,0,0,,I'm sure Koushi Oborozuki \Nwill publish a new book soon.
+Dialogue: 0,0:23:05.94,0:23:08.43,main,KOKOROWA,0,0,0,,She's overflowing with determination.
+Dialogue: 0,0:23:08.67,0:23:11.10,main,KOKOROWA,0,0,0,,It will be different \Nfrom her previous works.
+Dialogue: 0,0:23:11.60,0:23:14.10,main,UKETAMA,0,0,0,,What do you mean?
+Dialogue: 0,0:23:14.85,0:23:17.47,main,KOKOROWA,0,0,0,,That's just what I've heard.
+Dialogue: 0,0:23:17.78,0:23:20.11,main,KOKOROWA,0,0,0,,When the Amahoho arrives \Nfrom Hinoe Island,
+Dialogue: 0,0:23:20.11,0:23:22.34,main,KOKOROWA,0,0,0,,her new book will be published.
+Dialogue: 0,0:23:22.34,0:23:25.22,main,KOKOROWA,0,0,0,,N-Now, if you'll excuse me...
+Dialogue: 0,0:23:37.38,0:23:43.60,main - italics,KOKOROWA/ID,0,0,0,,I will publish a new book for Sakuna \Nwhile growing rice by the end of the year.
+Dialogue: 0,0:23:44.70,0:23:49.99,main,KOKOROWA,0,0,0,,I must resume growing rice \Nand begin writing right away!
+
