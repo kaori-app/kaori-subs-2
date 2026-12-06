@@ -1,0 +1,272 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Chalkboard,Open Sans Semibold,36,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,73,1
+Style: Chalkboard(right),Open Sans Semibold,33,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,27,87,280,1
+Style: Pascal_Ep_Title,Open Sans Semibold,30,&H00FDFDFF,&H000000FF,&H00BC5D30,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,189,1
+Style: Pa_03:13(Ep 01),Open Sans Semibold,60,&H00E0E0DE,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,47,27,73,1
+Style: Paskale_03:26(Ep 01),Open Sans Semibold,42,&H00E0E0DE,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,33,27,33,1
+Style: Kawamoto-sensei_07:38(Ep 01),Open Sans Semibold,30,&H00170323,&H000000FF,&H00F4ECDD,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,27,100,113,1
+Style: Notebook_07:42(Ep 01),Open Sans Semibold,30,&H001F1F1F,&H000000FF,&H00E8E9E6,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,24,1
+Style: Score(purple)_07:43(Ep 01),Open Sans Semibold,30,&H0097489F,&H000000FF,&H00E8E9E6,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,167,27,24,1
+Style: Money(gold)_07:43(Ep 01),Open Sans Semibold,30,&H003C3A52,&H000000FF,&H00E8E9E6,&H00297FA8,1,0,0,0,100,100,0,0,1,2,2,6,167,27,24,1
+Style: Poo(red-orange)_07:43(Ep 01),Open Sans Semibold,30,&H000036CA,&H000000FF,&H00E8E9E6,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,193,27,53,1
+Style: Practicing_07:43(Ep 01),Open Sans Semibold,27,&H00374040,&H000000FF,&H00E6EFF5,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,393,187,1
+Style: That_Way_10:01(Ep 01),Open Sans Semibold,27,&H0018122C,&H000000FF,&H0079A2B5,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,273,1
+Style: This_Way_10:01(Ep 01),Open Sans Semibold,27,&H0018122C,&H000000FF,&H0079A2B5,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,53,27,49,1
+Style: To_Be_Continued(Ep 01),Open Sans Semibold,39,&H00F5F5F3,&H000000FF,&H00030303,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,27,137,173,1
+Style: Pascal_Next_Ep_Title,Open Sans Semibold,30,&H00FEFDFF,&H000000FF,&H00BC5D30,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,27,1
+Style: Pascal_Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Pascal - Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.40,0:00:50.75,Pascal_Main,Pascal,0000,0000,0000,,{\i1}100% Pascal-sensei{\i0} \Nis finally about to start!
+Dialogue: 0,0:00:50.75,0:00:53.80,Pascal_Main,Pascal,0000,0000,0000,,Don't pass up this chance \Nto see the awesomest class ever!
+Dialogue: 0,0:00:53.80,0:00:57.64,Pascal_Main,Pascal,0000,0000,0000,,Ready, kids? First period \NPas-class begins now!
+Dialogue: 0,0:01:00.01,0:01:05.02,Chalkboard,Chalkboard,0000,0000,0000,,1st Period
+Dialogue: 0,0:01:00.01,0:01:05.02,Chalkboard(right),Chalkboard(right),0000,0000,0000,,Class 4-1
+Dialogue: 0,0:01:00.01,0:01:05.02,Pascal_Ep_Title,Episode Title,0000,0000,0000,,And His Name Is Pascal-Sensei
+Dialogue: 0,0:01:00.87,0:01:03.71,Pascal_Main,Pascal,0000,0000,0000,,"And His Name Is Pascal-Sensei"!
+Dialogue: 0,0:01:09.04,0:01:10.28,Pascal_Main,Hayato,0000,0000,0000,,Yo!
+Dialogue: 0,0:01:12.15,0:01:13.61,Pascal_Main,Hayato,0000,0000,0000,,Morning, Chika-chan.
+Dialogue: 0,0:01:13.87,0:01:15.24,Pascal_Main,Chika,0000,0000,0000,,Good morning, Hayato-kun!
+Dialogue: 0,0:01:15.60,0:01:17.30,Pascal_Main,Hayato,0000,0000,0000,,Welp, new semester starts today.
+Dialogue: 0,0:01:17.30,0:01:18.02,Pascal_Main,Chiya,0000,0000,0000,,Yeah.
+Dialogue: 0,0:01:18.02,0:01:20.10,Pascal_Main,Chiya,0000,0000,0000,,I can't believe spring break's over already.
+Dialogue: 0,0:01:20.10,0:01:23.10,Pascal_Main,Hayato,0000,0000,0000,,Man, I totally blew off \Nmy homework to have fun.
+Dialogue: 0,0:01:23.10,0:01:24.08,Pascal_Main,Chika,0000,0000,0000,,Me too!
+Dialogue: 0,0:01:30.58,0:01:32.17,Pascal_Main,Hayato,0000,0000,0000,,Wh-What the...
+Dialogue: 0,0:01:41.30,0:01:43.30,Pascal_Main,Hayato,0000,0000,0000,,What's all this?
+Dialogue: 0,0:01:43.30,0:01:44.85,Pascal_Main,Chika,0000,0000,0000,,What's going to happen?
+Dialogue: 0,0:01:51.20,0:01:51.92,Pascal_Main,Hayato,0000,0000,0000,,Nothing?!
+Dialogue: 0,0:01:51.92,0:01:53.52,Pascal_Main,Hayato,0000,0000,0000,,Nothing's going to happen?!
+Dialogue: 0,0:01:53.52,0:01:55.73,Pascal_Main,Pascal,0000,0000,0000,,Oh, but something has.
+Dialogue: 0,0:01:55.73,0:01:56.98,Pascal_Main,Hayato,0000,0000,0000,,Really?
+Dialogue: 0,0:01:56.98,0:01:58.38,Pascal_Main,Hayato,0000,0000,0000,,Wait! Who said that?
+Dialogue: 0,0:01:58.38,0:01:59.42,Pascal_Main,Pascal,0000,0000,0000,,Why, me.
+Dialogue: 0,0:01:59.42,0:02:00.20,Pascal_Main,Hayato,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:07.25,0:02:09.39,Pascal_Main,Pascal,0000,0000,0000,,Phew.
+Dialogue: 0,0:02:17.42,0:02:19.01,Pascal_Main,Pascal,0000,0000,0000,,Okay, let's begin class.
+Dialogue: 0,0:02:21.18,0:02:23.47,Pascal_Main,Hayato,0000,0000,0000,,N-Now back up a second!
+Dialogue: 0,0:02:23.47,0:02:25.87,Pascal_Main,Hayato,0000,0000,0000,,What I want to know is, \Nwho {\i1}are{\i0} you?!
+Dialogue: 0,0:02:26.82,0:02:28.42,Pascal_Main,Pascal,0000,0000,0000,,First period will be Japanese...
+Dialogue: 0,0:02:28.42,0:02:29.98,Pascal_Main,Hayato,0000,0000,0000,,Not until you explain yourself!
+Dialogue: 0,0:02:29.98,0:02:33.14,Pascal_Main,Chika,0000,0000,0000,,Where's our homeroom teacher, \NKawamoto-sensei?
+Dialogue: 0,0:02:33.14,0:02:34.48,Pascal_Main,Hayato,0000,0000,0000,,Y-Yeah!
+Dialogue: 0,0:02:34.48,0:02:35.52,Pascal_Main,Hayato,0000,0000,0000,,What happened to him?
+Dialogue: 0,0:02:35.96,0:02:38.75,Pascal_Main,Pascal,0000,0000,0000,,You kids just don't listen, do you?
+Dialogue: 0,0:02:38.75,0:02:42.42,Pascal_Main,Pascal,0000,0000,0000,,I will be taking Kawamoto-sensei's place as your homeroom teacher as of today.
+Dialogue: 0,0:02:42.42,0:02:43.26,Pascal_Main,Hayato,0000,0000,0000,,Yeah, right!
+Dialogue: 0,0:02:43.26,0:02:44.48,Pascal_Main,Hayato,0000,0000,0000,,There's no way!
+Dialogue: 0,0:02:44.48,0:02:45.99,Pascal_Main,Hayato,0000,0000,0000,,Get us the principal!
+Dialogue: 0,0:02:46.65,0:02:48.75,Pascal_Main,Pascal,0000,0000,0000,,I'm way ahead of you on that!
+Dialogue: 0,0:02:51.02,0:02:54.25,Pascal_Main,Principal,0000,0000,0000,,Kawamoto-sensei has resigned \Nto become a YouTuber.
+Dialogue: 0,0:02:54.61,0:02:55.63,Pascal_Main,Both,0000,0000,0000,,What?!
+Dialogue: 0,0:02:58.46,0:03:00.14,Pascal_Main,Pascal,0000,0000,0000,,There you have it.
+Dialogue: 0,0:03:00.14,0:03:01.68,Pascal_Main,Pascal,0000,0000,0000,,I trust everything is clear now?
+Dialogue: 0,0:03:01.68,0:03:03.18,Pascal_Main,Hayato,0000,0000,0000,,Clear as mud!
+Dialogue: 0,0:03:04.62,0:03:06.14,Pascal_Main,Pascal,0000,0000,0000,,Yes, of course.
+Dialogue: 0,0:03:06.14,0:03:08.18,Pascal_Main,Pascal,0000,0000,0000,,I haven't even properly introduced myself.
+Dialogue: 0,0:03:08.53,0:03:12.06,Pascal_Main,Pascal,0000,0000,0000,,I'm terribly sorry. \NThat was inconsiderate of me.
+Dialogue: 0,0:03:13.94,0:03:14.69,Pa_03:13(Ep 01),Chalkboard,0000,0000,0000,,Pa
+Dialogue: 0,0:03:14.96,0:03:17.69,Pascal_Main,Pascal,0000,0000,0000,,I do apologize if I scared you all.
+Dialogue: 0,0:03:18.30,0:03:20.51,Pascal_Main,Hayato,0000,0000,0000,,{\i1}Well, it sure was a shock,
+Dialogue: 0,0:03:20.51,0:03:22.70,Pascal_Main,Hayato,0000,0000,0000,,{\i1}but maybe he's a legit teacher.
+Dialogue: 0,0:03:22.70,0:03:24.37,Pascal_Main,Pascal,0000,0000,0000,,Now then, class,
+Dialogue: 0,0:03:24.37,0:03:25.98,Pascal_Main,Pascal,0000,0000,0000,,allow me to introduce myself.
+Dialogue: 0,0:03:26.37,0:03:28.99,Paskale_03:26(Ep 01),Chalkboard,0000,0000,0000,,Paskale
+Dialogue: 0,0:03:26.64,0:03:29.10,Pascal_Main,Pascal,0000,0000,0000,,My name is Pascal!
+Dialogue: 0,0:03:29.10,0:03:31.12,Pascal_Main,Hayato,0000,0000,0000,,At least learn to spell!
+Dialogue: 0,0:03:31.44,0:03:34.12,Pascal_Main,Chika,0000,0000,0000,,We don't want a teacher \Nwho can't spell his own name!
+Dialogue: 0,0:03:38.64,0:03:39.92,Pascal_Main,Pascal,0000,0000,0000,,Settle down!
+Dialogue: 0,0:03:40.28,0:03:44.93,Pascal_Main,Pascal,0000,0000,0000,,That's not the point! \NDo you know why I came to this school?
+Dialogue: 0,0:03:45.25,0:03:47.39,Pascal_Main,Pascal,0000,0000,0000,,The new semester starts today.
+Dialogue: 0,0:03:47.85,0:03:48.69,Pascal_Main,Pascal,0000,0000,0000,,Ask yourselves:
+Dialogue: 0,0:03:48.69,0:03:52.10,Pascal_Main,Pascal,0000,0000,0000,,After all that relaxation, \Nare your minds still in vacation mode?
+Dialogue: 0,0:03:52.57,0:03:54.22,Pascal_Main,Both,0000,0000,0000,,Eep!
+Dialogue: 0,0:03:54.22,0:03:56.14,Pascal_Main,Hayato,0000,0000,0000,,Wh-When you put it that way...
+Dialogue: 0,0:03:56.14,0:03:57.40,Pascal_Main,Chika,0000,0000,0000,,I guess so.
+Dialogue: 0,0:03:57.70,0:04:00.78,Pascal_Main,Pascal,0000,0000,0000,,School is a place to learn, \Nnot to play around!
+Dialogue: 0,0:04:00.78,0:04:04.40,Pascal_Main,Pascal,0000,0000,0000,,You have yet to discover \Nthe true wonders of studying.
+Dialogue: 0,0:04:04.40,0:04:05.78,Pascal_Main,Pascal,0000,0000,0000,,That's why I'm prepared to—
+Dialogue: 0,0:04:05.78,0:04:08.37,Pascal_Main,Hayato,0000,0000,0000,,It sure doesn't look like \Nyou're here to teach!
+Dialogue: 0,0:04:08.37,0:04:10.37,Pascal_Main,Iwata,0000,0000,0000,,I've had it up to here!
+Dialogue: 0,0:04:10.84,0:04:13.37,Pascal_Main,Iwata,0000,0000,0000,,I'll kick this loser out myself.
+Dialogue: 0,0:04:13.37,0:04:16.02,Pascal_Main,Hayato,0000,0000,0000,,Our class's brawniest, Iwata-kun!
+Dialogue: 0,0:04:16.02,0:04:17.63,Pascal_Main,Chika,0000,0000,0000,,What do we do, Hayato-kun?
+Dialogue: 0,0:04:17.63,0:04:21.09,Pascal_Main,Hayato,0000,0000,0000,,Well, it's not like a teacher \Nis gonna fight a kid.
+Dialogue: 0,0:04:21.09,0:04:22.17,Pascal_Main,Hayato,0000,0000,0000,,They'll talk it out—
+Dialogue: 0,0:04:23.59,0:04:25.63,Pascal_Main,Hayato,0000,0000,0000,,Oh, he is just {\i1}raring{\i0} to go!
+Dialogue: 0,0:04:25.63,0:04:27.14,Pascal_Main,Iwata,0000,0000,0000,,Here I come!
+Dialogue: 0,0:04:33.10,0:04:34.14,Pascal_Main,All,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:35.08,0:04:36.65,Pascal_Main,Pascal?,0000,0000,0000,,I'm penny sorry.
+Dialogue: 0,0:04:38.45,0:04:39.97,Pascal_Main,Pascal,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:04:39.97,0:04:42.15,Pascal_Main,Pascal,0000,0000,0000,,Now, let's start Pas-class.
+Dialogue: 0,0:04:43.38,0:04:45.09,Pascal_Main,Iwata,0000,0000,0000,,What was that penguin just now?!
+Dialogue: 0,0:04:45.09,0:04:47.32,Pascal_Main,Hayato,0000,0000,0000,,We are {\i1}not{\i0} having this guy as a teacher!
+Dialogue: 0,0:04:47.32,0:04:49.18,Pascal_Main,Students,0000,0000,0000,,No kidding! Go away!
+Dialogue: 0,0:04:49.18,0:04:50.10,Pascal_Main,Pascal,0000,0000,0000,,But I...
+Dialogue: 0,0:04:50.10,0:04:51.06,Pascal_Main,Students,0000,0000,0000,,Go home! Go home!
+Dialogue: 0,0:04:51.06,0:04:52.22,Pascal_Main,Students,0000,0000,0000,,Get out of here already!
+Dialogue: 0,0:04:52.22,0:04:54.16,Pascal_Main,Students,0000,0000,0000,,Give us a real teacher!
+Dialogue: 0,0:04:54.16,0:04:55.17,Pascal_Main,Pascal,0000,0000,0000,,Hold on!
+Dialogue: 0,0:04:55.17,0:04:55.96,Pascal_Main,Pascal,0000,0000,0000,,Now see here...
+Dialogue: 0,0:04:55.96,0:04:58.05,Pascal_Main,Iwata,0000,0000,0000,,You heard us! Beat it!
+Dialogue: 0,0:04:58.05,0:04:59.08,Pascal_Main,Pascal,0000,0000,0000,,B-But...
+Dialogue: 0,0:04:59.08,0:05:01.46,Pascal_Main,Hayato,0000,0000,0000,,None of us want you! Go home!
+Dialogue: 0,0:05:04.47,0:05:06.44,Pascal_Main,Pascal,0000,0000,0000,,Fine!
+Dialogue: 0,0:05:07.26,0:05:10.32,Pascal_Main,Pascal,0000,0000,0000,,If... If you want me gone that badly...
+Dialogue: 0,0:05:20.65,0:05:23.28,Pascal_Main,Hayato,0000,0000,0000,,Th-That was for the best, right?
+Dialogue: 0,0:05:25.07,0:05:26.52,Pascal_Main,Chika,0000,0000,0000,,Hayato-kun!
+Dialogue: 0,0:05:26.52,0:05:27.39,Pascal_Main,Chika,0000,0000,0000,,Look!
+Dialogue: 0,0:05:30.28,0:05:33.04,Pascal_Main,Hayato,0000,0000,0000,,This is Pascal-sensei's diary!
+Dialogue: 0,0:05:33.66,0:05:37.60,Pascal - Italics,Pascal,0000,0000,0000,,{\i1}Only five-days till I start my dream job at Kinoeda Elementary.
+Dialogue: 0,0:05:38.26,0:05:42.36,Pascal - Italics,Pascal,0000,0000,0000,,{\i1}I can't wait to meet\Nmy precious young charges.
+Dialogue: 0,0:05:43.00,0:05:46.29,Pascal - Italics,Pascal,0000,0000,0000,,{\i1}I'll give them a day they'll always remember fondly.
+Dialogue: 0,0:05:46.29,0:05:50.07,Pascal - Italics,Pascal,0000,0000,0000,,{\i1}I just know they'll all be little angels.
+Dialogue: 0,0:05:50.07,0:05:54.51,Pascal - Italics,Pascal,0000,0000,0000,,{\i1}I'm the luckiest teacher in the world!
+Dialogue: 0,0:05:56.38,0:05:58.10,Pascal_Main,Iwata,0000,0000,0000,,This for real?
+Dialogue: 0,0:05:58.10,0:05:59.81,Pascal_Main,Chika,0000,0000,0000,,Pascal-sensei...
+Dialogue: 0,0:06:00.16,0:06:04.56,Pascal_Main,Hayato,0000,0000,0000,,I had no idea we meant so much to him.
+Dialogue: 0,0:06:04.56,0:06:08.05,Pascal_Main,Hayato,0000,0000,0000,,Sure, he was weird, but he was a teacher at heart!
+Dialogue: 0,0:06:08.05,0:06:08.67,Pascal_Main,Chika,0000,0000,0000,,Yeah!
+Dialogue: 0,0:06:08.67,0:06:10.43,Pascal_Main,Hayato,0000,0000,0000,,He can't have gone far!
+Dialogue: 0,0:06:10.43,0:06:11.76,Pascal_Main,Hayato,0000,0000,0000,,We gotta find him!
+Dialogue: 0,0:06:11.76,0:06:12.37,Pascal_Main,All,0000,0000,0000,,Right!
+Dialogue: 0,0:06:13.03,0:06:14.83,Pascal_Main,Hayato,0000,0000,0000,,Pascal-sensei!
+Dialogue: 0,0:06:15.14,0:06:15.83,Pascal_Main,Pascal,0000,0000,0000,,Yes?
+Dialogue: 0,0:06:18.08,0:06:19.86,Pascal_Main,Hayato,0000,0000,0000,,You could've gone farther than {\i1}that{\i0}!
+Dialogue: 0,0:06:19.86,0:06:22.08,Pascal_Main,Iwata,0000,0000,0000,,What are you doing in that getup?!
+Dialogue: 0,0:06:22.50,0:06:24.86,Pascal_Main,Pascal,0000,0000,0000,,Look... I'm broke.
+Dialogue: 0,0:06:26.84,0:06:30.57,Pascal_Main,Hayato,0000,0000,0000,,I don't care how broke you are! \NTeachers can't take side jobs!
+Dialogue: 0,0:06:31.53,0:06:33.14,Pascal_Main,Boss,0000,0000,0000,,'Ey, Pascal.
+Dialogue: 0,0:06:33.14,0:06:34.83,Pascal_Main,Boss,0000,0000,0000,,'Bout time for lunch.
+Dialogue: 0,0:06:34.83,0:06:36.42,Pascal_Main,Boss,0000,0000,0000,,Go ahead and go on break.
+Dialogue: 0,0:06:36.42,0:06:37.90,Pascal_Main,Pascal,0000,0000,0000,,Right on, boss!
+Dialogue: 0,0:06:40.48,0:06:41.77,Pascal_Main,Pascal,0000,0000,0000,,There.
+Dialogue: 0,0:06:44.25,0:06:46.32,Pascal_Main,Pascal,0000,0000,0000,,Just who I was waiting for!
+Dialogue: 0,0:06:46.32,0:06:48.29,Pascal_Main,Delivery,0000,0000,0000,,Here you are! A pleasure as always!
+Dialogue: 0,0:06:48.29,0:06:49.21,Pascal_Main,Pascal,0000,0000,0000,,Thanks!
+Dialogue: 0,0:06:50.82,0:06:52.78,Pascal_Main,Pascal,0000,0000,0000,,Time to eat!
+Dialogue: 0,0:06:52.78,0:06:54.87,Pascal_Main,Hayato,0000,0000,0000,,No wonder you're broke!
+Dialogue: 0,0:06:55.31,0:06:56.66,Pascal_Main,Hayato,0000,0000,0000,,Pascal-sensei!
+Dialogue: 0,0:06:56.66,0:06:59.41,Pascal_Main,Hayato,0000,0000,0000,,Please just come back to class.
+Dialogue: 0,0:06:59.41,0:07:00.86,Pascal_Main,Pascal,0000,0000,0000,,Why should I?
+Dialogue: 0,0:07:00.86,0:07:03.10,Pascal_Main,Pascal,0000,0000,0000,,You were so eager to be rid of me.
+Dialogue: 0,0:07:03.10,0:07:06.25,Pascal_Main,Pascal,0000,0000,0000,,I thought I had nothing to offer you.
+Dialogue: 0,0:07:06.89,0:07:07.63,Pascal_Main,Hayato,0000,0000,0000,,Sensei,
+Dialogue: 0,0:07:08.00,0:07:09.63,Pascal_Main,Hayato,0000,0000,0000,,the truth is, we read this.
+Dialogue: 0,0:07:11.82,0:07:13.81,Pascal_Main,Pascal,0000,0000,0000,,Hayato-kun, that's...
+Dialogue: 0,0:07:13.81,0:07:16.61,Pascal_Main,Hayato,0000,0000,0000,,We had the wrong idea about you.
+Dialogue: 0,0:07:16.61,0:07:19.31,Pascal_Main,Hayato,0000,0000,0000,,You're really a very kind teacher, aren't you?
+Dialogue: 0,0:07:19.31,0:07:21.47,Pascal_Main,Chika,0000,0000,0000,,Sensei, come back!
+Dialogue: 0,0:07:21.47,0:07:23.77,Pascal_Main,Iwata,0000,0000,0000,,We can't have class without ya, Sensei.
+Dialogue: 0,0:07:23.77,0:07:25.36,Pascal_Main,Pascal,0000,0000,0000,,You kids...
+Dialogue: 0,0:07:26.27,0:07:28.06,Pascal_Main,Hayato,0000,0000,0000,,Pascal-sensei...
+Dialogue: 0,0:07:29.40,0:07:31.88,Pascal_Main,Pascal,0000,0000,0000,,That isn't even mine, though.
+Dialogue: 0,0:07:33.91,0:07:38.94,Pascal_Main,Pascal,0000,0000,0000,,Kawamoto-sensei left it behind, \Nso nabbed it to use myself.
+Dialogue: 0,0:07:38.94,0:07:40.16,Pascal_Main,Pascal,0000,0000,0000,,See?
+Dialogue: 0,0:07:38.99,0:07:40.16,Kawamoto-sensei_07:38(Ep 01),Notebook,0000,0000,0000,,{\fad(363,1)}Kawamoto-sensei
+Dialogue: 0,0:07:41.64,0:07:42.58,Pascal_Main,Hayato,0000,0000,0000,,You're kidding me.
+Dialogue: 0,0:07:42.58,0:07:43.37,Notebook_07:42(Ep 01),Notebook,0000,0000,0000,,I must be sure be a good adult role model for the children, and work my hardest as their teacher.
+Dialogue: 0,0:07:42.58,0:07:43.37,Notebook_07:42(Ep 01),Notebook,0000,0000,0000,,Today, I hope to boost the class's motivation by teaching the children to work together and...
+Dialogue: 0,0:07:43.37,0:07:44.88,Score(purple)_07:43(Ep 01),Notebook(after flip),0000,0000,0000,,{\fad(363,1)}Score! Found a notebook!
+Dialogue: 0,0:07:43.37,0:07:44.88,Money(gold)_07:43(Ep 01),Notebook(after flip),0000,0000,0000,,{\fad(363,1)}Money Money Money     Cash
+Dialogue: 0,0:07:43.37,0:07:44.88,Poo(red-orange)_07:43(Ep 01),Notebook(after flip),0000,0000,0000,,Poo
+Dialogue: 0,0:07:43.37,0:07:44.88,Practicing_07:43(Ep 01),Notebook(after flip),0000,0000,0000,,{\c&HA49555&}Pas     \N{\c&H7EBB86&}Pazko kull     \N{\c&H383A40&}Bas Passca
+Dialogue: 0,0:07:47.79,0:07:50.19,Pascal_Main,Hayato,0000,0000,0000,,Okay, I don't even care anymore!
+Dialogue: 0,0:07:50.19,0:07:52.57,Pascal_Main,Hayato,0000,0000,0000,,Just come back to the classroom!
+Dialogue: 0,0:07:53.98,0:07:56.00,Pascal_Main,Chika,0000,0000,0000,,We'll be waiting for you there!
+Dialogue: 0,0:07:56.00,0:07:58.19,Pascal_Main,Chika,0000,0000,0000,,The rest is up to you!
+Dialogue: 0,0:08:02.92,0:08:05.62,Pascal_Main,Chika,0000,0000,0000,,You think Pascal-sensei will come back?
+Dialogue: 0,0:08:05.62,0:08:07.36,Pascal_Main,Hayato,0000,0000,0000,,Who knows?
+Dialogue: 0,0:08:11.86,0:08:13.20,Pascal_Main,Iwata,0000,0000,0000,,What's going on?!
+Dialogue: 0,0:08:13.20,0:08:15.20,Pascal_Main,Pascal,0000,0000,0000,,Oh, class!
+Dialogue: 0,0:08:15.20,0:08:18.20,Pascal_Main,Pascal,0000,0000,0000,,Hope you weren't getting impatient!
+Dialogue: 0,0:08:15.54,0:08:17.74,Pascal_Main,Hayato,0000,0000,0000,,Y-You're kidding me...
+Dialogue: 0,0:08:19.85,0:08:22.96,Pascal_Main,Pascal,0000,0000,0000,,I realized that I really want to teach you all!
+Dialogue: 0,0:08:23.40,0:08:25.94,Pascal_Main,Pascal,0000,0000,0000,,I look forward to being your teacher.
+Dialogue: 0,0:08:25.94,0:08:30.06,Pascal_Main,Hayato,0000,0000,0000,,That's no reason to wreck \Nthe school in the very first episode!
+Dialogue: 0,0:08:30.71,0:08:34.22,Chalkboard,Chalkboard,0000,0000,0000,,2nd Period
+Dialogue: 0,0:08:30.71,0:08:34.22,Chalkboard(right),Chalkboard(right),0000,0000,0000,,Class 4-1
+Dialogue: 0,0:08:30.71,0:08:34.22,Pascal_Ep_Title,Episode Title,0000,0000,0000,,Perfect Plate
+Dialogue: 0,0:08:31.30,0:08:33.05,Pascal_Main,Cool,0000,0000,0000,,"Perfect Plate"!
+Dialogue: 0,0:08:36.01,0:08:38.24,Pascal_Main,Narrator,0000,0000,0000,,This is Pascaworld.
+Dialogue: 0,0:08:38.82,0:08:43.73,Pascal_Main,Narrator,0000,0000,0000,,It is said that here, three legendary ancient fragments can be found.
+Dialogue: 0,0:08:44.60,0:08:45.73,Pascal_Main,Narrator,0000,0000,0000,,The Fragment of Heart,
+Dialogue: 0,0:08:46.54,0:08:47.73,Pascal_Main,Narrator,0000,0000,0000,,the Fragment of Skill,
+Dialogue: 0,0:08:48.50,0:08:50.36,Pascal_Main,Narrator,0000,0000,0000,,and the Fragment of Body.
+Dialogue: 0,0:08:50.89,0:08:56.26,Pascal_Main,Narrator,0000,0000,0000,,Only one who gathers all three fragments will earn the right to be called
+Dialogue: 0,0:08:56.26,0:08:58.94,Pascal_Main,Narrator,0000,0000,0000,,by the champion's title, Adventurer King!
+Dialogue: 0,0:09:01.37,0:09:03.98,Pascal_Main,Narrator,0000,0000,0000,,This is the tale of two protagonists
+Dialogue: 0,0:09:03.98,0:09:09.26,Pascal_Main,Narrator,0000,0000,0000,,who embark on an arduous journey \Nin their quest to become Adventurer King.
+Dialogue: 0,0:09:09.26,0:09:10.50,Pascal_Main,Hero,0000,0000,0000,,If you ask me,
+Dialogue: 0,0:09:10.50,0:09:12.80,Pascal_Main,Hero,0000,0000,0000,,do we even need two protagonists?
+Dialogue: 0,0:09:12.80,0:09:13.84,Pascal_Main,Cool,0000,0000,0000,,Indeed.
+Dialogue: 0,0:09:13.84,0:09:15.26,Pascal_Main,Cool,0000,0000,0000,,I am more than sufficient myself.
+Dialogue: 0,0:09:15.55,0:09:17.79,Pascal_Main,Hero,0000,0000,0000,,Dream on. I think you mean me.
+Dialogue: 0,0:09:17.79,0:09:18.74,Pascal_Main,Cool,0000,0000,0000,,No, me.
+Dialogue: 0,0:09:18.74,0:09:20.13,Pascal_Main,Hero,0000,0000,0000,,Come on, it's me.
+Dialogue: 0,0:09:20.13,0:09:21.22,Pascal_Main,Cool,0000,0000,0000,,Have some humility!
+Dialogue: 0,0:09:21.22,0:09:23.52,Pascal_Main,Hero,0000,0000,0000,,Hey, I'm Hero Pascal, you know.
+Dialogue: 0,0:09:23.89,0:09:25.73,Pascal_Main,Cool,0000,0000,0000,,Well I'm Cool Pascal.
+Dialogue: 0,0:09:25.73,0:09:28.37,Pascal_Main,Hero,0000,0000,0000,,Yeah? Cool as in not so hot?
+Dialogue: 0,0:09:28.37,0:09:28.83,Pascal_Main,Cool,0000,0000,0000,,Wha—
+Dialogue: 0,0:09:28.83,0:09:30.14,Pascal_Main,Cool,0000,0000,0000,,How dare you, scoundrel!
+Dialogue: 0,0:09:30.14,0:09:31.97,Pascal_Main,Cool,0000,0000,0000,,Who you calling scoundrel, you rascal?
+Dialogue: 0,0:09:31.97,0:09:33.42,Pascal_Main,Cool,0000,0000,0000,,What was that?!
+Dialogue: 0,0:09:35.72,0:09:36.99,Pascal_Main,Hero,0000,0000,0000,,What's happening?!
+Dialogue: 0,0:09:36.99,0:09:39.03,Pascal_Main,Cool,0000,0000,0000,,I feel my power building!
+Dialogue: 0,0:09:46.75,0:09:49.63,Pascal_Main,Hero,0000,0000,0000,,See? Told you I was the protagonist!
+Dialogue: 0,0:09:49.63,0:09:52.06,Pascal_Main,Hero,0000,0000,0000,,I've now become Hero Pascal Victory!
+Dialogue: 0,0:09:52.06,0:09:52.80,Pascal_Main,Cool,0000,0000,0000,,Not so fast.
+Dialogue: 0,0:09:52.80,0:09:55.41,Pascal_Main,Cool,0000,0000,0000,,I, too, have become Cool Pascal Victory.
+Dialogue: 0,0:09:55.41,0:09:57.68,Pascal_Main,Hero,0000,0000,0000,,Don't be such a copycat!
+Dialogue: 0,0:09:58.05,0:09:58.88,Pascal_Main,Cool,0000,0000,0000,,Stand back!
+Dialogue: 0,0:09:59.31,0:10:01.72,Pascal_Main,Cool,0000,0000,0000,,Behold my upgraded power!
+Dialogue: 0,0:10:01.72,0:10:02.43,That_Way_10:01(Ep 01),Signs,0000,0000,0000,,That Way
+Dialogue: 0,0:10:01.72,0:10:02.43,This_Way_10:01(Ep 01),Signs,0000,0000,0000,,This Way
+Dialogue: 0,0:10:04.52,0:10:07.02,Pascal_Main,Cool,0000,0000,0000,,You see? This is my power!
+Dialogue: 0,0:10:07.02,0:10:08.30,Pascal_Main,Cool,0000,0000,0000,,No foe shall—
+Dialogue: 0,0:10:09.98,0:10:12.27,Pascal_Main,Hero,0000,0000,0000,,You picked the worst thing to destroy!
+Dialogue: 0,0:10:12.27,0:10:14.78,Pascal_Main,Hero,0000,0000,0000,,Now we don't know which way to go!
+Dialogue: 0,0:10:14.78,0:10:16.04,Pascal_Main,Cool,0000,0000,0000,,W-Well...
+Dialogue: 0,0:10:17.51,0:10:18.37,Pascal_Main,Cool,0000,0000,0000,,Hold.
+Dialogue: 0,0:10:18.37,0:10:20.88,Pascal_Main,Cool,0000,0000,0000,,This is the perfect job for {\i1}this{\i0}.
+Dialogue: 0,0:10:20.88,0:10:21.91,Pascal_Main,Cool,0000,0000,0000,,Okay, Pascal!
+Dialogue: 0,0:10:21.91,0:10:25.41,Pascal - Italics,NotGoogle,0000,0000,0000,,Turn right ahead, \Nthen continue for 500 meters.
+Dialogue: 0,0:10:26.95,0:10:27.90,Pascal_Main,Cool,0000,0000,0000,,Well done.
+Dialogue: 0,0:10:28.33,0:10:30.45,Pascal_Main,Hero,0000,0000,0000,,I'm not buying it.
+Dialogue: 0,0:10:30.45,0:10:32.54,Pascal_Main,Hero,0000,0000,0000,,Mine's definitely more reliable.
+Dialogue: 0,0:10:32.86,0:10:34.29,Pascal_Main,Hero,0000,0000,0000,,Hey, Osiri!
+Dialogue: 0,0:10:34.71,0:10:35.80,Pascal_Main,Cool,0000,0000,0000,,Osiri?
+Dialogue: 0,0:10:36.08,0:10:38.78,Pascal - Italics,NotSiri,0000,0000,0000,,Turn left, and proceed \Nabout 1 kilometer.
+Dialogue: 0,0:10:40.05,0:10:41.17,Pascal_Main,Cool,0000,0000,0000,,Suit yourself.
+Dialogue: 0,0:10:41.17,0:10:42.89,Pascal_Main,Cool,0000,0000,0000,,I shall walk my own path!
+Dialogue: 0,0:10:43.26,0:10:45.39,Pascal_Main,Hero,0000,0000,0000,,Well, I plan to find my own way, too!
+Dialogue: 0,0:10:45.75,0:10:46.50,Pascal_Main,Both,0000,0000,0000,,Hmph!
+Dialogue: 0,0:10:46.50,0:10:47.89,Pascal - Italics,Both,0000,0000,0000,,{\i1}The protagonist...
+Dialogue: 0,0:10:48.30,0:10:49.66,Pascal - Italics,Both,0000,0000,0000,,{\i1}...is me!
+Dialogue: 0,0:10:49.66,0:10:51.97,Pascal_Main,Narrator,0000,0000,0000,,Their journey has just begun,
+Dialogue: 0,0:10:51.97,0:10:55.55,Pascal_Main,Narrator,0000,0000,0000,,but could it be that \Nboth are protagonists?
+Dialogue: 0,0:10:55.55,0:10:56.83,Pascal_Main,Hayato,0000,0000,0000,,No, wait! Seriously!
+Dialogue: 0,0:10:56.83,0:10:58.15,Pascal_Main,Hayato,0000,0000,0000,,Which one is it?!
+Dialogue: 0,0:10:58.15,0:10:59.53,Pascal_Main,Pascal,0000,0000,0000,,To be continued!
+Dialogue: 0,0:10:58.15,0:11:00.03,To_Be_Continued(Ep 01),Text,0000,0000,0000,,{\fad(194,1)}To be continued
+Dialogue: 0,0:11:20.38,0:11:26.28,Pascal_Main,IndianMan,0000,0000,0000,,The pose of acting defiant after\Nan abysmal test score!
+Dialogue: 0,0:11:51.41,0:11:54.09,Pascal_Main,IndianMan,0000,0000,0000,,What's the difference between \Ncurry over rice and hashed beef rice?
+Dialogue: 0,0:11:54.58,0:11:57.25,Pascal_Main,IndianMan,0000,0000,0000,,I don't know either!
+Dialogue: 0,0:12:00.05,0:12:06.01,Pascal_Next_Ep_Title,Preview,0000,0000,0000,,Terror! 100% Physical Exam
+Dialogue: 0,0:12:00.05,0:12:06.01,Pascal_Next_Ep_Title,Preview,0000,0000,0000,,Perfect Plate
+Dialogue: 0,0:12:00.05,0:12:06.01,Pascal_Next_Ep_Title,Preview,0000,0000,0000,,1% Pascal
+Dialogue: 0,0:12:01.10,0:12:04.76,Pascal_Main,Pascal,0000,0000,0000,,Next week's class schedule on \N{\i1}100% Pascal-sensei{\i0} is as follows!
+

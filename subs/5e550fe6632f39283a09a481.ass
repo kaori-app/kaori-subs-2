@@ -1,0 +1,266 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: PascalMain,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: PascalItalics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Chalkboard,Open Sans Semibold,36,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,73,1
+Style: Chalkboard(right),Open Sans Semibold,33,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,27,87,280,1
+Style: PascalEpTitle,Open Sans Semibold,30,&H00FDFDFF,&H000000FF,&H00BC5D30,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,189,1
+Style: PascalNextEp,Open Sans Semibold,30,&H00FEFDFF,&H000000FF,&H00BC5D30,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,27,1
+Style: Broadcasting,Open Sans Semibold,27,&H00FFFFFF,&H000000FF,&H0074835F,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,13,80,13,1
+Style: Hayato,Open Sans Semibold,30,&H004A878F,&H000000FF,&H00B2EBF2,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,13,13,24,1
+Style: Steve,Open Sans Semibold,27,&H00080601,&H000000FF,&H00F4E9E8,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,13,13,187,1
+Style: Steve2,Open Sans Semibold,21,&H00080601,&H000000FF,&H00F4E9E8,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,13,13,207,1
+Style: Apocalypse,Open Sans Semibold,36,&H004332AD,&H000000FF,&H0001002C,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,24,1
+Style: Hayato2,Open Sans Semibold,27,&H00080601,&H000000FF,&H00F4E9E8,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,13,1
+Style: Pop,Open Sans Semibold,27,&H00080601,&H000000FF,&H00F3EBE8,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,13,53,60,1
+Style: Success,Open Sans Semibold,30,&H000500E9,&H000000FF,&H00F3EBE8,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,67,213,1
+Style: Sushi,Open Sans Semibold,36,&H00252829,&H000000FF,&H00E9F2F3,&H00000000,1,0,0,0,100,100,0,0,1,0,0,8,13,13,73,1
+Style: Vacation,Open Sans Semibold,24,&H00080601,&H000000FF,&H00F4E9E8,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,67,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.53,0:00:50.17,PascalMain,Pascal,0000,0000,0000,,It's everyone's favorite \Ntime—pop quiz time!
+Dialogue: 0,0:00:50.17,0:00:51.80,PascalMain,Pascal,0000,0000,0000,,What? That's nobody's favorite time?
+Dialogue: 0,0:00:51.80,0:00:52.63,PascalMain,Pascal,0000,0000,0000,,Tests suck?
+Dialogue: 0,0:00:52.63,0:00:53.51,PascalMain,Pascal,0000,0000,0000,,If you're that kind of student,
+Dialogue: 0,0:00:53.51,0:00:56.93,PascalMain,Pascal,0000,0000,0000,,you'd better take your studying with \Na side of Conveyor Belt Sushi Pascal!
+Dialogue: 0,0:01:00.01,0:01:05.02,Chalkboard,Chalkboard,0000,0000,0000,,1st Period
+Dialogue: 0,0:01:00.01,0:01:05.02,Chalkboard(right),Chalkboard(right),0000,0000,0000,,Class 4-1
+Dialogue: 0,0:01:00.01,0:01:05.02,PascalEpTitle,Episode Title,0000,0000,0000,,Beware of Pop Quizzes!
+Dialogue: 0,0:01:01.11,0:01:03.54,PascalMain,Chika,0000,0000,0000,,"Beware of Pop Quizzes!"
+Dialogue: 0,0:01:05.78,0:01:07.78,PascalItalics,Pascal,0000,0000,0000,,Pop quiz today!
+Dialogue: 0,0:01:07.78,0:01:10.27,PascalItalics,Pascal,0000,0000,0000,,Beware of the pop quiz today!
+Dialogue: 0,0:01:10.27,0:01:12.10,PascalItalics,Pascal,0000,0000,0000,,{\an8}Beware, I say!
+Dialogue: 0,0:01:10.58,0:01:12.10,PascalMain,Hayato,0000,0000,0000,,A pop quiz?
+Dialogue: 0,0:01:12.10,0:01:14.31,PascalMain,Chika,0000,0000,0000,,And now the whole school knows.
+Dialogue: 0,0:01:14.31,0:01:15.28,PascalMain,Iwata,0000,0000,0000,,Who's doin' that?
+Dialogue: 0,0:01:15.54,0:01:17.28,PascalItalics,Teacher,0000,0000,0000,,What do you think you're doing?!
+Dialogue: 0,0:01:17.28,0:01:18.84,PascalItalics,Teacher,0000,0000,0000,,{\an8}Stop this at once!
+Dialogue: 0,0:01:17.75,0:01:18.84,PascalMain,Hayato,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:01:18.84,0:01:20.38,PascalMain,Hayato,0000,0000,0000,,A teacher caught them!
+Dialogue: 0,0:01:20.38,0:01:22.03,PascalMain,Hayato,0000,0000,0000,,Quick, to the broadcasting room!
+Dialogue: 0,0:01:22.03,0:01:25.61,PascalMain,Pascal,0000,0000,0000,,Ow! Stop! Let go!
+Dialogue: 0,0:01:22.60,0:01:24.49,PascalMain,Teacher,0000,0000,0000,,{\an8}Stop resisting!
+Dialogue: 0,0:01:25.61,0:01:26.29,PascalMain,Hayato,0000,0000,0000,,Who is it?
+Dialogue: 0,0:01:26.29,0:01:28.42,Broadcasting,Sign,0000,0000,0000,,Broadcasting Room
+Dialogue: 0,0:01:28.79,0:01:31.20,PascalMain,Pascal,0000,0000,0000,,There's gonna be a pop quiz today!
+Dialogue: 0,0:01:31.20,0:01:33.92,PascalMain,Hayato,0000,0000,0000,,And teachers aren't supposed to spoil that!
+Dialogue: 0,0:01:34.57,0:01:36.34,PascalMain,Pascal,0000,0000,0000,,Yes, it's true.
+Dialogue: 0,0:01:36.63,0:01:38.43,PascalMain,Pascal,0000,0000,0000,,We're having a pop quiz.
+Dialogue: 0,0:01:38.70,0:01:40.93,PascalMain,Pascal,0000,0000,0000,,And those who do badly
+Dialogue: 0,0:01:40.93,0:01:43.81,PascalMain,Pascal,0000,0000,0000,,must take eight hours of \Nremedial lessons on Sunday!
+Dialogue: 0,0:01:44.11,0:01:45.28,PascalMain,All,0000,0000,0000,,What?!
+Dialogue: 0,0:01:45.28,0:01:46.52,PascalMain,Hayato,0000,0000,0000,,No way!
+Dialogue: 0,0:01:46.79,0:01:48.59,PascalMain,Pascal,0000,0000,0000,,Settle down!
+Dialogue: 0,0:01:48.59,0:01:52.15,PascalMain,Pascal,0000,0000,0000,,It seems you don't understand \Nthe value of pop quizzes.
+Dialogue: 0,0:01:53.69,0:01:55.84,PascalMain,Pascal,0000,0000,0000,,Pop quizzes are metaphors
+Dialogue: 0,0:01:55.84,0:01:57.61,PascalMain,Pascal,0000,0000,0000,,for life itself!
+Dialogue: 0,0:01:58.02,0:02:02.66,PascalMain,Pascal,0000,0000,0000,,You never know when your skills \Nwill be put to the test!
+Dialogue: 0,0:02:02.66,0:02:07.62,PascalMain,Pascal,0000,0000,0000,,Pop quizzes prepare you to be in top \Nform no matter what life throws at you!
+Dialogue: 0,0:02:08.19,0:02:10.82,PascalMain,Hayato,0000,0000,0000,,I don't think that includes \Nwrestling tigers, though.
+Dialogue: 0,0:02:10.82,0:02:13.04,PascalMain,Chika,0000,0000,0000,,Still, I can see the logic.
+Dialogue: 0,0:02:13.40,0:02:14.86,PascalMain,Pascal,0000,0000,0000,,As such, class...
+Dialogue: 0,0:02:15.75,0:02:18.26,PascalMain,Pascal,0000,0000,0000,,You'd better brace yourselves.
+Dialogue: 0,0:02:20.73,0:02:23.30,PascalMain,Hayato,0000,0000,0000,,School's over, and still nothing.
+Dialogue: 0,0:02:23.54,0:02:28.03,PascalMain,Chika,0000,0000,0000,,Knowing Pascal-sensei, that might have \Nbeen just a lot of hot air again.
+Dialogue: 0,0:02:29.06,0:02:33.56,Hayato,Sand,0000,0000,0000,,Hayakawa Hayato
+Dialogue: 0,0:02:30.28,0:02:31.89,PascalMain,Hayato,0000,0000,0000,,My name?
+Dialogue: 0,0:02:31.89,0:02:33.56,PascalMain,Hayato,0000,0000,0000,,What's it doing here?
+Dialogue: 0,0:02:33.81,0:02:35.08,PascalItalics,Pascal,0000,0000,0000,,Hayato-kun!
+Dialogue: 0,0:02:36.41,0:02:38.32,PascalItalics,Pascal,0000,0000,0000,,Your pop quiz starts now!
+Dialogue: 0,0:02:38.32,0:02:41.77,Hayato,Sand,0000,0000,0000,,Hayakawa Hayato
+Dialogue: 0,0:02:38.66,0:02:39.86,PascalMain,Hayato,0000,0000,0000,,What?!
+Dialogue: 0,0:02:39.86,0:02:41.77,PascalMain,Hayato,0000,0000,0000,,This is a quiz?!
+Dialogue: 0,0:02:42.28,0:02:45.03,PascalMain,Hayato,0000,0000,0000,,You can't expect me to \Ndo this with no warning!
+Dialogue: 0,0:02:45.03,0:02:47.00,PascalMain,Pascal,0000,0000,0000,,One must maintain constant vigilance!
+Dialogue: 0,0:02:47.00,0:02:49.45,PascalMain,Pascal,0000,0000,0000,,That's the way of the Pascal pop quiz!
+Dialogue: 0,0:02:49.45,0:02:50.96,PascalMain,Steve,0000,0000,0000,,No!
+Dialogue: 0,0:02:51.40,0:02:52.55,PascalMain,Hayato,0000,0000,0000,,Steve-kun...
+Dialogue: 0,0:02:52.55,0:02:55.67,PascalMain,Steve,0000,0000,0000,,Struggling with such a \Nstraightforward pop quiz?
+Dialogue: 0,0:02:56.08,0:03:00.01,PascalMain,Steve,0000,0000,0000,,When you've studied under the \Nworld's best teachers like I have,
+Dialogue: 0,0:03:00.01,0:03:01.06,PascalMain,Steve,0000,0000,0000,,a mere Pascal—
+Dialogue: 0,0:03:01.06,0:03:03.22,PascalMain,Principal,0000,0000,0000,,Oh? Taking a quiz here?
+Dialogue: 0,0:03:03.22,0:03:04.47,PascalMain,Hayato,0000,0000,0000,,Mr. Principal!
+Dialogue: 0,0:03:05.68,0:03:07.89,Steve,Quiz,0000,0000,0000,,Name: Kanemori Steve
+Dialogue: 0,0:03:06.04,0:03:07.31,PascalMain,Steve,0000,0000,0000,,Could it be?!
+Dialogue: 0,0:03:07.89,0:03:12.31,Steve2,Quiz,0000,0000,0000,,Pop quiz - Name: Kanemori Steve \NDecimal multiplication and division
+Dialogue: 0,0:03:08.47,0:03:11.00,PascalMain,Steve,0000,0000,0000,,I've found my pop quiz!
+Dialogue: 0,0:03:11.00,0:03:12.31,PascalMain,Principal,0000,0000,0000,,Oh, my!
+Dialogue: 0,0:03:12.57,0:03:14.21,PascalMain,Pascal,0000,0000,0000,,Your pop quiz starts now!
+Dialogue: 0,0:03:14.21,0:03:15.06,PascalMain,Hayato,0000,0000,0000,,Seriously?!
+Dialogue: 0,0:03:19.56,0:03:22.20,PascalMain,Hayato,0000,0000,0000,,Whoa! Solved it all in no time flat!
+Dialogue: 0,0:03:22.20,0:03:23.32,PascalMain,Steve,0000,0000,0000,,We're not done yet!
+Dialogue: 0,0:03:23.32,0:03:27.83,Steve2,Quiz,0000,0000,0000,,Pop quiz - Name: Kanemori Steve \NAreas of rectangles and squares
+Dialogue: 0,0:03:25.32,0:03:27.83,PascalMain,Hayato,0000,0000,0000,,Another pop quiz on his undershirt!
+Dialogue: 0,0:03:27.83,0:03:31.54,PascalMain,Steve,0000,0000,0000,,Pascal's pop quizzes are no math at all
+Dialogue: 0,0:03:31.54,0:03:33.62,PascalMain,Steve,0000,0000,0000,,for me!
+Dialogue: 0,0:03:34.88,0:03:36.25,Steve2,Quiz,0000,0000,0000,,Pop quiz - Name: Kanemori Steve
+Dialogue: 0,0:03:35.27,0:03:39.00,PascalMain,Steve,0000,0000,0000,,What, there's still more?
+Dialogue: 0,0:03:42.42,0:03:44.18,PascalMain,Pascal,0000,0000,0000,,What's the matter, Steve-kun?
+Dialogue: 0,0:03:44.18,0:03:46.55,PascalMain,Pascal,0000,0000,0000,,Aren't you going to complete this quiz?
+Dialogue: 0,0:03:47.32,0:03:50.25,PascalMain,Steve,0000,0000,0000,,Gotta solve 'em... all...
+Dialogue: 0,0:03:52.02,0:03:55.11,PascalMain,Chika,0000,0000,0000,,How's he supposed to answer \Na test that's been {\i1}there{\i0}?
+Dialogue: 0,0:03:55.11,0:03:56.19,PascalMain,Hayato,0000,0000,0000,,No kidding!
+Dialogue: 0,0:03:57.78,0:04:00.73,PascalMain,Pascal,0000,0000,0000,,Then why don't you answer \Nit for him, Hayato-kun?
+Dialogue: 0,0:04:01.40,0:04:03.03,PascalMain,Pascal,0000,0000,0000,,Answer it!
+Dialogue: 0,0:04:03.03,0:04:05.47,PascalMain,Hayato,0000,0000,0000,,Stay away from me!
+Dialogue: 0,0:04:09.42,0:04:10.93,PascalMain,Hayato,0000,0000,0000,,Did I lose them?
+Dialogue: 0,0:04:14.36,0:04:15.25,PascalMain,Hayato,0000,0000,0000,,You're kidding me!
+Dialogue: 0,0:04:15.25,0:04:17.11,PascalMain,Pascal,0000,0000,0000,,Your pop quiz starts now!
+Dialogue: 0,0:04:17.11,0:04:18.59,PascalMain,Hayato,0000,0000,0000,,I should've known!
+Dialogue: 0,0:04:20.32,0:04:21.18,PascalMain,Rasta,0000,0000,0000,,Hey!
+Dialogue: 0,0:04:21.99,0:04:24.55,PascalMain,Rasta,0000,0000,0000,,Don' you graffiti on me wall!
+Dialogue: 0,0:04:25.51,0:04:26.72,PascalMain,Hayato,0000,0000,0000,,But I didn't—
+Dialogue: 0,0:04:26.94,0:04:28.92,PascalMain,Pascal,0000,0000,0000,,I saw him writing it!
+Dialogue: 0,0:04:29.47,0:04:30.27,PascalMain,Pascal,0000,0000,0000,,Toodles!
+Dialogue: 0,0:04:31.07,0:04:33.43,PascalMain,Hayato,0000,0000,0000,,Don't shove the blame onto your student!
+Dialogue: 0,0:04:36.25,0:04:38.12,PascalMain,Hayato,0000,0000,0000,,That took long enough to clean.
+Dialogue: 0,0:04:38.12,0:04:39.61,PascalMain,Rasta,0000,0000,0000,,Don' ya be doin' dat again, boi.
+Dialogue: 0,0:04:40.17,0:04:42.07,PascalMain,Rasta,0000,0000,0000,,Now heah, dis treat for you.
+Dialogue: 0,0:04:42.76,0:04:44.97,PascalMain,Hayato,0000,0000,0000,,A puff snack! Thank you!
+Dialogue: 0,0:04:44.97,0:04:47.28,PascalMain,Pascal,0000,0000,0000,,Your pop quiz starts now!
+Dialogue: 0,0:04:47.58,0:04:51.86,PascalMain,Pascal,0000,0000,0000,,Hayato-kun, you've eaten one of \Nthe crispies from Puffeo's head.
+Dialogue: 0,0:04:51.86,0:04:54.80,PascalMain,Pascal,0000,0000,0000,,There were originally \N23 crispies on his head,
+Dialogue: 0,0:04:54.80,0:04:57.29,PascalMain,Pascal,0000,0000,0000,,but after I had some, he was left with 7.
+Dialogue: 0,0:04:57.29,0:05:00.21,PascalMain,Pascal,0000,0000,0000,,Can you figure out how many crispies I ate?
+Dialogue: 0,0:05:00.21,0:05:03.88,PascalMain,Hayato,0000,0000,0000,,Wait, I just ate a wad of this dude's {\i1}hair{\i0}?!
+Dialogue: 0,0:05:03.88,0:05:06.54,PascalMain,Rasta,0000,0000,0000,,Yeah mon, dey were mah crispies!
+Dialogue: 0,0:05:08.52,0:05:10.20,PascalMain,Hayato,0000,0000,0000,,No kidding.
+Dialogue: 0,0:05:10.20,0:05:12.64,PascalMain,Hayato,0000,0000,0000,,So you two were also pop quiz victims.
+Dialogue: 0,0:05:12.88,0:05:15.62,PascalMain,Iwata,0000,0000,0000,,Boy does Pascal have a screw or two loose.
+Dialogue: 0,0:05:15.62,0:05:18.35,PascalMain,Chika,0000,0000,0000,,I'm half out of my mind wondering \Nwhen the next quiz will be.
+Dialogue: 0,0:05:18.35,0:05:24.61,PascalMain,Festival,0000,0000,0000,,{\an8}Hey-ho! Hey-ho!
+Dialogue: 0,0:05:21.89,0:05:24.61,PascalMain,Iwata,0000,0000,0000,,What's goin' on? A festival?
+Dialogue: 0,0:05:24.97,0:05:27.21,PascalMain,Iwata,0000,0000,0000,,Nice! Let's go check it out.
+Dialogue: 0,0:05:27.21,0:05:27.99,PascalMain,Hayato,0000,0000,0000,,Sure!
+Dialogue: 0,0:05:27.99,0:05:28.57,PascalMain,Chika,0000,0000,0000,,Let's!
+Dialogue: 0,0:05:28.57,0:05:31.03,PascalMain,Festival,0000,0000,0000,,{\an8}Hey-ho! Hey-ho!
+Dialogue: 0,0:05:33.25,0:05:34.94,PascalMain,Pascal,0000,0000,0000,,Pas-Pas them out, folks!
+Dialogue: 0,0:05:34.94,0:05:37.79,PascalMain,Pascal,0000,0000,0000,,Pop quizzes for everyone!
+Dialogue: 0,0:05:37.79,0:05:41.17,PascalMain,Hayato,0000,0000,0000,,Pop quiz, my foot! You're \Njust causing a ruckus!
+Dialogue: 0,0:05:41.51,0:05:44.46,PascalMain,Pascal,0000,0000,0000,,I'm going to bring pop \Nquizzes to the whole town!
+Dialogue: 0,0:05:47.83,0:05:50.26,PascalMain,Hayato,0000,0000,0000,,Pascal-sensei, are you okay?
+Dialogue: 0,0:05:51.66,0:05:53.24,PascalMain,Hayato,0000,0000,0000,,That bruise
+Dialogue: 0,0:05:53.24,0:05:55.34,PascalMain,Hayato,0000,0000,0000,,is a quiz question!
+Dialogue: 0,0:05:55.34,0:05:56.26,PascalMain,Pascal,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:56.26,0:05:59.98,PascalMain,Pascal,0000,0000,0000,,Well, I'll be! Even my bruises \Nare becoming quizzes!
+Dialogue: 0,0:06:00.28,0:06:03.84,PascalMain,Pascal,0000,0000,0000,,I knew I was born under \Nthe sign of the pop quiz.
+Dialogue: 0,0:06:03.84,0:06:05.62,PascalMain,Hayato,0000,0000,0000,,There's no such sign!
+Dialogue: 0,0:06:05.62,0:06:06.52,PascalMain,Pascal,0000,0000,0000,,Hayato-kun!
+Dialogue: 0,0:06:06.52,0:06:06.99,PascalMain,,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:07.28,0:06:10.27,PascalMain,Pascal,0000,0000,0000,,Do I remind you of Poppio?
+Dialogue: 0,0:06:10.27,0:06:11.10,PascalMain,Hayato,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:11.10,0:06:12.73,PascalMain,Hayato,0000,0000,0000,,What the heck is Poppio?
+Dialogue: 0,0:06:14.38,0:06:16.75,PascalMain,Pascal,0000,0000,0000,,Hayato-kun, have you never heard of Poppio?!
+Dialogue: 0,0:06:17.39,0:06:20.50,PascalMain,Pascal,0000,0000,0000,,Poppio Campbell, inventor of the pop quiz!
+Dialogue: 0,0:06:20.50,0:06:23.59,PascalMain,Pascal,0000,0000,0000,,It's from him that the pop quiz gets it name!
+Dialogue: 0,0:06:23.59,0:06:25.55,PascalMain,Hayato,0000,0000,0000,,{\i1}And I should care why?!
+Dialogue: 0,0:06:26.52,0:06:30.85,PascalMain,Pascal,0000,0000,0000,,I want to push the boundaries of pop quizzes.
+Dialogue: 0,0:06:30.85,0:06:34.10,PascalMain,Pascal,0000,0000,0000,,O Great Poppio, lend me your strength!
+Dialogue: 0,0:06:34.10,0:06:37.32,PascalMain,Pascal,0000,0000,0000,,Poppio-Poppio-cadabra! \NPoppio-Poppio-cadabra!
+Dialogue: 0,0:06:37.32,0:06:39.48,PascalMain,Hayato,0000,0000,0000,,Pascal-sensei, get a grip!
+Dialogue: 0,0:06:39.48,0:06:40.77,PascalMain,Hayato,0000,0000,0000,,There's no such person as Pop—
+Dialogue: 0,0:06:42.40,0:06:45.36,PascalMain,Poppio,0000,0000,0000,,I bless you with my power.
+Dialogue: 0,0:06:45.36,0:06:47.28,PascalMain,Hayato,0000,0000,0000,,He actually exists?!
+Dialogue: 0,0:06:52.55,0:06:54.94,PascalMain,Hayato,0000,0000,0000,,U-Um, Sensei?
+Dialogue: 0,0:06:55.62,0:06:57.49,PascalMain,Hayato,0000,0000,0000,,Holy mustache!
+Dialogue: 0,0:06:57.81,0:06:59.27,PascalMain,Pascal,0000,0000,0000,,I can't be wasting my time here!
+Dialogue: 0,0:06:59.27,0:07:00.87,PascalMain,Pascal,0000,0000,0000,,I've quizzes to give!
+Dialogue: 0,0:07:01.86,0:07:03.98,PascalMain,Hayato,0000,0000,0000,,Pascal-sensei!
+Dialogue: 0,0:07:14.68,0:07:17.35,PascalMain,Hayato,0000,0000,0000,,Pascal-sensei sure threw \Nus for a loop yesterday.
+Dialogue: 0,0:07:20.02,0:07:20.70,PascalMain,Hayato,0000,0000,0000,,Huh?
+Dialogue: 0,0:07:21.54,0:07:21.94,PascalMain,Hayato,0000,0000,0000,,What?!
+Dialogue: 0,0:07:24.25,0:07:25.25,PascalMain,Hayato,0000,0000,0000,,The moon?
+Dialogue: 0,0:07:25.25,0:07:27.02,PascalMain,Hayato,0000,0000,0000,,And it's getting bigger?!
+Dialogue: 0,0:07:29.53,0:07:31.92,PascalMain,Pascal,0000,0000,0000,,Your pop quiz starts now!
+Dialogue: 0,0:07:31.92,0:07:32.86,PascalMain,Hayato,0000,0000,0000,,What?!
+Dialogue: 0,0:07:33.20,0:07:35.53,PascalMain,Hayato,0000,0000,0000,,He's bringing down the moon!
+Dialogue: 0,0:07:35.53,0:07:38.04,PascalMain,Pascal,0000,0000,0000,,Better answer quickly, before the impact!
+Dialogue: 0,0:07:38.04,0:07:39.04,PascalMain,Pascal,0000,0000,0000,,Here's your question:
+Dialogue: 0,0:07:39.59,0:07:41.62,PascalMain,Pascal,0000,0000,0000,,What's the diameter of the moon?
+Dialogue: 0,0:07:42.50,0:07:43.96,PascalMain,Chika,0000,0000,0000,,Hayato-kun!
+Dialogue: 0,0:07:43.96,0:07:45.13,PascalMain,Hayato,0000,0000,0000,,Chika-chan! Guys!
+Dialogue: 0,0:07:45.44,0:07:47.13,PascalMain,Iwata,0000,0000,0000,,We gotta stop Pascal!
+Dialogue: 0,0:07:47.45,0:07:49.63,PascalMain,Chika,0000,0000,0000,,If the moon crashes into Earth...
+Dialogue: 0,0:07:52.36,0:07:54.46,PascalMain,Chika,0000,0000,0000,,it'll be the end of humanity!
+Dialogue: 0,0:07:52.64,0:07:55.65,Apocalypse,Text,0000,0000,0000,,{\fad(1000,960)}Apocalypse
+Dialogue: 0,0:07:56.47,0:08:00.64,PascalMain,Iwata,0000,0000,0000,,My only regret is not eating at a \Nhotel buffet while I had the chance.
+Dialogue: 0,0:08:00.64,0:08:03.68,PascalMain,Chika,0000,0000,0000,,I wish I could have met more cute boys.
+Dialogue: 0,0:08:03.68,0:08:06.98,PascalMain,Steve,0000,0000,0000,,How can an elite like myself \Nmeet his fate with you peasants?
+Dialogue: 0,0:08:06.98,0:08:07.94,PascalMain,Hayato,0000,0000,0000,,Don't give up!
+Dialogue: 0,0:08:07.94,0:08:11.00,PascalMain,Hayato,0000,0000,0000,,All we can do at this point \Nis answer that pop quiz!
+Dialogue: 0,0:08:11.00,0:08:12.07,PascalMain,Steve,0000,0000,0000,,Of course!
+Dialogue: 0,0:08:12.07,0:08:14.15,PascalMain,Steve,0000,0000,0000,,And I know the diameter of the moon!
+Dialogue: 0,0:08:14.15,0:08:15.45,PascalMain,Hayato,0000,0000,0000,,You go, Steve-kun!
+Dialogue: 0,0:08:15.45,0:08:17.20,PascalMain,Steve,0000,0000,0000,,Pascal!
+Dialogue: 0,0:08:17.59,0:08:19.59,PascalMain,Steve,0000,0000,0000,,The diameter of the moon...
+Dialogue: 0,0:08:19.59,0:08:24.71,PascalMain,Steve,0000,0000,0000,,is 3,476 kilometers!
+Dialogue: 0,0:08:26.76,0:08:29.00,PascalMain,Pascal,0000,0000,0000,,However,
+Dialogue: 0,0:08:31.29,0:08:33.59,PascalMain,Pascal,0000,0000,0000,,can you tell me the diameter
+Dialogue: 0,0:08:33.59,0:08:37.68,PascalMain,Pascal,0000,0000,0000,,of Poppio Campbell's underpants?
+Dialogue: 0,0:08:38.65,0:08:41.35,PascalMain,All,0000,0000,0000,,Why would we know that?!
+Dialogue: 0,0:08:41.57,0:08:43.31,PascalMain,Pascal,0000,0000,0000,,Time's up!
+Dialogue: 0,0:08:52.68,0:08:54.73,PascalMain,Hayato,0000,0000,0000,,Th-This is...
+Dialogue: 0,0:08:53.07,0:08:55.03,Hayato2,Quiz,0000,0000,0000,,Pop quiz - Name: Hayakawa Hayato \NObserving the moon
+Dialogue: 0,0:08:55.03,0:08:59.53,Pop,Sign,0000,0000,0000,,Pop Quiz
+Dialogue: 0,0:08:55.03,0:08:59.53,Success,Sign,0000,0000,0000,,Huge Success!
+Dialogue: 0,0:08:55.17,0:08:58.68,PascalMain,Pascal,0000,0000,0000,,Today's pop quiz was a huge success!
+Dialogue: 0,0:08:58.68,0:08:59.53,PascalMain,Hayato,0000,0000,0000,,Wha...?
+Dialogue: 0,0:09:00.18,0:09:03.07,PascalItalics,Pascal,0000,0000,0000,,O Great Poppio, I did it!
+Dialogue: 0,0:09:03.69,0:09:06.30,PascalMain,All,0000,0000,0000,,No more pop quizzes! Ever!
+Dialogue: 0,0:09:07.96,0:09:11.46,Chalkboard,Chalkboard(right),0000,0000,0000,,Second Period
+Dialogue: 0,0:09:07.96,0:09:11.46,Chalkboard(right),Chalkboard(right),0000,0000,0000,,Class 4-1
+Dialogue: 0,0:09:07.96,0:09:11.46,PascalEpTitle,Episode Title,0000,0000,0000,,Perfect Plate
+Dialogue: 0,0:09:08.76,0:09:10.28,PascalMain,Cool,0000,0000,0000,,"Perfect Plate."
+Dialogue: 0,0:09:12.45,0:09:15.13,PascalMain,Narrator,0000,0000,0000,,This is Pascaworld.
+Dialogue: 0,0:09:15.13,0:09:18.42,PascalMain,Narrator,0000,0000,0000,,To gain the ultimate title of Adventurer King,
+Dialogue: 0,0:09:18.42,0:09:21.62,PascalMain,Narrator,0000,0000,0000,,our heroes must brave the \Nharshest of environments.
+Dialogue: 0,0:09:22.05,0:09:26.23,PascalMain,Narrator,0000,0000,0000,,One man striving for the \Ntop now finds himself...
+Dialogue: 0,0:09:28.84,0:09:30.58,PascalMain,Cool,0000,0000,0000,,Th-This is bad...
+Dialogue: 0,0:09:30.58,0:09:32.61,PascalMain,Cool,0000,0000,0000,,I just might die.
+Dialogue: 0,0:09:33.54,0:09:35.45,PascalMain,Cool,0000,0000,0000,,Forget a hotel.
+Dialogue: 0,0:09:35.45,0:09:37.53,PascalMain,,0000,0000,0000,,There isn't even a convenience \Nstore or vending machine in sight.
+Dialogue: 0,0:09:38.95,0:09:41.45,Sushi,Sign,0000,0000,0000,,Conveyor Belt Sushi
+Dialogue: 0,0:09:39.67,0:09:41.02,PascalMain,Cool,0000,0000,0000,,Conveyor belt sushi...
+Dialogue: 0,0:09:43.70,0:09:45.45,PascalMain,Cool,0000,0000,0000,,The sign didn't lie.
+Dialogue: 0,0:09:47.49,0:09:49.23,PascalItalics,Cool,0000,0000,0000,,First, I should hydrate.
+Dialogue: 0,0:09:50.01,0:09:50.46,PascalItalics,Cool,0000,0000,0000,,Hot!
+Dialogue: 0,0:09:51.18,0:09:52.12,PascalItalics,Cool,0000,0000,0000,,Right, tea.
+Dialogue: 0,0:09:52.12,0:09:54.06,PascalItalics,Cool,0000,0000,0000,,Calm down. Calm down.
+Dialogue: 0,0:09:54.85,0:09:55.46,PascalItalics,Cool,0000,0000,0000,,Now,
+Dialogue: 0,0:09:56.12,0:09:57.82,PascalItalics,Cool,0000,0000,0000,,the real battle begins.
+Dialogue: 0,0:09:59.07,0:10:01.24,PascalItalics,Cool,0000,0000,0000,,Let's see. I'll start with shrimp—
+Dialogue: 0,0:10:05.89,0:10:07.08,PascalItalics,Cool,0000,0000,0000,,I can't grab any!
+Dialogue: 0,0:10:08.07,0:10:10.23,PascalMain,Musubi,0000,0000,0000,,Yoo-hoo, handsome!
+Dialogue: 0,0:10:10.23,0:10:12.23,PascalMain,Musubi,0000,0000,0000,,You must be famished!
+Dialogue: 0,0:10:12.23,0:10:13.82,PascalMain,Musubi,0000,0000,0000,,Well? Go ahead!
+Dialogue: 0,0:10:13.82,0:10:16.53,PascalMain,Musubi,0000,0000,0000,,I'm crustylicious!
+Dialogue: 0,0:10:20.03,0:10:22.49,PascalItalics,Cool,0000,0000,0000,,What was that frightful creature?!
+Dialogue: 0,0:10:33.46,0:10:34.69,PascalItalics,Cool,0000,0000,0000,,Why?!
+Dialogue: 0,0:10:35.92,0:10:37.46,PascalItalics,Cool,0000,0000,0000,,Wait, is that one coming back?
+Dialogue: 0,0:10:37.46,0:10:39.63,Vacation,Sign,0000,0000,0000,,On vacation
+Dialogue: 0,0:10:37.46,0:10:39.63,PascalMain,Musubi,0000,0000,0000,,Yoo-hoo!
+Dialogue: 0,0:10:40.11,0:10:41.68,PascalItalics,Cool,0000,0000,0000,,"Vacation?!"
+Dialogue: 0,0:10:41.68,0:10:43.14,PascalMain,Musubi,0000,0000,0000,,Come, darling.
+Dialogue: 0,0:10:43.14,0:10:44.92,PascalMain,Musubi,0000,0000,0000,,Crustylicious!
+Dialogue: 0,0:10:44.92,0:10:46.66,PascalMain,Musubi,0000,0000,0000,,Now open wide!
+Dialogue: 0,0:10:46.66,0:10:47.80,PascalMain,Musubi,0000,0000,0000,,Ooh...
+Dialogue: 0,0:10:52.23,0:10:53.33,PascalItalics,Cool,0000,0000,0000,,It tastes—
+Dialogue: 0,0:10:54.86,0:10:56.16,PascalItalics,Cool,0000,0000,0000,,Average.
+Dialogue: 0,0:10:58.37,0:11:00.03,PascalMain,Pascal,0000,0000,0000,,To be continued!
+Dialogue: 0,0:11:20.59,0:11:25.19,PascalMain,IndianMan,0000,0000,0000,,Pose of insisting a recorder is not a weapon!
+Dialogue: 0,0:11:51.01,0:11:53.21,PascalMain,IndianMan,0000,0000,0000,,When did you stop wetting the bed?
+Dialogue: 0,0:11:53.51,0:11:54.25,PascalMain,IndianMan,0000,0000,0000,,I stopped
+Dialogue: 0,0:11:55.07,0:11:57.25,PascalMain,IndianMan,0000,0000,0000,,yesterday!
+Dialogue: 0,0:12:00.05,0:12:06.01,PascalNextEp,Preview,0000,0000,0000,,Also Known as May Sickness \NPerfect Plate\N Pascalinglish Straight Outta America
+Dialogue: 0,0:12:01.19,0:12:04.93,PascalMain,Pascal,0000,0000,0000,,Next week's class schedule on \N{\i1}100% Pascal-sensei{\i0} is as follows!
+

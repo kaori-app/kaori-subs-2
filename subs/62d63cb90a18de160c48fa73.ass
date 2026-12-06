@@ -1,0 +1,291 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: PascalMain,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: PascalItalics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Chalkboard,Open Sans Semibold,36,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,73,1
+Style: Chalkboard(right),Open Sans Semibold,33,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,27,87,280,1
+Style: PascalEpTitle,Open Sans Semibold,30,&H00FDFDFF,&H000000FF,&H00BC5D30,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,189,1
+Style: PascalNextEp,Open Sans Semibold,30,&H00FEFDFF,&H000000FF,&H00BC5D30,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,27,1
+Style: Kinoeda,Open Sans Semibold,27,&H006DEEB8,&H000000FF,&H00357F2D,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,320,13,207,1
+Style: Liberty,Open Sans Semibold,24,&H00466612,&H000000FF,&H00CCF28F,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,20,13,45,1
+Style: Kane,Open Sans Semibold,36,&H00050020,&H000000FF,&H000ED0CE,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,13,13,113,1
+Style: Steeeeeeeeeve,Open Sans Semibold,30,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,47,1
+Style: Steeeeeeeeeve2,Open Sans Semibold,30,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,20,1
+Style: Gloom,Open Sans Semibold,45,&H003A7875,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,0,0,7,87,13,24,1
+Style: 6th,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,1,2,13,13,67,1
+Style: Magnificent,Open Sans Semibold,30,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,27,27,17,1
+Style: WaterCycle,Open Sans Semibold,27,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,13,187,53,1
+Style: Clouds,Open Sans Semibold,27,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,227,13,180,1
+Style: Clouds2,Open Sans Semibold,27,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,9,13,280,113,1
+Style: Rain,Open Sans Semibold,27,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,13,207,173,1
+Style: Evaporation,Open Sans Semibold,27,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,13,227,173,1
+Style: Groundwater,Open Sans Semibold,27,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,1,133,13,53,1
+Style: Ocean,Open Sans Semibold,27,&H00FBFFFD,&H000000FF,&H008EA66B,&H00000000,0,0,0,0,100,100,0,0,1,2,0,3,13,147,113,1
+Style: ShadowPascal,Open Sans Semibold,24,&H005B5869,&H000000FF,&H00F1EEF7,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,53,13,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.42,0:00:48.33,PascalMain,Pascal,0000,0000,0000,,Hold it right there!
+Dialogue: 0,0:00:48.33,0:00:50.34,PascalMain,Pascal,0000,0000,0000,,You won't sneak into {\i1}my{\i0} class, intruder!
+Dialogue: 0,0:00:50.34,0:00:51.42,PascalMain,Pascal,0000,0000,0000,,Wait, a transfer student?
+Dialogue: 0,0:00:51.42,0:00:53.01,PascalMain,Pascal,0000,0000,0000,,Who wants to enter my class?
+Dialogue: 0,0:00:53.01,0:00:53.69,PascalMain,Pascal,0000,0000,0000,,Fine by me!
+Dialogue: 0,0:00:53.69,0:00:55.42,PascalMain,Pascal,0000,0000,0000,,If that's a challenge, I accept!
+Dialogue: 0,0:00:55.42,0:00:57.64,PascalMain,Pascal,0000,0000,0000,,Bring it on!
+Dialogue: 0,0:01:00.01,0:01:05.02,Chalkboard,Chalkboard,0000,0000,0000,,1st Period
+Dialogue: 0,0:01:00.01,0:01:05.02,Chalkboard(right),Chalkboard(right),0000,0000,0000,,Class 4-1
+Dialogue: 0,0:01:00.01,0:01:05.02,PascalEpTitle,Episode Title,0000,0000,0000,,My Name Is Transfer Student
+Dialogue: 0,0:01:00.87,0:01:03.69,PascalMain,Hayato,0000,0000,0000,,"My Name Is Transfer Student!"
+Dialogue: 0,0:01:07.65,0:01:09.44,PascalMain,Hayato,0000,0000,0000,,Where are those helicopters going?
+Dialogue: 0,0:01:10.04,0:01:11.19,PascalMain,Hayato,0000,0000,0000,,To the scene of a crime?
+Dialogue: 0,0:01:12.74,0:01:13.48,PascalMain,Hayato,0000,0000,0000,,No way.
+Dialogue: 0,0:01:14.04,0:01:15.95,PascalMain,Hayato,0000,0000,0000,,To our school?!
+Dialogue: 0,0:01:20.71,0:01:21.64,PascalMain,Chika,0000,0000,0000,,What's going on?
+Dialogue: 0,0:01:21.64,0:01:23.16,PascalMain,Chika,0000,0000,0000,,Are they filming something?
+Dialogue: 0,0:01:23.16,0:01:26.58,PascalMain,Iwata,0000,0000,0000,,Dude, I love this kinda stuff!
+Dialogue: 0,0:01:29.37,0:01:30.58,PascalMain,Chika,0000,0000,0000,,I'm scared!
+Dialogue: 0,0:01:31.63,0:01:32.38,Kinoeda,Sign,0000,0000,0000,,Kinoeda \NElementary
+Dialogue: 0,0:01:33.13,0:01:33.88,Liberty,Sign,0000,0000,0000,,Principal of Liberty
+Dialogue: 0,0:01:37.19,0:01:38.64,PascalMain,SS,0000,0000,0000,,Bravo leader reporting in.
+Dialogue: 0,0:01:38.64,0:01:39.92,PascalMain,SS,0000,0000,0000,,All clear on the ground.
+Dialogue: 0,0:01:39.92,0:01:41.91,PascalMain,SS,0000,0000,0000,,Commence school entry phase.
+Dialogue: 0,0:01:41.91,0:01:44.06,PascalMain,Hayato,0000,0000,0000,,What {\i1}is{\i0} all this?
+Dialogue: 0,0:01:47.88,0:01:50.11,PascalMain,Both,0000,0000,0000,,And why are we...
+Dialogue: 0,0:01:50.11,0:01:50.66,PascalMain,SS,0000,0000,0000,,Ten-hut!
+Dialogue: 0,0:01:50.66,0:01:52.44,PascalMain,Both,0000,0000,0000,,...lined up, too?!
+Dialogue: 0,0:01:52.44,0:01:54.32,Kane,Car,0000,0000,0000,,Kane
+Dialogue: 0,0:01:59.93,0:02:01.10,PascalMain,Hayato,0000,0000,0000,,It keeps going!
+Dialogue: 0,0:02:14.54,0:02:17.26,PascalMain,Steve,0000,0000,0000,,Good {\i1}morning{\i0}, peasants!
+Dialogue: 0,0:02:20.72,0:02:21.84,PascalMain,Hayato,0000,0000,0000,,Talk about showy!
+Dialogue: 0,0:02:22.15,0:02:23.33,PascalMain,Steve,0000,0000,0000,,Butler.
+Dialogue: 0,0:02:33.94,0:02:36.48,PascalMain,Steve,0000,0000,0000,,Yo, check me out, peasants.
+Dialogue: 0,0:02:36.82,0:02:37.82,PascalMain,Hayato,0000,0000,0000,,Who's {\i1}he{\i0}?
+Dialogue: 0,0:02:37.82,0:02:38.79,PascalMain,Chika,0000,0000,0000,,Dunno.
+Dialogue: 0,0:02:38.79,0:02:41.39,PascalMain,Chika,0000,0000,0000,,He doesn't seem like one of our students.
+Dialogue: 0,0:02:42.10,0:02:43.35,PascalMain,Steve,0000,0000,0000,,{\i1}Non, non, non{\i0}.
+Dialogue: 0,0:02:43.35,0:02:45.62,PascalMain,Steve,0000,0000,0000,,I most certainly am a student of this school.
+Dialogue: 0,0:02:46.12,0:02:48.41,PascalMain,Steve,0000,0000,0000,,Now! As of today!
+Dialogue: 0,0:02:49.36,0:02:50.92,PascalMain,Hayato,0000,0000,0000,,A transfer student?
+Dialogue: 0,0:02:51.27,0:02:52.92,PascalMain,Chika,0000,0000,0000,,Wonder what grade he's in.
+Dialogue: 0,0:02:57.55,0:03:00.09,PascalMain,Pascal,0000,0000,0000,,Good morning, Pas-class.
+Dialogue: 0,0:03:01.84,0:03:03.76,PascalMain,Hayato,0000,0000,0000,,{\i1}He's in our class?!
+Dialogue: 0,0:03:05.77,0:03:08.52,PascalMain,Hayato,0000,0000,0000,,{\i1}I cannot see this working out!
+Dialogue: 0,0:03:10.62,0:03:12.79,PascalMain,Pascal,0000,0000,0000,,{\an8}Now good chalk, you see...
+Dialogue: 0,0:03:11.48,0:03:15.36,PascalMain,Hayato,0000,0000,0000,,{\i1}However, my apprehensions were unfounded.
+Dialogue: 0,0:03:15.96,0:03:17.07,PascalMain,Hayato,0000,0000,0000,,{\i1}For I realized...
+Dialogue: 0,0:03:17.07,0:03:19.07,PascalMain,Pascal,0000,0000,0000,,{\an8}...has to write smoothly and...
+Dialogue: 0,0:03:19.07,0:03:23.07,PascalMain,Hayato,0000,0000,0000,,{\i1}...Pascal-sensei was making no move \Nto introduce the transfer student!
+Dialogue: 0,0:03:23.82,0:03:27.28,PascalMain,Steve,0000,0000,0000,,How long? How long will I be kept waiting?
+Dialogue: 0,0:03:28.54,0:03:29.26,PascalMain,Hayato,0000,0000,0000,,{\i1}Finally!
+Dialogue: 0,0:03:29.26,0:03:30.41,PascalMain,Pascal,0000,0000,0000,,You there!
+Dialogue: 0,0:03:31.54,0:03:32.88,PascalMain,Pascal,0000,0000,0000,,Security!
+Dialogue: 0,0:03:32.88,0:03:37.30,PascalMain,Pascal,0000,0000,0000,,A mean-eyed blond delinquent who looks \Nobnoxious has snuck into school!
+Dialogue: 0,0:03:37.30,0:03:38.26,PascalMain,Hayato,0000,0000,0000,,Whoa, whoa, whoa!
+Dialogue: 0,0:03:38.26,0:03:40.92,PascalMain,Hayato,0000,0000,0000,,That's a transfer student there!
+Dialogue: 0,0:03:41.39,0:03:42.93,PascalMain,Pascal,0000,0000,0000,,Oh yeah!
+Dialogue: 0,0:03:43.30,0:03:45.89,PascalMain,Pascal,0000,0000,0000,,We had a transfer student! \NIt slipped my mind.
+Dialogue: 0,0:03:45.89,0:03:47.11,PascalMain,Steve,0000,0000,0000,,Stand up!
+Dialogue: 0,0:03:47.11,0:03:48.85,PascalMain,Steve,0000,0000,0000,,Will you get off me already?!
+Dialogue: 0,0:03:53.24,0:03:56.66,PascalMain,Steve,0000,0000,0000,,Due to my father's job, \NI've traveled the world,
+Dialogue: 0,0:03:56.66,0:04:00.36,PascalMain,Steve,0000,0000,0000,,attending many international schools and \Nbecoming an elite elementary schooler.
+Dialogue: 0,0:04:00.36,0:04:01.74,PascalMain,Steve,0000,0000,0000,,My name is...
+Dialogue: 0,0:04:03.11,0:04:04.86,PascalMain,Steve,0000,0000,0000,,Kanemori Steve!
+Dialogue: 0,0:04:04.86,0:04:07.87,Steeeeeeeeeve,Chalkboard,0000,0000,0000,,Kanemori Steeeeeeeve
+Dialogue: 0,0:04:08.23,0:04:09.29,PascalMain,Steve,0000,0000,0000,,Listen!
+Dialogue: 0,0:04:09.29,0:04:10.64,PascalMain,Steve,0000,0000,0000,,And listen good.
+Dialogue: 0,0:04:10.64,0:04:13.29,PascalMain,Steve,0000,0000,0000,,You should feel lucky I joined this class!
+Dialogue: 0,0:04:13.29,0:04:15.32,PascalMain,Steve,0000,0000,0000,,Just think! You get to meet {\i1}me{\i0}!
+Dialogue: 0,0:04:15.32,0:04:17.38,PascalMain,Hayato,0000,0000,0000,,Could his head get any bigger?
+Dialogue: 0,0:04:17.38,0:04:19.14,PascalMain,Steve,0000,0000,0000,,As for you, Pascal!
+Dialogue: 0,0:04:19.14,0:04:23.03,PascalMain,Steve,0000,0000,0000,,As someone who's known many \Nprestigious A-rank instructors,
+Dialogue: 0,0:04:23.03,0:04:24.72,PascalMain,Steve,0000,0000,0000,,I give you the lowest grade,
+Dialogue: 0,0:04:24.72,0:04:26.57,PascalMain,Steve,0000,0000,0000,,E-rank!
+Dialogue: 0,0:04:28.71,0:04:30.28,PascalMain,Steve,0000,0000,0000,,To put it simply,
+Dialogue: 0,0:04:30.28,0:04:32.64,PascalMain,Steve,0000,0000,0000,,that means {\i1}I'm{\i0} the smarter one, you hear?
+Dialogue: 0,0:04:32.64,0:04:34.64,PascalMain,Steve,0000,0000,0000,,{\i1}...you hear? ...you hear?
+Dialogue: 0,0:04:34.64,0:04:35.85,PascalMain,Hayato,0000,0000,0000,,Uh-oh!
+Dialogue: 0,0:04:35.85,0:04:39.40,PascalMain,Hayato,0000,0000,0000,,That's enough to make even \NPascal-sensei lose his temper!
+Dialogue: 0,0:04:40.14,0:04:41.58,PascalMain,Hayato,0000,0000,0000,,Pascal-sensei!
+Dialogue: 0,0:04:41.58,0:04:42.69,PascalMain,Pascal,0000,0000,0000,,Steve-kun!
+Dialogue: 0,0:04:42.69,0:04:45.60,PascalMain,Pascal,0000,0000,0000,,Please make me your student!
+Dialogue: 0,0:04:46.61,0:04:53.62,Steeeeeeeeeve2,Chalkboard,0000,0000,0000,,Kanemori Steeeeeeeve
+Dialogue: 0,0:04:47.33,0:04:51.80,PascalMain,Pascal,0000,0000,0000,,As of this moment, Steve-kun \Nis now this class's teacher.
+Dialogue: 0,0:04:51.80,0:04:53.62,PascalMain,Pascal,0000,0000,0000,,Make sure you listen to him.
+Dialogue: 0,0:04:53.62,0:04:55.64,PascalMain,Iwata,0000,0000,0000,,What, just like that?
+Dialogue: 0,0:04:55.64,0:04:58.87,PascalMain,Pascal,0000,0000,0000,,It's only natural that the \Nsmartest person be teacher.
+Dialogue: 0,0:04:58.87,0:04:59.87,PascalMain,Hayato,0000,0000,0000,,Tell me you're joking!
+Dialogue: 0,0:04:59.87,0:05:02.50,PascalMain,Hayato,0000,0000,0000,,There's no way an elementary \Nschooler could be a teacher!
+Dialogue: 0,0:05:02.50,0:05:03.75,PascalMain,Steve,0000,0000,0000,,{\i1}Non, non, non.{\i0}
+Dialogue: 0,0:05:03.75,0:05:05.16,PascalMain,Chalkboard,0000,0000,0000,,It'll be no problem for me.
+Dialogue: 0,0:05:05.16,0:05:07.13,PascalMain,Hayato,0000,0000,0000,,{\i1}And don't even get me started on this guy!
+Dialogue: 0,0:05:07.40,0:05:09.01,PascalMain,Steve,0000,0000,0000,,Now sit yourself down!
+Dialogue: 0,0:05:09.01,0:05:13.31,Gloom,Sfx,0000,0000,0000,,Gloom
+Dialogue: 0,0:05:09.38,0:05:10.71,PascalMain,Hayato,0000,0000,0000,,Where did it all go wrong?
+Dialogue: 0,0:05:10.71,0:05:13.31,PascalMain,Pascal,0000,0000,0000,,Hayato-kun, this is bliss!
+Dialogue: 0,0:05:14.02,0:05:16.98,PascalMain,Pascal,0000,0000,0000,,Being a student is so wonderfully liberating!
+Dialogue: 0,0:05:16.98,0:05:19.48,PascalMain,Hayato,0000,0000,0000,,Jeez, was being a teacher {\i1}that{\i0} bad?
+Dialogue: 0,0:05:19.82,0:05:20.89,PascalMain,Steve,0000,0000,0000,,Okay!
+Dialogue: 0,0:05:20.89,0:05:22.78,PascalMain,Steve,0000,0000,0000,,You won't get away with slacking much longer.
+Dialogue: 0,0:05:23.18,0:05:26.78,PascalMain,Steve,0000,0000,0000,,Now that I'm teacher, expect \Nto be thoroughly educated!
+Dialogue: 0,0:05:27.72,0:05:29.16,PascalMain,Steve,0000,0000,0000,,All right, Pascal!
+Dialogue: 0,0:05:29.16,0:05:30.66,PascalMain,Steve,0000,0000,0000,,Solve this problem for us!
+Dialogue: 0,0:05:31.23,0:05:33.08,PascalMain,Pascal,0000,0000,0000,,I'm free!
+Dialogue: 0,0:05:33.98,0:05:35.95,PascalMain,Steve,0000,0000,0000,,Someone's had too much liberation!
+Dialogue: 0,0:05:36.38,0:05:37.23,PascalMain,Steve,0000,0000,0000,,No matter.
+Dialogue: 0,0:05:37.23,0:05:39.31,PascalMain,Steve,0000,0000,0000,,He can't escape me.
+Dialogue: 0,0:05:39.31,0:05:40.03,PascalMain,Steve,0000,0000,0000,,It's me.
+Dialogue: 0,0:05:40.03,0:05:41.96,PascalMain,Steve,0000,0000,0000,,One got away. Capture it.
+Dialogue: 0,0:05:42.26,0:05:43.99,PascalMain,Pascal,0000,0000,0000,,I'm free!
+Dialogue: 0,0:05:43.99,0:05:45.68,PascalMain,Pascal,0000,0000,0000,,So liberated!
+Dialogue: 0,0:05:45.68,0:05:46.64,PascalMain,Pascal,0000,0000,0000,,Freedo—
+Dialogue: 0,0:05:46.64,0:05:47.65,PascalMain,Pascal,0000,0000,0000,,What the hey?!
+Dialogue: 0,0:05:47.65,0:05:48.97,PascalMain,Pascal,0000,0000,0000,,Why am I in a net?!
+Dialogue: 0,0:05:48.97,0:05:50.47,PascalMain,Hayato,0000,0000,0000,,Caught in an instant!
+Dialogue: 0,0:05:50.47,0:05:52.17,PascalMain,Pascal,0000,0000,0000,,Let me out!
+Dialogue: 0,0:05:52.17,0:05:53.13,PascalMain,Steve,0000,0000,0000,,Impressed?
+Dialogue: 0,0:05:53.13,0:05:56.85,PascalMain,Steve,0000,0000,0000,,Our renowned Kanemori Group has \Nover ten thousand elite employees.
+Dialogue: 0,0:05:57.27,0:05:59.85,PascalMain,Steve,0000,0000,0000,,My name is Kanemori Steve!
+Dialogue: 0,0:06:00.74,0:06:03.97,PascalMain,Steve,0000,0000,0000,,He who kind-heartedly recaptures \Nfugitives without a single scratch!
+Dialogue: 0,0:06:03.97,0:06:05.73,PascalMain,Steve,0000,0000,0000,,My name is...
+Dialogue: 0,0:06:05.73,0:06:07.49,PascalMain,Steve,0000,0000,0000,,Kanemori Steve!
+Dialogue: 0,0:06:07.91,0:06:09.86,PascalMain,Steve,0000,0000,0000,,My name is...
+Dialogue: 0,0:06:09.86,0:06:11.74,PascalMain,Steve,0000,0000,0000,,Kanemori Steve!
+Dialogue: 0,0:06:11.74,0:06:14.12,PascalMain,Hayato,0000,0000,0000,,I think we all know your name by now!
+Dialogue: 0,0:06:14.12,0:06:15.23,PascalMain,Steve,0000,0000,0000,,Listen!
+Dialogue: 0,0:06:15.23,0:06:16.87,PascalMain,Steve,0000,0000,0000,,Playtime is over!
+Dialogue: 0,0:06:16.87,0:06:19.37,PascalMain,Steve,0000,0000,0000,,You don't get to say "no" in {\i1}my{\i0} class.
+Dialogue: 0,0:06:31.39,0:06:32.89,6th,Text,0000,0000,0000,,{\fad(1,500)}6th period
+Dialogue: 0,0:06:32.40,0:06:46.90,Magnificent,Chalkboard,0000,0000,0000,,{\fad(500,1)}Magnificent! Thank you!! Kanemori Steve-sensei
+Dialogue: 0,0:06:33.22,0:06:34.02,PascalMain,Steve,0000,0000,0000,,Great!
+Dialogue: 0,0:06:34.02,0:06:35.48,PascalMain,Steve,0000,0000,0000,,I impress even myself!
+Dialogue: 0,0:06:35.48,0:06:38.06,PascalMain,Steve,0000,0000,0000,,In just a few classes, \NI've raised all your levels!
+Dialogue: 0,0:06:38.06,0:06:39.59,PascalMain,Steve,0000,0000,0000,,Especially you, Pascal!
+Dialogue: 0,0:06:39.59,0:06:42.40,PascalMain,Steve,0000,0000,0000,,You've learned so much by following my lead.
+Dialogue: 0,0:06:42.40,0:06:45.30,PascalMain,Steve,0000,0000,0000,,There's nothing left for me to teach you.
+Dialogue: 0,0:06:45.30,0:06:46.90,PascalMain,Pascal,0000,0000,0000,,Yes! Thank you so much!
+Dialogue: 0,0:06:47.16,0:06:51.41,PascalMain,Hayato,0000,0000,0000,,{\i1}True, Pascal-sensei sure was attentive \Nduring Steve-kun's lessons...
+Dialogue: 0,0:06:51.82,0:06:54.34,PascalMain,Hayato,0000,0000,0000,,But aren't you following his lead {\i1}too{\i0} much?!
+Dialogue: 0,0:06:53.08,0:06:54.34,PascalMain,Steve,0000,0000,0000,,{\an8}What's your name?
+Dialogue: 0,0:06:54.34,0:06:55.66,PascalMain,Pascal,0000,0000,0000,,{\an8}Your friend.
+Dialogue: 0,0:06:55.66,0:06:58.66,PascalMain,Hayato,0000,0000,0000,,Pascal-sensei! Come to your senses!
+Dialogue: 0,0:07:01.08,0:07:05.72,PascalMain,Pascal,0000,0000,0000,,Phew, I came that close to starting \Na new life as Kanemori Pascal.
+Dialogue: 0,0:07:05.72,0:07:08.34,PascalMain,Steve,0000,0000,0000,,It's not my fault you're a copycat!
+Dialogue: 0,0:07:08.34,0:07:09.88,PascalMain,Pascal,0000,0000,0000,,Steve-kun!
+Dialogue: 0,0:07:09.88,0:07:11.88,PascalMain,Pascal,0000,0000,0000,,Clearly you're not ready to be a teacher!
+Dialogue: 0,0:07:11.88,0:07:14.90,PascalMain,Pascal,0000,0000,0000,,Not as long as you're leading \Npeople's lives astray!
+Dialogue: 0,0:07:14.90,0:07:15.35,PascalMain,Steve,0000,0000,0000,,Excuse me?
+Dialogue: 0,0:07:15.63,0:07:18.51,PascalMain,Pascal,0000,0000,0000,,Educating people is a very difficult task.
+Dialogue: 0,0:07:18.51,0:07:19.62,PascalMain,Pascal,0000,0000,0000,,Want proof?
+Dialogue: 0,0:07:19.62,0:07:21.81,PascalMain,Pascal,0000,0000,0000,,Let me show you a {\i1}real{\i0} lesson!
+Dialogue: 0,0:07:22.33,0:07:24.81,PascalMain,Hayato,0000,0000,0000,,{\i1}We're finally going to see \NSensei put forth his best!
+Dialogue: 0,0:07:24.81,0:07:27.32,WaterCycle,Chalkboard,0000,0000,0000,,The Water Cycle
+Dialogue: 0,0:07:24.81,0:07:27.32,Clouds,Chalkboard,0000,0000,0000,,Clouds
+Dialogue: 0,0:07:24.81,0:07:27.32,Clouds2,Chalkboard,0000,0000,0000,,Clouds
+Dialogue: 0,0:07:24.81,0:07:27.32,Rain,Chalkboard,0000,0000,0000,,River
+Dialogue: 0,0:07:24.81,0:07:27.32,Evaporation,Chalkboard,0000,0000,0000,,Evaporation
+Dialogue: 0,0:07:24.81,0:07:27.32,Groundwater,Chalkboard,0000,0000,0000,,Groundwater
+Dialogue: 0,0:07:24.81,0:07:27.32,Ocean,Chalkboard,0000,0000,0000,,Ocean
+Dialogue: 0,0:07:27.75,0:07:28.95,PascalMain,Steve,0000,0000,0000,,Oh, my God!
+Dialogue: 0,0:07:28.95,0:07:30.76,PascalMain,Steve,0000,0000,0000,,I've never seen such a well-taught lesson!
+Dialogue: 0,0:07:30.76,0:07:33.18,PascalMain,Hayato,0000,0000,0000,,This lesson's the real deal, all right!
+Dialogue: 0,0:07:33.18,0:07:33.82,PascalMain,Chika,0000,0000,0000,,But...
+Dialogue: 0,0:07:34.29,0:07:36.49,PascalMain,Hayato,0000,0000,0000,,...this is the class next door!
+Dialogue: 0,0:07:36.49,0:07:38.99,PascalMain,Pascal,0000,0000,0000,,Now look very closely, class.
+Dialogue: 0,0:07:39.75,0:07:41.83,PascalMain,Noguchi,0000,0000,0000,,{\an8}Rain falls on the mountains
+Dialogue: 0,0:07:39.75,0:07:44.02,PascalMain,Pascal,0000,0000,0000,,Noguchi-sensei's passion for the real \Ndeal extends to more than his lessons!
+Dialogue: 0,0:07:41.83,0:07:44.02,PascalMain,Noguchi,0000,0000,0000,,{\an8}and becomes groundwater...
+Dialogue: 0,0:07:44.02,0:07:44.79,PascalMain,Noguchi,0000,0000,0000,,Whoops.
+Dialogue: 0,0:07:44.79,0:07:45.70,PascalMain,Noguchi,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:07:44.79,0:07:46.92,PascalMain,Pascal,0000,0000,0000,,Pay attention to his head!
+Dialogue: 0,0:07:46.92,0:07:48.20,PascalMain,Hayato,0000,0000,0000,,His head?
+Dialogue: 0,0:07:49.36,0:07:50.92,PascalMain,Hayato,0000,0000,0000,,A-A toupée?!
+Dialogue: 0,0:07:51.24,0:07:53.34,PascalMain,Pascal,0000,0000,0000,,That toupée is the real deal, all right.
+Dialogue: 0,0:07:53.34,0:07:55.43,PascalMain,Hayato,0000,0000,0000,,There's nothing "real" about a toupée!
+Dialogue: 0,0:07:55.92,0:07:57.70,PascalMain,Steve,0000,0000,0000,,I've had enough of this.
+Dialogue: 0,0:07:57.70,0:08:00.39,PascalMain,Steve,0000,0000,0000,,I can't transfer into a \Nclass as loony as this one!
+Dialogue: 0,0:08:00.39,0:08:01.43,PascalMain,Steve,0000,0000,0000,,I'm going home!
+Dialogue: 0,0:08:01.43,0:08:04.28,PascalMain,Steve,0000,0000,0000,,Goodbye to this school, forever!
+Dialogue: 0,0:08:04.28,0:08:05.94,PascalMain,Hayato,0000,0000,0000,,P-Pascal-sensei...
+Dialogue: 0,0:08:05.94,0:08:07.56,PascalMain,Pascal,0000,0000,0000,,You pass.
+Dialogue: 0,0:08:09.29,0:08:10.36,PascalMain,Steve,0000,0000,0000,,I pass?
+Dialogue: 0,0:08:10.36,0:08:15.82,PascalMain,Pascal,0000,0000,0000,,You see, today was a test to see \Nif you were fit for my class.
+Dialogue: 0,0:08:16.17,0:08:17.37,PascalMain,Steve,0000,0000,0000,,Are you serious?
+Dialogue: 0,0:08:17.70,0:08:21.31,PascalMain,Pascal,0000,0000,0000,,Transfer students can have trouble \Nfitting in with the class.
+Dialogue: 0,0:08:21.31,0:08:25.46,PascalMain,Pascal,0000,0000,0000,,So I stirred up some chaos \Nto see how you'd react.
+Dialogue: 0,0:08:27.35,0:08:28.83,PascalMain,Hayato,0000,0000,0000,,{\i1}Pascal-sensei!
+Dialogue: 0,0:08:28.83,0:08:31.42,PascalMain,Chika,0000,0000,0000,,{\i1}Looking out for your students, all along.
+Dialogue: 0,0:08:31.42,0:08:33.16,PascalMain,Pascal,0000,0000,0000,,Let's make it official!
+Dialogue: 0,0:08:33.16,0:08:35.43,PascalMain,Pascal,0000,0000,0000,,Welcome to class 4-1,
+Dialogue: 0,0:08:35.43,0:08:36.59,PascalMain,Pascal,0000,0000,0000,,Kitano Yuusuke-kun!
+Dialogue: 0,0:08:37.45,0:08:38.45,PascalMain,Yuu,0000,0000,0000,,Thanks.
+Dialogue: 0,0:08:38.45,0:08:39.60,PascalMain,All,0000,0000,0000,,Who?!
+Dialogue: 0,0:08:39.94,0:08:41.73,PascalMain,Yuu,0000,0000,0000,,Nice to meet you.
+Dialogue: 0,0:08:41.73,0:08:43.60,PascalMain,Pascal,0000,0000,0000,,Be nice to your new classmate!
+Dialogue: 0,0:08:43.60,0:08:45.96,PascalMain,Pascal,0000,0000,0000,,Oh, you failed, by the way,
+Dialogue: 0,0:08:45.96,0:08:47.35,PascalMain,Pascal,0000,0000,0000,,Kanenuma Wafers-kun.
+Dialogue: 0,0:08:49.03,0:08:50.79,PascalMain,Steve,0000,0000,0000,,M-My name is...
+Dialogue: 0,0:08:50.79,0:08:52.32,PascalMain,Steve,0000,0000,0000,,Kanemori Ste...
+Dialogue: 0,0:08:53.32,0:08:56.82,Chalkboard,Chalkboard,0000,0000,0000,,2nd Period
+Dialogue: 0,0:08:53.32,0:08:56.82,Chalkboard(right),Chalkboard(right),0000,0000,0000,,Class 4-1
+Dialogue: 0,0:08:53.32,0:08:56.82,PascalEpTitle,Episode Title,0000,0000,0000,,Perfect Plate
+Dialogue: 0,0:08:54.21,0:08:56.10,PascalMain,Demon,0000,0000,0000,,"Perfect Plate."
+Dialogue: 0,0:08:58.14,0:09:00.35,PascalMain,Narrator,0000,0000,0000,,This is Pascaworld.
+Dialogue: 0,0:09:00.35,0:09:05.22,PascalMain,Narrator,0000,0000,0000,,Here in this land of heroes, \Nthe specter of war is looming.
+Dialogue: 0,0:09:07.10,0:09:11.28,PascalMain,Narrator,0000,0000,0000,,And now, the lieutenant of Underworld \NKing Pascal, Demon Pascal,
+Dialogue: 0,0:09:11.28,0:09:15.80,PascalMain,Narrator,0000,0000,0000,,is finally launching his attack \Non the continent of Eupasca!
+Dialogue: 0,0:09:20.77,0:09:24.15,PascalMain,Demon,0000,0000,0000,,No one can stop me now!
+Dialogue: 0,0:09:24.15,0:09:26.55,PascalMain,Demon,0000,0000,0000,,My power flows from the \Nvery core of my being!
+Dialogue: 0,0:09:26.55,0:09:31.77,PascalMain,Demon,0000,0000,0000,,Indeed! This is the true \Nform of Demon Pascal!
+Dialogue: 0,0:09:34.87,0:09:36.43,PascalMain,Friends,0000,0000,0000,,Man, can you believe it?
+Dialogue: 0,0:09:36.43,0:09:38.55,PascalMain,Friends,0000,0000,0000,,Ol' Demon here's a working man now!
+Dialogue: 0,0:09:38.55,0:09:40.18,PascalMain,Friends,0000,0000,0000,,Of all of us, you've changed the most.
+Dialogue: 0,0:09:40.18,0:09:41.29,PascalMain,Friends,0000,0000,0000,,Totally.
+Dialogue: 0,0:09:41.29,0:09:42.60,PascalMain,Demon,0000,0000,0000,,Ya think so?
+Dialogue: 0,0:09:42.60,0:09:44.40,PascalMain,Demon,0000,0000,0000,,Well, work does that.
+Dialogue: 0,0:09:44.40,0:09:47.12,PascalMain,Demon,0000,0000,0000,,Gotta make yourself look bigger, y'know?
+Dialogue: 0,0:09:47.12,0:09:51.03,PascalMain,Friends,0000,0000,0000,,Like gosh, you were such an \Nemo in elementary school.
+Dialogue: 0,0:09:51.03,0:09:52.34,PascalMain,Friends,0000,0000,0000,,No kidding!
+Dialogue: 0,0:09:52.34,0:09:54.47,PascalMain,Friends,0000,0000,0000,,Always alone in the corner of the classroom.
+Dialogue: 0,0:09:54.47,0:09:57.02,PascalMain,Friends,0000,0000,0000,,About your only friends were pill bugs!
+Dialogue: 0,0:09:58.01,0:09:59.67,PascalMain,Friends,0000,0000,0000,,Right, right!
+Dialogue: 0,0:09:59.67,0:10:01.93,PascalMain,Friends,0000,0000,0000,,You rolled those critters around all day.
+Dialogue: 0,0:10:02.70,0:10:05.36,PascalMain,Friends,0000,0000,0000,,Didn't you name them, too? The pill bugs?
+Dialogue: 0,0:10:05.36,0:10:09.40,PascalMain,Friends,0000,0000,0000,,Yeah, "Pilly," "Buggy," and "Bugs!"
+Dialogue: 0,0:10:09.40,0:10:12.22,PascalMain,Friends,0000,0000,0000,,Good thing you don't have kids!
+Dialogue: 0,0:10:13.44,0:10:14.53,PascalMain,Friends,0000,0000,0000,,Oh yeah!
+Dialogue: 0,0:10:14.53,0:10:15.94,PascalMain,Friends,0000,0000,0000,,Look what I brought!
+Dialogue: 0,0:10:15.94,0:10:18.72,PascalMain,Friends,0000,0000,0000,,There it is! The old yearbook!
+Dialogue: 0,0:10:18.72,0:10:19.70,PascalMain,Demon,0000,0000,0000,,What, again?
+Dialogue: 0,0:10:19.70,0:10:24.20,ShadowPascal,Text,0000,0000,0000,,Shadow Pascal
+Dialogue: 0,0:10:20.34,0:10:22.56,PascalMain,Friends,0000,0000,0000,,Behold! The friend of pill bugs,
+Dialogue: 0,0:10:22.56,0:10:24.20,PascalMain,Friends,0000,0000,0000,,Demon in his youth!
+Dialogue: 0,0:10:24.20,0:10:25.10,PascalMain,Friends,0000,0000,0000,,There he is!
+Dialogue: 0,0:10:25.10,0:10:28.34,PascalMain,Friends,0000,0000,0000,,Back in the day, you were "Shadow Pascal!"
+Dialogue: 0,0:10:29.77,0:10:31.12,PascalMain,Demon,0000,0000,0000,,Lay off, guys.
+Dialogue: 0,0:10:31.96,0:10:35.79,PascalMain,Demon,0000,0000,0000,,Look, I know I was an emo loner back then.
+Dialogue: 0,0:10:35.79,0:10:40.13,PascalMain,Demon,0000,0000,0000,,And I notice you bring that \Nyearbook every time we meet!
+Dialogue: 0,0:10:40.13,0:10:42.80,PascalMain,Demon,0000,0000,0000,,You're gonna push me too far one day!
+Dialogue: 0,0:10:43.32,0:10:44.30,PascalMain,Friends,0000,0000,0000,,There it is!
+Dialogue: 0,0:10:44.30,0:10:45.77,PascalMain,Friends,0000,0000,0000,,The Angry Demon Show!
+Dialogue: 0,0:10:45.77,0:10:47.02,PascalMain,Demon,0000,0000,0000,,I'm warning you!
+Dialogue: 0,0:10:47.02,0:10:50.14,PascalMain,Hero,0000,0000,0000,,Give me a break. Will that table shut up?
+Dialogue: 0,0:10:50.77,0:10:54.28,PascalMain,Narrator,0000,0000,0000,,Alas, is this truly just \Nsport between friends?
+Dialogue: 0,0:10:54.28,0:10:56.39,PascalMain,Narrator,0000,0000,0000,,For grown-ups, isolation runs deep.
+Dialogue: 0,0:10:56.39,0:10:58.15,PascalMain,Hayato,0000,0000,0000,,Just call it a night already.
+Dialogue: 0,0:10:58.52,0:11:00.03,PascalMain,Pascal,0000,0000,0000,,To be continued!
+Dialogue: 0,0:11:20.58,0:11:26.10,PascalMain,IndianMan,0000,0000,0000,,Pose of consternation after \Nforgetting your gym clothes!
+Dialogue: 0,0:11:50.91,0:11:53.42,PascalMain,IndianMan,0000,0000,0000,,I'll bet you think I like curry!
+Dialogue: 0,0:11:53.72,0:11:55.30,PascalMain,IndianMan,0000,0000,0000,,As a matter of fact, I don't
+Dialogue: 0,0:11:55.30,0:11:57.25,PascalMain,IndianMan,0000,0000,0000,,even eat it!
+Dialogue: 0,0:12:00.05,0:12:06.01,PascalNextEp,Preview,0000,0000,0000,,Legendary Delinquent, Tachibana Hikaru \NPerfect Plate \NKitano Yuusuke-kun's Code Lesson
+Dialogue: 0,0:12:01.21,0:12:04.80,PascalMain,Pascal,0000,0000,0000,,Next week's class schedule on \N{\i1}100% Pascal-sensei{\i0} is as follows!
+
