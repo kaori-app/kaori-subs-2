@@ -1,0 +1,232 @@
+[Script Info]
+Title: [Headpatter] Armored Trooper VOTOMS - S04E03
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default - Phantom,Gandhi Sans,60,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,100,100,20,1
+Style: Signs1,Arial Narrow,165,&H001E00BA,&H000000FF,&H00000000,&H88000000,0,0,0,0,100,100,0,0,1,0,3.375,2,15,15,15,1
+Style: OP-eng,Surface,75,&H00FFFFFF,&H000000FF,&H00040428,&H70000000,0,0,0,0,100,100,0,0,1,3,3,2,45,45,60,1
+Style: OP-roma,Surface,75,&H00FFFFFF,&H000000FF,&H00040428,&H70000000,0,0,0,0,100,100,0,0,1,3,3,8,45,45,60,1
+Style: Signs2,Arial Narrow,45,&H001E00BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: Signs3,Arial Narrow,90,&H001E00BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: Signs4,Godzilla,75,&H001E03C2,&H000000FF,&H00C9DCEF,&H00000000,0,0,0,0,100,100,0,0,1,2.25,0,2,15,15,15,1
+Style: ED-eng,Surface,75,&H00FFFFFF,&H000000FF,&H00280409,&H70000000,0,0,0,0,100,100,0,0,1,3,3,1,45,45,60,1
+Style: ED-roma,Surface,75,&H00FFFFFF,&H000000FF,&H00280409,&H70000000,0,0,0,0,100,100,0,0,1,3,3,9,45,45,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.66,0:00:09.04,Default - Phantom,,0,0,0,,Chirico Cuvie. This man is the biggest mystery of the Astragius Galaxy.
+Dialogue: 0,0:00:09.04,0:00:14.63,Default - Phantom,,0,0,0,,Even Wiseman, once a god whose existence reigned over a history of three thousand years,
+Dialogue: 0,0:00:14.65,0:00:16.55,Default - Phantom,,0,0,0,,was not able to dominate him.
+Dialogue: 0,0:00:16.72,0:00:19.14,OP-eng,,0,0,0,,{\fad(200,0)\blur3}On I go, searching for
+Dialogue: 0,0:00:16.72,0:00:19.14,OP-roma,,0,0,0,,{\fad(200,0)\blur3}nusumareta kako wo
+Dialogue: 0,0:00:16.76,0:00:23.77,Signs2,,0,0,0,,{\pos(469.5,315)}Armored Trooper
+Dialogue: 0,0:00:16.76,0:00:23.77,Signs3,,0,0,0,,{\pos(861,418.5)}VOTOMS
+Dialogue: 0,0:00:16.76,0:00:23.77,Signs4,,0,0,0,,{\pos(906,876)}Phantom Arc
+Dialogue: 0,0:00:19.14,0:00:22.56,OP-eng,,0,0,0,,{\fad(0,280)\blur3}the past that was stolen from me.
+Dialogue: 0,0:00:19.14,0:00:22.56,OP-roma,,0,0,0,,{\fad(0,280)\blur3}sagashitsuzukete
+Dialogue: 0,0:00:23.60,0:00:25.56,OP-eng,,0,0,0,,{\fad(200,0)\blur3}Wandering on through
+Dialogue: 0,0:00:23.60,0:00:25.56,OP-roma,,0,0,0,,{\fad(200,0)\blur3}ore wa samayou
+Dialogue: 0,0:00:25.56,0:00:29.06,OP-eng,,0,0,0,,{\fad(0,280)\blur3}this city, so strange to see.
+Dialogue: 0,0:00:25.56,0:00:29.06,OP-roma,,0,0,0,,{\fad(0,280)\blur3}mishiranu machi wo
+Dialogue: 0,0:00:29.52,0:00:34.49,OP-eng,,0,0,0,,{\fad(200,0)\blur3}Choked by the scent of flames that seems to
+Dialogue: 0,0:00:29.52,0:00:34.49,OP-roma,,0,0,0,,{\fad(200,0)\blur3}honoo no nioi shimitsuite
+Dialogue: 0,0:00:34.49,0:00:35.86,OP-eng,,0,0,0,,{\fad(0,240)\blur3}cling to me.
+Dialogue: 0,0:00:34.49,0:00:35.86,OP-roma,,0,0,0,,{\fad(0,240)\blur3}museru
+Dialogue: 0,0:00:36.28,0:00:39.83,OP-eng,,0,0,0,,{\blur3}Didn't we both say our goodbyes
+Dialogue: 0,0:00:36.28,0:00:39.83,OP-roma,,0,0,0,,{\blur3}sayonara wa itta hazu da
+Dialogue: 0,0:00:39.83,0:00:42.79,OP-eng,,0,0,0,,{\blur3}and go our separate ways?
+Dialogue: 0,0:00:39.83,0:00:42.79,OP-roma,,0,0,0,,{\blur3}wakareta hazu sa
+Dialogue: 0,0:00:42.79,0:00:46.17,OP-eng,,0,0,0,,{\blur3}When you see the face of Hell,
+Dialogue: 0,0:00:42.79,0:00:46.17,OP-roma,,0,0,0,,{\blur3}jigoku wo mireba
+Dialogue: 0,0:00:46.17,0:00:49.79,OP-eng,,0,0,0,,{\blur3}it will squeeze your heart dry.
+Dialogue: 0,0:00:46.17,0:00:49.79,OP-roma,,0,0,0,,{\blur3}kokoro ga kawaku
+Dialogue: 0,0:00:49.79,0:00:55.51,OP-eng,,0,0,0,,{\fad(0,320)\blur3}Fighting on seems so pointless now.
+Dialogue: 0,0:00:49.79,0:00:55.51,OP-roma,,0,0,0,,{\fad(0,320)\blur3}tatakai wa akita no sa
+Dialogue: 0,0:00:56.55,0:01:00.10,OP-eng,,0,0,0,,{\blur3}If this must be my fate,
+Dialogue: 0,0:00:56.55,0:01:00.10,OP-roma,,0,0,0,,{\blur3}sadame to areba
+Dialogue: 0,0:01:00.10,0:01:03.43,OP-eng,,0,0,0,,{\blur3}then I'll make up my mind now.
+Dialogue: 0,0:01:00.10,0:01:03.43,OP-roma,,0,0,0,,{\blur3}kokoro wo kimeru
+Dialogue: 0,0:01:03.43,0:01:08.31,OP-eng,,0,0,0,,{\blur3}So, please, won't you just leave me be
+Dialogue: 0,0:01:03.43,0:01:08.31,OP-roma,,0,0,0,,{\blur3}sottoshite oite kure
+Dialogue: 0,0:01:08.31,0:01:10.31,OP-eng,,0,0,0,,{\blur3}for another day?
+Dialogue: 0,0:01:08.31,0:01:10.31,OP-roma,,0,0,0,,{\blur3}ashita ni
+Dialogue: 0,0:01:10.31,0:01:17.95,OP-eng,,0,0,0,,{\fad(0,850)\blur3}Oh, will tomorrow hold something new to see?
+Dialogue: 0,0:01:10.31,0:01:17.95,OP-roma,,0,0,0,,{\fad(0,850)\blur3}aa tsunagaru kyou gurai
+Dialogue: 2,0:01:17.88,0:01:20.52,Default - Phantom,Narrator,0,0,0,,There are quite a few words to describe this man.
+Dialogue: 0,0:01:20.53,0:01:23.87,Default - Phantom,Narrator,0,0,0,,A born Perfect Soldier. Immortal mutation.
+Dialogue: 0,0:01:23.87,0:01:25.45,Default - Phantom,Narrator,0,0,0,,Untouchable One.
+Dialogue: 0,0:01:25.45,0:01:30.08,Default - Phantom,Narrator,0,0,0,,All are true, and all are untrue at the same time.
+Dialogue: 0,0:02:14.09,0:02:15.46,Default - Phantom,Narrator,0,0,0,,Hey, Zophie!
+Dialogue: 0,0:02:15.75,0:02:19.68,Default - Phantom,Narrator,0,0,0,,Maybe it's because there's a young guy around,\Nbut you've been looking prettier lately.
+Dialogue: 0,0:02:21.72,0:02:24.72,Default - Phantom,Narrator,0,0,0,,Stupid old man! What a stupid thing to say!
+Dialogue: 0,0:02:26.89,0:02:31.10,Default - Phantom,Narrator,0,0,0,,Whatever helps you stay alive longer.
+Dialogue: 0,0:02:31.10,0:02:33.15,Default - Phantom,Narrator,0,0,0,,Is the youngster on-site?
+Dialogue: 0,0:02:34.31,0:02:38.74,Default - Phantom,Narrator,0,0,0,,That guy's a pretty hard worker, though.
+Dialogue: 0,0:02:39.15,0:02:40.90,Default - Phantom,Narrator,0,0,0,,How many months has he been here now?
+Dialogue: 0,0:02:40.90,0:02:43.78,Default - Phantom,Narrator,0,0,0,,It's been three months since he wandered here.
+Dialogue: 0,0:02:43.78,0:02:49.16,Default - Phantom,Narrator,0,0,0,,You just need an able body to work anywhere. He's a fine example of that.
+Dialogue: 0,0:02:49.17,0:02:50.91,Default - Phantom,Narrator,0,0,0,,What's his name?
+Dialogue: 0,0:02:50.91,0:02:51.75,Default - Phantom,Narrator,0,0,0,,Who knows.
+Dialogue: 0,0:02:51.75,0:02:56.50,Default - Phantom,Narrator,0,0,0,,He doesn't introduce himself, so I don't ask.\NHe must have his reasons.
+Dialogue: 0,0:02:56.50,0:03:02.58,Default - Phantom,Narrator,0,0,0,,He's not your son, so he may end up just wandering away.
+Dialogue: 0,0:03:02.58,0:03:06.00,Default - Phantom,Narrator,0,0,0,,You need to start thinking about retirement too.
+Dialogue: 0,0:03:06.00,0:03:08.08,Default - Phantom,Narrator,0,0,0,,That again?
+Dialogue: 0,0:03:08.08,0:03:11.02,Default - Phantom,Narrator,0,0,0,,Where should I retire to at my age?
+Dialogue: 0,0:03:13.10,0:03:15.36,Default - Phantom,Narrator,0,0,0,,And you're losing your sight, too...
+Dialogue: 0,0:03:16.73,0:03:20.78,Default - Phantom,Narrator,0,0,0,,That's right! Who's going to take care of an old lady like that?!
+Dialogue: 0,0:03:20.78,0:03:25.42,Default - Phantom,Narrator,0,0,0,,This is my home, even if all it has is sand and scrap metal!
+Dialogue: 0,0:03:25.42,0:03:28.21,Default - Phantom,Narrator,0,0,0,,The air's gotten better than it used to be,
+Dialogue: 0,0:03:28.21,0:03:31.25,Default - Phantom,Narrator,0,0,0,,and we don't need to wear masks anymore either.
+Dialogue: 0,0:03:31.94,0:03:33.70,Default - Phantom,Narrator,0,0,0,,I know how to survive here at this age.
+Dialogue: 0,0:03:33.70,0:03:38.00,Default - Phantom,Narrator,0,0,0,,As long as I can move my body, I can handle myself!
+Dialogue: 0,0:03:41.56,0:03:42.93,Default - Phantom,Narrator,0,0,0,,Just leave me alone.
+Dialogue: 0,0:03:42.93,0:03:46.48,Default - Phantom,Narrator,0,0,0,,What an unlovable old woman...
+Dialogue: 0,0:03:46.48,0:03:48.49,Default - Phantom,Narrator,0,0,0,,I was concerned about you, that's all.
+Dialogue: 0,0:03:48.49,0:03:50.47,Default - Phantom,Narrator,0,0,0,,Keep your nose out of it!
+Dialogue: 0,0:03:50.47,0:03:54.69,Default - Phantom,Narrator,0,0,0,,I get it. You want to be with me!
+Dialogue: 0,0:03:56.32,0:03:58.44,Default - Phantom,Narrator,0,0,0,,You jerk! Do whatever you want!
+Dialogue: 0,0:04:02.03,0:04:07.25,Signs1,text,0,0,0,,{\be2\fad(1400,1800)\pos(1470,817.5)}Sunsa
+Dialogue: 0,0:05:12.40,0:05:14.56,Default - Phantom,text,0,0,0,,You must be hungry.
+Dialogue: 0,0:05:18.08,0:05:23.57,Default - Phantom,text,0,0,0,,It's such a big help that you start so early.
+Dialogue: 0,0:05:24.63,0:05:25.82,Default - Phantom,text,0,0,0,,Eat up.
+Dialogue: 0,0:05:26.38,0:05:31.83,Default - Phantom,text,0,0,0,,You must be sick of being fed the same thing every day, though.
+Dialogue: 0,0:05:38.76,0:05:43.71,Default - Phantom,text,0,0,0,,Is it good? Is it bad? You never say anything.
+Dialogue: 0,0:05:46.85,0:05:48.22,Default - Phantom,text,0,0,0,,It's not bad.
+Dialogue: 0,0:05:55.37,0:05:57.56,Default - Phantom,text,0,0,0,,I'm full. It was good.
+Dialogue: 0,0:05:58.00,0:06:00.06,Default - Phantom,text,0,0,0,,Thanks.
+Dialogue: 0,0:06:00.06,0:06:05.40,Default - Phantom,text,0,0,0,,Ever since you came here, this old lady's been able to take it easy.
+Dialogue: 0,0:06:10.33,0:06:15.95,Default - Phantom,text,0,0,0,,Young man. Can you tell me your name now?
+Dialogue: 0,0:06:37.64,0:06:39.02,Default - Phantom,text,0,0,0,,I see.
+Dialogue: 0,0:06:39.02,0:06:42.15,Default - Phantom,text,0,0,0,,He can't just yet.
+Dialogue: 0,0:06:56.36,0:06:59.16,Default - Phantom,text,0,0,0,,I guess I can wash that young man's clothes while I'm at it.
+Dialogue: 0,0:08:14.31,0:08:17.31,Default - Phantom,text,0,0,0,,The quality of that motor case today was good.
+Dialogue: 0,0:08:17.31,0:08:18.74,Default - Phantom,text,0,0,0,,We can get a good price for that.
+Dialogue: 0,0:08:19.46,0:08:21.85,Default - Phantom,text,0,0,0,,You really work hard.
+Dialogue: 0,0:08:21.85,0:08:23.78,Default - Phantom,text,0,0,0,,Thanks for your work today.
+Dialogue: 0,0:08:23.78,0:08:24.75,Default - Phantom,text,0,0,0,,It was nothing.
+Dialogue: 0,0:11:16.63,0:11:17.70,Default - Phantom,text,0,0,0,,Are you hurt?
+Dialogue: 0,0:11:19.32,0:11:20.72,Default - Phantom,text,0,0,0,,Young man!
+Dialogue: 0,0:11:20.72,0:11:21.72,Default - Phantom,text,0,0,0,,Is that you?!
+Dialogue: 0,0:11:22.38,0:11:23.57,Default - Phantom,text,0,0,0,,I'm right here.
+Dialogue: 0,0:11:26.94,0:11:28.38,Default - Phantom,text,0,0,0,,You're safe!
+Dialogue: 0,0:11:28.95,0:11:31.18,Default - Phantom,text,0,0,0,,I thought I was dead.
+Dialogue: 0,0:11:31.70,0:11:33.81,Default - Phantom,text,0,0,0,,They attacked out of nowhere!
+Dialogue: 0,0:11:33.81,0:11:37.69,Default - Phantom,text,0,0,0,,Who the hell were they? They left the place such a wreck!
+Dialogue: 0,0:11:37.69,0:11:40.69,Default - Phantom,text,0,0,0,,It seemed like they were after me.
+Dialogue: 0,0:12:05.35,0:12:08.45,Default - Phantom,text,0,0,0,,There's no mistake. There were three ATs.
+Dialogue: 0,0:12:09.97,0:12:12.35,Default - Phantom,text,0,0,0,,In any case, let's leave this place.
+Dialogue: 0,0:12:13.39,0:12:15.10,Default - Phantom,text,0,0,0,,I'm not going.
+Dialogue: 0,0:12:15.10,0:12:16.81,Default - Phantom,text,0,0,0,,You can't live here any longer.
+Dialogue: 0,0:12:16.81,0:12:19.36,Default - Phantom,text,0,0,0,,The water and food have been blown up.
+Dialogue: 0,0:12:21.91,0:12:24.36,Default - Phantom,text,0,0,0,,So, you're an AT rider.
+Dialogue: 0,0:12:24.36,0:12:28.37,Default - Phantom,text,0,0,0,,I hate AT riders so much that it gives me the shakes.
+Dialogue: 0,0:12:30.14,0:12:31.62,Default - Phantom,text,0,0,0,,I won't ride one.
+Dialogue: 0,0:12:33.37,0:12:36.15,Default - Phantom,text,0,0,0,,I'm going to stay here.
+Dialogue: 0,0:12:36.15,0:12:39.60,Default - Phantom,text,0,0,0,,If I go with you, then I'll just get in your way.
+Dialogue: 0,0:12:39.60,0:12:41.88,Default - Phantom,text,0,0,0,,Forget about me and run from here.
+Dialogue: 0,0:12:42.26,0:12:44.77,Default - Phantom,text,0,0,0,,There may be more after you.
+Dialogue: 0,0:12:49.10,0:12:51.22,Default - Phantom,text,0,0,0,,What are you doing? Let me go!
+Dialogue: 0,0:12:56.16,0:12:57.81,Default - Phantom,text,0,0,0,,Where are we going?
+Dialogue: 0,0:13:06.66,0:13:08.77,Signs2,,0,0,0,,{\pos(350,516)}Armored Trooper
+Dialogue: 0,0:13:06.66,0:13:08.77,Signs3,,0,0,0,,{\pos(715,603)}VOTOMS
+Dialogue: 0,0:13:06.66,0:13:08.77,Signs4,,0,0,0,,{\pos(702,990)}Phantom Arc
+Dialogue: 0,0:13:08.78,0:13:12.79,Signs2,text,0,0,0,,{\c&HFFFFFF&\shad3.75\fs61.5\pos(960,855)\4a&H80&}Holy Land of Alegium
+Dialogue: 0,0:13:14.42,0:13:19.04,Default - Phantom,text,0,0,0,,It is the beginning of a great good!
+Dialogue: 0,0:13:23.64,0:13:28.05,Default - Phantom,text,0,0,0,,The moment to deal with the Untouchable One is finally upon us.
+Dialogue: 0,0:13:31.05,0:13:34.73,Default - Phantom,text,0,0,0,,May God's blessing be upon His Eminence.
+Dialogue: 0,0:13:34.73,0:13:38.05,Default - Phantom,text,0,0,0,,Please, just await the good news.
+Dialogue: 0,0:13:55.28,0:13:59.18,Default - Phantom,text,0,0,0,,Too late... It is already too late...
+Dialogue: 0,0:13:59.18,0:14:01.58,Default - Phantom,text,0,0,0,,It has made its move...
+Dialogue: 0,0:14:02.57,0:14:08.59,Default - Phantom,text,0,0,0,,So it is true. The Child of God is about to be born.
+Dialogue: 0,0:14:30.79,0:14:33.85,Default - Phantom,text,0,0,0,,Why didn't they kill me?
+Dialogue: 0,0:14:33.85,0:14:36.62,Default - Phantom,text,0,0,0,,They had me surrounded...
+Dialogue: 0,0:14:51.22,0:14:52.26,Default - Phantom,text,0,0,0,,This smell...
+Dialogue: 0,0:14:53.42,0:14:57.77,Default - Phantom,text,0,0,0,,Goby? Goby? Goby!
+Dialogue: 0,0:15:03.14,0:15:06.90,Default - Phantom,text,0,0,0,,They attacked him to find out where I was.
+Dialogue: 0,0:15:06.90,0:15:11.28,Default - Phantom,text,0,0,0,,Poor thing... He was such a stubborn old man.
+Dialogue: 0,0:15:13.06,0:15:14.78,Default - Phantom,text,0,0,0,,Is the city far from here?
+Dialogue: 0,0:15:16.55,0:15:17.79,Default - Phantom,text,0,0,0,,It is.
+Dialogue: 0,0:15:29.87,0:15:32.14,Default - Phantom,text,0,0,0,,Is the engine burnt out?
+Dialogue: 0,0:15:32.14,0:15:34.55,Default - Phantom,text,0,0,0,,We're out of gas as well. We'll abandon the vehicle.
+Dialogue: 0,0:15:40.25,0:15:42.11,Default - Phantom,text,0,0,0,,Leave me here.
+Dialogue: 0,0:15:42.11,0:15:43.81,Default - Phantom,text,0,0,0,,I won't hold it against you.
+Dialogue: 0,0:15:50.14,0:15:51.01,Default - Phantom,text,0,0,0,,Get on.
+Dialogue: 0,0:15:51.89,0:15:53.82,Default - Phantom,text,0,0,0,,I told you to leave me here.
+Dialogue: 0,0:15:53.82,0:15:55.85,Default - Phantom,text,0,0,0,,Don't joke around like that.
+Dialogue: 0,0:15:55.85,0:15:58.33,Default - Phantom,text,0,0,0,,You know I take everything seriously.
+Dialogue: 0,0:16:13.75,0:16:18.25,Default - Phantom,text,0,0,0,,Seems like a sand storm is coming. The air feels humid.
+Dialogue: 0,0:16:18.25,0:16:19.56,Default - Phantom,text,0,0,0,,You can tell?
+Dialogue: 0,0:16:19.56,0:16:23.35,Default - Phantom,text,0,0,0,,How long do you think I've lived here?
+Dialogue: 0,0:16:26.77,0:16:32.61,Default - Phantom,text,0,0,0,,Being carried like this reminds me of something that happened a long time ago.
+Dialogue: 0,0:16:32.61,0:16:40.64,Default - Phantom,text,0,0,0,,Back then, a young man carried a woman across the desert to save her life.
+Dialogue: 0,0:16:40.64,0:16:44.62,Default - Phantom,text,0,0,0,,I wonder how that young man is doing.
+Dialogue: 0,0:16:45.18,0:16:48.38,Default - Phantom,text,0,0,0,,Have you ever heard the name "Chirico"?
+Dialogue: 0,0:16:53.29,0:16:54.96,Default - Phantom,text,0,0,0,,I suppose you haven't.
+Dialogue: 0,0:16:54.96,0:16:57.39,Default - Phantom,text,0,0,0,,He'd be a fifty-year-old man if was still alive.
+Dialogue: 0,0:16:57.90,0:17:00.89,Default - Phantom,text,0,0,0,,I hated him so much that I wanted to kill him,
+Dialogue: 0,0:17:01.46,0:17:05.43,Default - Phantom,text,0,0,0,,and then I got old...
+Dialogue: 0,0:17:34.57,0:17:37.30,Default - Phantom,text,0,0,0,,Where are we?
+Dialogue: 0,0:17:37.30,0:17:40.05,Default - Phantom,text,0,0,0,,Inside an old battleship that crash-landed here.
+Dialogue: 0,0:17:40.50,0:17:43.12,Default - Phantom,text,0,0,0,,We'll stay here until the storm passes.
+Dialogue: 0,0:17:47.85,0:17:50.06,Default - Phantom,text,0,0,0,,Someone's here.
+Dialogue: 0,0:18:34.07,0:18:35.22,Default - Phantom,text,0,0,0,,You can't...
+Dialogue: 0,0:18:35.22,0:18:37.82,Default - Phantom,text,0,0,0,,You can't get away with me.
+Dialogue: 0,0:18:37.82,0:18:40.20,Default - Phantom,text,0,0,0,,Leave me here!
+Dialogue: 0,0:18:51.06,0:18:53.46,Default - Phantom,text,0,0,0,,I'm just holding you back!
+Dialogue: 0,0:18:53.46,0:18:54.79,Default - Phantom,text,0,0,0,,That's what they want!
+Dialogue: 0,0:19:19.83,0:19:22.70,Default - Phantom,text,0,0,0,,Untouchable One, Chirico Cuvie!
+Dialogue: 0,0:19:26.41,0:19:28.91,Default - Phantom,text,0,0,0,,Your life is mine!
+Dialogue: 0,0:19:49.03,0:19:52.31,Default - Phantom,text,0,0,0,,I thought you may have been, but you're so young...
+Dialogue: 0,0:19:54.50,0:19:56.81,Default - Phantom,text,0,0,0,,You're Chirico!
+Dialogue: 0,0:19:57.46,0:19:59.82,Default - Phantom,text,0,0,0,,I apologize for not naming myself.
+Dialogue: 0,0:20:02.27,0:20:04.60,Default - Phantom,text,0,0,0,,Get away from this ship as much as possible!
+Dialogue: 0,0:20:05.64,0:20:07.09,Default - Phantom,text,0,0,0,,Go straight ahead!
+Dialogue: 0,0:20:45.99,0:20:47.60,Default - Phantom,text,0,0,0,,Grab on, Chirico!
+Dialogue: 0,0:20:59.83,0:21:00.60,Default - Phantom,text,0,0,0,,Chirico!
+Dialogue: 0,0:21:00.60,0:21:02.92,Default - Phantom,text,0,0,0,,No time for pleasantries! Get in that!
+Dialogue: 0,0:21:03.31,0:21:06.55,Default - Phantom,text,0,0,0,,I won't ride an AT on this planet.
+Dialogue: 0,0:21:06.55,0:21:08.70,Default - Phantom,text,0,0,0,,What kind of stupid crap is that?!
+Dialogue: 0,0:21:08.70,0:21:13.64,Default - Phantom,text,0,0,0,,You won't ride an AT? Then how will you fight one?!
+Dialogue: 0,0:21:13.64,0:21:17.14,Default - Phantom,text,0,0,0,,It's something I decided. I won't.
+Dialogue: 0,0:21:17.14,0:21:21.15,Default - Phantom,text,0,0,0,,Chirico, I understand what you're trying to do.
+Dialogue: 0,0:21:21.15,0:21:23.85,Default - Phantom,text,0,0,0,,I won't say anything about it.
+Dialogue: 0,0:21:23.85,0:21:27.66,Default - Phantom,text,0,0,0,,Get on! Please, get on!
+Dialogue: 0,0:21:28.38,0:21:31.16,Default - Phantom,text,0,0,0,,I can't let you get killed.
+Dialogue: 0,0:21:31.58,0:21:35.58,Default - Phantom,text,0,0,0,,Chirico, the God of Quent needs you.
+Dialogue: 0,0:21:35.58,0:21:38.67,Default - Phantom,text,0,0,0,,I've been given an order to summon you.
+Dialogue: 0,0:22:54.66,0:22:58.25,ED-eng,,0,0,0,,{\fad(240,0)}Whenever I'm feeling lonely,
+Dialogue: 0,0:22:54.66,0:22:58.25,ED-roma,,0,0,0,,{\fad(240,0)}samishii toki mo
+Dialogue: 0,0:22:58.25,0:23:01.79,ED-eng,,0,0,0,,whenever I'm feeling sad,
+Dialogue: 0,0:22:58.25,0:23:01.79,ED-roma,,0,0,0,,kanashii toki mo
+Dialogue: 0,0:23:01.79,0:23:08.76,ED-eng,,0,0,0,,I can always see you floating in my mind.
+Dialogue: 0,0:23:01.79,0:23:08.76,ED-roma,,0,0,0,,itsumo anata ga me ni ukabu
+Dialogue: 0,0:23:08.76,0:23:12.34,ED-eng,,0,0,0,,Whenever I'm alone,
+Dialogue: 0,0:23:08.76,0:23:12.34,ED-roma,,0,0,0,,hitori no toki mo
+Dialogue: 0,0:23:12.34,0:23:15.89,ED-eng,,0,0,0,,whenever I long for you,
+Dialogue: 0,0:23:12.34,0:23:15.89,ED-roma,,0,0,0,,aitai toki mo
+Dialogue: 0,0:23:15.89,0:23:22.14,ED-eng,,0,0,0,,I can always feel you inside my heart.
+Dialogue: 0,0:23:15.89,0:23:22.14,ED-roma,,0,0,0,,itsumo anata wa mune no naka
+Dialogue: 0,0:23:22.14,0:23:25.73,ED-eng,,0,0,0,,No matter how far apart we may go
+Dialogue: 0,0:23:22.14,0:23:25.73,ED-roma,,0,0,0,,tooku hanarete itemo
+Dialogue: 0,0:23:25.73,0:23:29.15,ED-eng,,0,0,0,,or if my path should part from yours,
+Dialogue: 0,0:23:25.73,0:23:29.15,ED-roma,,0,0,0,,tatoe wakarete itemo
+Dialogue: 0,0:23:29.15,0:23:35.16,ED-eng,,0,0,0,,the memories of you seem to shine in my heart,
+Dialogue: 0,0:23:29.15,0:23:35.16,ED-roma,,0,0,0,,kono yo no hikari to tomo ni mabushiku
+Dialogue: 0,0:23:35.87,0:23:43.50,ED-eng,,0,0,0,,{\fad(0,850)}brighter than any other light...
+Dialogue: 0,0:23:35.87,0:23:43.50,ED-roma,,0,0,0,,{\fad(0,850)}ani hi no anata ga...
+Dialogue: 0,0:23:49.82,0:23:54.11,Default - Phantom,text,0,0,0,,Quent, the planet where a god was born,\Nwhere a god hid, and where a god was slain.
+Dialogue: 0,0:23:54.11,0:23:58.35,Default - Phantom,text,0,0,0,,The god had launched his ambitions out into the universe as he died.
+Dialogue: 0,0:23:58.35,0:24:02.87,Default - Phantom,text,0,0,0,,Twin stars at the edge of the universe with nothing but dried sand and split earth.
+Dialogue: 0,0:24:02.87,0:24:08.40,Default - Phantom,text,0,0,0,,Its valleys deep, it is a womb of darkness suited to be impregnated with the god's child.
+Dialogue: 0,0:24:08.98,0:24:13.77,Default - Phantom,text,0,0,0,,Quietly suspicious, the Child of God waits deep underground to be born.
+Dialogue: 0,0:24:13.77,0:24:19.45,Default - Phantom,text,0,0,0,,Next time: Nurgelant. Twin stars that link the ambitions of a god.
+

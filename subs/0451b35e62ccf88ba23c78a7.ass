@@ -1,0 +1,378 @@
+[Script Info]
+Title: [Headpatter] Armored Trooper VOTOMS - S04E02
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default - Phantom,Gandhi Sans,60,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,100,100,20,1
+Style: Signs1,Arial Narrow,165,&H001E00BA,&H000000FF,&H00000000,&H88000000,0,0,0,0,100,100,0,0,1,0,3.375,2,15,15,15,1
+Style: OP-eng,Surface,75,&H00FFFFFF,&H000000FF,&H00040428,&H70000000,0,0,0,0,100,100,0,0,1,3,3,2,45,45,60,1
+Style: OP-roma,Surface,75,&H00FFFFFF,&H000000FF,&H00040428,&H70000000,0,0,0,0,100,100,0,0,1,3,3,8,45,45,60,1
+Style: Signs2,Arial Narrow,45,&H001E00BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: Signs3,Arial Narrow,90,&H001E00BF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+Style: Signs4,Godzilla,75,&H001E03C2,&H000000FF,&H00C9DCEF,&H00000000,0,0,0,0,100,100,0,0,1,2.25,0,2,15,15,15,1
+Style: ED-eng,Surface,75,&H00FFFFFF,&H000000FF,&H00280409,&H70000000,0,0,0,0,100,100,0,0,1,3,3,1,45,45,60,1
+Style: ED-roma,Surface,75,&H00FFFFFF,&H000000FF,&H00280409,&H70000000,0,0,0,0,100,100,0,0,1,3,3,9,45,45,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.66,0:00:09.04,Default - Phantom,Narrator,0,0,0,,Chirico Cuvie. This man is the biggest mystery of the Astragius Galaxy.
+Dialogue: 0,0:00:09.04,0:00:14.60,Default - Phantom,Narrator,0,0,0,,Even Wiseman, once a god whose existence reigned over a history of three thousand years,
+Dialogue: 0,0:00:14.60,0:00:16.55,Default - Phantom,Narrator,0,0,0,,was not able to dominate him.
+Dialogue: 0,0:00:16.64,0:00:19.05,OP-roma,,0,0,0,,{\fad(200,0)\blur3}nusumareta kako wo
+Dialogue: 0,0:00:16.64,0:00:19.05,OP-eng,,0,0,0,,{\fad(200,0)\blur3}On I go, searching for
+Dialogue: 0,0:00:16.76,0:00:23.77,Signs2,,0,0,0,,{\pos(469.5,315)}Armored Trooper
+Dialogue: 0,0:00:16.76,0:00:23.77,Signs3,,0,0,0,,{\pos(861,418.5)}VOTOMS
+Dialogue: 0,0:00:16.76,0:00:23.77,Signs4,,0,0,0,,{\pos(906,876)}Phantom Arc
+Dialogue: 0,0:00:19.05,0:00:22.47,OP-roma,,0,0,0,,{\fad(0,280)\blur3}sagashitsuzukete
+Dialogue: 0,0:00:19.05,0:00:22.47,OP-eng,,0,0,0,,{\fad(0,280)\blur3}the past that was stolen from me.
+Dialogue: 0,0:00:23.52,0:00:25.48,OP-roma,,0,0,0,,{\fad(200,0)\blur3}ore wa samayou
+Dialogue: 0,0:00:23.52,0:00:25.48,OP-eng,,0,0,0,,{\fad(200,0)\blur3}Wandering on through
+Dialogue: 0,0:00:25.48,0:00:28.98,OP-roma,,0,0,0,,{\fad(0,280)\blur3}mishiranu machi wo
+Dialogue: 0,0:00:25.48,0:00:28.98,OP-eng,,0,0,0,,{\fad(0,280)\blur3}this city, so strange to see.
+Dialogue: 0,0:00:29.44,0:00:34.40,OP-roma,,0,0,0,,{\fad(200,0)\blur3}honoo no nioi shimitsuite
+Dialogue: 0,0:00:29.44,0:00:34.40,OP-eng,,0,0,0,,{\fad(200,0)\blur3}Choked by the scent of flames that seems to
+Dialogue: 0,0:00:34.40,0:00:35.78,OP-roma,,0,0,0,,{\fad(0,240)\blur3}museru
+Dialogue: 0,0:00:34.40,0:00:35.78,OP-eng,,0,0,0,,{\fad(0,240)\blur3}cling to me.
+Dialogue: 0,0:00:36.28,0:00:39.74,OP-roma,,0,0,0,,{\blur3}sayonara wa itta hazu da
+Dialogue: 0,0:00:36.28,0:00:39.74,OP-eng,,0,0,0,,{\blur3}Didn't we both say our goodbyes
+Dialogue: 0,0:00:39.74,0:00:42.79,OP-roma,,0,0,0,,{\blur3}wakareta hazu sa
+Dialogue: 0,0:00:39.74,0:00:42.79,OP-eng,,0,0,0,,{\blur3}and go our separate ways?
+Dialogue: 0,0:00:42.79,0:00:46.08,OP-roma,,0,0,0,,{\blur3}jigoku wo mireba
+Dialogue: 0,0:00:42.79,0:00:46.08,OP-eng,,0,0,0,,{\blur3}When you see the face of Hell,
+Dialogue: 0,0:00:46.08,0:00:49.79,OP-roma,,0,0,0,,{\blur3}kokoro ga kawaku
+Dialogue: 0,0:00:46.08,0:00:49.79,OP-eng,,0,0,0,,{\blur3}it will squeeze your heart dry.
+Dialogue: 0,0:00:49.79,0:00:55.42,OP-roma,,0,0,0,,{\fad(0,320)\blur3}tatakai wa akita no sa
+Dialogue: 0,0:00:49.79,0:00:55.42,OP-eng,,0,0,0,,{\fad(0,320)\blur3}Fighting on seems so pointless now.
+Dialogue: 0,0:00:56.55,0:01:00.01,OP-roma,,0,0,0,,{\blur3}sadame to areba
+Dialogue: 0,0:00:56.55,0:01:00.01,OP-eng,,0,0,0,,{\blur3}If this must be my fate,
+Dialogue: 0,0:01:00.01,0:01:03.43,OP-roma,,0,0,0,,{\blur3}kokoro wo kimeru
+Dialogue: 0,0:01:00.01,0:01:03.43,OP-eng,,0,0,0,,{\blur3}then I'll make up my mind now.
+Dialogue: 0,0:01:03.43,0:01:08.23,OP-roma,,0,0,0,,{\blur3}sottoshite oite kure
+Dialogue: 0,0:01:03.43,0:01:08.23,OP-eng,,0,0,0,,{\blur3}So, please, won't you just leave me be
+Dialogue: 0,0:01:08.23,0:01:10.23,OP-roma,,0,0,0,,{\blur3}ashita ni
+Dialogue: 0,0:01:08.23,0:01:10.23,OP-eng,,0,0,0,,{\blur3}for another day?
+Dialogue: 0,0:01:10.23,0:01:17.86,OP-roma,,0,0,0,,{\fad(0,850)\blur3}aa tsunagaru kyou gurai
+Dialogue: 0,0:01:10.23,0:01:17.86,OP-eng,,0,0,0,,{\fad(0,850)\blur3}Oh, will tomorrow hold something new to see?
+Dialogue: 0,0:01:17.88,0:01:20.76,Default - Phantom,Narrator,0,0,0,,There are quite a few words to describe this man.
+Dialogue: 0,0:01:20.76,0:01:24.24,Default - Phantom,Narrator,0,0,0,,A born Perfect Soldier. Immortal mutation.
+Dialogue: 0,0:01:24.24,0:01:25.91,Default - Phantom,Narrator,0,0,0,,Untouchable One.
+Dialogue: 0,0:01:25.91,0:01:30.25,Default - Phantom,Narrator,0,0,0,,All are true, and all are untrue at the same time.
+Dialogue: 0,0:02:10.88,0:02:15.88,Signs1,text,0,0,0,,{\be2\fad(1000,1000)\pos(1479,817.5)}Kummen
+Dialogue: 0,0:02:23.85,0:02:26.60,Default - Phantom,text,0,0,0,,Yeah, I see it now.
+Dialogue: 0,0:02:27.06,0:02:30.35,Default - Phantom,text,0,0,0,,Shako was right, Kummen is still a dangerous place.
+Dialogue: 0,0:02:30.35,0:02:32.19,Default - Phantom,text,0,0,0,,Chirico might be here!
+Dialogue: 0,0:02:33.44,0:02:35.98,Default - Phantom,text,0,0,0,,I need to see Chirico.
+Dialogue: 0,0:02:36.53,0:02:38.61,Default - Phantom,text,0,0,0,,I second that.
+Dialogue: 0,0:02:38.61,0:02:41.78,Default - Phantom,text,0,0,0,,I bet a coup d'état or something started again.
+Dialogue: 0,0:02:41.78,0:02:44.62,Default - Phantom,text,0,0,0,,Happens a couple times a day here.
+Dialogue: 0,0:02:44.62,0:02:46.20,Default - Phantom,text,0,0,0,,That's why there's work here.
+Dialogue: 0,0:02:47.24,0:02:51.79,Default - Phantom,text,0,0,0,,Being a mercenary is such an unfortunate occupation.
+Dialogue: 0,0:02:51.79,0:02:53.92,Default - Phantom,text,0,0,0,,Can't survive in a peaceful place, eh?
+Dialogue: 0,0:02:54.33,0:02:57.25,Default - Phantom,text,0,0,0,,We really can't judge others.
+Dialogue: 0,0:02:57.25,0:03:00.13,Default - Phantom,text,0,0,0,,We can't survive without doing dangerous jobs.
+Dialogue: 0,0:03:00.67,0:03:01.93,Default - Phantom,text,0,0,0,,You're absolutely right.
+Dialogue: 0,0:03:03.68,0:03:09.52,Default - Phantom,text,0,0,0,,Meaning that this is an ideal place for your silver anniversary.
+Dialogue: 0,0:03:09.52,0:03:12.73,Default - Phantom,text,0,0,0,,Do you mind continuing to take care of me, madame?
+Dialogue: 0,0:03:15.73,0:03:16.69,Default - Phantom,text,0,0,0,,You got it.
+Dialogue: 0,0:03:21.07,0:03:26.07,Default - Phantom,text,0,0,0,,Your Excellency, please hurry. The main coup d'état forces are approaching.
+Dialogue: 0,0:03:26.07,0:03:28.54,Default - Phantom,text,0,0,0,,What about Samsatt's troops?
+Dialogue: 0,0:03:28.54,0:03:30.20,Default - Phantom,text,0,0,0,,He should have intercepted them.
+Dialogue: 0,0:03:30.20,0:03:33.17,Default - Phantom,text,0,0,0,,General Samsatt has surrendered.
+Dialogue: 0,0:03:33.17,0:03:36.17,Default - Phantom,text,0,0,0,,Surrendered? No one had informed me.
+Dialogue: 0,0:03:36.17,0:03:37.59,Default - Phantom,text,0,0,0,,I believe that I did...
+Dialogue: 0,0:03:37.59,0:03:39.09,Default - Phantom,text,0,0,0,,I was not informed.
+Dialogue: 0,0:03:39.09,0:03:41.59,Default - Phantom,text,0,0,0,,Then it is just as I reported a moment ago.
+Dialogue: 0,0:03:42.01,0:03:45.51,Default - Phantom,text,0,0,0,,What about General Gana's capitol defense troops?
+Dialogue: 0,0:03:45.51,0:03:47.18,Default - Phantom,text,0,0,0,,We cannot contact him.
+Dialogue: 0,0:03:47.18,0:03:50.39,Default - Phantom,text,0,0,0,,Our side has already lost its ability to coordinate.
+Dialogue: 0,0:03:50.39,0:03:51.48,Default - Phantom,text,0,0,0,,Please hurry.
+Dialogue: 0,0:03:52.35,0:03:53.69,Default - Phantom,text,0,0,0,,Please, prepare yourself quickly.
+Dialogue: 0,0:03:53.69,0:03:55.65,Default - Phantom,text,0,0,0,,I will come back for you in five minutes.
+Dialogue: 0,0:04:06.24,0:04:10.45,Default - Phantom,text,0,0,0,,What was this country filled with before?!
+Dialogue: 0,0:04:10.45,0:04:16.42,Default - Phantom,text,0,0,0,,The monarchy's greed, and laws that were convenient to them!
+Dialogue: 0,0:04:17.21,0:04:20.42,Default - Phantom,text,0,0,0,,That has died along with the monarchy!
+Dialogue: 0,0:04:20.42,0:04:23.34,Default - Phantom,text,0,0,0,,What fills this country now?!
+Dialogue: 0,0:04:23.34,0:04:27.22,Default - Phantom,text,0,0,0,,The courage and wisdom to create a new order!
+Dialogue: 0,0:04:27.22,0:04:32.31,Default - Phantom,text,0,0,0,,I will give my life for you and the new Kummen!
+Dialogue: 0,0:04:32.31,0:04:35.69,Default - Phantom,text,0,0,0,,The new Kummen is in your hands!
+Dialogue: 0,0:04:35.69,0:04:44.70,Default - Phantom,crowd,0,0,0,,{\fad(0,1000)}Potaria!
+Dialogue: 0,0:04:45.90,0:04:48.57,Default - Phantom,crowd,0,0,0,,Why? Why has this happened?
+Dialogue: 0,0:04:48.57,0:04:50.62,Default - Phantom,crowd,0,0,0,,Your Excellency, please hurry.
+Dialogue: 0,0:04:50.62,0:04:52.54,Default - Phantom,crowd,0,0,0,,Your escort is waiting.
+Dialogue: 0,0:05:12.76,0:05:15.14,Default - Phantom,crowd,0,0,0,,Yeah, it's a coup d'état all right.
+Dialogue: 0,0:05:15.14,0:05:18.06,Default - Phantom,crowd,0,0,0,,So we're surrounded by the coup d'état forces?
+Dialogue: 0,0:05:18.06,0:05:19.35,Default - Phantom,crowd,0,0,0,,That's how it is.
+Dialogue: 0,0:05:19.35,0:05:21.19,Default - Phantom,crowd,0,0,0,,Who knows what could be happening at the capitol.
+Dialogue: 0,0:05:22.48,0:05:25.57,Default - Phantom,crowd,0,0,0,,So I guess Vanilla & Co. don't really check on that kind of news.
+Dialogue: 0,0:05:25.57,0:05:29.24,Default - Phantom,crowd,0,0,0,,Pops is in charge of intelligence, complain to him.
+Dialogue: 0,0:05:29.24,0:05:33.20,Default - Phantom,crowd,0,0,0,,I told you that coup d'états happen all the time here.
+Dialogue: 0,0:05:33.79,0:05:37.29,Default - Phantom,crowd,0,0,0,,Everyone here is so used to them that they have nerves of steel.
+Dialogue: 0,0:05:37.29,0:05:40.33,Default - Phantom,crowd,0,0,0,,We have nerves of steel too.
+Dialogue: 0,0:05:40.33,0:05:42.79,Default - Phantom,crowd,0,0,0,,Thanks to hanging around Chirico.
+Dialogue: 0,0:05:42.79,0:05:44.71,Default - Phantom,crowd,0,0,0,,I'm worried about Potaria.
+Dialogue: 0,0:05:46.26,0:05:48.22,Default - Phantom,crowd,0,0,0,,Oh well, let's get going.
+Dialogue: 0,0:05:48.22,0:05:50.72,Default - Phantom,crowd,0,0,0,,Can't get started unless we get a move on.
+Dialogue: 0,0:05:59.31,0:06:01.69,Default - Phantom,crowd,0,0,0,,That's Pota!
+Dialogue: 0,0:06:01.69,0:06:04.69,Default - Phantom,crowd,0,0,0,,The president is Potaria?!
+Dialogue: 0,0:06:04.69,0:06:05.69,Default - Phantom,crowd,0,0,0,,Guess so.
+Dialogue: 0,0:06:05.69,0:06:08.78,Default - Phantom,crowd,0,0,0,,So the coup d'état is against Potaria?!
+Dialogue: 0,0:06:08.78,0:06:10.66,Default - Phantom,crowd,0,0,0,,Seems like it.
+Dialogue: 0,0:06:13.87,0:06:17.16,Default - Phantom,crowd,0,0,0,,Doesn't this road lead to the old Assemble base?
+Dialogue: 0,0:06:17.16,0:06:19.33,Default - Phantom,crowd,0,0,0,,Is there a resort or something in the jungle?
+Dialogue: 0,0:06:19.33,0:06:20.83,Default - Phantom,crowd,0,0,0,,Just leave it to me.
+Dialogue: 0,0:06:20.83,0:06:22.29,Default - Phantom,crowd,0,0,0,,There's something I want to show you.
+Dialogue: 0,0:06:23.29,0:06:24.80,Default - Phantom,crowd,0,0,0,,Something he wants to show us?
+Dialogue: 0,0:06:31.43,0:06:35.14,Default - Phantom,crowd,0,0,0,,I don't suppose we can wait for General Kan Nam here?
+Dialogue: 0,0:06:35.14,0:06:37.77,Default - Phantom,crowd,0,0,0,,I'd like to speak with him again.
+Dialogue: 0,0:06:37.77,0:06:39.89,Default - Phantom,crowd,0,0,0,,That would be pointless, Your Excellency.
+Dialogue: 0,0:06:39.89,0:06:45.52,Default - Phantom,crowd,0,0,0,,The general has clearly stated that he is against your Kummen Modernization Project.
+Dialogue: 0,0:06:45.52,0:06:49.24,Default - Phantom,crowd,0,0,0,,He is more likely to greet you with bullets than words.
+Dialogue: 0,0:06:49.99,0:06:55.12,Default - Phantom,crowd,0,0,0,,Cutting a swath through Kummen's great forests and constructing a damn on Kummen River!
+Dialogue: 0,0:06:55.12,0:06:59.70,Default - Phantom,crowd,0,0,0,,His Excellency is trying to destroy Kummen under the guise of modernization!
+Dialogue: 0,0:06:59.70,0:07:03.42,Default - Phantom,crowd,0,0,0,,Kummen is Kummen because of its natural environment!
+Dialogue: 0,0:07:03.42,0:07:07.46,Default - Phantom,crowd,0,0,0,,To shed old skin, we need to have courage and endure pain.
+Dialogue: 0,0:07:08.26,0:07:14.97,Default - Phantom,crowd,0,0,0,,I would ask the people to have the courage to endure a little pain in order to attain new fruits.
+Dialogue: 0,0:07:15.64,0:07:17.93,Default - Phantom,crowd,0,0,0,,We'd rather not be asked.
+Dialogue: 0,0:07:17.93,0:07:23.15,Default - Phantom,crowd,0,0,0,,The people of the forest have their way of life.\NThe people of the river have their way of life.
+Dialogue: 0,0:07:23.15,0:07:26.73,Default - Phantom,crowd,0,0,0,,There is no guarantee that they have tastes for the fruit you would enjoy.
+Dialogue: 0,0:07:27.19,0:07:29.99,Default - Phantom,crowd,0,0,0,,The people have given me their trust!
+Dialogue: 0,0:07:30.53,0:07:37.49,Default - Phantom,crowd,0,0,0,,What the people, who have endured civil war after civil war, want is stability, not change!
+Dialogue: 0,0:07:38.20,0:07:41.25,Default - Phantom,crowd,0,0,0,,Can you say that what you want is what the people want?
+Dialogue: 0,0:07:41.75,0:07:44.25,Default - Phantom,crowd,0,0,0,,Your Excellency does not understand at all.
+Dialogue: 0,0:07:44.96,0:07:47.25,Default - Phantom,crowd,0,0,0,,Was I wrong?
+Dialogue: 0,0:07:47.25,0:07:51.13,Default - Phantom,crowd,0,0,0,,Your Excellency, the heart of the people sways easily.
+Dialogue: 0,0:07:51.13,0:07:55.43,Default - Phantom,crowd,0,0,0,,Currently, the people of Kummen do not desire much.
+Dialogue: 0,0:07:55.43,0:07:58.76,Default - Phantom,crowd,0,0,0,,Your Excellency, please continue the discussion in your vehicle.
+Dialogue: 0,0:08:09.40,0:08:10.82,Default - Phantom,crowd,0,0,0,,What is that?
+Dialogue: 0,0:08:10.82,0:08:12.40,Default - Phantom,crowd,0,0,0,,Some kind of check point?
+Dialogue: 0,0:08:12.99,0:08:14.40,Default - Phantom,crowd,0,0,0,,The coup d'état force?
+Dialogue: 0,0:08:17.91,0:08:19.83,Default - Phantom,crowd,0,0,0,,My, my, my–
+Dialogue: 0,0:08:19.83,0:08:21.91,Default - Phantom,crowd,0,0,0,,Fa, Fa, Fa–
+Dialogue: 0,0:08:21.91,0:08:24.16,Default - Phantom,crowd,0,0,0,,Fantom Club!
+Dialogue: 0,0:08:28.84,0:08:31.42,Default - Phantom,crowd,0,0,0,,You sure did it, Pops!
+Dialogue: 0,0:08:31.42,0:08:35.55,Default - Phantom,crowd,0,0,0,,Our club is even shinier than before!
+Dialogue: 0,0:08:35.55,0:08:36.89,Default - Phantom,crowd,0,0,0,,Of course!
+Dialogue: 0,0:08:37.30,0:08:40.26,Default - Phantom,crowd,0,0,0,,I filled it with all the electricity and heart I had!
+Dialogue: 0,0:08:40.26,0:08:43.27,Default - Phantom,crowd,0,0,0,,Thanks, Pops!
+Dialogue: 0,0:09:00.12,0:09:01.28,Default - Phantom,crowd,0,0,0,,Dear...
+Dialogue: 0,0:09:01.28,0:09:03.75,Default - Phantom,crowd,0,0,0,,Yeah...
+Dialogue: 0,0:09:03.75,0:09:05.87,Default - Phantom,crowd,0,0,0,,Way to show off, middle-aged lovebirds!
+Dialogue: 0,0:09:06.92,0:09:09.83,Default - Phantom,crowd,0,0,0,,I think we made you spend a lot of money, Pops.
+Dialogue: 0,0:09:09.83,0:09:14.76,Default - Phantom,crowd,0,0,0,,We're only here for tonight. Can't take money to the other side, after all.
+Dialogue: 0,0:09:21.22,0:09:24.27,Default - Phantom,crowd,0,0,0,,Everything's just like it was thirty years ago!
+Dialogue: 0,0:09:24.27,0:09:26.98,Default - Phantom,crowd,0,0,0,,There's a stage and a piano, too.
+Dialogue: 0,0:09:27.89,0:09:30.11,Default - Phantom,crowd,0,0,0,,Do you two like it?
+Dialogue: 0,0:09:30.11,0:09:33.32,Default - Phantom,crowd,0,0,0,,Like it?  I love it!
+Dialogue: 0,0:09:33.32,0:09:35.40,Default - Phantom,crowd,0,0,0,,I'm touched, Pops!
+Dialogue: 0,0:09:35.40,0:09:38.03,Default - Phantom,crowd,0,0,0,,I see, I see. That's great.
+Dialogue: 0,0:09:38.03,0:09:39.57,Default - Phantom,crowd,0,0,0,,Well, let's get started.
+Dialogue: 0,0:09:39.57,0:09:40.74,Default - Phantom,crowd,0,0,0,,Get started?
+Dialogue: 0,0:09:40.74,0:09:41.45,Default - Phantom,crowd,0,0,0,,On what?
+Dialogue: 0,0:09:41.45,0:09:44.74,Default - Phantom,crowd,0,0,0,,We're going to open up shop!
+Dialogue: 0,0:09:44.74,0:09:47.00,Default - Phantom,crowd,0,0,0,,The shop? We don't have any guests.
+Dialogue: 0,0:09:47.00,0:09:50.46,Default - Phantom,crowd,0,0,0,,I've already taken care of that.
+Dialogue: 0,0:09:51.59,0:09:53.30,Default - Phantom,crowd,0,0,0,,What should I do?
+Dialogue: 0,0:09:53.92,0:09:58.05,Default - Phantom,crowd,0,0,0,,You're the guest. Just sit there and have a drink.
+Dialogue: 0,0:10:01.55,0:10:04.68,Default - Phantom,crowd,0,0,0,,Hey! Barkeep! Songstress!
+Dialogue: 0,0:10:04.68,0:10:07.27,Default - Phantom,crowd,0,0,0,,This is a little embarrassing...
+Dialogue: 0,0:10:07.77,0:10:09.73,Default - Phantom,crowd,0,0,0,,That's pretty hot.
+Dialogue: 0,0:10:09.73,0:10:10.81,Default - Phantom,crowd,0,0,0,,You think so?
+Dialogue: 0,0:10:10.81,0:10:13.44,Default - Phantom,crowd,0,0,0,,Not bad for a singing old lady.
+Dialogue: 0,0:10:14.11,0:10:15.61,Default - Phantom,crowd,0,0,0,,What was that?!
+Dialogue: 0,0:10:22.66,0:10:27.12,Default - Phantom,crowd,0,0,0,,Luminal, are we headed to Honan?
+Dialogue: 0,0:10:27.12,0:10:29.50,Default - Phantom,crowd,0,0,0,,Honan is Kummen's secondary capital.
+Dialogue: 0,0:10:29.50,0:10:33.79,Default - Phantom,crowd,0,0,0,,There are many of your supporters there.\NIt is out of General Kan Nam's reach.
+Dialogue: 0,0:10:33.79,0:10:36.88,Default - Phantom,crowd,0,0,0,,There is no better place to mount a counteroffensive.
+Dialogue: 0,0:10:41.64,0:10:43.97,Default - Phantom,crowd,0,0,0,,It's been thirty years since then...
+Dialogue: 0,0:10:43.97,0:10:45.76,Default - Phantom,crowd,0,0,0,,Vanilla Vartla...
+Dialogue: 0,0:10:45.76,0:10:47.14,Default - Phantom,crowd,0,0,0,,Gotho...
+Dialogue: 0,0:10:47.14,0:10:48.81,Default - Phantom,crowd,0,0,0,,Chirico Cuvie...
+Dialogue: 0,0:10:48.81,0:10:51.31,Default - Phantom,crowd,0,0,0,,The songstress... Ru Shako...
+Dialogue: 0,0:10:51.31,0:10:52.23,Default - Phantom,crowd,0,0,0,,Luminal.
+Dialogue: 0,0:10:52.23,0:10:53.23,Default - Phantom,crowd,0,0,0,,Yes?
+Dialogue: 0,0:10:53.23,0:10:55.52,Default - Phantom,crowd,0,0,0,,I am still president, correct?
+Dialogue: 0,0:10:55.52,0:10:56.65,Default - Phantom,crowd,0,0,0,,Absolutely.
+Dialogue: 0,0:10:57.36,0:11:00.07,Default - Phantom,crowd,0,0,0,,Then please allow me to be selfish for a moment.
+Dialogue: 0,0:11:00.07,0:11:01.78,Default - Phantom,crowd,0,0,0,,Stop at this place.
+Dialogue: 0,0:11:01.78,0:11:03.66,Default - Phantom,crowd,0,0,0,,It won't take very long.
+Dialogue: 0,0:11:08.56,0:11:10.67,Signs2,,0,0,0,,{\pos(350,516)}Armored Trooper
+Dialogue: 0,0:11:08.56,0:11:10.67,Signs3,,0,0,0,,{\pos(715,603)}VOTOMS
+Dialogue: 0,0:11:08.56,0:11:10.67,Signs4,,0,0,0,,{\pos(702,990)}Phantom Arc
+Dialogue: 0,0:11:21.09,0:11:25.51,Default - Phantom,crowd,0,0,0,,It's okay. I'll stay with you.
+Dialogue: 0,0:11:25.51,0:11:30.06,Default - Phantom,,0,0,0,,I know she's coming back, but I don't mind.
+Dialogue: 0,0:11:30.06,0:11:34.94,Default - Phantom,,0,0,0,,It's okay, baby.
+Dialogue: 0,0:11:34.94,0:11:38.44,Default - Phantom,,0,0,0,,I guess I'm just used to it now.
+Dialogue: 0,0:11:40.15,0:11:43.28,Default - Phantom,,0,0,0,,You never seem to say much,
+Dialogue: 0,0:11:44.86,0:11:48.03,Default - Phantom,,0,0,0,,but we have time 'til dawn...
+Dialogue: 0,0:11:49.08,0:11:54.04,Default - Phantom,,0,0,0,,It's good to wait sometimes, too.
+Dialogue: 0,0:11:54.04,0:11:58.25,Default - Phantom,,0,0,0,,Why, things are getting so sentimental...
+Dialogue: 0,0:11:58.25,0:12:02.84,Default - Phantom,,0,0,0,,It's okay, baby.
+Dialogue: 0,0:12:02.84,0:12:08.18,Default - Phantom,,0,0,0,,I loved you once upon a time.
+Dialogue: 0,0:12:24.65,0:12:26.61,Default - Phantom,crowd,0,0,0,,Chirico didn't come.
+Dialogue: 0,0:12:26.61,0:12:29.28,Default - Phantom,crowd,0,0,0,,If he's on Kummen, it'll be odd if he doesn't show.
+Dialogue: 0,0:12:29.28,0:12:32.83,Default - Phantom,crowd,0,0,0,,I was going to show off this cool outfit.
+Dialogue: 0,0:12:32.83,0:12:33.96,Default - Phantom,crowd,0,0,0,,Me too!
+Dialogue: 0,0:12:37.12,0:12:40.71,Default - Phantom,crowd,0,0,0,,I was going to show off my songstress outfit for the first time in thirty years!
+Dialogue: 0,0:12:41.17,0:12:43.67,Default - Phantom,crowd,0,0,0,,You're... too pretty.
+Dialogue: 0,0:12:46.43,0:12:48.18,Default - Phantom,crowd,0,0,0,,I think I may fall in love with you all over again.
+Dialogue: 0,0:12:48.18,0:12:49.68,Default - Phantom,crowd,0,0,0,,Really?!
+Dialogue: 0,0:12:49.68,0:12:51.93,Default - Phantom,crowd,0,0,0,,Look at me when you say that!
+Dialogue: 0,0:12:51.93,0:12:53.02,Default - Phantom,crowd,0,0,0,,In love...
+Dialogue: 0,0:12:53.02,0:12:53.93,Default - Phantom,crowd,0,0,0,,He's here!
+Dialogue: 0,0:12:53.93,0:12:55.02,Default - Phantom,crowd,0,0,0,,He's here! He's here!
+Dialogue: 0,0:12:55.02,0:12:56.10,Default - Phantom,crowd,0,0,0,,Who is?!
+Dialogue: 0,0:12:56.10,0:12:57.15,Default - Phantom,crowd,0,0,0,,Outside!
+Dialogue: 0,0:12:57.15,0:12:58.35,Default - Phantom,crowd,0,0,0,,Just come outside!
+Dialogue: 0,0:13:02.82,0:13:05.32,Default - Phantom,crowd,0,0,0,,It's President Potaria.
+Dialogue: 0,0:13:05.32,0:13:07.82,Default - Phantom,crowd,0,0,0,,He really came.
+Dialogue: 0,0:13:09.12,0:13:13.75,Default - Phantom,crowd,0,0,0,,I sent out an invitation to the president, and he really came...
+Dialogue: 0,0:13:13.75,0:13:15.25,Default - Phantom,crowd,0,0,0,,The president?!
+Dialogue: 0,0:13:15.25,0:13:16.41,Default - Phantom,crowd,0,0,0,,His Excellency Potaria?!
+Dialogue: 0,0:13:16.41,0:13:17.83,Default - Phantom,crowd,0,0,0,,Why'd he come here?!
+Dialogue: 0,0:13:22.75,0:13:27.34,Default - Phantom,crowd,0,0,0,,His Excellency has stopped here on the way to the secondary capital at Honan.
+Dialogue: 0,0:13:27.34,0:13:30.14,Default - Phantom,crowd,0,0,0,,He is very tired, so I would like to order a sweet cocktail for him.
+Dialogue: 0,0:13:30.80,0:13:32.47,Default - Phantom,crowd,0,0,0,,Very good! Thank you!
+Dialogue: 0,0:13:32.47,0:13:34.56,Default - Phantom,crowd,0,0,0,,We are moving in secret, so please keep this quiet.
+Dialogue: 0,0:13:35.06,0:13:37.39,Default - Phantom,crowd,0,0,0,,Very good! Thank you!
+Dialogue: 0,0:13:39.69,0:13:42.27,Default - Phantom,crowd,0,0,0,,That Potaria's tensing me up.
+Dialogue: 0,0:13:42.86,0:13:47.28,Default - Phantom,crowd,0,0,0,,We've both put on some age. It's been thirty years since then.
+Dialogue: 0,0:13:47.28,0:13:51.28,Default - Phantom,crowd,0,0,0,,I'm glad that you seem well, Mr. President.
+Dialogue: 0,0:13:51.28,0:13:54.41,Default - Phantom,crowd,0,0,0,,Call me Potaria like you used to.
+Dialogue: 0,0:13:54.41,0:13:57.50,Default - Phantom,crowd,0,0,0,,We were comrades once.
+Dialogue: 0,0:13:59.21,0:14:00.79,Default - Phantom,crowd,0,0,0,,Is Chirico not here?
+Dialogue: 0,0:14:00.79,0:14:05.30,Default - Phantom,crowd,0,0,0,,We're looking around for him too... uh, sir...
+Dialogue: 0,0:14:06.80,0:14:09.80,Default - Phantom,crowd,0,0,0,,I owe Chirico my life several times over...
+Dialogue: 0,0:14:09.80,0:14:11.30,Default - Phantom,crowd,0,0,0,,I was hoping to see him.
+Dialogue: 0,0:14:12.22,0:14:14.81,Default - Phantom,crowd,0,0,0,,Your Excellency Potaria, I apologize for keeping you waiting.
+Dialogue: 0,0:14:14.81,0:14:16.93,Default - Phantom,crowd,0,0,0,,I am president in name only now.
+Dialogue: 0,0:14:16.93,0:14:18.31,Default - Phantom,crowd,0,0,0,,Call me Potaria.
+Dialogue: 0,0:14:18.31,0:14:23.65,Default - Phantom,crowd,0,0,0,,Potaria, this is a Fantom Club original, "Vanilla & Coconuts."
+Dialogue: 0,0:14:23.65,0:14:25.73,Default - Phantom,crowd,0,0,0,,It'll take care of that fatigue.
+Dialogue: 0,0:14:25.73,0:14:27.86,Default - Phantom,crowd,0,0,0,,It had better.
+Dialogue: 0,0:14:27.86,0:14:33.20,Default - Phantom,crowd,0,0,0,,I had intended to prepare a silver anniversary gift for you, but considering the circumstances...
+Dialogue: 0,0:14:33.20,0:14:35.83,Default - Phantom,crowd,0,0,0,,Would you mind if I owe you until next time?
+Dialogue: 0,0:14:35.83,0:14:37.83,Default - Phantom,crowd,0,0,0,,Of course not, Potaria!
+Dialogue: 0,0:14:40.87,0:14:42.38,Default - Phantom,crowd,0,0,0,,This is quite relaxing.
+Dialogue: 0,0:15:08.86,0:15:10.70,Default - Phantom,crowd,0,0,0,,Take the president to his vehicle!
+Dialogue: 0,0:15:10.70,0:15:12.32,Default - Phantom,crowd,0,0,0,,Was this leaked to Kan Nam's forces?!
+Dialogue: 0,0:15:12.32,0:15:13.49,Default - Phantom,,0,0,0,,Come now, hurry!
+Dialogue: 0,0:15:13.49,0:15:15.62,Default - Phantom,crowd,0,0,0,,The hell are they doing?!
+Dialogue: 0,0:15:15.62,0:15:17.16,Default - Phantom,crowd,0,0,0,,We need to get out of here!
+Dialogue: 0,0:15:17.54,0:15:18.45,Default - Phantom,crowd,0,0,0,,Hey, Vanilla!
+Dialogue: 0,0:15:28.67,0:15:29.46,Default - Phantom,crowd,0,0,0,,Stop!
+Dialogue: 0,0:15:29.46,0:15:31.30,Default - Phantom,crowd,0,0,0,,I'm tired of running and hiding!
+Dialogue: 0,0:15:31.67,0:15:32.97,Default - Phantom,crowd,0,0,0,,I will fight,
+Dialogue: 0,0:15:32.97,0:15:34.18,Default - Phantom,crowd,0,0,0,,like I did back then!
+Dialogue: 0,0:15:34.18,0:15:35.43,Default - Phantom,crowd,0,0,0,,What are you saying?!
+Dialogue: 0,0:15:35.43,0:15:36.64,Default - Phantom,crowd,0,0,0,,Please, get in!
+Dialogue: 0,0:15:37.72,0:15:40.31,Default - Phantom,crowd,0,0,0,,Potaria, I'm borrowing a machine.
+Dialogue: 0,0:15:42.94,0:15:44.15,Default - Phantom,crowd,0,0,0,,Your Excellency! Quickly!
+Dialogue: 0,0:15:45.73,0:15:46.56,Default - Phantom,crowd,0,0,0,,Damn it!
+Dialogue: 0,0:15:46.56,0:15:48.19,Default - Phantom,crowd,0,0,0,,This is my shop!
+Dialogue: 0,0:15:48.19,0:15:50.32,Default - Phantom,crowd,0,0,0,,Vanilla! You're gonna die!
+Dialogue: 0,0:15:50.32,0:15:53.49,Default - Phantom,crowd,0,0,0,,They burned down the last one! Not this one, too!
+Dialogue: 0,0:15:53.49,0:15:54.86,Default - Phantom,crowd,0,0,0,,I'll build you another shop!
+Dialogue: 0,0:15:54.86,0:15:57.87,Default - Phantom,crowd,0,0,0,,We need to help Potaria right now!
+Dialogue: 0,0:15:57.87,0:16:00.04,Default - Phantom,crowd,0,0,0,,Vanilla! Gotho! Coconna!
+Dialogue: 0,0:16:00.04,0:16:04.54,Default - Phantom,crowd,0,0,0,,We need to hurry and get out of here or else we're gonna die!
+Dialogue: 0,0:16:27.11,0:16:28.48,Default - Phantom,crowd,0,0,0,,My shop!
+Dialogue: 0,0:16:28.48,0:16:29.61,Default - Phantom,crowd,0,0,0,,That's my shop!
+Dialogue: 0,0:16:31.19,0:16:32.61,Default - Phantom,crowd,0,0,0,,Let me go!
+Dialogue: 0,0:17:04.18,0:17:05.81,Default - Phantom,crowd,0,0,0,,It's burning down...
+Dialogue: 0,0:17:05.81,0:17:07.81,Default - Phantom,crowd,0,0,0,,It's burning down again...
+Dialogue: 0,0:17:07.81,0:17:09.44,Default - Phantom,crowd,0,0,0,,Get in here!
+Dialogue: 0,0:17:09.44,0:17:10.06,Default - Phantom,crowd,0,0,0,,Ow!
+Dialogue: 0,0:17:36.01,0:17:38.51,Default - Phantom,crowd,0,0,0,,Chirico! That's Chirico!
+Dialogue: 0,0:17:38.51,0:17:40.64,Default - Phantom,crowd,0,0,0,,It must be. He's strong!
+Dialogue: 0,0:17:40.64,0:17:43.26,Default - Phantom,crowd,0,0,0,,He came after all!
+Dialogue: 0,0:18:03.28,0:18:04.74,Default - Phantom,crowd,0,0,0,,Why?!
+Dialogue: 0,0:18:04.74,0:18:05.87,Default - Phantom,crowd,0,0,0,,It's not Chirico!
+Dialogue: 0,0:18:10.04,0:18:11.33,Default - Phantom,crowd,0,0,0,,It's not Chirico.
+Dialogue: 0,0:18:11.33,0:18:12.71,Default - Phantom,crowd,0,0,0,,It's not Chirico!
+Dialogue: 0,0:18:12.71,0:18:14.38,Default - Phantom,crowd,0,0,0,,What's his deal?!
+Dialogue: 0,0:18:37.07,0:18:38.28,Default - Phantom,crowd,0,0,0,,Run!
+Dialogue: 0,0:18:38.28,0:18:40.57,Default - Phantom,crowd,0,0,0,,That's probably the one I fought on Uoodo!
+Dialogue: 0,0:18:40.57,0:18:43.49,Default - Phantom,crowd,0,0,0,,I know! So get the hell out of our way!
+Dialogue: 0,0:18:49.46,0:18:52.17,Default - Phantom,crowd,0,0,0,,See ya, Fantom Club...
+Dialogue: 0,0:19:02.22,0:19:04.76,Default - Phantom,crowd,0,0,0,,At least we know that he is not an ally.
+Dialogue: 0,0:19:04.76,0:19:07.89,Default - Phantom,crowd,0,0,0,,The one he fought on Uoodo...
+Dialogue: 0,0:19:07.89,0:19:10.89,Default - Phantom,crowd,0,0,0,,The Grim Reaper that's on Shako's ass...
+Dialogue: 0,0:19:11.73,0:19:13.94,Default - Phantom,crowd,0,0,0,,By the way, how far do we need to run?
+Dialogue: 0,0:19:13.94,0:19:16.82,Default - Phantom,crowd,0,0,0,,There're temple ruins farther ahead.
+Dialogue: 0,0:19:34.29,0:19:36.71,Default - Phantom,crowd,0,0,0,,Jeez...
+Dialogue: 0,0:19:36.71,0:19:39.76,Default - Phantom,crowd,0,0,0,,I guess we'll tour some temples instead of having a silver anniversary.
+Dialogue: 0,0:19:40.21,0:19:43.13,Default - Phantom,crowd,0,0,0,,It's too dangerous to just stand around. Hurry and get in.
+Dialogue: 0,0:19:43.13,0:19:44.34,Default - Phantom,crowd,0,0,0,,Is Chirico there?
+Dialogue: 0,0:19:46.30,0:19:48.14,Default - Phantom,crowd,0,0,0,,Where is Chirico?
+Dialogue: 0,0:19:48.64,0:19:50.98,Default - Phantom,crowd,0,0,0,,You're not after me?!
+Dialogue: 0,0:19:50.98,0:19:51.68,Default - Phantom,crowd,0,0,0,,Your Excellency!
+Dialogue: 0,0:19:52.35,0:19:56.11,Default - Phantom,crowd,0,0,0,,You're just bait to lure Chirico out!
+Dialogue: 0,0:19:56.11,0:20:00.57,Default - Phantom,crowd,0,0,0,,I thought Chirico would come if I attacked you!
+Dialogue: 0,0:20:00.57,0:20:01.40,Default - Phantom,crowd,0,0,0,,Damn it!
+Dialogue: 0,0:20:33.02,0:20:33.98,Default - Phantom,crowd,0,0,0,,Your Excellency!
+Dialogue: 0,0:20:34.73,0:20:35.73,Default - Phantom,crowd,0,0,0,,Jerk! You son of a bitch!
+Dialogue: 0,0:20:36.85,0:20:37.27,Default - Phantom,crowd,0,0,0,,Your Excellency!
+Dialogue: 0,0:20:37.27,0:20:38.73,Default - Phantom,crowd,0,0,0,,Potaria!
+Dialogue: 0,0:20:43.82,0:20:46.07,Default - Phantom,crowd,0,0,0,,Chirico! Come out!
+Dialogue: 0,0:20:46.07,0:20:48.07,Default - Phantom,crowd,0,0,0,,I'll kill him unless you do!
+Dialogue: 0,0:20:48.07,0:20:49.33,Default - Phantom,crowd,0,0,0,,Chirico!
+Dialogue: 0,0:20:49.33,0:20:51.66,Default - Phantom,crowd,0,0,0,,Where are you hiding, Chirico?!
+Dialogue: 0,0:20:51.66,0:20:54.16,Default - Phantom,crowd,0,0,0,,Let His Excellency go!
+Dialogue: 0,0:20:54.16,0:20:57.88,Default - Phantom,crowd,0,0,0,,You moron! We really are searching for him!
+Dialogue: 0,0:20:57.88,0:21:00.42,Default - Phantom,crowd,0,0,0,,If you hurt Potaria, you'll pay!
+Dialogue: 0,0:21:03.01,0:21:04.80,Default - Phantom,crowd,0,0,0,,Do not harm His Excellency!
+Dialogue: 0,0:21:04.80,0:21:07.13,Default - Phantom,crowd,0,0,0,,We will consider any other conditions!
+Dialogue: 0,0:21:09.43,0:21:10.39,Default - Phantom,crowd,0,0,0,,Your Excellency!
+Dialogue: 0,0:21:26.95,0:21:27.82,Default - Phantom,crowd,0,0,0,,Potaria...
+Dialogue: 0,0:21:29.20,0:21:30.70,Default - Phantom,crowd,0,0,0,,Potaria!
+Dialogue: 0,0:21:35.58,0:21:36.46,Default - Phantom,crowd,0,0,0,,Potaria!
+Dialogue: 0,0:21:36.46,0:21:37.37,Default - Phantom,crowd,0,0,0,,Don't die!
+Dialogue: 0,0:21:37.37,0:21:40.17,Default - Phantom,crowd,0,0,0,,He can't die! Not from this!
+Dialogue: 0,0:21:40.17,0:21:41.96,Default - Phantom,crowd,0,0,0,,It's fine. It is...
+Dialogue: 0,0:21:42.67,0:21:50.97,Default - Phantom,crowd,0,0,0,,After thirty years, it seems that I have become the old order.
+Dialogue: 0,0:21:50.97,0:21:52.85,Default - Phantom,crowd,0,0,0,,Stop talking!
+Dialogue: 0,0:21:52.85,0:21:56.64,Default - Phantom,crowd,0,0,0,,When His Highness disappeared, the country became new.
+Dialogue: 0,0:21:56.64,0:22:00.48,Default - Phantom,crowd,0,0,0,,I will disappear, and the country will become new again.
+Dialogue: 0,0:22:00.48,0:22:07.19,Default - Phantom,crowd,0,0,0,,Your Highness Kanjelman, I apologize for not fulfilling your...
+Dialogue: 0,0:22:09.20,0:22:10.99,Default - Phantom,crowd,0,0,0,,Potaria! You can't die!
+Dialogue: 0,0:22:11.45,0:22:13.53,Default - Phantom,crowd,0,0,0,,Potaria!
+Dialogue: 0,0:22:13.53,0:22:15.49,Default - Phantom,crowd,0,0,0,,You still owe us!
+Dialogue: 0,0:22:15.91,0:22:18.00,Default - Phantom,crowd,0,0,0,,You hear me, Potaria?!
+Dialogue: 0,0:22:18.00,0:22:21.08,Default - Phantom,crowd,0,0,0,,You jerk! You jerk!
+Dialogue: 0,0:22:54.66,0:22:58.25,ED-roma,,0,0,0,,{\fad(240,0)}samishii toki mo
+Dialogue: 0,0:22:54.66,0:22:58.25,ED-eng,,0,0,0,,{\fad(240,0)}Whenever I'm feeling lonely,
+Dialogue: 0,0:22:58.25,0:23:01.79,ED-roma,,0,0,0,,kanashii toki mo
+Dialogue: 0,0:22:58.25,0:23:01.79,ED-eng,,0,0,0,,whenever I'm feeling sad,
+Dialogue: 0,0:23:01.79,0:23:08.76,ED-roma,,0,0,0,,itsumo anata ga me ni ukabu
+Dialogue: 0,0:23:01.79,0:23:08.76,ED-eng,,0,0,0,,I can always see you floating in my mind.
+Dialogue: 0,0:23:08.76,0:23:12.34,ED-roma,,0,0,0,,hitori no toki mo
+Dialogue: 0,0:23:08.76,0:23:12.34,ED-eng,,0,0,0,,Whenever I'm alone,
+Dialogue: 0,0:23:12.34,0:23:15.89,ED-roma,,0,0,0,,aitai toki mo
+Dialogue: 0,0:23:12.34,0:23:15.89,ED-eng,,0,0,0,,whenever I long for you,
+Dialogue: 0,0:23:15.89,0:23:22.14,ED-roma,,0,0,0,,itsumo anata wa mune no naka
+Dialogue: 0,0:23:15.89,0:23:22.14,ED-eng,,0,0,0,,I can always feel you inside my heart.
+Dialogue: 0,0:23:22.14,0:23:25.73,ED-roma,,0,0,0,,tooku hanarete itemo
+Dialogue: 0,0:23:22.14,0:23:25.73,ED-eng,,0,0,0,,No matter how far apart we may go
+Dialogue: 0,0:23:25.73,0:23:29.15,ED-roma,,0,0,0,,tatoe wakarete itemo
+Dialogue: 0,0:23:25.73,0:23:29.15,ED-eng,,0,0,0,,or if my path should part from yours,
+Dialogue: 0,0:23:29.15,0:23:35.16,ED-roma,,0,0,0,,kono yo no hikari to tomo ni mabushiku
+Dialogue: 0,0:23:29.15,0:23:35.16,ED-eng,,0,0,0,,the memories of you seem to shine in my heart,
+Dialogue: 0,0:23:35.87,0:23:43.50,ED-roma,,0,0,0,,{\fad(0,850)}ani hi no anata ga...
+Dialogue: 0,0:23:35.87,0:23:43.50,ED-eng,,0,0,0,,{\fad(0,850)}brighter than any other light...
+Dialogue: 0,0:23:49.42,0:23:54.89,Default - Phantom,crowd,0,0,0,,The venomous red that once covered this planet is all but gone.
+Dialogue: 0,0:23:54.89,0:23:59.27,Default - Phantom,crowd,0,0,0,,It seems as though thirty years of time has blown away and cleaned the land.
+Dialogue: 0,0:23:59.85,0:24:05.77,Default - Phantom,crowd,0,0,0,,However, just under the seemingly healed earth, a great number of thorns dig in.
+Dialogue: 0,0:24:05.77,0:24:07.57,Default - Phantom,crowd,0,0,0,,Groan at the thorns, and cry from the thorns.
+Dialogue: 0,0:24:07.57,0:24:11.24,Default - Phantom,crowd,0,0,0,,What has been lost on this planet will not be forgotten.
+Dialogue: 0,0:24:11.24,0:24:14.66,Default - Phantom,crowd,0,0,0,,There is a woman who can only survive by clinging to these thorns.
+Dialogue: 0,0:24:14.66,0:24:15.95,Default - Phantom,crowd,0,0,0,,Next time: Sunsa.
+Dialogue: 0,0:24:15.95,0:24:19.45,Default - Phantom,crowd,0,0,0,,"That day," "that time" is reborn in the phantom desert.
+
