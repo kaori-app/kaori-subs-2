@@ -1,0 +1,44 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000040,&H00000040,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title,Trebuchet MS,24,&H00B49BD1,&H000000FF,&H00000000,&H00C09672,-1,0,0,0,100,100,0,0,1,2,3,8,0010,0010,0020,1
+Style: Ep_Title,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00F5AA83,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0010,0010,0260,1
+Style: Preview,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H003B3B3B,&H00C09672,-1,0,0,0,100,100,0,0,1,2,0,7,0045,0497,0060,1
+Style: sign_1179_20__Omitted_,Times new Roman,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0250,0275,0008,1
+Style: sign_1068_14__Image,Arial,20,&H002F1E67,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0408,0158,0085,1
+Style: Ep_Title - Copy,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H004A97F1,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0010,0010,0260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.54,0:00:05.00,Show_Title,Text,0000,0000,0000,,{\fad(481,1)}The IDOLM@STER\N{\c&HFFFFFF&}Cinderella Girls Theater
+Dialogue: 0,0:00:01.45,0:00:03.77,Main,Anastasia,0000,0000,0000,,{\i1}Cinderella Girls Theater{\i0}.
+Dialogue: 0,0:00:05.00,0:00:07.50,Ep_Title - Copy,Text,0000,0000,0000,,Where Used Articles Go
+Dialogue: 0,0:00:09.15,0:00:14.93,Main,US,0000,0000,0000,,This is so great! So great! \NSo great! Great-aiyaki!
+Dialogue: 0,0:00:15.44,0:00:18.18,Main,NE,0000,0000,0000,,Your costume collection\Nis growing, Suzuho-cchi!
+Dialogue: 0,0:00:18.18,0:00:20.76,Main,US,0000,0000,0000,,Yeah, it's the Suzuho collection!
+Dialogue: 0,0:00:20.91,0:00:25.15,Main,US,0000,0000,0000,,New Year's mochi, amazake, \Na Halloween pumpkin and a dragon...
+Dialogue: 0,0:00:25.15,0:00:29.50,Main,NE,0000,0000,0000,,A pharaoh, the sun... \NThere's also the phoenix, too...
+Dialogue: 0,0:00:30.77,0:00:32.71,Main,NE,0000,0000,0000,,But since we're still growing,
+Dialogue: 0,0:00:32.71,0:00:34.86,Main,,0000,0000,0000,,you probably won't be able\Nwear them again, no?
+Dialogue: 0,0:00:34.86,0:00:36.33,Main,,0000,0000,0000,,Are you going to alter them?
+Dialogue: 0,0:00:36.33,0:00:40.53,Main,US,0000,0000,0000,,Nope. But I'm going to keep\Nthem in perfect condition.
+Dialogue: 0,0:00:40.84,0:00:46.33,Main,US,0000,0000,0000,,Someday, I'm going to pass these down \Nto a junior who'll fit in 'em perfectly.
+Dialogue: 0,0:00:44.56,0:00:50.04,sign_1068_14__Image,Text,0000,0000,0000,,{\fad(769,1)}*Image
+Dialogue: 0,0:00:46.33,0:00:48.45,Main,IN,0000,0000,0000,,It fits perfectly.
+Dialogue: 0,0:00:48.45,0:00:50.04,Main,NE,0000,0000,0000,,I see.
+Dialogue: 0,0:00:50.21,0:00:53.06,Main,US,0000,0000,0000,,I'm going to pour my heart and soul into raising
+Dialogue: 0,0:00:53.06,0:00:55.90,Main,US,0000,0000,0000,,Nina-chan to be a master costumed comedian!
+Dialogue: 0,0:00:56.80,0:00:59.69,Narrator,NA,0000,0000,0000,,They are all idols, not comedians.
+

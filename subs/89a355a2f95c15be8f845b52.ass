@@ -1,0 +1,46 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000040,&H00000040,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title,Trebuchet MS,24,&H00B49BD1,&H000000FF,&H00000000,&H00C09672,-1,0,0,0,100,100,0,0,1,2,3,8,0010,0010,0020,1
+Style: Ep_Title,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H003D9DFC,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0010,0010,0110,1
+Style: Preview,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H003B3B3B,&H00C09672,-1,0,0,0,100,100,0,0,1,2,0,7,0045,0497,0060,1
+Style: sign_1179_20__Omitted_,Times new Roman,24,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0250,0275,0008,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.54,0:00:05.00,Show_Title,Text,0000,0000,0000,,{\fad(481,1)}The IDOLM@STER\N{\c&HFFFFFF&}Cinderella Girls Theater
+Dialogue: 0,0:00:01.45,0:00:03.77,Main,Anastasia,0000,0000,0000,,{\i1}Cinderella Girls Theater{\i0}.
+Dialogue: 0,0:00:05.00,0:00:07.50,Ep_Title,Text,0000,0000,0000,,Pinky Swear Gently
+Dialogue: 0,0:00:07.94,0:00:09.52,Main,Mika,0000,0000,0000,,Welcome back, Miria-chan.
+Dialogue: 0,0:00:09.52,0:00:12.01,Main,Rika,0000,0000,0000,,Hey, how'd your date with P-kun go?
+Dialogue: 0,0:00:12.36,0:00:14.41,Main,Miri,0000,0000,0000,,It was so much fun!
+Dialogue: 0,0:00:14.41,0:00:17.76,Main,Miri,0000,0000,0000,,It's all thanks to you girls for \Nhelping me pick out this outfit!
+Dialogue: 0,0:00:19.00,0:00:20.27,Main,Miri,0000,0000,0000,,Then we ended our date
+Dialogue: 0,0:00:20.27,0:00:23.92,Main,,0000,0000,0000,,by pinky swearing that \Nwe'd go out and play again.
+Dialogue: 0,0:00:25.25,0:00:27.51,Main,Miri,0000,0000,0000,,Oh, that reminds me.
+Dialogue: 0,0:00:27.51,0:00:29.23,Main,Miri,0000,0000,0000,,Pinky swears are scary.
+Dialogue: 0,0:00:29.23,0:00:31.20,Main,,0000,0000,0000,,There's that saying where they \Nmake you drink a thousand needles.
+Dialogue: 0,0:00:31.20,0:00:34.11,Main,Girl,0000,0000,0000,,Well, it is pinky swearing...
+Dialogue: 0,0:00:34.11,0:00:36.40,Main,Miri,0000,0000,0000,,Couldn't they be gentler?
+Dialogue: 0,0:00:36.40,0:00:37.53,Main,Girl,0000,0000,0000,,True...
+Dialogue: 0,0:00:37.53,0:00:41.04,Main,Girl,0000,0000,0000,,Why don't we just change the \Nsong to "Kagome Kagome"?
+Dialogue: 0,0:00:41.32,0:00:44.29,Main,Miri,0000,0000,0000,,Oh, good idea! Let's give it a try.
+Dialogue: 0,0:00:45.01,0:00:47.87,Main,Both,0000,0000,0000,,Kagome, kagome
+Dialogue: 0,0:00:47.87,0:00:50.12,Main,Both,0000,0000,0000,,Inside the cage is the {\i1}omitted{\i0}
+Dialogue: 0,0:00:49.19,0:00:50.28,sign_1179_20__Omitted_,Sign,0000,0000,0000,,(Omitted)
+Dialogue: 0,0:00:50.12,0:00:54.02,Main,Both,0000,0000,0000,,Who's that standing behind me?
+Dialogue: 0,0:00:54.02,0:00:55.81,Main,Both,0000,0000,0000,,Pinky swear complete!
+Dialogue: 0,0:00:57.68,0:01:00.05,Main,Girl,0000,0000,0000,,You ended up calling it \Na pinky swear anyway...
+

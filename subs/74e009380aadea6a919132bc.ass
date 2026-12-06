@@ -1,0 +1,47 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,0010,0010,0008,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narrator,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000040,&H00000040,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title,Trebuchet MS,24,&H00B49BD1,&H000000FF,&H00000000,&H00C09672,-1,0,0,0,100,100,0,0,1,2,3,8,0010,0010,0020,1
+Style: Ep_Title,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00F5AA83,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0010,0010,0260,1
+Style: Preview,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H003B3B3B,&H00C09672,-1,0,0,0,100,100,0,0,1,2,0,7,0045,0497,0060,1
+Style: squeeze,Arial,20,&H005F0069,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0080,0010,0060,1
+Style: squeeze2,Arial,20,&H00D8AF59,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0100,0010,0040,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.54,0:00:05.00,Show_Title,Text,0000,0000,0000,,{\fad(481,1)}The IDOLM@STER\N{\c&HFFFFFF&}Cinderella Girls Theater
+Dialogue: 0,0:00:01.35,0:00:03.31,Main,HA,0000,0000,0000,,{\i1}Cinderella Girls Theater{\i0}.
+Dialogue: 0,0:00:05.00,0:00:07.50,Ep_Title,Text,0000,0000,0000,,What Are You Talking About?
+Dialogue: 0,0:00:08.00,0:00:10.50,Main,Aki,0000,0000,0000,,I have a favor to ask of you, Producer!
+Dialogue: 0,0:00:10.50,0:00:15.13,Main,,0000,0000,0000,,I'd like to you participate \Nin this event with me!
+Dialogue: 0,0:00:19.46,0:00:21.82,Main,Aki,0000,0000,0000,,What will you need, you ask?
+Dialogue: 0,0:00:21.82,0:00:23.32,Main,Aki,0000,0000,0000,,Let me think...
+Dialogue: 0,0:00:23.32,0:00:26.48,Main,Aki,0000,0000,0000,,For now, I'd say the ability to be stealthy!
+Dialogue: 0,0:00:26.48,0:00:27.60,Main,,0000,0000,0000,,Like a ninja!
+Dialogue: 0,0:00:27.60,0:00:29.38,Italics,??,0000,0000,0000,,Are they talking about ninjas?
+Dialogue: 0,0:00:27.81,0:00:28.77,squeeze2,,0000,0000,0000,,{\fad(238,431)}Smile
+Dialogue: 0,0:00:29.38,0:00:31.41,Main,Aki,0000,0000,0000,,This time, it'll be a hand gun tournament.
+Dialogue: 0,0:00:31.41,0:00:33.74,Main,,0000,0000,0000,,I'll be able to provide \Nthe equipment for you.
+Dialogue: 0,0:00:33.74,0:00:38.28,Main,Aki,0000,0000,0000,,The field is a bit small, so you need to \Nbe able to get close to your opponent.
+Dialogue: 0,0:00:35.58,0:00:36.74,Italics,??,0000,0000,0000,,{\a6}Or not.
+Dialogue: 0,0:00:39.17,0:00:42.41,Main,Aki,0000,0000,0000,,Also, another important thing. \NPlease beware of zombies.
+Dialogue: 0,0:00:42.41,0:00:44.76,Italics,??,0000,0000,0000,,Oh! They're talking about zombies.
+Dialogue: 0,0:00:42.58,0:00:43.54,squeeze,,0000,0000,0000,,{\fad(232,352)}Smile
+Dialogue: 0,0:00:44.76,0:00:49.26,Main,Aki,0000,0000,0000,,Zombies are players who break the rules \Nand continue to play even when they're shot.
+Dialogue: 0,0:00:49.26,0:00:51.19,Main,,0000,0000,0000,,A hit is self-declared.
+Dialogue: 0,0:00:50.17,0:00:52.02,Italics,,0000,0000,0000,,Or not...
+Dialogue: 0,0:00:52.65,0:00:58.81,Main,Aki,0000,0000,0000,,Well, you're honest, so I don't\Nhave to worry about that.
+Dialogue: 0,0:00:58.81,0:01:00.81,Main,,0000,0000,0000,,
+
