@@ -1,0 +1,397 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 888
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0.0,2,10,10,30,1
+Style: Italics,Roboto Medium,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.0,0.0,2,10,10,30,1
+Style: Copyright,Comic Sans MS,45,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0.0,2,10,10,105,1
+Style: Nameplate,Creative Over Trial,50,&H007DD6F3,&H000000FF,&H0015080C,&H00000000,0,0,0,0,100,100,0,0,1,7.0,0.0,2,10,10,105,1
+Style: Nameplate2,Creative Over Trial,50,&H0080BED7,&H000000FF,&H0015080C,&H00000000,0,0,0,0,100,100,0,0,1,7.0,0.0,2,10,10,105,1
+Style: Sign,Noto Sans,60,&H0053729F,&H000000FF,&H00393C53,&H00000000,-1,0,0,0,100,100,0,0,1,6.0,0.0,2,10,10,105,1
+Style: Sign1,Noto Sans,60,&H00445B70,&H000000FF,&H00292833,&H00000000,-1,0,0,0,100,100,0,0,1,6.0,0.0,2,10,10,105,1
+Style: Sign2,Comic Sans MS,45,&H000ADBE8,&H000000FF,&H003A2EBE,&H00000000,-1,0,0,0,100,100,0,0,1,0,0.0,2,10,10,105,1
+Style: Sign3,Comic Sans MS,55,&H0055E2ED,&H000000FF,&H002317BE,&H00000000,-1,0,0,0,100,100,0,0,1,0,0.0,2,10,10,105,1
+Style: Sign4,Comic Sans MS,55,&H0059EEF2,&H000000FF,&H002D32F3,&H00000000,0,0,0,0,100,100,0,0,1,0,0.0,2,10,10,105,1
+Style: Sign5,Noto Sans,45,&H00394348,&H000000FF,&H0067747E,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0.0,2,10,10,105,1
+Style: Sign6,Noto Sans,45,&H002A2F37,&H000000FF,&H007E8FA0,&H00000000,0,0,0,0,100,100,0,0,1,3.0,0.0,2,10,10,105,1
+Style: Sign7,Roboto Medium,60,&H00171720,&H000000FF,&H00EDEDF8,&H0001016C,0,0,0,0,100,100,0,0,1,3.0,4.0,2,10,10,30,1
+Style: Sign7-1,Noto Sans,50,&H00000000,&H000000FF,&H007E8FA0,&H00000000,-1,0,0,0,100,100,0,0,1,0,0.0,2,10,10,105,1
+Style: Skill,Creative Over Trial,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,30,1
+Style: Skill2,Creative Over Trial,60,&H000706C0,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,30,1
+Style: Continue,Creative Over Trial,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,30,1
+Style: Default2,Roboto Medium,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.4,0.0,2,10,10,105,1
+Style: ED,Roboto Medium,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0.0,2,630,10,115,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.11,0:00:14.58,Copyright,,0,0,0,,{\pos(959,213)\fs50\b1\fad(320,320)}Copyright Notice
+Dialogue: 0,0:00:12.11,0:00:14.58,Copyright,,0,0,0,,{\pos(962,764)\fs35\fad(320,320)}The complete copyright of the 2026 Demon Hunter animation and all characters, visuals, videos, music, etc., belongs to Changsha Shenman \NCulture Technology Co., Ltd. No individual, organization, or institution may reproduce, modify, edit, or use this work in any other form \Nwithout the prior written authorization of Changsha Shenman Culture Technology Co., Ltd. If any infringement is discovered, Changsha \NShenman Culture Technology Co., Ltd. will pursue the infringer's legal liability and economic compensation in accordance with the law.
+Dialogue: 0,0:00:14.75,0:00:17.38,Copyright,,0,0,0,,{\pos(946,296)\fad(320,320)}Underage viewer discretion is advised
+Dialogue: 0,0:00:14.75,0:00:17.38,Copyright,,0,0,0,,{\pos(955,626)\fad(320,320)}This is a work of CGI. Please do not imitate in real life
+Dialogue: 0,0:00:17.63,0:00:20.74,Copyright,,0,0,0,,{\pos(958,399)\fad(400,400)}Adapted from {\c&H0404f9&}I Eat Tomatoes' {\c&HFFFFFF&}original novel, 《The Demon Hunter》
+Dialogue: 0,0:00:23.48,0:00:25.96,Sign,,0,0,0,,{\move(655,410,630,410)}Tongfu Inn
+Dialogue: 0,0:00:24.12,0:00:25.97,Default,,0,0,0,,Once I've mastered the Sword Sect's legacy within me,
+Dialogue: 0,0:00:25.97,0:00:27.57,Default,,0,0,0,,I'll come for you, Chuan.
+Dialogue: 0,0:00:27.57,0:00:28.85,Default,,0,0,0,,Don't keep me waiting too long.
+Dialogue: 0,0:00:28.85,0:00:30.61,Default,,0,0,0,,Don't worry. It won't be long.
+Dialogue: 0,0:00:32.68,0:00:33.37,Default,,0,0,0,,From now on...
+Dialogue: 0,0:00:34.44,0:00:35.33,Default,,0,0,0,,From now on...
+Dialogue: 0,0:00:35.68,0:00:36.81,Default,,0,0,0,,- We'll slay demons together!\N- We'll slay demons together!
+Dialogue: 0,0:00:39.12,0:00:40.49,Default,,0,0,0,,Let's go, Scamp.
+Dialogue: 0,0:00:41.53,0:00:42.21,Default,,0,0,0,,I'm off!
+Dialogue: 0,0:00:43.92,0:00:44.76,Default,,0,0,0,,Take it slow.
+Dialogue: 0,0:00:44.76,0:00:45.37,Default,,0,0,0,,Slow down!
+Dialogue: 0,0:00:50.64,0:00:51.29,Sign1,,0,0,0,,{\move(708,110,702,102)\frz9}Tongfu Inn
+Dialogue: 0,0:00:56.40,0:00:57.48,Default,,0,0,0,,I'm starving.
+Dialogue: 0,0:00:57.48,0:00:58.40,Default,,0,0,0,,When's dinner?
+Dialogue: 0,0:00:58.40,0:00:59.44,Default,,0,0,0,,Here it comes!
+Dialogue: 0,0:00:59.44,0:01:01.24,Default,,0,0,0,,The main dish of the day!
+Dialogue: 0,0:01:11.00,0:01:12.04,Default,,0,0,0,,- This is...?\N- This is...?
+Dialogue: 0,0:01:12.04,0:01:12.93,Default,,0,0,0,,What?
+Dialogue: 0,0:01:15.88,0:01:18.18,Sign2,,0,0,0,,{\move(1426,545,1488,568)\frz8}Engagement Contract
+Dialogue: 0,0:01:16.12,0:01:17.21,Default,,0,0,0,,- An engagement contract?\N- An engagement contract?
+Dialogue: 0,0:01:18.48,0:01:19.16,Default,,0,0,0,,You...
+Dialogue: 0,0:01:19.16,0:01:19.98,Default,,0,0,0,,And her...
+Dialogue: 0,0:01:20.28,0:01:21.36,Default,,0,0,0,,An engagement contract?
+Dialogue: 0,0:01:21.36,0:01:23.24,Default,,0,0,0,,How come I didn't know about something this big?
+Dialogue: 0,0:01:23.60,0:01:24.73,Default,,0,0,0,,You two kept this from me?
+Dialogue: 0,0:01:26.00,0:01:28.33,Default,,0,0,0,,Well, everyone's here today.
+Dialogue: 0,0:01:28.68,0:01:29.44,Default,,0,0,0,,But...
+Dialogue: 0,0:01:29.44,0:01:31.07,Default,,0,0,0,,But Qiyue isn't here.
+Dialogue: 0,0:01:31.44,0:01:32.53,Default,,0,0,0,,She already signed it.
+Dialogue: 0,0:01:31.85,0:01:32.88,Sign3,,0,0,0,,{\move(771,641,777,612)\frz25}Liu Qiyue
+Dialogue: 0,0:01:33.96,0:01:36.89,Default,,0,0,0,,She said she can't come down from the mountain yet,
+Dialogue: 0,0:01:37.20,0:01:40.32,Default,,0,0,0,,but this was already decided between you two long ago.
+Dialogue: 0,0:01:40.97,0:01:41.65,Default,,0,0,0,,Well?
+Dialogue: 0,0:01:42.32,0:01:43.21,Default,,0,0,0,,You're not signing?
+Dialogue: 0,0:01:43.68,0:01:44.45,Default,,0,0,0,,Hold on!
+Dialogue: 0,0:01:44.84,0:01:46.09,Default,,0,0,0,,Of course I'll sign.
+Dialogue: 0,0:01:48.48,0:01:50.76,Default,,0,0,0,,So you two already pledged yourselves to each other.
+Dialogue: 0,0:01:50.76,0:01:52.17,Default,,0,0,0,,When did this happen?
+Dialogue: 0,0:01:52.72,0:01:55.04,Default,,0,0,0,,A couple of days ago at Yuanchu Mountain?
+Dialogue: 0,0:01:55.04,0:01:56.76,Default,,0,0,0,,During the battle at Dongning Prefecture?
+Dialogue: 0,0:01:56.76,0:01:58.37,Default,,0,0,0,,Don't tell me it was during the Demon Slaying Contest?
+Dialogue: 0,0:02:00.52,0:02:02.21,Default,,0,0,0,,Much earlier than you think.
+Dialogue: 0,0:02:03.64,0:02:04.72,Default,,0,0,0,,Tell us about it.
+Dialogue: 0,0:02:04.72,0:02:05.92,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:02:05.92,0:02:06.68,Default,,0,0,0,,Tell us now.
+Dialogue: 0,0:02:06.68,0:02:07.92,Default,,0,0,0,,Look at this kid.
+Dialogue: 0,0:02:07.44,0:02:10.92,Sign4,,0,0,0,,{\pos(854,597)\frz-7\fad(0,1360)}Liu Qiyue         {\b1}Meng Chuan
+Dialogue: 0,0:02:07.92,0:02:09.06,Default,,0,0,0,,- Oh, come on.\N- Are you shy?
+Dialogue: 0,0:02:09.88,0:02:11.32,Default,,0,0,0,,What's there to be shy about?
+Dialogue: 0,0:02:11.32,0:02:16.81,Default,,0,0,0,,{\fad(400,960)}Six months before Meng Chuan mastered the secret technique. \NDuring the hottest summer in Dongning Prefecture.
+Dialogue: 0,0:02:26.04,0:02:27.28,Default,,0,0,0,,In the Cangyuan Realm,
+Dialogue: 0,0:02:28.16,0:02:30.48,Default,,0,0,0,,before my Saint system appeared,
+Dialogue: 0,0:02:31.48,0:02:35.56,Default,,0,0,0,,cultivation here was all about bloodline.
+Dialogue: 0,0:02:38.88,0:02:41.00,Default,,0,0,0,,Among dozens of bloodlines,
+Dialogue: 0,0:02:41.00,0:02:43.68,Default,,0,0,0,,the true dragon and phoenix bloodlines were the highest.
+Dialogue: 0,0:02:45.16,0:02:47.92,Default,,0,0,0,,The true dragon bloodline focuses on fusing.
+Dialogue: 0,0:02:48.20,0:02:48.84,Default,,0,0,0,,Deer,
+Dialogue: 0,0:02:48.84,0:02:49.84,Default,,0,0,0,,camel,
+Dialogue: 0,0:02:49.84,0:02:50.52,Default,,0,0,0,,rabbit,
+Dialogue: 0,0:02:50.52,0:02:51.52,Default,,0,0,0,,snake,
+Dialogue: 0,0:02:51.52,0:02:52.44,Default,,0,0,0,,sea-serpent,
+Dialogue: 0,0:02:52.44,0:02:53.36,Default,,0,0,0,,fish,
+Dialogue: 0,0:02:53.36,0:02:54.48,Default,,0,0,0,,eagle,
+Dialogue: 0,0:02:54.48,0:02:55.28,Default,,0,0,0,,tiger,
+Dialogue: 0,0:02:55.28,0:02:56.13,Default,,0,0,0,,and ox.
+Dialogue: 0,0:02:56.92,0:03:01.60,Default,,0,0,0,,Fusing nine bloodlines, \Nthe true dragon bloodline became the strongest,
+Dialogue: 0,0:03:05.00,0:03:06.48,Default,,0,0,0,,while the phoenix bloodline
+Dialogue: 0,0:03:07.64,0:03:10.04,Default,,0,0,0,,hadn't appeared for thousands of years.
+Dialogue: 0,0:03:10.84,0:03:12.56,Default,,0,0,0,,Only one legend remains,
+Dialogue: 0,0:03:13.96,0:03:15.80,Default,,0,0,0,,saying that when disaster comes,
+Dialogue: 0,0:03:16.72,0:03:21.92,Default,,0,0,0,,a phoenix will ride an azure dragon into the sky,
+Dialogue: 0,0:03:23.84,0:03:27.88,Default,,0,0,0,,burning every cloud in sight.
+Dialogue: 0,0:03:33.28,0:03:35.97,Default,,0,0,0,,So this is... a phoenix?
+Dialogue: 0,0:03:36.28,0:03:39.28,Default,,0,0,0,,Kid, this is one incredible phoenix.
+Dialogue: 0,0:03:39.28,0:03:40.21,Default,,0,0,0,,80 coins.
+Dialogue: 0,0:03:40.21,0:03:41.96,Default,,0,0,0,,This crappy drawing for that much?
+Dialogue: 0,0:03:41.96,0:03:43.04,Default,,0,0,0,,Think I'm a three-year-old?
+Dialogue: 0,0:03:43.48,0:03:44.84,Default,,0,0,0,,My drawing skills?
+Dialogue: 0,0:03:44.84,0:03:47.87,Default,,0,0,0,,No one for miles around can match them.
+Dialogue: 0,0:03:47.87,0:03:48.69,Default,,0,0,0,,80 coins!
+Dialogue: 0,0:03:51.40,0:03:53.92,Default,,0,0,0,,I said I wanted a big tiger!
+Dialogue: 0,0:03:55.24,0:03:56.48,Default,,0,0,0,,Your drawing skills...
+Dialogue: 0,0:03:56.48,0:03:57.84,Default,,0,0,0,,No one for miles around
+Dialogue: 0,0:04:00.84,0:04:02.53,Default,,0,0,0,,- can match them?\N- Can match them?
+Dialogue: 0,0:04:20.04,0:04:21.88,Default,,0,0,0,,Amazing drawing!
+Dialogue: 0,0:04:21.88,0:04:23.36,Default,,0,0,0,,This tiger looks so real.
+Dialogue: 0,0:04:23.36,0:04:24.92,Default,,0,0,0,,Especially those eyes.
+Dialogue: 0,0:04:25.88,0:04:28.12,Default,,0,0,0,,Hey, handsome, can you draw an eagle?
+Dialogue: 0,0:04:28.12,0:04:29.40,Default,,0,0,0,,One that's soaring through the sky.
+Dialogue: 0,0:04:32.24,0:04:33.29,Default,,0,0,0,,You still need practice.
+Dialogue: 0,0:04:38.96,0:04:40.56,Default,,0,0,0,,Why are you still holding that pheasant?
+Dialogue: 0,0:04:41.00,0:04:42.08,Default,,0,0,0,,I'm not feeling well.
+Dialogue: 0,0:04:42.08,0:04:43.09,Default,,0,0,0,,I want some candy.
+Dialogue: 0,0:04:45.00,0:04:46.12,Default,,0,0,0,,What were you doing just now?
+Dialogue: 0,0:04:46.12,0:04:47.01,Default,,0,0,0,,Me?
+Dialogue: 0,0:04:47.32,0:04:48.52,Default,,0,0,0,,Nothing much.
+Dialogue: 0,0:04:48.52,0:04:49.36,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:04:49.36,0:04:51.52,Default,,0,0,0,,The Taoist monastery is waiting for all the disciples to gather.
+Dialogue: 0,0:04:52.24,0:04:53.28,Default,,0,0,0,,What's up?
+Dialogue: 0,0:04:53.28,0:04:54.08,Default,,0,0,0,,Probably a mission.
+Dialogue: 0,0:04:57.60,0:04:58.20,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:04:58.20,0:05:00.08,Default,,0,0,0,,Senior Bai is going to challenge Senior Brother.
+Dialogue: 0,0:05:03.32,0:05:05.97,Default,,0,0,0,,Beat you, and I'll be the Senior Brother!
+Dialogue: 0,0:05:06.28,0:05:08.56,Default,,0,0,0,,You're usually such a slacker,
+Dialogue: 0,0:05:08.56,0:05:10.09,Default,,0,0,0,,but you've actually got some ambition.
+Dialogue: 0,0:05:10.96,0:05:12.52,Italics,,0,0,0,,Once I become the Senior Brother,
+Dialogue: 0,0:05:12.52,0:05:16.20,Italics,,0,0,0,,at the Qiqiao Lantern Festival, \NQingping will definitely pay more attention to me.
+Dialogue: 0,0:05:18.51,0:05:19.85,Nameplate,,0,0,0,,{\pos(659,211)\fad(100,0)}Marrow Washing \NMid phase
+Dialogue: 0,0:05:23.96,0:05:24.76,Default,,0,0,0,,Six moves.
+Dialogue: 0,0:05:24.76,0:05:25.87,Default,,0,0,0,,Senior Bai lasted six moves this time!
+Dialogue: 0,0:05:25.87,0:05:27.12,Default,,0,0,0,,Not bad, Senior Bai.
+Dialogue: 0,0:05:27.12,0:05:28.73,Default,,0,0,0,,You lasted one move longer than last time.
+Dialogue: 0,0:05:28.73,0:05:29.64,Default,,0,0,0,,A new mission's posted!
+Dialogue: 0,0:05:29.64,0:05:30.68,Default,,0,0,0,,Let's go check it out!
+Dialogue: 0,0:05:32.44,0:05:34.72,Sign5,,0,0,0,,{\move(1155,545,1135,545)}Bandit Suppression Map
+Dialogue: 0,0:05:32.60,0:05:33.52,Default,,0,0,0,,Alright.
+Dialogue: 0,0:05:33.52,0:05:36.36,Default,,0,0,0,,Everyone, here's the new mission.
+Dialogue: 0,0:05:36.76,0:05:40.61,Default,,0,0,0,,Now that it's hot, all the troublemakers are popping up.
+Dialogue: 0,0:05:41.00,0:05:43.22,Default,,0,0,0,,Time to clean up the area.
+Dialogue: 0,0:05:43.88,0:05:45.96,Default,,0,0,0,,There are six bandit strongholds outside Dongning Prefecture.
+Dialogue: 0,0:05:45.96,0:05:47.16,Default,,0,0,0,,Split into teams.
+Dialogue: 0,0:05:46.84,0:05:49.60,Sign6,,0,0,0,,{\pos(916,307)\frz-9\fad(160,0)}Bandit Suppression Map
+Dialogue: 0,0:05:47.16,0:05:48.61,Default,,0,0,0,,Wipe them all out.
+Dialogue: 0,0:05:49.12,0:05:51.93,Default,,0,0,0,,Complete the mission, and you'll get elixirs.
+Dialogue: 0,0:05:52.36,0:05:55.52,Default,,0,0,0,,The Demon Slaying Contest is next year, after all.
+Dialogue: 0,0:05:55.52,0:05:56.85,Default,,0,0,0,,Everyone, do your best!
+Dialogue: 0,0:05:57.68,0:05:58.68,Default,,0,0,0,,Have you heard?
+Dialogue: 0,0:05:58.68,0:06:00.16,Default,,0,0,0,,Mei Yuanzhi mastered the secret technique.
+Dialogue: 0,0:06:00.16,0:06:01.45,Default,,0,0,0,,He's already gone to Yuyang Palace.
+Dialogue: 0,0:06:04.04,0:06:06.41,Default,,0,0,0,,[Bandit Wanted Poster]
+Dialogue: 0,0:06:09.92,0:06:12.56,Default,,0,0,0,,You two buddies are teaming up again?
+Dialogue: 0,0:06:13.32,0:06:14.44,Default,,0,0,0,,- Buddies?\N- Buddies?
+Dialogue: 0,0:06:15.80,0:06:18.24,Default,,0,0,0,,The mission we got is a tough one.
+Dialogue: 0,0:06:18.24,0:06:19.00,Default,,0,0,0,,No worries.
+Dialogue: 0,0:06:19.00,0:06:20.77,Default,,0,0,0,,We have been through worse, buddy.
+Dialogue: 0,0:06:21.08,0:06:23.04,Default,,0,0,0,,What's the deal with you and her?
+Dialogue: 0,0:06:23.04,0:06:24.48,Default,,0,0,0,,We're just buddies.
+Dialogue: 0,0:06:24.86,0:06:26.45,Default,,0,0,0,,Let's grab a drink after our shift, buddy.
+Dialogue: 0,0:06:26.94,0:06:27.76,Default,,0,0,0,,Good buddies.
+Dialogue: 0,0:06:27.84,0:06:28.60,Default,,0,0,0,,Good buddies.
+Dialogue: 0,0:06:29.96,0:06:31.44,Default,,0,0,0,,- Come on, buddy.\N- Come on, buddy.
+Dialogue: 0,0:06:31.44,0:06:32.68,Default,,0,0,0,,- Here's to the top.\N- Here's to the top.
+Dialogue: 0,0:06:32.68,0:06:34.00,Default,,0,0,0,,- Luck be with us.\N- Luck be with us.
+Dialogue: 0,0:06:32.79,0:06:34.65,Nameplate2,,0,0,0,,{\pos(598,215)\fad(240,0)}Mission Location \NMad Ox Stronghold
+Dialogue: 0,0:06:34.00,0:06:36.88,Default,,0,0,0,,- We've got it all, you and me!\N- We've got it all, you and me!
+Dialogue: 0,0:06:36.88,0:06:38.52,Default,,0,0,0,,- Fortune all year round...\N- Fortune all year round...
+Dialogue: 0,0:06:44.56,0:06:45.97,Default,,0,0,0,,- Come on, buddy...\N- Come on, buddy...
+Dialogue: 0,0:06:48.76,0:06:51.60,Default,,0,0,0,,In Dongning Prefecture, there are\Nthree people... we don't mess with.
+Dialogue: 0,0:06:51.60,0:06:52.60,Default,,0,0,0,,First,
+Dialogue: 0,0:06:52.60,0:06:54.96,Default,,0,0,0,,don't mess with Dongning Prefecture's number one...
+Dialogue: 0,0:06:54.96,0:06:56.16,Default,,0,0,0,,ge... genius,
+Dialogue: 0,0:06:56.16,0:06:57.04,Default,,0,0,0,,Mei Yuanzhi.
+Dialogue: 0,0:06:57.32,0:06:59.69,Nameplate2,,0,0,0,,{\pos(656,193)\fs55}Leader of \NMad Ox Stronghold
+Dialogue: 0,0:06:57.49,0:06:59.70,Sign7,,0,0,0,,{\pos(1501,58)}Bandit Wanted Poster
+Dialogue: 0,0:06:57.49,0:06:59.70,Sign7-1,,0,0,0,,{\pos(1498,105)}Dongning Prefecture
+Dialogue: 0,0:06:59.92,0:07:00.61,Default,,0,0,0,,Second,
+Dialogue: 0,0:07:00.92,0:07:04.16,Default,,0,0,0,,don't mess with Jinghu Taoist monastery's Senior Brother, Wu...
+Dialogue: 0,0:07:04.64,0:07:05.69,Default,,0,0,0,,Wu Qi.
+Dialogue: 0,0:07:06.24,0:07:07.05,Default,,0,0,0,,Third,
+Dialogue: 0,0:07:07.33,0:07:10.01,Default,,0,0,0,,don't mess with Meng family's yo... yo...
+Dialogue: 0,0:07:10.01,0:07:10.92,Default,,0,0,0,,young master,
+Dialogue: 0,0:07:10.92,0:07:11.45,Default,,0,0,0,,Meng...
+Dialogue: 0,0:07:11.68,0:07:12.21,Default,,0,0,0,,Meng...
+Dialogue: 0,0:07:12.64,0:07:13.61,Default,,0,0,0,,Meng... Meng... Meng...
+Dialogue: 0,0:07:14.40,0:07:15.44,Default,,0,0,0,,Meng... Meng... Meng...
+Dialogue: 0,0:07:16.21,0:07:17.05,Default,,0,0,0,,Chuan!
+Dialogue: 0,0:07:17.96,0:07:19.28,Default,,0,0,0,,What's with Meng Chuan?
+Dialogue: 0,0:07:19.28,0:07:21.96,Default,,0,0,0,,He's got a legendary foul mouth.
+Dialogue: 0,0:07:21.96,0:07:24.20,Default,,0,0,0,,Mess with the first two, worst case, you die.
+Dialogue: 0,0:07:24.20,0:07:25.34,Default,,0,0,0,,Mess with Meng Chuan?
+Dialogue: 0,0:07:26.36,0:07:29.21,Default,,0,0,0,,Your whole family will suffer!
+Dialogue: 0,0:07:30.64,0:07:31.41,Default,,0,0,0,,Who... Who...
+Dialogue: 0,0:07:31.41,0:07:32.64,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:07:33.60,0:07:35.17,Default,,0,0,0,,Lo... Lo... Lo... Look behind you.
+Dialogue: 0,0:07:36.12,0:07:38.44,Default,,0,0,0,,You sure talked slick about me just now.
+Dialogue: 0,0:07:38.44,0:07:39.73,Default,,0,0,0,,Guess I'll deal with you first.
+Dialogue: 0,0:07:46.80,0:07:47.92,Default,,0,0,0,,A... A... A...
+Dialogue: 0,0:07:47.92,0:07:48.96,Default,,0,0,0,,A robbery!
+Dialogue: 0,0:07:48.96,0:07:50.24,Default,,0,0,0,,Ro... Ro... Robbery?
+Dialogue: 0,0:07:50.24,0:07:51.33,Default,,0,0,0,,I'm here to beat you up!
+Dialogue: 0,0:08:14.12,0:08:16.04,Default,,0,0,0,,Keeping such weird pets.
+Dialogue: 0,0:08:29.36,0:08:31.59,Default,,0,0,0,,Qiyue, once I master the secret technique,
+Dialogue: 0,0:08:31.84,0:08:34.60,Default,,0,0,0,,I'm going to break off that engagement with the Yun family!
+Dialogue: 0,0:08:35.76,0:08:36.29,Default,,0,0,0,,Why?
+Dialogue: 0,0:08:36.29,0:08:37.31,Default,,0,0,0,,Cultivation comes first.
+Dialogue: 0,0:08:37.72,0:08:38.93,Default,,0,0,0,,Once I master the secret technique,
+Dialogue: 0,0:08:39.52,0:08:42.33,Default,,0,0,0,,I'll join the Demon Slaying Contest and enter Yuanchu Mountain.
+Dialogue: 0,0:08:42.92,0:08:45.53,Default,,0,0,0,,No time for lovey-dovey stuff.
+Dialogue: 0,0:08:45.53,0:08:46.29,Default,,0,0,0,,Right?
+Dialogue: 0,0:08:48.00,0:08:48.76,Default,,0,0,0,,I'm all for it!
+Dialogue: 0,0:08:48.76,0:08:49.96,Default,,0,0,0,,Cultivation comes first.
+Dialogue: 0,0:08:49.96,0:08:53.45,Default,,0,0,0,,Anyway, I'm thinking of moving out \Nof Meng's Mansion in a couple of days.
+Dialogue: 0,0:08:54.44,0:08:55.13,Default,,0,0,0,,Why?
+Dialogue: 0,0:08:58.28,0:09:00.05,Default,,0,0,0,,Is Third Uncle singing again in the middle of the night?
+Dialogue: 0,0:09:00.56,0:09:02.64,Default,,0,0,0,,♪ Little phoenix ♪
+Dialogue: 0,0:09:02.64,0:09:04.48,Default,,0,0,0,,♪ In bright clothes ♪
+Dialogue: 0,0:09:04.48,0:09:07.92,Default,,0,0,0,,♪ Comes back here when spring shows ♪
+Dialogue: 0,0:09:08.20,0:09:10.33,Default,,0,0,0,,I might even move out of Dongning Prefecture.
+Dialogue: 0,0:09:10.33,0:09:11.13,Default,,0,0,0,,What?
+Dialogue: 0,0:09:11.72,0:09:12.77,Default,,0,0,0,,You don't like living here?
+Dialogue: 0,0:09:14.76,0:09:15.98,Default,,0,0,0,,Or did someone upset you again?
+Dialogue: 0,0:09:15.98,0:09:18.51,Default,,0,0,0,,You can stay with the Meng family as long as you want.
+Dialogue: 0,0:09:18.52,0:09:19.64,Default,,0,0,0,,That's exactly the problem.
+Dialogue: 0,0:09:23.88,0:09:24.44,Default,,0,0,0,,You...
+Dialogue: 0,0:09:24.97,0:09:25.92,Default,,0,0,0,,You're acting weird.
+Dialogue: 0,0:09:27.57,0:09:32.94,Default,,0,0,0,,You think I'd let you two blabbermouths get to me?
+Dialogue: 0,0:09:31.28,0:09:32.94,Nameplate,,0,0,0,,{\pos(1276,185)\fad(0,320)}Foundation Building \NPerfection
+Dialogue: 0,0:09:35.44,0:09:36.46,Default,,0,0,0,,You wouldn't get it.
+Dialogue: 0,0:09:49.03,0:09:49.96,Default,,0,0,0,,What now...?
+Dialogue: 0,0:09:50.60,0:09:51.25,Default,,0,0,0,,Qiyue!
+Dialogue: 0,0:09:52.08,0:09:54.41,Default,,0,0,0,,You've fallen!
+Dialogue: 0,0:10:19.22,0:10:20.00,Default,,0,0,0,,Qiyue.
+Dialogue: 0,0:10:20.00,0:10:20.80,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:10:22.64,0:10:24.45,Default,,0,0,0,,My vital qi's been off lately.
+Dialogue: 0,0:10:24.45,0:10:25.89,Default,,0,0,0,,Every time I try to use my power, this happens.
+Dialogue: 0,0:10:26.48,0:10:28.00,Default,,0,0,0,,Playing dirty, huh?
+Dialogue: 0,0:10:28.00,0:10:30.41,Default,,0,0,0,,Trying to mislead me?
+Dialogue: 0,0:10:30.88,0:10:32.05,Default,,0,0,0,,You got me!
+Dialogue: 0,0:10:34.24,0:10:36.81,Default,,0,0,0,,So that's why you wanna move out?
+Dialogue: 0,0:10:40.40,0:10:41.48,Default,,0,0,0,,What about the bandit leader?
+Dialogue: 0,0:11:00.36,0:11:01.41,Default,,0,0,0,,Leave him to me.
+Dialogue: 0,0:11:01.41,0:11:02.20,Default,,0,0,0,,Get some rest.
+Dialogue: 0,0:11:03.42,0:11:05.04,Default,,0,0,0,,Your eyesight's pretty awful.
+Dialogue: 0,0:11:33.60,0:11:35.20,Default,,0,0,0,,Your Highness, it's confirmed.
+Dialogue: 0,0:11:35.20,0:11:37.10,Default,,0,0,0,,It's that girl, Liu Qiyue.
+Dialogue: 0,0:11:37.76,0:11:38.54,Default,,0,0,0,,Eighty!
+Dialogue: 0,0:11:49.40,0:11:50.52,Default,,0,0,0,,Look.
+Dialogue: 0,0:11:50.52,0:11:52.36,Default,,0,0,0,,I added something to the candy.
+Dialogue: 0,0:11:52.36,0:11:53.76,Default,,0,0,0,,She reacted just as expected.
+Dialogue: 0,0:11:59.68,0:12:04.36,Default,,0,0,0,,Seems she can't suppress the phoenix bloodline anymore.
+Dialogue: 0,0:12:04.36,0:12:07.08,Default,,0,0,0,,It's about to awaken.
+Dialogue: 0,0:12:08.88,0:12:12.40,Default,,0,0,0,,Finally found you, my dear.
+Dialogue: 0,0:12:27.08,0:12:28.01,Default,,0,0,0,,Stand firm.
+Dialogue: 0,0:12:28.01,0:12:29.49,Default,,0,0,0,,Shoulders sinking, elbows dropping.
+Dialogue: 0,0:12:33.52,0:12:34.81,Default,,0,0,0,,Eyes follow the blade.
+Dialogue: 0,0:12:41.50,0:12:42.77,Default,,0,0,0,,Motion stops, spirit connects!
+Dialogue: 0,0:12:48.44,0:12:49.20,Default,,0,0,0,,So?
+Dialogue: 0,0:12:49.20,0:12:50.45,Default,,0,0,0,,Did I improve, Master?
+Dialogue: 0,0:12:50.92,0:12:52.04,Default,,0,0,0,,It's been a year.
+Dialogue: 0,0:12:52.40,0:12:53.41,Default,,0,0,0,,You didn't forget a thing.
+Dialogue: 0,0:12:53.76,0:12:54.93,Default,,0,0,0,,And you're stronger.
+Dialogue: 0,0:12:55.48,0:12:56.96,Default,,0,0,0,,Is that a compliment?
+Dialogue: 0,0:12:56.96,0:12:59.92,Default,,0,0,0,,I mean, you've got a lot of brute force.
+Dialogue: 0,0:12:59.92,0:13:01.28,Default,,0,0,0,,There's something I need to tell you.
+Dialogue: 0,0:13:02.08,0:13:04.57,Default,,0,0,0,,I might have to take Qiyue and leave.
+Dialogue: 0,0:13:06.44,0:13:07.76,Default,,0,0,0,,Those two idiots.
+Dialogue: 0,0:13:07.76,0:13:08.85,Default,,0,0,0,,They got away fast.
+Dialogue: 0,0:13:29.28,0:13:30.09,Default,,0,0,0,,- Qiyue!\N- Qiyue!
+Dialogue: 0,0:13:44.92,0:13:48.41,Default,,0,0,0,,Right on time, my dear.
+Dialogue: 0,0:13:50.40,0:13:54.17,Default,,0,0,0,,Even as an egg, you're charming.
+Dialogue: 0,0:13:56.64,0:13:57.76,Default,,0,0,0,,Naughty.
+Dialogue: 0,0:13:57.76,0:13:59.20,Default,,0,0,0,,People are watching.
+Dialogue: 0,0:13:59.20,0:14:00.97,Default,,0,0,0,,You're being shy, my dear.
+Dialogue: 0,0:14:05.60,0:14:06.69,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:14:07.20,0:14:11.40,Default,,0,0,0,,I will promise you a grand wedding of the true dragon race.
+Dialogue: 0,0:14:12.04,0:14:13.36,Default,,0,0,0,,After the wedding,
+Dialogue: 0,0:14:13.84,0:14:15.13,Default,,0,0,0,,when we're alone,
+Dialogue: 0,0:14:15.68,0:14:18.21,Default,,0,0,0,,you can drop the shy act
+Dialogue: 0,0:14:18.64,0:14:23.21,Default,,0,0,0,,and be yourself in front of me.
+Dialogue: 0,0:14:27.44,0:14:28.45,Default,,0,0,0,,Wedding?
+Dialogue: 0,0:14:28.68,0:14:31.28,Default,,0,0,0,,Master, did you sell Qiyue?
+Dialogue: 0,0:14:31.28,0:14:32.22,Default,,0,0,0,,Nonsense.
+Dialogue: 0,0:14:32.22,0:14:33.69,Default,,0,0,0,,Why are you freaking out?
+Dialogue: 0,0:14:34.20,0:14:34.80,Default,,0,0,0,,I...
+Dialogue: 0,0:14:35.96,0:14:37.13,Default,,0,0,0,,Qiyue turned into an egg.
+Dialogue: 0,0:14:38.16,0:14:38.77,Default,,0,0,0,,This...
+Dialogue: 0,0:14:40.48,0:14:41.37,Default,,0,0,0,,It's a long story.
+Dialogue: 0,0:14:42.28,0:14:43.72,Default,,0,0,0,,First, let's take them down.
+Dialogue: 0,0:15:17.04,0:15:18.97,Default,,0,0,0,,Hold on.
+Dialogue: 0,0:15:23.60,0:15:26.80,Default,,0,0,0,,This old man's having it rough.
+Dialogue: 0,0:15:26.80,0:15:30.88,Default,,0,0,0,,Out late at night, and he's still stopping\Nthe bridal sedan with this broke kid.
+Dialogue: 0,0:15:31.32,0:15:32.97,Default,,0,0,0,,Give them more money.
+Dialogue: 0,0:15:34.44,0:15:35.61,Default,,0,0,0,,Don't be stingy.
+Dialogue: 0,0:15:36.20,0:15:38.13,Default,,0,0,0,,Let them share in our joy.
+Dialogue: 0,0:15:44.84,0:15:47.16,Default,,0,0,0,,Pick it up and get lost.
+Dialogue: 0,0:15:50.96,0:15:52.44,Default,,0,0,0,,Joy, my foot!
+Dialogue: 0,0:15:52.76,0:15:54.29,Default,,0,0,0,,Give Qiyue back!
+Dialogue: 0,0:16:19.68,0:16:20.28,Default,,0,0,0,,Quick.
+Dialogue: 0,0:16:20.28,0:16:21.24,Default,,0,0,0,,Qiyue's the priority.
+Dialogue: 0,0:16:33.12,0:16:37.92,Default,,0,0,0,,I've always hated homewreckers the most.
+Dialogue: 0,0:16:37.92,0:16:38.55,Default,,0,0,0,,Oh no.
+Dialogue: 0,0:16:38.80,0:16:41.65,Default,,0,0,0,,Are you here to destroy this family?
+Dialogue: 0,0:17:00.76,0:17:01.72,Default,,0,0,0,,Master.
+Dialogue: 0,0:17:01.72,0:17:02.76,Default,,0,0,0,,Watch out.
+Dialogue: 0,0:17:02.76,0:17:05.48,Default,,0,0,0,,He's at the Bloodline First Phase, \Nwhich is equivalent to a Saint of the Cloud Phase.
+Dialogue: 0,0:17:06.04,0:17:10.00,Default,,0,0,0,,I thought we wiped out the entire Liu family.
+Dialogue: 0,0:17:11.04,0:17:15.64,Skill,,0,0,0,,{\pos(460,480)\an4}Protector of
+Dialogue: 0,0:17:11.29,0:17:15.65,Skill,,0,0,0,,{\pos(460,550)\an4}True
+Dialogue: 0,0:17:11.43,0:17:15.65,Skill,,0,0,0,,{\pos(460,620)\an4}Dragon
+Dialogue: 0,0:17:11.47,0:17:15.65,Skill,,0,0,0,,{\pos(460,690)\an4}Race
+Dialogue: 0,0:17:11.59,0:17:15.65,Skill2,,0,0,0,,{\pos(567,249)\an4\fad(60,0)}Bloodline \NFirst \NPhase
+Dialogue: 0,0:17:12.92,0:17:17.28,Default,,0,0,0,,Didn't expect there'd still be one that got away.
+Dialogue: 0,0:17:17.28,0:17:18.08,Default,,0,0,0,,Kid.
+Dialogue: 0,0:17:18.64,0:17:19.72,Default,,0,0,0,,Listen carefully.
+Dialogue: 0,0:17:20.72,0:17:24.60,Default,,0,0,0,,These scumbags from the true dragon race \Nwant to steal Qiyue's phoenix bloodline.
+Dialogue: 0,0:17:25.04,0:17:27.92,Default,,0,0,0,,Once the bloodline is taken, Qiyue will die.
+Dialogue: 0,0:17:28.16,0:17:29.68,Default,,0,0,0,,I'll fight that old guy.
+Dialogue: 0,0:17:30.32,0:17:31.53,Default,,0,0,0,,But if I don't make it,
+Dialogue: 0,0:17:31.84,0:17:33.95,Default,,0,0,0,,you have to bring Qiyue back.
+Dialogue: 0,0:17:35.80,0:17:37.49,Default,,0,0,0,,The Secret Art of Saint.
+Dialogue: 0,0:17:38.07,0:17:39.84,Default,,0,0,0,,Three-thousand-crow Killing.
+Dialogue: 0,0:17:40.80,0:17:42.73,Default,,0,0,0,,Just Body Refinement.
+Dialogue: 0,0:17:56.28,0:17:57.48,Default,,0,0,0,,Master.
+Dialogue: 0,0:17:57.48,0:17:58.48,Default,,0,0,0,,Kid.
+Dialogue: 0,0:17:58.48,0:18:00.64,Default,,0,0,0,,Worry about yourself.
+Dialogue: 0,0:18:01.48,0:18:04.36,Default,,0,0,0,,The path of love is never smooth.
+Dialogue: 0,0:18:04.80,0:18:06.28,Default,,0,0,0,,But don't worry.
+Dialogue: 0,0:18:07.08,0:18:10.28,Default,,0,0,0,,No one can stop our happiness.
+Dialogue: 0,0:18:10.28,0:18:11.32,Default,,0,0,0,,You guys.
+Dialogue: 0,0:18:11.92,0:18:12.88,Default,,0,0,0,,Kill him.
+Dialogue: 0,0:18:16.56,0:18:21.16,Default,,0,0,0,,True Dragon Iron-Blooded Guard guarantees mission completion!
+Dialogue: 0,0:18:21.80,0:18:25.16,Default,,0,0,0,,We will definitely kill him!
+Dialogue: 0,0:18:32.80,0:18:33.76,Default,,0,0,0,,Qiyue.
+Dialogue: 0,0:18:56.04,0:18:57.04,Default,,0,0,0,,Mother.
+Dialogue: 0,0:19:00.60,0:19:05.89,Continue,,0,0,0,,{\fad(0,960)}To be continued . . .
+Dialogue: 0,0:19:05.89,0:19:45.79,Continue,,0,0,0,,{\pos(302,280)}Next Episode
+Dialogue: 0,0:19:05.89,0:19:07.64,Default2,,0,0,0,,It's time!
+Dialogue: 0,0:19:08.52,0:19:11.12,Default2,,0,0,0,,True Dragon Fusion!
+Dialogue: 0,0:19:13.84,0:19:15.08,Default2,,0,0,0,,Don't be scared, my dear.
+Dialogue: 0,0:19:15.44,0:19:17.92,Default2,,0,0,0,,I'll be gentle.
+Dialogue: 0,0:19:18.88,0:19:19.60,Default2,,0,0,0,,Qiyue,
+Dialogue: 0,0:19:20.20,0:19:21.60,Default2,,0,0,0,,I swear I'll bring you back.
+Dialogue: 0,0:19:22.72,0:19:25.00,Default2,,0,0,0,,Back off!
+Dialogue: 0,0:19:25.76,0:19:28.88,Default2,,0,0,0,,Who did you just call dear?
+Dialogue: 0,0:19:30.16,0:19:31.88,Default2,,0,0,0,,You just had to stir up trouble?
+Dialogue: 0,0:19:32.52,0:19:34.24,Default2,,0,0,0,,Are you into her?
+Dialogue: 0,0:19:38.88,0:19:39.96,Default2,,0,0,0,,Qiyue, don't be afraid.
+Dialogue: 0,0:19:40.96,0:19:42.48,Default2,,0,0,0,,I'm here.
+Dialogue: 0,0:20:18.98,0:20:23.09,ED,,0,0,0,,♪ There is mist on the other side ♪
+Dialogue: 0,0:20:23.12,0:20:27.69,ED,,0,0,0,,♪ Who's curled up waiting ♪
+Dialogue: 0,0:20:27.77,0:20:31.22,ED,,0,0,0,,♪ I forgot to return ♪
+Dialogue: 0,0:20:32.39,0:20:36.06,ED,,0,0,0,,♪ Leave blank with brush and ink ♪
+Dialogue: 0,0:20:36.39,0:20:40.45,ED,,0,0,0,,♪ Painted plain script of swords ♪
+Dialogue: 0,0:20:41.00,0:20:44.37,ED,,0,0,0,,♪ All history is lamentable ♪
+Dialogue: 0,0:20:45.68,0:20:47.21,ED,,0,0,0,,♪ Tossed and turned several times ♪
+Dialogue: 0,0:20:47.24,0:20:48.97,ED,,0,0,0,,♪ Always sleepless ♪
+Dialogue: 0,0:20:49.00,0:20:52.21,ED,,0,0,0,,♪ The cold wind cuts off the boundaries of greed and desire ♪
+Dialogue: 0,0:20:52.24,0:20:53.93,ED,,0,0,0,,♪ Right and wrong ♪
+Dialogue: 0,0:20:53.96,0:20:57.89,ED,,0,0,0,,♪ Whose vows are awakened ♪
+Dialogue: 0,0:20:58.12,0:20:59.65,ED,,0,0,0,,♪ Burning eyes ♪
+Dialogue: 0,0:20:59.69,0:21:01.28,ED,,0,0,0,,♪ Unstoppable ♪
+Dialogue: 0,0:21:01.32,0:21:04.49,ED,,0,0,0,,♪ Guard what I believe in ♪
+Dialogue: 0,0:21:04.53,0:21:06.05,ED,,0,0,0,,♪ It's okay to be alone ♪
+Dialogue: 0,0:21:06.09,0:21:07.72,ED,,0,0,0,,♪ Life and death are impermanent ♪
+Dialogue: 0,0:21:07.76,0:21:10.93,ED,,0,0,0,,♪ Use time to defeat all enemies ♪
+Dialogue: 0,0:21:10.96,0:21:12.45,ED,,0,0,0,,♪ Light of fireflies ♪
+Dialogue: 0,0:21:12.48,0:21:14.01,ED,,0,0,0,,♪ Through the sea of consciousness ♪
+Dialogue: 0,0:21:14.05,0:21:17.17,ED,,0,0,0,,♪ The world is changing and shocking the universe ♪
+Dialogue: 0,0:21:17.20,0:21:18.92,ED,,0,0,0,,♪ The abyss ♪
+Dialogue: 0,0:21:18.96,0:21:20.48,ED,,0,0,0,,♪ Your appearance ♪
+Dialogue: 0,0:21:20.53,0:21:23.73,ED,,0,0,0,,♪ Cherished at the end of the world ♪
+Dialogue: 0,0:21:23.76,0:21:25.33,ED,,0,0,0,,♪ Light of fireflies ♪
+Dialogue: 0,0:21:25.36,0:21:26.97,ED,,0,0,0,,♪ Through the sea of consciousness ♪
+Dialogue: 0,0:21:27.00,0:21:30.09,ED,,0,0,0,,♪ The world is changing and shocking the universe ♪
+Dialogue: 0,0:21:30.12,0:21:31.73,ED,,0,0,0,,♪ The abyss ♪
+Dialogue: 0,0:21:31.76,0:21:33.28,ED,,0,0,0,,♪ Your appearance ♪
+Dialogue: 0,0:21:33.32,0:21:37.49,ED,,0,0,0,,♪ Cherished at the end of the world ♪
+
