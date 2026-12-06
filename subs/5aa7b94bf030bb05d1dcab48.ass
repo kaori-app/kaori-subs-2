@@ -1,0 +1,454 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,0
+Style: Signs,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0018,1
+Style: Main Dialogue Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0018,0
+Style: Italics Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,0
+Style: Next Episode,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0020,0060,0010,1
+Style: Episode Title,Arial,24,&H003E03A1,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,115,105,0,0,1,3,0,9,0020,0060,0234,1
+Style: sign_5791_61_Shibaki__Kota,Arial,18,&H00467821,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0308,0260,0250,0
+Style: sign_7013_76_Shibaki__Kota,Arial,18,&H00CCB49B,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0182,0382,0127,0
+Style: sign_18259_195_Shibaki__Kota,Arial,18,&H008095BC,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0320,0232,0096,0
+Style: sign_22055_235_Shibaki__Kota,Arial,20,&H00D4A7A1,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0100,0388,0112,0
+Style: sign_28206_298_Shibaki_Kota,Arial,18,&H00E5C7C3,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0178,0340,0200,0
+Style: sign_28610_304_Shibaki_Kota,Arial,18,&H00E5C7C3,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0170,0346,0210,0
+Style: sign_29473_313_Shibaki_Kota,Arial,10,&H00E5C7C3,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0252,0318,0230,0
+Style: sign_37043_376_Kota,Trebuchet MS,24,&H001F1C6F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0095,0489,0279,0
+Style: sign_37652_379_Welcome_Home,Trebuchet MS,16,&H00838383,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0230,0288,0335,0
+Style: sign_38064_383_Fire__Hydrant,Trebuchet MS,20,&H002C64A7,&H000000FF,&H00040044,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0283,0279,0031,0
+Style: sign_38064_383_Fire_Hydrant,Arial,24,&H006E57D6,&H000000FF,&H00FAFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,0
+Style: sign_38687_389_Transfer__Studen,Arial,20,&H00D6EBD5,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0439,0080,0020,0
+Style: sign_38687_390_Mashimamoji__Rur,Arial,20,&H00D6EBD5,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0085,0370,0020,0
+Style: sign_38774_391_Cute,Arial,22,&H006837EF,&H000000FF,&H00F2E3FD,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0100,0292,0020,0
+Style: sign_43050_408_Majimoji_Rurumo_,Trebuchet MS,22,&H009F2E86,&H000000FF,&H00FFF2F8,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0140,0030,0
+Style: conclusion,Times New Roman,18,&H00972A80,&H000000FF,&H00FAFDF7,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0140,0065,0
+Style: Flashback Dialogue,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H004D0701,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0018,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:09.28,0:00:12.17,Main Dialogue,HARURIRI,0000,0000,0000,,The spirit world is a hierarchical society.
+Dialogue: 0,0:00:12.64,0:00:15.24,Main Dialogue,HARURIRI,0000,0000,0000,,The witches rule over the commoners,
+Dialogue: 0,0:00:15.24,0:00:20.12,Main Dialogue,,0000,0000,0000,,while the witches themselves are \Nstrictly organized into 13 ranks.
+Dialogue: 0,0:00:20.97,0:00:26.02,Main Dialogue,HARURIRI,0000,0000,0000,,At the top of the system is the Witch Queen.
+Dialogue: 0,0:00:26.64,0:00:31.45,Main Dialogue,HARURIRI,0000,0000,0000,,No one has ever seen the absolute \Nmonarch who rules the spirit world.
+Dialogue: 0,0:00:32.48,0:00:35.08,Main Dialogue,HARURIRI,0000,0000,0000,,According to the will of the Witch Queen,
+Dialogue: 0,0:00:35.08,0:00:39.74,Main Dialogue,,0000,0000,0000,,the Spirit World Administrative Bureau \Nmakes all manner of arrangements.
+Dialogue: 0,0:00:40.86,0:00:46.04,Main Dialogue,HARURIRI,0000,0000,0000,,Deep beneath the Administrative \NBureau is an enormous secret space.
+Dialogue: 0,0:00:46.99,0:00:49.68,Main Dialogue,HARURIRI,0000,0000,0000,,It is the chamber of soul crystals.
+Dialogue: 0,0:00:50.22,0:00:52.76,Main Dialogue,HARURIRI,0000,0000,0000,,Guards transport the crystals there.
+Dialogue: 0,0:00:53.18,0:00:59.66,Main Dialogue,HARURIRI,0000,0000,0000,,The crystals taken there are strictly managed\N by witches called "soul crystal wardens,"
+Dialogue: 0,0:01:00.46,0:01:03.95,Main Dialogue,HARURIRI,0000,0000,0000,,in a vault known as the \NWall of Soul Crystals.
+Dialogue: 0,0:01:04.70,0:01:07.60,Main Dialogue,MIMILMIA,0000,0000,0000,,Welcome. Let's see...
+Dialogue: 0,0:01:08.13,0:01:11.31,Main Dialogue,MIMILMIA,0000,0000,0000,,The soul crystal of "Avent Savon"...
+Dialogue: 0,0:01:12.28,0:01:15.24,Main Dialogue,MIMILMIA,0000,0000,0000,,Put it in box 15180.
+Dialogue: 0,0:01:19.98,0:01:22.33,Flashback Dialogue,HARURIRI,0000,0000,0000,,It might not be too late yet.
+Dialogue: 0,0:01:23.37,0:01:26.33,Flashback Dialogue,HARURIRI,0000,0000,0000,,But if you're going, I'm going with you.
+Dialogue: 0,0:01:26.88,0:01:31.06,Flashback Dialogue,HARURIRI,0000,0000,0000,,Like me, the soul crystal \Nwardens are rank 1 witches.
+Dialogue: 0,0:01:31.90,0:01:33.55,Flashback Dialogue,RURUMO,0000,0000,0000,,Rank 1 witches...
+Dialogue: 0,0:01:33.89,0:01:37.63,Flashback Dialogue,HARURIRI,0000,0000,0000,,That's right. The elite of the elite.
+Dialogue: 0,0:01:38.20,0:01:43.18,Flashback Dialogue,HARURIRI,0000,0000,0000,,And if they've been tasked with managing \Nthe soul crystals, they must be strong.
+Dialogue: 0,0:01:44.51,0:01:49.28,Flashback Dialogue,HARURIRI,0000,0000,0000,,In any case, if they find you,\N you won't stand a chance against them.
+Dialogue: 0,0:01:49.81,0:01:51.92,Flashback Dialogue,HARURIRI,0000,0000,0000,,Got it? It's a promise.
+Dialogue: 0,0:01:54.34,0:01:55.36,Flashback Dialogue,RURUMO,0000,0000,0000,,Fine.
+Dialogue: 0,0:01:56.02,0:01:58.04,Flashback Dialogue,HARURIRI,0000,0000,0000,,You hesitated...
+Dialogue: 0,0:02:00.86,0:02:04.36,Main Dialogue,CHIRO,0000,0000,0000,,I'm impressed ya broke \Nyer promise to Haruriri.
+Dialogue: 0,0:02:04.36,0:02:06.35,Main Dialogue,RURUMO,0000,0000,0000,,This is my problem.
+Dialogue: 0,0:02:06.85,0:02:09.31,Main Dialogue,RURUMO,0000,0000,0000,,I can't let Haruriri get involved.
+Dialogue: 0,0:02:09.73,0:02:13.63,Main Dialogue,CHIRO,0000,0000,0000,,So that's the Wall of Soul Crystals, eh?
+Dialogue: 0,0:02:14.02,0:02:17.05,Main Dialogue,CHIRO,0000,0000,0000,,How're we supposed to find \Nthe idiot's crystal in there?
+Dialogue: 0,0:02:17.05,0:02:17.63,Main Dialogue,MIMILMIA,0000,0000,0000,,Who's there?
+Dialogue: 0,0:02:19.45,0:02:21.59,Main Dialogue,SILLIA,0000,0000,0000,,It's time for the shift change, Mimilmia.
+Dialogue: 0,0:02:22.08,0:02:25.10,Main Dialogue,MIMILMIA,0000,0000,0000,,Oh, Sil-chan. Already?
+Dialogue: 0,0:02:25.67,0:02:27.30,Main Dialogue,SILLIA,0000,0000,0000,,Don't call me by a nickname.
+Dialogue: 0,0:02:27.30,0:02:30.23,Main Dialogue,SILLIA,0000,0000,0000,,My name is Sillia Saland Alphoa.
+Dialogue: 0,0:02:30.62,0:02:34.19,Main Dialogue,CHIRO,0000,0000,0000,,That scared me. I though she'd spotted us.
+Dialogue: 0,0:02:34.76,0:02:36.10,Main Dialogue,SILLIA,0000,0000,0000,,Any work to pass on?
+Dialogue: 0,0:02:36.52,0:02:38.04,Main Dialogue,MIMILMIA,0000,0000,0000,,Not particularly.
+Dialogue: 0,0:02:38.52,0:02:39.70,Main Dialogue,MIMILMIA,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:02:40.41,0:02:42.70,Main Dialogue,MIMILMIA,0000,0000,0000,,Watch out for the green soul crystal.
+Dialogue: 0,0:02:43.14,0:02:46.61,Main Dialogue,MIMILMIA,0000,0000,0000,,It's in box 15049.
+Dialogue: 0,0:02:46.61,0:02:48.33,Main Dialogue,SILLIA,0000,0000,0000,,Is there something wrong with it?
+Dialogue: 0,0:02:49.12,0:02:50.83,Main Dialogue,MIMILMIA,0000,0000,0000,,Well...
+Dialogue: 0,0:02:52.37,0:02:55.67,Flashback Dialogue,MIMILMIA,0000,0000,0000,,What's happening to this crystal? \NIt's moving on its own.
+Dialogue: 0,0:02:55.67,0:02:57.13,Flashback Dialogue,MIMILMIA,0000,0000,0000,,How unusual.
+Dialogue: 0,0:02:58.96,0:02:59.84,Flashback Dialogue,MIMILMIA,0000,0000,0000,,What?!
+Dialogue: 0,0:03:01.87,0:03:04.19,Flashback Dialogue,MIMILMIA,0000,0000,0000,,It's moving from my chest to my butt!
+Dialogue: 0,0:03:04.19,0:03:06.81,Flashback Dialogue,MIMILMIA,0000,0000,0000,,What is this? No!
+Dialogue: 0,0:03:07.06,0:03:08.52,Main Dialogue,MIMILMIA,0000,0000,0000,,It's very perverted!
+Dialogue: 0,0:03:08.73,0:03:10.35,Main Dialogue,BOTH,0000,0000,0000,,That's him!
+Dialogue: 0,0:03:12.20,0:03:17.24,Main Dialogue,RURUMO,0000,0000,0000,,15049... Kota's soul crystal is there.
+Dialogue: 0,0:03:17.64,0:03:18.54,Main Dialogue,CHIRO,0000,0000,0000,,Rurumo!
+Dialogue: 0,0:03:19.62,0:03:20.60,Main Dialogue,CHIRO,0000,0000,0000,,This way!
+Dialogue: 0,0:03:26.26,0:03:27.70,Main Dialogue,RURUMO,0000,0000,0000,,He's somewhere in here.
+Dialogue: 0,0:03:33.89,0:03:37.19,Main Dialogue,CHIRO,0000,0000,0000,,Hold up! Let me handle this.
+Dialogue: 0,0:03:37.19,0:03:40.09,Main Dialogue,CHIRO,0000,0000,0000,,Time to break out my legally-issued\N transformation license!
+Dialogue: 0,0:03:44.78,0:03:46.22,Main Dialogue,CHIRO,0000,0000,0000,,Let's see...
+Dialogue: 0,0:03:48.21,0:03:51.83,Main Dialogue,CHIRO,0000,0000,0000,,15049. Found it!
+Dialogue: 0,0:03:55.20,0:03:56.94,Main Dialogue,CHIRO,0000,0000,0000,,All right! This is it!
+Dialogue: 0,0:04:02.09,0:04:03.45,sign_5791_61_Shibaki__Kota,TEXT,0000,0000,0000,,Shibaki \NKota
+Dialogue: 0,0:04:05.79,0:04:06.84,Main Dialogue,RURUMO,0000,0000,0000,,Kota...
+Dialogue: 0,0:04:10.84,0:04:13.25,Main Dialogue,GUARD,0000,0000,0000,,Intruder discovered.
+Dialogue: 0,0:04:13.70,0:04:16.57,Main Dialogue,CHIRO,0000,0000,0000,,Yikes! A guard found us!
+Dialogue: 0,0:04:16.57,0:04:18.17,Main Dialogue,CHIRO,0000,0000,0000,,Rurumo, we gotta run!
+Dialogue: 0,0:04:19.62,0:04:21.42,Main Dialogue,RURUMO,0000,0000,0000,,What are you doing? Give him back!
+Dialogue: 0,0:04:21.94,0:04:23.36,Main Dialogue,RURUMO,0000,0000,0000,,Elzstar!
+Dialogue: 0,0:04:30.06,0:04:30.93,Main Dialogue,RURUMO,0000,0000,0000,,I protected him.
+Dialogue: 0,0:04:31.95,0:04:33.11,Main Dialogue,RURUMO,0000,0000,0000,,Let's go, Chiro.
+Dialogue: 0,0:04:33.11,0:04:36.56,Main Dialogue,CHIRO,0000,0000,0000,,Rurumo, if ya make that much noise...
+Dialogue: 0,0:04:38.37,0:04:42.16,Main Dialogue,CHIRO,0000,0000,0000,,The soul crystal wardens \Nare sure to find us.
+Dialogue: 0,0:04:42.16,0:04:45.32,Main Dialogue,MIMILMIA,0000,0000,0000,,My, what adorable intruders.
+Dialogue: 0,0:04:45.63,0:04:47.87,Main Dialogue,SILLIA,0000,0000,0000,,How did a low-ranking witch \Nfind out about this place?
+Dialogue: 0,0:04:48.16,0:04:50.37,Main Dialogue,SILLIA,0000,0000,0000,,Only rank 1 witches should know.
+Dialogue: 0,0:04:50.74,0:04:52.49,Main Dialogue,SILLIA,0000,0000,0000,,Who are you? Identify yourselves.
+Dialogue: 0,0:04:52.49,0:04:54.25,sign_7013_76_Shibaki__Kota,TEXT,0000,0000,0000,,Shibaki\N Kota
+Dialogue: 0,0:04:53.46,0:04:56.36,Main Dialogue,RURUMO,0000,0000,0000,,I won't let anyone take Kota.
+Dialogue: 0,0:04:56.36,0:04:58.88,Main Dialogue,CHIRO,0000,0000,0000,,We can't beat rank 1 witches!
+Dialogue: 0,0:04:58.88,0:04:59.38,Main Dialogue,RURUMO,0000,0000,0000,,Dei—
+Dialogue: 0,0:04:59.38,0:05:01.51,Main Dialogue,CHIRO,0000,0000,0000,,Retreat!
+Dialogue: 0,0:05:01.51,0:05:06.38,Main Dialogue,MIMILMIA,0000,0000,0000,,Oh, my. Do you think you can escape from us?
+Dialogue: 0,0:05:12.72,0:05:14.73,Main Dialogue,MIMILMIA,0000,0000,0000,,Now give up.
+Dialogue: 0,0:05:15.05,0:05:16.19,Main Dialogue,HARURIRI,0000,0000,0000,,Magic, activate!
+Dialogue: 0,0:05:16.92,0:05:18.15,Main Dialogue,HARURIRI,0000,0000,0000,,Deimel!
+Dialogue: 0,0:05:20.56,0:05:21.48,Main Dialogue,RURUMO,0000,0000,0000,,Haruriri...
+Dialogue: 0,0:05:22.01,0:05:24.61,Main Dialogue,HARURIRI,0000,0000,0000,,Rurumo always acts rashly.
+Dialogue: 0,0:05:25.20,0:05:27.09,Main Dialogue,HARURIRI,0000,0000,0000,,She must be watched closely.
+Dialogue: 0,0:05:27.72,0:05:30.57,Main Dialogue,HARURIRI,0000,0000,0000,,You were right, Mimi.
+Dialogue: 0,0:05:32.74,0:05:35.55,Main Dialogue,MIMILMIA,0000,0000,0000,,Oh, my. I was wondering who that was.
+Dialogue: 0,0:05:35.55,0:05:37.60,Main Dialogue,MIMILMIA,0000,0000,0000,,It's you, Haruriri-chan.
+Dialogue: 0,0:05:38.50,0:05:41.74,Main Dialogue,SILLIA,0000,0000,0000,,Is that low-ranking witch your ally?
+Dialogue: 0,0:05:41.74,0:05:46.08,Main Dialogue,HARURIRI,0000,0000,0000,,I know it's against the rules,\N Sillia and Mimilmia.
+Dialogue: 0,0:05:46.08,0:05:49.32,Main Dialogue,HARURIRI,0000,0000,0000,,But I ask that you listen to me.
+Dialogue: 0,0:05:50.12,0:05:52.39,Main Dialogue,HARURIRI,0000,0000,0000,,This soul crystal is her—
+Dialogue: 0,0:05:52.39,0:05:53.26,Main Dialogue,HARURIRI,0000,0000,0000,,Dalpha!
+Dialogue: 0,0:05:57.19,0:05:58.10,Main Dialogue,SILLIA,0000,0000,0000,,Molto!
+Dialogue: 0,0:06:05.49,0:06:06.28,Main Dialogue,SILLIA,0000,0000,0000,,You won't escape.
+Dialogue: 0,0:06:06.88,0:06:08.15,Main Dialogue,SILLIA,0000,0000,0000,,Frizel!
+Dialogue: 0,0:06:08.90,0:06:10.05,Main Dialogue,HARURIRI,0000,0000,0000,,For crying out loud!
+Dialogue: 0,0:06:10.05,0:06:14.47,Main Dialogue,HARURIRI,0000,0000,0000,,Can't you do something about your \Ntendency to do everything alone?
+Dialogue: 0,0:06:14.47,0:06:16.66,Main Dialogue,HARURIRI,0000,0000,0000,,This is the worst possible outcome!
+Dialogue: 0,0:06:17.04,0:06:18.18,Main Dialogue,RURUMO,0000,0000,0000,,Sorry.
+Dialogue: 0,0:06:18.18,0:06:21.31,Main Dialogue,HARURIRI,0000,0000,0000,,Are you planning to take \Nthat outside with you?
+Dialogue: 0,0:06:21.31,0:06:25.13,Main Dialogue,RURUMO,0000,0000,0000,,I still haven't thanked Kota directly.
+Dialogue: 0,0:06:26.15,0:06:30.38,Main Dialogue,HARURIRI,0000,0000,0000,,You really are conscientious!
+Dialogue: 0,0:06:30.74,0:06:32.54,Main Dialogue,HARURIRI,0000,0000,0000,,A spatial connection spell?
+Dialogue: 0,0:06:32.54,0:06:35.79,Main Dialogue,HARURIRI,0000,0000,0000,,Watch out! If that hand \Ncatches you, you're finished!
+Dialogue: 0,0:06:36.66,0:06:37.65,Italics Dialogue,RURUMO,0000,0000,0000,,Kota...
+Dialogue: 0,0:06:37.65,0:06:39.31,Main Dialogue,CHIRO,0000,0000,0000,,We're done for!
+Dialogue: 0,0:06:39.31,0:06:40.28,Main Dialogue,HARURIRI,0000,0000,0000,,This isn't good!
+Dialogue: 0,0:06:40.28,0:06:44.15,Main Dialogue,HARURIRI,0000,0000,0000,,We're being surrounded \Nby a wall of paper magic!
+Dialogue: 0,0:06:44.41,0:06:45.90,Main Dialogue,CHIRO,0000,0000,0000,,Look up ahead!
+Dialogue: 0,0:06:46.54,0:06:49.28,Main Dialogue,MIMILMIA,0000,0000,0000,,Stop resisting, now.
+Dialogue: 0,0:06:49.28,0:06:50.36,Main Dialogue,HARURIRI,0000,0000,0000,,They beat us?
+Dialogue: 0,0:06:50.79,0:06:52.87,Main Dialogue,HARURIRI,0000,0000,0000,,But we're running at hundredfold magic—
+Dialogue: 0,0:06:54.82,0:06:56.16,Main Dialogue,CHIRO,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:06:56.94,0:06:58.59,Main Dialogue,SILLIA,0000,0000,0000,,Now come quietly.
+Dialogue: 0,0:06:59.10,0:07:02.08,Main Dialogue,MIMILMIA,0000,0000,0000,,Don't underestimate a soul crystal warden.
+Dialogue: 0,0:07:03.37,0:07:05.27,Main Dialogue,HARURIRI,0000,0000,0000,,I didn't underestimate you.
+Dialogue: 0,0:07:05.79,0:07:08.16,Main Dialogue,HARURIRI,0000,0000,0000,,You're soul crystal wardens.
+Dialogue: 0,0:07:09.65,0:07:12.47,Main Dialogue,HARURIRI,0000,0000,0000,,Did you really think I didn't \Nprepare anything for you?
+Dialogue: 0,0:07:13.86,0:07:17.56,Main Dialogue,SILLIA,0000,0000,0000,,She used replication \Nmagic to create soldiers.
+Dialogue: 0,0:07:17.56,0:07:18.97,Main Dialogue,MIMILMIA,0000,0000,0000,,Not bad.
+Dialogue: 0,0:07:19.46,0:07:21.14,Main Dialogue,HARURIRI,0000,0000,0000,,Get them!
+Dialogue: 0,0:07:26.75,0:07:28.27,Main Dialogue,SILLIA,0000,0000,0000,,Questbazd!
+Dialogue: 0,0:07:31.23,0:07:34.78,Main Dialogue,HARURIRI,0000,0000,0000,,She stopped its movements \Nusing a time-freezing spell?
+Dialogue: 0,0:07:35.06,0:07:37.94,Main Dialogue,MIMILMIA,0000,0000,0000,,I wish I could commend you \Nfor coming prepared,
+Dialogue: 0,0:07:37.94,0:07:41.79,Main Dialogue,,0000,0000,0000,,but this magic isn't strong \Nenough to work against us.
+Dialogue: 0,0:07:41.98,0:07:43.16,Main Dialogue,HARURIRI,0000,0000,0000,,I'm not done yet!
+Dialogue: 0,0:07:49.08,0:07:50.51,Main Dialogue,SILLIA,0000,0000,0000,,You made two?
+Dialogue: 0,0:07:50.75,0:07:52.51,Main Dialogue,SILLIA,0000,0000,0000,,That must have cost a lot of magical energy.
+Dialogue: 0,0:07:54.30,0:07:57.01,Main Dialogue,SILLIA,0000,0000,0000,,But you lack skill. Questbazd!
+Dialogue: 0,0:07:57.01,0:07:58.01,Main Dialogue,HARURIRI,0000,0000,0000,,Mikobalza!
+Dialogue: 0,0:08:01.56,0:08:03.20,Italics Dialogue,SILLIA,0000,0000,0000,,A counterspell?
+Dialogue: 0,0:08:03.20,0:08:07.31,Italics Dialogue,MIMILMIA,0000,0000,0000,,She made two soldiers so she could use this,
+Dialogue: 0,0:08:07.64,0:08:09.87,Italics Dialogue,MIMILMIA,0000,0000,0000,,knowing she'd cast the same spell?
+Dialogue: 0,0:08:18.44,0:08:19.90,Main Dialogue,HARURIRI,0000,0000,0000,,How's that?
+Dialogue: 0,0:08:27.54,0:08:29.21,Italics Dialogue,SILLIA,0000,0000,0000,,This isn't over.
+Dialogue: 0,0:08:30.30,0:08:32.38,Italics Dialogue,SILLIA,0000,0000,0000,,We know who you are.
+Dialogue: 0,0:08:32.83,0:08:36.18,Italics Dialogue,SILLIA,0000,0000,0000,,Once the spell wears off, we will catch you.
+Dialogue: 0,0:08:37.33,0:08:38.43,Main Dialogue,RURUMO,0000,0000,0000,,Zaltoa.
+Dialogue: 0,0:08:43.65,0:08:44.81,Main Dialogue,RURUMO,0000,0000,0000,,I erased their memories.
+Dialogue: 0,0:08:45.69,0:08:48.32,Main Dialogue,HARURIRI,0000,0000,0000,,You usually slack off at the finish. Not bad.
+Dialogue: 0,0:08:50.96,0:08:52.84,Main Dialogue,RURUMO,0000,0000,0000,,I remembered because I used it on
+Dialogue: 0,0:08:52.84,0:08:56.55,Main Dialogue,,0000,0000,0000,,all the humans on Earth before \Nreturning to the spirit world.
+Dialogue: 0,0:09:13.67,0:09:16.93,Main Dialogue,RURUMO,0000,0000,0000,,It's good to see you again, Shibaki Kota.
+Dialogue: 0,0:09:18.33,0:09:20.80,Main Dialogue,RURUMO,0000,0000,0000,,There's something I have to tell you.
+Dialogue: 0,0:09:21.86,0:09:24.39,Main Dialogue,RURUMO,0000,0000,0000,,Answer me, Kota.
+Dialogue: 0,0:09:25.58,0:09:26.27,Main Dialogue,RURUMO,0000,0000,0000,,Kota...
+Dialogue: 0,0:09:27.32,0:09:33.90,Main Dialogue,HARURIRI,0000,0000,0000,,Even if he's still in there,\N the soul crystal can't hear or speak.
+Dialogue: 0,0:09:37.51,0:09:40.88,Main Dialogue,MIMI,0000,0000,0000,,Legally-issued transformation license!
+Dialogue: 0,0:09:45.62,0:09:47.14,Main Dialogue,CHIRO,0000,0000,0000,,It's human Mimi.
+Dialogue: 0,0:09:48.49,0:09:51.13,Main Dialogue,MIMI,0000,0000,0000,,Let me handle this!
+Dialogue: 0,0:09:53.23,0:09:55.88,Main Dialogue,MIMI,0000,0000,0000,,I thought this might happen.
+Dialogue: 0,0:09:56.92,0:10:00.34,Main Dialogue,MIMI,0000,0000,0000,,After numerous prototypes, \Nit's finally complete.
+Dialogue: 0,0:10:01.17,0:10:05.11,Main Dialogue,MIMI,0000,0000,0000,,I call it the soul crystal \Nintra-abdominal puppet!
+Dialogue: 0,0:10:06.20,0:10:08.77,Main Dialogue,RURUMO,0000,0000,0000,,Soul crystal... intra-abdominal...?
+Dialogue: 0,0:10:09.16,0:10:12.64,Main Dialogue,HARURIRI,0000,0000,0000,,Mimi, when did you build this?
+Dialogue: 0,0:10:12.64,0:10:15.44,Main Dialogue,MIMI,0000,0000,0000,,It's a long story.
+Dialogue: 0,0:10:19.37,0:10:21.28,Main Dialogue,MIMI,0000,0000,0000,,The truth is, back then...
+Dialogue: 0,0:10:22.11,0:10:23.38,Main Dialogue,MIMI,0000,0000,0000,,I...
+Dialogue: 0,0:10:24.29,0:10:27.58,Main Dialogue,MIMI,0000,0000,0000,,fell in love with this man!
+Dialogue: 0,0:10:27.58,0:10:29.56,Main Dialogue,BOTH,0000,0000,0000,,What?!
+Dialogue: 0,0:10:29.56,0:10:31.92,Main Dialogue,CHIRO,0000,0000,0000,,Wait, that's a real short story!
+Dialogue: 0,0:10:31.92,0:10:34.31,Main Dialogue,HARURIRI,0000,0000,0000,,You're going to break it!
+Dialogue: 0,0:10:34.72,0:10:38.88,Main Dialogue,RURUMO,0000,0000,0000,,Can we talk to Kota if we put his \Nsoul crystal inside the doll?
+Dialogue: 0,0:10:39.51,0:10:41.59,Main Dialogue,MIMI,0000,0000,0000,,Theoretically, yes.
+Dialogue: 0,0:10:42.13,0:10:47.10,Main Dialogue,MIMI,0000,0000,0000,,I haven't used it yet, \Nbut let's give it a shot.
+Dialogue: 0,0:11:02.45,0:11:05.33,Main Dialogue,RURUMO,0000,0000,0000,,Can you hear me, Shibaki Kota?
+Dialogue: 0,0:11:07.63,0:11:09.56,Main Dialogue,DOLL,0000,0000,0000,,Rurumo?
+Dialogue: 0,0:11:10.53,0:11:12.25,Main Dialogue,RURUMO,0000,0000,0000,,Yes, it's me.
+Dialogue: 0,0:11:12.95,0:11:14.21,Main Dialogue,RURUMO,0000,0000,0000,,It's Rurumo, Kota.
+Dialogue: 0,0:11:14.92,0:11:17.92,Main Dialogue,RURUMO,0000,0000,0000,,Look. I'm standing right in front of you.
+Dialogue: 0,0:11:18.17,0:11:19.67,Main Dialogue,RURUMO,0000,0000,0000,,Open your eyes.
+Dialogue: 0,0:11:20.24,0:11:23.55,Main Dialogue,RURUMO,0000,0000,0000,,Look... Look at me.
+Dialogue: 0,0:11:24.62,0:11:25.76,Main Dialogue,DOLL,0000,0000,0000,,They won't open.
+Dialogue: 0,0:11:26.79,0:11:28.84,Main Dialogue,RURUMO,0000,0000,0000,,I'm holding your hand.
+Dialogue: 0,0:11:29.27,0:11:30.52,Main Dialogue,RURUMO,0000,0000,0000,,Do you feel it?
+Dialogue: 0,0:11:32.04,0:11:33.23,Main Dialogue,DOLL,0000,0000,0000,,No.
+Dialogue: 0,0:11:33.79,0:11:38.40,Main Dialogue,RURUMO,0000,0000,0000,,That's fine. As long as you can hear me.
+Dialogue: 0,0:11:39.60,0:11:43.41,Main Dialogue,RURUMO,0000,0000,0000,,Kota, because of you, I became a witch.
+Dialogue: 0,0:11:45.46,0:11:46.41,Main Dialogue,RURUMO,0000,0000,0000,,Thank you.
+Dialogue: 0,0:11:48.86,0:11:50.16,Main Dialogue,RURUMO,0000,0000,0000,,I finally said it.
+Dialogue: 0,0:11:51.56,0:11:58.38,Main Dialogue,DOLL,0000,0000,0000,,There's something I want to tell you, too.
+Dialogue: 0,0:11:58.94,0:12:01.05,Main Dialogue,RURUMO,0000,0000,0000,,What is it? Tell me.
+Dialogue: 0,0:12:05.14,0:12:06.26,Main Dialogue,RURUMO,0000,0000,0000,,Kota?
+Dialogue: 0,0:12:06.64,0:12:09.01,Main Dialogue,MIMI,0000,0000,0000,,Looks like he reached his limit.
+Dialogue: 0,0:12:09.43,0:12:11.72,Main Dialogue,MIMI,0000,0000,0000,,I'll have to make more improvements.
+Dialogue: 0,0:12:17.84,0:12:18.96,Main Dialogue,RURUMO,0000,0000,0000,,Thank you.
+Dialogue: 0,0:12:22.22,0:12:23.20,Main Dialogue,HARURIRI,0000,0000,0000,,Wait, Rurumo.
+Dialogue: 0,0:12:23.38,0:12:24.93,Main Dialogue,HARURIRI,0000,0000,0000,,Where are you going?
+Dialogue: 0,0:12:27.59,0:12:28.74,Main Dialogue,RURUMO,0000,0000,0000,,The soul crystal chamber.
+Dialogue: 0,0:12:29.03,0:12:30.80,Main Dialogue,HARURIRI,0000,0000,0000,,You mean...
+Dialogue: 0,0:12:30.80,0:12:33.04,Main Dialogue,CHIRO,0000,0000,0000,,Yer gonna return that?
+Dialogue: 0,0:12:33.04,0:12:36.95,Main Dialogue,HARURIRI,0000,0000,0000,,But you erased the memories \Nof the soul crystal wardens.
+Dialogue: 0,0:12:37.97,0:12:41.55,Main Dialogue,RURUMO,0000,0000,0000,,It'll wear off eventually.\NThey'll remember everything.
+Dialogue: 0,0:12:41.55,0:12:45.70,sign_18259_195_Shibaki__Kota,TEXT,0000,0000,0000,,Shibaki \NKota
+Dialogue: 0,0:12:42.56,0:12:48.66,Main Dialogue,RURUMO,0000,0000,0000,,I'll cast a distortion spell on them \Nfirst so they think I acted alone.
+Dialogue: 0,0:12:48.66,0:12:49.76,Main Dialogue,HARURIRI,0000,0000,0000,,Hold it!
+Dialogue: 0,0:12:50.12,0:12:53.17,Main Dialogue,HARURIRI,0000,0000,0000,,You're trying to do it alone again.
+Dialogue: 0,0:12:53.17,0:12:55.33,Main Dialogue,HARURIRI,0000,0000,0000,,I'm the one who brought up the soul crystals,
+Dialogue: 0,0:12:56.00,0:13:00.08,Main Dialogue,HARURIRI,0000,0000,0000,,and we ended up bringing him here \Nafter planning to just take a look.
+Dialogue: 0,0:13:00.08,0:13:04.46,Main Dialogue,HARURIRI,0000,0000,0000,,If you walk back in there, you might \Nnot get off with just a slap on the wrist.
+Dialogue: 0,0:13:04.46,0:13:06.44,Main Dialogue,HARURIRI,0000,0000,0000,,You could even be imprisoned for—
+Dialogue: 0,0:13:07.95,0:13:08.99,Main Dialogue,RURUMO,0000,0000,0000,,I'm used to it.
+Dialogue: 0,0:13:09.97,0:13:13.84,Main Dialogue,RURUMO,0000,0000,0000,,Before descending to Earth,\N I was imprisoned for 60 years.
+Dialogue: 0,0:13:14.31,0:13:19.24,Main Dialogue,RURUMO,0000,0000,0000,,Now that I'm a witch again, it might not \Nbe bad to start by being imprisoned again.
+Dialogue: 0,0:13:19.57,0:13:20.42,Main Dialogue,HARURIRI,0000,0000,0000,,Rurumo...
+Dialogue: 0,0:13:21.16,0:13:24.42,Main Dialogue,RURUMO,0000,0000,0000,,I've already settled matters in my heart.
+Dialogue: 0,0:13:25.60,0:13:31.60,Main Dialogue,RURUMO,0000,0000,0000,,Haruriri, Chiro, Mimi... \NThis is because of all of you.
+Dialogue: 0,0:13:32.95,0:13:34.01,Main Dialogue,RURUMO,0000,0000,0000,,Thank you.
+Dialogue: 0,0:13:36.66,0:13:39.55,Main Dialogue,HARURIRI,0000,0000,0000,,What if you get demoted \Nto a trainee witch again?
+Dialogue: 0,0:13:40.35,0:13:44.28,Main Dialogue,RURUMO,0000,0000,0000,,Even if I do, I know I'll be back.
+Dialogue: 0,0:13:44.54,0:13:46.76,Main Dialogue,HARURIRI,0000,0000,0000,,And start your training over from scratch?
+Dialogue: 0,0:13:46.76,0:13:48.09,Main Dialogue,HARURIRI,0000,0000,0000,,What are you thinking?
+Dialogue: 0,0:13:48.09,0:13:49.73,Main Dialogue,RURUMO,0000,0000,0000,,Kota gave me strength.
+Dialogue: 0,0:13:49.73,0:13:51.74,Main Dialogue,HARURIRI,0000,0000,0000,,Kota this, Kota that! You're unbelievable!
+Dialogue: 0,0:13:51.74,0:13:53.65,Main Dialogue,CHIRO,0000,0000,0000,,Don't start fightin' now!
+Dialogue: 0,0:13:53.65,0:13:56.29,Main Dialogue,MIMI,0000,0000,0000,,You should thank me!
+Dialogue: 0,0:13:57.72,0:14:03.21,Main Dialogue,WITCH,0000,0000,0000,,The following individual shall be punished \Nfor violating special provision 99.
+Dialogue: 0,0:14:03.75,0:14:07.22,Main Dialogue,WITCH,0000,0000,0000,,Rank 13 witch Magi Mojiruka Rurumo.
+Dialogue: 0,0:14:07.72,0:14:11.30,Main Dialogue,WITCH,0000,0000,0000,,What's special provision 99?
+Dialogue: 0,0:14:11.30,0:14:15.56,Main Dialogue,WITCH,0000,0000,0000,,I don't know... But if they posted a notice,
+Dialogue: 0,0:14:15.56,0:14:18.21,Main Dialogue,,0000,0000,0000,,then she must've done something really bad.
+Dialogue: 0,0:14:21.11,0:14:23.19,Main Dialogue,RURUMO,0000,0000,0000,,Why did you follow me?
+Dialogue: 0,0:14:23.91,0:14:26.15,Main Dialogue,RURUMO,0000,0000,0000,,I said it was my problem alone.
+Dialogue: 0,0:14:26.72,0:14:28.65,Main Dialogue,CHIRO,0000,0000,0000,,I'm yer familiar.
+Dialogue: 0,0:14:29.30,0:14:31.62,Main Dialogue,CHIRO,0000,0000,0000,,Yer problems are my problems.
+Dialogue: 0,0:14:32.15,0:14:35.49,Main Dialogue,HARURIRI,0000,0000,0000,,I already said this once, but I'm \Nthe one who put you up to it.
+Dialogue: 0,0:14:35.90,0:14:39.04,Main Dialogue,MIMI,0000,0000,0000,,And I fell in love with that man.
+Dialogue: 0,0:14:39.04,0:14:40.76,Main Dialogue,BOTH,0000,0000,0000,,That has nothing to do with this!
+Dialogue: 0,0:14:40.76,0:14:41.37,Main Dialogue,SILLIA,0000,0000,0000,,Stop.
+Dialogue: 0,0:14:42.38,0:14:47.96,Main Dialogue,SILLIA,0000,0000,0000,,Soul Crystal Warden 0020, \NSillia Saland Alphoa, and one other.
+Dialogue: 0,0:14:48.58,0:14:50.35,Main Dialogue,SILLIA,0000,0000,0000,,We have brought the accused.
+Dialogue: 0,0:14:52.46,0:14:56.09,Main Dialogue,MIMILMIA,0000,0000,0000,,This is as far as we go. Go in.
+Dialogue: 0,0:15:19.87,0:15:20.83,sign_22055_235_Shibaki__Kota,TEXT,0000,0000,0000,,Shibaki \NKota
+Dialogue: 0,0:15:22.08,0:15:22.79,Main Dialogue,RURUMO,0000,0000,0000,,Kota...
+Dialogue: 0,0:15:24.43,0:15:27.55,Main Dialogue,JUDGE,0000,0000,0000,,Court is now in session.
+Dialogue: 0,0:15:28.74,0:15:35.18,Main Dialogue,JUDGE,0000,0000,0000,,Defendants Magi Mojiruka \NRurumo and Walura Haruriri,
+Dialogue: 0,0:15:35.54,0:15:38.84,Main Dialogue,,0000,0000,0000,,along with their familiars, \Nentered the soul crystal chamber
+Dialogue: 0,0:15:39.42,0:15:43.19,Main Dialogue,,0000,0000,0000,,and stole the crystal of Shibaki Kota.
+Dialogue: 0,0:15:43.74,0:15:46.91,Main Dialogue,CHIRO,0000,0000,0000,,Familiars don't even get called by name.
+Dialogue: 0,0:15:46.91,0:15:49.15,Main Dialogue,MIMI,0000,0000,0000,,Such sad treatment.
+Dialogue: 0,0:15:49.63,0:15:50.78,Main Dialogue,JUDGE,0000,0000,0000,,Do you deny this?
+Dialogue: 0,0:15:52.39,0:15:53.99,Main Dialogue,RURUMO,0000,0000,0000,,No.
+Dialogue: 0,0:15:54.45,0:15:57.37,Main Dialogue,JUDGE,0000,0000,0000,,You committed a grave crime.
+Dialogue: 0,0:15:57.78,0:16:01.58,Main Dialogue,JUDGE,0000,0000,0000,,Your treasonous act has shaken \Nthe entire spirit world.
+Dialogue: 0,0:16:03.06,0:16:11.01,Main Dialogue,JUDGE,0000,0000,0000,,We must be brave and swift in issuing \Nour judgment of this heinous crime.
+Dialogue: 0,0:16:11.38,0:16:14.13,Main Dialogue,HARURIRI,0000,0000,0000,,What? Isn't this a bit extreme?
+Dialogue: 0,0:16:14.90,0:16:20.14,Main Dialogue,HARURIRI,0000,0000,0000,,Crimes, treason... It's true that \Nwe broke the rules, but...
+Dialogue: 0,0:16:20.78,0:16:22.46,Main Dialogue,JUDGE,0000,0000,0000,,We shall now issue our judgment.
+Dialogue: 0,0:16:23.02,0:16:26.73,Main Dialogue,JUDGE,0000,0000,0000,,Rank 13 witch Magi Mojiruka Rurumo.
+Dialogue: 0,0:16:27.49,0:16:33.45,Main Dialogue,JUDGE,0000,0000,0000,,You shall be imprisoned for 300 years \Nand stripped of your witchhood forever.
+Dialogue: 0,0:16:34.58,0:16:37.45,Main Dialogue,JUDGE,0000,0000,0000,,Rank 1 witch Walura Haruriri.
+Dialogue: 0,0:16:38.19,0:16:41.79,Main Dialogue,JUDGE,0000,0000,0000,,You are demoted to rank 13. That is all.
+Dialogue: 0,0:16:43.13,0:16:46.50,Main Dialogue,RURUMO,0000,0000,0000,,My witchhood... stripped?
+Dialogue: 0,0:16:47.88,0:16:51.30,Main Dialogue,RURUMO,0000,0000,0000,,But I completed my training.
+Dialogue: 0,0:16:51.89,0:16:53.05,Main Dialogue,JUDGE,0000,0000,0000,,It has come to naught.
+Dialogue: 0,0:16:54.19,0:16:59.51,Main Dialogue,RURUMO,0000,0000,0000,,The man I formed a contract with \Nwanted me to become a witch.
+Dialogue: 0,0:17:00.02,0:17:02.72,Main Dialogue,JUDGE,0000,0000,0000,,That is not our concern.
+Dialogue: 0,0:17:03.17,0:17:07.10,Main Dialogue,RURUMO,0000,0000,0000,,He was prepared to give his life \Nwhen he made his last wish.
+Dialogue: 0,0:17:07.10,0:17:10.86,Main Dialogue,JUDGE,0000,0000,0000,,From this moment onward, \Nyou are no longer a witch.
+Dialogue: 0,0:17:11.96,0:17:14.36,Main Dialogue,JUDGE,0000,0000,0000,,You will never be reinstated.
+Dialogue: 0,0:17:15.21,0:17:17.03,Main Dialogue,MIMI,0000,0000,0000,,It's too much!
+Dialogue: 0,0:17:17.03,0:17:19.92,Main Dialogue,CHIRO,0000,0000,0000,,Yeah! Ya don't know what \NRurumo's been through!
+Dialogue: 0,0:17:19.92,0:17:21.12,Main Dialogue,,0000,0000,0000,,It took 500 days...
+Dialogue: 0,0:17:21.12,0:17:22.30,Main Dialogue,JUDGE,0000,0000,0000,,Silence.
+Dialogue: 0,0:17:22.30,0:17:23.83,Main Dialogue,HARURIRI,0000,0000,0000,,Because she's so clumsy!
+Dialogue: 0,0:17:24.48,0:17:27.77,Main Dialogue,HARURIRI,0000,0000,0000,,And stripping her of her witchhood...
+Dialogue: 0,0:17:28.43,0:17:30.10,Main Dialogue,,0000,0000,0000,,Not allowing her to become a witch...
+Dialogue: 0,0:17:30.67,0:17:34.59,Main Dialogue,HARURIRI,0000,0000,0000,,Never allowing her to become a \Nwitch is too harsh a punishment!
+Dialogue: 0,0:17:34.96,0:17:37.15,Main Dialogue,JUDGE,0000,0000,0000,,I told you to be silent.
+Dialogue: 0,0:17:37.65,0:17:39.13,Main Dialogue,JUDGE,0000,0000,0000,,Use the vines of arrest.
+Dialogue: 0,0:17:47.94,0:17:50.64,Main Dialogue,JUDGE,0000,0000,0000,,It seems you cannot accept our judgment,
+Dialogue: 0,0:17:51.34,0:17:54.48,Main Dialogue,JUDGE,0000,0000,0000,,so we shall explain it to you.
+Dialogue: 0,0:17:55.08,0:18:00.28,Main Dialogue,JUDGE,0000,0000,0000,,Once you're stripped of your witchhood, \Nyour memory will be erased.
+Dialogue: 0,0:18:00.28,0:18:05.32,Main Dialogue,JUDGE,0000,0000,0000,,Accepting your punishment will allow \Nyou to organize your thoughts.
+Dialogue: 0,0:18:06.26,0:18:10.34,Main Dialogue,JUDGE,0000,0000,0000,,This is not taught in magic school.
+Dialogue: 0,0:18:10.34,0:18:14.42,Main Dialogue,JUDGE,0000,0000,0000,,Even among rank 1 witches, \Nonly a few know about it.
+Dialogue: 0,0:18:15.25,0:18:18.93,Main Dialogue,JUDGE,0000,0000,0000,,The source of the magic we use is...
+Dialogue: 0,0:18:20.09,0:18:21.45,Main Dialogue,JUDGE,0000,0000,0000,,human lives.
+Dialogue: 0,0:18:23.19,0:18:24.26,Main Dialogue,JUDGE,0000,0000,0000,,Soul crystals.
+Dialogue: 0,0:18:26.15,0:18:32.02,Main Dialogue,RURUMO,0000,0000,0000,,Soul crystals? Human lives \Nare the source of magic?
+Dialogue: 0,0:18:32.73,0:18:37.46,Main Dialogue,JUDGE,0000,0000,0000,,Yes. It is the reason \Nwitches descend to Earth,
+Dialogue: 0,0:18:37.46,0:18:42.97,Main Dialogue,,0000,0000,0000,,form contracts with humans, and return \Nto the spirit world with their souls.
+Dialogue: 0,0:18:44.04,0:18:47.65,Main Dialogue,JUDGE,0000,0000,0000,,They are then turned into soul crystals
+Dialogue: 0,0:18:48.44,0:18:52.34,Main Dialogue,,0000,0000,0000,,and added to the Wall of Soul Crystals \Nmanaged by the soul crystal wardens.
+Dialogue: 0,0:18:52.93,0:18:55.25,Main Dialogue,JUDGE,0000,0000,0000,,They pass through the ducts \Nattached to the wall,
+Dialogue: 0,0:18:55.72,0:18:59.38,Main Dialogue,,0000,0000,0000,,sending magic to the gates of \Nmagical power at the other end,
+Dialogue: 0,0:18:59.38,0:19:04.24,Main Dialogue,,0000,0000,0000,,and through magic staves, \Nthey are used as magical power.
+Dialogue: 0,0:19:05.02,0:19:08.36,Main Dialogue,JUDGE,0000,0000,0000,,However, their power is not unlimited.
+Dialogue: 0,0:19:08.36,0:19:12.99,Main Dialogue,JUDGE,0000,0000,0000,,To maintain a balance with the human world, \Ncertain restrictions were put in place,
+Dialogue: 0,0:19:12.99,0:19:16.62,Main Dialogue,,0000,0000,0000,,and strict rules were \Nimposed on witches, as well.
+Dialogue: 0,0:19:17.46,0:19:23.65,Main Dialogue,JUDGE,0000,0000,0000,,That is the spirit world system \Ncreated by the Witch Queen.
+Dialogue: 0,0:19:25.86,0:19:27.49,Main Dialogue,JUDGE,0000,0000,0000,,Magi Mojiruka Rurumo.
+Dialogue: 0,0:19:28.22,0:19:33.46,Main Dialogue,JUDGE,0000,0000,0000,,You disrupted the order created \Nfor us by the Witch Queen
+Dialogue: 0,0:19:33.95,0:19:36.44,Main Dialogue,,0000,0000,0000,,and wasted precious resources \Nof the spirit world.
+Dialogue: 0,0:19:36.44,0:19:41.93,sign_28206_298_Shibaki_Kota,TEXT,0000,0000,0000,,Shibaki Kota
+Dialogue: 0,0:19:37.20,0:19:41.93,Main Dialogue,JUDGE,0000,0000,0000,,You awakened the vanishing human \Nspirit inside that soul crystal.
+Dialogue: 0,0:19:42.57,0:19:45.89,Main Dialogue,JUDGE,0000,0000,0000,,Once awakened, soul crystals \Ndo not produce magical power.
+Dialogue: 0,0:19:46.55,0:19:49.14,Main Dialogue,JUDGE,0000,0000,0000,,That soul crystal is now worthless.
+Dialogue: 0,0:19:49.81,0:19:50.94,Main Dialogue,,0000,0000,0000,,It will be destroyed.
+Dialogue: 0,0:19:52.35,0:19:54.73,Italics Dialogue,RURUMO,0000,0000,0000,,Destroyed? Kota?
+Dialogue: 0,0:19:53.27,0:19:54.73,sign_28610_304_Shibaki_Kota,TEXT,0000,0000,0000,,Shibaki Kota
+Dialogue: 0,0:19:55.62,0:20:00.03,Italics Dialogue,RURUMO,0000,0000,0000,,Because I awakened him?
+Dialogue: 0,0:20:03.69,0:20:04.79,Main Dialogue,RURUMO,0000,0000,0000,,Kota...
+Dialogue: 0,0:20:08.26,0:20:11.76,Main Dialogue,RURUMO,0000,0000,0000,,Kota!
+Dialogue: 0,0:20:12.84,0:20:16.78,Main Dialogue,RURUMO,0000,0000,0000,,I'm an idiot! A huge idiot!
+Dialogue: 0,0:20:17.44,0:20:20.06,Main Dialogue,RURUMO,0000,0000,0000,,I used my magic without knowing the truth!
+Dialogue: 0,0:20:20.06,0:20:23.73,Main Dialogue,RURUMO,0000,0000,0000,,I shortened and then took your life!
+Dialogue: 0,0:20:23.73,0:20:26.74,Main Dialogue,RURUMO,0000,0000,0000,,And in the end, I lost my witchhood!
+Dialogue: 0,0:20:26.74,0:20:29.26,Main Dialogue,RURUMO,0000,0000,0000,,I wasted your sacrifice!
+Dialogue: 0,0:20:29.26,0:20:32.52,sign_29473_313_Shibaki_Kota,TEXT,0000,0000,0000,,Shibaki Kota
+Dialogue: 0,0:20:30.21,0:20:32.52,Main Dialogue,RURUMO,0000,0000,0000,,I've been saved by your kindness,
+Dialogue: 0,0:20:32.52,0:20:37.92,sign_22055_235_Shibaki__Kota,,0000,0000,0000,,{\fad(1,1126)\pos(204,33)\c&HE5C7C3&\fs24}Shibaki Kota
+Dialogue: 0,0:20:33.55,0:20:35.77,Main Dialogue,RURUMO,0000,0000,0000,,and cheered up by you numerous times...
+Dialogue: 0,0:20:36.45,0:20:42.85,Main Dialogue,RURUMO,0000,0000,0000,,So I wanted to tell you that I \Nbecame a witch because of you,
+Dialogue: 0,0:20:43.66,0:20:44.99,Main Dialogue,RURUMO,0000,0000,0000,,and thank you.
+Dialogue: 0,0:20:46.19,0:20:49.22,Main Dialogue,RURUMO,0000,0000,0000,,But... but...
+Dialogue: 0,0:20:50.48,0:20:53.75,Main Dialogue,JUDGE,0000,0000,0000,,Bear the weight of your guilt \Nand accept your punishment.
+Dialogue: 0,0:20:55.42,0:20:56.50,Main Dialogue,JUDGE,0000,0000,0000,,This session is now adj—
+Dialogue: 0,0:20:59.93,0:21:00.92,Main Dialogue,JUDGE,0000,0000,0000,,What is this?
+Dialogue: 0,0:21:01.68,0:21:05.29,Main Dialogue,JUDGE,0000,0000,0000,,You are forbidden from entering \Nwhile court is in session.
+Dialogue: 0,0:21:15.97,0:21:17.27,Main Dialogue,RURUMO,0000,0000,0000,,That girl...
+Dialogue: 0,0:21:17.65,0:21:18.94,Flashback Dialogue,KOTA,0000,0000,0000,,Magic, activate!
+Dialogue: 0,0:21:18.94,0:21:20.19,Flashback Dialogue,KOTA,0000,0000,0000,,Save that girl, Rurumo!
+Dialogue: 0,0:21:20.19,0:21:23.65,Flashback Dialogue,RURUMO,0000,0000,0000,,Open, gate of magical power: Zalbas.
+Dialogue: 0,0:21:24.68,0:21:26.07,Main Dialogue,RURUMO,0000,0000,0000,,From the accident...
+Dialogue: 0,0:21:29.10,0:21:32.32,Main Dialogue,MIMI,0000,0000,0000,,What's a little girl doing here?
+Dialogue: 0,0:21:32.32,0:21:35.62,Main Dialogue,CHIRO,0000,0000,0000,,Wait, yer that brat the idiot saved!
+Dialogue: 0,0:21:36.50,0:21:37.93,Main Dialogue,SILLIA,0000,0000,0000,,Watch your tongue.
+Dialogue: 0,0:21:38.62,0:21:41.42,Main Dialogue,MIMILMIA,0000,0000,0000,,This is the Witch Queen.
+Dialogue: 0,0:21:42.62,0:21:43.85,Main Dialogue,RURUMO,0000,0000,0000,,You're...
+Dialogue: 0,0:21:44.66,0:21:47.12,Main Dialogue,HARURIRI,0000,0000,0000,,The Witch Queen?
+Dialogue: 0,0:21:50.30,0:21:52.87,Main Dialogue,GIRL,0000,0000,0000,,Despite my appearance, I'm 5,011 years old.
+Dialogue: 0,0:21:52.87,0:21:55.48,Main Dialogue,GIRL,0000,0000,0000,,My cuteness is my only flaw.
+Dialogue: 0,0:21:56.16,0:21:58.02,Main Dialogue,GIRL,0000,0000,0000,,Rurumo, was it?
+Dialogue: 0,0:21:58.40,0:22:00.69,Main Dialogue,GIRL,0000,0000,0000,,Thank you for what you did.
+Dialogue: 0,0:22:00.94,0:22:04.92,Main Dialogue,GIRL,0000,0000,0000,,I was inspecting Earth and \Nended up staying a while.
+Dialogue: 0,0:22:04.92,0:22:08.11,Main Dialogue,GIRL,0000,0000,0000,,I just received word of your trial.
+Dialogue: 0,0:22:09.40,0:22:11.24,Main Dialogue,GIRL,0000,0000,0000,,I'm glad I made it in time.
+Dialogue: 0,0:22:12.24,0:22:16.64,Main Dialogue,GIRL,0000,0000,0000,,I declare this trial and the \Npunishment issued null and void.
+Dialogue: 0,0:22:19.28,0:22:21.62,Main Dialogue,CHIRO,0000,0000,0000,,She overturned the whole thing.
+Dialogue: 0,0:22:21.62,0:22:24.88,Main Dialogue,MIMI,0000,0000,0000,,She's the real Witch Queen.
+Dialogue: 0,0:22:28.53,0:22:29.93,Main Dialogue,GIRL,0000,0000,0000,,Come with me.
+Dialogue: 0,0:22:31.38,0:22:32.57,Main Dialogue,CHIRO,0000,0000,0000,,Where are we?
+Dialogue: 0,0:22:32.57,0:22:34.67,Main Dialogue,MIMI,0000,0000,0000,,The Witch Queen's palace.
+Dialogue: 0,0:22:37.43,0:22:40.28,Main Dialogue,GIRL,0000,0000,0000,,The dead can't be returned to life.
+Dialogue: 0,0:22:40.28,0:22:42.42,Main Dialogue,GIRL,0000,0000,0000,,It's a law of the universe.
+Dialogue: 0,0:22:42.42,0:22:45.36,Main Dialogue Top,CHIRO,0000,0000,0000,,Wow...
+Dialogue: 0,0:22:42.92,0:22:45.36,Main Dialogue,GIRL,0000,0000,0000,,No one can stop it.
+Dialogue: 0,0:22:45.88,0:22:47.58,Main Dialogue,GIRL,0000,0000,0000,,Not even me.
+Dialogue: 0,0:22:48.39,0:22:53.20,Main Dialogue,GIRL,0000,0000,0000,,But a death caused by a witch's \Ncontract falls under witch law.
+Dialogue: 0,0:22:54.46,0:22:57.20,Main Dialogue,GIRL,0000,0000,0000,,I owe a debt to you and your contracting party.
+Dialogue: 0,0:22:58.03,0:23:06.47,Main Dialogue,GIRL,0000,0000,0000,,I shall cast Haltera, a spell only I can use,\N to return that soul crystal to its body.
+Dialogue: 0,0:23:06.47,0:23:08.58,Main Dialogue,HARURIRI,0000,0000,0000,,Return a crystal to a body?
+Dialogue: 0,0:23:08.58,0:23:10.04,Main Dialogue,RURUMO,0000,0000,0000,,You can do that?
+Dialogue: 0,0:23:10.04,0:23:13.70,Main Dialogue,GIRL,0000,0000,0000,,He sacrificed himself to save me.
+Dialogue: 0,0:23:13.70,0:23:15.26,Main Dialogue,,0000,0000,0000,,I owe him my life.
+Dialogue: 0,0:23:16.35,0:23:22.69,Main Dialogue,RURUMO,0000,0000,0000,,But, Your Majesty, with all due \Nrespect, Kota's body has already...
+Dialogue: 0,0:23:23.74,0:23:26.63,Main Dialogue,GIRL,0000,0000,0000,,You should be grateful for my cleverness.
+Dialogue: 0,0:23:31.68,0:23:34.24,Main Dialogue,GIRL,0000,0000,0000,,This is the true body of Shibaki Kota.
+Dialogue: 0,0:23:36.08,0:23:37.08,Main Dialogue,RURUMO,0000,0000,0000,,Kota?
+Dialogue: 0,0:23:37.49,0:23:41.71,Main Dialogue,GIRL,0000,0000,0000,,That day, I snuck into the \Nfuneral and swapped it out.
+Dialogue: 0,0:23:42.08,0:23:47.84,Main Dialogue,GIRL,0000,0000,0000,,You're lucky I was the one this man \Nused his last ticket to save.
+Dialogue: 0,0:23:49.02,0:23:50.07,Main Dialogue,GIRL,0000,0000,0000,,Hold this.
+Dialogue: 0,0:23:53.70,0:23:56.07,Main Dialogue,GIRL,0000,0000,0000,,I shall return the soul to its body.
+Dialogue: 0,0:24:06.92,0:24:09.11,Main Dialogue,GIRL,0000,0000,0000,,Gate of magical power, open!
+Dialogue: 0,0:24:18.11,0:24:19.34,Main Dialogue,GIRL,0000,0000,0000,,Haltera!
+Dialogue: 0,0:24:55.10,0:24:56.29,Main Dialogue,KOTA,0000,0000,0000,,Rurumo!
+Dialogue: 0,0:25:02.74,0:25:03.58,Main Dialogue,KOTA,0000,0000,0000,,Rurumo.
+Dialogue: 0,0:25:05.31,0:25:06.16,Main Dialogue,KOTA,0000,0000,0000,,I...
+Dialogue: 0,0:25:09.69,0:25:10.71,Main Dialogue,KOTA,0000,0000,0000,,I love you.
+Dialogue: 0,0:25:13.55,0:25:15.09,Main Dialogue,KOTA,0000,0000,0000,,From the bottom of my heart.
+Dialogue: 0,0:25:19.38,0:25:22.52,Main Dialogue,KOTA,0000,0000,0000,,I finally got to tell you.
+Dialogue: 0,0:25:27.22,0:25:31.77,Italics Dialogue,KOTA,0000,0000,0000,,Honestly, I'm not sure if this \Ncan be called a higher stage.
+Dialogue: 0,0:25:32.47,0:25:39.91,Italics Dialogue,KOTA,0000,0000,0000,,But regardless, because of the girl with \Nthe balloon, the Witch Queen, I...
+Dialogue: 0,0:25:45.00,0:25:46.21,sign_37043_376_Kota,TEXT,0000,0000,0000,,Ko{\c&H345F27&}ta
+Dialogue: 0,0:25:46.63,0:25:49.71,Main Dialogue,KOTA,0000,0000,0000,,I'm home, Mom, Seitaro.
+Dialogue: 0,0:25:50.92,0:25:57.55,Main Dialogue,KOTA,0000,0000,0000,,The man who loves girls as he loves \Nthe sun, Shibaki Kota, has returned!
+Dialogue: 0,0:26:10.40,0:26:13.11,sign_37652_379_Welcome_Home,TEXT,0000,0000,0000,,Welcome Home
+Dialogue: 0,0:26:13.67,0:26:16.32,Italics Dialogue,KOTA,0000,0000,0000,,And so, I returned to Earth.
+Dialogue: 0,0:26:16.78,0:26:20.43,Italics Dialogue,KOTA,0000,0000,0000,,Did anyone ask how I returned \Nfrom the dead, you ask?
+Dialogue: 0,0:26:20.43,0:26:27.40,Italics Dialogue,KOTA,0000,0000,0000,,I lied, saying I woke up just before I was going \Nto be incinerated and escaped from my coffin.
+Dialogue: 0,0:26:27.40,0:26:32.02,Italics Dialogue,KOTA,0000,0000,0000,,Since they could all see that I was alive, \Nthey had no choice but to believe me.
+Dialogue: 0,0:26:27.58,0:26:30.96,sign_38064_383_Fire_Hydrant,TEXT,0000,0000,0000,,{\pos(327,16)}Fire Hydrant
+Dialogue: 0,0:26:32.68,0:26:38.80,Italics Dialogue,KOTA,0000,0000,0000,,And now, I'm spending my days exactly \Nas I did up until yesterday.
+Dialogue: 0,0:26:39.55,0:26:42.30,Italics Dialogue,KOTA,0000,0000,0000,,No, there's one thing that's different.
+Dialogue: 0,0:26:42.94,0:26:47.04,Italics Dialogue,KOTA,0000,0000,0000,,It's that something important \Nhas appeared in my life.
+Dialogue: 0,0:26:47.98,0:26:51.27,Italics Dialogue,KOTA,0000,0000,0000,,That hardworking girl with the small face...
+Dialogue: 0,0:26:53.56,0:26:57.19,sign_38687_389_Transfer__Studen,TEXT,0000,0000,0000,,{\fad(310,1)}Transfer \NStudent
+Dialogue: 0,0:26:53.56,0:26:57.19,sign_38687_390_Mashimamoji__Rur,TEXT,0000,0000,0000,,{\fad(310,1)}Mashimamoji\N Rurumo
+Dialogue: 0,0:26:57.19,0:26:59.65,sign_38774_391_Cute,TEXT,0000,0000,0000,,Cuuuuute
+Dialogue: 0,0:26:58.73,0:27:00.58,Main Dialogue,ALL,0000,0000,0000,,She's so cute!
+Dialogue: 0,0:27:06.74,0:27:07.94,Main Dialogue,KOTA,0000,0000,0000,,Is it really you?
+Dialogue: 0,0:27:09.64,0:27:14.66,Main Dialogue,RURUMO,0000,0000,0000,,I received a promotion and was \Nassigned to work on Earth.
+Dialogue: 0,0:27:15.38,0:27:18.05,Main Dialogue,RURUMO,0000,0000,0000,,I'm an advisor for Earth-based witches.
+Dialogue: 0,0:27:18.33,0:27:20.32,Main Dialogue,SUGAWARA,0000,0000,0000,,What's going on, Shiba? Do you know her?
+Dialogue: 0,0:27:20.32,0:27:22.48,Main Dialogue,NISHINO,0000,0000,0000,,Tell us! What's your relationship?
+Dialogue: 0,0:27:22.48,0:27:24.17,Main Dialogue,ALL,0000,0000,0000,,Tell us!
+Dialogue: 0,0:27:24.17,0:27:26.18,Main Dialogue,KOTA,0000,0000,0000,,Yeah. This girl...
+Dialogue: 0,0:27:27.25,0:27:29.56,Main Dialogue,KOTA,0000,0000,0000,,used to be my sister!
+Dialogue: 0,0:27:31.04,0:27:34.22,Main Dialogue,NISHINO,0000,0000,0000,,Your sister? What? Your sister?
+Dialogue: 0,0:27:34.22,0:27:35.61,Main Dialogue,NISHINO,0000,0000,0000,,I wish I had a sister!
+Dialogue: 0,0:27:35.61,0:27:37.65,Main Dialogue,NISHINO,0000,0000,0000,,No, wait! That doesn't explain anything!
+Dialogue: 0,0:27:37.65,0:27:39.15,Main Dialogue,NISHINO,0000,0000,0000,,What's your relationship with her?!
+Dialogue: 0,0:27:39.70,0:27:46.83,Italics Dialogue,KOTA,0000,0000,0000,,If I could have any wish come \Ntrue right now, it would be this:
+Dialogue: 0,0:27:47.82,0:27:57.22,Italics Dialogue,KOTA,0000,0000,0000,,"I wish that this crazy fun \Nworld would go on forever."
+Dialogue: 0,0:29:55.54,0:30:00.79,sign_43050_408_Majimoji_Rurumo_,TEXT,0000,0000,0000,,{\fad(310,1)}Magimoji Rurumo
+Dialogue: 0,0:29:55.54,0:30:00.79,conclusion,TEXT,0000,0000,0000,,{\fad(310,1)}The Conclusion
+
