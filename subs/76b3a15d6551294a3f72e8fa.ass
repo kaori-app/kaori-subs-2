@@ -1,0 +1,407 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 848
+PlayResY: 480
+WrapStyle: 0
+PlayDepth: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: OS,Open Sans Semibold,33,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100.0,100.0,0.0,0.0,1,2.0,1.0,8,1,1,20,0
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,-1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Top Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: DefaultSong,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.85,0:00:04.56,Default,,0,0,0,,About 80% of the world's population
+Dialogue: 0,0:00:04.56,0:00:10.32,Default,,0,0,0,,is born with some kind of special trait,\Na Quirk, in this superhuman society.
+Dialogue: 0,0:00:05.19,0:00:08.19,Top Default,,0,0,0,,"Quirk"
+Dialogue: 0,0:00:09.98,0:00:12.19,Top Default,,0,0,0,,"Villains"              "Enemies"
+Dialogue: 0,0:00:10.32,0:00:13.95,Default,,0,0,0,,To fight against villains using\Ntheir Quirks to commit crimes,
+Dialogue: 0,0:00:13.95,0:00:16.70,Default,,0,0,0,,the profession of "hero" was created.
+Dialogue: 0,0:00:23.79,0:00:27.33,Top Default,,0,0,0,,"Ground Beta"
+Dialogue: 0,0:00:25.46,0:00:31.92,Default,,0,0,0,,Those of us in U.A. High Class 1-A started\Na rescue training exercise to prepare
+Dialogue: 0,0:00:31.92,0:00:34.38,Default,,0,0,0,,for the provisional hero licensing exam.
+Dialogue: 0,0:00:35.68,0:00:39.68,Default,,0,0,0,,But suddenly, there was a mysterious collapse,
+Dialogue: 0,0:00:39.68,0:00:42.64,Default,,0,0,0,,and we were trapped in the underground mall.
+Dialogue: 0,0:00:43.56,0:00:49.44,Default,,0,0,0,,As we tried to escape, we met up\Nwith Yaoyorozu and an injured Iida.
+Dialogue: 0,0:00:51.11,0:00:54.19,Default,,0,0,0,,Overcoming each crisis as it\Ncame along, we continued upward,
+Dialogue: 0,0:00:54.19,0:00:57.49,Default,,0,0,0,,finally reaching the elevator lobby.
+Dialogue: 0,0:00:58.66,0:01:03.12,Default,,0,0,0,,But, it wasn't over yet.
+Dialogue: 0,0:01:03.12,0:01:06.25,Default,,0,0,0,,The real test was about to begin.
+Dialogue: 0,0:01:07.25,0:01:09.84,Default,,0,0,0,,Yes, about to begin...
+Dialogue: 0,0:01:20.18,0:01:23.72,DefaultSong,,0,0,0,,{\i1}An ordinary moment dazzles{\i}
+Dialogue: 0,0:01:23.72,0:01:27.27,DefaultSong,,0,0,0,,{\i1}Enough to make you close your eyes{\i}
+Dialogue: 0,0:01:27.27,0:01:30.94,DefaultSong,,0,0,0,,{\i1}A ray of light is thrown{\i}
+Dialogue: 0,0:01:30.94,0:01:34.57,DefaultSong,,0,0,0,,{\i1}Into the dark unnoticed{\i}
+Dialogue: 0,0:01:34.57,0:01:38.03,DefaultSong,,0,0,0,,{\i1}Lost and confused in dreams{\i}
+Dialogue: 0,0:01:38.03,0:01:41.49,DefaultSong,,0,0,0,,{\i1}A tiny star falls down your cheeks{\i}
+Dialogue: 0,0:01:41.49,0:01:45.25,DefaultSong,,0,0,0,,{\i1}I give you a beat of my sound{\i}
+Dialogue: 0,0:01:45.25,0:01:48.58,DefaultSong,,0,0,0,,{\i1}Wiping away your fears{\i}
+Dialogue: 0,0:01:48.58,0:01:54.84,DefaultSong,,0,0,0,,{\i1}Put the new colors onto your past{\i}
+Dialogue: 0,0:01:54.84,0:01:59.13,DefaultSong,,0,0,0,,{\i1}Rainbow for the future{\i}\N{\i1}Hold up the palette{\i}
+Dialogue: 0,0:01:59.13,0:02:01.85,DefaultSong,,0,0,0,,{\i1}Show me your colors{\i}
+Dialogue: 0,0:02:02.97,0:02:06.43,DefaultSong,,0,0,0,,{\i1}The only thing I always hope{\i}
+Dialogue: 0,0:02:06.43,0:02:09.60,DefaultSong,,0,0,0,,{\i1}Through all the lousy nights{\i}
+Dialogue: 0,0:02:09.60,0:02:11.48,DefaultSong,,0,0,0,,{\i1}Right or wrong{\i}\N{\i1}Wrong or right{\i}
+Dialogue: 0,0:02:11.48,0:02:13.40,DefaultSong,,0,0,0,,{\i1}It doesn't matter to me{\i}
+Dialogue: 0,0:02:13.40,0:02:17.28,DefaultSong,,0,0,0,,{\i1}Just want to see you smile{\i}
+Dialogue: 0,0:02:17.28,0:02:20.82,DefaultSong,,0,0,0,,{\i1}Once in a lifetime{\i}\N{\i1}The sparkle of a moment{\i}
+Dialogue: 0,0:02:20.82,0:02:23.91,DefaultSong,,0,0,0,,{\i1}No, that prayer is too small{\i}
+Dialogue: 0,0:02:23.91,0:02:27.45,DefaultSong,,0,0,0,,{\i1}Make our belief intense{\i}\N{\i1}Jump over the fence{\i}
+Dialogue: 0,0:02:27.45,0:02:31.00,DefaultSong,,0,0,0,,{\i1}You can go anywhere{\i}
+Dialogue: 0,0:02:31.00,0:02:35.71,DefaultSong,,0,0,0,,{\i1}Cause we're the heroes{\i}
+Dialogue: 0,0:02:41.05,0:02:45.06,Top Default,,0,0,0,,"Make It! Do-or-Die Survival Training, Part 2"
+Dialogue: 0,0:02:47.64,0:02:50.02,Default,,0,0,0,,Sunlight's shining in.
+Dialogue: 0,0:02:50.02,0:02:52.02,Default,,0,0,0,,We should be able to get out from here.
+Dialogue: 0,0:02:52.02,0:02:53.86,Default,,0,0,0,,We can get to the surface from here.
+Dialogue: 0,0:02:55.36,0:02:57.57,Default,,0,0,0,,Looking at the structure of the building,
+Dialogue: 0,0:02:57.57,0:03:00.78,Default,,0,0,0,,the elevators only go up to floor B1.
+Dialogue: 0,0:03:00.78,0:03:03.45,Default,,0,0,0,,Then, why was there sunlight...?
+Dialogue: 0,0:03:03.45,0:03:05.03,Default,,0,0,0,,Maybe...
+Dialogue: 0,0:03:05.03,0:03:11.00,Default,,0,0,0,,...the part on the surface also collapsed,\Nletting the sunlight reach here.
+Dialogue: 0,0:03:11.00,0:03:13.67,Default,,0,0,0,,That would be good news for us.
+Dialogue: 0,0:03:13.67,0:03:14.58,Default,,0,0,0,,Yes.
+Dialogue: 0,0:03:14.58,0:03:19.21,Default,,0,0,0,,As long as we have Ochaco's Quirk,\Nwe can definitely get to the surface.
+Dialogue: 0,0:03:19.21,0:03:21.63,Default,,0,0,0,,All right. I'll make everyone float and--
+Dialogue: 0,0:03:21.63,0:03:23.76,Default,,0,0,0,,Wait a minute, Uraraka.
+Dialogue: 0,0:03:23.76,0:03:28.60,Default,,0,0,0,,Yaoyorozu, once you get to floor B1,\Nwill you put a rope ladder down?
+Dialogue: 0,0:03:28.60,0:03:30.35,Default,,0,0,0,,Huh? Sure.
+Dialogue: 0,0:03:30.35,0:03:33.23,Default,,0,0,0,,Midoriya, you're planning to stay, aren't you?
+Dialogue: 0,0:03:33.23,0:03:35.61,Default,,0,0,0,,Stay? Why?
+Dialogue: 0,0:03:35.61,0:03:38.61,Default,,0,0,0,,There might still be people from our class here,
+Dialogue: 0,0:03:38.61,0:03:42.03,Default,,0,0,0,,and they might be injured, like Iida.
+Dialogue: 0,0:03:42.03,0:03:45.82,Default,,0,0,0,,I'll check to make sure\Neveryone's okay and send them here.
+Dialogue: 0,0:03:45.82,0:03:50.04,Default,,0,0,0,,You guys should prioritize getting Iida out.
+Dialogue: 0,0:03:50.04,0:03:51.83,Default,,0,0,0,,Very well.
+Dialogue: 0,0:03:58.38,0:04:01.84,Default,,0,0,0,,Yaoyorozu, report what's going on\Nin here to the teachers, too.
+Dialogue: 0,0:04:01.84,0:04:03.68,Default,,0,0,0,,Yes, of course!
+Dialogue: 0,0:04:03.68,0:04:06.01,Default,,0,0,0,,Be careful, Midoriya.
+Dialogue: 0,0:04:06.01,0:04:08.68,Default,,0,0,0,,Deku, if it starts getting dangerous--
+Dialogue: 0,0:04:08.68,0:04:11.81,Default,,0,0,0,,I know. I'll get out right away.
+Dialogue: 0,0:04:16.65,0:04:18.61,Default,,0,0,0,,All right, here we go.
+Dialogue: 0,0:04:20.86,0:04:24.07,Default,,0,0,0,,Todoroki, why did the emergency lights come on?
+Dialogue: 0,0:04:24.07,0:04:30.45,Default,,0,0,0,,Either someone fixed the emergency power,\Nor someone sent Denki to it.
+Dialogue: 0,0:04:30.45,0:04:32.12,Default,,0,0,0,,Denki...
+Dialogue: 0,0:04:32.12,0:04:33.46,Default,,0,0,0,,Kaminari, huh?
+Dialogue: 0,0:04:33.46,0:04:37.21,Default,,0,0,0,,I'm sure someone was\Ntelling Kaminari what to do.
+Dialogue: 0,0:04:37.21,0:04:41.34,Default,,0,0,0,,The ones who could think that\Nquickly are Midoriya, Yaoyorozu...
+Dialogue: 0,0:04:41.34,0:04:44.30,Default,,0,0,0,,...and one more person.
+Dialogue: 0,0:04:44.30,0:04:46.05,Default,,0,0,0,,Bakugo!
+Dialogue: 0,0:04:46.05,0:04:48.97,Default,,0,0,0,,I found it! The training dummy\Nthat needs rescuing!
+Dialogue: 0,0:04:48.97,0:04:50.89,Default,,0,0,0,,Oh, good job!
+Dialogue: 0,0:04:51.72,0:04:54.85,Default,,0,0,0,,Damn citizen making us do all this extra work!
+Dialogue: 0,0:04:54.85,0:04:56.39,Default,,0,0,0,,I'll beat you up later!
+Dialogue: 0,0:04:56.39,0:04:57.98,Default,,0,0,0,,The training dummy?
+Dialogue: 0,0:04:57.98,0:05:00.44,Default,,0,0,0,,But how will we get him out?
+Dialogue: 0,0:05:00.44,0:05:02.53,Default,,0,0,0,,If we pull him out and make this collapse,
+Dialogue: 0,0:05:02.53,0:05:04.74,Default,,0,0,0,,then we'll be crushed under the debris, too.
+Dialogue: 0,0:05:04.74,0:05:07.11,Default,,0,0,0,,What should we do, Bakugo?
+Dialogue: 0,0:05:07.11,0:05:08.24,Default,,0,0,0,,Blow it up!
+Dialogue: 0,0:05:08.24,0:05:09.24,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:09.24,0:05:11.58,Default,,0,0,0,,Didn't you hear what I just said?
+Dialogue: 0,0:05:11.58,0:05:14.62,Default,,0,0,0,,I thought I explained it pretty clearly!
+Dialogue: 0,0:05:14.62,0:05:18.46,Default,,0,0,0,,Look! It's unstable!\NIt could collapse any second now!
+Dialogue: 0,0:05:18.46,0:05:21.63,Default,,0,0,0,,That's why we have to save him\Nbefore it collapses!
+Dialogue: 0,0:05:21.63,0:05:23.46,Default,,0,0,0,,But you know...
+Dialogue: 0,0:05:23.46,0:05:27.59,Default,,0,0,0,,Kaminari, if it wasn't a dummy\Nover there but a real human being
+Dialogue: 0,0:05:27.59,0:05:30.60,Default,,0,0,0,,calling "Help me" out to you, what would you do?
+Dialogue: 0,0:05:30.60,0:05:32.60,Default,,0,0,0,,Would you give up, saying it's impossible?
+Dialogue: 0,0:05:32.60,0:05:34.93,Default,,0,0,0,,W-Well...
+Dialogue: 0,0:05:34.93,0:05:39.15,Default,,0,0,0,,But that's not true right now...\Nit's a training exercise...
+Dialogue: 0,0:05:39.15,0:05:42.65,Default,,0,0,0,,I don't think we should have\Nto do it if it's almost impossible...
+Dialogue: 0,0:05:42.65,0:05:44.86,Default,,0,0,0,,You've got an idea, don't you, Bakugo?
+Dialogue: 0,0:05:44.86,0:05:45.99,Default,,0,0,0,,Of course!
+Dialogue: 0,0:05:45.99,0:05:47.74,Default,,0,0,0,,Then, let's do this.
+Dialogue: 0,0:05:47.74,0:05:50.16,Default,,0,0,0,,We came to U.A. to become heroes.
+Dialogue: 0,0:05:50.16,0:05:52.53,Default,,0,0,0,,Right, Kaminari?
+Dialogue: 0,0:05:52.53,0:05:54.20,Default,,0,0,0,,Well, yeah, but...
+Dialogue: 0,0:05:54.20,0:05:55.95,Default,,0,0,0,,There's no time!
+Dialogue: 0,0:05:55.95,0:05:59.67,Default,,0,0,0,,Let's hurry up and start, damn extras!
+Dialogue: 0,0:05:59.67,0:06:02.42,Default,,0,0,0,,At least tell us your plan!
+Dialogue: 0,0:06:17.27,0:06:19.64,Default,,0,0,0,,We can get to the surface from there!
+Dialogue: 0,0:06:19.64,0:06:22.94,Default,,0,0,0,,Uraraka, get Iida to\Nthe nurse's office right away.
+Dialogue: 0,0:06:22.94,0:06:26.53,Default,,0,0,0,,Asui, please go with them\Nand report to Mr. Aizawa.
+Dialogue: 0,0:06:26.53,0:06:28.53,Default,,0,0,0,,I will return and make the rope ladder--
+Dialogue: 0,0:06:28.53,0:06:31.03,Default,,0,0,0,,Are you the only ones who were able to escape?
+Dialogue: 0,0:06:32.24,0:06:34.03,Default,,0,0,0,,Mr. Aizawa?!
+Dialogue: 0,0:06:38.66,0:06:41.42,Default,,0,0,0,,Ready, extras?
+Dialogue: 0,0:06:41.42,0:06:44.96,Default,,0,0,0,,--Yeah!\N--All right, make sure you don't hit me!
+Dialogue: 0,0:06:44.96,0:06:47.88,Default,,0,0,0,,Die! Armor-Piercing Shot!
+Dialogue: 0,0:06:48.47,0:06:50.72,Default,,0,0,0,,Go, Kirishima!
+Dialogue: 0,0:06:56.47,0:06:57.56,Default,,0,0,0,,Got him!
+Dialogue: 0,0:07:05.48,0:07:07.53,Default,,0,0,0,,--Get down!\N--Huh?
+Dialogue: 0,0:07:09.44,0:07:12.57,Default,,0,0,0,,Die to the max!
+Dialogue: 0,0:07:16.45,0:07:19.00,Default,,0,0,0,,What's that sound? Collapsing?
+Dialogue: 0,0:07:19.00,0:07:24.71,Default,,0,0,0,,No, someone on a lower floor\Nis destroying something.
+Dialogue: 0,0:07:24.71,0:07:26.25,Default,,0,0,0,,Could it be...?
+Dialogue: 0,0:07:28.00,0:07:29.51,Default,,0,0,0,,This sound...
+Dialogue: 0,0:07:29.51,0:07:31.26,Default,,0,0,0,,Bakugo?
+Dialogue: 0,0:07:31.26,0:07:36.89,Default,,0,0,0,,We don't know when something else\Nwill collapse. What's he thinking?
+Dialogue: 0,0:07:36.89,0:07:39.22,Default,,0,0,0,,The sound of the blast came from below.
+Dialogue: 0,0:07:39.22,0:07:42.56,Default,,0,0,0,,Floor B6... the lowest floor, huh?
+Dialogue: 0,0:07:42.56,0:07:45.69,Default,,0,0,0,,Of course it'd be the most unstable place.
+Dialogue: 0,0:07:46.82,0:07:50.36,Default,,0,0,0,,Bakugo was the one\Nwho restored the emergency power...
+Dialogue: 0,0:07:50.36,0:07:52.86,Default,,0,0,0,,And this explosion on top of that...
+Dialogue: 0,0:07:52.86,0:07:57.87,Default,,0,0,0,,Don't tell me he's continuing\Nthe rescue training under these conditions...
+Dialogue: 0,0:07:58.87,0:08:00.08,Default,,0,0,0,,Todoroki!
+Dialogue: 0,0:08:05.33,0:08:07.88,Default,,0,0,0,,What should we do? What should we do?
+Dialogue: 0,0:08:07.88,0:08:10.51,Default,,0,0,0,,It's because of what\Nyou did in a place like this!
+Dialogue: 0,0:08:10.51,0:08:11.51,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:08:11.51,0:08:14.38,Default,,0,0,0,,Stop whining! Let's get to the surface--
+Dialogue: 0,0:08:17.64,0:08:21.64,Default,,0,0,0,,Hey, wait, at this rate, we'll drown to death!
+Dialogue: 0,0:08:21.64,0:08:24.23,Default,,0,0,0,,What should we do, Bakugo?!
+Dialogue: 0,0:08:27.36,0:08:29.48,Default,,0,0,0,,--Kiss!\N--You're not going to go save them...?
+Dialogue: 0,0:08:29.48,0:08:32.07,Default,,0,0,0,,What do you mean, Mr. Aizawa?!
+Dialogue: 0,0:08:32.07,0:08:34.99,Default,,0,0,0,,Could the collapse of the underground mall be...
+Dialogue: 0,0:08:34.99,0:08:37.45,Default,,0,0,0,,An accident within expectations.
+Dialogue: 0,0:08:37.45,0:08:41.54,Default,,0,0,0,,Just so you know,\Nif you can't get past a crisis like this,
+Dialogue: 0,0:08:41.54,0:08:43.75,Default,,0,0,0,,you're not likely to pass the\Nprovisional licensing exam, either.
+Dialogue: 0,0:08:43.75,0:08:46.08,Default,,0,0,0,,But Iida's injured,
+Dialogue: 0,0:08:46.08,0:08:49.38,Default,,0,0,0,,and there might be others\Ndown there who can't move...
+Dialogue: 0,0:08:49.38,0:08:54.34,Default,,0,0,0,,In that case, they won't be heroes\Nanymore--they'll need rescuing.
+Dialogue: 0,0:08:54.34,0:08:55.80,Default,,0,0,0,,Who will save them?
+Dialogue: 0,0:08:55.80,0:08:57.39,Default,,0,0,0,,I'll get the rope ladder ready!
+Dialogue: 0,0:08:57.39,0:08:58.51,Default,,0,0,0,,I'll go, too!
+Dialogue: 0,0:08:58.51,0:08:59.85,Default,,0,0,0,,Ribbit!
+Dialogue: 0,0:09:01.31,0:09:04.35,Default,,0,0,0,,Don't you think you're going a little overboard?
+Dialogue: 0,0:09:04.35,0:09:07.40,Default,,0,0,0,,I've made arrangements to deal\Nwith the worst if it happens.
+Dialogue: 0,0:09:10.32,0:09:13.65,Default,,0,0,0,,Tokoyami, break the floor with Dark Shadow.
+Dialogue: 0,0:09:13.65,0:09:16.70,Default,,0,0,0,,But, I won't be able\Nto control him in this darkness--
+Dialogue: 0,0:09:17.53,0:09:19.62,Default,,0,0,0,,I'll hold him back with my flames.
+Dialogue: 0,0:09:19.62,0:09:20.91,Default,,0,0,0,,Very well.
+Dialogue: 0,0:09:20.91,0:09:22.20,Default,,0,0,0,,Dark Shadow!
+Dialogue: 0,0:09:24.95,0:09:27.62,Default,,0,0,0,,I-I can't anymore...
+Dialogue: 0,0:09:29.88,0:09:32.00,Default,,0,0,0,,Wh-What was that?!
+Dialogue: 0,0:09:35.63,0:09:36.84,Default,,0,0,0,,This way!
+Dialogue: 0,0:09:36.84,0:09:38.01,Default,,0,0,0,,Climb up!
+Dialogue: 0,0:09:38.01,0:09:39.22,Default,,0,0,0,,Todoroki!
+Dialogue: 0,0:09:39.22,0:09:41.89,Default,,0,0,0,,Who asked for {\i1}your{\i} help?!
+Dialogue: 0,0:09:41.89,0:09:43.89,Default,,0,0,0,,What are you saying in a situation like this?
+Dialogue: 0,0:09:43.89,0:09:48.10,Default,,0,0,0,,Let's take his help!\NLet's sponge off him as much as we can!
+Dialogue: 0,0:09:48.10,0:09:50.02,Default,,0,0,0,,Come on, hurry up!
+Dialogue: 0,0:09:50.02,0:09:51.65,Default,,0,0,0,,Bakugo, let's go!
+Dialogue: 0,0:09:51.65,0:09:52.48,Default,,0,0,0,,Stop pulling me!
+Dialogue: 0,0:09:52.48,0:09:54.15,Default,,0,0,0,,Come {\i1}on{\i}!
+Dialogue: 0,0:09:57.90,0:09:59.28,Default,,0,0,0,,We're saved...
+Dialogue: 0,0:09:59.28,0:10:02.53,Default,,0,0,0,,Thanks, Todoroki, Tokoyami.
+Dialogue: 0,0:10:02.53,0:10:04.33,Default,,0,0,0,,I'm glad you're safe.
+Dialogue: 0,0:10:05.16,0:10:07.75,Default,,0,0,0,,There's no time to relax.
+Dialogue: 0,0:10:07.75,0:10:10.46,Default,,0,0,0,,The water underground isn't slowing down.
+Dialogue: 0,0:10:10.46,0:10:12.38,Default,,0,0,0,,I'll freeze it to hold it back.
+Dialogue: 0,0:10:12.38,0:10:14.59,Default,,0,0,0,,In the meantime, you guys get out of here.
+Dialogue: 0,0:10:14.59,0:10:16.76,Default,,0,0,0,,Todoroki, I'll stay with you--
+Dialogue: 0,0:10:16.76,0:10:20.59,Default,,0,0,0,,With your Quirks, you won't be\Nable to deal with this situation,
+Dialogue: 0,0:10:20.59,0:10:23.60,Default,,0,0,0,,and if you're too close,\Nyou'll just get caught up in the ice.
+Dialogue: 0,0:10:23.60,0:10:27.23,Default,,0,0,0,,If you don't want to be a burden,\Nthen hurry up and go.
+Dialogue: 0,0:10:27.23,0:10:29.31,Default,,0,0,0,,It's as Todoroki says.
+Dialogue: 0,0:10:29.31,0:10:31.23,Default,,0,0,0,,It's a race against time.
+Dialogue: 0,0:10:31.23,0:10:32.11,Default,,0,0,0,,Let's leave this place.
+Dialogue: 0,0:10:32.11,0:10:33.73,Default,,0,0,0,,R-Right.
+Dialogue: 0,0:10:33.73,0:10:35.69,Default,,0,0,0,,Acting all cool.
+Dialogue: 0,0:10:35.69,0:10:37.11,Default,,0,0,0,,We'll wait for you at the top!
+Dialogue: 0,0:10:37.11,0:10:38.86,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:10:45.54,0:10:49.83,Default,,0,0,0,,In this sprawling space,\Nhow much can I freeze...?
+Dialogue: 0,0:10:51.00,0:10:56.09,Default,,0,0,0,,I'll make sure I stall at least long enough\Nfor those guys to get out of here.
+Dialogue: 0,0:11:07.85,0:11:11.06,Default,,0,0,0,,What happened? The temperature's dropped...
+Dialogue: 0,0:11:11.64,0:11:14.19,Default,,0,0,0,,Is Todoroki using his ice?
+Dialogue: 0,0:11:14.19,0:11:16.36,Default,,0,0,0,,In order to hold back the collapse?
+Dialogue: 0,0:11:16.36,0:11:19.15,Default,,0,0,0,,Anyway, I need to get to the bottom, fast.
+Dialogue: 0,0:11:20.24,0:11:22.36,Default,,0,0,0,,Even if I have to force my way down...!
+Dialogue: 0,0:11:28.58,0:11:29.58,Default,,0,0,0,,Midoriya?!
+Dialogue: 0,0:11:29.58,0:11:32.83,Default,,0,0,0,,Kirishima, Kaminari, Tokoyami!
+Dialogue: 0,0:11:32.83,0:11:34.96,Default,,0,0,0,,Oh, good. You guys are okay!
+Dialogue: 0,0:11:34.96,0:11:36.92,Default,,0,0,0,,Yeah, and so are you.
+Dialogue: 0,0:11:36.92,0:11:38.96,Default,,0,0,0,,Guys, if you go straight this way,
+Dialogue: 0,0:11:38.96,0:11:42.47,Default,,0,0,0,,inside the elevator with its door open,\Nthere's a rope ladder.
+Dialogue: 0,0:11:42.47,0:11:43.89,Default,,0,0,0,,Use that to go to the surface.
+Dialogue: 0,0:11:43.89,0:11:45.14,Default,,0,0,0,,Seriously?
+Dialogue: 0,0:11:45.14,0:11:47.14,Default,,0,0,0,,We're saved, Kirishima!
+Dialogue: 0,0:11:47.14,0:11:48.14,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:11:48.14,0:11:52.48,Default,,0,0,0,,Tokoyami, Todoroki's still down there, isn't he?
+Dialogue: 0,0:11:52.48,0:11:56.31,Default,,0,0,0,,He's holding back the\Nwater underground with his ice.
+Dialogue: 0,0:11:56.31,0:11:58.78,Default,,0,0,0,,With his ice...?
+Dialogue: 0,0:11:58.78,0:12:00.53,Default,,0,0,0,,Also...
+Dialogue: 0,0:12:04.20,0:12:06.70,Default,,0,0,0,,Just a little more. You can do it.
+Dialogue: 0,0:12:09.12,0:12:10.45,Default,,0,0,0,,There's no rope ladder!
+Dialogue: 0,0:12:10.45,0:12:11.62,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:12:11.62,0:12:12.91,Default,,0,0,0,,Kirishima?
+Dialogue: 0,0:12:12.91,0:12:15.54,Default,,0,0,0,,I heard Kaminari's voice, too.
+Dialogue: 0,0:12:15.54,0:12:18.42,Default,,0,0,0,,Kirishima! Kaminari!
+Dialogue: 0,0:12:18.42,0:12:20.80,Default,,0,0,0,,That voice! Uraraka?
+Dialogue: 0,0:12:20.80,0:12:25.59,Default,,0,0,0,,Yeah! We're letting down the\Nrope ladder now, so hang on a little longer!
+Dialogue: 0,0:12:25.59,0:12:26.80,Default,,0,0,0,,Okay!
+Dialogue: 0,0:12:26.80,0:12:29.89,Default,,0,0,0,,Yaoyorozu's the one making\Nthe rope ladder, right?
+Dialogue: 0,0:12:29.89,0:12:33.10,Default,,0,0,0,,I'm sure you're tired, so sorry,\Nbut we're counting on you!
+Dialogue: 0,0:12:33.10,0:12:38.56,Default,,0,0,0,,O-Of course... Plus Ultra...
+Dialogue: 0,0:12:42.65,0:12:46.82,Default,,0,0,0,,It looks like I was able to stop\Nthe water from rising somehow...
+Dialogue: 0,0:12:46.82,0:12:49.95,Default,,0,0,0,,More importantly,\Nwhy are you still here, Bakugo?
+Dialogue: 0,0:12:49.95,0:12:52.25,Default,,0,0,0,,I don't want to owe you anything.
+Dialogue: 0,0:12:52.25,0:12:54.29,Default,,0,0,0,,I don't care about that. Let's get out of here.
+Dialogue: 0,0:12:54.29,0:12:56.25,Default,,0,0,0,,It's too late.
+Dialogue: 0,0:12:56.25,0:13:00.04,Default,,0,0,0,,There's no use running now.
+Dialogue: 0,0:13:00.84,0:13:03.84,Default,,0,0,0,,No matter how amazing Todoroki's ice is,
+Dialogue: 0,0:13:03.84,0:13:08.76,Default,,0,0,0,,I can't imagine he'd be able\Nto freeze such a large space.
+Dialogue: 0,0:13:09.26,0:13:14.56,Default,,0,0,0,,He's probably only frozen the\Ntop layer of water on the surface,
+Dialogue: 0,0:13:14.56,0:13:19.02,Default,,0,0,0,,but that's likely getting pressure put on it\Nfrom the water streaming in below.
+Dialogue: 0,0:13:19.02,0:13:24.36,Default,,0,0,0,,If that happens, the pressurized water'll\Ncome out from the cracks in the walls
+Dialogue: 0,0:13:24.36,0:13:28.61,Default,,0,0,0,,and fly out like water jets with debris inside.
+Dialogue: 0,0:13:28.61,0:13:32.87,Default,,0,0,0,,In the worst-case scenario,\Nthe whole underground mall will collapse.
+Dialogue: 0,0:13:32.87,0:13:35.50,Default,,0,0,0,,Of course, I also predicted\Nthat that would happen.
+Dialogue: 0,0:13:35.50,0:13:37.04,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:13:37.04,0:13:40.29,Default,,0,0,0,,But you stayed behind.
+Dialogue: 0,0:13:40.29,0:13:44.09,Default,,0,0,0,,Kacchan stayed behind to save Todoroki.
+Dialogue: 0,0:13:44.09,0:13:49.97,Default,,0,0,0,,And I'm sure Kacchan's thought\Nof a way to get out.
+Dialogue: 0,0:13:49.97,0:13:52.31,Default,,0,0,0,,What would Kacchan do...?
+Dialogue: 0,0:13:52.31,0:13:56.06,Default,,0,0,0,,How would Kacchan save Todoroki...?
+Dialogue: 0,0:13:56.93,0:13:59.48,Default,,0,0,0,,You've already thought\Nof a way to get out, right?
+Dialogue: 0,0:13:59.48,0:14:02.69,Default,,0,0,0,,Listen carefully, Half-and-Half Bastard.
+Dialogue: 0,0:14:02.69,0:14:06.28,Default,,0,0,0,,I'm gonna make a hole\Nin the ice with an explosion
+Dialogue: 0,0:14:06.28,0:14:09.03,Default,,0,0,0,,and make a geyser.
+Dialogue: 0,0:14:09.03,0:14:11.57,Default,,0,0,0,,Water will gush out,
+Dialogue: 0,0:14:11.57,0:14:16.50,Default,,0,0,0,,and Todoroki can make a place\Nfor them to stand with ice as they rise up.
+Dialogue: 0,0:14:16.50,0:14:22.13,Default,,0,0,0,,I'll keep blasting upward\Nto make holes in the ceilings,
+Dialogue: 0,0:14:22.13,0:14:25.55,Default,,0,0,0,,and we can get to the top all at once.
+Dialogue: 0,0:14:25.55,0:14:27.67,Default,,0,0,0,,I understand your plan.
+Dialogue: 0,0:14:27.67,0:14:30.38,Default,,0,0,0,,But, can you aim your blast accurately enough
+Dialogue: 0,0:14:30.38,0:14:33.26,Default,,0,0,0,,to make a hole that'll make a water spout?
+Dialogue: 0,0:14:33.26,0:14:34.68,Default,,0,0,0,,I can do it!
+Dialogue: 0,0:14:34.68,0:14:39.39,Default,,0,0,0,,No, even if it's Kacchan,\Nthe success rate for that is pretty low.
+Dialogue: 0,0:14:39.39,0:14:45.19,Default,,0,0,0,,But with my Shoot Style,\NI can make a big enough hole in the ice.
+Dialogue: 0,0:14:45.19,0:14:48.61,Default,,0,0,0,,With my Costume Gamma\Nthat Hatsume made for me...
+Dialogue: 0,0:14:48.61,0:14:53.32,Default,,0,0,0,,If I raise the One For All percentage\Nas high as I can with my increased stamina...
+Dialogue: 0,0:14:55.66,0:14:57.41,Default,,0,0,0,,Kacchan! Todoroki!
+Dialogue: 0,0:14:57.41,0:14:58.62,Default,,0,0,0,,Midoriya!
+Dialogue: 0,0:14:58.62,0:15:01.46,Default,,0,0,0,,What are you doing here, damn nerd?!
+Dialogue: 0,0:15:01.46,0:15:03.38,Default,,0,0,0,,I'll open the hole in the ice.
+Dialogue: 0,0:15:03.38,0:15:04.17,Default,,0,0,0,,You little--
+Dialogue: 0,0:15:04.17,0:15:06.92,Default,,0,0,0,,Todoroki, please get ready to make the ice.
+Dialogue: 0,0:15:06.92,0:15:08.01,Default,,0,0,0,,Got it.
+Dialogue: 0,0:15:08.01,0:15:10.09,Default,,0,0,0,,Kacchan, you get ready to blast the ceiling.
+Dialogue: 0,0:15:10.09,0:15:12.76,Default,,0,0,0,,Don't tell me what to do!
+Dialogue: 0,0:15:16.39,0:15:18.60,Default,,0,0,0,,There's no time. Here I go!
+Dialogue: 0,0:15:19.14,0:15:23.02,Default,,0,0,0,,One For All... Full Cowling 5%!
+Dialogue: 0,0:15:24.44,0:15:27.86,Default,,0,0,0,,Smash...!
+Dialogue: 0,0:15:33.20,0:15:35.45,Default,,0,0,0,,Die...!
+Dialogue: 0,0:15:39.08,0:15:40.50,Default,,0,0,0,,The next one's coming!
+Dialogue: 0,0:15:44.58,0:15:46.21,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:15:51.38,0:15:52.76,Default,,0,0,0,,Midoriya!
+Dialogue: 0,0:15:59.27,0:16:00.43,Default,,0,0,0,,--Kaminari!\N--Kaminari!
+Dialogue: 0,0:16:01.48,0:16:02.85,Default,,0,0,0,,Tokoyami!
+Dialogue: 0,0:16:02.85,0:16:04.65,Default,,0,0,0,,This way, Kaminari!
+Dialogue: 0,0:16:06.90,0:16:09.07,Default,,0,0,0,,I-I'm saved...
+Dialogue: 0,0:16:09.07,0:16:09.82,Default,,0,0,0,,Let's hurry.
+Dialogue: 0,0:16:09.82,0:16:11.07,Default,,0,0,0,,R-Right.
+Dialogue: 0,0:16:11.07,0:16:12.20,Default,,0,0,0,,Nice, Tsu!
+Dialogue: 0,0:16:12.20,0:16:13.57,Default,,0,0,0,,Ribbit, ribbit.
+Dialogue: 0,0:16:19.45,0:16:20.79,Default,,0,0,0,,Wh-Where am I...?
+Dialogue: 0,0:16:20.79,0:16:24.46,Default,,0,0,0,,Oh, good. You've woken up, Iida.
+Dialogue: 0,0:16:24.46,0:16:27.67,Default,,0,0,0,,Yaoyorozu, what happened to me...?
+Dialogue: 0,0:16:27.67,0:16:31.34,Default,,0,0,0,,The underground mall\Ncollapsed during training...
+Dialogue: 0,0:16:31.34,0:16:33.01,Default,,0,0,0,,I see...
+Dialogue: 0,0:16:34.09,0:16:35.22,Default,,0,0,0,,Back then...
+Dialogue: 0,0:16:37.64,0:16:41.31,Default,,0,0,0,,You carried me here after I was injured, huh?
+Dialogue: 0,0:16:41.31,0:16:42.43,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:16:42.43,0:16:45.23,Default,,0,0,0,,{\i1}I'm{\i} the one who should be thanking {\i1}you{\i}.
+Dialogue: 0,0:16:45.23,0:16:47.81,Default,,0,0,0,,Thank you for saving me.
+Dialogue: 0,0:16:47.81,0:16:49.73,Default,,0,0,0,,It was nothing...
+Dialogue: 0,0:16:50.73,0:16:53.03,Default,,0,0,0,,Where's everyone else?
+Dialogue: 0,0:16:53.07,0:16:55.36,Default,,0,0,0,,Hey!
+Dialogue: 0,0:16:55.36,0:16:59.12,Default,,0,0,0,,Oh, Kirishima, Kaminari, Tokoyami!
+Dialogue: 0,0:16:59.12,0:17:01.95,Default,,0,0,0,,And Uraraka and Asui, too!
+Dialogue: 0,0:17:01.95,0:17:04.08,Default,,0,0,0,,Call me "Tsu."
+Dialogue: 0,0:17:04.08,0:17:06.42,Default,,0,0,0,,And Tsu, too. I'm glad you're all okay.
+Dialogue: 0,0:17:09.46,0:17:12.42,Default,,0,0,0,,Where's Midoriya, Bakugo, and Todoroki?
+Dialogue: 0,0:17:12.42,0:17:17.51,Default,,0,0,0,,Actually, water suddenly\Nrushed into the bottom floor,
+Dialogue: 0,0:17:17.51,0:17:20.85,Default,,0,0,0,,so Todoroki said he would give us\Ntime to escape with his ice.
+Dialogue: 0,0:17:20.85,0:17:23.18,Default,,0,0,0,,Bakugo also stayed behind with him.
+Dialogue: 0,0:17:23.18,0:17:27.48,Default,,0,0,0,,When Midoriya heard that,\Nhe started running, saying he'd go save them.
+Dialogue: 0,0:17:27.48,0:17:28.98,Default,,0,0,0,,What?
+Dialogue: 0,0:17:28.98,0:17:31.69,Default,,0,0,0,,Then, the three of them are still in there...?
+Dialogue: 0,0:17:33.78,0:17:35.24,Default,,0,0,0,,I'm sure they're fine!
+Dialogue: 0,0:17:35.24,0:17:37.49,Default,,0,0,0,,If Deku said he was going to save them,
+Dialogue: 0,0:17:37.49,0:17:40.62,Default,,0,0,0,,I think it's because\Nhe knew that he {\i1}could{\i} save them.
+Dialogue: 0,0:17:40.62,0:17:45.96,Default,,0,0,0,,Besides, it'll take more than that\Nto get the best of Bakugo and Todoroki!
+Dialogue: 0,0:17:45.96,0:17:49.75,Default,,0,0,0,,So of course all three of them are fine!
+Dialogue: 0,0:17:49.75,0:17:52.09,Default,,0,0,0,,You're right.
+Dialogue: 0,0:17:52.09,0:17:55.80,Default,,0,0,0,,All right, let's make\Na rescue team with who's here.
+Dialogue: 0,0:17:55.80,0:17:59.22,Default,,0,0,0,,Can I count on you? Kirishima, Uraraka, Tsu?
+Dialogue: 0,0:17:59.22,0:18:00.34,Default,,0,0,0,,--Yes!\N--Yeah!\N--Ribbit!
+Dialogue: 0,0:18:00.34,0:18:01.85,Default,,0,0,0,,We'll definitely save them!
+Dialogue: 0,0:18:01.85,0:18:05.10,Default,,0,0,0,,If I know those guys, they're\Ndefinitely heading toward the surface!
+Dialogue: 0,0:18:05.10,0:18:07.27,Default,,0,0,0,,Let's start searching from floor B2.
+Dialogue: 0,0:18:23.24,0:18:24.45,Default,,0,0,0,,Midoriya.
+Dialogue: 0,0:18:29.08,0:18:31.71,Default,,0,0,0,,Midoriya... Wake up, Midoriya!
+Dialogue: 0,0:18:36.92,0:18:39.22,Default,,0,0,0,,T-Todoroki...
+Dialogue: 0,0:18:39.22,0:18:41.34,Default,,0,0,0,,Are you hurt?
+Dialogue: 0,0:18:41.34,0:18:46.22,Default,,0,0,0,,I'm feeling bruised from getting\Nbumped around, but I can move.
+Dialogue: 0,0:18:46.22,0:18:48.06,Default,,0,0,0,,What floor is this?
+Dialogue: 0,0:18:48.06,0:18:51.48,Default,,0,0,0,,We fell after destroying\Nthe ceiling three times,
+Dialogue: 0,0:18:51.48,0:18:54.32,Default,,0,0,0,,so we're probably on floor B3.
+Dialogue: 0,0:18:54.32,0:18:57.23,Default,,0,0,0,,I see. We made it pretty far.
+Dialogue: 0,0:18:57.23,0:18:59.20,Default,,0,0,0,,We should be able to get to the surface
+Dialogue: 0,0:18:59.20,0:19:00.91,Default,,0,0,0,,before the water rises to this point, then.
+Dialogue: 0,0:19:00.91,0:19:04.62,Default,,0,0,0,,It's thanks to you, Todoroki. And Kacchan--
+Dialogue: 0,0:19:05.41,0:19:07.04,Default,,0,0,0,,Kacchan?!
+Dialogue: 0,0:19:07.04,0:19:08.83,Default,,0,0,0,,Where's Kacchan?
+Dialogue: 0,0:19:10.79,0:19:12.63,Default,,0,0,0,,Kacchan!
+Dialogue: 0,0:19:12.63,0:19:13.75,Default,,0,0,0,,Bakugo!
+Dialogue: 0,0:19:20.30,0:19:22.64,Default,,0,0,0,,Kacchan!
+Dialogue: 0,0:19:22.64,0:19:26.18,Default,,0,0,0,,Kacchan, wake up! Kacchan!
+Dialogue: 0,0:19:27.10,0:19:30.94,Default,,0,0,0,,Stop yelling in my ear! It's annoying.
+Dialogue: 0,0:19:30.94,0:19:32.52,Default,,0,0,0,,Kacchan...
+Dialogue: 0,0:19:32.52,0:19:35.40,Default,,0,0,0,,Bakugo, grab onto me and Midoriya.
+Dialogue: 0,0:19:35.40,0:19:37.23,Default,,0,0,0,,We're getting out of here.
+Dialogue: 0,0:19:37.23,0:19:40.70,Default,,0,0,0,,An injury like this is nothing.
+Dialogue: 0,0:19:40.70,0:19:41.86,Default,,0,0,0,,Don't push yourself.
+Dialogue: 0,0:19:41.86,0:19:44.28,Default,,0,0,0,,I don't need your help.
+Dialogue: 0,0:19:44.28,0:19:48.66,Default,,0,0,0,,Kacchan, there's no time. C'mon, grab on.
+Dialogue: 0,0:19:48.66,0:19:49.79,Default,,0,0,0,,No way.
+Dialogue: 0,0:19:49.79,0:19:51.79,Default,,0,0,0,,Kacchan!
+Dialogue: 0,0:19:51.79,0:19:55.04,Default,,0,0,0,,I'm gonna force myself\Nto do it even if it kills me!
+Dialogue: 0,0:19:55.04,0:19:58.17,Default,,0,0,0,,A guy who needs help for something like this,
+Dialogue: 0,0:19:58.17,0:20:01.34,Default,,0,0,0,,will never become the number one hero--
+Dialogue: 0,0:20:02.01,0:20:03.26,Default,,0,0,0,,You're unsteady on your feet.
+Dialogue: 0,0:20:03.26,0:20:06.22,Default,,0,0,0,,My feet just won't do what I'm telling them to!
+Dialogue: 0,0:20:07.30,0:20:09.22,Default,,0,0,0,,Kacchan, hang onto me.
+Dialogue: 0,0:20:09.22,0:20:10.39,Default,,0,0,0,,Let go, Deku!
+Dialogue: 0,0:20:10.39,0:20:11.43,Default,,0,0,0,,No!
+Dialogue: 0,0:20:11.43,0:20:12.77,Default,,0,0,0,,Let go!
+Dialogue: 0,0:20:12.77,0:20:14.77,Default,,0,0,0,,I want to save you, too!
+Dialogue: 0,0:20:14.77,0:20:18.32,Default,,0,0,0,,You're the one who restored\Nthe emergency power, right?
+Dialogue: 0,0:20:18.32,0:20:21.40,Default,,0,0,0,,To make it easier for everyone else to get out.
+Dialogue: 0,0:20:21.40,0:20:25.82,Default,,0,0,0,,No! It was just to find\Nthat damn citizen faster!
+Dialogue: 0,0:20:25.82,0:20:28.58,Default,,0,0,0,,They why did you stay until the end?
+Dialogue: 0,0:20:28.58,0:20:31.50,Default,,0,0,0,,You wanted to save Todoroki, didn't you?
+Dialogue: 0,0:20:31.50,0:20:32.58,Default,,0,0,0,,I don't want to owe him anything!
+Dialogue: 0,0:20:32.58,0:20:35.29,Default,,0,0,0,,I was saved by you, too.
+Dialogue: 0,0:20:35.29,0:20:37.75,Default,,0,0,0,,Yeah, me too.
+Dialogue: 0,0:20:37.75,0:20:41.71,Default,,0,0,0,,So let us do this, even if it's just for now.
+Dialogue: 0,0:20:41.71,0:20:43.05,Default,,0,0,0,,Please.
+Dialogue: 0,0:20:45.47,0:20:46.80,Default,,0,0,0,,I refuse.
+Dialogue: 0,0:20:46.80,0:20:48.55,Default,,0,0,0,,Kacchan...
+Dialogue: 0,0:20:53.81,0:20:55.77,Default,,0,0,0,,Be my cane!
+Dialogue: 0,0:20:56.85,0:20:57.81,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:57.81,0:21:01.69,Default,,0,0,0,,I said, be my cane so I can\Nwalk out of here myself!
+Dialogue: 0,0:21:01.69,0:21:05.36,Default,,0,0,0,,Oh, right, okay... I'll be your cane.
+Dialogue: 0,0:21:05.36,0:21:06.74,Default,,0,0,0,,Canes don't talk!
+Dialogue: 0,0:21:06.74,0:21:08.45,Default,,0,0,0,,Sorry! I won't talk anymore!
+Dialogue: 0,0:21:08.45,0:21:10.62,Default,,0,0,0,,You're still talking!
+Dialogue: 0,0:21:11.79,0:21:16.12,Default,,0,0,0,,I don't know what you're saying, damn nerd!
+Dialogue: 0,0:21:17.71,0:21:20.34,Default,,0,0,0,,We're almost there, you two. You can do it.
+Dialogue: 0,0:21:20.34,0:21:21.55,Default,,0,0,0,,Y-Yeah.
+Dialogue: 0,0:21:21.55,0:21:23.38,Default,,0,0,0,,I told you not to talk!
+Dialogue: 0,0:21:24.09,0:21:24.92,Default,,0,0,0,,There they are!
+Dialogue: 0,0:21:24.92,0:21:28.01,Default,,0,0,0,,Hey!
+Dialogue: 0,0:21:28.01,0:21:30.39,Default,,0,0,0,,Until the provisional licensing exam,
+Dialogue: 0,0:21:30.39,0:21:35.31,Default,,0,0,0,,I will build many walls in front of you all...
+Dialogue: 0,0:21:35.31,0:21:36.73,Default,,0,0,0,,Overcome them...
+Dialogue: 0,0:21:36.73,0:21:39.02,Default,,0,0,0,,And go beyond them...
+Dialogue: 0,0:21:39.02,0:21:41.07,Default,,0,0,0,,Go beyond...
+Dialogue: 0,0:21:41.07,0:21:43.15,Default,,0,0,0,,Plus Ultra.
+

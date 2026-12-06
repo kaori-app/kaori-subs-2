@@ -1,0 +1,513 @@
+[Script Info]
+; Script downloaded from CR with Bocchi v1.0.2-beta
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Italics,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0022,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0022,0
+Style: DefaultLow,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.06,0:00:05.56,Default,,0000,0000,0000,,Okay. Tell me the details later.
+Dialogue: 0,0:00:05.56,0:00:06.86,Default,,0000,0000,0000,,Thanks, bye.
+Dialogue: 0,0:00:07.69,0:00:08.86,Default,,0000,0000,0000,,Who was it?
+Dialogue: 0,0:00:08.86,0:00:09.65,Default,,0000,0000,0000,,Atobe.
+Dialogue: 0,0:00:09.65,0:00:11.69,Default,,0000,0000,0000,,--What?\N--What?
+Dialogue: 0,0:00:11.69,0:00:13.78,Default,,0000,0000,0000,,This is going to be interesting.
+Dialogue: 0,0:00:13.78,0:00:15.41,Default,,0000,0000,0000,,--Hyotei! Hyotei! Hyotei!
+Dialogue: 0,0:00:15.41,0:00:20.29,Default,,0000,0000,0000,,--The champions, Rikkai University...\N--Hyotei! Hyotei! Hyotei!
+Dialogue: 0,0:00:21.20,0:00:23.71,Default,,0000,0000,0000,,You will grovel before me!
+Dialogue: 0,0:00:29.09,0:00:35.55,Default,,0000,0000,0000,,I'm sure you've realized,\Nbut this isn't a friendly match.
+Dialogue: 0,0:00:35.55,0:00:37.93,Default,,0000,0000,0000,,We'll give it our all.
+Dialogue: 0,0:00:37.93,0:00:40.64,Default,,0000,0000,0000,,Atobe Group now presents
+Dialogue: 0,0:00:40.64,0:00:46.19,Default,,0000,0000,0000,,Hyotei Gakuen versus Rikkai University's\Nexhibition match!
+Dialogue: 0,0:00:46.94,0:00:48.73,Default,,0000,0000,0000,,Hit it!
+Dialogue: 0,0:00:53.49,0:00:56.57,Default,,0000,0000,0000,,Gakuto!
+Dialogue: 0,0:01:01.08,0:01:03.08,Default,,0000,0000,0000,,You can jump even higher, can't you?!
+Dialogue: 0,0:01:08.33,0:01:11.88,Default,,0000,0000,0000,,Game and match, Hyotei! 7-5!
+Dialogue: 0,0:01:22.39,0:01:26.39,Default,,0000,0000,0000,,Game and match, Rikkai University! 6-4!
+Dialogue: 0,0:01:28.27,0:01:29.85,Default,,0000,0000,0000,,Adieu!
+Dialogue: 0,0:01:39.86,0:01:43.74,Default,,0000,0000,0000,,Game set, won by Hyotei! 7-6!
+Dialogue: 0,0:02:04.97,0:02:08.02,Default,,0000,0000,0000,,{\an8}"The Prince of Tennis II" {\an}
+Dialogue: 0,0:03:12.54,0:03:14.67,Default,,0000,0000,0000,,{\an8}"Hyotei vs Rikkai" {\an}
+Dialogue: 0,0:03:14.67,0:03:19.21,Default,,0000,0000,0000,,{\an8}"The Prince of Tennis II"\N"Hyotei vs Rikkai"{\an}
+Dialogue: 0,0:03:19.34,0:03:23.30,Default,,0000,0000,0000,,Hyotei! Hyotei! Hyotei! Hyotei!
+Dialogue: 0,0:03:23.30,0:03:29.47,Default,,0000,0000,0000,,Win, win, Rikkai!\NLet's go, let's go, Rikkai!
+Dialogue: 0,0:03:29.47,0:03:31.43,Default,,0000,0000,0000,,Win, win, Rikkai...
+Dialogue: 0,0:03:31.43,0:03:34.81,Default,,0000,0000,0000,,Two wins and one loss.\NLet's win the next and crush them!
+Dialogue: 0,0:03:34.81,0:03:38.86,Default,,0000,0000,0000,,They won't go down easily.
+Dialogue: 0,0:03:43.70,0:03:46.28,Default,,0000,0000,0000,,Aren't things getting exciting?
+Dialogue: 0,0:03:48.08,0:03:48.99,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:03:48.99,0:03:51.04,Default,,0000,0000,0000,,Continuing to the fourth match,\Nwe will now have ♪2 singles.
+Dialogue: 0,0:03:51.04,0:03:52.87,Default,,0000,0000,0000,,"Fourth Match"\NContinuing to the fourth match,\Nwe will now have ♪2 singles.
+Dialogue: 0,0:03:53.37,0:03:54.92,Default,,0000,0000,0000,,"Hyotei Gakuen"\N\NHyotei Gakuen, Keigo Atobe.
+Dialogue: 0,0:03:54.92,0:03:56.58,Default,,0000,0000,0000,,"Hyotei Gakuen"\N"Keigo Atobe"\NHyotei Gakuen, Keigo Atobe.
+Dialogue: 0,0:03:56.75,0:03:58.88,Default,,0000,0000,0000,,What?!
+Dialogue: 0,0:03:59.46,0:04:01.13,Default,,0000,0000,0000,,"Rikkai University"\N\NRikkai University, Seiichi Yukimura.
+Dialogue: 0,0:04:01.13,0:04:02.72,Default,,0000,0000,0000,,"Rikkai University"\N"Seiichi Yukimura"\NRikkai University, Seiichi Yukimura.
+Dialogue: 0,0:04:07.72,0:04:09.64,Default,,0000,0000,0000,,--Kabaji.\N--Yes.
+Dialogue: 0,0:04:14.77,0:04:19.23,Default,,0000,0000,0000,,So Atobe's really playing ♪2 singles.
+Dialogue: 0,0:04:19.23,0:04:21.53,Default,,0000,0000,0000,,A fitting opponent.
+Dialogue: 0,0:04:27.32,0:04:31.95,Default,,0000,0000,0000,,Yukimura and Atobe have\Nnever played each other officially
+Dialogue: 0,0:04:31.95,0:04:34.41,Default,,0000,0000,0000,,or in a practice match.
+Dialogue: 0,0:04:34.41,0:04:38.67,Default,,0000,0000,0000,,Yeah, it's amazing that they've\Nnever played each other until now.
+Dialogue: 0,0:04:41.84,0:04:44.97,Default,,0000,0000,0000,,So you gave up your ♪1 singles spot?
+Dialogue: 0,0:04:44.97,0:04:48.01,Default,,0000,0000,0000,,It seems we both had the same thing in mind.
+Dialogue: 0,0:04:48.01,0:04:50.64,Default,,0000,0000,0000,,I'll utterly defeat you, Child of God.
+Dialogue: 0,0:04:50.64,0:04:52.81,Default,,0000,0000,0000,,I look forward to it, King.
+Dialogue: 0,0:04:52.81,0:04:54.39,Default,,0000,0000,0000,,The winner will be Hyotei!
+Dialogue: 0,0:04:54.39,0:04:56.19,Default,,0000,0000,0000,,The winner will be Hyotei!
+Dialogue: 0,0:04:56.19,0:04:58.48,Default,,0000,0000,0000,,The winner will be Hyotei!
+Dialogue: 0,0:05:03.94,0:05:06.28,Default,,0000,0000,0000,,The winner will be... me.
+Dialogue: 0,0:05:20.79,0:05:23.34,Default,,0000,0000,0000,,Very well, Yukimura!
+Dialogue: 0,0:05:25.76,0:05:29.18,Default,,0000,0000,0000,,Captain Yukimura is pumped up.
+Dialogue: 0,0:05:29.18,0:05:34.93,Default,,0000,0000,0000,,For Seiichi to flaunt his fighting spirit\Nlike that before the match...
+Dialogue: 0,0:05:34.93,0:05:37.81,Default,,0000,0000,0000,,A preemptive strike, huh?
+Dialogue: 0,0:05:37.81,0:05:40.65,Default,,0000,0000,0000,,The winner will be Atobe.
+Dialogue: 0,0:05:40.65,0:05:41.98,Default,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:05:43.07,0:05:46.82,Default,,0000,0000,0000,,The best of one set match!\NRikkai University to serve!
+Dialogue: 0,0:05:50.66,0:05:52.74,Default,,0000,0000,0000,,15-0!
+Dialogue: 0,0:05:52.74,0:05:55.50,Default,,0000,0000,0000,,He already hit an ace against Atobe!
+Dialogue: 0,0:05:55.50,0:05:57.83,Default,,0000,0000,0000,,It was a powerful serve, but...
+Dialogue: 0,0:06:05.34,0:06:06.59,Default,,0000,0000,0000,,30-0.
+Dialogue: 0,0:06:09.26,0:06:13.01,Default,,0000,0000,0000,,Another ace? What's the matter with Atobe?
+Dialogue: 0,0:06:13.01,0:06:15.68,Default,,0000,0000,0000,,He should've been able to return that!
+Dialogue: 0,0:06:15.68,0:06:18.14,Default,,0000,0000,0000,,Wait, has he...
+Dialogue: 0,0:06:18.14,0:06:21.10,Default,,0000,0000,0000,,Yeah, he has.
+Dialogue: 0,0:06:24.86,0:06:26.99,Default,,0000,0000,0000,,He's lost all five senses straight off.
+Dialogue: 0,0:06:29.07,0:06:34.12,Default,,0000,0000,0000,,Seriously? He took all\Nhis senses with one serve?
+Dialogue: 0,0:06:34.12,0:06:39.04,Default,,0000,0000,0000,,No, it might've started before\Nthe beginning of the match.
+Dialogue: 0,0:06:39.04,0:06:41.12,Default,,0000,0000,0000,,He's one scary dude.
+Dialogue: 0,0:06:42.17,0:06:43.46,Default,,0000,0000,0000,,Here I go.
+Dialogue: 0,0:06:46.09,0:06:48.55,Default,,0000,0000,0000,,You got me straightaway.
+Dialogue: 0,0:06:51.93,0:06:53.26,Default,,0000,0000,0000,,40-0.
+Dialogue: 0,0:06:54.93,0:06:59.60,Default,,0000,0000,0000,,Come on, is he gonna lose the game\Nwithout getting a single hit in?
+Dialogue: 0,0:07:08.99,0:07:10.78,Default,,0000,0000,0000,,--He returned it!\N--All right!
+Dialogue: 0,0:07:10.78,0:07:14.37,Default,,0000,0000,0000,,You're not an easy opponent\Nto beat, as expected.
+Dialogue: 0,0:07:14.37,0:07:19.70,Default,,0000,0000,0000,,But you're barely able to return my shots.\NHow do you plan to defeat me?
+Dialogue: 0,0:07:21.62,0:07:25.63,Default,,0000,0000,0000,,Unable to overcome a technique\Nother punks beat?
+Dialogue: 0,0:07:25.63,0:07:27.67,Default,,0000,0000,0000,,Not me!
+Dialogue: 0,0:07:34.84,0:07:38.68,Default,,0000,0000,0000,,Stand in awe of my brilliant techniques!
+Dialogue: 0,0:07:40.56,0:07:42.85,Default,,0000,0000,0000,,Rondo to Destruction!
+Dialogue: 0,0:07:42.85,0:07:44.40,Default,,0000,0000,0000,,40-15.
+Dialogue: 0,0:07:46.23,0:07:50.32,Default,,0000,0000,0000,,I see. Although you lost your five senses,
+Dialogue: 0,0:07:50.32,0:07:55.45,Default,,0000,0000,0000,,you overcame it by sensing\Nyour opponent's presence.
+Dialogue: 0,0:08:06.50,0:08:09.59,Default,,0000,0000,0000,,Game, Rikkai University. 1-0.
+Dialogue: 0,0:08:09.59,0:08:12.34,Default,,0000,0000,0000,,I expected no less from you, Atobe.
+Dialogue: 0,0:08:12.34,0:08:14.88,Default,,0000,0000,0000,,You can have one game as a handicap.
+Dialogue: 0,0:08:14.88,0:08:16.59,Default,,0000,0000,0000,,I'll gladly take it.
+Dialogue: 0,0:08:16.59,0:08:20.60,Default,,0000,0000,0000,,I'm warmed up. The real match starts now.
+Dialogue: 0,0:08:30.82,0:08:34.57,Default,,0000,0000,0000,,It doesn't matter where you hit.\NYukimura's got no blind spots.
+Dialogue: 0,0:08:49.46,0:08:50.96,Default,,0000,0000,0000,,Found it!
+Dialogue: 0,0:08:50.96,0:08:53.51,Default,,0000,0000,0000,,Now... freeze!
+Dialogue: 0,0:08:57.51,0:08:58.97,Default,,0000,0000,0000,,15-0.
+Dialogue: 0,0:09:00.26,0:09:01.85,Default,,0000,0000,0000,,Yukimura hit it out?!
+Dialogue: 0,0:09:01.85,0:09:04.48,Default,,0000,0000,0000,,Did he actually have a blind spot?
+Dialogue: 0,0:09:08.02,0:09:09.40,Default,,0000,0000,0000,,30-0.
+Dialogue: 0,0:09:10.32,0:09:12.32,Default,,0000,0000,0000,,Out from ad court?
+Dialogue: 0,0:09:12.32,0:09:14.69,Default,,0000,0000,0000,,He's pushing for shots\Nthat are just barely out of bounds.
+Dialogue: 0,0:09:14.69,0:09:19.99,Default,,0000,0000,0000,,A blind spot that appears for an instant\Nwhen Seiichi hits a backhand shot...
+Dialogue: 0,0:09:19.99,0:09:24.16,Default,,0000,0000,0000,,Yukimura most likely hasn't noticed.
+Dialogue: 0,0:09:24.16,0:09:27.25,Default,,0000,0000,0000,,He detected that minuscule blind spot.
+Dialogue: 0,0:09:27.25,0:09:31.17,Default,,0000,0000,0000,,Has Atobe raised the accuracy\Nof his Insight that much?
+Dialogue: 0,0:09:31.17,0:09:37.34,Default,,0000,0000,0000,,My senses became sharper,\Nbecause you took my five senses earlier.
+Dialogue: 0,0:09:37.34,0:09:39.51,Default,,0000,0000,0000,,I can perceive at the microscopic level!
+Dialogue: 0,0:09:42.18,0:09:43.89,Default,,0000,0000,0000,,Now... freeze!
+Dialogue: 0,0:09:45.64,0:09:47.89,Default,,0000,0000,0000,,Oh? You've adjusted?
+Dialogue: 0,0:09:47.89,0:09:50.48,Default,,0000,0000,0000,,You won't get me over and over again!
+Dialogue: 0,0:09:53.98,0:09:56.74,Default,,0000,0000,0000,,Rondo to... Destruction!
+Dialogue: 0,0:09:57.65,0:10:00.74,Default,,0000,0000,0000,,Game, Hyotei. 1-1.
+Dialogue: 0,0:10:00.74,0:10:01.99,Default,,0000,0000,0000,,All right!
+Dialogue: 0,0:10:01.99,0:10:03.45,Default,,0000,0000,0000,,Amazing!
+Dialogue: 0,0:10:03.45,0:10:08.29,Default,,0000,0000,0000,,I can't believe he won the game without\Nletting Yukimura score a single point.
+Dialogue: 0,0:10:11.88,0:10:14.63,Default,,0000,0000,0000,,That cancels out the handicap.
+Dialogue: 0,0:10:23.81,0:10:25.52,Default,,0000,0000,0000,,Now... freeze!
+Dialogue: 0,0:10:31.06,0:10:32.77,Default,,0000,0000,0000,,He switched to his left hand!
+Dialogue: 0,0:10:32.77,0:10:33.94,Default,,0000,0000,0000,,Oh?
+Dialogue: 0,0:10:35.78,0:10:38.19,Default,,0000,0000,0000,,Now there's a blind spot on the right!
+Dialogue: 0,0:10:38.19,0:10:40.03,Default,,0000,0000,0000,,Now... freeze!
+Dialogue: 0,0:10:47.41,0:10:49.96,Default,,0000,0000,0000,,I've covered my blind spots.
+Dialogue: 0,0:10:52.58,0:10:53.79,Default,,0000,0000,0000,,15-0.
+Dialogue: 0,0:10:54.88,0:10:56.76,Default,,0000,0000,0000,,Mirage Mirror, huh?
+Dialogue: 0,0:10:58.72,0:11:03.30,Default,,0000,0000,0000,,You covered your blind spots\Nwith a move you used against Tezuka?
+Dialogue: 0,0:11:03.30,0:11:05.06,Default,,0000,0000,0000,,Not bad.
+Dialogue: 0,0:11:06.35,0:11:09.48,Default,,0000,0000,0000,,"Rikkai University" "Hyotei Gakuen"\N"Seiichi Yukimura"\N"Keigo Atobe"\NGame, Rikkai University. 2-1.
+Dialogue: 0,0:11:09.89,0:11:14.48,Default,,0000,0000,0000,,I see. So the Child of God\Nhas a perfect defense?
+Dialogue: 0,0:11:14.48,0:11:17.78,Default,,0000,0000,0000,,If you've got a perfect defense,\NI'll hammer until you crack.
+Dialogue: 0,0:11:30.54,0:11:32.21,Default,,0000,0000,0000,,Rondo to Destruction!
+Dialogue: 0,0:11:35.63,0:11:37.80,Default,,0000,0000,0000,,--He returned it!\N--I'm not done yet!
+Dialogue: 0,0:11:39.71,0:11:41.34,Default,,0000,0000,0000,,Fugue to Despair!
+Dialogue: 0,0:11:46.51,0:11:48.10,Default,,0000,0000,0000,,Game, Hyotei.
+Dialogue: 0,0:11:51.10,0:11:53.19,Default,,0000,0000,0000,,Mirage Mirror!
+Dialogue: 0,0:11:53.19,0:11:54.85,Default,,0000,0000,0000,,Game, Rikkai University.
+Dialogue: 0,0:12:02.53,0:12:07.87,Default,,0000,0000,0000,,It's Yukimura's perfect defensive play\Nagainst Atobe's barrage of attacks...
+Dialogue: 0,0:12:07.87,0:12:11.16,Default,,0000,0000,0000,,Yeah, neither is budging an inch.
+Dialogue: 0,0:12:11.16,0:12:14.54,Default,,0000,0000,0000,,How will he overcome Mirage Mirror?
+Dialogue: 0,0:12:18.96,0:12:22.30,Default,,0000,0000,0000,,So this is what a match with the King is like?
+Dialogue: 0,0:12:24.30,0:12:25.68,Default,,0000,0000,0000,,Atobe.
+Dialogue: 0,0:12:27.10,0:12:28.39,Default,,0000,0000,0000,,Ah.
+Dialogue: 0,0:12:28.39,0:12:30.14,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:12:30.14,0:12:33.02,Default,,0000,0000,0000,,Atobe's super focused.
+Dialogue: 0,0:12:33.02,0:12:36.81,Default,,0000,0000,0000,,Yeah, he's entirely focused on Yukimura.
+Dialogue: 0,0:12:38.77,0:12:39.94,Default,,0000,0000,0000,,Yukimura.
+Dialogue: 0,0:12:43.36,0:12:44.65,Default,,0000,0000,0000,,Thanks.
+Dialogue: 0,0:12:51.20,0:12:52.58,Default,,0000,0000,0000,,I'm going.
+Dialogue: 0,0:12:56.12,0:12:59.96,Default,,0000,0000,0000,,I can feel the menacing aura\Nemanating from Yukimura.
+Dialogue: 0,0:12:59.96,0:13:05.13,Default,,0000,0000,0000,,His fighting spirit feels different\Nfrom when he played against Tezuka.
+Dialogue: 0,0:13:05.13,0:13:06.38,Default,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:13:12.02,0:13:13.68,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:13:28.20,0:13:32.70,Default,,0000,0000,0000,,No blind spots... The best\Nopponent to be up against.
+Dialogue: 0,0:13:38.46,0:13:40.00,Default,,0000,0000,0000,,15-0.
+Dialogue: 0,0:13:41.38,0:13:42.59,Default,,0000,0000,0000,,30-0.
+Dialogue: 0,0:13:46.63,0:13:48.01,Default,,0000,0000,0000,,30-15.
+Dialogue: 0,0:13:51.39,0:13:54.27,Default,,0000,0000,0000,,Is that how you'll overcome my techniques?
+Dialogue: 0,0:13:55.60,0:13:59.10,Default,,0000,0000,0000,,I'll show you that desolation\Nawaits you after despair!
+Dialogue: 0,0:13:59.10,0:14:01.40,Default,,0000,0000,0000,,Grovel before my magnificence!
+Dialogue: 0,0:14:01.40,0:14:03.32,Default,,0000,0000,0000,,Gigue to Lamentation!
+Dialogue: 0,0:14:12.28,0:14:16.37,Default,,0000,0000,0000,,Sorry, but I'm not ready\Nfor this match to be over yet.
+Dialogue: 0,0:14:22.50,0:14:24.38,Default,,0000,0000,0000,,I'll refrain from groveling.
+Dialogue: 0,0:14:26.30,0:14:29.55,Default,,0000,0000,0000,,"Rikkai University" "Hyotei Gakuen"\N"Seiichi Yukimura"\N"Keigo Atobe"\NGame, Rikkai University. 6-5.
+Dialogue: 0,0:14:30.05,0:14:33.18,Default,,0000,0000,0000,,As I said earlier, the winner will be me.
+Dialogue: 0,0:14:33.18,0:14:36.18,Default,,0000,0000,0000,,Oh? I don't recall.
+Dialogue: 0,0:14:36.18,0:14:38.06,Default,,0000,0000,0000,,All right. We got the lead!
+Dialogue: 0,0:14:38.06,0:14:39.98,Default,,0000,0000,0000,,Just one more game.
+Dialogue: 0,0:14:39.98,0:14:45.44,Default,,0000,0000,0000,,Hmm, I don't think he'll be able to win\Nanother game off Atobe so easily.
+Dialogue: 0,0:14:45.44,0:14:48.28,Default,,0000,0000,0000,,No doubt Captain Yukimura's gonna win.
+Dialogue: 0,0:14:48.28,0:14:52.37,Default,,0000,0000,0000,,Of course, I am in complete\Nagreement with you. However...
+Dialogue: 0,0:14:52.37,0:14:57.95,Default,,0000,0000,0000,,Yeah, Atobe's growing more\Npowerful as the match goes on.
+Dialogue: 0,0:14:59.54,0:15:01.62,Default,,0000,0000,0000,,Tannhäuser Serve!
+Dialogue: 0,0:15:05.75,0:15:07.26,Default,,0000,0000,0000,,15-0.
+Dialogue: 0,0:15:13.47,0:15:14.97,Default,,0000,0000,0000,,15-15.
+Dialogue: 0,0:15:14.97,0:15:18.06,Default,,0000,0000,0000,,Hit a Tannhäuser Serve\Nright where it bounces.
+Dialogue: 0,0:15:18.06,0:15:20.56,Default,,0000,0000,0000,,That's the perfect counter.
+Dialogue: 0,0:15:20.56,0:15:23.81,Default,,0000,0000,0000,,It's the same principle\Nas Tezuka's Zero Shiki Serve.
+Dialogue: 0,0:15:24.69,0:15:27.11,Default,,0000,0000,0000,,Right, shall we continue?
+Dialogue: 0,0:15:32.53,0:15:34.28,Default,,0000,0000,0000,,Find any blind spots?
+Dialogue: 0,0:15:34.28,0:15:35.62,Default,,0000,0000,0000,,Nope.
+Dialogue: 0,0:15:35.62,0:15:39.16,Default,,0000,0000,0000,,Does that mean you\Ncan't beat Mirage Mirror?
+Dialogue: 0,0:15:39.16,0:15:40.33,Default,,0000,0000,0000,,Yeah, right.
+Dialogue: 0,0:15:41.92,0:15:44.79,Default,,0000,0000,0000,,If you have no blind spots,\NI'll make you have some!
+Dialogue: 0,0:15:52.55,0:15:54.01,Default,,0000,0000,0000,,30-15.
+Dialogue: 0,0:15:54.01,0:15:55.93,Default,,0000,0000,0000,,What was that shot just now?
+Dialogue: 0,0:15:55.93,0:15:58.43,Default,,0000,0000,0000,,I saw double for a split second!
+Dialogue: 0,0:15:59.89,0:16:02.64,Default,,0000,0000,0000,,It's a higher level of the Tannhäuser Serve.
+Dialogue: 0,0:16:02.64,0:16:07.48,Default,,0000,0000,0000,,By putting an even more intense spin\Nthan the Tannhäuser Serve on the ball,
+Dialogue: 0,0:16:07.48,0:16:10.90,Default,,0000,0000,0000,,it creates a strong irregular bounce.
+Dialogue: 0,0:16:10.90,0:16:15.28,Default,,0000,0000,0000,,As it bounces up,\Nthe blurry ball makes it appear as two.
+Dialogue: 0,0:16:15.28,0:16:19.16,Default,,0000,0000,0000,,So Yukimura's moment of\Nhesitation creates a blind spot?
+Dialogue: 0,0:16:19.16,0:16:21.66,Default,,0000,0000,0000,,He actually made a blind spot.
+Dialogue: 0,0:16:21.66,0:16:24.54,Default,,0000,0000,0000,,But it'll only work at first.
+Dialogue: 0,0:16:24.54,0:16:29.42,Default,,0000,0000,0000,,Indeed, once Yukimura understands\Nthe logic behind it, he'll be able to adapt.
+Dialogue: 0,0:16:44.48,0:16:46.65,Default,,0000,0000,0000,,Finale to Surrender!
+Dialogue: 0,0:16:49.69,0:16:51.36,Default,,0000,0000,0000,,40-15.
+Dialogue: 0,0:16:53.70,0:16:57.78,Default,,0000,0000,0000,,The very shots I hit are blind spots!
+Dialogue: 0,0:16:57.78,0:17:01.12,Default,,0000,0000,0000,,Whether or not he could react,\Nthe force behind the bounce,
+Dialogue: 0,0:17:01.12,0:17:04.83,Default,,0000,0000,0000,,which is stronger than Rondo to Destruction,\Nwould knock his racket away!
+Dialogue: 0,0:17:04.83,0:17:08.88,Default,,0000,0000,0000,,So Yukimura figured that out\Nand acted accordingly.
+Dialogue: 0,0:17:10.13,0:17:13.34,Default,,0000,0000,0000,,Game, Hyotei. 6-6.
+Dialogue: 0,0:17:14.17,0:17:15.59,Default,,0000,0000,0000,,Tiebreak.
+Dialogue: 0,0:17:18.14,0:17:20.97,Default,,0000,0000,0000,,All right, he brought it to a tiebreak!
+Dialogue: 0,0:17:20.97,0:17:25.02,Default,,0000,0000,0000,,That Atobe... He's a tough one.
+Dialogue: 0,0:17:25.02,0:17:29.19,Default,,0000,0000,0000,,He was leader of the junior\Nhigh schoolers at the World Cup.
+Dialogue: 0,0:17:29.19,0:17:31.73,Default,,0000,0000,0000,,He won't give up so easily.
+Dialogue: 0,0:17:31.73,0:17:36.53,Default,,0000,0000,0000,,Yes, and Seiichi understands\Nthat best right now.
+Dialogue: 0,0:17:39.57,0:17:44.16,Default,,0000,0000,0000,,Now, why don't we take our time\Nand have some fun?
+Dialogue: 0,0:17:44.16,0:17:45.91,Default,,0000,0000,0000,,Bring it on.
+Dialogue: 0,0:18:06.60,0:18:08.48,Default,,0000,0000,0000,,Ice Emperor.
+Dialogue: 0,0:18:10.11,0:18:12.77,Default,,0000,0000,0000,,Watch out for glass rain.
+Dialogue: 0,0:18:12.77,0:18:14.44,Default,,0000,0000,0000,,1-0, Hyotei.
+Dialogue: 0,0:18:16.32,0:18:20.37,Default,,0000,0000,0000,,He used Ice Emperor as a regular\Nhit rather than a serve.
+Dialogue: 0,0:18:26.66,0:18:28.54,Default,,0000,0000,0000,,Now we're talking!
+Dialogue: 0,0:18:36.59,0:18:38.01,Default,,0000,0000,0000,,1-1.
+Dialogue: 0,0:18:46.18,0:18:47.48,Default,,0000,0000,0000,,80-80.
+Dialogue: 0,0:18:47.48,0:18:51.73,Default,,0000,0000,0000,,They've been at it for so long,\Nbut neither one will give in.
+Dialogue: 0,0:18:51.73,0:18:56.57,Default,,0000,0000,0000,,Atobe has used tiebreaks\Nto win numerous matches.
+Dialogue: 0,0:18:56.57,0:18:59.78,Default,,0000,0000,0000,,An endurance match\Nshould be advantageous for him.
+Dialogue: 0,0:19:01.16,0:19:03.49,Default,,0000,0000,0000,,155-155.
+Dialogue: 0,0:19:11.04,0:19:14.63,Default,,0000,0000,0000,,Atobe Kingdom.\NI can see right through you!
+Dialogue: 0,0:19:18.47,0:19:20.38,Default,,0000,0000,0000,,When we went into tiebreak,
+Dialogue: 0,0:19:20.38,0:19:24.97,Default,,0000,0000,0000,,I anticipated that you'd use\NAtobe Kingdom at some point.
+Dialogue: 0,0:19:24.97,0:19:28.27,Default,,0000,0000,0000,,Even for Seiichi, a drawn-out match\Nwould burden his body,
+Dialogue: 0,0:19:28.27,0:19:31.60,Default,,0000,0000,0000,,which would create an opening.
+Dialogue: 0,0:19:31.60,0:19:35.61,Default,,0000,0000,0000,,It seems Atobe was waiting\Nto strike at that moment.
+Dialogue: 0,0:19:35.61,0:19:38.49,Default,,0000,0000,0000,,From this point on,\NI'll play purely by sensibility.
+Dialogue: 0,0:19:38.49,0:19:43.11,Default,,0000,0000,0000,,I'll conceal the burden on my body\Nthat you search for with sensibility.
+Dialogue: 0,0:19:43.11,0:19:45.45,Default,,0000,0000,0000,,Hmm, Zero Senses, huh?
+Dialogue: 0,0:19:48.58,0:19:55.88,Default,,0000,0000,0000,,I see. You'll be riddled with blind spots\Nif you move purely by sensibility.
+Dialogue: 0,0:19:55.88,0:19:58.00,Default,,0000,0000,0000,,So you'll fill the court with blind spots.
+Dialogue: 0,0:19:58.00,0:20:00.80,Default,,0000,0000,0000,,This is the fall of your kingdom.
+Dialogue: 0,0:20:17.65,0:20:22.45,Default,,0000,0000,0000,,What's wrong with Atobe?\NHe's moving super slow!
+Dialogue: 0,0:20:25.28,0:20:27.53,Default,,0000,0000,0000,,Was he stripped of his senses again?
+Dialogue: 0,0:20:27.53,0:20:29.83,Default,,0000,0000,0000,,Didn't he overcome that at the beginning?
+Dialogue: 0,0:20:29.83,0:20:32.87,Default,,0000,0000,0000,,No, this is different from earlier.
+Dialogue: 0,0:20:32.87,0:20:37.67,Default,,0000,0000,0000,,Moving purely by sensibility,\NYukimura will return any ball I hit.
+Dialogue: 0,0:20:37.67,0:20:41.72,Default,,0000,0000,0000,,The blind spots created\Nby Zero Senses are fakes.
+Dialogue: 0,0:20:41.72,0:20:44.80,Default,,0000,0000,0000,,I never thought I'd be\Nimpeded by blind spots.
+Dialogue: 0,0:20:59.11,0:21:03.28,Default,,0000,0000,0000,,Atobe's stamina is rapidly\Ngetting drained away.
+Dialogue: 0,0:21:04.57,0:21:08.49,Default,,0000,0000,0000,,I can't keep up with\Nhis movements let alone the ball's.
+Dialogue: 0,0:21:08.49,0:21:12.70,Default,,0000,0000,0000,,The icicles that were once your weapons\Nhave turned into a blinding blizzard.
+Dialogue: 0,0:21:12.70,0:21:14.50,Default,,0000,0000,0000,,You can't see a step in front of you.
+Dialogue: 0,0:21:14.50,0:21:18.75,Default,,0000,0000,0000,,How will the weaponless,\Nnaked king fight this all alone?
+Dialogue: 0,0:21:20.46,0:21:23.34,Default,,0000,0000,0000,,Don't lose sight of the opponent.
+Dialogue: 0,0:21:23.34,0:21:26.09,Default,,0000,0000,0000,,Yukimura is right in front of me.
+Dialogue: 0,0:21:26.09,0:21:30.47,Default,,0000,0000,0000,,Feel... Force open all\Nyour pores and feel him!
+Dialogue: 0,0:21:35.94,0:21:39.11,Default,,0000,0000,0000,,You got me there, Yukimura!
+Dialogue: 0,0:21:39.11,0:21:44.86,Default,,0000,0000,0000,,There's one thing you have that I lack.
+Dialogue: 0,0:21:44.86,0:21:48.07,Default,,0000,0000,0000,,You thought you'd be unable to play tennis,
+Dialogue: 0,0:21:48.07,0:21:50.87,Default,,0000,0000,0000,,but you climbed out from that dark hole.
+Dialogue: 0,0:21:52.45,0:21:58.21,Default,,0000,0000,0000,,Unable to play tennis...\NThe only despair that I've never experienced.
+Dialogue: 0,0:21:58.21,0:22:00.75,Default,,0000,0000,0000,,You overcame that despair and loneliness.
+Dialogue: 0,0:22:00.75,0:22:04.51,Default,,0000,0000,0000,,That's why you're an opponent\Nthat I must play against.
+Dialogue: 0,0:22:10.51,0:22:12.39,Default,,0000,0000,0000,,Amazing.
+Dialogue: 0,0:22:12.39,0:22:13.64,Default,,0000,0000,0000,,Atobe...
+Dialogue: 0,0:22:13.64,0:22:17.06,Default,,0000,0000,0000,,The fall of my kingdom?\NDon't make me laugh.
+Dialogue: 0,0:22:17.06,0:22:19.85,Default,,0000,0000,0000,,A kingdom is way too puny!
+Dialogue: 0,0:22:19.85,0:22:21.69,Default,,0000,0000,0000,,Atobe Dimension!
+Dialogue: 0,0:22:34.49,0:22:38.21,Default,,0000,0000,0000,,I'm the king whose reign\Nextends across dimensions!
+Dialogue: 0,0:22:46.97,0:22:49.43,Default,,0000,0000,0000,,156-156.
+Dialogue: 0,0:22:55.81,0:22:58.52,Default,,0000,0000,0000,,My opponent isn't loneliness.
+Dialogue: 0,0:23:00.02,0:23:02.81,Default,,0000,0000,0000,,It's you, Yukimura!
+Dialogue: 0,0:23:05.53,0:23:10.32,Default,,0000,0000,0000,,Did Captain Yukimura\Nlift his Zero Senses?
+Dialogue: 0,0:23:10.32,0:23:13.28,Default,,0000,0000,0000,,To think you could evolve even further.
+Dialogue: 0,0:23:25.59,0:23:31.72,Default,,0000,0000,0000,,Atobe, I couldn't quite figure you out at first.
+Dialogue: 0,0:23:31.72,0:23:35.51,Default,,0000,0000,0000,,But as we played side-by-side\Nat training camp and at the World Cup,
+Dialogue: 0,0:23:35.51,0:23:37.56,Default,,0000,0000,0000,,I got to know you.
+Dialogue: 0,0:23:37.56,0:23:43.06,Default,,0000,0000,0000,,It was easy to notice your\Nflashy performance and smug behavior.
+Dialogue: 0,0:23:43.06,0:23:49.15,Default,,0000,0000,0000,,But I was surprised by the true grit\Nyou show when you play tennis.
+Dialogue: 0,0:23:50.20,0:23:55.41,Default,,0000,0000,0000,,Even in defeat, the great pride\Nyou have in yourself doesn't falter.
+Dialogue: 0,0:23:55.41,0:24:00.21,Default,,0000,0000,0000,,It drives you further ahead and pushes you\Nto evolve to the next level.
+Dialogue: 0,0:24:01.54,0:24:06.00,Default,,0000,0000,0000,,Unwavering self-confidence\Nreinforced with hard work.
+Dialogue: 0,0:24:06.00,0:24:10.30,Default,,0000,0000,0000,,I can fully understand as I play you now...
+Dialogue: 0,0:24:11.30,0:24:14.89,Default,,0000,0000,0000,,...your ambition for power,\Nyour dignity for tennis,
+Dialogue: 0,0:24:14.89,0:24:17.22,Default,,0000,0000,0000,,your pride in competition!
+Dialogue: 0,0:24:18.22,0:24:21.43,Default,,0000,0000,0000,,I didn't know there were\Nmore guys like this out there...
+Dialogue: 0,0:24:21.43,0:24:22.94,Default,,0000,0000,0000,,Atobe!
+Dialogue: 0,0:24:40.16,0:24:43.16,Default,,0000,0000,0000,,Game set! Won by Rikkai University!
+Dialogue: 0,0:24:56.26,0:24:59.81,Default,,0000,0000,0000,,It was an honor to play against you.
+Dialogue: 0,0:25:00.93,0:25:04.19,Default,,0000,0000,0000,,It's all over if the winner says that.
+Dialogue: 0,0:25:06.86,0:25:09.52,Default,,0000,0000,0000,,You won't let it end this way, will you?
+Dialogue: 0,0:25:09.52,0:25:11.11,Default,,0000,0000,0000,,Of course not.
+Dialogue: 0,0:25:11.11,0:25:14.40,Default,,0000,0000,0000,,I look forward to our next match, Atobe.
+Dialogue: 0,0:25:14.40,0:25:19.70,Default,,0000,0000,0000,,Oh? We could continue this\Ninto ♪1 singles, then.
+Dialogue: 0,0:25:19.70,0:25:23.46,Default,,0000,0000,0000,,I wish we could,\Nbut I don't think they'd let us.
+Dialogue: 0,0:25:38.22,0:25:41.39,Default,,0000,0000,0000,,My movements still need much improvement.
+Dialogue: 0,0:25:42.31,0:25:45.31,Default,,0000,0000,0000,,What kind of opponent will be next?
+Dialogue: 0,0:25:47.19,0:25:48.73,Default,,0000,0000,0000,,Kabaji, a towel.
+Dialogue: 0,0:25:48.73,0:25:50.69,Default,,0000,0000,0000,,Yes.
+Dialogue: 0,0:25:50.69,0:25:53.49,Default,,0000,0000,0000,,Now I have to win.
+Dialogue: 0,0:25:53.49,0:25:59.37,Default,,0000,0000,0000,,Hmm? I left the most exciting part for you.
+Dialogue: 0,0:26:00.41,0:26:02.54,Default,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:26:04.54,0:26:09.42,Default,,0000,0000,0000,,Go on, Wakashi. Show us\Nwhat your Hyotei cheer is like.
+Dialogue: 0,0:26:16.76,0:26:20.05,Default,,0000,0000,0000,,Like it or not, this match will\Ndetermine the final result.
+Dialogue: 0,0:26:20.05,0:26:21.35,Default,,0000,0000,0000,,We're counting on you.
+Dialogue: 0,0:26:21.35,0:26:23.47,Default,,0000,0000,0000,,Win it for us.
+Dialogue: 0,0:26:23.47,0:26:24.72,Default,,0000,0000,0000,,I will.
+Dialogue: 0,0:26:24.72,0:26:28.56,Default,,0000,0000,0000,,Continuing to the fifth match,\Nwe will now have ♪1 singles.
+Dialogue: 0,0:26:28.56,0:26:34.23,Default,,0000,0000,0000,,"Hyotei Gakuen" "Rikkai University"\N"Wakashi Hiyoshi" "Akaya Kirihara"\NHyotei Gakuen, Wakashi Hiyoshi.\NRikkai University, Akaya Kirihara.
+Dialogue: 0,0:26:38.57,0:26:41.74,Default,,0000,0000,0000,,--Hiyoshi.\N--The winner will be Hiyoshi.
+Dialogue: 0,0:26:47.33,0:26:48.50,Default,,0000,0000,0000,,Akaya.
+Dialogue: 0,0:26:51.17,0:26:54.71,Default,,0000,0000,0000,,I know, Vice Captain Sanada.
+Dialogue: 0,0:26:55.92,0:26:57.63,Default,,0000,0000,0000,,He's got a good look on his face.
+Dialogue: 0,0:26:57.63,0:26:58.97,Default,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:27:01.68,0:27:03.72,Default,,0000,0000,0000,,Watch closely, Tamagawa.
+Dialogue: 0,0:27:03.72,0:27:06.73,Default,,0000,0000,0000,,This is your ace's match.
+Dialogue: 0,0:27:06.73,0:27:08.56,Default,,0000,0000,0000,,I will.
+Dialogue: 0,0:27:08.56,0:27:14.57,Default,,0000,0000,0000,,Earlier you told Atobe something like,\N"Now I have to win."
+Dialogue: 0,0:27:14.57,0:27:18.07,Default,,0000,0000,0000,,Does that mean you think you might lose?
+Dialogue: 0,0:27:19.57,0:27:23.24,Default,,0000,0000,0000,,It's all about winning for me.
+Dialogue: 0,0:27:23.24,0:27:25.95,Default,,0000,0000,0000,,Interpret it however you want.
+Dialogue: 0,0:27:25.95,0:27:29.54,Default,,0000,0000,0000,,But I'm standing here for one reason alone.
+Dialogue: 0,0:27:29.54,0:27:32.63,Default,,0000,0000,0000,,To beat you.
+Dialogue: 0,0:27:32.63,0:27:34.96,Default,,0000,0000,0000,,That's more like it.
+Dialogue: 0,0:27:40.63,0:27:42.72,Default,,0000,0000,0000,,Akaya Kirihara.
+Dialogue: 0,0:27:42.72,0:27:46.43,Default,,0000,0000,0000,,Not only was he the sole second-year\Nregular on the Rikkai champions team,
+Dialogue: 0,0:27:46.43,0:27:50.27,Default,,0000,0000,0000,,but he was also selected for the World Cup.
+Dialogue: 0,0:27:50.27,0:27:54.02,Default,,0000,0000,0000,,He's a fine opponent to play\Nto overthrow Rikkai.
+Dialogue: 0,0:27:54.02,0:27:58.07,Default,,0000,0000,0000,,The best of one set match.\NHyotei to serve.
+Dialogue: 0,0:28:01.32,0:28:06.12,Default,,0000,0000,0000,,Enbu Tennis, huh? Show me\Nhow powerful your Enbu Tennis is--
+Dialogue: 0,0:28:07.08,0:28:08.62,Default,,0000,0000,0000,,15-0.
+Dialogue: 0,0:28:13.46,0:28:14.88,Default,,0000,0000,0000,,Oh?
+Dialogue: 0,0:28:28.81,0:28:30.27,Default,,0000,0000,0000,,30-0.
+Dialogue: 0,0:28:30.27,0:28:31.27,Default,,0000,0000,0000,,All right!
+Dialogue: 0,0:28:31.27,0:28:33.60,Default,,0000,0000,0000,,Wakashi's got some good energy going there.
+Dialogue: 0,0:28:52.25,0:28:54.54,Default,,0000,0000,0000,,It's a pretty long rally.
+Dialogue: 0,0:28:54.54,0:28:55.92,Default,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:28:57.46,0:28:58.84,Default,,0000,0000,0000,,40-0.
+Dialogue: 0,0:29:04.05,0:29:08.26,Default,,0000,0000,0000,,Enbu Tennis... The quirky shots\Nare hard to return.
+Dialogue: 0,0:29:08.26,0:29:10.64,Default,,0000,0000,0000,,They're pretty strong, too.
+Dialogue: 0,0:29:10.64,0:29:13.23,Default,,0000,0000,0000,,But it's fine once I get used to them!
+Dialogue: 0,0:29:14.52,0:29:16.15,Default,,0000,0000,0000,,40-15.
+Dialogue: 0,0:29:26.11,0:29:27.45,Default,,0000,0000,0000,,40-30.
+Dialogue: 0,0:29:28.49,0:29:33.46,Default,,0000,0000,0000,,Your style's got a fixed pattern, right?\NNo way you're gonna beat me with that.
+Dialogue: 0,0:29:42.63,0:29:46.01,Default,,0000,0000,0000,,Kirihara's regaining his composure.
+Dialogue: 0,0:29:51.18,0:29:54.23,Default,,0000,0000,0000,,Game, Hyotei. 1-0.
+Dialogue: 0,0:29:54.23,0:29:56.39,Default,,0000,0000,0000,,--Yes!\N--That's it, Hiyoshi!
+Dialogue: 0,0:29:56.39,0:29:58.73,Default,,0000,0000,0000,,So they took the first match?
+Dialogue: 0,0:29:58.73,0:30:00.73,Default,,0000,0000,0000,,You can do it, Kirihara!
+Dialogue: 0,0:30:07.20,0:30:11.53,Default,,0000,0000,0000,,Those shots earlier did more\Nthan just increase in power.
+Dialogue: 0,0:30:11.53,0:30:13.79,Default,,0000,0000,0000,,Is he setting something up?
+Dialogue: 0,0:30:27.09,0:30:28.89,Default,,0000,0000,0000,,That's--
+Dialogue: 0,0:30:28.89,0:30:31.85,Default,,0000,0000,0000,,Rondo to Destruction!
+Dialogue: 0,0:30:31.85,0:30:33.97,Default,,0000,0000,0000,,0-15.
+Dialogue: 0,0:30:33.97,0:30:36.14,Default,,0000,0000,0000,,No way, Hiyoshi just--
+Dialogue: 0,0:30:37.94,0:30:40.23,Default,,0000,0000,0000,,I see how it is.
+Dialogue: 0,0:30:40.23,0:30:45.07,Default,,0000,0000,0000,,I didn't expect you to use\None of Atobe's moves.
+Dialogue: 0,0:30:45.07,0:30:50.03,Default,,0000,0000,0000,,I would've wanted to play\Nagainst him, then. Not a fake.
+Dialogue: 0,0:30:50.03,0:30:52.99,Default,,0000,0000,0000,,And who just lost a point to a fake?
+Dialogue: 0,0:30:52.99,0:30:56.12,Default,,0000,0000,0000,,Don't get big-headed from just one shot.
+Dialogue: 0,0:30:56.12,0:30:57.46,Default,,0000,0000,0000,,Knuckle Serve!
+Dialogue: 0,0:31:10.64,0:31:11.76,Default,,0000,0000,0000,,0-30.
+Dialogue: 0,0:31:11.76,0:31:14.31,Default,,0000,0000,0000,,All right! He returned the Knuckle Serve.
+Dialogue: 0,0:31:14.31,0:31:19.02,Default,,0000,0000,0000,,Yeah, he used martial arts movements\Nto deal with the irregular bounce.
+Dialogue: 0,0:31:19.02,0:31:20.69,Default,,0000,0000,0000,,That was a fluke.
+Dialogue: 0,0:31:43.59,0:31:44.96,Default,,0000,0000,0000,,0-40.
+Dialogue: 0,0:31:44.96,0:31:49.97,Default,,0000,0000,0000,,That ball bounced just like\NAkaya's Knuckle Serve.
+Dialogue: 0,0:31:49.97,0:31:54.85,Default,,0000,0000,0000,,He returned the ball without\Nnullifying any of Kirihara's spin.
+Dialogue: 0,0:31:54.85,0:32:00.02,Default,,0000,0000,0000,,The secret to martial arts is to utilize\Nyour opponent's strength against them.
+Dialogue: 0,0:32:21.58,0:32:24.33,Default,,0000,0000,0000,,Game, Hyotei. 2-0.
+Dialogue: 0,0:32:24.33,0:32:27.71,Default,,0000,0000,0000,,Hyotei! Hyotei! Hyotei!
+Dialogue: 0,0:32:27.71,0:32:29.84,Default,,0000,0000,0000,,Even the Fugue to Despair?!
+Dialogue: 0,0:32:29.84,0:32:32.22,Default,,0000,0000,0000,,Hiyoshi, finish him off!
+Dialogue: 0,0:32:32.22,0:32:37.01,Default,,0000,0000,0000,,Looks like you've gotten pretty cocky.
+Dialogue: 0,0:32:37.01,0:32:41.89,Default,,0000,0000,0000,,The secret to martial arts?\NUtilize your opponent's strength?
+Dialogue: 0,0:32:41.89,0:32:46.82,Default,,0000,0000,0000,,You think my strength is that straightforward?
+Dialogue: 0,0:32:48.48,0:32:54.82,Default,,0000,0000,0000,,I'll show you whether or not\Nsomeone like you can utilize my strength.
+Dialogue: 0,0:33:00.37,0:33:01.54,Default,,0000,0000,0000,,0-15.
+Dialogue: 0,0:33:01.54,0:33:05.29,Default,,0000,0000,0000,,The power behind his hits\Nis completely different from earlier.
+Dialogue: 0,0:33:07.00,0:33:08.96,Default,,0000,0000,0000,,0-40.
+Dialogue: 0,0:33:08.96,0:33:11.88,Default,,0000,0000,0000,,He can't score a single point in this game.
+Dialogue: 0,0:33:11.88,0:33:16.76,Default,,0000,0000,0000,,If Akaya lost his temper and went\Ninto Devil Mode as he used to,
+Dialogue: 0,0:33:16.76,0:33:19.76,Default,,0000,0000,0000,,Hiyoshi might've been able\Nto utilize that power.
+Dialogue: 0,0:33:21.93,0:33:24.98,Default,,0000,0000,0000,,Game, Rikkai University. 1-2.
+Dialogue: 0,0:33:24.98,0:33:31.74,Default,,0000,0000,0000,,But his emotional maturity has developed\Ngreatly from his World Cup experience.
+Dialogue: 0,0:33:31.74,0:33:33.99,Default,,0000,0000,0000,,It won't work.
+Dialogue: 0,0:33:33.99,0:33:36.87,Default,,0000,0000,0000,,I'm just getting started, Hiyoshi.
+Dialogue: 0,0:33:36.87,0:33:39.41,Default,,0000,0000,0000,,You said you'd beat me, right?
+Dialogue: 0,0:33:39.41,0:33:45.37,Default,,0000,0000,0000,,I'll show you that I'm way more\Ndetermined to win than you, too!
+Dialogue: 0,0:33:55.13,0:33:56.43,Default,,0000,0000,0000,,15-0.
+Dialogue: 0,0:34:02.64,0:34:06.19,Default,,0000,0000,0000,,"Hyotei Gakuen" "Rikkai University"\N"Wakashi Hiyoshi"\N"Akaya Kirihara"\NGame, Rikkai University. 4-2.
+Dialogue: 0,0:34:13.78,0:34:17.36,Default,,0000,0000,0000,,Kirihara's hits have\Ncompletely overwhelmed him.
+Dialogue: 0,0:34:17.36,0:34:20.08,Default,,0000,0000,0000,,He lost four games in a row, huh?
+Dialogue: 0,0:34:20.08,0:34:23.33,Default,,0000,0000,0000,,Hiyoshi, it's not over yet!
+Dialogue: 0,0:34:26.71,0:34:29.67,Default,,0000,0000,0000,,Kirihara really is strong.
+Dialogue: 0,0:34:29.67,0:34:35.55,Default,,0000,0000,0000,,Is this his true strength? At this rate, I'll...
+Dialogue: 0,0:34:35.55,0:34:37.26,Default,,0000,0000,0000,,Hiyoshi!
+Dialogue: 0,0:34:37.26,0:34:41.39,Default,,0000,0000,0000,,You're not thinking foolish thoughts, hmm?
+Dialogue: 0,0:34:44.02,0:34:48.48,Default,,0000,0000,0000,,For a moment there,\NI thought that I might lose.
+Dialogue: 0,0:34:48.48,0:34:55.24,Default,,0000,0000,0000,,Right, in the previous match,\Nwhat did I see? What did I feel?
+Dialogue: 0,0:34:55.24,0:35:00.45,Default,,0000,0000,0000,,The mental toughness to never think\Nyou'll lose, no matter what.
+Dialogue: 0,0:35:00.45,0:35:06.45,Default,,0000,0000,0000,,Yes, I've come this far\Nwanting to surpass him.
+Dialogue: 0,0:35:06.45,0:35:11.17,Default,,0000,0000,0000,,The one who's led Hyotei Gakuen\Nthese last three years!
+Dialogue: 0,0:35:23.35,0:35:24.93,Default,,0000,0000,0000,,15-0.
+Dialogue: 0,0:35:24.93,0:35:27.56,Default,,0000,0000,0000,,I'll win. That's my...
+Dialogue: 0,0:35:28.77,0:35:31.44,Default,,0000,0000,0000,,You're making me captain?
+Dialogue: 0,0:35:31.44,0:35:34.65,Default,,0000,0000,0000,,You can say no if it's too heavy a burden.
+Dialogue: 0,0:35:34.65,0:35:37.24,Default,,0000,0000,0000,,No, I think I'm the obvious choice.
+Dialogue: 0,0:35:37.24,0:35:39.65,Default,,0000,0000,0000,,Good.
+Dialogue: 0,0:35:39.65,0:35:43.99,Default,,0000,0000,0000,,I couldn't lead Hyotei to win at nationals.
+Dialogue: 0,0:35:45.16,0:35:50.50,Default,,0000,0000,0000,,Hiyoshi, become the national champions...
+Dialogue: 0,0:35:50.50,0:35:53.79,Default,,0000,0000,0000,,...and prove you can overthrow me.
+Dialogue: 0,0:35:53.79,0:35:56.55,Default,,0000,0000,0000,,--Yes, sir. But...\N--Hmm?
+Dialogue: 0,0:35:56.55,0:35:59.47,Default,,0000,0000,0000,,Overthrowing you is a separate matter.
+Dialogue: 0,0:35:59.47,0:36:00.51,Default,,0000,0000,0000,,Oh?
+Dialogue: 0,0:36:00.51,0:36:04.80,Default,,0000,0000,0000,,I will most certainly beat you.
+Dialogue: 0,0:36:04.80,0:36:06.77,Default,,0000,0000,0000,,I'll take you on any time.
+Dialogue: 0,0:36:08.77,0:36:14.69,Default,,0000,0000,0000,,I'm going to surpass him. I'll lead Hyotei.
+Dialogue: 0,0:36:14.69,0:36:18.90,Default,,0000,0000,0000,,And that's why I'm going\Nbeat you right now, Kirihara!
+Dialogue: 0,0:36:21.15,0:36:24.12,Default,,0000,0000,0000,,This is the start to my pursuit to overthrow!
+Dialogue: 0,0:36:24.12,0:36:26.45,Default,,0000,0000,0000,,Like hell I'll let you!
+Dialogue: 0,0:36:27.87,0:36:30.33,Default,,0000,0000,0000,,I've seen through your Enbu Tennis!
+Dialogue: 0,0:36:35.63,0:36:39.96,Default,,0000,0000,0000,,I'm going to surpass Atobe and myself!
+Dialogue: 0,0:36:42.13,0:36:43.68,Default,,0000,0000,0000,,"Four Gods Enbu"\N\NFour Gods Enbu, Byakko!
+Dialogue: 0,0:36:43.68,0:36:45.18,Default,,0000,0000,0000,,"Four Gods Enbu"\N"Byakko"\NFour Gods Enbu, Byakko!
+Dialogue: 0,0:37:04.45,0:37:06.95,Default,,0000,0000,0000,,It's just an ordinary fast shot!
+Dialogue: 0,0:37:15.46,0:37:16.96,Default,,0000,0000,0000,,30-40.
+Dialogue: 0,0:37:20.67,0:37:23.47,Default,,0000,0000,0000,,Four Gods... Enbu?
+Dialogue: 0,0:37:45.53,0:37:47.57,Default,,0000,0000,0000,,Deuce.
+Dialogue: 0,0:37:47.57,0:37:51.33,Default,,0000,0000,0000,,What's this crazy power\Nthat's slamming into me?
+Dialogue: 0,0:37:51.33,0:37:55.87,Default,,0000,0000,0000,,It's a heavy shot, as if a tiger were behind it.
+Dialogue: 0,0:37:55.87,0:37:59.67,Default,,0000,0000,0000,,Yeah, a fine technique fused with martial arts.
+Dialogue: 0,0:37:59.67,0:38:02.51,Default,,0000,0000,0000,,Yes, it pierces like an arrow in archery,
+Dialogue: 0,0:38:02.51,0:38:08.34,Default,,0000,0000,0000,,and the ball pins the opponent down\Nas it does in aikido.
+Dialogue: 0,0:38:08.34,0:38:12.81,Default,,0000,0000,0000,,It's a technique that Hiyoshi's\Nbeen practicing to beat Atobe.
+Dialogue: 0,0:38:12.81,0:38:14.14,Default,,0000,0000,0000,,Against Atobe?
+Dialogue: 0,0:38:17.94,0:38:20.82,Default,,0000,0000,0000,,Four Gods Enbu, Byakko!
+Dialogue: 0,0:38:22.90,0:38:26.07,Default,,0000,0000,0000,,Game, Hyotei. 3-4.
+Dialogue: 0,0:38:29.41,0:38:32.08,Default,,0000,0000,0000,,Dammit!
+Dialogue: 0,0:38:35.37,0:38:37.04,Default,,0000,0000,0000,,Game, Rikkai University.
+Dialogue: 0,0:38:48.80,0:38:51.93,Default,,0000,0000,0000,,If Akaya can't figure out how\Nto overcome that move,
+Dialogue: 0,0:38:51.93,0:38:54.18,Default,,0000,0000,0000,,they might gain the upper hand.
+Dialogue: 0,0:38:58.60,0:38:59.85,Default,,0000,0000,0000,,"Four Gods Enbu"\NFour Gods Enbu, Byakko!
+Dialogue: 0,0:38:59.85,0:39:01.44,Default,,0000,0000,0000,,Four Gods Enbu, Byakko!
+Dialogue: 0,0:39:03.78,0:39:05.15,Default,,0000,0000,0000,,Bring it!
+Dialogue: 0,0:39:08.32,0:39:13.54,Default,,0000,0000,0000,,I don't care if it's a tiger\Nor what! I'll bite it off!
+Dialogue: 0,0:39:17.08,0:39:18.29,Default,,0000,0000,0000,,40-30.
+Dialogue: 0,0:39:18.29,0:39:20.04,Default,,0000,0000,0000,,He returned it!
+Dialogue: 0,0:39:20.04,0:39:24.63,Default,,0000,0000,0000,,By dashing forward, he hit the ball at\Nthe top of its trajectory where it's weakened.
+Dialogue: 0,0:39:24.63,0:39:28.09,Default,,0000,0000,0000,,Akaya's got some determination.
+Dialogue: 0,0:39:44.44,0:39:47.32,Default,,0000,0000,0000,,Why won't Wakashi hit his Byakko?
+Dialogue: 0,0:39:47.32,0:39:52.57,Default,,0000,0000,0000,,You shouldn't be able to overcome it\Njust by returning it once.
+Dialogue: 0,0:39:56.08,0:40:00.79,Default,,0000,0000,0000,,The shot that I returned earlier...\NFour Gods Enbu...
+Dialogue: 0,0:40:01.83,0:40:07.30,Default,,0000,0000,0000,,Hit the Four Gods Enbu again, Hiyoshi!
+Dialogue: 0,0:40:10.22,0:40:12.89,Default,,0000,0000,0000,,What?! He had something else up his sleeve?
+Dialogue: 0,0:40:13.01,0:40:16.06,Default,,0000,0000,0000,,Four Gods Enbu, Suzaku!
+Dialogue: 0,0:40:26.82,0:40:31.20,Default,,0000,0000,0000,,Game and match, Rikkai University! 6-4!
+Dialogue: 0,0:40:40.54,0:40:43.00,Default,,0000,0000,0000,,Seems it wasn't a complete technique yet.
+Dialogue: 0,0:40:43.00,0:40:46.80,Default,,0000,0000,0000,,It had great power in addition to\Nusing a special breathing technique.
+Dialogue: 0,0:40:46.80,0:40:51.01,Default,,0000,0000,0000,,It must have put a heavy strain\Non Hiyoshi's body.
+Dialogue: 0,0:40:53.26,0:40:54.93,Default,,0000,0000,0000,,Get up.
+Dialogue: 0,0:40:59.31,0:41:02.69,Default,,0000,0000,0000,,We'll defer the end of this match to later.
+Dialogue: 0,0:41:04.44,0:41:09.32,Default,,0000,0000,0000,,That Four Gods Enbu of yours...\NHow many more have you got?
+Dialogue: 0,0:41:11.44,0:41:14.36,Default,,0000,0000,0000,,Why would I tell you that?
+Dialogue: 0,0:41:14.36,0:41:19.20,Default,,0000,0000,0000,,I like that. I like that, Wakashi Hiyoshi.
+Dialogue: 0,0:41:19.20,0:41:23.12,Default,,0000,0000,0000,,I'll crush you at the next tournament.
+Dialogue: 0,0:41:23.12,0:41:28.46,Default,,0000,0000,0000,,No, the legendary Rikkai\Nwill fall during your generation.
+Dialogue: 0,0:41:28.46,0:41:31.55,Default,,0000,0000,0000,,Hyotei will destroy you.
+Dialogue: 0,0:41:31.55,0:41:33.47,Default,,0000,0000,0000,,Just try.
+Dialogue: 0,0:41:35.80,0:41:36.68,Default,,0000,0000,0000,,Hyotei!
+Dialogue: 0,0:41:36.89,0:41:37.76,Default,,0000,0000,0000,,Hyotei!
+Dialogue: 0,0:41:37.76,0:41:39.76,Default,,0000,0000,0000,,Hyotei! Hyotei! Hyotei!
+Dialogue: 0,0:41:39.76,0:41:44.14,Default,,0000,0000,0000,,Hyotei! Hyotei! Hyotei! Hyotei!
+Dialogue: 0,0:41:44.14,0:41:49.57,Default,,0000,0000,0000,,Win, win, Rikkai!\NLet's go, let's go, Rikkai!
+Dialogue: 0,0:41:49.57,0:41:54.70,Default,,0000,0000,0000,,Hiyoshi, so this is your Hyotei cheer, huh?
+Dialogue: 0,0:41:54.70,0:41:56.24,Default,,0000,0000,0000,,Not bad.
+Dialogue: 0,0:41:58.24,0:42:01.37,Default,,0000,0000,0000,,Akaya. You did well.
+Dialogue: 0,0:42:01.37,0:42:03.83,Default,,0000,0000,0000,,It was a good match.
+Dialogue: 0,0:42:03.83,0:42:06.17,Default,,0000,0000,0000,,It sucked.
+Dialogue: 0,0:42:06.17,0:42:10.50,Default,,0000,0000,0000,,Next year, I'll make sure to beat them...
+Dialogue: 0,0:42:10.50,0:42:13.72,Default,,0000,0000,0000,,...in order to make Rikkai\Nthe national champions.
+Dialogue: 0,0:42:27.31,0:42:31.69,Default,,0000,0000,0000,,Don't shed a single tear here\Non Kingdom Court.
+Dialogue: 0,0:42:33.32,0:42:35.24,Default,,0000,0000,0000,,Chin up.
+Dialogue: 0,0:42:36.82,0:42:41.08,Default,,0000,0000,0000,,Save those tears for when\Nyou're victorious, Captain Hiyoshi.
+Dialogue: 0,0:42:49.29,0:42:51.38,Default,,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:42:51.38,0:42:53.42,Default,,0000,0000,0000,,Presented by Atobe Group,
+Dialogue: 0,0:42:53.42,0:42:58.80,Default,,0000,0000,0000,,Hyotei Gakuen versus\NRikkai University's exhibition match!
+Dialogue: 0,0:42:58.80,0:43:02.85,Default,,0000,0000,0000,,Rikkai University, three wins.\NHyotei Gakuen, two wins.
+Dialogue: 0,0:43:02.85,0:43:06.02,Default,,0000,0000,0000,,Rikkai University is the victor!
+Dialogue: 0,0:43:08.98,0:43:11.65,Default,,0000,0000,0000,,A pretty good match.
+Dialogue: 0,0:43:11.65,0:43:14.44,Default,,0000,0000,0000,,We won, though.
+Dialogue: 0,0:43:16.28,0:43:17.57,Default,,0000,0000,0000,,Bow.
+Dialogue: 0,0:43:26.45,0:43:27.62,Default,,0000,0000,0000,,Atobe.
+Dialogue: 0,0:43:30.83,0:43:32.17,Default,,0000,0000,0000,,Thanks.
+Dialogue: 0,0:43:45.10,0:43:50.81,Default,,0000,0000,0000,,{\an8}"Welcome Rikkai University Jr. High,\Nwinners of exhibition match\Npresented by Atobe Group"{\an}
+Dialogue: 0,0:47:44.25,0:47:46.30,Default,,0000,0000,0000,,The water feels great.
+Dialogue: 0,0:47:49.93,0:47:51.26,Default,,0000,0000,0000,,{\i1}Puri.{\i0}
+
