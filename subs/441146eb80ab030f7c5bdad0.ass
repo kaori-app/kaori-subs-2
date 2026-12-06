@@ -1,0 +1,441 @@
+[Script Info]
+Title: English (US)
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Gandhi Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.5,1.5,2,100,100,60,1
+Style: Alt,Gandhi Sans,72,&H00FFFFFF,&H00FFFFFF,&H005C0C1E,&HA0000000,-1,0,0,0,100,100,0,0,1,3.5,1.5,2,100,100,60,1
+Style: Italics,Gandhi Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.5,1.5,2,100,100,60,1
+Style: Ep_Title,Times New Roman,54,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,-1,0,0,0,100,100,0,0,1,0,6,3,30,120,150,1
+Style: Next_Ep_Title,Times New Roman,78,&H00250C00,&H000000FF,&H00D3DFDE,&H00000000,-1,0,0,0,100,100,0,0,3,6,0,2,30,30,330,1
+Style: sign_4961_43_It_hurts,Times New Roman,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,30,30,0,1
+Style: sign_5362_56_Pain_Nullificati,Times New Roman,72,&H00FFFFFF,&H000000FF,&H00030093,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,5,654,654,0,1
+Style: Sign,Times New Roman,72,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,6,0,8,30,30,36,1
+Style: Main_Title,Verdana,60,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 99,0:00:12.18,0:00:15.02,Main,Aslan,0,0,0,,You've improved a lot. \NKeep up that dedication.
+Dialogue: 99,0:00:15.02,0:00:16.64,Main,Subordinate,0,0,0,,Yes, Highness! Thank you!
+Dialogue: 99,0:00:18.64,0:00:19.95,Main,Carl,0,0,0,,Prince Aslan!
+Dialogue: 99,0:00:21.07,0:00:22.98,Main,Aslan,0,0,0,,Carl. What is it?
+Dialogue: 99,0:00:23.23,0:00:25.22,Main,Carl,0,0,0,,We've apprehended that merchant.
+Dialogue: 99,0:00:25.22,0:00:26.07,Main,Aslan,0,0,0,,Really?
+Dialogue: 99,0:00:26.94,0:00:28.04,Main,Carl,0,0,0,,Yes.
+Dialogue: 99,0:00:28.04,0:00:30.01,Main,Carl,0,0,0,,Now we have irrefutable proof.
+Dialogue: 99,0:00:30.74,0:00:31.85,Main,Soldier,0,0,0,,Your Highness!
+Dialogue: 99,0:00:32.84,0:00:34.66,Main,Soldier,0,0,0,,Reporting! It's Princess Zenobia!
+Dialogue: 99,0:00:36.08,0:00:37.88,Main,Aslan,0,0,0,,What? What about her?
+Dialogue: 99,0:00:37.88,0:00:42.04,Main,Soldier,0,0,0,,She abruptly recovered from her illness, \Nand she even regained her eyesight!
+Dialogue: 99,0:02:13.03,0:02:14.51,Main,Soei,0,0,0,,{\an8}As for Prince Aslan,
+Dialogue: 99,0:02:15.01,0:02:18.43,Main,Soei,0,0,0,,{\an8}I would say my odds \Nof defeating him are 50/50.
+Dialogue: 99,0:02:18.43,0:02:19.48,Main,Rimuru,0,0,0,,For real?!
+Dialogue: 99,0:02:20.13,0:02:22.21,Main,Rimuru,0,0,0,,I underestimated him, frankly.
+Dialogue: 99,0:02:22.62,0:02:24.40,Main,Rimuru,0,0,0,,Could Benimaru beat him?
+Dialogue: 99,0:02:24.40,0:02:26.52,Main,Soei,0,0,0,,If he could fight without restrictions.
+Dialogue: 99,0:02:27.12,0:02:28.43,Main,Rimuru,0,0,0,,Hmm...
+Dialogue: 99,0:02:28.43,0:02:29.77,Main,Rimuru,0,0,0,,What was he like as a person?
+Dialogue: 99,0:02:30.35,0:02:32.44,Main,Soei,0,0,0,,Valiant, and he looks out for his friends.
+Dialogue: 99,0:02:32.44,0:02:35.99,Main,Soei,0,0,0,,He gave me the impression of a likable \Nyoung man with the air of a champion.
+Dialogue: 99,0:02:36.72,0:02:40.00,Main,Rimuru,0,0,0,,So backing the Aslan faction \Nmight be the right choice.
+Dialogue: 99,0:02:40.66,0:02:42.29,Main,Rimuru,0,0,0,,And how was Paulo?
+Dialogue: 99,0:02:44.05,0:02:46.83,Main,Soei,0,0,0,,He was in a pub, ordering drinks and snacks
+Dialogue: 99,0:02:46.83,0:02:48.92,Main,Soei,0,0,0,,while constantly badmouthing you.
+Dialogue: 99,0:02:49.17,0:02:50.42,Main,Rimuru,0,0,0,,Badmouthing me?!
+Dialogue: 99,0:02:51.42,0:02:54.47,Main,Paulo,0,0,0,,That smart-ass little brat!
+Dialogue: 99,0:02:54.47,0:02:56.78,Main,Paulo,0,0,0,,He works me to the bone, he's stingy...
+Dialogue: 99,0:02:56.78,0:02:59.10,Main,Paulo,0,0,0,,What kind of "master" is that?!
+Dialogue: 99,0:02:59.72,0:03:00.97,Main,Rimuru,0,0,0,,Uh-huh...
+Dialogue: 99,0:03:01.35,0:03:04.32,Main,Soei,0,0,0,,But thanks to that, \Nno one suspects him, at least.
+Dialogue: 99,0:03:04.78,0:03:07.79,Main,Rimuru,0,0,0,,So everything's still \Ngoing to plan, technically.
+Dialogue: 99,0:03:07.79,0:03:10.55,Main,Rimuru,0,0,0,,In that case, I'm going to \Ngo take care of something.
+Dialogue: 99,0:03:10.55,0:03:13.26,Main,Rimuru,0,0,0,,Keep monitoring Paulo for me, all right?
+Dialogue: 99,0:03:13.26,0:03:14.18,Main,Soei,0,0,0,,Of course.
+Dialogue: 99,0:03:24.00,0:03:27.26,Main,Rimuru,0,0,0,,{\i1}I was right to sneak in a body double.
+Dialogue: 99,0:03:27.26,0:03:28.07,Main,Rimuru,0,0,0,,{\i1}Okay!
+Dialogue: 99,0:03:34.61,0:03:36.80,Main,Rimuru,0,0,0,,{\i1}Right, so Princess Zenobia's room is...
+Dialogue: 99,0:03:45.70,0:03:47.56,Main,Rimuru,0,0,0,,{\i1}Hmm, she's not here...
+Dialogue: 99,0:03:47.87,0:03:50.31,Main,Rimuru,0,0,0,,{\i1}Wonder if she's eating, \Nor maybe in the bath?
+Dialogue: 99,0:03:50.31,0:03:52.48,Main,Rimuru,0,0,0,,{\i1}Nice timing!
+Dialogue: 99,0:04:01.65,0:04:02.91,Main,Ranga,0,0,0,,Master!
+Dialogue: 99,0:04:02.91,0:04:04.82,Main,Ranga,0,0,0,,No suspicious individuals approached!
+Dialogue: 99,0:04:04.82,0:04:07.79,Main,Rimuru,0,0,0,,Okay... Good job keeping guard.
+Dialogue: 99,0:04:13.93,0:04:15.43,Main,Barack,0,0,0,,You know...
+Dialogue: 99,0:04:16.74,0:04:20.18,Main,Barack,0,0,0,,I can still see that court \Nphysician's pissed expression.
+Dialogue: 99,0:04:20.18,0:04:22.24,Main,Chiffon,0,0,0,,Now that the princess is cured,
+Dialogue: 99,0:04:22.24,0:04:24.35,Main,Chiffon,0,0,0,,his moment of glory is over.
+Dialogue: 99,0:04:24.35,0:04:25.97,Main,Servant,0,0,0,,Boss! Boss!
+Dialogue: 99,0:04:26.37,0:04:28.13,Main,Barack,0,0,0,,What's all the yelling?
+Dialogue: 99,0:04:28.13,0:04:29.88,Main,Servant,0,0,0,,R-Reporting!
+Dialogue: 99,0:04:29.88,0:04:32.99,Main,Servant,0,0,0,,Prince Aslan is at the front door!
+Dialogue: 99,0:04:32.99,0:04:34.18,Main,Chiffon,0,0,0,,At this hour?
+Dialogue: 99,0:04:36.37,0:04:39.48,Main,Barack,0,0,0,,It must be about Rimuru.
+Dialogue: 99,0:04:39.82,0:04:40.87,Main,Rimuru,0,0,0,,Huh?
+Dialogue: 99,0:04:40.87,0:04:42.04,Main,Chiffon,0,0,0,,I see.
+Dialogue: 99,0:04:42.04,0:04:46.03,Main,Chiffon,0,0,0,,Perhaps he's here to thank Great Rimuru \Nfor curing the princess.
+Dialogue: 99,0:04:46.03,0:04:50.49,Main,Barack,0,0,0,,He wouldn't visit the home of a member \Nof the opposing faction otherwise.
+Dialogue: 99,0:04:50.49,0:04:52.50,Main,Barack,0,0,0,,I'll let him in. Is that all right?
+Dialogue: 99,0:04:55.88,0:04:58.51,Main,Aslan,0,0,0,,Sorry to drop in so late at night.
+Dialogue: 99,0:04:58.94,0:05:01.46,Main,Barack,0,0,0,,It's been a long time, Prince Aslan.
+Dialogue: 99,0:05:01.46,0:05:03.69,Main,Barack,0,0,0,,I presume your sword skills remain sharp?
+Dialogue: 99,0:05:03.69,0:05:04.42,Main,Aslan,0,0,0,,Hah!
+Dialogue: 99,0:05:04.42,0:05:08.02,Main,Aslan,0,0,0,,Don't talk down to me \Njust because you taught me once!
+Dialogue: 99,0:05:08.90,0:05:10.61,Main,Aslan,0,0,0,,You're Rimuru, right?
+Dialogue: 99,0:05:10.61,0:05:12.91,Main,Aslan,0,0,0,,You have my thanks for saving my sister.
+Dialogue: 99,0:05:15.74,0:05:19.77,Main,Aslan,0,0,0,,The three of us siblings \Ngot along well at one time.
+Dialogue: 99,0:05:19.77,0:05:24.09,Main,Aslan,0,0,0,,I intended to assist our brother as minister \Nof the military when he became king.
+Dialogue: 99,0:05:24.69,0:05:25.53,Main,Aslan,0,0,0,,But then...
+Dialogue: 99,0:05:27.45,0:05:31.66,Main,Aslan,0,0,0,,My brother, Crown Prince Souther, changed.
+Dialogue: 99,0:05:33.28,0:05:36.30,Main,Aslan,0,0,0,,Zenobia fell ill three years ago.
+Dialogue: 99,0:05:36.30,0:05:38.61,Main,Aslan,0,0,0,,Her condition only continued to worsen,
+Dialogue: 99,0:05:38.61,0:05:40.83,Main,Aslan,0,0,0,,and in the end, she even lost her eyesight.
+Dialogue: 99,0:05:41.68,0:05:43.57,Main,Aslan,0,0,0,,My brother and I were so anxious,
+Dialogue: 99,0:05:43.57,0:05:46.14,Main,Aslan,0,0,0,,but Gustav said there was \Nnothing we could do.
+Dialogue: 99,0:05:47.43,0:05:51.64,Main,Aslan,0,0,0,,Had it truly been an illness, \NI might have considered it fate.
+Dialogue: 99,0:05:52.00,0:05:53.89,Main,Barack,0,0,0,,You believe it wasn't?
+Dialogue: 99,0:05:54.67,0:05:58.91,Main,Aslan,0,0,0,,Barack, have you met with the king recently?
+Dialogue: 99,0:05:58.91,0:06:01.56,Main,Barack,0,0,0,,No, I haven't.
+Dialogue: 99,0:06:01.56,0:06:03.36,Main,Rimuru,0,0,0,,What's this about?
+Dialogue: 99,0:06:03.36,0:06:06.97,Main,Chiffon,0,0,0,,We've kept it concealed \Nto ensure other countries don't find out,
+Dialogue: 99,0:06:06.97,0:06:10.34,Main,Chiffon,0,0,0,,but our king, Tedron, \Nis also bedridden due to illness.
+Dialogue: 99,0:06:10.34,0:06:12.82,Main,Aslan,0,0,0,,Only Gustav is allowed to see him.
+Dialogue: 99,0:06:12.82,0:06:13.97,Main,Aslan,0,0,0,,Isn't that ridiculous?
+Dialogue: 99,0:06:13.97,0:06:17.17,Main,Aslan,0,0,0,,I'm his son, and I can't even see him!
+Dialogue: 99,0:06:17.54,0:06:19.74,Main,Barack,0,0,0,,When you put it that way...
+Dialogue: 99,0:06:20.08,0:06:22.40,Main,Barack,0,0,0,,Wait, come to think of it,
+Dialogue: 99,0:06:22.40,0:06:25.50,Main,Barack,0,0,0,,why did I never find it strange \Nthat I wasn't allowed to see the king?
+Dialogue: 99,0:06:25.93,0:06:27.18,Main,Aslan,0,0,0,,That's just it.
+Dialogue: 99,0:06:27.18,0:06:31.27,Main,Aslan,0,0,0,,The fact that senior statesmen like \Nyourselves didn't even find it unnatural
+Dialogue: 99,0:06:31.27,0:06:34.30,Main,Aslan,0,0,0,,is proof that this nation \Nis in its terminal stage.
+Dialogue: 99,0:06:35.89,0:06:38.46,Main,Aslan,0,0,0,,Are you wondering \Nwhy no one told you before now?
+Dialogue: 99,0:06:38.46,0:06:40.32,Main,Aslan,0,0,0,,Well, that's simple.
+Dialogue: 99,0:06:40.90,0:06:42.52,Main,Aslan,0,0,0,,Because it wasn't just Zenobia.
+Dialogue: 99,0:06:42.52,0:06:44.90,Main,Aslan,0,0,0,,My brother, a man worthy of admiration,
+Dialogue: 99,0:06:44.90,0:06:46.82,Main,Aslan,0,0,0,,is under Gustav's control, as well.
+Dialogue: 99,0:06:46.82,0:06:47.79,Main,Barack,0,0,0,,Wha...
+Dialogue: 99,0:06:47.79,0:06:51.63,Main,Barack,0,0,0,,You may be a prince, \Nbut I cannot overlook that statement!
+Dialogue: 99,0:06:51.63,0:06:55.83,Main,Chiffon,0,0,0,,Do you believe Crown Prince \NSouther is behind all this?
+Dialogue: 99,0:06:56.48,0:06:58.33,Main,Aslan,0,0,0,,Just think about it.
+Dialogue: 99,0:06:58.99,0:07:00.74,Main,Aslan,0,0,0,,It was three years ago
+Dialogue: 99,0:07:00.74,0:07:04.48,Main,Aslan,0,0,0,,when my sickly brother suddenly became \Nso strong as to be unrecognizable.
+Dialogue: 99,0:07:04.84,0:07:07.34,Main,Aslan,0,0,0,,Do you really think there's no connection?
+Dialogue: 99,0:07:08.03,0:07:09.60,Main,Rimuru,0,0,0,,{\i1}Three years ago...
+Dialogue: 99,0:07:09.60,0:07:13.10,Main,Rimuru,0,0,0,,{\i1}Around the same time Zenobia fell ill, then?
+Dialogue: 99,0:07:13.53,0:07:15.06,Main,Aslan,0,0,0,,No need to feel ashamed.
+Dialogue: 99,0:07:15.06,0:07:18.17,Main,Aslan,0,0,0,,That's just what you two \Nwere fooled into believing...
+Dialogue: 99,0:07:18.17,0:07:20.10,Main,Aslan,0,0,0,,through the work of my brother's Charm.
+Dialogue: 99,0:07:20.57,0:07:22.86,Main,Chiffon,0,0,0,,Charm? You can't mean...
+Dialogue: 99,0:07:23.13,0:07:24.34,Main,Aslan,0,0,0,,Exactly.
+Dialogue: 99,0:07:24.34,0:07:26.20,Main,Aslan,0,0,0,,The technique used by vampires.
+Dialogue: 99,0:07:27.07,0:07:30.13,Main,Aslan,0,0,0,,A friend of mine from Lubelius \Ntaught me all about vampires,
+Dialogue: 99,0:07:30.13,0:07:31.83,Main,Aslan,0,0,0,,and he has all of their unique traits.
+Dialogue: 99,0:07:32.33,0:07:37.26,Main,Barack,0,0,0,,But Crown Prince Souther \Nhas no problem being in direct sunlight.
+Dialogue: 99,0:07:37.26,0:07:41.38,Main,Aslan,0,0,0,,Higher-ranking vampires \Naren't harmed by sunlight, apparently.
+Dialogue: 99,0:07:41.38,0:07:44.32,Main,Barack,0,0,0,,Then you believe Court \NPhysician Gustav is a vampire,
+Dialogue: 99,0:07:44.32,0:07:47.51,Main,Barack,0,0,0,,and he made Crown Prince Souther \Nhis underling and now controls him?
+Dialogue: 99,0:07:47.51,0:07:48.51,Main,Aslan,0,0,0,,No,
+Dialogue: 99,0:07:48.51,0:07:54.60,Main,Aslan,0,0,0,,I believe my brother was given Zeinblood \Nand reborn as a high-ranking vampire.
+Dialogue: 99,0:07:55.16,0:07:56.60,Main,Rimuru,0,0,0,,Zeinblood?
+Dialogue: 99,0:07:57.32,0:07:59.74,Main,Aslan,0,0,0,,My old friend, Carl,
+Dialogue: 99,0:07:59.74,0:08:03.75,Main,Aslan,0,0,0,,suspects this whole thing isn't \Nabout some kingdom's struggle for succession,
+Dialogue: 99,0:08:04.10,0:08:09.86,Main,Aslan,0,0,0,,but that it's a plot by Demon Lord Valentine \Nto sabotage humanity's zone of defense.
+Dialogue: 99,0:08:10.52,0:08:11.49,Main,Chiffon,0,0,0,,A Demon Lord?
+Dialogue: 99,0:08:13.70,0:08:16.40,Main,Rimuru,0,0,0,,{\i1}This is turning into something big.
+Dialogue: 99,0:08:16.40,0:08:18.74,Main,Rimuru,0,0,0,,{\i1}I'd rather not go up against a Demon Lord...
+Dialogue: 99,0:08:23.65,0:08:27.76,Main,Barack,0,0,0,,I can't believe even I was being Charmed!
+Dialogue: 99,0:08:28.06,0:08:31.01,Main,Aslan,0,0,0,,Wow, Violent Break, eh? Impressive.
+Dialogue: 99,0:08:31.51,0:08:32.59,Italics,Rimuru,0,0,0,,An Art?
+Dialogue: 99,0:08:32.59,0:08:33.56,Main,Great Sage,0,0,0,,{\an8\i1}Yes.
+Dialogue: 99,0:08:33.56,0:08:36.30,Main,Great Sage,0,0,0,,{\an8\i1}It appears to be an Art \Nthat discovers and eliminates
+Dialogue: 99,0:08:36.30,0:08:39.27,Main,Great Sage,0,0,0,,{\an8\i1}foreign contaminants \Nby surrounding them with one's aura.
+Dialogue: 99,0:08:41.26,0:08:46.03,Main,Barack,0,0,0,,Please forgive this fool for falling so \Neasily into the hands of an evil being.
+Dialogue: 99,0:08:46.67,0:08:47.78,Main,Chiffon,0,0,0,,Dear...
+Dialogue: 99,0:08:48.54,0:08:51.61,Main,Barack,0,0,0,,Chiffon, take my hand.
+Dialogue: 99,0:08:57.30,0:09:01.86,Main,Chiffon,0,0,0,,So you couldn't tell us before \Nbecause we were under his Charm?
+Dialogue: 99,0:09:01.86,0:09:04.04,Main,Barack,0,0,0,,I do wish you had told us earlier.
+Dialogue: 99,0:09:04.46,0:09:07.08,Main,Aslan,0,0,0,,I couldn't until I had proof.
+Dialogue: 99,0:09:07.08,0:09:09.22,Main,Barack,0,0,0,,Then you have conclusive proof now?
+Dialogue: 99,0:09:09.69,0:09:12.55,Main,Aslan,0,0,0,,Carl has apprehended \Nthe merchant who, evidently,
+Dialogue: 99,0:09:12.55,0:09:14.08,Main,Aslan,0,0,0,,sold Zeinblood to Gustav.
+Dialogue: 99,0:09:14.48,0:09:15.81,Main,Aslan,0,0,0,,With his testimony...
+Dialogue: 99,0:09:17.98,0:09:20.67,Main,Aslan,0,0,0,,Rimuru, thank you again.
+Dialogue: 99,0:09:21.12,0:09:25.52,Main,Aslan,0,0,0,,With your medicine, \NZenobia should escape becoming a vampire.
+Dialogue: 99,0:09:25.78,0:09:28.77,Main,Barack,0,0,0,,So the princess didn't turn \Ninto a vampire, at least?
+Dialogue: 99,0:09:29.37,0:09:33.64,Main,Barack,0,0,0,,Crown Prince Souther always \Ndid adore his baby sister.
+Dialogue: 99,0:09:33.64,0:09:35.48,Main,Aslan,0,0,0,,That's what I want to believe.
+Dialogue: 99,0:09:35.48,0:09:39.73,Main,Aslan,0,0,0,,In any case, our first priority is \Nto take out that traitor Gustav.
+Dialogue: 99,0:09:39.73,0:09:44.54,Main,Barack,0,0,0,,I, Barack, am eager to lend my strength, \Nmeager though it may be.
+Dialogue: 99,0:09:45.18,0:09:46.57,Main,Aslan,0,0,0,,I expect nothing less.
+Dialogue: 99,0:09:46.92,0:09:49.30,Main,Aslan,0,0,0,,We'll march on the palace \Nas soon as preparations are complete.
+Dialogue: 99,0:09:49.62,0:09:52.38,Main,Aslan,0,0,0,,We will strike down Gustav \Nand rescue Zenobia.
+Dialogue: 99,0:10:01.66,0:10:03.44,Main,Rimuru,0,0,0,,{\i1}What is this chill I feel?!
+Dialogue: 99,0:10:03.90,0:10:04.62,Main,Great Sage,0,0,0,,{\an8\i1}Notice.
+Dialogue: 99,0:10:04.62,0:10:06.90,Main,Great Sage,0,0,0,,{\an8\i1}You are reacting to an \Noverwhelming amount of energy.
+Dialogue: 99,0:10:07.62,0:10:09.30,Main,Great Sage,0,0,0,,{\an8\i1}It is less than that of Charybdis,
+Dialogue: 99,0:10:09.30,0:10:11.67,Main,Great Sage,0,0,0,,{\an8\i1}but comparable to that of the Orc Disaster.
+Dialogue: 99,0:10:11.67,0:10:14.34,Main,Great Sage,0,0,0,,{\an8\i1}It is best to avoid fighting it alone.
+Dialogue: 99,0:10:14.34,0:10:16.33,Main,Rimuru,0,0,0,,{\i1}Can we look into it a bit?
+Dialogue: 99,0:10:16.33,0:10:17.22,Main,Great Sage,0,0,0,,{\an8\i1}Notice.
+Dialogue: 99,0:10:17.22,0:10:19.66,Main,Great Sage,0,0,0,,{\an8\i1}If you attempt to use Appraisal here,
+Dialogue: 99,0:10:19.66,0:10:23.29,Main,Great Sage,0,0,0,,{\an8\i1}there is a greater than 80% chance \Nyour presence will be discovered.
+Dialogue: 99,0:10:23.29,0:10:24.29,Main,Great Sage,0,0,0,,{\an8\i1}Proceed?
+Dialogue: 99,0:10:24.29,0:10:26.20,Main,Rimuru,0,0,0,,{\i1}No, obviously!
+Dialogue: 99,0:10:26.79,0:10:28.46,Main,Rimuru,0,0,0,,{\i1}Quietly...
+Dialogue: 99,0:10:28.90,0:10:31.94,Main,Rimuru,0,0,0,,{\i1}Quietly... Quietly...
+Dialogue: 99,0:10:31.94,0:10:33.08,Main,Rimuru,0,0,0,,{\i1}Sneak, sneak, sneak!
+Dialogue: 99,0:10:32.62,0:10:33.46,Main,Souther,0,0,0,,{\an8}Oh, Zenobia!
+Dialogue: 99,0:10:34.49,0:10:38.87,Main,Souther,0,0,0,,Aslan was making you suffer so, \Nand I could do nothing!
+Dialogue: 99,0:10:38.87,0:10:40.95,Main,Souther,0,0,0,,Please forgive your useless big brother.
+Dialogue: 99,0:10:41.53,0:10:43.67,Main,Zenobia,0,0,0,,No, Elder Brother.
+Dialogue: 99,0:10:43.67,0:10:46.48,Main,Zenobia,0,0,0,,You have done nothing wrong.
+Dialogue: 99,0:10:46.98,0:10:49.73,Main,Rimuru,0,0,0,,{\i1}Elder Brother? So that's Souther?
+Dialogue: 99,0:10:50.08,0:10:53.32,Main,Zenobia,0,0,0,,And we can't be certain \NBrother Aslan is to blame...
+Dialogue: 99,0:10:53.32,0:10:56.61,Main,Souther,0,0,0,,No, it's obvious that he is!
+Dialogue: 99,0:10:56.61,0:10:59.75,Main,Souther,0,0,0,,Gustav told me that he got \Nthe guild on his side
+Dialogue: 99,0:10:59.75,0:11:02.24,Main,Souther,0,0,0,,to stop your medicine \Nfrom entering the kingdom!
+Dialogue: 99,0:11:03.05,0:11:04.74,Main,Souther,0,0,0,,You don't need to worry about a thing.
+Dialogue: 99,0:11:05.17,0:11:07.34,Main,Souther,0,0,0,,Just get some rest for today.
+Dialogue: 99,0:11:07.68,0:11:10.25,Main,Zenobia,0,0,0,,All right. I apologize for worrying you.
+Dialogue: 99,0:11:10.25,0:11:12.34,Main,Souther,0,0,0,,Not at all.
+Dialogue: 99,0:11:12.34,0:11:15.01,Italics,Rimuru,0,0,0,,This doesn't look like what I'd heard...
+Dialogue: 99,0:11:24.04,0:11:27.21,Italics,Rimuru,0,0,0,,So he was suppressing his \Naura in front of his sister?
+Dialogue: 99,0:11:30.44,0:11:33.27,Main,Souther,0,0,0,,Now that Zenobia has recovered, \Nwe needn't hold back.
+Dialogue: 99,0:11:33.27,0:11:36.47,Main,Souther,0,0,0,,Get rid of Aslan and all \Nthose who support him.
+Dialogue: 99,0:11:36.47,0:11:37.13,Main,Subordinate,0,0,0,,Yes, Highness.
+Dialogue: 99,0:11:38.54,0:11:42.38,Main,Rimuru,0,0,0,,{\i1}It's all-out war between the Aslan faction \Nand the Souther faction?
+Dialogue: 99,0:11:42.38,0:11:45.90,Main,Rimuru,0,0,0,,{\i1}Isn't Souther the one who's \Nbeen making Zenobia suffer?
+Dialogue: 99,0:11:45.90,0:11:47.92,Main,Zenobia,0,0,0,,And who might you be?
+Dialogue: 99,0:11:48.15,0:11:49.21,Main,Rimuru,0,0,0,,Huh?!
+Dialogue: 99,0:11:53.06,0:11:55.76,Main,Zenobia,0,0,0,,Oh, are you the one \Nwho visited me earlier today?
+Dialogue: 99,0:11:55.76,0:11:56.55,Main,Zenobia,0,0,0,,Was it... Great Rimu—
+Dialogue: 99,0:11:56.55,0:11:57.60,Main,Rimuru,0,0,0,,No!
+Dialogue: 99,0:11:58.00,0:12:00.73,Main,Zenobia,0,0,0,,Oh? Then what is your name?
+Dialogue: 99,0:12:00.73,0:12:01.51,Main,Rimuru,0,0,0,,Huh?!
+Dialogue: 99,0:12:01.83,0:12:05.27,Main,Rimuru,0,0,0,,Uh, it's... Satoru.
+Dialogue: 99,0:12:05.71,0:12:06.74,Main,Zenobia,0,0,0,,Oh, really?
+Dialogue: 99,0:12:06.74,0:12:08.98,Main,Zenobia,0,0,0,,Your name is Satoru?
+Dialogue: 99,0:12:08.98,0:12:10.20,Main,Rimuru,0,0,0,,Y-Yes.
+Dialogue: 99,0:12:12.40,0:12:14.26,Main,Rimuru,0,0,0,,{\i1}She doesn't believe me?
+Dialogue: 99,0:12:14.26,0:12:15.22,Main,Rimuru,0,0,0,,{\i1}All right, then...
+Dialogue: 99,0:12:16.92,0:12:20.03,Main,Zenobia,0,0,0,,My, you look adorable in that form, too!
+Dialogue: 99,0:12:20.03,0:12:21.38,Main,Rimuru,0,0,0,,Huh?!
+Dialogue: 99,0:12:21.38,0:12:23.59,Main,Rimuru,0,0,0,,Um, I'm a slime, you see...
+Dialogue: 99,0:12:23.59,0:12:26.40,Main,Rimuru,0,0,0,,And I, uh, don't know anything \Nabout this Rimuru person...
+Dialogue: 99,0:12:26.40,0:12:29.11,Main,Zenobia,0,0,0,,You seem like such a kind, old gentleman.
+Dialogue: 99,0:12:29.11,0:12:31.19,Main,Zenobia,0,0,0,,I'll leave it at that.
+Dialogue: 99,0:12:31.19,0:12:33.78,Main,Zenobia,0,0,0,,In return, would you listen to my wish?
+Dialogue: 99,0:12:33.78,0:12:36.10,Main,Rimuru,0,0,0,,{\i1}I don't get why she has to \Ncall me "old," but...
+Dialogue: 99,0:12:36.10,0:12:37.97,Main,Rimuru,0,0,0,,Your wish? What is it?
+Dialogue: 99,0:12:38.98,0:12:42.61,Main,Zenobia,0,0,0,,I lost my eyesight, \Nbut in its place,
+Dialogue: 99,0:12:42.61,0:12:45.97,Main,Zenobia,0,0,0,,I gained the power to see \Nthe shapes of people's souls.
+Dialogue: 99,0:12:46.48,0:12:49.57,Main,Zenobia,0,0,0,,Elder Brother Souther and Brother Aslan
+Dialogue: 99,0:12:49.57,0:12:51.84,Main,Zenobia,0,0,0,,are like young boys crying out in anguish.
+Dialogue: 99,0:12:52.52,0:12:54.69,Main,Zenobia,0,0,0,,They're both very kind men.
+Dialogue: 99,0:12:55.52,0:12:56.96,Main,Rimuru,0,0,0,,Are they?
+Dialogue: 99,0:12:56.96,0:12:58.34,Main,Rimuru,0,0,0,,{\i1}If that's true,
+Dialogue: 99,0:12:58.34,0:13:01.05,Main,Rimuru,0,0,0,,{\i1}it's hard to believe either of them \Nis the bad guy here.
+Dialogue: 99,0:13:01.05,0:13:02.53,Main,Zenobia,0,0,0,,Compared to them,
+Dialogue: 99,0:13:02.95,0:13:05.29,Main,Zenobia,0,0,0,,Court Physician Gustav is terrifying.
+Dialogue: 99,0:13:05.67,0:13:09.10,Main,Zenobia,0,0,0,,Like a muddy, faint purple darkness.
+Dialogue: 99,0:13:09.45,0:13:10.23,Main,Great Sage,0,0,0,,{\an8\i1}Notice.
+Dialogue: 99,0:13:10.23,0:13:13.70,Main,Great Sage,0,0,0,,{\an8\i1}Her power is the unique skill Wisher.
+Dialogue: 99,0:13:13.70,0:13:17.54,Main,Great Sage,0,0,0,,{\an8\i1}It allows her to see the shapes of souls, \Nor in other words, people's true nature.
+Dialogue: 99,0:13:17.78,0:13:18.56,Main,Rimuru,0,0,0,,{\i1}Huh...
+Dialogue: 99,0:13:18.56,0:13:20.28,Main,Rimuru,0,0,0,,{\i1}So when she said "old gentleman,"
+Dialogue: 99,0:13:20.28,0:13:23.45,Main,Rimuru,0,0,0,,{\i1}it was because she saw what \NI looked like in my previous life?
+Dialogue: 99,0:13:23.45,0:13:24.55,Main,Rimuru,0,0,0,,Then, shouldn't you...
+Dialogue: 99,0:13:24.55,0:13:26.43,Main,Zenobia,0,0,0,,I can't.
+Dialogue: 99,0:13:26.43,0:13:30.56,Main,Zenobia,0,0,0,,If I said such a thing, \Nit would put my brothers in danger.
+Dialogue: 99,0:13:30.90,0:13:32.17,Main,Rimuru,0,0,0,,You mean...
+Dialogue: 99,0:13:32.90,0:13:34.38,Main,Zenobia,0,0,0,,My father, the king,
+Dialogue: 99,0:13:34.38,0:13:38.44,Main,Zenobia,0,0,0,,has not come to visit me \Nonce since I fell ill.
+Dialogue: 99,0:13:38.95,0:13:43.65,Main,Zenobia,0,0,0,,He has never cared \Nfor the well-being of anyone but himself.
+Dialogue: 99,0:13:43.65,0:13:47.70,Main,Zenobia,0,0,0,,And Court Physician Gustav \Nis my father's trusted friend.
+Dialogue: 99,0:13:48.02,0:13:51.46,Main,Rimuru,0,0,0,,So you think Gustav \Nis acting on the king's orders?
+Dialogue: 99,0:13:51.93,0:13:52.77,Main,Zenobia,0,0,0,,Yes.
+Dialogue: 99,0:13:53.77,0:13:56.96,Main,Zenobia,0,0,0,,Hide! And conceal your presence!
+Dialogue: 99,0:13:56.96,0:13:59.42,Main,Rimuru,0,0,0,,Huh? O-Okay!
+Dialogue: 99,0:14:13.78,0:14:14.88,Main,Great Sage,0,0,0,,{\an8\i1}Notice.
+Dialogue: 99,0:14:14.88,0:14:17.18,Main,Great Sage,0,0,0,,{\an8\i1}This is illusion magic, Sleep Down.
+Dialogue: 99,0:14:17.18,0:14:19.23,Main,Great Sage,0,0,0,,{\an8\i1}It only puts the target to sleep,
+Dialogue: 99,0:14:19.23,0:14:20.97,Main,Great Sage,0,0,0,,{\an8\i1}so there appears to be no intent to kill.
+Dialogue: 99,0:14:23.55,0:14:26.32,Main,Gustav,0,0,0,,Her full recovery now would be premature.
+Dialogue: 99,0:14:26.74,0:14:30.75,Main,Gustav,0,0,0,,For his sake, as well, \NI must further refine her soul.
+Dialogue: 99,0:14:32.24,0:14:33.75,Main,Zenobia,0,0,0,,{\i1}Don't!
+Dialogue: 99,0:14:32.96,0:14:33.75,Alt,Rimuru,0,0,0,,Eh?!
+Dialogue: 99,0:14:33.99,0:14:36.58,Main,Gustav,0,0,0,,Hm? Did something just...
+Dialogue: 99,0:14:37.20,0:14:38.74,Main,Gustav,0,0,0,,No, I must have imagined it.
+Dialogue: 99,0:14:39.02,0:14:41.03,Main,Rimuru,0,0,0,,{\i1}He picked up on my presence?
+Dialogue: 99,0:14:41.03,0:14:43.97,Main,Rimuru,0,0,0,,{\i1}This Gustav guy might be \Nstronger than I thought.
+Dialogue: 99,0:14:43.97,0:14:45.46,Main,Zenobia,0,0,0,,{\i1}He is.
+Dialogue: 99,0:14:45.81,0:14:50.28,Main,Zenobia,0,0,0,,{\i1}And Elder Brother's strength \Nwas likely given to him by this man.
+Dialogue: 99,0:14:50.28,0:14:53.02,Main,Rimuru,0,0,0,,{\i1}So Aslan's guess was right?
+Dialogue: 99,0:14:53.29,0:14:57.52,Main,Zenobia,0,0,0,,{\i1}Which is why I want you \Nto save my brothers from him.
+Dialogue: 99,0:14:58.00,0:14:59.59,Main,Rimuru,0,0,0,,{\i1}That's asking a lot.
+Dialogue: 99,0:14:59.59,0:15:02.13,Main,Rimuru,0,0,0,,{\i1}I don't think I'm obligated to go that far.
+Dialogue: 99,0:15:06.88,0:15:08.67,Main,Rimuru,0,0,0,,{\i1}Are these images...
+Dialogue: 99,0:15:13.02,0:15:14.35,Main,Rimuru,0,0,0,,{\i1}Zenobia's...
+Dialogue: 99,0:15:17.86,0:15:19.31,Main,Rimuru,0,0,0,,{\i1}I can't do that.
+Dialogue: 99,0:15:19.31,0:15:20.29,Main,Zenobia,0,0,0,,{\i1}I see...
+Dialogue: 99,0:15:20.29,0:15:24.17,Main,Rimuru,0,0,0,,{\i1}If I'm saving anyone, \Nit's gotta include you, too!
+Dialogue: 99,0:15:24.57,0:15:25.72,Main,Zenobia,0,0,0,,{\i1}Oh!
+Dialogue: 99,0:15:25.72,0:15:27.93,Main,Rimuru,0,0,0,,{\i1}I promise I'll do all I can.
+Dialogue: 99,0:15:28.80,0:15:31.97,Main,Zenobia,0,0,0,,{\i1}You truly are a kind, old gentleman.
+Dialogue: 99,0:15:38.48,0:15:42.19,Main,Gustav,0,0,0,,I'll get that little girl, as well... \Nand make a living sacrifice of her.
+Dialogue: 99,0:15:46.24,0:15:47.48,Main,Rimuru,0,0,0,,{\i1}Little girl?
+Dialogue: 99,0:15:47.48,0:15:49.40,Main,Rimuru,0,0,0,,{\i1}Wait, does he mean me?
+Dialogue: 99,0:15:52.48,0:15:55.65,Main,Benimaru,0,0,0,,And what does this Gustav get out of
+Dialogue: 99,0:15:55.66,0:15:58.29,Main,Benimaru,0,0,0,,making Aslan and Souther fight each other?
+Dialogue: 99,0:15:58.29,0:16:02.89,Main,Rimuru,0,0,0,,Princess Zenobia seems to think \Nhe's under orders from the king...
+Dialogue: 99,0:16:03.26,0:16:06.29,Main,Rimuru,0,0,0,,But what's important is stopping \Nthe battle between the princes.
+Dialogue: 99,0:16:06.90,0:16:08.80,Main,Benimaru,0,0,0,,So when do we make our move?
+Dialogue: 99,0:16:09.48,0:16:10.80,Main,Rimuru,0,0,0,,Good question...
+Dialogue: 99,0:16:10.79,0:16:11.82,Main,Great Sage,0,0,0,,{\an8\i1}Notice.
+Dialogue: 99,0:16:11.82,0:16:14.20,Main,Great Sage,0,0,0,,{\an8\i1}I predict that something \Nwill happen tomorrow.
+Dialogue: 99,0:16:14.20,0:16:16.06,Main,Rimuru,0,0,0,,{\i1}Tomorrow? That soon?
+Dialogue: 99,0:16:16.06,0:16:16.83,Main,Great Sage,0,0,0,,{\an8\i1}Yes.
+Dialogue: 99,0:16:16.83,0:16:20.54,Main,Great Sage,0,0,0,,{\an8\i1}The individual named Gustav placed \Na curse on Princess Zenobia.
+Dialogue: 99,0:16:20.54,0:16:22.93,Main,Great Sage,0,0,0,,{\an8\i1}He intends to blame her \Nresulting poor health...
+Dialogue: 99,0:16:22.94,0:16:25.57,Main,Rimuru,0,0,0,,{\i1}...on me, huh?
+Dialogue: 99,0:16:25.10,0:16:25.57,Main,Great Sage,0,0,0,,{\an8\i1}Yes.
+Dialogue: 99,0:16:25.86,0:16:28.27,Main,Great Sage,0,0,0,,{\an8\i1}After that, even if the true \Nculprit is brought forward,
+Dialogue: 99,0:16:28.27,0:16:31.69,Main,Great Sage,0,0,0,,{\an8\i1}he will likely cook up a bogus \Nliability issue against Marquis Amadi.
+Dialogue: 99,0:16:31.69,0:16:34.81,Main,Rimuru,0,0,0,,{\i1}And when the Aslan faction \Nreacts in opposition to that,
+Dialogue: 99,0:16:34.81,0:16:39.58,Main,Rimuru,0,0,0,,{\i1}the Souther faction will be ready \Nand waiting to round them up.
+Dialogue: 99,0:16:39.96,0:16:41.30,Main,Rimuru,0,0,0,,Tomorrow.
+Dialogue: 99,0:16:41.30,0:16:44.58,Main,Rimuru,0,0,0,,Benimaru, I want you to stop \NPrince Aslan from making a move.
+Dialogue: 99,0:16:45.17,0:16:46.09,Main,Benimaru,0,0,0,,Leave it to me.
+Dialogue: 99,0:16:46.09,0:16:49.50,Main,Rimuru,0,0,0,,Soei, I want you to keep \Nan eye on Barack-san.
+Dialogue: 99,0:16:49.50,0:16:53.90,Main,Rimuru,0,0,0,,I hope he'll follow my advice, \Nbut if he doesn't, stop him by force.
+Dialogue: 99,0:16:53.90,0:16:54.68,Main,Soei,0,0,0,,Understood.
+Dialogue: 99,0:16:55.37,0:16:58.00,Main,Rimuru,0,0,0,,Ranga, you guard Marquis Amadi's household.
+Dialogue: 99,0:16:58.00,0:17:01.43,Main,Rimuru,0,0,0,,Make sure his wife and everyone \Nelse living there are safe from harm.
+Dialogue: 99,0:17:01.44,0:17:04.02,Main,Ranga,0,0,0,,Got it! Leave it to me!
+Dialogue: 99,0:17:04.02,0:17:06.50,Main,Benimaru,0,0,0,,And what will you do, Great Rimuru?
+Dialogue: 99,0:17:06.50,0:17:07.32,Main,Rimuru,0,0,0,,Me?
+Dialogue: 99,0:17:08.15,0:17:10.07,Main,Rimuru,0,0,0,,{\t(1140,0,\c&H000000&,\3c&H000000&,\4c&H000000&)}I've got some business to attend to.
+Dialogue: 99,0:17:14.06,0:17:15.58,Main,Luminous,0,0,0,,What's going on?
+Dialogue: 99,0:17:16.27,0:17:19.46,Main,Luminous,0,0,0,,Of all people, how did \Nthat one get involved in this?
+Dialogue: 99,0:17:19.95,0:17:21.70,Main,Luminous,0,0,0,,What a headache.
+Dialogue: 99,0:17:21.70,0:17:25.78,Main,Luminous,0,0,0,,Leaving things alone to assure nothing \Nunexpected happens might be wise,
+Dialogue: 99,0:17:25.78,0:17:30.97,Main,Luminous,0,0,0,,but the very fact that I've come \Nthis far might be the key to all this.
+Dialogue: 99,0:17:32.17,0:17:34.17,Main,Luminous,0,0,0,,I suppose I'll keep an eye on things...
+Dialogue: 99,0:17:34.63,0:17:37.53,Main,Luminous,0,0,0,,but if anyone tries \Nto place the blame on us,
+Dialogue: 99,0:17:37.53,0:17:40.98,Main,Luminous,0,0,0,,depending on where things stand, \NI'll see that they're punished.
+Dialogue: 99,0:17:44.74,0:17:47.25,Main,Barack,0,0,0,,Court Physician, \Nwhat is the meaning of this?!
+Dialogue: 99,0:17:47.73,0:17:51.11,Main,Gustav,0,0,0,,The strange medicine this girl brought here
+Dialogue: 99,0:17:51.11,0:17:53.57,Main,Gustav,0,0,0,,is the reason our princess is still asleep!
+Dialogue: 99,0:17:53.80,0:17:55.37,Main,Gustav,0,0,0,,Oh, how heartbreaking it is!
+Dialogue: 99,0:17:55.62,0:17:59.12,Main,Gustav,0,0,0,,{\fad(0,980)}How do you intend to take \Nresponsibility for this?!
+Dialogue: 99,0:18:07.54,0:18:08.02,Main,Rimuru,0,0,0,,Okay.
+Dialogue: 99,0:18:09.14,0:18:11.86,Main,Rimuru,0,0,0,,Now I have an alibi.
+Dialogue: 99,0:18:15.18,0:18:16.92,Main,Rimuru,0,0,0,,Goodnight.
+Dialogue: 99,0:18:19.89,0:18:22.64,Main,Zenobia,0,0,0,,{\i1}Oh! You really came!
+Dialogue: 99,0:18:23.07,0:18:25.65,Main,Rimuru,0,0,0,,{\i1}Of course. I promised, didn't I?
+Dialogue: 99,0:18:33.73,0:18:34.44,Main,Rimuru,0,0,0,,{\i1}Okay!
+Dialogue: 99,0:18:41.00,0:18:43.04,Main,Maid1,0,0,0,,Wha... Intruder!
+Dialogue: 99,0:18:43.04,0:18:44.97,Main,Maid2,0,0,0,,You're not an assassin targeting \Nthe princess, are you?!
+Dialogue: 99,0:18:44.97,0:18:45.96,Main,Satoru,0,0,0,,Arcane Thread Fetters!
+Dialogue: 99,0:18:49.55,0:18:51.71,Main,Satoru,0,0,0,,Now, I'll be taking the princess.
+Dialogue: 99,0:18:51.71,0:18:53.00,Main,Maid1,0,0,0,,S-Stop!
+Dialogue: 99,0:18:53.01,0:18:55.13,Main,Maid2,0,0,0,,Insolence! Who do you think you are?!
+Dialogue: 99,0:18:56.27,0:18:58.87,Main,Satoru,0,0,0,,Just as there is no thief \Nwho would stop when told to stop,
+Dialogue: 99,0:18:58.87,0:19:01.99,Main,Satoru,0,0,0,,what intruder would answer \Nwhen asked who he is?
+Dialogue: 99,0:19:01.99,0:19:04.56,Main,Satoru,0,0,0,,But since I'm such a \Nnice guy, I'll tell you.
+Dialogue: 99,0:19:04.98,0:19:06.78,Main,Satoru,0,0,0,,I'm the Great Phantom Thief Ri—
+Dialogue: 99,0:19:07.44,0:19:08.44,Main,Satoru,0,0,0,,Satoru!
+Dialogue: 99,0:19:08.73,0:19:09.94,Main,Maid1,0,0,0,,Risatoru?
+Dialogue: 99,0:19:09.94,0:19:11.75,Main,Satoru,0,0,0,,No! It's Satoru!
+Dialogue: 99,0:19:11.75,0:19:13.06,Main,Satoru,0,0,0,,Great Phantom Thief Satoru!
+Dialogue: 99,0:19:13.06,0:19:15.86,Main,Satoru,0,0,0,,Try not to get it wrong, okay?! Bye now!
+Dialogue: 99,0:19:18.50,0:19:21.88,Main,Zenobia,0,0,0,,{\i1}Um, what did you mean \Nby "Great Phantom Thief"?
+Dialogue: 99,0:19:21.88,0:19:22.84,Main,Satoru,0,0,0,,I just went with the flow.
+Dialogue: 99,0:19:22.84,0:19:23.82,Main,Zenobia,0,0,0,,{\i1}A-Ah...
+Dialogue: 99,0:19:24.46,0:19:27.33,Main,Zenobia,0,0,0,,{\i1}But would it not have been \Nwiser to remain silent?
+Dialogue: 99,0:19:28.93,0:19:30.25,Main,Satoru,0,0,0,,Of course not!
+Dialogue: 99,0:19:30.25,0:19:33.84,Main,Satoru,0,0,0,,I gave false information \Nfor them to spread around.
+Dialogue: 99,0:19:37.34,0:19:38.25,Main,Guy,0,0,0,,Ready?
+Dialogue: 99,0:19:38.25,0:19:39.35,Main,Guy,0,0,0,,All right.
+Dialogue: 99,0:19:46.08,0:19:47.65,Main,Barack,0,0,0,,Looks like everyone's here.
+Dialogue: 99,0:19:47.98,0:19:49.79,Main,Aslan,0,0,0,,Yeah. Let's go!
+Dialogue: 99,0:19:49.79,0:19:50.98,Main,All,0,0,0,,Yeah!
+Dialogue: 99,0:19:55.55,0:19:57.15,Main,AdventurerA,0,0,0,,Who the hell are you?
+Dialogue: 99,0:19:57.14,0:19:59.90,Main,Paulo,0,0,0,,Yo! You're not here \Nto get in our way, are you?
+Dialogue: 99,0:19:59.90,0:20:01.94,Main,Paulo,0,0,0,,You'll regret underestimating us!
+Dialogue: 99,0:20:03.59,0:20:05.87,Main,Paulo,0,0,0,,I dunno who you are, but I,
+Dialogue: 99,0:20:06.38,0:20:10.32,Main,Paulo,0,0,0,,formerly the Bare-Handed, and now \Nthe Staff Master Paulo, will take you on!
+Dialogue: 99,0:20:10.32,0:20:11.88,Main,Paulo,0,0,0,,If you value your life, shut up and—
+Dialogue: 99,0:20:21.45,0:20:22.71,Main,Benimaru,0,0,0,,Did we go too far?
+Dialogue: 99,0:20:22.71,0:20:25.45,Main,Soei,0,0,0,,Well, he did say insulting \Nthings about our general.
+Dialogue: 99,0:20:25.45,0:20:27.55,Main,Soei,0,0,0,,I just punished him a little.
+Dialogue: 99,0:20:27.55,0:20:28.64,Main,Benimaru,0,0,0,,I see.
+Dialogue: 99,0:20:28.64,0:20:29.98,Main,Benimaru,0,0,0,,No complaints from me, then.
+Dialogue: 99,0:20:29.98,0:20:31.92,Main,AdventurerA,0,0,0,,You guys have some nerve!
+Dialogue: 99,0:20:31.92,0:20:32.68,Main,AdventurerB,0,0,0,,Yo!
+Dialogue: 99,0:20:32.68,0:20:35.59,Main,AdventurerB,0,0,0,,Don't get cocky just 'cause you beat Paulo!
+Dialogue: 99,0:20:35.59,0:20:37.25,Main,Aslan,0,0,0,,Stop it, you two.
+Dialogue: 99,0:20:38.44,0:20:41.16,Main,Barack,0,0,0,,The two of you can't beat them.
+Dialogue: 99,0:20:41.47,0:20:44.54,Main,Aslan,0,0,0,,I assume you're assassins sent \Nby that traitor Gustav,
+Dialogue: 99,0:20:44.54,0:20:46.15,Main,Aslan,0,0,0,,but if you interfere, I'll show no mercy.
+Dialogue: 99,0:20:46.15,0:20:48.43,Main,Benimaru,0,0,0,,We aren't assassins, \Nbut we will interfere in your plans.
+Dialogue: 99,0:20:48.81,0:20:50.54,Main,Aslan,0,0,0,,Well, I have things to do, so...
+Dialogue: 99,0:20:51.08,0:20:54.04,Main,Aslan,0,0,0,,Sorry, but I don't have time \Nto play with you guys!
+Dialogue: 99,0:20:57.59,0:21:01.50,Main,Barack,0,0,0,,You're the one who's been keeping \Nwatch around my house, aren't you?
+Dialogue: 99,0:21:01.84,0:21:04.18,Main,Soei,0,0,0,,Oh? You noticed me?
+Dialogue: 99,0:21:04.18,0:21:05.39,Main,Barack,0,0,0,,You admit it?!
+Dialogue: 99,0:21:14.97,0:21:16.00,Main,Adventurer1,0,0,0,,W-Wow...
+Dialogue: 99,0:21:16.00,0:21:18.14,Main,Adventurer2,0,0,0,,There's not even room for us to jump in.
+Dialogue: 99,0:21:18.14,0:21:19.70,Main,Adventurer3,0,0,0,,That guy's strong!
+Dialogue: 99,0:21:19.70,0:21:20.90,Main,Adventurer4,0,0,0,,So's the other guy!
+Dialogue: 99,0:21:20.91,0:21:24.40,Main,Adventurer4,0,0,0,,He's fighting the unrivaled \NBarack on even footing!
+Dialogue: 99,0:21:28.54,0:21:30.63,Main,Benimaru,0,0,0,,{\i1}He's better than I expected.
+Dialogue: 99,0:21:30.63,0:21:32.99,Main,Benimaru,0,0,0,,{\i1}I wanted to finish this \Nbefore the general showed up,
+Dialogue: 99,0:21:33.31,0:21:35.00,Main,Benimaru,0,0,0,,{\i1}but a sword alone might not be enough.
+Dialogue: 99,0:21:37.58,0:21:39.48,Main,Benimaru,0,0,0,,{\i1}I'd heard about him from Soei,
+Dialogue: 99,0:21:39.48,0:21:41.90,Main,Benimaru,0,0,0,,{\i1}but I guess his strength truly \Nis the real deal.
+Dialogue: 99,0:21:41.90,0:21:45.79,Main,Benimaru,0,0,0,,{\i1}I'm more annoyed that Soei \Nwas measuring {\i0}my{\i1} strength.
+Dialogue: 99,0:21:46.34,0:21:47.71,Main,Aslan,0,0,0,,What's so funny?
+Dialogue: 99,0:21:48.36,0:21:51.44,Main,Benimaru,0,0,0,,Nothing. Just happy to see \Nthat you're so strong.
+Dialogue: 99,0:21:51.44,0:21:52.69,Main,Aslan,0,0,0,,Shut up!
+Dialogue: 99,0:22:01.72,0:22:04.37,Main,Soei,0,0,0,,You are indeed strong, \Nbut you're no match for me.
+Dialogue: 99,0:22:04.67,0:22:06.80,Main,Barack,0,0,0,,Wh-What are you talking about?!
+Dialogue: 99,0:22:06.80,0:22:08.86,Main,Barack,0,0,0,,You're wounded all over!
+Dialogue: 99,0:22:13.87,0:22:15.13,Main,Barack,0,0,0,,Wha—
+Dialogue: 99,0:22:15.13,0:22:17.70,Main,Soei,0,0,0,,I specialize in body doubles.
+Dialogue: 99,0:22:18.48,0:22:21.71,Main,Soei,0,0,0,,I normally fight opponents \Nusing several of them,
+Dialogue: 99,0:22:21.71,0:22:25.89,Main,Soei,0,0,0,,but out of respect for you, \NI'll fight you one-on-one.
+Dialogue: 99,0:22:27.69,0:22:28.89,Main,Barack,0,0,0,,You coward...
+Dialogue: 99,0:22:31.51,0:22:33.89,Main,Barack,0,0,0,,I've... lost.
+Dialogue: 99,0:22:37.45,0:22:39.24,Main,Benimaru,0,0,0,,Your buddy just surrendered.
+Dialogue: 99,0:22:39.24,0:22:40.19,Main,Benimaru,0,0,0,,So what'll it be?
+Dialogue: 99,0:22:43.95,0:22:45.70,Main,Aslan,0,0,0,,Our fight is just getting started!
+Dialogue: 99,0:22:49.61,0:22:51.46,Main,Satoru,0,0,0,,Benimaru! Soei!
+Dialogue: 99,0:22:51.93,0:22:53.84,Main,Satoru,0,0,0,,I'm here!
+Dialogue: 99,0:24:25.40,0:24:27.91,Main,Great Sage,0,0,0,,{\an8\i1}Next time, "Purple and Roses."
+Dialogue: 0,0:00:57.85,0:00:59.85,Main_Title,Title,0,0,0,,{\c&H4B240F&\an5\pos(960,45)}That Time {\c&HC79504&}I Got {\c&H4B240F&}Reincarnated as a {\c&HC79504&}Slime
+Dialogue: 0,0:00:57.85,0:00:59.85,Sign,Title,0,0,0,,{\bord3\blur6\fnGeorgia\i1\c&H233FC8&\pos(960,774.666)\3c&HD8E2F7&}V{\c&H213CBC&}i{\c&H1F38AF&}s{\c&H1D35A3&}i{\c&H1B3197&}o{\c&H192E8A&}n{\c&H172A7E&}s{\c&H152771&} {\c&H132465&}o{\c&H102059&}f{\c&H0E1D4C&} {\c&H0C1940&}C{\c&H0A1634&}o{\c&H081227&}l{\c&H060F1B&}e{\c&H040B0E&}u{\c&H020802&}s
+Dialogue: 0,0:02:12.33,0:02:17.05,Ep_Title,Title,0,0,0,,{\fad(1300,550)}Great Phantom Thief Satoru
+Dialogue: 0,0:10:03.89,0:10:04.81,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\3c&H6D490A&\c&HB7D1D8&}Notice
+Dialogue: 0,0:10:04.81,0:10:07.23,sign_4961_43_It_hurts,Text,0,0,0,,{\fad(1450,375)\c&HBCD5E1&\3c&H0E0E0E&\blur3\q2}You are reacting to an\Noverwhelming amount of energy.
+Dialogue: 0,0:10:11.69,0:10:16.15,sign_4961_43_It_hurts,Text,0,0,0,,{\fad(1100,375)\c&HC5D6DD&\3c&H0E0E0E&\blur3\an8\bord9\q2\pos(960,608.001)}It is best to avoid fighting it alone.
+Dialogue: 0,0:10:16.40,0:10:17.03,sign_4961_43_It_hurts,Text,0,0,0,,{\fad(350,0)\c&HB9D1D0&}Notice
+Dialogue: 0,0:10:17.24,0:10:23.49,sign_4961_43_It_hurts,Text,0,0,0,,{\fad(3575,325)\an2\pos(960,1020)\c&HB6D9DA&}If you attempt to use Appraisal here, there is a greater than 80% chance your presence will be discovered.
+Dialogue: 0,0:10:23.49,0:10:26.20,sign_4961_43_It_hurts,Text,0,0,0,,{\an2\c&HB6D9DA&\pos(975,480)}Proceed?
+Dialogue: 0,0:16:11.13,0:16:11.88,sign_5362_56_Pain_Nullificati,Text,0,0,0,,{\fad(500,125)\3c&H1E1008&\c&HBFDFE1&}Notice
+Dialogue: 0,0:16:11.92,0:16:17.43,sign_4961_43_It_hurts,Text,0,0,0,,{\fad(750,1075)\an2\c&HB6D9DA&\pos(960,690)}I predict that something will happen tomorrow.
+Dialogue: 0,0:24:26.13,0:24:30.00,Next_Ep_Title,Title,0,0,0,,{\fad(575,0)}Purple and{\bord0} {\u1\c&HCBDBE4&}Roses
+
