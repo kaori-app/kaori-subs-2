@@ -1,0 +1,437 @@
+[Script Info]
+Title: Crunchyroll
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+LayoutResX: 640
+LayoutResY: 360
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,20,20,22,0
+Style: On Top,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,20,20,22,0
+Style: TypePlaceholder,Arial Bold,19,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,8,10,10,20,1
+Style: Cartelli top Mod,Times New Roman,22,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.38,0:00:13.79,Default,NTP,0,0,0,,Nice. Wonderful. Sparks are flying!
+Dialogue: 0,0:00:14.16,0:00:15.83,Default,NTP,0,0,0,,{\i1}What's so nice about this?{\i0}
+Dialogue: 0,0:00:16.12,0:00:19.25,Default,NTP,0,0,0,,But Sakura-kun, when in\NSugishita-kun's presence...
+Dialogue: 0,0:00:21.68,0:00:23.68,Default,NTP,0,0,0,,it's not wise to say "taking the top spot."
+Dialogue: 0,0:00:24.76,0:00:25.68,Default,NTP,0,0,0,,Damn you.
+Dialogue: 0,0:00:25.85,0:00:29.36,Default,NTP,0,0,0,,Sugishita-kun has been visiting here\Noften since middle school.
+Dialogue: 0,0:00:29.36,0:00:32.10,Default,NTP,0,0,0,,His passion and talent have been recognized,
+Dialogue: 0,0:00:32.18,0:00:34.35,Default,NTP,0,0,0,,and he was the only person\Nwho was allowed
+Dialogue: 0,0:00:34.36,0:00:37.40,Default,NTP,0,0,0,,to say he was a Bofurin member\Neven before entering high school.
+Dialogue: 0,0:00:37.77,0:00:43.28,Default,NTP,0,0,0,,And his allegiance to the current top spot\Nis more like worship, perhaps.
+Dialogue: 0,0:00:43.29,0:00:45.99,Default,NTP,0,0,0,,It's a bit much from\Na third-party perspective.
+Dialogue: 0,0:00:46.00,0:00:48.41,Default,NTP,0,0,0,,He's a fanatic believer of the top of Furin.
+Dialogue: 0,0:00:50.78,0:00:54.04,Default,NTP,0,0,0,,And since you said you'll take that spot, well...
+Dialogue: 0,0:00:54.12,0:00:56.25,Default,NTP,0,0,0,,Don't just stir the pot! Stop them!
+Dialogue: 0,0:00:56.26,0:00:58.42,Default,NTP,0,0,0,,Huh? Why can't you do it?
+Dialogue: 0,0:00:58.58,0:00:59.92,Default,NTP,0,0,0,,We can't!
+Dialogue: 0,0:01:00.34,0:01:03.71,Default,NTP,0,0,0,,If you don't hurry up and stop them,\Nthat outsider's gonna get killed!
+Dialogue: 0,0:01:10.01,0:01:11.60,Default,NTP,0,0,0,,Too bad. You whiffed.
+Dialogue: 0,0:01:20.10,0:01:21.65,Default,NTP,0,0,0,,A fanatic, huh?
+Dialogue: 0,0:01:22.12,0:01:27.86,Default,NTP,0,0,0,,So you can't think for yourself, and\Nyou can't decide anything on your own, huh?
+Dialogue: 0,0:01:28.11,0:01:32.37,Default,NTP,0,0,0,,Someone like that can't take me down.
+Dialogue: 0,0:03:12.30,0:03:14.05,Default,NTP,0,0,0,,S-Sakura-san.
+Dialogue: 0,0:03:15.36,0:03:16.51,Default,NTP,0,0,0,,{\i1}Ah, uh...{\i0}
+Dialogue: 0,0:03:16.97,0:03:20.27,Default,NTP,0,0,0,,{\i1}Mic check, check, check.{\i0}
+Dialogue: 0,0:03:21.43,0:03:24.02,Default,NTP,0,0,0,,{\i1}Hey, which button am I supposed to push?{\i0}
+Dialogue: 0,0:03:24.66,0:03:26.70,Default,NTP,0,0,0,,{\i1}Wait, it's already on?{\i0}
+Dialogue: 0,0:03:26.70,0:03:28.08,Default,NTP,0,0,0,,{\i1}You should tell me that, jeez!{\i0}
+Dialogue: 0,0:03:28.08,0:03:29.07,Default,NTP,0,0,0,,{\i1}I did tell you!{\i0}
+Dialogue: 0,0:03:29.48,0:03:30.57,Default,NTP,0,0,0,,{\i1}What the hell?{\i0}
+Dialogue: 0,0:03:32.74,0:03:35.82,Default,NTP,0,0,0,,{\i1}Hey! Grats and welcome to this school!{\i0}
+Dialogue: 0,0:03:36.03,0:03:38.79,Default,NTP,0,0,0,,{\i1}Tone it down, idiot. Just talk normally.{\i0}
+Dialogue: 0,0:03:38.80,0:03:41.76,Default,NTP,0,0,0,,{\i1}Huh? I mean, this is my first speech.{\i0}
+Dialogue: 0,0:03:41.76,0:03:45.46,Default,NTP,0,0,0,,{\i1}Your regular voice is loud enough!\NWe'll get complaints from off campus!{\i0}
+Dialogue: 0,0:03:46.14,0:03:49.05,Default,NTP,0,0,0,,The hell? They interrupted\Nwhen things were gettin' good.
+Dialogue: 0,0:03:49.05,0:03:50.76,Default,NTP,0,0,0,,What do they want?
+Dialogue: 0,0:03:51.31,0:03:53.31,Default,NTP,0,0,0,,Aight, let's keep going!
+Dialogue: 0,0:03:58.02,0:04:00.43,Default,NTP,0,0,0,,{\i1}What the? The entire room...{\i0}
+Dialogue: 0,0:04:00.89,0:04:02.43,Default,NTP,0,0,0,,{\i1}Who the hell is that?{\i0}
+Dialogue: 0,0:04:03.19,0:04:07.40,Cartelli top Mod,Cartello,0,0,0,,{\fad(0,436)\fnComic Sans MS\fs35\t(\fs33)\c&HFCFBFF&\3c&H758AE1&\move(320,103,320,108,20,4149)}LIVE
+Dialogue: 0,0:04:04.35,0:04:07.23,Default,NTP,0,0,0,,{\i1}Well... Then let's get back into this.{\i0}
+Dialogue: 0,0:04:08.82,0:04:12.07,Default,NTP,0,0,0,,I am the Bofurin rep, Hajime Umemiya.
+Dialogue: 0,0:04:13.16,0:04:15.66,Default,NTP,0,0,0,,{\i1}So this is the top of Furin.{\i0}
+Dialogue: 0,0:04:15.95,0:04:18.66,Default,NTP,0,0,0,,{\i1}The strongest guy in Furin!{\i0}
+Dialogue: 0,0:04:19.16,0:04:21.16,Default,NTP,0,0,0,,{\i1}Ummmm...{\i0}
+Dialogue: 0,0:04:23.08,0:04:25.33,Default,NTP,0,0,0,,{\i1}Sorry. I forgot what I was gonna say.{\i0}
+Dialogue: 0,0:04:26.54,0:04:27.71,Default,NTP,0,0,0,,{\i1}Oh, that's right.{\i0}
+Dialogue: 0,0:04:26.96,0:04:27.71,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS\fs27\bord2\c&HDCD8D6&\3c&H0A0E07&\pos(299.56,95.11)}*Srrt*
+Dialogue: 0,0:04:27.97,0:04:29.10,Default,NTP,0,0,0,,{\i1}You guys...{\i0}
+Dialogue: 0,0:04:29.10,0:04:31.84,TypePlaceholder,Type,0,0,0,,{\pos(489.78,63.11)\fnGeorgia Bold\fs30}Enjoy
+Dialogue: 0,0:04:29.43,0:04:31.84,Default,NTP,0,0,0,,{\i1}Enjoy your youth! Got that?{\i0}
+Dialogue: 0,0:04:30.60,0:04:31.84,On Top,Sign,0,0,0,,{\an8}YOUTH
+Dialogue: 0,0:04:31.85,0:04:33.60,TypePlaceholder,Type,0,0,0,,{\fnGeorgia Bold\fad(100,0)\fs20}Enjoy
+Dialogue: 0,0:04:32.02,0:04:33.59,Default,NTP,0,0,0,,{\an8}ENJOY YOUTH
+Dialogue: 0,0:04:33.81,0:04:36.30,On Top,Sign,0,0,0,,{\i1}I mean, you made it all the way\Nto high school!{\i0}
+Dialogue: 0,0:04:36.30,0:04:39.35,Default,NTP,0,0,0,,{\i1}Go make tons of memories\Nand make your lives meaningful!{\i0}
+Dialogue: 0,0:04:39.68,0:04:42.10,Default,NTP,0,0,0,,{\i1}It'd be nice to go to the beach\Nor to the mountains.{\i0}
+Dialogue: 0,0:04:42.11,0:04:43.98,Default,NTP,0,0,0,,{\i1}By the way, I prefer the beach!{\i0}
+Dialogue: 0,0:04:43.99,0:04:46.03,Default,NTP,0,0,0,,Wow, I could care less.
+Dialogue: 0,0:04:46.03,0:04:49.36,Default,NTP,0,0,0,,{\i1}All right. We'll all head out\Nto the beach this summer!{\i0}
+Dialogue: 0,0:04:49.36,0:04:50.94,Default,NTP,0,0,0,,{\i1}Let's chow down on shaved ice!{\i0}
+Dialogue: 0,0:04:51.48,0:04:52.94,Default,NTP,0,0,0,,Shaved ice?
+Dialogue: 0,0:04:54.58,0:04:56.57,Default,NTP,0,0,0,,Was any of that weird?
+Dialogue: 0,0:04:56.57,0:04:58.45,Default,NTP,0,0,0,,Oh not at all, that's preposterous!
+Dialogue: 0,0:04:58.46,0:05:02.62,Default,NTP,0,0,0,,Your God and Buddha's grateful words\Nmake me extremely delighted!
+Dialogue: 0,0:05:02.92,0:05:06.54,Default,NTP,0,0,0,,{\i1}Oh, I just said "all" outta habit.{\i0}
+Dialogue: 0,0:05:06.76,0:05:10.04,Default,NTP,0,0,0,,{\i1}But with this many guys,\NI'm sure some won't get along.{\i0}
+Dialogue: 0,0:05:10.04,0:05:11.88,Default,NTP,0,0,0,,{\i1}I'm sure a lot of stuff will happen, too.{\i0}
+Dialogue: 0,0:05:11.88,0:05:16.26,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS Bold\fs27\bord0\c&H1D191B&\3c&H0A0E07&\pos(267.56,78.22)}*Starr*
+Dialogue: 0,0:05:12.25,0:05:16.26,Default,NTP,0,0,0,,{\i1}Though, surely nobody's gonna get into\Nslugfests on the first day!{\i0}
+Dialogue: 0,0:05:16.26,0:05:26.65,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS\fs23\bord2\c&H83421C&\3c&H4D2710&\pos(97.78,104)}*Wipe* *Wipe*
+Dialogue: 0,0:05:16.85,0:05:20.40,Default,NTP,0,0,0,,{\i1}I won't tell you guys to get chummy,\Nbut y'all get along, okay?{\i0}
+Dialogue: 0,0:05:20.40,0:05:23.47,Default,NTP,0,0,0,,You can wipe the blood off your nose,\Nbut everyone saw you fighting.
+Dialogue: 0,0:05:23.47,0:05:26.64,Default,NTP,0,0,0,,What? He's the one who attacked first!
+Dialogue: 0,0:05:26.94,0:05:30.90,Default,NTP,0,0,0,,{\i1}Anyway, I know I have to say at least this.{\i0}
+Dialogue: 0,0:05:31.87,0:05:33.15,Default,NTP,0,0,0,,You guys...
+Dialogue: 0,0:05:33.62,0:05:34.90,Default,NTP,0,0,0,,{\i1}Protect the town.{\i0}
+Dialogue: 0,0:05:36.53,0:05:40.03,Default,NTP,0,0,0,,{\i1}The name given to us is Bofurin.\N"Guardians" of Furin.{\i0}
+Dialogue: 0,0:05:38.53,0:05:41.75,Cartelli top Mod,Cartello,0,0,0,,{\fad(275,650)\fnImpact\fs36\t(\fs34)\bord3\c&H362015&\3c&H486E34&\frz0.1466\pos(478,245)\frx26\fry2}Bofurin
+Dialogue: 0,0:05:40.37,0:05:44.24,Default,NTP,0,0,0,,{\i1}Live up to that name. Protect the people,\Ntheir property, their beliefs.{\i0}
+Dialogue: 0,0:05:41.59,0:05:48.96,Cartelli top Mod,Cartello,0,0,0,,{\fad(275,0)\fnImpact\fs24\t(\fs22)\bord3\c&H362015&\3c&H486E34&\frz0.1466\frx36\fry4\move(441,288,441,278,20,7360)}Bofurin
+Dialogue: 0,0:05:44.25,0:05:46.33,Default,NTP,0,0,0,,{\i1}Protect everything that you value. {\i0}
+Dialogue: 0,0:05:46.34,0:05:49.37,Default,NTP,0,0,0,,{\i1}That is the one and only rule here!{\i0}
+Dialogue: 0,0:05:49.25,0:05:49.38,Cartelli top Mod,Cartello,0,0,0,,{\fnImpact\fs22\bord3\c&H362015&\3c&H486E34&\frx36\fry4\pos(442,283)\frz358.8}Bofurin
+Dialogue: 0,0:05:49.79,0:05:50.63,Default,NTP,0,0,0,,Yes, sir!
+Dialogue: 0,0:05:52.01,0:05:54.60,Default,NTP,0,0,0,,{\i1}That's it! All right, I'm leaving the rest\Nto you guys!{\i0}
+Dialogue: 0,0:05:55.05,0:05:57.72,Default,NTP,0,0,0,,{\i1}All right, I'm done.\NLet's go get some grub!{\i0}
+Dialogue: 0,0:05:57.72,0:05:59.47,Default,NTP,0,0,0,,{\i1}You're still broadcasting!{\i0}
+Dialogue: 0,0:06:00.52,0:06:02.89,Default,NTP,0,0,0,,{\i1}It's not like\Nhe's standing right in front of us.{\i0}
+Dialogue: 0,0:06:01.85,0:06:04.89,Default,NTP,0,0,0,,{\an8}Wicked! Umemiya-san is awesome!
+Dialogue: 0,0:06:03.43,0:06:05.43,Default,NTP,0,0,0,,{\i1}What is this sense of solidarity?{\i0}
+Dialogue: 0,0:06:04.89,0:06:06.72,Default,NTP,0,0,0,,{\an8}Of course he is.
+Dialogue: 0,0:06:05.43,0:06:08.10,Default,NTP,0,0,0,,{\i1}Would simply being\Na strong fighter do this much?{\i0}
+Dialogue: 0,0:06:06.72,0:06:08.10,Default,NTP,0,0,0,,{\an8}You barely even know him.
+Dialogue: 0,0:06:09.06,0:06:12.19,Default,NTP,0,0,0,,{\i1}Umemiya. What kinda guy is he?{\i0}
+Dialogue: 0,0:06:12.74,0:06:14.52,Default,NTP,0,0,0,,Hey, hey. Both of you.
+Dialogue: 0,0:06:14.69,0:06:16.32,Default,NTP,0,0,0,,Don't you need to make amends?
+Dialogue: 0,0:06:16.62,0:06:21.54,Default,NTP,0,0,0,,{\an8}I know! Maybe shake hands and call a truce.\NThat's so the spirit of youth.
+Dialogue: 0,0:06:17.53,0:06:21.49,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS Bold\fs27\fad(200,200)\bord2\c&H2750D2&\3c&H0A0E07&\pos(506.67,250.67)}*Clench*
+Dialogue: 0,0:06:22.21,0:06:25.33,Default,NTP,0,0,0,,Why should I?\NWe haven't made amends to begin with!
+Dialogue: 0,0:06:25.33,0:06:29.08,Default,NTP,0,0,0,,We haven't even settled the score!\NHe's the one who assaulted me!
+Dialogue: 0,0:06:29.08,0:06:31.29,Default,NTP,0,0,0,,Sakura-san, why is your face so red?
+Dialogue: 0,0:06:32.08,0:06:36.55,Default,NTP,0,0,0,,Since you're striving for the top spot,\Nsomething like this should be trivial.
+Dialogue: 0,0:06:38.09,0:06:42.64,Default,NTP,0,0,0,,{\an8}Sugishita-kun. If Umemiya-san heard that\Nyou attacked and punched your classmate,
+Dialogue: 0,0:06:42.65,0:06:44.36,Default,NTP,0,0,0,,{\an8}what do you think he'd say?
+Dialogue: 0,0:06:57.03,0:06:59.69,Default,NTP,0,0,0,,{\i1}We're shaking hands?{\i0}
+Dialogue: 0,0:07:00.75,0:07:01.83,Default,NTP,0,0,0,,{\i1}For real?{\i0}
+Dialogue: 0,0:07:02.07,0:07:05.45,Default,NTP,0,0,0,,Sakura-san? H-Hurry! Take his hand!
+Dialogue: 0,0:07:06.12,0:07:08.54,Default,NTP,0,0,0,,{\i1}I just need to grab his hand.{\i0}
+Dialogue: 0,0:07:09.01,0:07:11.83,Default,NTP,0,0,0,,{\i1}Not slap it away, or fling it aside.{\i0}
+Dialogue: 0,0:07:12.84,0:07:15.47,Default,NTP,0,0,0,,{\i1}Touching someone else outside of a fight...{\i0}
+Dialogue: 0,0:07:17.81,0:07:19.71,Default,NTP,0,0,0,,{\i1}feels strange.{\i0}
+Dialogue: 0,0:07:25.35,0:07:29.60,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS Bold\fs27\fad(0,0)\bord0\c&H040F18&\3c&H0A0E07&\pos(319.11,29.33)}*Grrippp*
+Dialogue: 0,0:07:25.64,0:07:28.22,Default,NTP,0,0,0,,Great. Nice! This is enjoying youth.
+Dialogue: 0,0:07:28.23,0:07:29.60,Default,NTP,0,0,0,,{\i1}What's so nice about this?{\i0}
+Dialogue: 0,0:07:30.77,0:07:32.23,Default,NTP,0,0,0,,{\i1}Is he a gorilla, or what?{\i0}
+Dialogue: 0,0:07:35.91,0:07:37.33,Default,NTP,0,0,0,,Sakura-san!
+Dialogue: 0,0:07:37.57,0:07:39.07,Default,NTP,0,0,0,,Ow! What the hell are...
+Dialogue: 0,0:07:39.28,0:07:43.07,Default,NTP,0,0,0,,You're really something!\NYou actually landed a blow on Sugishita!
+Dialogue: 0,0:07:43.15,0:07:44.82,Default,NTP,0,0,0,,That kick was wicked.
+Dialogue: 0,0:07:44.83,0:07:46.50,Default,NTP,0,0,0,,You're so flexible.
+Dialogue: 0,0:07:46.95,0:07:49.04,Default,NTP,0,0,0,,I bet he can walk while doing the bridge.
+Dialogue: 0,0:07:49.04,0:07:49.91,Default,NTP,0,0,0,,I can do that, too!
+Dialogue: 0,0:07:49.91,0:07:51.79,Default,NTP,0,0,0,,{\i1}Now that I think about it...{\i0}
+Dialogue: 0,0:07:52.47,0:07:55.97,Default,NTP,0,0,0,,{\i1}It's been nothing but stuff like this\Nsince I came to this town.{\i0}
+Dialogue: 0,0:08:02.02,0:08:03.69,Default,NTP,0,0,0,,What's wrong? You're quiet.
+Dialogue: 0,0:08:03.69,0:08:07.05,Default,NTP,0,0,0,,You didn't strangle him unconscious, did you?
+Dialogue: 0,0:08:09.26,0:08:11.31,Default,NTP,0,0,0,,You think I'd go down that easily?
+Dialogue: 0,0:08:11.65,0:08:16.77,Default,NTP,0,0,0,,{\i1}The human body\Nis a lot warmer than I thought.{\i0}
+Dialogue: 0,0:08:17.07,0:08:18.73,Default,NTP,0,0,0,,Hey, you chumps!
+Dialogue: 0,0:08:19.02,0:08:21.32,Default,NTP,0,0,0,,We're rrrolling out! Get outside!
+Dialogue: 0,0:08:21.79,0:08:24.75,Default,NTP,0,0,0,,Huh? We just came to class.
+Dialogue: 0,0:08:24.75,0:08:25.95,Default,NTP,0,0,0,,And who're you?
+Dialogue: 0,0:08:27.96,0:08:30.70,Default,NTP,0,0,0,,Sakura-san, that part has an uneven coat.
+Dialogue: 0,0:08:30.96,0:08:31.84,Default,NTP,0,0,0,,{\i1}What the hell...{\i0}
+Dialogue: 0,0:08:31.95,0:08:33.96,Default,NTP,0,0,0,,I brought additional paint.
+Dialogue: 0,0:08:33.97,0:08:35.43,Default,NTP,0,0,0,,{\i1}...is all this?{\i0}
+Dialogue: 0,0:08:35.43,0:08:37.63,Default,NTP,0,0,0,,Nire-kun, you're good at painting.
+Dialogue: 0,0:08:38.30,0:08:39.46,Default,NTP,0,0,0,,You think so?
+Dialogue: 0,0:08:39.96,0:08:42.80,Default,NTP,0,0,0,,{\i1}What kinda messed up crap is this?{\i0}
+Dialogue: 0,0:08:46.98,0:08:47.39,Cartelli top Mod,Cartello,0,0,0,,{\c&H07A910&\fnImpact\bord4\fs20\3c&H27FF11&\pos(267,126)}B\NO\NF\NU\NR\NI\NN
+Dialogue: 0,0:08:51.03,0:08:53.99,TypePlaceholder,Type,0,0,0,,{\fs24\bord2\fad(700,0)}30 Minutes ago…
+Dialogue: 0,0:08:52.82,0:08:53.99,Default,NTP,0,0,0,,The hell?
+Dialogue: 0,0:08:54.11,0:08:56.90,Default,NTP,0,0,0,,We just got to the classroom.
+Dialogue: 0,0:08:56.90,0:08:58.31,Default,NTP,0,0,0,,Shut up!
+Dialogue: 0,0:08:58.90,0:09:01.82,Default,NTP,0,0,0,,Quit yerrr yappin'\Nand head out to the courrrtyard!
+Dialogue: 0,0:09:01.82,0:09:05.45,Default,NTP,0,0,0,,If y'all arrre slow,\Nthey're gonna yell at me, too!
+Dialogue: 0,0:09:05.45,0:09:06.91,Default,NTP,0,0,0,,{\i1}So much rolling of the tongue.{\i0}
+Dialogue: 0,0:09:07.12,0:09:08.91,Default,NTP,0,0,0,,Move yer butts!
+Dialogue: 0,0:09:11.25,0:09:17.13,Default,NTP,0,0,0,,It took you guys seven minutes, 48 seconds,\Nand 26 centiseconds to come outside!
+Dialogue: 0,0:09:13.01,0:09:17.14,TypePlaceholder,Type,0,0,0,,{\pos(200,132.63)\frz342.5\fad(200,0)\c&HF7F9FB&}Wrap
+Dialogue: 0,0:09:13.01,0:09:17.14,TypePlaceholder,Type,0,0,0,,{\frz342.5\fad(200,0)\c&H1C00EC&\pos(400.89,197.33)}Stop
+Dialogue: 0,0:09:17.72,0:09:20.64,Default,NTP,0,0,0,,Even kindergarteners\Ncan move faster than you!
+Dialogue: 0,0:09:17.97,0:09:20.76,TypePlaceholder,Type,0,0,0,,{\fnGeorgia Bold\bord0\fs22\c&HF8FBF5&\3c&HE2BB6F&\shad1\fad(0,0)\b1\4c&H0D0D19&\pos(410.67,26.67)}Toma Hiiragi
+Dialogue: 0,0:09:21.05,0:09:24.38,Default,NTP,0,0,0,,{\i1}He counts to centiseconds.\NSo meticulous.{\i0}
+Dialogue: 0,0:09:27.19,0:09:28.59,Default,NTP,0,0,0,,That's the guy from yesterday.
+Dialogue: 0,0:09:28.59,0:09:30.76,Default,NTP,0,0,0,,Huh? Sakura-san, you know him?
+Dialogue: 0,0:09:31.11,0:09:33.89,Default,NTP,0,0,0,,Yesterday, when I saved that café girl...
+Dialogue: 0,0:09:33.89,0:09:35.73,Default,NTP,0,0,0,,You mean Kotoha-san?
+Dialogue: 0,0:09:36.23,0:09:37.02,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs27\fad(0,0)\bord1\c&H040F18&\3c&HF9F9F9&\pos(479.11,23.11)\frz5.88}*Runn Runn*
+Dialogue: 0,0:09:39.37,0:09:40.24,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS Bold\fs27\fad(0,0)\bord2\c&HE39D2C&\3c&H0A0E07&\pos(319.11,29.33)}*Swuschhh*
+Dialogue: 0,0:09:41.99,0:09:44.19,Default,NTP,0,0,0,,That hurt! What're you...
+Dialogue: 0,0:09:44.41,0:09:49.08,Default,NTP,0,0,0,,I told you, never, ever tell anyone\Nthat Kotoha-chan was there!
+Dialogue: 0,0:09:49.24,0:09:51.24,Default,NTP,0,0,0,,Gross! Stop spitting at me!
+Dialogue: 0,0:09:51.25,0:09:52.87,Default,NTP,0,0,0,,You don't get it at all, do you!?
+Dialogue: 0,0:09:52.87,0:09:54.70,Default,NTP,0,0,0,,What're they talking about?
+Dialogue: 0,0:09:54.71,0:09:55.70,Default,NTP,0,0,0,,Makes me wonder, too.
+Dialogue: 0,0:09:55.70,0:09:59.37,Default,NTP,0,0,0,,I-I told you if he finds out\NKotoha-chan was in danger,
+Dialogue: 0,0:09:59.37,0:10:01.83,Default,NTP,0,0,0,,there's gonna be hell to pay!
+Dialogue: 0,0:10:03.17,0:10:06.34,Default,NTP,0,0,0,,Anyway, Kotoha-chan was not there!
+Dialogue: 0,0:10:06.35,0:10:08.98,Default,NTP,0,0,0,,And don't ever talk about\Nwhat happened yesterday!
+Dialogue: 0,0:10:08.98,0:10:10.65,Default,NTP,0,0,0,,Or else...
+Dialogue: 0,0:10:11.43,0:10:12.93,TypePlaceholder,Type,0,0,0,,{\c&HFFFCFB&\3c&HD41C28&\fad(200,0)\bord2}For upset stomachs: {\c&H26D0F0&}GAS-KUN 10!
+Dialogue: 0,0:10:13.15,0:10:15.15,Default,NTP,0,0,0,,I'll be coughing up blood.
+Dialogue: 0,0:10:15.15,0:10:15.69,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:10:16.03,0:10:17.43,Default,NTP,0,0,0,,Sheesh!
+Dialogue: 0,0:10:18.95,0:10:21.94,Default,NTP,0,0,0,,I have no idea why you came\Nall the way here from outta town.
+Dialogue: 0,0:10:22.53,0:10:26.19,Default,NTP,0,0,0,,But you ended up at a place\Nwith a ridiculous leader.
+Dialogue: 0,0:10:30.79,0:10:33.41,Default,NTP,0,0,0,,Sakura-san,\Nwhat were you talking about?
+Dialogue: 0,0:10:33.41,0:10:34.37,Default,NTP,0,0,0,,Nothing.
+Dialogue: 0,0:10:34.38,0:10:37.20,Default,NTP,0,0,0,,What? Then what's he like?
+Dialogue: 0,0:10:37.54,0:10:41.92,Default,NTP,0,0,0,,He got pissed for no reason, started hurtin',\Nand took Gas-kun 10. Weird guy.
+Dialogue: 0,0:10:41.92,0:10:44.75,Default,NTP,0,0,0,,Gas-kun 10? Heartburn medicine.
+Dialogue: 0,0:10:43.35,0:10:46.68,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs18\fad(200,0)\bord2\3c&H959A9A&\pos(527.11,289.78)\frz19.97}Top Secret
+Dialogue: 0,0:10:44.76,0:10:46.67,Default,NTP,0,0,0,,Why are you jotting that down?
+Dialogue: 0,0:10:46.67,0:10:48.42,Default,NTP,0,0,0,,Why, you ask?
+Dialogue: 0,0:10:48.42,0:10:53.05,Default,NTP,0,0,0,,Hiragi-san is one of the Four Kings\Nof the school, of Bofurin.
+Dialogue: 0,0:10:53.47,0:10:54.68,Default,NTP,0,0,0,,{\an8}Four Kings!?
+Dialogue: 0,0:10:54.68,0:11:02.32,TypePlaceholder,Type,0,0,0,,{\fnTimes New Roman Bold\bord0\fs20\c&H090C0A&\3c&H3A9557&\fad(0,0)\move(483.56,195.56,483.34,-28.66,0,7015)}REPRESENTATIVE
+Dialogue: 0,0:10:54.68,0:11:06.11,TypePlaceholder,Type,0,0,0,,{\fnTimes New Roman Bold\bord0\fs20\c&H090C0A&\3c&H3A9557&\fad(0,0)\move(322.67,303.11,322.45,78.89,0,7315)}FOUR KINGS
+Dialogue: 0,0:10:55.11,0:10:57.68,Default,NTP,0,0,0,,Umemiya-san reigns at the top of Bofurin.
+Dialogue: 0,0:10:57.68,0:11:00.23,Default,NTP,0,0,0,,Under him are the Four Kings.
+Dialogue: 0,0:11:00.23,0:11:06.11,Default,NTP,0,0,0,,Each of them are like captains for one class\Nin each of the three grades.
+Dialogue: 0,0:11:06.19,0:11:10.45,Default,NTP,0,0,0,,So we're Team One,\Nbecause we're in Class One?
+Dialogue: 0,0:11:10.46,0:11:11.36,Default,NTP,0,0,0,,Oh, no.
+Dialogue: 0,0:11:11.38,0:11:23.13,TypePlaceholder,Type,0,0,0,,{\fnTimes New Roman Bold\bord0\fs20\c&H090C0A&\3c&H3A9557&\fad(0,0)\move(260.44,145.78,376.66,145,0,11738)}Tamon-Team
+Dialogue: 0,0:11:11.38,0:11:23.13,TypePlaceholder,Type,0,0,0,,{\fnTimes New Roman Bold\bord0\fs20\c&H090C0A&\3c&H3A9557&\fad(0,0)\move(524.44,157.33,524.22,258.77,0,11738)}Jikoku-Team
+Dialogue: 0,0:11:11.38,0:11:23.13,TypePlaceholder,Type,0,0,0,,{\fnTimes New Roman Bold\bord0\fs20\c&H090C0A&\3c&H3A9557&\fad(0,0)\move(104.89,272,105.44,159.22,0,11738)}Komoku-Team
+Dialogue: 0,0:11:11.38,0:11:23.13,TypePlaceholder,Type,0,0,0,,{\fnTimes New Roman Bold\bord0\fs20\c&H090C0A&\3c&H3A9557&\fad(0,0)\move(374.22,200.89,261.11,201.89,18,11738)}Zojo-Team
+Dialogue: 0,0:11:12.16,0:11:16.45,Default,NTP,0,0,0,,Bofurin is based on the Four Heavenly Kings,\Nand the names starting with Class One are...
+Dialogue: 0,0:11:16.46,0:11:21.37,Default,NTP,0,0,0,,Tamon Team, Jikoku Team,\NZojo Team, and Komoku Team.
+Dialogue: 0,0:11:21.37,0:11:23.12,Default,NTP,0,0,0,,We're part of Tamon Team.
+Dialogue: 0,0:11:23.76,0:11:25.63,Default,NTP,0,0,0,,Split up into groups of four or five guys.
+Dialogue: 0,0:11:26.18,0:11:30.05,Default,NTP,0,0,0,,Each group will have one second-year\Nor third-year as supervisor.
+Dialogue: 0,0:11:30.13,0:11:34.09,Default,NTP,0,0,0,,Follow their lead.\NLearn our ways and what to watch for.
+Dialogue: 0,0:11:34.30,0:11:36.35,Default,NTP,0,0,0,,All right, let's move out.
+Dialogue: 0,0:11:36.52,0:11:38.86,Default,NTP,0,0,0,,Move? Where? To do what?
+Dialogue: 0,0:11:42.82,0:11:44.60,Default,NTP,0,0,0,,We're gonna go patrol the town.
+Dialogue: 0,0:11:46.62,0:11:48.61,Default,NTP,0,0,0,,Patrolling is fine...
+Dialogue: 0,0:11:48.61,0:11:51.24,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS\fs27\fad(300,0)\bord2\c&HA64910&\3c&H0A0E07&\pos(120,242.67)}*Zumm*
+Dialogue: 0,0:11:48.78,0:11:51.24,Default,NTP,0,0,0,,but why do I gotta be with him?
+Dialogue: 0,0:11:48.78,0:11:51.24,On Top,Sign,0,0,0,,{\an7}IGNORE
+Dialogue: 0,0:11:51.49,0:11:56.28,Default,NTP,0,0,0,,I told you. Umemiya told me\Nto keep my eyes on you two.
+Dialogue: 0,0:11:56.57,0:11:59.49,Default,NTP,0,0,0,,{\i1}You two are with me. Umemiya's orders.{\i0}
+Dialogue: 0,0:11:57.63,0:11:59.50,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS Bold\fs27\fad(350,0)\bord2\c&H1B26A8&\3c&H010A1C&\pos(238.22,32.89)}Huh?!
+Dialogue: 0,0:12:00.26,0:12:02.62,Default,NTP,0,0,0,,I mean, you guys\Nduked it out already, right?
+Dialogue: 0,0:12:02.63,0:12:06.88,Default,NTP,0,0,0,,We didn't duke it out. He just came\Nswingin' at me, so I kicked his face!
+Dialogue: 0,0:12:02.64,0:12:06.88,TypePlaceholder,Type,0,0,0,,{\frz0\fnComic Sans MS Bold\fs27\fad(0,0)\bord2\c&H040F18&\3c&HE2EEEF&\pos(556.44,64.89)}Graah Graah
+Dialogue: 0,0:12:09.64,0:12:12.38,Default,NTP,0,0,0,,I don't care.\NYou guys stay apart as you walk.
+Dialogue: 0,0:12:11.39,0:12:12.39,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS Bold\fs27\fad(500,0)\bord2\c&H23251F&\3c&HF4F8F8&\pos(324.44,34.67)}*Puush*
+Dialogue: 0,0:12:12.64,0:12:14.63,Default,NTP,0,0,0,,{\an8}He's like a kindergarten teacher.
+Dialogue: 0,0:12:14.40,0:12:15.77,TypePlaceholder,Type,0,0,0,,{\frz13.29\fnComic Sans MS Bold\fs22\fad(250,0)\bord0\c&H9FCA36&\3c&H0A0E07&\pos(349.33,55.11)}Ha ha ha …
+Dialogue: 0,0:12:14.63,0:12:15.76,Default,NTP,0,0,0,,{\an8}I'm a daycare worker?
+Dialogue: 0,0:12:15.94,0:12:19.77,Default,NTP,0,0,0,,You know, you say patrol,\Nbut we're just strollin' around.
+Dialogue: 0,0:12:20.22,0:12:21.81,Default,NTP,0,0,0,,If we're protecting the town,
+Dialogue: 0,0:12:21.82,0:12:25.60,Default,NTP,0,0,0,,it's more efficient to look for guys\Nmessin' around and pummel 'em.
+Dialogue: 0,0:12:25.60,0:12:26.77,Default,NTP,0,0,0,,You idiot.
+Dialogue: 0,0:12:27.06,0:12:30.53,Default,NTP,0,0,0,,That wouldn't be protecting.\NThat's called raiding.
+Dialogue: 0,0:12:31.99,0:12:34.36,Default,NTP,0,0,0,,There's meaning in us walkin' around.
+Dialogue: 0,0:12:34.36,0:12:39.12,On Top,Sign,0,0,0,,{\an9}ECHIGO SHOE STORE
+Dialogue: 0,0:12:35.16,0:12:40.87,Default,NTP,0,0,0,,Us walking around in our uniforms\Nhas kept a lot of the smaller teams away.
+Dialogue: 0,0:12:41.75,0:12:44.92,Default,NTP,0,0,0,,Our fights are fights to protect others.
+Dialogue: 0,0:12:45.59,0:12:48.08,Default,NTP,0,0,0,,We don't need to make the first move.
+Dialogue: 0,0:12:50.89,0:12:54.06,Default,NTP,0,0,0,,What's up with that?\NSounds super dull.
+Dialogue: 0,0:12:54.06,0:12:57.64,Default,NTP,0,0,0,,You're the dull one if fighting\Nis the only fun you have.
+Dialogue: 0,0:13:00.32,0:13:02.14,Default,NTP,0,0,0,,Come on, granny.
+Dialogue: 0,0:13:00.57,0:13:02.14,TypePlaceholder,Type,0,0,0,,{\frz0\fnComic Sans MS Bold\fs22\fad(300,0)\bord2\c&H8B684A&\3c&H0A0E07&\pos(575.11,154.67)}*Wobble*
+Dialogue: 0,0:13:01.49,0:13:02.14,TypePlaceholder,Type,0,0,0,,{\frz0\fnComic Sans MS Bold\fs22\fad(300,0)\bord2\c&H8B684A&\3c&H0A0E07&\pos(394.67,71.11)}*Wobble*
+Dialogue: 0,0:13:02.44,0:13:04.15,Default,NTP,0,0,0,,That's dangerous! Stop that!
+Dialogue: 0,0:13:03.03,0:13:04.40,On Top,Sign,0,0,0,,{\an8}YAMANE MUSIC INSTRUMENTS
+Dialogue: 0,0:13:04.74,0:13:06.20,Default,NTP,0,0,0,,You guys come with me!
+Dialogue: 0,0:13:07.20,0:13:08.91,Default,NTP,0,0,0,,Oh, this helps a ton.
+Dialogue: 0,0:13:09.57,0:13:12.12,Default,NTP,0,0,0,,We erase and we erase,\Nbut they keep drawing graffiti.
+Dialogue: 0,0:13:12.49,0:13:14.57,Default,NTP,0,0,0,,Though it happens less often lately.
+Dialogue: 0,0:13:14.87,0:13:15.96,Default,NTP,0,0,0,,It's nothing.
+Dialogue: 0,0:13:16.33,0:13:17.70,Default,NTP,0,0,0,,The hell is this?
+Dialogue: 0,0:13:17.70,0:13:20.07,Default,NTP,0,0,0,,This is part of our job as Bofurin.
+Dialogue: 0,0:13:20.87,0:13:24.33,Default,NTP,0,0,0,,Hey, boss! This side's done now.
+Dialogue: 0,0:13:24.79,0:13:26.66,Default,NTP,0,0,0,,Oh, thank you, thank you!
+Dialogue: 0,0:13:24.79,0:13:29.67,TypePlaceholder,Type,0,0,0,,{\frz0\fnComic Sans MS Bold\fs25\fad(300,0)\bord2\c&H5474EF&\3c&H223C9C&\pos(449.78,160)}*Steamy*
+Dialogue: 0,0:13:26.67,0:13:28.46,Default,NTP,0,0,0,,Here, take these.
+Dialogue: 0,0:13:28.47,0:13:29.67,Default,NTP,0,0,0,,Thank you!
+Dialogue: 0,0:13:29.68,0:13:32.68,TypePlaceholder,Type,0,0,0,,{\pos(244.44,25.78)\fnComic Sans MS BOld\fs24\c&HE9EAE6&}Tonpu Taiyaki
+Dialogue: 0,0:13:30.26,0:13:31.97,Default,NTP,0,0,0,,Thank you guys!
+Dialogue: 0,0:13:38.93,0:13:41.18,Default,NTP,0,0,0,,You can't have fun unless it's a fight?
+Dialogue: 0,0:13:41.89,0:13:43.68,Default,NTP,0,0,0,,Though I know what you mean.
+Dialogue: 0,0:13:44.73,0:13:47.03,Default,NTP,0,0,0,,We used to be like that in the past, too.
+Dialogue: 0,0:13:47.56,0:13:52.23,Default,NTP,0,0,0,,But an exchange of words,\Nneeding and being needed...
+Dialogue: 0,0:13:53.15,0:13:55.49,Default,NTP,0,0,0,,Stuff like that can be pretty fun, too.
+Dialogue: 0,0:14:08.39,0:14:10.38,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS BOld\fs24\c&H37322C&\bord2\3c&HDCDCDC&\pos(497.78,129.78)\frz7.486}Pub Asagao
+Dialogue: 0,0:14:22.47,0:14:25.22,Default,NTP,0,0,0,,{\i1}So a bar alley stretches that way.{\i0}
+Dialogue: 0,0:14:26.73,0:14:27.85,Default,NTP,0,0,0,,{\i1}A dog?{\i0}
+Dialogue: 0,0:14:28.49,0:14:30.31,Default,NTP,0,0,0,,That's an ugly dog.
+Dialogue: 0,0:14:30.32,0:14:31.45,Default,NTP,0,0,0,,Hold it, Sakura-san!
+Dialogue: 0,0:14:31.45,0:14:36.07,TypePlaceholder,Type,0,0,0,,{\frz0\fnComic Sans MS Bold\fs25\fad(300,0)\bord3\c&HA6CE4A&\3c&H130F08&\pos(82.67,140.44)}*Fwsh*
+Dialogue: 0,0:14:31.45,0:14:36.07,TypePlaceholder,Type,0,0,0,,{\frz0\fnComic Sans MS Bold\fs25\fad(300,0)\bord3\c&HA6CE4A&\3c&H130F08&\pos(511.11,23.11)}*Swoof*
+Dialogue: 0,0:14:32.12,0:14:33.61,Default,NTP,0,0,0,,Don't say stuff like that!
+Dialogue: 0,0:14:33.62,0:14:36.07,Default,NTP,0,0,0,,We don't know where those guys\Nare hanging around!
+Dialogue: 0,0:14:36.24,0:14:37.28,Default,NTP,0,0,0,,Those guys?
+Dialogue: 0,0:14:37.53,0:14:42.20,Default,NTP,0,0,0,,This is the territorial border\Nbetween Bofurin and another team.
+Dialogue: 0,0:14:42.32,0:14:45.54,Default,NTP,0,0,0,,You should never, ever cause an issue\Non the other side of the overhead tracks.
+Dialogue: 0,0:14:45.96,0:14:50.54,Default,NTP,0,0,0,,Just like how different countries have\Ndifferent laws, our rules mean jack over there.
+Dialogue: 0,0:14:51.01,0:14:53.67,Default,NTP,0,0,0,,The team that runs\Nthat area up ahead is called...
+Dialogue: 0,0:14:54.06,0:14:58.30,Cartelli top Mod,Cartello,0,0,0,,{\fnImpact\fs36\t(\fs30)\3c&HF6F9F6&\bord4\move(324,15,324,35,18,4231)\c&H181B18&}Lion’s Den
+Dialogue: 0,0:14:54.38,0:14:57.96,Default,NTP,0,0,0,,Shishitoren, the devotees of power.
+Dialogue: 0,0:14:59.51,0:15:01.55,Default,NTP,0,0,0,,Devotees of power.
+Dialogue: 0,0:15:03.93,0:15:06.81,Default,NTP,0,0,0,,Sounds good. I like stuff like that.
+Dialogue: 0,0:15:06.89,0:15:08.31,Default,NTP,0,0,0,,Hold it, punk!
+Dialogue: 0,0:15:11.15,0:15:12.65,Default,NTP,0,0,0,,A San Middle School uniform?
+Dialogue: 0,0:15:12.85,0:15:15.40,Default,NTP,0,0,0,,What the hell you doing over there?\NHurry and get back here!
+Dialogue: 0,0:15:18.40,0:15:19.65,Default,NTP,0,0,0,,Oh, behind him!
+Dialogue: 0,0:15:20.04,0:15:22.74,Default,NTP,0,0,0,,Those orange souvenir jackets.\NShishitoren!
+Dialogue: 0,0:15:23.07,0:15:26.28,Default,NTP,0,0,0,,{\i1}Damn it, he ain't gonna make it\Npast the tracks!{\i0}
+Dialogue: 0,0:15:27.62,0:15:28.79,Default,NTP,0,0,0,,Whoa!
+Dialogue: 0,0:15:44.35,0:15:46.80,Default,NTP,0,0,0,,Damn you. You're in my way.
+Dialogue: 0,0:15:47.18,0:15:48.68,Default,NTP,0,0,0,,What have you done?
+Dialogue: 0,0:15:48.69,0:15:52.06,Default,NTP,0,0,0,,W-We're in enemy turf,\Nand we struck first.
+Dialogue: 0,0:15:52.24,0:15:55.40,Default,NTP,0,0,0,,What're you talkin' about?\NIf he's one of us...
+Dialogue: 0,0:15:56.16,0:15:57.77,Default,NTP,0,0,0,,then they struck first.
+Dialogue: 0,0:15:58.07,0:15:59.11,Default,NTP,0,0,0,,Wha...
+Dialogue: 0,0:15:59.48,0:16:00.49,Default,NTP,0,0,0,,Wha...
+Dialogue: 0,0:16:02.15,0:16:04.36,Default,NTP,0,0,0,,What exactly are you guys doing!?
+Dialogue: 0,0:16:04.50,0:16:07.24,Default,NTP,0,0,0,,I'll take care of the rest.\NYou go over there.
+Dialogue: 0,0:16:06.84,0:16:07.54,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs25\fad(450,0)\bord2\c&H141611&\3c&H949592&\frz13.31\pos(259.56,49.78)}*Hmpf*
+Dialogue: 0,0:16:07.91,0:16:08.66,Default,NTP,0,0,0,,Hey, listen!
+Dialogue: 0,0:16:09.04,0:16:12.79,Default,NTP,0,0,0,,Oh man, what're ya doin'?
+Dialogue: 0,0:16:14.33,0:16:17.29,Default,NTP,0,0,0,,Well, damn. He's completely out.
+Dialogue: 0,0:16:15.97,0:16:20.34,TypePlaceholder,Type,0,0,0,,{\fnGeorgia Bold\bord0\fs20\c&HF8FBF5&\3c&HE2BB6F&\shad1\fad(0,0)\b1\4c&H0D0D19&\pos(439.11,248)}Yukinari Arima
+Dialogue: 0,0:16:17.29,0:16:20.34,Default,NTP,0,0,0,,Going down with one kick? So lame.
+Dialogue: 0,0:16:18.35,0:16:20.34,TypePlaceholder,Type,0,0,0,,{\fnGeorgia Bold\bord0\fs20\c&HF8FBF5&\3c&HE2BB6F&\shad1\fad(0,0)\b1\4c&H0D0D19&\pos(271.11,88)}Minoru Kanuma
+Dialogue: 0,0:16:20.80,0:16:24.84,Default,NTP,0,0,0,,{\i1}What's up with these guys?\NAren't they on the same side?{\i0}
+Dialogue: 0,0:16:28.40,0:16:30.35,Default,NTP,0,0,0,,What is it?
+Dialogue: 0,0:16:30.44,0:16:31.81,Default,NTP,0,0,0,,What's goin' on?
+Dialogue: 0,0:16:33.35,0:16:36.81,Default,NTP,0,0,0,,I saw one of our jackets zoomin' by...
+Dialogue: 0,0:16:37.19,0:16:39.57,Default,NTP,0,0,0,,so I came chasin' after y'all.
+Dialogue: 0,0:16:39.99,0:16:42.82,Default,NTP,0,0,0,,To think he'd show up, of all people...
+Dialogue: 0,0:16:43.45,0:16:47.41,Default,NTP,0,0,0,,The second-in-command\Nof Shishitoren, Jo Togame.
+Dialogue: 0,0:16:45.54,0:16:47.79,TypePlaceholder,Type,0,0,0,,{\fnGeorgia Bold\bord0\fs22\c&HF8FBF5&\3c&HE2BB6F&\shad1\fad(0,0)\b1\4c&H0D0D19&\pos(427.56,32)}Jo Togame
+Dialogue: 0,0:16:48.59,0:16:51.55,Default,NTP,0,0,0,,Why do we have Furin over here?
+Dialogue: 0,0:16:55.13,0:16:57.92,Default,NTP,0,0,0,,Saruwatari? What's up with ya?
+Dialogue: 0,0:16:59.18,0:17:00.88,Default,NTP,0,0,0,,{\i1}What's with this guy?{\i0}
+Dialogue: 0,0:17:03.06,0:17:05.51,Default,NTP,0,0,0,,He was chasing after one of our boys.
+Dialogue: 0,0:17:07.27,0:17:10.31,Default,NTP,0,0,0,,Well, if it ain't Hiragi.
+Dialogue: 0,0:17:10.48,0:17:12.10,Default,NTP,0,0,0,,Hey there!
+Dialogue: 0,0:17:12.10,0:17:15.60,Default,NTP,0,0,0,,{\i1}This guy.\NHe's so slow-paced, it's irritating.{\i0}
+Dialogue: 0,0:17:16.19,0:17:17.60,Default,NTP,0,0,0,,So this...
+Dialogue: 0,0:17:18.16,0:17:21.37,Default,NTP,0,0,0,,was done by those guys?
+Dialogue: 0,0:17:22.91,0:17:25.25,Default,NTP,0,0,0,,This guy might be a badass.
+Dialogue: 0,0:17:27.29,0:17:30.03,Default,NTP,0,0,0,,Enough of the games, punk!
+Dialogue: 0,0:17:30.04,0:17:32.83,Default,NTP,0,0,0,,The rules were that we don't interfere\Non each other's turf!
+Dialogue: 0,0:17:33.12,0:17:36.08,Default,NTP,0,0,0,,This side of the tracks\Nis Shishitoren's turf!
+Dialogue: 0,0:17:36.33,0:17:38.33,Default,NTP,0,0,0,,Don't you be struttin' around on our...
+Dialogue: 0,0:17:48.72,0:17:50.43,Default,NTP,0,0,0,,"Our" turf?
+Dialogue: 0,0:17:51.43,0:17:53.56,Default,NTP,0,0,0,,You lost, didn't ya?
+Dialogue: 0,0:17:54.64,0:17:58.19,Default,NTP,0,0,0,,That means you're weak.
+Dialogue: 0,0:17:59.95,0:18:01.81,Default,NTP,0,0,0,,And you're fully aware, yeah?
+Dialogue: 0,0:18:03.12,0:18:04.82,Default,NTP,0,0,0,,The weak are...
+Dialogue: 0,0:18:06.12,0:18:07.00,Default,NTP,0,0,0,,Stop it!
+Dialogue: 0,0:18:08.28,0:18:09.61,Default,NTP,0,0,0,,What?
+Dialogue: 0,0:18:09.62,0:18:12.87,Default,NTP,0,0,0,,You're teammates...\NAin't he on your side?
+Dialogue: 0,0:18:13.75,0:18:14.63,Default,NTP,0,0,0,,Huh?
+Dialogue: 0,0:18:15.75,0:18:17.33,Default,NTP,0,0,0,,Who is?
+Dialogue: 0,0:18:17.71,0:18:19.96,Default,NTP,0,0,0,,This guy? Nah.
+Dialogue: 0,0:18:19.97,0:18:21.63,Default,NTP,0,0,0,,He lost.
+Dialogue: 0,0:18:22.05,0:18:26.71,Default,NTP,0,0,0,,Losing means you're weak.
+Dialogue: 0,0:18:26.92,0:18:28.88,Default,NTP,0,0,0,,The weak...
+Dialogue: 0,0:18:29.68,0:18:33.26,Default,NTP,0,0,0,,don't belong in Shishitoren.
+Dialogue: 0,0:18:33.51,0:18:35.52,Default,NTP,0,0,0,,Wh-What's that mean...
+Dialogue: 0,0:18:35.98,0:18:40.77,Default,NTP,0,0,0,,I heard the rumors, but you really don't\Nget any good feelings from being around them.
+Dialogue: 0,0:18:41.07,0:18:42.53,Default,NTP,0,0,0,,How lame.
+Dialogue: 0,0:18:43.19,0:18:46.53,Default,NTP,0,0,0,,Devotees of power? What a joke.
+Dialogue: 0,0:18:48.57,0:18:51.74,Default,NTP,0,0,0,,You beat up some wimp and call it power?
+Dialogue: 0,0:18:52.00,0:18:55.08,Default,NTP,0,0,0,,And here I was thinking\Nyou'd actually be interesting.
+Dialogue: 0,0:18:55.08,0:18:56.66,Default,NTP,0,0,0,,What a letdown.
+Dialogue: 0,0:19:01.68,0:19:04.29,Default,NTP,0,0,0,,A letdown, you say.
+Dialogue: 0,0:19:05.75,0:19:09.34,Default,NTP,0,0,0,,Hey, did ya hear that?\NKill him? Kill him dead?
+Dialogue: 0,0:19:09.34,0:19:12.64,Default,NTP,0,0,0,,Oh, it's fine, don't worry.
+Dialogue: 0,0:19:12.94,0:19:15.22,Default,NTP,0,0,0,,Anyway, you...
+Dialogue: 0,0:19:16.27,0:19:19.85,Default,NTP,0,0,0,,have one amazing head.\NIt's like an Othello game.
+Dialogue: 0,0:19:19.86,0:19:21.28,Default,NTP,0,0,0,,Now you bring it up!?
+Dialogue: 0,0:19:21.48,0:19:25.23,Default,NTP,0,0,0,,More like, you talk way too fast.
+Dialogue: 0,0:19:25.23,0:19:27.90,Default,NTP,0,0,0,,Huh? You just talk too slow.
+Dialogue: 0,0:19:28.48,0:19:30.40,Default,NTP,0,0,0,,Oh, see?
+Dialogue: 0,0:19:31.04,0:19:33.16,Default,NTP,0,0,0,,I can hear so little...
+Dialogue: 0,0:19:33.75,0:19:35.91,Default,NTP,0,0,0,,it pisses me off.
+Dialogue: 0,0:19:36.75,0:19:38.71,Default,NTP,0,0,0,,All right, that's it.
+Dialogue: 0,0:19:38.95,0:19:43.21,Default,NTP,0,0,0,,I'll beat you to a pulp\Nin a more proper setting.
+Dialogue: 0,0:19:43.51,0:19:47.06,Default,NTP,0,0,0,,I won't be forgetting your face.
+Dialogue: 0,0:19:47.50,0:19:50.30,Default,NTP,0,0,0,,See you later, Othello-kun.
+Dialogue: 0,0:19:52.69,0:19:54.15,Default,NTP,0,0,0,,Who're you callin' Othello-kun?
+Dialogue: 0,0:19:54.15,0:19:58.23,Default,NTP,0,0,0,,Both of you!\NWhat exactly have you done!?
+Dialogue: 0,0:19:57.52,0:20:02.77,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs25\fad(450,0)\bord2\c&HB56E51&\3c&H1A1A1A&\frz13.31\pos(107.56,234.67)}Gaaaaah!
+Dialogue: 0,0:19:58.23,0:20:01.06,Default,NTP,0,0,0,,This is totally gonna cause conflict!
+Dialogue: 0,0:20:01.06,0:20:03.06,Default,NTP,0,0,0,,War! It's gonna be war!
+Dialogue: 0,0:20:03.07,0:20:05.77,Default,NTP,0,0,0,,There, there, Nire-kun.\NCalm down just a bit.
+Dialogue: 0,0:20:06.53,0:20:09.03,Default,NTP,0,0,0,,It looks like I'm a bit late to the party.
+Dialogue: 0,0:20:06.54,0:20:07.28,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs25\fad(0,0)\bord2\c&H693D3F&\3c&H000000&\frz0\pos(185.78,119.11)}*Haah*
+Dialogue: 0,0:20:08.04,0:20:08.78,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs25\fad(0,0)\bord2\c&H693D3F&\3c&H000000&\frz0\pos(185.78,119.11)}*Haah*
+Dialogue: 0,0:20:09.36,0:20:12.74,Default,NTP,0,0,0,,But looking at him, I think\Nit's a good thing I didn't strut out.
+Dialogue: 0,0:20:12.75,0:20:15.78,Default,NTP,0,0,0,,H-Hiragi-san, you should follow the dosage\Nand directions on the label.
+Dialogue: 0,0:20:16.16,0:20:19.16,Default,NTP,0,0,0,,In the first place, if Sakura-san\Ndidn't provoke them at the end,
+Dialogue: 0,0:20:19.16,0:20:21.83,Default,NTP,0,0,0,,the whole thing about the kick\Nmight've gotten fudged up.
+Dialogue: 0,0:20:23.72,0:20:26.58,Default,NTP,0,0,0,,Togame isn't that easygoing.
+Dialogue: 0,0:20:27.13,0:20:31.09,Default,NTP,0,0,0,,Even among the Shishitoren,\Nhe's especially territorial.
+Dialogue: 0,0:20:31.26,0:20:32.80,Default,NTP,0,0,0,,It would never get fudged up.
+Dialogue: 0,0:20:33.34,0:20:34.80,Default,NTP,0,0,0,,Is that so?
+Dialogue: 0,0:20:33.35,0:20:34.81,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs27\fad(250,0)\bord2\c&HB1662D&\3c&H000000&\frz12.72\pos(516.44,110.22)}*Slump*
+Dialogue: 0,0:20:35.23,0:20:37.43,Default,NTP,0,0,0,,What's done is done.
+Dialogue: 0,0:20:37.69,0:20:42.48,Default,NTP,0,0,0,,Besides, I should've acted first. Sorry.
+Dialogue: 0,0:20:44.24,0:20:45.81,Default,NTP,0,0,0,,Let's head back to school for now.
+Dialogue: 0,0:20:46.65,0:20:48.31,Default,NTP,0,0,0,,You, from San Middle School...
+Dialogue: 0,0:20:49.11,0:20:50.69,Default,NTP,0,0,0,,I'm Sasaki.
+Dialogue: 0,0:20:50.95,0:20:52.49,Default,NTP,0,0,0,,Sasaki, you come with us.
+Dialogue: 0,0:20:53.91,0:20:55.99,Default,NTP,0,0,0,,I'll have you report everything to Umemiya.
+Dialogue: 0,0:21:03.09,0:21:06.37,Default,NTP,0,0,0,,{\i1}He really hates reporting\Nto Umemiya that badly?{\i0}
+Dialogue: 0,0:21:06.97,0:21:10.51,Default,NTP,0,0,0,,{\i1}When I heard that broadcast,\Nhe sounded like an easygoing guy.{\i0}
+Dialogue: 0,0:21:11.21,0:21:12.42,Default,NTP,0,0,0,,{\i1}Umemiya.{\i0}
+Dialogue: 0,0:21:13.18,0:21:14.64,Default,NTP,0,0,0,,{\i1}What kinda guy is he?{\i0}
+Dialogue: 0,0:21:23.02,0:21:23.56,Default,NTP,0,0,0,,Wha...
+Dialogue: 0,0:21:23.93,0:21:25.23,Default,NTP,0,0,0,,What the hell?
+Dialogue: 0,0:21:25.24,0:21:26.48,Default,NTP,0,0,0,,Whoa!
+Dialogue: 0,0:21:26.49,0:21:27.56,Default,NTP,0,0,0,,Th-This is amazing!
+Dialogue: 0,0:21:29.20,0:21:30.03,Default,NTP,0,0,0,,Umemiya!
+Dialogue: 0,0:21:30.62,0:21:33.54,Default,NTP,0,0,0,,{\i1}The top of Furin...\NThe most powerful guy...{\i0}
+Dialogue: 0,0:21:34.65,0:21:38.03,Default,NTP,0,0,0,,Oh, Hiragi! Take a look at this!
+Dialogue: 0,0:21:38.78,0:21:41.78,Default,NTP,0,0,0,,The eggplants and green peppers\Nare growing strong!
+Dialogue: 0,0:21:41.96,0:21:45.25,Default,NTP,0,0,0,,Let's all get together\Nfor a barbeque in the summer!
+Dialogue: 0,0:21:43.58,0:21:44.42,TypePlaceholder,Type,0,0,0,,{\fnComic Sans MS Bold\fs30\fad(180,0)\bord2\c&H1A43E1&\3c&HF9F4F3&\pos(102.22,65.78)\frz13.52}*Grins*
+Dialogue: 0,0:21:44.46,0:21:46.92,TypePlaceholder,Type,0,0,0,,{\fnGeorgia Bold\bord0\fs22\c&HF8FBF5&\3c&HE2BB6F&\shad1\fad(0,0)\b1\4c&H0D0D19&\pos(134.22,17.78)}Hajime Umemiya
+Dialogue: 0,0:21:47.71,0:21:49.75,Default,NTP,0,0,0,,{\i1}He's like a grade school kid.{\i0}
+Dialogue: 0,0:21:49.75,0:21:52.63,Default,NTP,0,0,0,,{\i1}The strongest guy...{\i0}
+Dialogue: 0,0:21:52.92,0:21:55.93,Cartelli top Mod,Cartello,0,0,0,,{\c&HF6F9F6&\b0\3c&H000100&\fs28\fsp5\pos(322,227)}The Man who Stands at the Top
+Dialogue: 0,0:23:27.06,0:23:31.90,Default,NTP,0,0,0,,In any case, what're you gonna do\Nabout the teacher's desk, Sakura-san?
+Dialogue: 0,0:23:31.90,0:23:35.57,Default,NTP,0,0,0,,Why are you asking me?\NI didn't do it!
+Dialogue: 0,0:23:35.94,0:23:40.74,Default,NTP,0,0,0,,But it was all because Sakura-san\Nprovoked Sugishita-san to begin with.
+Dialogue: 0,0:23:40.74,0:23:44.99,Default,NTP,0,0,0,,Just whose side are you on?\NYou can tell him, too!
+Dialogue: 0,0:23:45.29,0:23:46.58,Default,NTP,0,0,0,,Hey, Sugishita!
+Dialogue: 0,0:23:46.99,0:23:47.91,Default,NTP,0,0,0,,Hey!
+Dialogue: 0,0:23:50.42,0:23:55.43,Default,NTP,0,0,0,,Damn it, that punk is pretending\Nto be asleep!
+
