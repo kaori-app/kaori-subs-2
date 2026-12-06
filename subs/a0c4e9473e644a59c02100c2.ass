@@ -1,0 +1,411 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 480
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: 0,Meiryo UI,13,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: C,Meiryo UI,13,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: M,DejaVu Serif,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,8,10,10,10,1
+Style: L,Candara,11,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,8,10,10,10,1
+Style: K,Gisha,13,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: J,Candara,12,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,1,10,10,10,1
+Style: I,Candara,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,65,1
+Style: H,Chaparral Pro,17,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,49,1
+Style: G,Chaparral Pro,22.5,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,97,1
+Style: F,Chaparral Pro,48.5,&H001D1DAE,&H000000FF,&H003790D3,&H00000000,-1,0,0,0,100,130,2.4,0,1,1.5,0,2,10,10,162,1
+Style: E,Chaparral Pro,22.5,&H00966933,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.5,0,8,10,10,130,1
+Style: D,Candara,14,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: B,Candara,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: 1,Chaparral Pro,45,&H00966933,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,130,1
+Style: A,Chaparral Pro,97,&H001D1DAE,&H000000FF,&H003790D3,&H00000000,-1,0,0,0,100,130,2.4,0,1,3,0,2,10,10,162,1
+Style: 9,Chaparral Pro,45,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,97,1
+Style: 8,Chaparral Pro,34,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,49,1
+Style: 7,Candara,52,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,65,1
+Style: 6,Candara,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,1,10,10,10,1
+Style: 5,Gisha,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: 4,Candara,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,8,10,10,10,1
+Style: 3,DejaVu Serif,32,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,10,10,10,1
+Style: 2,Meiryo UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: N,Meiryo UI,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.44,0:00:08.06,1,,0,0,0,,{\r\alphaFF\bord0\blur8\1cFFFFFF\t(0,83,\blur0\alpha00\1c966933)\t(83,183,\bord3)}Yuu{\r\alphaFF\bord0\blur8\t(166,250,\blur0\alpha00\1c966933)\t(250,350,\bord3)}sha {\r\alphaFF\bord0\blur8\t(333,417,\blur0\alpha00\1c966933)\t(417,517,\bord3)}Shi{\r\alphaFF\bord0\blur8\t(500,584,\blur0\alpha00\1c966933)\t(584,684,\bord3)}rei
+Dialogue: 0,0:00:01.81,0:00:08.06,A,,0,0,0,,{\frx-40\clip(124,213,124,330)\t(1129,2297,\clip(124,213,501,330))}Dagwon
+Dialogue: 0,0:00:04.10,0:00:08.06,B,,0,0,0,,{\fad(300,0)\blur10\t(0,500,\blur0)\fs32}Brave Command Dagwon
+Dialogue: 0,0:00:12.88,0:00:15.49,B,,0,0,0,,Rai, that punk… I'll make him confess!
+Dialogue: 0,0:00:15.49,0:00:17.30,B,,0,0,0,,Got it. Let's dissect him!
+Dialogue: 0,0:00:21.91,0:00:22.72,B,,0,0,0,,Kenta!
+Dialogue: 0,0:00:23.54,0:00:24.16,B,,0,0,0,,Dammit!
+Dialogue: 0,0:00:26.69,0:00:28.91,B,,0,0,0,,Rai! You bastard!
+Dialogue: 0,0:01:03.61,0:01:04.66,B,,0,0,0,,Senpai…
+Dialogue: 0,0:01:09.57,0:01:12.99,B,,0,0,0,,Your objective was to kill a child like him?
+Dialogue: 0,0:01:18.78,0:01:19.87,B,,0,0,0,,W- wait!
+Dialogue: 0,0:01:20.58,0:01:22.86,B,,0,0,0,,This is your secret mission? Secret your ass!
+Dialogue: 0,0:01:28.85,0:01:34.08,9,,0,0,0,,{\alphaFF\t(0,2250,0.5,\alpha00)}The Boy with Crystal Eyes
+Dialogue: 0,0:01:31.25,0:01:34.08,8,,0,0,0,,{\alphaFF\t(0,300,0.8,\alpha00)}Second Part
+Dialogue: 0,0:01:41.52,0:01:42.02,B,,0,0,0,,Boss!
+Dialogue: 0,0:01:42.87,0:01:44.50,B,,0,0,0,,The target has evolved to Level 3.
+Dialogue: 0,0:01:45.08,0:01:46.58,B,,0,0,0,,There is no more time to lose.
+Dialogue: 0,0:01:48.01,0:01:48.88,B,,0,0,0,,Keep your guards up.
+Dialogue: 0,0:01:49.42,0:01:51.44,B,,0,0,0,,Targets are acting with…
+Dialogue: 0,0:01:54.55,0:01:55.53,B,,0,0,0,,Dagwon!
+Dialogue: 0,0:02:09.84,0:02:10.59,B,,0,0,0,,Erasure!
+Dialogue: 0,0:02:13.55,0:02:15.09,B,,0,0,0,,Shadow Pickaxe!
+Dialogue: 0,0:02:23.53,0:02:24.02,B,,0,0,0,,Ryu!
+Dialogue: 0,0:02:24.75,0:02:27.80,B,,0,0,0,,There's a cave 5'o clock 40 meters away.
+Dialogue: 0,0:02:27.80,0:02:28.67,B,,0,0,0,,Right!
+Dialogue: 0,0:02:31.70,0:02:32.86,B,,0,0,0,,You're not running away!
+Dialogue: 0,0:02:34.13,0:02:34.90,B,,0,0,0,,I won't let you do that!
+Dialogue: 0,0:02:45.25,0:02:46.62,B,,0,0,0,,Try Dagwon!
+Dialogue: 0,0:03:00.90,0:03:01.90,B,,0,0,0,,This way!
+Dialogue: 0,0:03:17.19,0:03:19.92,B,,0,0,0,,Even for Dagwon, you are bunch of amateurs.
+Dialogue: 0,0:03:20.26,0:03:21.70,B,,0,0,0,,You are no match for us!
+Dialogue: 0,0:03:25.60,0:03:27.22,B,,0,0,0,,The one who made my house disappear…
+Dialogue: 0,0:03:27.70,0:03:28.82,B,,0,0,0,,… is Rai?
+Dialogue: 0,0:03:30.19,0:03:33.13,B,,0,0,0,,Man, I guess the Space Police Organization is on its last legs!
+Dialogue: 0,0:03:33.13,0:03:34.98,B,,0,0,0,,An all-out attack to catch a kid, huh?
+Dialogue: 0,0:03:35.62,0:03:37.26,B,,0,0,0,,But why would they do that to Kenta?
+Dialogue: 0,0:03:37.73,0:03:39.44,B,,0,0,0,,-Isn't it obvious?\N-Huh?
+Dialogue: 0,0:03:39.94,0:03:42.80,B,,0,0,0,,He might think he transformed perfectly, but he's not fooling me!
+Dialogue: 0,0:03:44.27,0:03:46.93,B,,0,0,0,,Show your true identity, you damn alien!
+Dialogue: 0,0:03:49.19,0:03:51.24,B,,0,0,0,,What aspect of Kenta makes him an alien?!
+Dialogue: 0,0:03:51.24,0:03:53.75,B,,0,0,0,,Right! He's definitely a human.
+Dialogue: 0,0:03:53.75,0:03:55.22,B,,0,0,0,,It was a joke…
+Dialogue: 0,0:03:56.06,0:03:59.43,B,,0,0,0,,And even if he is an alien, he didn't really do a thing!
+Dialogue: 0,0:03:59.43,0:04:02.05,B,,0,0,0,,That's why I told you he's not an alien!
+Dialogue: 0,0:04:02.43,0:04:04.01,B,,0,0,0,,He's so pitiful.
+Dialogue: 0,0:04:05.70,0:04:06.70,B,,0,0,0,,Pitiful…
+Dialogue: 0,0:04:07.47,0:04:11.08,B,,0,0,0,,Damn Rai… how can he even think about shooting this weak boy?
+Dialogue: 0,0:04:11.37,0:04:12.88,B,,0,0,0,,Outrageous!
+Dialogue: 0,0:04:12.88,0:04:14.13,B,,0,0,0,,True, true.
+Dialogue: 0,0:04:14.58,0:04:15.15,B,,0,0,0,,Kenta.
+Dialogue: 0,0:04:15.80,0:04:17.70,B,,0,0,0,,I'll protect you no matter what.
+Dialogue: 0,0:04:18.18,0:04:19.42,B,,0,0,0,,It's not {\i1}I{\i0}!
+Dialogue: 0,0:04:19.92,0:04:21.55,B,,0,0,0,,It's {\i1}we{\i0}.
+Dialogue: 0,0:04:21.55,0:04:23.34,B,,0,0,0,,That's right! I'll help too!
+Dialogue: 0,0:04:32.80,0:04:34.27,B,,0,0,0,,You lost the target?
+Dialogue: 0,0:04:34.61,0:04:35.59,B,,0,0,0,,Yes!
+Dialogue: 0,0:04:35.59,0:04:36.38,B,,0,0,0,,I see.
+Dialogue: 0,0:04:36.95,0:04:37.69,B,,0,0,0,,Boss!
+Dialogue: 0,0:04:42.75,0:04:43.70,B,,0,0,0,,I'll…
+Dialogue: 0,0:04:44.16,0:04:45.53,B,,0,0,0,,… prepare for level 4.
+Dialogue: 0,0:05:04.98,0:05:05.71,B,,0,0,0,,Ryu!
+Dialogue: 0,0:05:07.99,0:05:08.80,B,,0,0,0,,Are you alright?
+Dialogue: 0,0:05:09.12,0:05:10.15,B,,0,0,0,,It's just a scratch.
+Dialogue: 0,0:05:10.15,0:05:13.17,B,,0,0,0,,-And?\N-There's total of 9 enemies, including Rai.
+Dialogue: 0,0:05:13.68,0:05:14.88,B,,0,0,0,,They'll find out shortly.
+Dialogue: 0,0:05:15.93,0:05:16.81,B,,0,0,0,,Where's the escape?
+Dialogue: 0,0:05:17.48,0:05:21.22,B,,0,0,0,,This cave is connected to the ground floor of our school. Let's move soon.
+Dialogue: 0,0:05:25.45,0:05:27.57,B,,0,0,0,,Dag Lombus Cannon - Activate!
+Dialogue: 0,0:05:50.64,0:05:51.71,B,,0,0,0,,Dammit!
+Dialogue: 0,0:05:52.47,0:05:54.59,B,,0,0,0,,Running away won't get us anywhere!
+Dialogue: 0,0:05:55.14,0:05:55.90,B,,0,0,0,,Right!
+Dialogue: 0,0:05:56.62,0:06:00.03,B,,0,0,0,,It seems that we will have to be able to transform too.
+Dialogue: 0,0:06:00.36,0:06:04.82,B,,0,0,0,,To each his own, you will go home to retrieve your Dag Commanders!
+Dialogue: 0,0:06:04.82,0:06:06.44,B,,0,0,0,,Right! Good idea!
+Dialogue: 0,0:06:06.44,0:06:08.28,B,,0,0,0,,Seems that we'll have to.
+Dialogue: 0,0:06:08.28,0:06:09.85,B,,0,0,0,,The Commander, eh?
+Dialogue: 0,0:06:09.85,0:06:10.88,B,,0,0,0,,What's wrong, Shin?
+Dialogue: 0,0:06:10.88,0:06:12.69,B,,0,0,0,,I wonder where I put that…
+Dialogue: 0,0:06:13.38,0:06:15.62,B,,0,0,0,,You lost your divine Dag Commander?!
+Dialogue: 0,0:06:15.94,0:06:19.50,B,,0,0,0,,Like I knew things like this would happen!
+Dialogue: 0,0:06:19.50,0:06:21.04,B,,0,0,0,,Anyway, let's hurry.
+Dialogue: 0,0:06:21.35,0:06:23.74,B,,0,0,0,,Be careful. They are skilled.
+Dialogue: 0,0:06:23.74,0:06:25.97,B,,0,0,0,,But they won't attack in the city.
+Dialogue: 0,0:06:26.28,0:06:29.89,B,,0,0,0,,Right. They seemed to avoid being seen by people.
+Dialogue: 0,0:06:30.42,0:06:32.42,B,,0,0,0,,Alright. Let's begin the operation!
+Dialogue: 0,0:06:33.03,0:06:36.77,B,,0,0,0,,When you retrieve your Dag Commander, gather in the 9th laboratory again.
+Dialogue: 0,0:06:37.11,0:06:38.05,B,,0,0,0,,Good luck!
+Dialogue: 0,0:06:41.25,0:06:42.98,B,,0,0,0,,Good luck, huh?
+Dialogue: 0,0:06:43.74,0:06:46.03,B,,0,0,0,,If my house didn't disappear, I'd also…
+Dialogue: 0,0:06:46.34,0:06:48.16,B,,0,0,0,,We're both homeless, I guess.
+Dialogue: 0,0:06:48.16,0:06:50.91,B,,0,0,0,,When my parents come back, they'll freaked out!
+Dialogue: 0,0:06:52.68,0:06:54.45,B,,0,0,0,,By the way, how's Minako doing?
+Dialogue: 0,0:06:54.45,0:06:55.88,B,,0,0,0,,Don't worry about her.
+Dialogue: 0,0:06:55.88,0:06:58.93,B,,0,0,0,,I see. She's your younger sister after all!!
+Dialogue: 0,0:07:00.01,0:07:02.05,B,,0,0,0,,Is the first class P. E.?
+Dialogue: 0,0:07:02.05,0:07:04.03,B,,0,0,0,,-Want to attend it?\N-Don't say such a stupid thing!
+Dialogue: 0,0:07:04.03,0:07:07.72,B,,0,0,0,,This is not the time to go to school! Right, Kenta?
+Dialogue: 0,0:07:07.72,0:07:10.91,B,,0,0,0,,-School…\N-Didn't you attend school?
+Dialogue: 0,0:07:12.91,0:07:14.99,B,,0,0,0,,I don't know if I envy you or not…
+Dialogue: 0,0:07:15.77,0:07:17.68,B,,0,0,0,,But still, it's fun unlike how it looks.
+Dialogue: 0,0:07:18.13,0:07:20.07,B,,0,0,0,,-Fun…\N-Yeah!
+Dialogue: 0,0:07:20.07,0:07:26.00,B,,0,0,0,,I hate studying, but there are various events like festivals or trips!
+Dialogue: 0,0:07:26.00,0:07:27.47,B,,0,0,0,,Events…
+Dialogue: 0,0:07:27.47,0:07:30.54,B,,0,0,0,,Moreover, what's good is that we get friends!
+Dialogue: 0,0:07:31.07,0:07:32.09,B,,0,0,0,,Friends?
+Dialogue: 0,0:07:32.09,0:07:32.72,B,,0,0,0,,Yeah!
+Dialogue: 0,0:07:33.22,0:07:33.97,B,,0,0,0,,Like him.
+Dialogue: 0,0:07:34.82,0:07:38.70,B,,0,0,0,,Those guys just before are also friends that I made in school.
+Dialogue: 0,0:07:39.03,0:07:41.58,B,,0,0,0,,School… Friends…
+Dialogue: 0,0:07:42.40,0:07:44.05,B,,0,0,0,,Of course, including you.
+Dialogue: 0,0:07:44.39,0:07:46.03,B,,0,0,0,,Nice to meet you, Kenta.
+Dialogue: 0,0:07:47.54,0:07:50.35,B,,0,0,0,,Ryu… En…
+Dialogue: 0,0:07:51.45,0:07:53.80,B,,0,0,0,,Friends… pitiful…
+Dialogue: 0,0:08:04.29,0:08:06.00,B,,0,0,0,,Commander~ Commander~ Commander~
+Dialogue: 0,0:08:06.34,0:08:06.99,B,,0,0,0,,Here!
+Dialogue: 0,0:08:07.40,0:08:08.57,B,,0,0,0,,Ouch…
+Dialogue: 0,0:08:23.33,0:08:24.32,B,,0,0,0,,Try Dag-
+Dialogue: 0,0:08:26.36,0:08:28.42,B,,0,0,0,,Where is that boy?!
+Dialogue: 0,0:08:28.86,0:08:30.35,B,,0,0,0,,Answer me!
+Dialogue: 0,0:08:36.44,0:08:38.38,B,,0,0,0,,-Geki!\N-Are you alright, Yoku?
+Dialogue: 0,0:08:41.02,0:08:43.16,B,,0,0,0,,Damn Rai… He's heading to the school!
+Dialogue: 0,0:08:43.17,0:08:45.39,B,,0,0,0,,We'll get you before that happens!
+Dialogue: 0,0:09:00.92,0:09:02.61,B,,0,0,0,,The battle has begun.
+Dialogue: 0,0:09:03.06,0:09:04.56,B,,0,0,0,,They're using force.
+Dialogue: 0,0:09:07.22,0:09:07.94,B,,0,0,0,,What's wrong?
+Dialogue: 0,0:09:07.94,0:09:11.09,B,,0,0,0,,I forgot! I have my Dag Commander!
+Dialogue: 0,0:09:11.09,0:09:11.84,B,,0,0,0,,Huh?
+Dialogue: 0,0:09:11.84,0:09:14.22,B,,0,0,0,,Kenta! I'll be back soon, so wait here!
+Dialogue: 0,0:09:14.66,0:09:15.36,B,,0,0,0,,No!
+Dialogue: 0,0:09:16.08,0:09:18.42,B,,0,0,0,,En… friend… so I can't!
+Dialogue: 0,0:09:18.87,0:09:22.22,B,,0,0,0,,Yes, I am your friend. I will never hand you to anybody else. Understood?
+Dialogue: 0,0:09:23.72,0:09:24.32,B,,0,0,0,,Ryu!
+Dialogue: 0,0:09:25.14,0:09:26.49,B,,0,0,0,,Take care of Kenta!
+Dialogue: 0,0:09:27.69,0:09:28.34,B,,0,0,0,,En!
+Dialogue: 0,0:09:38.72,0:09:39.53,B,,0,0,0,,Hurry…
+Dialogue: 0,0:09:39.56,0:09:40.83,B,,0,0,0,,To where Kenta is!
+Dialogue: 0,0:09:51.48,0:09:53.21,B,,0,0,0,,Crystal Boomerang!
+Dialogue: 0,0:09:59.86,0:10:01.74,B,,0,0,0,,Who is it, this early in the morning?
+Dialogue: 0,0:10:02.53,0:10:04.10,B,,0,0,0,,En, what's up?
+Dialogue: 0,0:10:04.62,0:10:06.40,B,,0,0,0,,Give me back my Dag Commander.
+Dialogue: 0,0:10:06.40,0:10:10.26,B,,0,0,0,,Huh? Didn't you give it to me? You're too late for that!
+Dialogue: 0,0:10:10.26,0:10:11.55,B,,0,0,0,,I'm handing it to a pawnshop.
+Dialogue: 0,0:10:11.99,0:10:13.01,B,,0,0,0,,Pawnshop?
+Dialogue: 0,0:10:13.72,0:10:15.96,B,,0,0,0,,I have to pay back the debt to Maria.
+Dialogue: 0,0:10:15.96,0:10:16.70,B,,0,0,0,,Huh?
+Dialogue: 0,0:10:16.70,0:10:18.82,B,,0,0,0,,Did you borrow any money recently?
+Dialogue: 0,0:10:18.82,0:10:19.49,B,,0,0,0,,Maria.
+Dialogue: 0,0:10:19.86,0:10:21.55,B,,0,0,0,,Where did you go since then?
+Dialogue: 0,0:10:21.55,0:10:22.56,B,,0,0,0,,Well…
+Dialogue: 0,0:10:23.45,0:10:25.04,B,,0,0,0,,That Kenta…
+Dialogue: 0,0:10:25.90,0:10:27.47,B,,0,0,0,,Doesn't he look familiar?
+Dialogue: 0,0:10:28.30,0:10:29.48,B,,0,0,0,,I think I got this.
+Dialogue: 0,0:10:29.48,0:10:30.00,B,,0,0,0,,Look.
+Dialogue: 0,0:10:31.12,0:10:32.40,B,,0,0,0,,A picture taken 8 years ago.
+Dialogue: 0,0:10:33.21,0:10:35.75,B,,0,0,0,,That kid looks just like him with you from the past!
+Dialogue: 0,0:10:35.75,0:10:37.70,B,,0,0,0,,Is that so? They don't look alike!
+Dialogue: 0,0:10:38.71,0:10:40.08,B,,0,0,0,,En!
+Dialogue: 0,0:10:41.25,0:10:42.00,B,,0,0,0,,Here you go!
+Dialogue: 0,0:10:43.44,0:10:43.79,B,,0,0,0,,See ya!
+Dialogue: 0,0:10:44.50,0:10:46.11,B,,0,0,0,,Don't overdo it!
+Dialogue: 0,0:10:46.48,0:10:47.53,B,,0,0,0,,Sure!
+Dialogue: 0,0:10:48.47,0:10:50.02,B,,0,0,0,,En, please don't die…
+Dialogue: 0,0:10:53.92,0:10:56.86,B,,0,0,0,,Kenta, absolutely never leave here!
+Dialogue: 0,0:10:56.86,0:10:57.55,B,,0,0,0,,Ryu!
+Dialogue: 0,0:11:11.28,0:11:12.63,B,,0,0,0,,Try Dagwon!
+Dialogue: 0,0:11:27.41,0:11:29.20,B,,0,0,0,,That must be Rai!
+Dialogue: 0,0:11:33.28,0:11:35.46,B,,0,0,0,,Kenta! Where are you?!
+Dialogue: 0,0:11:47.18,0:11:50.23,B,,0,0,0,,Watch where you're going! That was dangerous!
+Dialogue: 0,0:11:50.23,0:11:52.90,B,,0,0,0,,Are you an elementary school student? Are you skipping school?
+Dialogue: 0,0:11:53.41,0:11:55.56,B,,0,0,0,,-School…\N-Anyway!
+Dialogue: 0,0:11:55.56,0:11:57.84,B,,0,0,0,,I praise your free spirit!
+Dialogue: 0,0:11:58.38,0:12:01.58,B,,0,0,0,,School… friends… pitiful…
+Dialogue: 0,0:12:03.93,0:12:07.35,B,,0,0,0,,Hey, you're injured! Let's go to a hospital.
+Dialogue: 0,0:12:10.99,0:12:14.02,B,,0,0,0,,Kenta, you look like someone I know.
+Dialogue: 0,0:12:14.77,0:12:18.27,B,,0,0,0,,Well, at least you're better man than him.
+Dialogue: 0,0:12:19.00,0:12:21.67,B,,0,0,0,,Hey, would you like to go on a date after the hospital?
+Dialogue: 0,0:12:21.67,0:12:23.10,B,,0,0,0,,-Date…\N-Right.
+Dialogue: 0,0:12:23.57,0:12:27.22,B,,0,0,0,,Let's go play in an arcade, sing in a karaoke, and eat in a restaurant!
+Dialogue: 0,0:12:27.82,0:12:28.53,B,,0,0,0,,Eat…
+Dialogue: 0,0:12:29.14,0:12:32.21,B,,0,0,0,,You don't have to refuse! We're friends now.
+Dialogue: 0,0:12:32.78,0:12:34.15,B,,0,0,0,,Friends…
+Dialogue: 0,0:12:38.70,0:12:40.61,B,,0,0,0,,Friends, I do not want to kill.
+Dialogue: 0,0:12:41.58,0:12:42.47,B,,0,0,0,,Kenta!
+Dialogue: 0,0:12:48.48,0:12:49.51,B,,0,0,0,,Boss!
+Dialogue: 0,0:12:51.65,0:12:52.68,B,,0,0,0,,Kenta!
+Dialogue: 0,0:12:57.49,0:13:00.94,B,,0,0,0,,-You're really merciless, Rai\N-En…
+Dialogue: 0,0:13:00.94,0:13:02.09,B,,0,0,0,,Dammit!
+Dialogue: 0,0:13:07.76,0:13:09.68,B,,0,0,0,,Why did you get out of there?
+Dialogue: 0,0:13:09.68,0:13:11.48,B,,0,0,0,,En, I do not want to kill.
+Dialogue: 0,0:13:11.48,0:13:14.00,B,,0,0,0,,There's no way I'm that easily…
+Dialogue: 0,0:13:14.00,0:13:14.75,B,,0,0,0,,… killed!
+Dialogue: 0,0:13:22.22,0:13:23.02,B,,0,0,0,,Get lost!
+Dialogue: 0,0:13:28.08,0:13:30.20,B,,0,0,0,,-Sorry to keep you waiting!\N-You're late!
+Dialogue: 0,0:13:30.20,0:13:33.79,B,,0,0,0,,How dare you hand your Dag Commander over to someone else?! You damn idiot!
+Dialogue: 0,0:13:34.27,0:13:35.47,B,,0,0,0,,You're being noisy!
+Dialogue: 0,0:13:39.62,0:13:41.76,B,,0,0,0,,En! Take Kenta and run away!
+Dialogue: 0,0:13:51.36,0:13:54.29,B,,0,0,0,,Tell us. Why are you after that boy?!
+Dialogue: 0,0:13:54.29,0:13:55.20,B,,0,0,0,,Senpai…
+Dialogue: 0,0:13:55.71,0:13:57.25,B,,0,0,0,,Do not make me hurt you!
+Dialogue: 0,0:14:20.97,0:14:22.46,B,,0,0,0,,En, put me down.
+Dialogue: 0,0:14:22.46,0:14:24.23,B,,0,0,0,,-What?!\N-En, run away!
+Dialogue: 0,0:14:25.07,0:14:27.69,B,,0,0,0,,Are you worrying about me? Thank you.
+Dialogue: 0,0:14:29.74,0:14:32.32,B,,0,0,0,,Oh, right! Let's go! With everyone else!
+Dialogue: 0,0:14:35.71,0:14:38.04,B,,0,0,0,,I'll take you! To the sea!
+Dialogue: 0,0:14:41.05,0:14:42.99,B,,0,0,0,,Kenta will bring ruin to the Earth?!
+Dialogue: 0,0:14:42.99,0:14:48.34,B,,0,0,0,,The name of that creature is Deandozol, meaning {\i1}barren earth{\i0}.
+Dialogue: 0,0:14:48.34,0:14:50.13,B,,0,0,0,,What does it mean to bring ruin to the Earth?!
+Dialogue: 0,0:14:50.66,0:14:53.60,B,,0,0,0,,They let their seeds fly into Space.
+Dialogue: 0,0:14:54.06,0:15:01.29,B,,0,0,0,,When a seed falls onto a planet, it grows by soaking the life energy of that planet, and when it's done, it spreads again.
+Dialogue: 0,0:15:01.29,0:15:04.98,B,,0,0,0,,Because of that, numerous planets were destroyed up until now!
+Dialogue: 0,0:15:05.77,0:15:07.72,B,,0,0,0,,Why didn't you hurry up and tell us that earlier?!
+Dialogue: 0,0:15:07.72,0:15:10.00,B,,0,0,0,,If I told you, would you have helped us?
+Dialogue: 0,0:15:11.25,0:15:13.49,B,,0,0,0,,Would you have killed him by your own hands?!
+Dialogue: 0,0:15:36.83,0:15:38.77,B,,0,0,0,,Persistent bastards!
+Dialogue: 0,0:16:09.52,0:16:10.95,B,,0,0,0,,En, run away!
+Dialogue: 0,0:16:10.95,0:16:12.24,B,,0,0,0,,Believe in me.
+Dialogue: 0,0:16:13.01,0:16:13.49,B,,0,0,0,,En!
+Dialogue: 0,0:16:15.25,0:16:16.21,B,,0,0,0,,What's wrong, Kenta?!
+Dialogue: 0,0:16:18.99,0:16:19.97,B,,0,0,0,,No!
+Dialogue: 0,0:16:23.62,0:16:24.14,B,,0,0,0,,Kenta!
+Dialogue: 0,0:16:35.38,0:16:37.17,B,,0,0,0,,Was Kenta actually…
+Dialogue: 0,0:16:38.78,0:16:39.99,B,,0,0,0,,I…
+Dialogue: 0,0:16:42.25,0:16:44.02,B,,0,0,0,,… should have fell there.
+Dialogue: 0,0:16:48.11,0:16:49.34,B,,0,0,0,,Kenta!
+Dialogue: 0,0:16:51.90,0:16:52.70,B,,0,0,0,,Ryu!
+Dialogue: 0,0:16:52.70,0:16:54.26,B,,0,0,0,,Move away!
+Dialogue: 0,0:17:06.00,0:17:07.37,B,,0,0,0,,We were too late…
+Dialogue: 0,0:17:08.51,0:17:10.32,B,,0,0,0,,It evolved to level 4…
+Dialogue: 0,0:17:10.96,0:17:11.84,B,,0,0,0,,Level 4?
+Dialogue: 0,0:17:13.04,0:17:15.36,B,,0,0,0,,We cannot eliminate it with our devices anymore.
+Dialogue: 0,0:17:15.87,0:17:16.78,B,,0,0,0,,Eliminate?
+Dialogue: 0,0:17:17.39,0:17:19.25,B,,0,0,0,,Kenta is…
+Dialogue: 0,0:17:20.14,0:17:21.16,B,,0,0,0,,Kenta is…
+Dialogue: 0,0:17:21.16,0:17:22.80,B,,0,0,0,,-It's a lie!\N-It's not a lie!
+Dialogue: 0,0:17:23.53,0:17:25.42,B,,0,0,0,,That guy is a harmful insect of space.
+Dialogue: 0,0:17:25.81,0:17:27.17,B,,0,0,0,,I- insect?!
+Dialogue: 0,0:17:27.66,0:17:30.32,B,,0,0,0,,It will soon evolve to level 5.
+Dialogue: 0,0:17:30.32,0:17:31.62,B,,0,0,0,,When that happens…
+Dialogue: 0,0:17:31.62,0:17:34.08,B,,0,0,0,,-The Earth will perish!\N-Perish?!
+Dialogue: 0,0:17:44.05,0:17:47.39,B,,0,0,0,,I will go back to the satellite, and use the satellite weapon.
+Dialogue: 0,0:17:47.39,0:17:48.48,B,,0,0,0,,Satellite weapon?
+Dialogue: 0,0:17:48.84,0:17:54.80,B,,0,0,0,,Sankai and its surrounding cities will disappear too, but we have no other option.
+Dialogue: 0,0:17:55.41,0:17:57.31,B,,0,0,0,,-So, I'll…\N-Can you do this?
+Dialogue: 0,0:17:58.93,0:18:01.04,B,,0,0,0,,Can you shoot us?
+Dialogue: 0,0:18:02.17,0:18:04.33,B,,0,0,0,,That is my mission!
+Dialogue: 0,0:18:13.16,0:18:14.69,B,,0,0,0,,Farewell, senpais.
+Dialogue: 0,0:18:15.46,0:18:17.51,B,,0,0,0,,Please escape to a place far away.
+Dialogue: 0,0:18:31.96,0:18:34.69,B,,0,0,0,,Did you hear? Everyone, hurry and escape.
+Dialogue: 0,0:18:35.07,0:18:36.50,B,,0,0,0,,I cannot do that.
+Dialogue: 0,0:18:37.52,0:18:40.32,B,,0,0,0,,I am the honorary chief of discipline.
+Dialogue: 0,0:18:41.87,0:18:42.68,B,,0,0,0,,Kai…
+Dialogue: 0,0:18:42.68,0:18:45.68,B,,0,0,0,,I'll stay too. My date was canceled after all.
+Dialogue: 0,0:18:46.22,0:18:47.83,B,,0,0,0,,I'll drop the shift for my job too.
+Dialogue: 0,0:18:47.83,0:18:51.12,B,,0,0,0,,Also, I want to see how its level 5 looks!
+Dialogue: 0,0:18:51.85,0:18:54.16,B,,0,0,0,,You really never change, huh?
+Dialogue: 0,0:18:55.24,0:18:55.88,B,,0,0,0,,Everyone!
+Dialogue: 0,0:18:57.04,0:18:58.50,B,,0,0,0,,Energy charge complete.
+Dialogue: 0,0:18:58.83,0:19:01.30,B,,0,0,0,,-Target set.\N-Aim stabilization ready.
+Dialogue: 0,0:19:01.89,0:19:05.22,B,,0,0,0,,-We can fire at anytime.\N-Boss, press the shoot button!
+Dialogue: 0,0:19:06.02,0:19:10.16,B,,0,0,0,,When it evolves to level 5, killing it with the Dag Lombus Cannon will be impossible!
+Dialogue: 0,0:19:10.61,0:19:11.41,B,,0,0,0,,I know.
+Dialogue: 0,0:19:16.28,0:19:20.75,B,,0,0,0,,-But still I can't believe this.\N-It surely looked like a human.
+Dialogue: 0,0:19:21.21,0:19:23.22,B,,0,0,0,,-It's mimicry.\N-Mimicry?
+Dialogue: 0,0:19:23.62,0:19:26.82,B,,0,0,0,,By that, you mean a bug disguising as a leaf or branch, right?
+Dialogue: 0,0:19:27.73,0:19:33.90,B,,0,0,0,,It seems that the seed of Deandozol performs the mimicry of the first creature it sees when it lands on a planet.
+Dialogue: 0,0:19:34.60,0:19:38.10,B,,0,0,0,,If it spent 8 years in a place that nobody can find…
+Dialogue: 0,0:19:38.78,0:19:39.74,B,,0,0,0,,8 years?!
+Dialogue: 0,0:19:41.06,0:19:42.61,B,,0,0,0,,A picture taken 8 years ago.
+Dialogue: 0,0:19:42.61,0:19:45.01,B,,0,0,0,,That kid looks just like him with you from the past!
+Dialogue: 0,0:19:46.10,0:19:47.80,B,,0,0,0,,Kenta!
+Dialogue: 0,0:19:48.74,0:19:51.23,B,,0,0,0,,Hey, wait, Kenta!
+Dialogue: 0,0:19:53.13,0:19:54.69,B,,0,0,0,,What's wrong, Kenta?
+Dialogue: 0,0:20:06.99,0:20:07.78,B,,0,0,0,,No way…
+Dialogue: 0,0:20:08.50,0:20:09.33,B,,0,0,0,,How can it be?!
+Dialogue: 0,0:20:35.07,0:20:38.19,B,,0,0,0,,Kenta is En from 8 years ago.
+Dialogue: 0,0:20:38.52,0:20:40.82,B,,0,0,0,,That's why I wanted to hit him hard!
+Dialogue: 0,0:20:41.87,0:20:43.12,B,,0,0,0,,Kenta…
+Dialogue: 0,0:20:51.13,0:20:51.89,B,,0,0,0,,This is…
+Dialogue: 0,0:20:53.99,0:20:55.15,B,,0,0,0,,Level 5?!
+Dialogue: 0,0:21:10.14,0:21:10.93,B,,0,0,0,,Rai…
+Dialogue: 0,0:21:20.76,0:21:21.82,B,,0,0,0,,I couldn't press it.
+Dialogue: 0,0:21:23.55,0:21:25.07,B,,0,0,0,,Aiming at my senpais…
+Dialogue: 0,0:21:26.03,0:21:28.48,B,,0,0,0,,I couldn't press the button!
+Dialogue: 0,0:21:29.32,0:21:29.87,B,,0,0,0,,So then…
+Dialogue: 0,0:21:30.24,0:21:33.29,B,,0,0,0,,The planet destruction unit has already started to move.
+Dialogue: 0,0:21:34.05,0:21:37.25,B,,0,0,0,,There is no way to save the Earth anymore!
+Dialogue: 0,0:21:37.25,0:21:38.59,B,,0,0,0,,All of us…
+Dialogue: 0,0:21:39.74,0:21:41.62,B,,0,0,0,,… are disqualified as Dagwons.
+Dialogue: 0,0:21:50.45,0:21:51.38,B,,0,0,0,,What's that?
+Dialogue: 0,0:21:54.33,0:21:58.82,B,,0,0,0,,As its first step, Deandozol creates an energy field around itself.
+Dialogue: 0,0:21:59.23,0:22:03.26,B,,0,0,0,,Let's get away from here. There is nothing known about what's going on inside the field.
+Dialogue: 0,0:22:07.52,0:22:09.99,B,,0,0,0,,Senpai, if we don't escape quickly…
+Dialogue: 0,0:22:11.41,0:22:14.06,B,,0,0,0,,Sorry. Let us watch to the end.
+Dialogue: 0,0:22:56.43,0:22:58.16,B,,0,0,0,,Will there…
+Dialogue: 0,0:22:58.69,0:22:59.46,B,,0,0,0,,… be a god?
+Dialogue: 0,0:23:02.32,0:23:04.82,B,,0,0,0,,I think it doesn't exist.
+Dialogue: 0,0:23:07.25,0:23:08.75,B,,0,0,0,,Look at this.
+Dialogue: 0,0:23:09.79,0:23:11.55,B,,0,0,0,,If there was one…
+Dialogue: 0,0:23:14.90,0:23:17.64,B,,0,0,0,,… it would never do something this cruel.
+Dialogue: 0,0:23:23.85,0:23:24.56,B,,0,0,0,,En…
+Dialogue: 0,0:23:26.41,0:23:27.15,B,,0,0,0,,Kenta!
+Dialogue: 0,0:23:27.80,0:23:28.65,B,,0,0,0,,Is that Kenta?
+Dialogue: 0,0:23:30.42,0:23:31.04,B,,0,0,0,,En…
+Dialogue: 0,0:23:32.02,0:23:33.57,B,,0,0,0,,Miyuki told me.
+Dialogue: 0,0:23:34.01,0:23:34.93,B,,0,0,0,,Miyuki?
+Dialogue: 0,0:23:35.73,0:23:39.73,B,,0,0,0,,That En, Miyuki, and me… The three of us are brothers.
+Dialogue: 0,0:23:40.37,0:23:41.58,B,,0,0,0,,We are brothers?
+Dialogue: 0,0:23:42.22,0:23:42.96,B,,0,0,0,,Moreover…
+Dialogue: 0,0:23:44.30,0:23:49.31,B,,0,0,0,,Kai, Shin, Yoku, Ryu, Geki, and Rai too…
+Dialogue: 0,0:23:50.06,0:23:52.37,B,,0,0,0,,… are En's dearest friends.
+Dialogue: 0,0:23:52.88,0:23:55.52,B,,0,0,0,,So, will you respond to my request?
+Dialogue: 0,0:23:56.11,0:23:56.77,B,,0,0,0,,Request?
+Dialogue: 0,0:23:57.26,0:23:59.98,B,,0,0,0,,With your powers, take me…
+Dialogue: 0,0:24:01.20,0:24:04.80,B,,0,0,0,,In this energy field, you'll be able to.
+Dialogue: 0,0:24:36.97,0:24:37.94,B,,0,0,0,,This is…
+Dialogue: 0,0:24:38.49,0:24:40.06,B,,0,0,0,,Kenta, you…!
+Dialogue: 0,0:25:01.24,0:25:02.37,B,,0,0,0,,Must we…
+Dialogue: 0,0:25:03.12,0:25:04.66,B,,0,0,0,,Must we do this?
+Dialogue: 0,0:25:04.66,0:25:06.91,B,,0,0,0,,Please. Take me…
+Dialogue: 0,0:25:17.72,0:25:19.25,B,,0,0,0,,Please, En!
+Dialogue: 0,0:25:49.07,0:25:50.67,B,,0,0,0,,En… brother…
+Dialogue: 0,0:25:57.87,0:26:00.98,B,,0,0,0,,Kenta!
+Dialogue: 0,0:26:08.59,0:26:12.62,B,,0,0,0,,-Deandozol's energy reaction has disappeared.\N-No way! It's impossible!
+Dialogue: 0,0:26:38.61,0:26:47.39,2,,0,0,0,,{\pos(320,440)\fad(300,300)}歩道橋の上 君が手を振った
+Dialogue: 0,0:26:47.66,0:26:56.40,2,,0,0,0,,{\pos(320,440)\fad(300,300)}インディゴのシャツが 空と交わる
+Dialogue: 0,0:26:56.55,0:27:05.28,2,,0,0,0,,{\pos(320,440)\fad(300,300)}約束通りに 僕はこうやって
+Dialogue: 0,0:27:05.57,0:27:14.36,2,,0,0,0,,{\pos(320,440)\fad(300,300)}笑顔に着がえて 見送るのさ
+Dialogue: 0,0:27:14.34,0:27:23.02,2,,0,0,0,,{\pos(320,440)\fad(300,300)}望むままに 君は 羽ばたいてく
+Dialogue: 0,0:27:23.54,0:27:34.94,2,,0,0,0,,{\pos(320,440)\fad(300,300)}自由な心を 誇りに思うよ
+Dialogue: 0,0:27:34.64,0:27:39.55,2,,0,0,0,,{\pos(320,440)\fad(300,300)}もしも辛く なった日は
+Dialogue: 0,0:27:39.25,0:27:44.02,2,,0,0,0,,{\pos(320,440)\fad(300,300)}黙って目を 閉じるんだ
+Dialogue: 0,0:27:43.72,0:27:52.64,2,,0,0,0,,{\pos(320,440)\fad(300,300)}ときめく気持ちが よみがえるはず
+Dialogue: 0,0:27:52.73,0:27:55.22,2,,0,0,0,,{\pos(320,440)\fad(300,300)}ひとつひとつ
+Dialogue: 0,0:27:54.92,0:28:02.00,2,,0,0,0,,{\pos(320,440)\fad(300,300)}僕たちが 描いてきた 想い出は
+Dialogue: 0,0:28:01.70,0:28:09.01,2,,0,0,0,,{\pos(320,440)\fad(300,300)}語りかけるだろう 確かにそして
+Dialogue: 0,0:28:08.71,0:28:17.52,2,,0,0,0,,{\pos(320,440)\fad(300,300)}永遠に…
+Dialogue: 0,0:26:38.61,0:26:47.39,5,,0,0,0,,{\pos(320,470)\fad(300,300)}High above the overpass, you waved your hand
+Dialogue: 0,0:26:47.66,0:26:56.40,5,,0,0,0,,{\pos(320,470)\fad(300,300)}Indigo shirts cross with the sky
+Dialogue: 0,0:26:56.55,0:27:05.28,5,,0,0,0,,{\pos(320,470)\fad(300,300)}As promised, I am like this
+Dialogue: 0,0:27:05.57,0:27:14.36,5,,0,0,0,,{\pos(320,470)\fad(300,300)}Sending for you after changing to a smiling face
+Dialogue: 0,0:27:14.34,0:27:23.02,5,,0,0,0,,{\pos(320,470)\fad(300,300)}Go and leave your hopes on flapping wings
+Dialogue: 0,0:27:23.54,0:27:34.94,5,,0,0,0,,{\pos(320,470)\fad(300,300)}Be proud of your free soul
+Dialogue: 0,0:27:34.64,0:27:39.55,5,,0,0,0,,{\pos(320,470)\fad(300,300)}On a day when you became painful
+Dialogue: 0,0:27:39.25,0:27:44.02,5,,0,0,0,,{\pos(320,470)\fad(300,300)}I silently close my eyes
+Dialogue: 0,0:27:43.72,0:27:52.64,5,,0,0,0,,{\pos(320,470)\fad(300,300)}Your fluttering feelings will be revived
+Dialogue: 0,0:27:52.73,0:27:55.22,5,,0,0,0,,{\pos(320,470)\fad(300,300)}One by one
+Dialogue: 0,0:27:54.92,0:28:02.00,5,,0,0,0,,{\pos(320,470)\fad(300,300)}The memories we drew…
+Dialogue: 0,0:28:01.70,0:28:09.01,5,,0,0,0,,{\pos(320,470)\fad(300,300)}…will be talked about, definitely and…
+Dialogue: 0,0:28:08.71,0:28:17.52,5,,0,0,0,,{\pos(320,470)\fad(300,300)}forever…
+Dialogue: 0,0:28:19.26,0:28:23.26,B,,0,0,0,,Original Korean Subtitles by Jaebari (재바리)\NTranslated to English by Subdivers\NChecked by Great Exkaiser103
+Dialogue: 0,0:26:38.61,0:26:47.39,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(61,0,579,480)\t(0,300,\clip(61,0,579,480))\t(300,680,\clip(95,0,579,480))}ho{\t(680,960,\clip(129,0,579,480))}do{\t(960,1240,\clip(147,0,579,480))}u{\t(1240,1530,\clip(196,0,579,480))}kyo{\t(1530,1790,\clip(214,0,579,480))}u{\t(1790,1790,\clip(222,0,579,480))} {\t(1790,2340,\clip(257,0,579,480))}no{\t(2340,2340,\clip(265,0,579,480))} {\t(2340,2620,\clip(283,0,579,480))}u{\t(2620,4750,\clip(299,0,579,480))}e{\t(4750,4750,\clip(308,0,579,480))} {\t(4750,5120,\clip(333,0,579,480))}ki{\t(5120,5400,\clip(368,0,579,480))}mi{\t(5400,5400,\clip(377,0,579,480))} {\t(5400,5700,\clip(411,0,579,480))}ga{\t(5700,5700,\clip(420,0,579,480))} {\t(5700,6020,\clip(447,0,579,480))}te{\t(6020,6020,\clip(456,0,579,480))} {\t(6020,6290,\clip(496,0,579,480))}wo{\t(6290,6290,\clip(505,0,579,480))} {\t(6290,7100,\clip(544,0,579,480))}fut{\t(7100,8480,\clip(571,0,579,480))}ta{\t(8480,8780,\clip(571,0,579,480))}
+Dialogue: 0,0:26:38.61,0:26:47.39,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(65,0,65,480)\t(0,300,\clip(0,0,65,480))\t(300,680,\clip(0,0,99,480))}ho{\t(680,960,\clip(0,0,133,480))}do{\t(960,1240,\clip(0,0,151,480))}u{\t(1240,1530,\clip(0,0,200,480))}kyo{\t(1530,1790,\clip(0,0,218,480))}u{\t(1790,1790,\clip(0,0,226,480))} {\t(1790,2340,\clip(0,0,261,480))}no{\t(2340,2340,\clip(0,0,269,480))} {\t(2340,2620,\clip(0,0,287,480))}u{\t(2620,4750,\clip(0,0,303,480))}e{\t(4750,4750,\clip(0,0,312,480))} {\t(4750,5120,\clip(0,0,337,480))}ki{\t(5120,5400,\clip(0,0,372,480))}mi{\t(5400,5400,\clip(0,0,381,480))} {\t(5400,5700,\clip(0,0,415,480))}ga{\t(5700,5700,\clip(0,0,424,480))} {\t(5700,6020,\clip(0,0,451,480))}te{\t(6020,6020,\clip(0,0,460,480))} {\t(6020,6290,\clip(0,0,500,480))}wo{\t(6290,6290,\clip(0,0,509,480))} {\t(6290,7100,\clip(0,0,548,480))}fut{\t(7100,8480,\clip(0,0,575,480))}ta{\t(8480,8780,\clip(0,0,575,480))}
+Dialogue: 0,0:26:47.66,0:26:56.40,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(23,0,617,480)\t(0,300,\clip(23,0,617,480))\t(300,650,\clip(34,0,617,480))}I{\t(650,850,\clip(58,0,617,480))}N{\t(850,1170,\clip(90,0,617,480))}DI{\t(1170,1430,\clip(135,0,617,480))}GO{\t(1430,1430,\clip(144,0,617,480))} {\t(1430,1690,\clip(178,0,617,480))}no{\t(1690,1690,\clip(187,0,617,480))} {\t(1690,1980,\clip(249,0,617,480))}SHA{\t(1980,2570,\clip(310,0,617,480))}TSU{\t(2570,2570,\clip(318,0,617,480))} {\t(2570,3230,\clip(352,0,617,480))}ga{\t(3230,3230,\clip(361,0,617,480))} {\t(3230,3920,\clip(392,0,617,480))}so{\t(3920,4780,\clip(421,0,617,480))}ra{\t(4780,4780,\clip(430,0,617,480))} {\t(4780,5300,\clip(470,0,617,480))}wo{\t(5300,5300,\clip(479,0,617,480))} {\t(5300,5620,\clip(521,0,617,480))}ma{\t(5620,6040,\clip(539,0,617,480))}ji{\t(6040,6200,\clip(578,0,617,480))}wa{\t(6200,8440,\clip(609,0,617,480))}ru{\t(8440,8740,\clip(609,0,617,480))}
+Dialogue: 0,0:26:47.66,0:26:56.40,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(27,0,27,480)\t(0,300,\clip(0,0,27,480))\t(300,650,\clip(0,0,38,480))}I{\t(650,850,\clip(0,0,62,480))}N{\t(850,1170,\clip(0,0,94,480))}DI{\t(1170,1430,\clip(0,0,139,480))}GO{\t(1430,1430,\clip(0,0,148,480))} {\t(1430,1690,\clip(0,0,182,480))}no{\t(1690,1690,\clip(0,0,191,480))} {\t(1690,1980,\clip(0,0,253,480))}SHA{\t(1980,2570,\clip(0,0,314,480))}TSU{\t(2570,2570,\clip(0,0,322,480))} {\t(2570,3230,\clip(0,0,356,480))}ga{\t(3230,3230,\clip(0,0,365,480))} {\t(3230,3920,\clip(0,0,396,480))}so{\t(3920,4780,\clip(0,0,425,480))}ra{\t(4780,4780,\clip(0,0,434,480))} {\t(4780,5300,\clip(0,0,474,480))}wo{\t(5300,5300,\clip(0,0,483,480))} {\t(5300,5620,\clip(0,0,525,480))}ma{\t(5620,6040,\clip(0,0,543,480))}ji{\t(6040,6200,\clip(0,0,582,480))}wa{\t(6200,8440,\clip(0,0,613,480))}ru{\t(8440,8740,\clip(0,0,613,480))}
+Dialogue: 0,0:26:56.55,0:27:05.28,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(64,0,576,480)\t(0,300,\clip(64,0,576,480))\t(300,670,\clip(96,0,576,480))}ya{\t(670,930,\clip(130,0,576,480))}ku{\t(930,1210,\clip(161,0,576,480))}so{\t(1210,1480,\clip(195,0,576,480))}ku{\t(1480,1480,\clip(204,0,576,480))} {\t(1480,1810,\clip(238,0,576,480))}do{\t(1810,2240,\clip(255,0,576,480))}o{\t(2240,2570,\clip(277,0,576,480))}ri{\t(2570,2570,\clip(286,0,576,480))} {\t(2570,4810,\clip(312,0,576,480))}ni{\t(4810,4810,\clip(321,0,576,480))} {\t(4810,5120,\clip(355,0,576,480))}bo{\t(5120,5410,\clip(389,0,576,480))}ku{\t(5410,5410,\clip(398,0,576,480))} {\t(5410,5720,\clip(438,0,576,480))}wa{\t(5720,5720,\clip(447,0,576,480))} {\t(5720,6020,\clip(480,0,576,480))}ko{\t(6020,6220,\clip(498,0,576,480))}u{\t(6220,6790,\clip(529,0,576,480))}ya{\t(6790,7120,\clip(541,0,576,480))}t{\t(7120,8430,\clip(568,0,576,480))}te{\t(8430,8730,\clip(568,0,576,480))}
+Dialogue: 0,0:26:56.55,0:27:05.28,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(68,0,68,480)\t(0,300,\clip(0,0,68,480))\t(300,670,\clip(0,0,100,480))}ya{\t(670,930,\clip(0,0,134,480))}ku{\t(930,1210,\clip(0,0,165,480))}so{\t(1210,1480,\clip(0,0,199,480))}ku{\t(1480,1480,\clip(0,0,208,480))} {\t(1480,1810,\clip(0,0,242,480))}do{\t(1810,2240,\clip(0,0,259,480))}o{\t(2240,2570,\clip(0,0,281,480))}ri{\t(2570,2570,\clip(0,0,290,480))} {\t(2570,4810,\clip(0,0,316,480))}ni{\t(4810,4810,\clip(0,0,325,480))} {\t(4810,5120,\clip(0,0,359,480))}bo{\t(5120,5410,\clip(0,0,393,480))}ku{\t(5410,5410,\clip(0,0,402,480))} {\t(5410,5720,\clip(0,0,442,480))}wa{\t(5720,5720,\clip(0,0,451,480))} {\t(5720,6020,\clip(0,0,484,480))}ko{\t(6020,6220,\clip(0,0,502,480))}u{\t(6220,6790,\clip(0,0,533,480))}ya{\t(6790,7120,\clip(0,0,545,480))}t{\t(7120,8430,\clip(0,0,572,480))}te{\t(8430,8730,\clip(0,0,572,480))}
+Dialogue: 0,0:27:05.57,0:27:14.36,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(105,0,535,480)\t(0,300,\clip(105,0,535,480))\t(300,630,\clip(122,0,535,480))}e{\t(630,930,\clip(156,0,535,480))}ga{\t(930,1180,\clip(172,0,535,480))}o{\t(1180,1180,\clip(181,0,535,480))} {\t(1180,1440,\clip(207,0,535,480))}ni{\t(1440,1440,\clip(216,0,535,480))} {\t(1440,1760,\clip(242,0,535,480))}ki{\t(1760,2040,\clip(276,0,535,480))}ga{\t(2040,2560,\clip(292,0,535,480))}e{\t(2560,3390,\clip(319,0,535,480))}te{\t(3390,3390,\clip(328,0,535,480))} {\t(3390,3950,\clip(363,0,535,480))}mi{\t(3950,5360,\clip(379,0,535,480))}o{\t(5360,5620,\clip(414,0,535,480))}ku{\t(5620,5930,\clip(444,0,535,480))}ru{\t(5930,5930,\clip(453,0,535,480))} {\t(5930,6450,\clip(487,0,535,480))}no{\t(6450,6450,\clip(496,0,535,480))} {\t(6450,8490,\clip(527,0,535,480))}sa{\t(8490,8790,\clip(527,0,535,480))}
+Dialogue: 0,0:27:05.57,0:27:14.36,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(109,0,109,480)\t(0,300,\clip(0,0,109,480))\t(300,630,\clip(0,0,126,480))}e{\t(630,930,\clip(0,0,160,480))}ga{\t(930,1180,\clip(0,0,176,480))}o{\t(1180,1180,\clip(0,0,185,480))} {\t(1180,1440,\clip(0,0,211,480))}ni{\t(1440,1440,\clip(0,0,220,480))} {\t(1440,1760,\clip(0,0,246,480))}ki{\t(1760,2040,\clip(0,0,280,480))}ga{\t(2040,2560,\clip(0,0,296,480))}e{\t(2560,3390,\clip(0,0,323,480))}te{\t(3390,3390,\clip(0,0,332,480))} {\t(3390,3950,\clip(0,0,367,480))}mi{\t(3950,5360,\clip(0,0,383,480))}o{\t(5360,5620,\clip(0,0,418,480))}ku{\t(5620,5930,\clip(0,0,448,480))}ru{\t(5930,5930,\clip(0,0,457,480))} {\t(5930,6450,\clip(0,0,491,480))}no{\t(6450,6450,\clip(0,0,500,480))} {\t(6450,8490,\clip(0,0,531,480))}sa{\t(8490,8790,\clip(0,0,531,480))}
+Dialogue: 0,0:27:14.34,0:27:23.02,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(51,0,589,480)\t(0,300,\clip(51,0,589,480))\t(300,750,\clip(85,0,589,480))}no{\t(750,1080,\clip(116,0,589,480))}zo{\t(1080,1330,\clip(160,0,589,480))}mu{\t(1330,1330,\clip(169,0,589,480))} {\t(1330,1620,\clip(211,0,589,480))}ma{\t(1620,1830,\clip(254,0,589,480))}ma{\t(1830,1830,\clip(262,0,589,480))} {\t(1830,3010,\clip(289,0,589,480))}ni{\t(3010,3010,\clip(297,0,589,480))} {\t(3010,3610,\clip(323,0,589,480))}ki{\t(3610,4170,\clip(358,0,589,480))}mi{\t(4170,4170,\clip(367,0,589,480))} {\t(4170,4990,\clip(406,0,589,480))}wa{\t(4990,4990,\clip(415,0,589,480))} {\t(4990,5290,\clip(449,0,589,480))}ha{\t(5290,5560,\clip(483,0,589,480))}ba{\t(5560,5850,\clip(511,0,589,480))}ta{\t(5850,6160,\clip(520,0,589,480))}i{\t(6160,6340,\clip(547,0,589,480))}te{\t(6340,8380,\clip(581,0,589,480))}ku{\t(8380,8680,\clip(581,0,589,480))}
+Dialogue: 0,0:27:14.34,0:27:23.02,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(55,0,55,480)\t(0,300,\clip(0,0,55,480))\t(300,750,\clip(0,0,89,480))}no{\t(750,1080,\clip(0,0,120,480))}zo{\t(1080,1330,\clip(0,0,164,480))}mu{\t(1330,1330,\clip(0,0,173,480))} {\t(1330,1620,\clip(0,0,215,480))}ma{\t(1620,1830,\clip(0,0,258,480))}ma{\t(1830,1830,\clip(0,0,266,480))} {\t(1830,3010,\clip(0,0,293,480))}ni{\t(3010,3010,\clip(0,0,301,480))} {\t(3010,3610,\clip(0,0,327,480))}ki{\t(3610,4170,\clip(0,0,362,480))}mi{\t(4170,4170,\clip(0,0,371,480))} {\t(4170,4990,\clip(0,0,410,480))}wa{\t(4990,4990,\clip(0,0,419,480))} {\t(4990,5290,\clip(0,0,453,480))}ha{\t(5290,5560,\clip(0,0,487,480))}ba{\t(5560,5850,\clip(0,0,515,480))}ta{\t(5850,6160,\clip(0,0,524,480))}i{\t(6160,6340,\clip(0,0,551,480))}te{\t(6340,8380,\clip(0,0,585,480))}ku{\t(8380,8680,\clip(0,0,585,480))}
+Dialogue: 0,0:27:23.54,0:27:34.94,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(54,0,586,480)\t(0,300,\clip(54,0,586,480))\t(300,1170,\clip(122,0,586,480))}jiyuu{\t(1170,1170,\clip(131,0,586,480))} {\t(1170,1440,\clip(165,0,586,480))}na{\t(1440,1440,\clip(174,0,586,480))} {\t(1440,2550,\clip(270,0,586,480))}kokoro{\t(2550,2550,\clip(278,0,586,480))} {\t(2550,3370,\clip(318,0,586,480))}wo{\t(3370,3370,\clip(327,0,586,480))} {\t(3370,4800,\clip(417,0,586,480))}hokori{\t(4800,4800,\clip(425,0,586,480))} {\t(4800,5370,\clip(452,0,586,480))}ni{\t(5370,5370,\clip(461,0,586,480))} {\t(5370,6190,\clip(537,0,586,480))}omou{\t(6190,6190,\clip(546,0,586,480))} {\t(6190,11210,\clip(578,0,586,480))}yo{\t(11210,11400,\clip(578,0,586,480))}
+Dialogue: 0,0:27:23.54,0:27:34.94,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(58,0,58,480)\t(0,300,\clip(0,0,58,480))\t(300,1170,\clip(0,0,126,480))}jiyuu{\t(1170,1170,\clip(0,0,135,480))} {\t(1170,1440,\clip(0,0,169,480))}na{\t(1440,1440,\clip(0,0,178,480))} {\t(1440,2550,\clip(0,0,274,480))}kokoro{\t(2550,2550,\clip(0,0,282,480))} {\t(2550,3370,\clip(0,0,322,480))}wo{\t(3370,3370,\clip(0,0,331,480))} {\t(3370,4800,\clip(0,0,421,480))}hokori{\t(4800,4800,\clip(0,0,429,480))} {\t(4800,5370,\clip(0,0,456,480))}ni{\t(5370,5370,\clip(0,0,465,480))} {\t(5370,6190,\clip(0,0,541,480))}omou{\t(6190,6190,\clip(0,0,550,480))} {\t(6190,11210,\clip(0,0,582,480))}yo{\t(11210,11400,\clip(0,0,582,480))}
+Dialogue: 0,0:27:34.64,0:27:39.55,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(113,0,527,480)\t(0,300,\clip(113,0,527,480))\t(300,630,\clip(155,0,527,480))}mo{\t(630,990,\clip(196,0,527,480))}shi{\t(990,1230,\clip(239,0,527,480))}mo{\t(1230,1230,\clip(247,0,527,480))} {\t(1230,1540,\clip(290,0,527,480))}tsu{\t(1540,1810,\clip(320,0,527,480))}ra{\t(1810,2650,\clip(354,0,527,480))}ku{\t(2650,2650,\clip(363,0,527,480))} {\t(2650,3220,\clip(397,0,527,480))}na{\t(3220,3490,\clip(408,0,527,480))}t{\t(3490,3760,\clip(435,0,527,480))}ta{\t(3760,3760,\clip(444,0,527,480))} {\t(3760,4080,\clip(471,0,527,480))}hi{\t(4080,4080,\clip(479,0,527,480))} {\t(4080,4910,\clip(519,0,527,480))}wa
+Dialogue: 0,0:27:34.64,0:27:39.55,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(117,0,117,480)\t(0,300,\clip(0,0,117,480))\t(300,630,\clip(0,0,159,480))}mo{\t(630,990,\clip(0,0,200,480))}shi{\t(990,1230,\clip(0,0,243,480))}mo{\t(1230,1230,\clip(0,0,251,480))} {\t(1230,1540,\clip(0,0,294,480))}tsu{\t(1540,1810,\clip(0,0,324,480))}ra{\t(1810,2650,\clip(0,0,358,480))}ku{\t(2650,2650,\clip(0,0,367,480))} {\t(2650,3220,\clip(0,0,401,480))}na{\t(3220,3490,\clip(0,0,412,480))}t{\t(3490,3760,\clip(0,0,439,480))}ta{\t(3760,3760,\clip(0,0,448,480))} {\t(3760,4080,\clip(0,0,475,480))}hi{\t(4080,4080,\clip(0,0,483,480))} {\t(4080,4910,\clip(0,0,523,480))}wa
+Dialogue: 0,0:27:39.25,0:27:44.02,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(141,0,499,480)\t(0,300,\clip(141,0,499,480))\t(300,590,\clip(175,0,499,480))}da{\t(590,940,\clip(217,0,499,480))}ma{\t(940,1180,\clip(228,0,499,480))}t{\t(1180,1430,\clip(255,0,499,480))}te{\t(1430,1430,\clip(264,0,499,480))} {\t(1430,1710,\clip(306,0,499,480))}me{\t(1710,1710,\clip(315,0,499,480))} {\t(1710,2530,\clip(355,0,499,480))}wo{\t(2530,2530,\clip(364,0,499,480))} {\t(2530,3100,\clip(392,0,499,480))}to{\t(3100,3390,\clip(409,0,499,480))}ji{\t(3390,3640,\clip(440,0,499,480))}ru{\t(3640,3920,\clip(457,0,499,480))}n{\t(3920,4770,\clip(491,0,499,480))}da
+Dialogue: 0,0:27:39.25,0:27:44.02,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(145,0,145,480)\t(0,300,\clip(0,0,145,480))\t(300,590,\clip(0,0,179,480))}da{\t(590,940,\clip(0,0,221,480))}ma{\t(940,1180,\clip(0,0,232,480))}t{\t(1180,1430,\clip(0,0,259,480))}te{\t(1430,1430,\clip(0,0,268,480))} {\t(1430,1710,\clip(0,0,310,480))}me{\t(1710,1710,\clip(0,0,319,480))} {\t(1710,2530,\clip(0,0,359,480))}wo{\t(2530,2530,\clip(0,0,368,480))} {\t(2530,3100,\clip(0,0,396,480))}to{\t(3100,3390,\clip(0,0,413,480))}ji{\t(3390,3640,\clip(0,0,444,480))}ru{\t(3640,3920,\clip(0,0,461,480))}n{\t(3920,4770,\clip(0,0,495,480))}da
+Dialogue: 0,0:27:43.72,0:27:52.64,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(55,0,585,480)\t(0,300,\clip(55,0,585,480))\t(300,600,\clip(82,0,585,480))}to{\t(600,890,\clip(108,0,585,480))}ki{\t(890,1160,\clip(150,0,585,480))}me{\t(1160,1430,\clip(184,0,585,480))}ku{\t(1430,1430,\clip(193,0,585,480))} {\t(1430,1710,\clip(218,0,585,480))}ki{\t(1710,2210,\clip(261,0,585,480))}mo{\t(2210,2540,\clip(303,0,585,480))}chi{\t(2540,2540,\clip(312,0,585,480))} {\t(2540,3660,\clip(346,0,585,480))}ga{\t(3660,3660,\clip(354,0,585,480))} {\t(3660,3940,\clip(386,0,585,480))}yo{\t(3940,4570,\clip(421,0,585,480))}mi{\t(4570,5080,\clip(455,0,585,480))}ga{\t(5080,5380,\clip(472,0,585,480))}e{\t(5380,5650,\clip(502,0,585,480))}ru{\t(5650,5650,\clip(511,0,585,480))} {\t(5650,5870,\clip(545,0,585,480))}ha{\t(5870,8620,\clip(577,0,585,480))}zu{\t(8620,8920,\clip(577,0,585,480))}
+Dialogue: 0,0:27:43.72,0:27:52.64,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(59,0,59,480)\t(0,300,\clip(0,0,59,480))\t(300,600,\clip(0,0,86,480))}to{\t(600,890,\clip(0,0,112,480))}ki{\t(890,1160,\clip(0,0,154,480))}me{\t(1160,1430,\clip(0,0,188,480))}ku{\t(1430,1430,\clip(0,0,197,480))} {\t(1430,1710,\clip(0,0,222,480))}ki{\t(1710,2210,\clip(0,0,265,480))}mo{\t(2210,2540,\clip(0,0,307,480))}chi{\t(2540,2540,\clip(0,0,316,480))} {\t(2540,3660,\clip(0,0,350,480))}ga{\t(3660,3660,\clip(0,0,358,480))} {\t(3660,3940,\clip(0,0,390,480))}yo{\t(3940,4570,\clip(0,0,425,480))}mi{\t(4570,5080,\clip(0,0,459,480))}ga{\t(5080,5380,\clip(0,0,476,480))}e{\t(5380,5650,\clip(0,0,506,480))}ru{\t(5650,5650,\clip(0,0,515,480))} {\t(5650,5870,\clip(0,0,549,480))}ha{\t(5870,8620,\clip(0,0,581,480))}zu{\t(8620,8920,\clip(0,0,581,480))}
+Dialogue: 0,0:27:52.73,0:27:55.22,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(215,0,425,480)\t(0,300,\clip(215,0,425,480))\t(300,570,\clip(241,0,425,480))}hi{\t(570,830,\clip(269,0,425,480))}to{\t(830,1100,\clip(312,0,425,480))}tsu{\t(1100,1100,\clip(320,0,425,480))} {\t(1100,1360,\clip(347,0,425,480))}hi{\t(1360,1620,\clip(374,0,425,480))}to{\t(1620,2490,\clip(417,0,425,480))}tsu
+Dialogue: 0,0:27:52.73,0:27:55.22,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(219,0,219,480)\t(0,300,\clip(0,0,219,480))\t(300,570,\clip(0,0,245,480))}hi{\t(570,830,\clip(0,0,273,480))}to{\t(830,1100,\clip(0,0,316,480))}tsu{\t(1100,1100,\clip(0,0,324,480))} {\t(1100,1360,\clip(0,0,351,480))}hi{\t(1360,1620,\clip(0,0,378,480))}to{\t(1620,2490,\clip(0,0,421,480))}tsu
+Dialogue: 0,0:27:54.92,0:28:02.00,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(68,0,572,480)\t(0,300,\clip(68,0,572,480))\t(300,910,\clip(102,0,572,480))}bo{\t(910,1180,\clip(136,0,572,480))}ku{\t(1180,1410,\clip(164,0,572,480))}ta{\t(1410,1750,\clip(206,0,572,480))}chi{\t(1750,2550,\clip(248,0,572,480))} ga{\t(2550,2550,\clip(257,0,572,480))} {\t(2550,2880,\clip(273,0,572,480))}e{\t(2880,3150,\clip(307,0,572,480))}ga{\t(3150,3360,\clip(316,0,572,480))}i{\t(3360,3680,\clip(343,0,572,480))}te{\t(3680,3680,\clip(352,0,572,480))} {\t(3680,3990,\clip(378,0,572,480))}ki{\t(3990,4820,\clip(405,0,572,480))}ta{\t(4820,4820,\clip(414,0,572,480))} {\t(4820,5380,\clip(430,0,572,480))}o{\t(5380,5660,\clip(473,0,572,480))}mo{\t(5660,5960,\clip(482,0,572,480))}i{\t(5960,6210,\clip(516,0,572,480))}de{\t(6210,6210,\clip(524,0,572,480))} {\t(6210,7080,\clip(564,0,572,480))}wa
+Dialogue: 0,0:27:54.92,0:28:02.00,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(72,0,72,480)\t(0,300,\clip(0,0,72,480))\t(300,910,\clip(0,0,106,480))}bo{\t(910,1180,\clip(0,0,140,480))}ku{\t(1180,1410,\clip(0,0,168,480))}ta{\t(1410,1750,\clip(0,0,210,480))}chi{\t(1750,2550,\clip(0,0,252,480))} ga{\t(2550,2550,\clip(0,0,261,480))} {\t(2550,2880,\clip(0,0,277,480))}e{\t(2880,3150,\clip(0,0,311,480))}ga{\t(3150,3360,\clip(0,0,320,480))}i{\t(3360,3680,\clip(0,0,347,480))}te{\t(3680,3680,\clip(0,0,356,480))} {\t(3680,3990,\clip(0,0,382,480))}ki{\t(3990,4820,\clip(0,0,409,480))}ta{\t(4820,4820,\clip(0,0,418,480))} {\t(4820,5380,\clip(0,0,434,480))}o{\t(5380,5660,\clip(0,0,477,480))}mo{\t(5660,5960,\clip(0,0,486,480))}i{\t(5960,6210,\clip(0,0,520,480))}de{\t(6210,6210,\clip(0,0,528,480))} {\t(6210,7080,\clip(0,0,568,480))}wa
+Dialogue: 0,0:28:01.70,0:28:09.01,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(51,0,589,480)\t(0,300,\clip(51,0,589,480))\t(300,590,\clip(84,0,589,480))}ka{\t(590,850,\clip(111,0,589,480))}ta{\t(850,1100,\clip(133,0,589,480))}ri{\t(1100,1100,\clip(142,0,589,480))} {\t(1100,1420,\clip(175,0,589,480))}ka{\t(1420,1740,\clip(208,0,589,480))}ke{\t(1740,2220,\clip(239,0,589,480))}ru{\t(2220,2220,\clip(247,0,589,480))} {\t(2220,2530,\clip(281,0,589,480))}da{\t(2530,3080,\clip(311,0,589,480))}ro{\t(3080,3650,\clip(329,0,589,480))}u{\t(3650,3650,\clip(338,0,589,480))} {\t(3650,3860,\clip(365,0,589,480))}ta{\t(3860,4450,\clip(406,0,589,480))}shi{\t(4450,5050,\clip(439,0,589,480))}ka{\t(5050,5050,\clip(447,0,589,480))} {\t(5050,5320,\clip(474,0,589,480))}ni{\t(5320,5320,\clip(483,0,589,480))} {\t(5320,5590,\clip(513,0,589,480))}so{\t(5590,5890,\clip(554,0,589,480))}shi{\t(5890,7310,\clip(581,0,589,480))}te
+Dialogue: 0,0:28:01.70,0:28:09.01,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(55,0,55,480)\t(0,300,\clip(0,0,55,480))\t(300,590,\clip(0,0,88,480))}ka{\t(590,850,\clip(0,0,115,480))}ta{\t(850,1100,\clip(0,0,137,480))}ri{\t(1100,1100,\clip(0,0,146,480))} {\t(1100,1420,\clip(0,0,179,480))}ka{\t(1420,1740,\clip(0,0,212,480))}ke{\t(1740,2220,\clip(0,0,243,480))}ru{\t(2220,2220,\clip(0,0,251,480))} {\t(2220,2530,\clip(0,0,285,480))}da{\t(2530,3080,\clip(0,0,315,480))}ro{\t(3080,3650,\clip(0,0,333,480))}u{\t(3650,3650,\clip(0,0,342,480))} {\t(3650,3860,\clip(0,0,369,480))}ta{\t(3860,4450,\clip(0,0,410,480))}shi{\t(4450,5050,\clip(0,0,443,480))}ka{\t(5050,5050,\clip(0,0,451,480))} {\t(5050,5320,\clip(0,0,478,480))}ni{\t(5320,5320,\clip(0,0,487,480))} {\t(5320,5590,\clip(0,0,517,480))}so{\t(5590,5890,\clip(0,0,558,480))}shi{\t(5890,7310,\clip(0,0,585,480))}te
+Dialogue: 0,0:28:08.71,0:28:17.52,3,,0,0,0,,{\r\pos(320,10)\1aA0\3a50\fad(300,300)\1cffffff\3c000000\bord2\clip(256,0,384,480)\t(0,300,\clip(256,0,384,480))\t(300,870,\clip(272,0,384,480))}e{\t(870,1120,\clip(281,0,384,480))}i{\t(1120,1690,\clip(297,0,384,480))}e{\t(1690,1930,\clip(315,0,384,480))}n{\t(1930,1930,\clip(324,0,384,480))} {\t(1930,8510,\clip(376,0,384,480))}ni…{\t(8510,8810,\clip(376,0,384,480))}
+Dialogue: 0,0:28:08.71,0:28:17.52,3,,0,0,0,,{\r\pos(320,10)\fad(300,300)\1cFF8640\3c000000\bord2\clip(260,0,260,480)\t(0,300,\clip(0,0,260,480))\t(300,870,\clip(0,0,276,480))}e{\t(870,1120,\clip(0,0,285,480))}i{\t(1120,1690,\clip(0,0,301,480))}e{\t(1690,1930,\clip(0,0,319,480))}n{\t(1930,1930,\clip(0,0,328,480))} {\t(1930,8510,\clip(0,0,380,480))}ni…{\t(8510,8810,\clip(0,0,380,480))}
+
