@@ -1,0 +1,665 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q1,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q2,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q3,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q4,Technical,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q5,Arial Rounded MT Bold,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q6,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q7,Technical,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q8,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q9,Comic Sans MS,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q10,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q11,Arial Rounded MT Bold,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q12,Harrington,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q13,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q14,Swis721 BT,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q15,FirstGrader,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q16,Eraser,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q17,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q18,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q19,Mead Bold,34,&H000000FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q20,Bradley Hand ITC,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.60,0:00:02.60,Q0,,0,0,0,,This is Dejiko, nyo!
+Dialogue: 1,0:00:02.85,0:00:04.69,Q0,,0,0,0,,This summer was really hot, nyo!
+Dialogue: 1,0:00:05.10,0:00:09.35,Q0,,0,0,0,,Some idiot who says “pyo” suddenly\Nappeared and caused a lot of trouble, nyo.
+Dialogue: 1,0:00:09.35,0:00:11.15,Q0,,0,0,0,,But I was good, nyo!
+Dialogue: 1,0:00:11.48,0:00:14.10,Q0,,0,0,0,,I didn’t lose to the evil\NBlack Gema Gema Corps, nyo!
+Dialogue: 1,0:00:14.56,0:00:16.90,Q0,,0,0,0,,I need a break, nyo.
+Dialogue: 1,0:00:17.52,0:00:19.98,Q0,,0,0,0,,What? A Christmas special?!
+Dialogue: 1,0:00:19.98,0:00:21.98,Q0,,0,0,0,,It’s already going to begin, nyo?!
+Dialogue: 1,0:00:21.98,0:00:25.81,Q0,,0,0,0,,Now then, everyone,\Nshall we get started, nyo?
+Dialogue: 1,0:00:25.94,0:00:28.40,Q0,,0,0,0,,This is a splendid Dejiko Christmas, nyo!
+Dialogue: 1,0:00:36.44,0:00:41.48,Q2,,0,0,0,,Someday becoming only yours
+Dialogue: 1,0:00:36.44,0:00:41.48,Q1,,0,0,0,,Itsuka kitto anata dake no
+Dialogue: 1,0:00:55.90,0:00:59.06,Q2,,0,0,0,,Quickly passing by
+Dialogue: 1,0:00:55.90,0:00:59.06,Q1,,0,0,0,,Memagurushiku sugitetta
+Dialogue: 1,0:00:59.06,0:01:01.90,Q2,,0,0,0,,Spring, summer, fall, winter
+Dialogue: 1,0:00:59.06,0:01:01.90,Q1,,0,0,0,,Haru, natsu, aki, fuyu
+Dialogue: 1,0:01:02.23,0:01:05.52,Q2,,0,0,0,,Even bigger problems
+Dialogue: 1,0:01:02.23,0:01:05.52,Q1,,0,0,0,,Nisennen mondai yori
+Dialogue: 1,0:01:05.52,0:01:08.52,Q2,,0,0,0,,Than the ones of the year 2000
+Dialogue: 1,0:01:05.52,0:01:08.52,Q1,,0,0,0,,Uwamawatteta mondai
+Dialogue: 1,0:01:09.27,0:01:15.15,Q2,,0,0,0,,That party sure was fun
+Dialogue: 1,0:01:09.27,0:01:15.15,Q1,,0,0,0,,Party tanoshikatta yo ne
+Dialogue: 1,0:01:15.73,0:01:20.73,Q2,,0,0,0,,Last Christmas, My friends and I…
+Dialogue: 1,0:01:15.73,0:01:20.73,Q1,,0,0,0,,Last Christmas tomodachi to
+Dialogue: 1,0:01:21.56,0:01:24.65,Q2,,0,0,0,,Woo… We made some noise
+Dialogue: 1,0:01:21.56,0:01:24.65,Q1,,0,0,0,,Woo sawaide
+Dialogue: 1,0:01:24.65,0:01:30.94,Q2,,0,0,0,,Even if you’re more than five meters away
+Dialogue: 1,0:01:24.65,0:01:30.94,Q1,,0,0,0,,Hankei go meter ijyou hanaretetatte
+Dialogue: 1,0:01:30.94,0:01:37.48,Q2,,0,0,0,,I’m going to spread out my veil of happiness
+Dialogue: 1,0:01:30.94,0:01:37.48,Q1,,0,0,0,,Shiawase veil wo ookiku hirogete
+Dialogue: 1,0:01:37.48,0:01:43.94,Q2,,0,0,0,,Magical sensation, miracle revolution
+Dialogue: 1,0:01:43.94,0:01:48.98,Q2,,0,0,0,,So I can become a goddess
+Dialogue: 1,0:01:43.94,0:01:48.98,Q1,,0,0,0,,Megami ni nareru you ni
+Dialogue: 1,0:01:48.98,0:01:52.69,Q2,,0,0,0,,Yes, yours…
+Dialogue: 1,0:01:48.98,0:01:52.69,Q1,,0,0,0,,Sou anata no…
+Dialogue: 1,0:01:53.69,0:01:57.69,Q2,,0,0,0,,Yes! Everyone’s…
+Dialogue: 1,0:01:53.69,0:01:57.69,Q1,,0,0,0,,Yes! Minna no…
+Dialogue: 1,0:02:16.98,0:02:18.90,Q0,,0,0,0,,Gorgeous, nyo!
+Dialogue: 1,0:02:20.98,0:02:23.81,Q0,,0,0,0,,Nyo! I’m a little different today, nyo.
+Dialogue: 1,0:02:23.94,0:02:27.23,Q0,,0,0,0,,I’m going to cut my ties with the masses\Nand say farewell to Akihabara, nyo.
+Dialogue: 1,0:02:27.40,0:02:28.77,Q0,,0,0,0,,Something isn’t right here, nyu.
+Dialogue: 1,0:02:28.77,0:02:31.35,Q0,,0,0,0,,Even if you’re going on a fabulous\Ncruise around the world,
+Dialogue: 1,0:02:31.35,0:02:33.65,Q0,,0,0,0,,you shouldn’t be\Nwearing those clothes, gema.
+Dialogue: 1,0:02:33.65,0:02:37.90,Q0,,0,0,0,,You’re supposed to be a princess,\Nbut you’ve taken to living in poverty,
+Dialogue: 1,0:02:37.90,0:02:39.90,Q0,,0,0,0,,so your idea of gorgeous has\Nbecome superficial, gema.
+Dialogue: 1,0:02:39.90,0:02:42.35,Q0,,0,0,0,,It’s so sweet, nyo!
+Dialogue: 1,0:02:42.35,0:02:43.60,Q0,,0,0,0,,So this is the first prize!
+Dialogue: 1,0:02:43.60,0:02:44.27,Q0,,0,0,0,,Nyo?
+Dialogue: 1,0:02:44.27,0:02:45.35,Q0,,0,0,0,,It sure is big.
+Dialogue: 1,0:02:45.35,0:02:46.60,Q0,,0,0,0,,It’s beautiful!
+Dialogue: 1,0:02:46.77,0:02:50.15,Q0,,0,0,0,,Why, nyo! The masses I said farewell to\Nare coming on board, nyo!
+Dialogue: 1,0:02:50.44,0:02:52.81,Q0,,0,0,0,,It’s time to greet the masses,\NDejiko-chan!
+Dialogue: 1,0:02:55.15,0:02:56.81,Q0,,0,0,0,,I stand no chance.
+Dialogue: 1,0:02:57.35,0:03:01.02,Q0,,0,0,0,,Hey, Dejiko-chan. First prize sure is\Na different level of gorgeous.
+Dialogue: 1,0:03:01.02,0:03:03.52,Q0,,0,0,0,,We tried to be be gorgeous too.
+Dialogue: 1,0:03:03.52,0:03:04.52,Q0,,0,0,0,,What do you think?
+Dialogue: 1,0:03:04.52,0:03:05.81,Q0,,0,0,0,,We look good!
+Dialogue: 1,0:03:05.81,0:03:07.02,Q0,,0,0,0,,We’re in our best dress, after all.
+Dialogue: 1,0:03:07.02,0:03:10.15,Q0,,0,0,0,,Minataku! This isn’t some preschool\Nentrance ceremony, nyo!
+Dialogue: 1,0:03:10.15,0:03:14.06,Q0,,0,0,0,,Creeps! You don’t wear a t-shirt\Nwith a tuxedo, nyo.
+Dialogue: 1,0:03:14.06,0:03:16.98,Q0,,0,0,0,,Mr. Manager! You were naked\Nall this time, nyo?!
+Dialogue: 1,0:03:16.98,0:03:18.94,Q0,,0,0,0,,I figured he was naked, nyu.
+Dialogue: 1,0:03:20.73,0:03:21.56,Q0,,0,0,0,,Who’s that, nyo?!
+Dialogue: 1,0:03:21.56,0:03:22.48,Q0,,0,0,0,,Who could it be?
+Dialogue: 1,0:03:22.48,0:03:26.23,Q0,,0,0,0,,Look, it’s me! Look at how gorgeous I am!
+Dialogue: 1,0:03:26.23,0:03:26.81,Q0,,0,0,0,,A snake woman, nyu.
+Dialogue: 1,0:03:26.81,0:03:27.48,Q0,,0,0,0,,A snake woman, nyu.
+Dialogue: 1,0:03:26.81,0:03:27.48,Q6,,0,0,0,,No!
+Dialogue: 1,0:03:27.48,0:03:28.73,Q0,,0,0,0,,Rabi~en~Rose…
+Dialogue: 1,0:03:29.23,0:03:30.77,Q0,,0,0,0,,That’s right!
+Dialogue: 1,0:03:30.77,0:03:35.10,Q0,,0,0,0,,I was always gorgeous, but today,\NI tried to do even better.
+Dialogue: 1,0:03:35.10,0:03:36.02,Q0,,0,0,0,,What do you think?
+Dialogue: 1,0:03:36.02,0:03:36.94,Q0,,0,0,0,,No…
+Dialogue: 1,0:03:36.94,0:03:42.06,Q0,,0,0,0,,It’s just not you when you’re that tall…
+Dialogue: 1,0:03:42.06,0:03:44.02,Q0,,0,0,0,,I hate that look!
+Dialogue: 1,0:03:44.90,0:03:45.94,Q0,,0,0,0,,What did you say?
+Dialogue: 1,0:03:44.90,0:03:45.94,Q6,,0,0,0,,Oh! That’s the spot!
+Dialogue: 1,0:03:45.94,0:03:47.02,Q0,,0,0,0,,What you you hate about me?
+Dialogue: 1,0:03:45.94,0:03:47.02,Q6,,0,0,0,,Oh! That’s the spot!
+Dialogue: 1,0:03:47.02,0:03:48.52,Q0,,0,0,0,,Come on, say something!
+Dialogue: 1,0:03:47.02,0:03:48.52,Q6,,0,0,0,,Oh! That’s the spot!
+Dialogue: 1,0:03:49.35,0:03:51.56,Q0,,0,0,0,,I love you, Rabi~en~Rose!
+Dialogue: 1,0:03:51.94,0:03:54.52,Q0,,0,0,0,,It’s the same as always, gema.
+Dialogue: 1,0:03:57.77,0:03:59.77,Q0,,0,0,0,,There’s even a Gamers kiosk, nyu.
+Dialogue: 1,0:03:59.90,0:04:01.69,Q0,,0,0,0,,These clothes\Nare difficult to move in, nyo!
+Dialogue: 1,0:04:01.69,0:04:05.35,Q0,,0,0,0,,Now that I’ve changed,\Nall of you get changed too, nyo!
+Dialogue: 1,0:04:05.35,0:04:07.02,Q0,,0,0,0,,I guess I have no choice.
+Dialogue: 1,0:04:05.35,0:04:07.02,Q6,,0,0,0,,I guess so.
+Dialogue: 1,0:04:07.02,0:04:08.69,Q0,,0,0,0,,You’re really selfish, gema.
+Dialogue: 1,0:04:07.02,0:04:08.69,Q6,,0,0,0,,If you insist…
+Dialogue: 1,0:04:08.69,0:04:10.35,Q0,,0,0,0,,Jeez, I guess I have to.
+Dialogue: 1,0:04:08.69,0:04:10.35,Q6,,0,0,0,,Look, I changed, Puchiko-chan.
+Dialogue: 1,0:04:10.73,0:04:14.44,Q0,,0,0,0,,That aside, don’t you think it’s a strange\Ncoincidence that everyone is here, gema?
+Dialogue: 1,0:04:14.44,0:04:15.56,Q0,,0,0,0,,Actually, I got an invitation…
+Dialogue: 1,0:04:15.56,0:04:16.77,Q0,,0,0,0,,Eye Beams.
+Dialogue: 1,0:04:17.10,0:04:19.06,Q0,,0,0,0,,Actually, I got an invitation.
+Dialogue: 1,0:04:21.85,0:04:22.85,Q0,,0,0,0,,Coming!
+Dialogue: 1,0:04:22.94,0:04:25.06,Q0,,0,0,0,,Did you know? Did you know?\NDo you know?
+Dialogue: 1,0:04:28.77,0:04:30.77,Q0,,0,0,0,,This is the invitation.
+Dialogue: 1,0:04:30.94,0:04:33.27,Q0,,0,0,0,,It was too scary to not come.
+Dialogue: 1,0:04:33.27,0:04:34.65,Q0,,0,0,0,,We couldn’t turn down that offer.
+Dialogue: 1,0:04:34.85,0:04:40.44,Q0,,0,0,0,,You’re all pathetic for accepting\Nsuch a suspicious invitation, nyo!
+Dialogue: 1,0:04:40.85,0:04:44.90,Q0,,0,0,0,,You accepted an invitation from\Na suspicious person too, gema.
+Dialogue: 1,0:04:44.90,0:04:46.90,Q0,,0,0,0,,I feel pathetic for that, nyo!
+Dialogue: 1,0:04:46.90,0:04:48.94,Q0,,0,0,0,,I’m going to give myself a spanking, nyo!
+Dialogue: 1,0:04:48.94,0:04:51.40,Q0,,0,0,0,,I’m not a butt, gema!
+Dialogue: 1,0:04:51.40,0:04:54.77,Q0,,0,0,0,,I can only assume this is a part of\Nsome evil person’s plot, gema!
+Dialogue: 1,0:04:54.77,0:04:57.44,Q0,,0,0,0,,Stop, stop, stop, stop! Gema?
+Dialogue: 1,0:04:57.44,0:04:58.48,Q0,,0,0,0,,Spoilers, nyu.
+Dialogue: 1,0:04:58.48,0:04:59.69,Q0,,0,0,0,,That’s right, pyo!
+Dialogue: 1,0:05:00.27,0:05:01.90,Q0,,0,0,0,,Pyo!
+Dialogue: 1,0:05:02.15,0:05:03.10,Q0,,0,0,0,,Over here, geba!
+Dialogue: 1,0:05:02.15,0:05:03.10,Q6,,0,0,0,,Over there, geba!
+Dialogue: 1,0:05:03.10,0:05:04.10,Q0,,0,0,0,,Which way, geba?
+Dialogue: 1,0:05:03.10,0:05:04.10,Q6,,0,0,0,,That way, geba!
+Dialogue: 1,0:05:04.27,0:05:06.85,Q0,,0,0,0,,You fell into my trap, Big Sis, pyo!
+Dialogue: 1,0:05:06.85,0:05:07.73,Q0,,0,0,0,,Trap?
+Dialogue: 1,0:05:07.81,0:05:09.15,Q0,,0,0,0,,That doesn’t sound good.
+Dialogue: 1,0:05:07.81,0:05:09.15,Q6,,0,0,0,,A trap, she says.
+Dialogue: 1,0:05:09.15,0:05:10.48,Q0,,0,0,0,,It’s a trap, Rabi-en!
+Dialogue: 1,0:05:09.15,0:05:10.48,Q6,,0,0,0,,I don’t like traps.
+Dialogue: 1,0:05:10.48,0:05:11.48,Q0,,0,0,0,,I’m here, so it’s all right!
+Dialogue: 1,0:05:11.85,0:05:15.19,Q0,,0,0,0,,Why are people other than\NBig Sis here, pyo?!
+Dialogue: 1,0:05:15.19,0:05:18.27,Q0,,0,0,0,,Umm, weren’t we supposed to give\Ninvitations to everyone, geba?
+Dialogue: 1,0:05:18.27,0:05:20.02,Q0,,0,0,0,,You only had to give it to Big Sis, pyo.
+Dialogue: 1,0:05:20.02,0:05:20.85,Q0,,0,0,0,,What, geba?!
+Dialogue: 1,0:05:20.85,0:05:23.06,Q0,,0,0,0,,A change of plans, pyo.
+Dialogue: 1,0:05:23.06,0:05:25.35,Q0,,0,0,0,,This is supposed to be\Na gorgeous cruise around the world,
+Dialogue: 1,0:05:25.35,0:05:26.98,Q0,,0,0,0,,but actually, the ship is empty.
+Dialogue: 1,0:05:26.98,0:05:29.77,Q0,,0,0,0,,Now everyone is going to experience\Nshort-lived joy, pyo.
+Dialogue: 1,0:05:29.77,0:05:32.06,Q0,,0,0,0,,This is the path of great evil, pyo.
+Dialogue: 1,0:05:32.06,0:05:33.06,Q0,,0,0,0,,That’s so cruel!
+Dialogue: 1,0:05:33.06,0:05:34.56,Q0,,0,0,0,,You’ve got to be kidding me!
+Dialogue: 1,0:05:34.56,0:05:36.19,Q0,,0,0,0,,Inviting all these extra people…
+Dialogue: 1,0:05:37.19,0:05:38.90,Q0,,0,0,0,,What kind of short-lived joy is that?
+Dialogue: 1,0:05:38.90,0:05:41.81,Q0,,0,0,0,,Major! You’re being rude to Pyocolat-sama.
+Dialogue: 1,0:05:41.81,0:05:44.48,Q0,,0,0,0,,That’s right, Major. Hold your tongue.
+Dialogue: 1,0:05:44.48,0:05:45.65,Q0,,0,0,0,,I don’t need to.
+Dialogue: 1,0:05:45.65,0:05:47.48,Q0,,0,0,0,,I don’t need to.
+Dialogue: 1,0:05:45.65,0:05:47.48,Q6,,0,0,0,,You’re getting cocky.
+Dialogue: 1,0:05:47.48,0:05:49.19,Q0,,0,0,0,,Why don’t you need to? Why?
+Dialogue: 1,0:05:51.44,0:05:52.44,Q0,,0,0,0,,What’s this?
+Dialogue: 1,0:05:51.44,0:05:52.44,Q6,,0,0,0,,Stop making fun of me!
+Dialogue: 1,0:05:52.44,0:05:53.85,Q0,,0,0,0,,Some weirdos have shown up, nyo.
+Dialogue: 1,0:05:52.44,0:05:53.85,Q6,,0,0,0,,Stop making fun of me!
+Dialogue: 1,0:05:53.85,0:05:55.40,Q0,,0,0,0,,Some weirdos have shown up, nyo.
+Dialogue: 1,0:05:53.85,0:05:55.40,Q6,,0,0,0,,I’m higher ranking than you!
+Dialogue: 1,0:05:55.40,0:05:56.44,Q0,,0,0,0,,Who are these guys?
+Dialogue: 1,0:05:55.40,0:05:56.44,Q6,,0,0,0,,I’m higher ranking than you!
+Dialogue: 1,0:05:56.44,0:05:57.44,Q0,,0,0,0,,They’re suddenly fighting each other,
+Dialogue: 1,0:05:56.44,0:05:57.44,Q6,,0,0,0,,I’m higher ranking than you!
+Dialogue: 1,0:05:57.44,0:05:58.10,Q0,,0,0,0,,gema.
+Dialogue: 1,0:05:57.44,0:05:58.10,Q6,,0,0,0,,I’m higher ranking than you!
+Dialogue: 1,0:05:58.10,0:06:01.40,Q0,,0,0,0,,All of you! Stop fighting and\Nintroduce yourselves to everyone, pyo!
+Dialogue: 1,0:06:01.56,0:06:04.10,Q0,,0,0,0,,Yes, as you wish, Pyocolat-sama.
+Dialogue: 1,0:06:04.10,0:06:04.77,Q0,,0,0,0,,What a pain…
+Dialogue: 1,0:06:04.98,0:06:08.69,Q0,,0,0,0,,I am the Black Gema Gema Corps\NMarshal Riku Heisenberg.
+Dialogue: 1,0:06:09.27,0:06:13.19,Q0,,0,0,0,,If you disrespect Pyocolat-sama,\Ndon’t expect to get off easily.
+Dialogue: 1,0:06:13.48,0:06:14.56,Q0,,0,0,0,,Please to meet you.
+Dialogue: 1,0:06:14.56,0:06:19.23,Q0,,0,0,0,,I am the Black Gema Gema Corps\NLieutenant General Kai Schwarzer.
+Dialogue: 1,0:06:19.23,0:06:21.52,Q0,,0,0,0,,It’s been eight years since\NI met Pyocolat-sama.
+Dialogue: 1,0:06:21.52,0:06:24.19,Q0,,0,0,0,,I will do everything\Nto serve every inch of her.
+Dialogue: 1,0:06:24.19,0:06:25.48,Q0,,0,0,0,,She is a flower blooming\Nin the wilderness, an oasis in the desert…
+Dialogue: 1,0:06:25.48,0:06:27.44,Q0,,0,0,0,,She is as soft as a spring breeze,
+Dialogue: 1,0:06:25.48,0:06:27.69,Q8,,0,0,0,,Hey! I’m Major Kuu Erhard.
+Dialogue: 1,0:06:27.44,0:06:29.65,Q0,,0,0,0,,but it is her coldness\Nthat is as harsh as a diamond
+Dialogue: 1,0:06:27.69,0:06:29.40,Q8,,0,0,0,,I’m childhood friends with Piyoko.
+Dialogue: 1,0:06:29.40,0:06:31.90,Q8,,0,0,0,,You don’t have to pay attention to this guy.
+Dialogue: 1,0:06:29.65,0:06:31.65,Q0,,0,0,0,,that allows us to see what beauty she has.
+Dialogue: 1,0:06:31.65,0:06:33.94,Q0,,0,0,0,,I am glad to have met such a\Nwonderful person! I thank fate.
+Dialogue: 1,0:06:31.90,0:06:33.94,Q8,,0,0,0,,He’s probably not saying anything important.
+Dialogue: 1,0:06:34.06,0:06:35.73,Q0,,0,0,0,,I can’t bother with your
+Dialogue: 1,0:06:34.06,0:06:35.73,Q6,,0,0,0,,Why don’t you stop already?
+Dialogue: 1,0:06:35.73,0:06:37.10,Q0,,0,0,0,,ridiculously long babbling, nyo.
+Dialogue: 1,0:06:35.73,0:06:37.10,Q6,,0,0,0,,Why don’t you stop already?
+Dialogue: 1,0:06:37.10,0:06:38.73,Q0,,0,0,0,,I’m running away, nyo!
+Dialogue: 1,0:06:38.73,0:06:39.60,Q0,,0,0,0,,Mouth Bazooka!
+Dialogue: 1,0:06:41.85,0:06:43.48,Q0,,0,0,0,,That’s dangerous, nyo!\NWhat are you doing, nyo?
+Dialogue: 1,0:06:43.48,0:06:44.85,Q0,,0,0,0,,Mouth Bazooka!
+Dialogue: 1,0:06:44.85,0:06:48.23,Q0,,0,0,0,,I was wearing those strange clothes\Nearlier, so my body feels lighter, nyo.
+Dialogue: 1,0:06:48.48,0:06:49.81,Q0,,0,0,0,,Mouth Bazooka!
+Dialogue: 1,0:06:49.81,0:06:51.65,Q0,,0,0,0,,Laser Eye Beams!
+Dialogue: 1,0:06:56.52,0:06:57.35,Q0,,0,0,0,,Mouth…
+Dialogue: 1,0:06:57.35,0:06:58.19,Q0,,0,0,0,,Laser Eye…
+Dialogue: 1,0:06:58.19,0:06:59.56,Q0,,0,0,0,,Beams!
+Dialogue: 1,0:06:58.19,0:06:59.56,Q6,,0,0,0,,Bazooka!
+Dialogue: 1,0:07:04.23,0:07:05.52,Q0,,0,0,0,,That’s more like it!
+Dialogue: 1,0:07:06.60,0:07:07.60,Q0,,0,0,0,,Nyo!
+Dialogue: 1,0:07:07.60,0:07:08.90,Q0,,0,0,0,,Pyo!
+Dialogue: 1,0:07:09.06,0:07:11.31,Q0,,0,0,0,,Hang in there, geba!
+Dialogue: 1,0:07:09.06,0:07:11.31,Q6,,0,0,0,,Boss is so cool, geba.
+Dialogue: 1,0:07:11.31,0:07:12.23,Q0,,0,0,0,,Geba!
+Dialogue: 1,0:07:12.23,0:07:13.94,Q0,,0,0,0,,Protect Dejiko-chan!
+Dialogue: 1,0:07:12.23,0:07:13.94,Q6,,0,0,0,,Dejiko-chan!
+Dialogue: 1,0:07:15.73,0:07:17.10,Q0,,0,0,0,,Back off, small fry!
+Dialogue: 1,0:07:17.10,0:07:17.98,Q0,,0,0,0,,Small fry!
+Dialogue: 1,0:07:18.23,0:07:21.02,Q0,,0,0,0,,I won’t let you lay a finger\Non Pyocolat-sama!
+Dialogue: 1,0:07:22.35,0:07:25.15,Q0,,0,0,0,,Major, that’s rude to call them small fry.
+Dialogue: 1,0:07:25.15,0:07:27.35,Q0,,0,0,0,,You’ll back off, won’t you?
+Dialogue: 1,0:07:27.35,0:07:28.31,Q0,,0,0,0,,Never!
+Dialogue: 1,0:07:28.31,0:07:30.27,Q0,,0,0,0,,We’re going to protect Dejiko-chan!
+Dialogue: 1,0:07:30.27,0:07:31.73,Q0,,0,0,0,,What’s this? You have cavities.
+Dialogue: 1,0:07:32.06,0:07:34.90,Q0,,0,0,0,,That’s no good. I’ll fix that for you.
+Dialogue: 1,0:07:35.10,0:07:37.35,Q0,,0,0,0,,It looks like I won’t need to do anything.
+Dialogue: 1,0:07:35.10,0:07:37.35,Q6,,0,0,0,,Puchiko-chan, where are you?
+Dialogue: 1,0:07:37.35,0:07:40.06,Q6,,0,0,0,,It’s dangerous to leave my side!
+Dialogue: 1,0:07:40.85,0:07:41.98,Q0,,0,0,0,,Puchiko-chan!
+Dialogue: 1,0:07:42.15,0:07:43.69,Q10,,0,0,0,,That marshal is feeding his hamster.
+Dialogue: 1,0:07:43.69,0:07:46.10,Q10,,0,0,0,,He’s trying to take Puchiko-chan’s\Nheart for himself
+Dialogue: 1,0:07:46.10,0:07:48.27,Q10,,0,0,0,,by sneakily showing how much\Nhe likes small things.
+Dialogue: 1,0:07:48.27,0:07:49.56,Q10,,0,0,0,,Yes, that’s got to be it.
+Dialogue: 1,0:07:49.69,0:07:51.56,Q0,,0,0,0,,It’s eating him, nyu.
+Dialogue: 1,0:07:51.56,0:07:52.90,Q0,,0,0,0,,Come back here, pyo!
+Dialogue: 1,0:07:53.10,0:07:53.98,Q0,,0,0,0,,Pyocolat-sama!
+Dialogue: 1,0:07:54.15,0:07:57.06,Q0,,0,0,0,,In that case, I’m going to defeat\Nall of Big Sis’ henchmen,
+Dialogue: 1,0:07:57.06,0:07:58.94,Q0,,0,0,0,,take Big Sis to Planet Analog,
+Dialogue: 1,0:07:58.94,0:08:01.06,Q0,,0,0,0,,and extort a ton of money from\NPlanet Di Gi Charat, pyo.
+Dialogue: 1,0:08:01.48,0:08:03.19,Q0,,0,0,0,,Wonderful!\NWhat a perfectly villainous plan!
+Dialogue: 1,0:08:03.19,0:08:05.02,Q0,,0,0,0,,Only you could think\Nof something like that!
+Dialogue: 1,0:08:05.02,0:08:07.60,Q0,,0,0,0,,I will give my life to serve you,\NPyocolat-sama.
+Dialogue: 1,0:08:07.60,0:08:09.98,Q0,,0,0,0,,Let’s finish this and go home already!
+Dialogue: 1,0:08:10.44,0:08:13.19,Q0,,0,0,0,,Four against one is unfair, gema!\NDejiko can’t beat those odds, gema!
+Dialogue: 1,0:08:14.60,0:08:16.10,Q0,,0,0,0,,Good grief…
+Dialogue: 1,0:08:16.56,0:08:18.73,Q0,,0,0,0,,She’s taking a break, gema!
+Dialogue: 1,0:08:18.73,0:08:20.94,Q0,,0,0,0,,Time to eat.
+Dialogue: 1,0:08:21.69,0:08:22.77,Q0,,0,0,0,,It’s got mold on it, nyo.
+Dialogue: 1,0:08:23.06,0:08:26.44,Q0,,0,0,0,,Mold has grown on my\Nbean jam bun again, nyo!
+Dialogue: 1,0:08:26.56,0:08:27.90,Q0,,0,0,0,,I’m sorry, nyo!
+Dialogue: 1,0:08:28.65,0:08:29.44,Q0,,0,0,0,,Oh no!
+Dialogue: 1,0:08:29.44,0:08:30.27,Q0,,0,0,0,,Stop that!
+Dialogue: 1,0:08:30.48,0:08:31.44,Q0,,0,0,0,,Major!
+Dialogue: 1,0:08:32.77,0:08:34.19,Q0,,0,0,0,,His tail is wagging, nyu.
+Dialogue: 1,0:08:34.60,0:08:36.31,Q0,,0,0,0,,You’ll get a stomach ache.
+Dialogue: 1,0:08:36.31,0:08:37.90,Q0,,0,0,0,,I’m all right.
+Dialogue: 1,0:08:37.90,0:08:38.69,Q0,,0,0,0,,Pickled radish.
+Dialogue: 1,0:08:40.90,0:08:42.52,Q0,,0,0,0,,Things have gotten out of hand, nyo.
+Dialogue: 1,0:08:40.90,0:08:42.52,Q6,,0,0,0,,Pickled plum, kasuzuke,
+Dialogue: 1,0:08:42.52,0:08:44.65,Q0,,0,0,0,,Battles are shameful, nyo.
+Dialogue: 1,0:08:42.52,0:08:44.65,Q6,,0,0,0,,narazuke, dried mackerel…
+Dialogue: 1,0:08:44.65,0:08:48.35,Q0,,0,0,0,,The Christmas party on Planet\NDi Gi Charat was great, nyo!
+Dialogue: 1,0:08:49.85,0:08:51.44,Q0,,0,0,0,,It was quite gorgeous, nyo!
+Dialogue: 1,0:08:51.44,0:08:52.10,Q0,,0,0,0,,It was quite gorgeous, nyo!
+Dialogue: 1,0:08:51.44,0:08:52.10,Q6,,0,0,0,,Young lady!
+Dialogue: 1,0:08:52.73,0:08:55.27,Q0,,0,0,0,,In that case,\Nlet’s enjoy that gorgeous party.
+Dialogue: 1,0:08:55.27,0:08:57.15,Q0,,0,0,0,,I won’t get rowdy today.
+Dialogue: 1,0:08:58.52,0:09:02.10,Q0,,0,0,0,,Call me Rowdy Boy.
+Dialogue: 1,0:09:02.10,0:09:04.27,Q0,,0,0,0,,You were naked all this time too, nyo?!
+Dialogue: 1,0:09:04.48,0:09:07.31,Q0,,0,0,0,,Yeah, I’m naked, but my nakedness is…
+Dialogue: 1,0:09:15.56,0:09:17.23,Q0,,0,0,0,,This is the scar from that time…
+Dialogue: 1,0:09:17.23,0:09:18.15,Q0,,0,0,0,,It’s tasty, pyo!
+Dialogue: 1,0:09:17.23,0:09:18.15,Q6,,0,0,0,,It’s tasty, nyo!
+Dialogue: 1,0:09:18.15,0:09:19.06,Q0,,0,0,0,,It’s tasty, geba! It’s tasty, geba!
+Dialogue: 1,0:09:18.15,0:09:19.06,Q6,,0,0,0,,It’s crunchy, geba.
+Dialogue: 1,0:09:19.06,0:09:20.23,Q0,,0,0,0,,It’s food! It’s food! And our teeth are better too!
+Dialogue: 1,0:09:19.06,0:09:20.23,Q6,,0,0,0,,You’ll get cavities if you don’t brush.
+Dialogue: 1,0:09:20.23,0:09:21.15,Q0,,0,0,0,,Here’s some for you, Rabi-en.
+Dialogue: 1,0:09:20.23,0:09:21.15,Q6,,0,0,0,,Here’s some flan, Puchiko-chan!
+Dialogue: 1,0:09:21.15,0:09:22.06,Q0,,0,0,0,,Thank you!
+Dialogue: 1,0:09:21.15,0:09:22.06,Q6,,0,0,0,,This soup has something in it.
+Dialogue: 1,0:09:22.06,0:09:24.02,Q0,,0,0,0,,Huh? Where’s the cake?
+Dialogue: 1,0:09:26.98,0:09:28.77,Q0,,0,0,0,,There isn’t a cake anywhere!
+Dialogue: 1,0:09:28.77,0:09:31.06,Q0,,0,0,0,,If we don’t have a cake,\Neverything’s done for!
+Dialogue: 1,0:09:31.15,0:09:32.56,Q0,,0,0,0,,Will a melon bread do?
+Dialogue: 1,0:09:32.56,0:09:33.31,Q0,,0,0,0,,No.
+Dialogue: 1,0:09:33.31,0:09:35.48,Q0,,0,0,0,,Leave the cake baking to me, nyo!
+Dialogue: 1,0:09:35.48,0:09:38.10,Q0,,0,0,0,,Are you planning on\Nbaking a cake with that?
+Dialogue: 1,0:09:38.10,0:09:39.73,Q0,,0,0,0,,I’ve baked one before, nyo!
+Dialogue: 1,0:09:39.73,0:09:41.02,Q0,,0,0,0,,This won’t be edible, nyu.
+Dialogue: 1,0:09:41.02,0:09:43.06,Q0,,0,0,0,,This time, I’ll bake a proper one, nyo!
+Dialogue: 1,0:09:43.06,0:09:43.52,Q0,,0,0,0,,That’s not happening.
+Dialogue: 1,0:09:43.52,0:09:44.06,Q0,,0,0,0,,That’s not happening.
+Dialogue: 1,0:09:43.52,0:09:44.06,Q6,,0,0,0,,The Di Gi Charat is getting worked up.
+Dialogue: 1,0:09:44.06,0:09:45.40,Q0,,0,0,0,,Explosions, nyu.
+Dialogue: 1,0:09:44.06,0:09:45.40,Q6,,0,0,0,,The Di Gi Charat is getting worked up.
+Dialogue: 1,0:09:45.40,0:09:45.81,Q6,,0,0,0,,The Di Gi Charat is getting worked up.
+Dialogue: 1,0:09:45.81,0:09:48.90,Q0,,0,0,0,,If we steal the cake baking\Nduties from her…
+Dialogue: 1,0:09:48.90,0:09:51.02,Q0,,0,0,0,,That is the path of evil, pyo.\NThat’s a good idea, pyo.
+Dialogue: 1,0:09:51.27,0:09:53.94,Q0,,0,0,0,,Big Sis! I’ll bake that cake, pyo!
+Dialogue: 1,0:09:54.06,0:09:56.02,Q0,,0,0,0,,I said I’d bake it, nyo.
+Dialogue: 1,0:09:56.02,0:09:58.77,Q0,,0,0,0,,Your cakes are sure to taste bad, pyo!
+Dialogue: 1,0:09:58.77,0:10:01.40,Q0,,0,0,0,,In that case, I challenge you\Nto see who’s cake is tastier, nyo!
+Dialogue: 1,0:10:01.40,0:10:02.44,Q0,,0,0,0,,Bring it on!
+Dialogue: 1,0:10:02.77,0:10:04.94,Q0,,0,0,0,,If I lose,\NI’ll give you my snoring cat, nyo!
+Dialogue: 1,0:10:05.31,0:10:07.35,Q0,,0,0,0,,If I lose,\NI’ll give you my nose hair crow, pyo!
+Dialogue: 1,0:10:07.77,0:10:09.31,Q0,,0,0,0,,I can’t lose, nyo!
+Dialogue: 1,0:10:09.31,0:10:10.94,Q0,,0,0,0,,I can’t lose, pyo!
+Dialogue: 1,0:10:10.94,0:10:11.56,Q0,,0,0,0,,Nyo!
+Dialogue: 1,0:10:10.94,0:10:11.56,Q6,,0,0,0,,Pyo!
+Dialogue: 1,0:10:11.90,0:10:13.56,Q0,,0,0,0,,Pyocolat-sama!
+Dialogue: 1,0:10:11.90,0:10:13.56,Q6,,0,0,0,,Piyoko!
+Dialogue: 1,0:10:13.85,0:10:15.27,Q0,,0,0,0,,Cakes, huh?
+Dialogue: 1,0:10:16.56,0:10:20.19,Q0,,0,0,0,,This cake is not meant for eating!
+Dialogue: 1,0:10:20.94,0:10:24.23,Q0,,0,0,0,,It sure was fun to spend\NChristmas together.
+Dialogue: 1,0:10:24.65,0:10:27.19,Q0,,0,0,0,,What is Pyocolat-sama doing?
+Dialogue: 1,0:10:27.35,0:10:29.94,Q0,,0,0,0,,She’s baking a cake. Can’t you tell?
+Dialogue: 1,0:10:30.31,0:10:34.90,Q0,,0,0,0,,Pyocolat-sama, what happened to\Nthe plan to beat them all up?
+Dialogue: 1,0:10:34.94,0:10:36.85,Q0,,0,0,0,,I’ll let you guys handle that, pyo.
+Dialogue: 1,0:10:37.06,0:10:41.15,Q0,,0,0,0,,I have a plan. May I set that into action?
+Dialogue: 1,0:10:41.15,0:10:42.06,Q0,,0,0,0,,Sure, pyo!
+Dialogue: 1,0:10:42.06,0:10:44.48,Q0,,0,0,0,,Thank you very much. Then let’s go!
+Dialogue: 1,0:10:47.40,0:10:48.10,Q0,,0,0,0,,Pyo?
+Dialogue: 1,0:10:48.10,0:10:49.73,Q0,,0,0,0,,Di Gi Charat!
+Dialogue: 1,0:10:50.52,0:10:51.35,Q0,,0,0,0,,Nyo?
+Dialogue: 1,0:10:53.02,0:10:54.52,Q0,,0,0,0,,Di Gi Charat!
+Dialogue: 1,0:10:54.94,0:10:55.60,Q0,,0,0,0,,Pyo?
+Dialogue: 1,0:10:56.02,0:10:57.06,Q0,,0,0,0,,Listen up!
+Dialogue: 1,0:10:57.19,0:10:59.98,Q0,,0,0,0,,If Pyocolat-sama is having\Na cake baking contest,
+Dialogue: 1,0:10:59.98,0:11:02.06,Q0,,0,0,0,,then we need to take more direct methods.
+Dialogue: 1,0:11:02.06,0:11:05.56,Q0,,0,0,0,,Why do I have to do this?
+Dialogue: 1,0:11:05.56,0:11:08.35,Q0,,0,0,0,,I don’t like the idea of working\Nwith this guy, either!
+Dialogue: 1,0:11:09.10,0:11:12.02,Q0,,0,0,0,,On the path of evil, there are times\Nwhen you must suppress yourself
+Dialogue: 1,0:11:12.02,0:11:15.19,Q0,,0,0,0,,and let the beliefs of the\Norganization take priority.
+Dialogue: 1,0:11:15.19,0:11:16.19,Q0,,0,0,0,,But…
+Dialogue: 1,0:11:16.19,0:11:17.65,Q0,,0,0,0,,The path of evil, huh?
+Dialogue: 1,0:11:17.65,0:11:18.65,Q0,,0,0,0,,That’s right!
+Dialogue: 1,0:11:18.65,0:11:21.90,Q0,,0,0,0,,The Di Gi Charat will sit on this chair\Nwith the whoopee cushion on it!
+Dialogue: 1,0:11:21.90,0:11:23.56,Q0,,0,0,0,,I’m going to sit in this chair, nyo.
+Dialogue: 1,0:11:24.52,0:11:25.23,Q0,,0,0,0,,Nyo!
+Dialogue: 1,0:11:25.23,0:11:26.02,Q0,,0,0,0,,Slip!
+Dialogue: 1,0:11:26.02,0:11:28.06,Q0,,0,0,0,,Help me, nyo! Help me, nyo!
+Dialogue: 1,0:11:28.31,0:11:32.27,Q0,,0,0,0,,When the Di Gi Charat falls into the\Npit trap and can’t move, we’ll kidnap her.
+Dialogue: 1,0:11:32.27,0:11:35.27,Q0,,0,0,0,,What an incredibly sneaky\Nand villainous plan.
+Dialogue: 1,0:11:35.27,0:11:41.06,Q0,,0,0,0,,It sure is. The Black Gema Gema Corps will\Nshine and Pyocolat-sama will be pleased.
+Dialogue: 1,0:11:46.23,0:11:46.94,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:11:46.94,0:11:47.65,Q0,,0,0,0,,What’s this?
+Dialogue: 1,0:12:06.65,0:12:07.73,Q0,,0,0,0,,Our trap!
+Dialogue: 1,0:12:08.23,0:12:09.27,Q0,,0,0,0,,Th-This is terrible…
+Dialogue: 1,0:12:09.27,0:12:09.94,Q0,,0,0,0,,Th-This is terrible…
+Dialogue: 1,0:12:09.27,0:12:09.94,Q6,,0,0,0,,It can’t be helped, Marshal.
+Dialogue: 1,0:12:09.94,0:12:11.27,Q0,,0,0,0,,Now we can’t pull off our plan…
+Dialogue: 1,0:12:09.94,0:12:11.27,Q6,,0,0,0,,It can’t be helped, Marshal.
+Dialogue: 1,0:12:11.27,0:12:12.60,Q0,,0,0,0,,Now we won’t get to see the pleased look
+Dialogue: 1,0:12:11.27,0:12:12.60,Q6,,0,0,0,,It was an accident. Don’t worry about it.
+Dialogue: 1,0:12:12.60,0:12:13.73,Q0,,0,0,0,,on Pyocolat-sama’s face.
+Dialogue: 1,0:12:12.60,0:12:13.73,Q6,,0,0,0,,It was an accident. Don’t worry about it.
+Dialogue: 1,0:12:13.73,0:12:14.81,Q0,,0,0,0,,What is this fuss about, pyo?!
+Dialogue: 1,0:12:14.81,0:12:17.35,Q0,,0,0,0,,Be quiet, pyo! I can’t focus on\Ncake baking with this racket, pyo!
+Dialogue: 1,0:12:17.35,0:12:18.69,Q0,,0,0,0,,My present came, nyo!
+Dialogue: 1,0:12:18.94,0:12:19.65,Q0,,0,0,0,,Pyo?
+Dialogue: 1,0:12:19.69,0:12:23.98,Q0,,0,0,0,,This is the Christmas present that\Nmama and papa send me every year, nyo.
+Dialogue: 1,0:12:23.98,0:12:26.60,Q0,,0,0,0,,They didn’t forget to send it\Nthis year, gema.
+Dialogue: 1,0:12:27.98,0:12:30.90,Q0,,0,0,0,,Even though I’m far away,\Nthey remembered, nyo.
+Dialogue: 1,0:12:31.31,0:12:32.15,Q0,,0,0,0,,Pyo…
+Dialogue: 1,0:12:32.81,0:12:34.90,Q0,,0,0,0,,Why do you look so jealous?
+Dialogue: 1,0:12:35.73,0:12:37.06,Q0,,0,0,0,,That’s because…
+Dialogue: 1,0:12:37.06,0:12:40.60,Q0,,0,0,0,,That’s because I don’t have a family, pyo.
+Dialogue: 1,0:12:40.60,0:12:44.31,Q0,,0,0,0,,I’ve never received\Na Christmas present, pyo.
+Dialogue: 1,0:12:45.98,0:12:47.10,Q0,,0,0,0,,Pyocolat-sama!
+Dialogue: 1,0:12:47.60,0:12:51.65,Q0,,0,0,0,,You have us. We’re your warm family.
+Dialogue: 1,0:12:51.65,0:12:53.48,Q0,,0,0,0,,You’re my family, pyo?
+Dialogue: 1,0:12:53.73,0:12:59.15,Q0,,0,0,0,,That’s right! As proof, we’ve\Nthought of a plan just for you!
+Dialogue: 1,0:12:59.15,0:13:00.02,Q0,,0,0,0,,Take a look!
+Dialogue: 1,0:13:00.23,0:13:03.44,Q0,,0,0,0,,La la la, geba! I’m Dejiko, nyo-geba!
+Dialogue: 1,0:13:03.65,0:13:05.19,Q0,,0,0,0,,I’m home, nyo-geba!
+Dialogue: 1,0:13:05.52,0:13:09.06,Q0,,0,0,0,,Whoa, I can’t see because of\Nall this chalk dust, nyo-geba!
+Dialogue: 1,0:13:09.06,0:13:12.06,Q0,,0,0,0,,This banana peel is slippery, nyo-geba!\NHelp me, nyo-geba! Help me, nyo-geba!
+Dialogue: 1,0:13:12.65,0:13:14.48,Q0,,0,0,0,,Help me, geba! Help… Help… Help…
+Dialogue: 1,0:13:14.48,0:13:18.60,Q0,,0,0,0,,While the Di Gi Charat is struggling with\Nthe bucket on her head, we’ll kidnap her.
+Dialogue: 1,0:13:18.60,0:13:22.85,Q0,,0,0,0,,What do you think? We’ve done all this\Nto make you happy.
+Dialogue: 1,0:13:22.85,0:13:23.73,Q0,,0,0,0,,If we’re not a family, then what are we?
+Dialogue: 1,0:13:23.73,0:13:25.15,Q17,,0,0,0,,If we’re not a family, then what are we?
+Dialogue: 1,0:13:23.73,0:13:25.15,Q8,,0,0,0,,Th-This is bad, geba!
+Dialogue: 1,0:13:25.15,0:13:26.31,Q0,,0,0,0,,You guys thought of all that, pyo?
+Dialogue: 1,0:13:25.15,0:13:26.31,Q18,,0,0,0,,Did he die, geba?
+Dialogue: 1,0:13:26.31,0:13:28.85,Q0,,0,0,0,,You guys thought of all that, pyo?
+Dialogue: 1,0:13:28.85,0:13:30.98,Q0,,0,0,0,,Even if we’re not related by blood,
+Dialogue: 1,0:13:28.85,0:13:30.98,Q18,,0,0,0,,Thank goodness, geba!
+Dialogue: 1,0:13:30.98,0:13:32.40,Q0,,0,0,0,,our hearts are one.
+Dialogue: 1,0:13:30.98,0:13:32.40,Q18,,0,0,0,,He’s alive!
+Dialogue: 1,0:13:32.44,0:13:35.52,Q0,,0,0,0,,That’s a wonderful attitude, nyo.
+Dialogue: 1,0:13:35.52,0:13:39.85,Q0,,0,0,0,,But don’t think you can get away with\Nplanning something like this, nyo!
+Dialogue: 1,0:13:39.85,0:13:41.31,Q0,,0,0,0,,We know about it now, nyu.
+Dialogue: 1,0:13:41.31,0:13:42.40,Q0,,0,0,0,,Wait a second.
+Dialogue: 1,0:13:42.48,0:13:44.44,Q0,,0,0,0,,Murataku!\NWhy are you getting in my way, nyo?!
+Dialogue: 1,0:13:44.44,0:13:47.27,Q0,,0,0,0,,Are you going to fire your\NLaser Eye Beams at them?
+Dialogue: 1,0:13:47.27,0:13:47.73,Q0,,0,0,0,,Nyo?
+Dialogue: 1,0:13:47.73,0:13:51.60,Q0,,0,0,0,,Pyocolat-sama,\Nfrom now on, call me “Father.”
+Dialogue: 1,0:13:51.60,0:13:53.23,Q0,,0,0,0,,Father?
+Dialogue: 1,0:13:53.23,0:13:55.56,Q0,,0,0,0,,Then you can call me “Mother.”
+Dialogue: 1,0:13:55.56,0:13:56.52,Q0,,0,0,0,,Mother…
+Dialogue: 1,0:13:56.52,0:13:57.40,Q0,,0,0,0,,And I…
+Dialogue: 1,0:14:00.73,0:14:02.60,Q0,,0,0,0,,What are you, Major, pyo?
+Dialogue: 1,0:14:02.60,0:14:04.48,Q0,,0,0,0,,Well, Little Brother sounds about right.
+Dialogue: 1,0:14:04.48,0:14:06.98,Q0,,0,0,0,,Okay!\NThe Major is Piyoko’s younger brother!
+Dialogue: 1,0:14:07.31,0:14:10.10,Q0,,0,0,0,,It’s quite admirable\Nthat he’s not talking back.
+Dialogue: 1,0:14:10.23,0:14:11.69,Q0,,0,0,0,,What do you think, Pyocolat-sama?
+Dialogue: 1,0:14:11.69,0:14:13.60,Q0,,0,0,0,,Is your stomach sore?
+Dialogue: 1,0:14:13.60,0:14:15.02,Q0,,0,0,0,,No, pyo…
+Dialogue: 1,0:14:15.35,0:14:16.90,Q0,,0,0,0,,I’m happy, pyo.
+Dialogue: 1,0:14:17.06,0:14:18.60,Q0,,0,0,0,,Pyocolat-sama…
+Dialogue: 1,0:14:18.60,0:14:20.48,Q0,,0,0,0,,P-Pyo…
+Dialogue: 1,0:14:20.48,0:14:24.40,Q0,,0,0,0,,Thank you, pyo!\NAll of you are my family, pyo!
+Dialogue: 1,0:14:27.94,0:14:30.15,Q0,,0,0,0,,Family, huh?
+Dialogue: 1,0:14:30.60,0:14:32.65,Q0,,0,0,0,,What are they doing, nyo?
+Dialogue: 1,0:14:32.65,0:14:34.10,Q0,,0,0,0,,It’s familial love!
+Dialogue: 1,0:14:34.10,0:14:35.15,Q0,,0,0,0,,I can’t go on any longer…
+Dialogue: 1,0:14:35.77,0:14:37.15,Q0,,0,0,0,,What’s that noise, nyo?
+Dialogue: 1,0:14:37.15,0:14:38.98,Q0,,0,0,0,,It’s from eating those moldy\Nbean jam buns, nyu.
+Dialogue: 1,0:14:39.15,0:14:41.35,Q0,,0,0,0,,I have a family now, pyo!
+Dialogue: 1,0:14:41.35,0:14:43.06,Q0,,0,0,0,,All I need is presents, pyo!
+Dialogue: 1,0:14:47.31,0:14:50.81,Q0,,0,0,0,,That feels better! That was close!
+Dialogue: 1,0:14:50.81,0:14:53.94,Q0,,0,0,0,,Just kidding. I’m fine now!
+Dialogue: 1,0:14:53.94,0:14:56.27,Q0,,0,0,0,,Why are you all frozen like that?
+Dialogue: 1,0:14:56.27,0:14:58.44,Q0,,0,0,0,,You’re weird. Isn’t that right, Piyoko?!
+Dialogue: 1,0:14:58.44,0:14:59.44,Q0,,0,0,0,,Presents…
+Dialogue: 1,0:15:00.94,0:15:02.31,Q0,,0,0,0,,I see, pyo.
+Dialogue: 1,0:15:02.77,0:15:06.56,Q0,,0,0,0,,You don’t have any presents, pyo.
+Dialogue: 1,0:15:07.10,0:15:09.56,Q0,,0,0,0,,A family without presents…
+Dialogue: 1,0:15:10.31,0:15:11.77,Q0,,0,0,0,,Presents…
+Dialogue: 1,0:15:13.98,0:15:16.44,Q0,,0,0,0,,It can’t be helped\Nif you don’t have any, pyo.
+Dialogue: 1,0:15:16.44,0:15:18.23,Q0,,0,0,0,,I don’t need presents anymore, pyo.
+Dialogue: 1,0:15:19.02,0:15:20.48,Q0,,0,0,0,,P-Pyoko! I’m sorry!
+Dialogue: 1,0:15:19.02,0:15:20.48,Q6,,0,0,0,,P-Pyocolat-sama! We’re very sorry!
+Dialogue: 1,0:15:20.48,0:15:23.48,Q0,,0,0,0,,Why are you crying, pyo?\NI said I don’t need presents anymore, pyo!
+Dialogue: 1,0:15:23.48,0:15:24.48,Q0,,0,0,0,,Even if I don’t have presents,
+Dialogue: 1,0:15:24.48,0:15:25.73,Q0,,0,0,0,,I have you, so it’s all right, pyo.
+Dialogue: 1,0:15:24.48,0:15:25.73,Q6,,0,0,0,,That’s harsh.
+Dialogue: 1,0:15:25.73,0:15:26.44,Q0,,0,0,0,,I have you, so it’s all right, pyo.
+Dialogue: 1,0:15:25.73,0:15:26.44,Q6,,0,0,0,,Yeah.
+Dialogue: 1,0:15:26.44,0:15:29.69,Q0,,0,0,0,,Take a look, pyo. I’m fine, pyo.
+Dialogue: 1,0:15:29.69,0:15:31.98,Q0,,0,0,0,,I don’t mind if I don’t get presents, pyo.
+Dialogue: 1,0:15:31.98,0:15:34.02,Q0,,0,0,0,,You don’t need to worry about it,\Nso raise your heads, pyo!
+Dialogue: 1,0:15:34.02,0:15:37.10,Q0,,0,0,0,,If I say I don’t care about presents,\Nthen I don’t care about presents, pyo!
+Dialogue: 1,0:15:37.10,0:15:37.90,Q6,,0,0,0,,Piyoko…
+Dialogue: 1,0:15:37.90,0:15:38.90,Q0,,0,0,0,,What is it, pyo?
+Dialogue: 1,0:15:38.90,0:15:40.44,Q0,,0,0,0,,This is for you, nyo.
+Dialogue: 1,0:15:40.44,0:15:41.02,Q0,,0,0,0,,Pyo?
+Dialogue: 1,0:15:41.02,0:15:44.81,Q0,,0,0,0,,That’s the Christmas present you got\Nfrom your mom and dad, gema!
+Dialogue: 1,0:15:46.40,0:15:47.48,Q0,,0,0,0,,That’s horrible, gema!
+Dialogue: 1,0:15:46.40,0:15:47.48,Q6,,0,0,0,,Fukure Manju!
+Dialogue: 1,0:15:47.48,0:15:48.69,Q0,,0,0,0,,Stop expecting better!
+Dialogue: 1,0:15:47.48,0:15:48.69,Q6,,0,0,0,,Fukure Manju!
+Dialogue: 1,0:15:48.69,0:15:49.31,Q0,,0,0,0,,Stop expecting better!
+Dialogue: 1,0:15:49.48,0:15:53.48,Q0,,0,0,0,,Big Sis… Can I really have this, pyo?
+Dialogue: 1,0:15:53.69,0:15:54.94,Q0,,0,0,0,,Take it, nyo.
+Dialogue: 1,0:15:56.23,0:15:57.44,Q0,,0,0,0,,Big Sis…
+Dialogue: 1,0:15:57.73,0:15:58.73,Q0,,0,0,0,,Nyo.
+Dialogue: 1,0:16:05.90,0:16:06.94,Q0,,0,0,0,,Pui! Pui!
+Dialogue: 1,0:16:10.73,0:16:12.31,Q0,,0,0,0,,It exploded, pyo!
+Dialogue: 1,0:16:12.31,0:16:13.15,Q0,,0,0,0,,Pyo?
+Dialogue: 1,0:16:13.52,0:16:14.73,Q0,,0,0,0,,What is this, pyo?
+Dialogue: 1,0:16:14.85,0:16:16.81,Q0,,0,0,0,,It’s a Great Big Broccoli, nyo!
+Dialogue: 1,0:16:16.81,0:16:19.48,Q0,,0,0,0,,But this is neither great nor big, pyo.
+Dialogue: 1,0:16:19.48,0:16:20.65,Q0,,0,0,0,,You put it in water, nyo.
+Dialogue: 1,0:16:20.65,0:16:21.23,Q0,,0,0,0,,Pyo?
+Dialogue: 1,0:16:21.23,0:16:22.19,Q0,,0,0,0,,The pool, nyo!
+Dialogue: 1,0:16:22.19,0:16:23.10,Q0,,0,0,0,,What do I do, pyo?
+Dialogue: 1,0:16:23.10,0:16:24.52,Q0,,0,0,0,,You do this, nyo!
+Dialogue: 1,0:16:31.06,0:16:33.56,Q0,,0,0,0,,What, pyo? Nothing’s happening, pyo.
+Dialogue: 1,0:16:33.56,0:16:37.02,Q0,,0,0,0,,Well, that’s fine, pyo.\NI got a present, pyo! I’m happy, pyo!
+Dialogue: 1,0:16:37.56,0:16:40.56,Q0,,0,0,0,,Did I forget something, pyo?\NWhat was it, pyo?
+Dialogue: 1,0:16:40.98,0:16:42.69,Q0,,0,0,0,,I ate good food, pyo.
+Dialogue: 1,0:16:42.69,0:16:44.35,Q0,,0,0,0,,I got a family, pyo.
+Dialogue: 1,0:16:44.35,0:16:46.02,Q0,,0,0,0,,I got presents, pyo.
+Dialogue: 1,0:16:46.27,0:16:48.98,Q0,,0,0,0,,The cake! All we have left is\Nto eat the cake, pyo!
+Dialogue: 1,0:16:49.60,0:16:52.98,Q0,,0,0,0,,What happened to the cake, pyo?\NOh yeah! I was supposed to bake it, pyo.
+Dialogue: 1,0:16:53.35,0:16:55.40,Q0,,0,0,0,,I’m going to work hard\Nto bake the cake, pyo!
+Dialogue: 1,0:16:58.81,0:17:00.23,Q0,,0,0,0,,What are you looking at, pyo?!
+Dialogue: 1,0:17:00.23,0:17:00.77,Q0,,0,0,0,,Pyo!
+Dialogue: 1,0:17:07.73,0:17:08.56,Q0,,0,0,0,,This is…
+Dialogue: 1,0:17:17.15,0:17:18.02,Q0,,0,0,0,,No!
+Dialogue: 1,0:17:19.65,0:17:20.90,Q0,,0,0,0,,Rabi-en!
+Dialogue: 1,0:17:21.10,0:17:22.77,Q0,,0,0,0,,I need to get out of the way!
+Dialogue: 1,0:17:23.19,0:17:24.52,Q0,,0,0,0,,Nyo…
+Dialogue: 1,0:17:26.69,0:17:29.69,Q10,,0,0,0,,We’re in a dangerous situation here.
+Dialogue: 1,0:17:30.02,0:17:32.85,Q10,,0,0,0,,I’m going to save Puchiko-chan.
+Dialogue: 1,0:17:33.10,0:17:34.69,Q10,,0,0,0,,When I risk my life\Nto save her, she’ll say,
+Dialogue: 1,0:17:34.69,0:17:37.90,Q10,,0,0,0,,“You’re so wonderful, Murataku, nyu.\NI love you Murataku, nyu.”
+Dialogue: 1,0:17:40.56,0:17:42.81,Q0,,0,0,0,,You there! Help me bake my cake, pyo!
+Dialogue: 1,0:17:43.56,0:17:45.77,Q0,,0,0,0,,H-Help me, pyo.
+Dialogue: 1,0:17:46.85,0:17:48.27,Q0,,0,0,0,,Look out, Piyoko!
+Dialogue: 1,0:17:46.85,0:17:48.27,Q6,,0,0,0,,Look out, Pyocolat-sama!
+Dialogue: 1,0:17:49.44,0:17:50.44,Q0,,0,0,0,,What are you doing, pyo?
+Dialogue: 1,0:17:50.44,0:17:51.98,Q0,,0,0,0,,I won’t ask for your help anymore, pyo.
+Dialogue: 1,0:17:51.98,0:17:54.94,Q0,,0,0,0,,Are you going to help me\Nbake my cake, pyo?
+Dialogue: 1,0:17:56.06,0:17:58.40,Q0,,0,0,0,,You’re not going to help me, pyo?
+Dialogue: 1,0:17:59.44,0:18:01.56,Q0,,0,0,0,,You’re not going to, pyo…
+Dialogue: 1,0:18:01.69,0:18:04.85,Q0,,0,0,0,,If no one is going to help me,\Nthen I’ll just bake this cake myself, pyo!
+Dialogue: 1,0:18:04.85,0:18:06.19,Q0,,0,0,0,,It looks like it’s time for me\Nto make an appearance!
+Dialogue: 1,0:18:07.35,0:18:09.81,Q0,,0,0,0,,My Rowdy Guy blood is\Ngetting me all worked up.
+Dialogue: 1,0:18:09.81,0:18:12.15,Q0,,0,0,0,,I knew he’d come back, nyo!
+Dialogue: 1,0:18:12.48,0:18:19.48,Q0,,0,0,0,,I’ve stumbled in seven lives, but I’m\Nnot coming back without a fight.
+Dialogue: 1,0:18:19.90,0:18:21.56,Q0,,0,0,0,,He’s serious, nyo!
+Dialogue: 1,0:18:21.56,0:18:23.06,Q0,,0,0,0,,He’s going to get rowdy today, nyo!
+Dialogue: 1,0:18:23.06,0:18:25.81,Q0,,0,0,0,,Then show me how you get rowdy, nyo.
+Dialogue: 1,0:18:25.81,0:18:27.60,Q0,,0,0,0,,This isn’t my ship, so you can get\Nas rowdy as you want, nyo!
+Dialogue: 1,0:18:27.60,0:18:30.06,Q0,,0,0,0,,Well said, young lady!
+Dialogue: 1,0:18:30.06,0:18:32.94,Q0,,0,0,0,,Then take a good look!
+Dialogue: 1,0:18:39.15,0:18:40.23,Q0,,0,0,0,,Whoops, sorry.
+Dialogue: 1,0:18:42.90,0:18:45.10,Q0,,0,0,0,,Are you ready?
+Dialogue: 1,0:18:45.10,0:18:48.85,Q0,,0,0,0,,The character for rowdy on my chest\Nisn’t just for show!
+Dialogue: 1,0:19:11.56,0:19:13.85,Q0,,0,0,0,,You’re not bad…
+Dialogue: 1,0:19:21.31,0:19:23.98,Q0,,0,0,0,,My good looking clothes\Nhave gone to waste.
+Dialogue: 1,0:19:23.98,0:19:25.73,Q0,,0,0,0,,You really are just all looks, nyu.
+Dialogue: 1,0:19:27.77,0:19:29.31,Q0,,0,0,0,,You can think that if you like.
+Dialogue: 1,0:19:29.31,0:19:30.69,Q0,,0,0,0,,You can think that if you like.
+Dialogue: 1,0:19:29.31,0:19:30.69,Q6,,0,0,0,,My summer memory…
+Dialogue: 1,0:19:30.69,0:19:32.77,Q0,,0,0,0,,That’s time. That’s fine.
+Dialogue: 1,0:19:30.69,0:19:32.77,Q6,,0,0,0,,My summer memory…
+Dialogue: 1,0:19:32.77,0:19:34.15,Q0,,0,0,0,,That’s time. That’s fine.
+Dialogue: 1,0:19:32.77,0:19:34.15,Q6,,0,0,0,,That’s a good place to leave off…
+Dialogue: 1,0:19:34.15,0:19:35.69,Q0,,0,0,0,,Living naturally
+Dialogue: 1,0:19:34.15,0:19:35.69,Q6,,0,0,0,,That’s a good place to leave off…
+Dialogue: 1,0:19:35.69,0:19:38.15,Q0,,0,0,0,,is what it means to be a rowdy guy.
+Dialogue: 1,0:19:39.15,0:19:40.19,Q0,,0,0,0,,Big Sis!
+Dialogue: 1,0:19:40.19,0:19:40.85,Q0,,0,0,0,,Nyo?
+Dialogue: 1,0:19:40.85,0:19:42.52,Q0,,0,0,0,,Piyoko-sama! Where were you?
+Dialogue: 1,0:19:42.52,0:19:44.31,Q0,,0,0,0,,I smell something good.
+Dialogue: 1,0:19:45.52,0:19:48.56,Q0,,0,0,0,,Take a look, pyo!\NI’ve finally completed my cake, pyo!
+Dialogue: 1,0:19:48.56,0:19:49.65,Q0,,0,0,0,,I baked the sponge cake myself, pyo!
+Dialogue: 1,0:19:48.56,0:19:49.65,Q6,,0,0,0,,Wow!
+Dialogue: 1,0:19:49.65,0:19:50.56,Q0,,0,0,0,,I baked the sponge cake myself, pyo!
+Dialogue: 1,0:19:50.56,0:19:51.40,Q0,,0,0,0,,It’s nice and fluffy, pyo!
+Dialogue: 1,0:19:51.40,0:19:52.10,Q0,,0,0,0,,The fresh cream is from Hokkaido.
+Dialogue: 1,0:19:51.40,0:19:52.10,Q6,,0,0,0,,I knew you could do it!
+Dialogue: 1,0:19:52.10,0:19:53.23,Q0,,0,0,0,,The fresh cream is from Hokkaido.
+Dialogue: 1,0:19:53.23,0:19:54.10,Q0,,0,0,0,,It’s really tasty, pyo!
+Dialogue: 1,0:19:54.10,0:19:55.10,Q0,,0,0,0,,The strawberries are from Shizuoka.
+Dialogue: 1,0:19:54.10,0:19:55.10,Q6,,0,0,0,,Wonderful!
+Dialogue: 1,0:19:55.10,0:19:56.98,Q0,,0,0,0,,I had is delivered fresh\Nfrom the farm, pyo!
+Dialogue: 1,0:19:56.98,0:19:58.44,Q0,,0,0,0,,There even a plastic fir tree,
+Dialogue: 1,0:19:56.98,0:19:58.44,Q6,,0,0,0,,It looks good!
+Dialogue: 1,0:19:58.44,0:20:01.85,Q0,,0,0,0,,a chocolate house,\Nand a Santa candle, pyo!
+Dialogue: 1,0:20:01.85,0:20:02.60,Q0,,0,0,0,,Perfect!
+Dialogue: 1,0:20:02.60,0:20:03.31,Q0,,0,0,0,,Flawless!
+Dialogue: 1,0:20:03.31,0:20:04.15,Q0,,0,0,0,,Spot on!
+Dialogue: 1,0:20:04.27,0:20:06.48,Q0,,0,0,0,,What do you think, pyo?\NDoesn’t it look good, pyo?
+Dialogue: 1,0:20:06.48,0:20:08.81,Q0,,0,0,0,,Doesn’t it make your mouth water, pyo?
+Dialogue: 1,0:20:08.81,0:20:10.65,Q0,,0,0,0,,Big Sis! I challenge you, pyo!
+Dialogue: 1,0:20:11.06,0:20:12.15,Q0,,0,0,0,,To what?
+Dialogue: 1,0:20:18.35,0:20:21.40,Q0,,0,0,0,,Could it be that Dejiko is even\Nmore evil, gema?
+Dialogue: 1,0:20:21.40,0:20:23.85,Q0,,0,0,0,,Thank you for waiting. I’m all ready now.
+Dialogue: 1,0:20:23.85,0:20:25.02,Q0,,0,0,0,,Ready for what, nyo?
+Dialogue: 1,0:20:25.02,0:20:27.15,Q0,,0,0,0,,Well, this!
+Dialogue: 1,0:20:27.15,0:20:29.77,Q0,,0,0,0,,Nyo! A stage has been set up, nyo!
+Dialogue: 1,0:20:29.94,0:20:31.60,Q0,,0,0,0,,That was a good workout, nyu.
+Dialogue: 1,0:20:32.77,0:20:41.06,Q2,,0,0,0,,Hold me, baby… Let’s dance on Sunday
+Dialogue: 1,0:20:32.77,0:20:41.06,Q1,,0,0,0,,Hold me, baby… Odorou yo Sunday
+Dialogue: 1,0:20:45.40,0:20:53.56,Q2,,0,0,0,,Touch me, baby… I feel like taking a holiday
+Dialogue: 1,0:20:45.40,0:20:53.56,Q1,,0,0,0,,Touch me, baby… Kibun wa holiday
+Dialogue: 1,0:21:26.69,0:21:32.94,Q2,,0,0,0,,Let’s forget all our bad memories
+Dialogue: 1,0:21:26.69,0:21:32.94,Q1,,0,0,0,,Iya na koto zenbu wasurechaou
+Dialogue: 1,0:21:32.94,0:21:36.35,Q2,,0,0,0,,Sleep all night
+Dialogue: 1,0:21:32.94,0:21:36.35,Q1,,0,0,0,,Hitoban nemutte mezametara happy girl
+Dialogue: 1,0:21:36.35,0:21:40.02,Q2,,0,0,0,,And when I wake up, I’m a happy girl
+Dialogue: 1,0:21:36.35,0:21:40.02,Q1,,0,0,0,,Hitoban nemutte mezametara happy girl
+Dialogue: 1,0:21:40.52,0:21:46.35,Q2,,0,0,0,,The strange things I see in my dreams
+Dialogue: 1,0:21:40.52,0:21:46.35,Q1,,0,0,0,,Yume no tochuu de deau fushigi
+Dialogue: 1,0:21:46.69,0:21:50.06,Q2,,0,0,0,,I’m even good friends
+Dialogue: 1,0:21:46.69,0:21:50.06,Q1,,0,0,0,,Akumu wo tabeteru bakutachi mo good friends
+Dialogue: 1,0:21:50.06,0:21:53.56,Q2,,0,0,0,,With the baku dream eaters
+Dialogue: 1,0:21:50.06,0:21:53.56,Q1,,0,0,0,,Akumu wo tabeteru bakutachi mo good friends
+Dialogue: 1,0:21:53.81,0:22:00.40,Q2,,0,0,0,,Even the serious people who don’t talk much
+Dialogue: 1,0:21:53.81,0:22:00.40,Q1,,0,0,0,,Itsumo naraba oshaberi mo shinai
+Dialogue: 1,0:22:00.56,0:22:10.06,Q2,,0,0,0,,Will be transformed by the upbeat rhythm
+Dialogue: 1,0:22:00.56,0:22:10.06,Q1,,0,0,0,,Kyuukutsu na hito youki na rhythm de henshin
+Dialogue: 1,0:22:10.85,0:22:14.40,Q2,,0,0,0,,Hold me, baby… Happy lady…
+Dialogue: 1,0:22:10.85,0:22:14.40,Q1,,0,0,0,,Hold me, baby… Ukiuki lady…
+Dialogue: 1,0:22:14.40,0:22:17.56,Q2,,0,0,0,,Don’t hold in your stress
+Dialogue: 1,0:22:14.40,0:22:17.56,Q1,,0,0,0,,Stress wa tamenai de
+Dialogue: 1,0:22:17.81,0:22:21.27,Q2,,0,0,0,,Touch me, baby… Sparkling body…
+Dialogue: 1,0:22:17.81,0:22:21.27,Q1,,0,0,0,,Touch me, baby… Kirakira body…
+Dialogue: 1,0:22:21.27,0:22:24.56,Q2,,0,0,0,,Let’s get refreshed
+Dialogue: 1,0:22:21.27,0:22:24.56,Q1,,0,0,0,,Refresh shiyou
+Dialogue: 1,0:22:24.65,0:22:28.15,Q2,,0,0,0,,Hold me, baby… Let’s dance on Sunday…
+Dialogue: 1,0:22:24.65,0:22:28.15,Q1,,0,0,0,,Hold me, baby… Odorou yo Sunday…
+Dialogue: 1,0:22:28.15,0:22:31.35,Q2,,0,0,0,,Nourish your heart too
+Dialogue: 1,0:22:28.15,0:22:31.35,Q1,,0,0,0,,Kokoro ni mo eiyou wo
+Dialogue: 1,0:22:31.48,0:22:35.06,Q2,,0,0,0,,Touch me, baby… I feel like a holiday…
+Dialogue: 1,0:22:31.48,0:22:35.06,Q1,,0,0,0,,Touch me, baby… Kibun wa holiday…
+Dialogue: 1,0:22:35.06,0:22:40.06,Q2,,0,0,0,,The melody of the starry sky
+Dialogue: 1,0:22:35.06,0:22:40.06,Q1,,0,0,0,,Hoshizora no melody
+Dialogue: 1,0:22:40.06,0:22:46.60,Q2,,0,0,0,,On days where you’re exhausted and nervous
+Dialogue: 1,0:22:40.06,0:22:46.60,Q1,,0,0,0,,Tsukaresugite okubyou na hi ni wa
+Dialogue: 1,0:22:46.94,0:22:53.31,Q2,,0,0,0,,Close your eyes and try to access it
+Dialogue: 1,0:22:46.94,0:22:53.31,Q1,,0,0,0,,Mabuta tojite access shitemite
+Dialogue: 1,0:22:53.31,0:22:56.60,Q2,,0,0,0,,Have a party night
+Dialogue: 1,0:22:57.15,0:23:00.73,Q2,,0,0,0,,Hold me, baby… A lively party…
+Dialogue: 1,0:22:57.15,0:23:00.73,Q1,,0,0,0,,Hold me, baby… Norinori party…
+Dialogue: 1,0:23:00.73,0:23:03.77,Q2,,0,0,0,,Even your eyes are sparkling
+Dialogue: 1,0:23:00.73,0:23:03.77,Q1,,0,0,0,,Hitomi made kagayaite
+Dialogue: 1,0:23:03.77,0:23:07.56,Q2,,0,0,0,,Touch me, baby… Are you ready, okay?
+Dialogue: 1,0:23:07.56,0:23:10.65,Q2,,0,0,0,,Enjoy yourself too
+Dialogue: 1,0:23:07.56,0:23:10.65,Q1,,0,0,0,,Tanoshimou kimi mo
+Dialogue: 1,0:23:10.90,0:23:14.48,Q2,,0,0,0,,Hold me, baby… Let’s dance on Sunday…
+Dialogue: 1,0:23:10.90,0:23:14.48,Q1,,0,0,0,,Hold me, baby… Odorou yo Sunday…
+Dialogue: 1,0:23:14.48,0:23:17.60,Q2,,0,0,0,,Let’s take some steps
+Dialogue: 1,0:23:14.48,0:23:17.60,Q1,,0,0,0,,Step wo fumimashou
+Dialogue: 1,0:23:17.73,0:23:21.48,Q2,,0,0,0,,Touch me, baby… I feel like taking a holiday…
+Dialogue: 1,0:23:17.73,0:23:21.48,Q1,,0,0,0,,Touch me, baby… Kibun wa holiday…
+Dialogue: 1,0:23:21.48,0:23:24.60,Q2,,0,0,0,,Waiting for that special moment
+Dialogue: 1,0:23:21.48,0:23:24.60,Q1,,0,0,0,,Special na toki wo
+Dialogue: 1,0:23:24.60,0:23:28.02,Q2,,0,0,0,,Hold me, baby… Happy lady…
+Dialogue: 1,0:23:24.60,0:23:28.02,Q1,,0,0,0,,Hold me, baby… Ukiuki lady…
+Dialogue: 1,0:23:28.02,0:23:31.35,Q2,,0,0,0,,Don’t hold in your stress
+Dialogue: 1,0:23:28.02,0:23:31.35,Q1,,0,0,0,,Stress wa tamenai de
+Dialogue: 1,0:23:31.48,0:23:35.06,Q2,,0,0,0,,Touch me, baby… Sparkling body…
+Dialogue: 1,0:23:31.48,0:23:35.06,Q1,,0,0,0,,Touch me, baby… Kirakira body…
+Dialogue: 1,0:23:35.06,0:23:38.19,Q2,,0,0,0,,Let’s get refreshed
+Dialogue: 1,0:23:35.06,0:23:38.19,Q1,,0,0,0,,Refresh shiyou
+Dialogue: 1,0:23:38.35,0:23:41.73,Q2,,0,0,0,,Hold me, baby… Let’s dance on Sunday…
+Dialogue: 1,0:23:38.35,0:23:41.73,Q1,,0,0,0,,Hold me, baby… Odorou yo Sunday…
+Dialogue: 1,0:23:41.73,0:23:44.85,Q2,,0,0,0,,Nourish your heart too
+Dialogue: 1,0:23:41.73,0:23:44.85,Q1,,0,0,0,,Kokoro ni mo eiyou wo
+Dialogue: 1,0:23:45.19,0:23:48.69,Q2,,0,0,0,,Touch me, baby… I feel like taking a holiday…
+Dialogue: 1,0:23:45.19,0:23:48.69,Q1,,0,0,0,,Touch me, baby… Kibun wa holiday…
+Dialogue: 1,0:23:48.69,0:23:54.69,Q2,,0,0,0,,The melody of the starry sky
+Dialogue: 1,0:23:48.69,0:23:54.69,Q1,,0,0,0,,Hoshizora no melody
+Dialogue: 0,0:00:43.06,0:00:55.85,Q3,,0,0,0,,{\pos(499.2,547.2)}{\an7}Christmas Special
+Dialogue: 0,0:02:20.85,0:02:27.27,Q4,,0,0,0,,{\pos(422.4,100.8)}{\an7}Di Gi
+Dialogue: 0,0:02:20.85,0:02:27.27,Q4,,0,0,0,,{\pos(422.4,151.2)}{\an7}Charat
+Dialogue: 0,0:02:44.27,0:02:50.15,Q5,,0,0,0,,{\pos(780.8,122.4)}{\an7}Second Place
+Dialogue: 0,0:04:17.10,0:04:19.10,Q7,,0,0,0,,{\pos(563.2,489.6)}{\an7}Manager
+Dialogue: 0,0:04:26.31,0:04:28.06,Q3,,0,0,0,,{\pos(409.6,302.4)}{\an7}Invitation
+Dialogue: 0,0:07:09.02,0:07:11.35,Q9,,0,0,0,,{\pos(396.8,122.4)}{\an7}Pyocolat-sama!
+Dialogue: 0,0:08:21.35,0:08:22.77,Q11,,0,0,0,,{\pos(576,280.8)}{\an7}Mold
+Dialogue: 0,0:08:39.73,0:08:40.85,Q7,,0,0,0,,{\pos(576,561.6)}{\an7}Feel Free To
+Dialogue: 0,0:08:39.73,0:08:40.85,Q7,,0,0,0,,{\pos(563.2,612)}{\an7}Take Me Home
+Dialogue: 0,0:08:55.27,0:08:57.15,Q12,,0,0,0,,{\pos(819.2,237.6)}{\an7}Rowdy
+Dialogue: 0,0:10:24.31,0:10:27.23,Q13,,0,0,0,,{\pos(576,158.4)}{\an7}Kitchen
+Dialogue: 0,0:10:48.10,0:10:51.40,Q14,,0,0,0,,{\pos(768,532.8)}{\an7}Christmas Special
+Dialogue: 0,0:10:52.69,0:10:55.56,Q14,,0,0,0,,{\pos(294.4,525.6)}{\an7}Christmas Special
+Dialogue: 0,0:11:18.35,0:11:21.65,Q15,,0,0,0,,{\pos(780.8,367.2)}{\an7}WHOoPEE
+Dialogue: 0,0:11:18.35,0:11:21.65,Q15,,0,0,0,,{\pos(780.8,417.6)}{\an7}CUSHION
+Dialogue: 0,0:11:21.65,0:11:23.35,Q16,,0,0,0,,{\pos(652.8,144)}{\an7}WHOoPEE CUSHION
+Dialogue: 0,0:11:23.35,0:11:24.40,Q16,,0,0,0,,{\pos(819.2,108)}{\an7}Fart!
+Dialogue: 0,0:15:18.27,0:15:19.02,Q19,,0,0,0,,{\pos(678.4,288)}{\an7}Feelings for
+Dialogue: 0,0:15:18.27,0:15:19.02,Q19,,0,0,0,,{\pos(665.6,338.4)}{\an7}Pyocolat-sama
+Dialogue: 0,0:19:26.48,0:19:30.98,Q20,,0,0,0,,{\pos(857.6,295.2)}{\an7}Rowdy
+
