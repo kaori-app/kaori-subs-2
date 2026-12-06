@@ -1,0 +1,1056 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Linux Biolinum,33,&H00FFFFFF,&H00FFFFFF,&H002A9C25,&H001D531A,-1,0,0,0,100,100,0,0,1,2,0,2,100,100,40,1
+Style: Sign,Ariendezze,30,&H00FFFFFF,&H000000FF,&H00000000,&HCB000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: song,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,8,10,10,10,1
+Style: Song-Eng 1,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: credits,Ariendezze,25,&H00FFFFFF,&H000000FF,&H00D6A22D,&H00FFEAC6,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.88,0:00:00.91,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,525.26)}Akane Public Elementary School #1
+Dialogue: 0,0:00:00.91,0:00:00.95,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,517.83)}Akane Public Elementary School #1
+Dialogue: 0,0:00:00.95,0:00:00.98,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,510.42)}Akane Public Elementary School #1
+Dialogue: 0,0:00:00.98,0:00:01.01,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,503.03)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.01,0:00:01.05,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,495.67)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.05,0:00:01.08,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,488.31)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.08,0:00:01.11,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,480.97)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.11,0:00:01.15,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,473.67)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.15,0:00:01.18,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,466.37)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.18,0:00:01.21,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,459.13)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.21,0:00:01.25,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,451.89)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.25,0:00:01.28,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,444.71)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.28,0:00:01.31,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,437.54)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.31,0:00:01.35,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,430.41)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.35,0:00:01.38,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,423.34)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.38,0:00:01.41,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,416.29)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.41,0:00:01.45,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,409.27)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.45,0:00:01.48,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,402.3)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.48,0:00:01.51,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.72,395.41)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.51,0:00:01.55,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,388.57)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.55,0:00:01.58,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,381.76)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.58,0:00:01.61,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,375.06)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.61,0:00:01.65,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,368.39)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.65,0:00:01.68,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,361.78)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.68,0:00:01.71,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,355.27)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.71,0:00:01.75,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,348.85)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.75,0:00:01.78,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,342.56)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.78,0:00:01.81,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,336.33)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.81,0:00:01.85,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,330.18)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.85,0:00:01.88,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,324.11)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.88,0:00:01.91,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,318.15)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.91,0:00:01.95,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,312.25)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.95,0:00:01.98,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.75,306.52)}Akane Public Elementary School #1
+Dialogue: 0,0:00:01.98,0:00:02.01,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.74,301.4)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.01,0:00:02.05,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,296.04)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.05,0:00:02.08,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,290.97)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.08,0:00:02.11,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,285.99)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.11,0:00:02.15,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.74,281.24)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.15,0:00:02.18,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.75,276.66)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.18,0:00:02.21,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.74,272.37)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.21,0:00:02.25,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.74,268.23)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.25,0:00:02.28,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.73,264.39)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.28,0:00:02.31,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.74,260.74)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.31,0:00:02.35,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.74,257.39)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.35,0:00:02.38,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.76,254.3)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.38,0:00:02.41,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.78,251.41)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.41,0:00:02.45,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.79,248.9)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.45,0:00:02.48,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.81,246.61)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.48,0:00:02.51,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.82,244.59)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.51,0:00:02.55,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.83,242.89)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.55,0:00:02.58,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.86,241.48)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.58,0:00:02.62,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.88,240.27)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.62,0:00:02.65,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.89,239.38)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.65,0:00:02.68,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.91,238.68)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.68,0:00:02.72,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.93,238.24)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.72,0:00:02.75,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.94,238.04)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.75,0:00:02.78,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.95,238.03)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.78,0:00:02.82,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.97,238.01)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.82,0:00:02.85,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.98,238)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.85,0:00:02.88,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(563.99,237.98)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.88,0:00:02.92,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564,237.97)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.92,0:00:02.95,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.01,237.95)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.95,0:00:02.98,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.02,237.94)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.99,0:00:03.12,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 450 211 l 463 234 469 249 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.12,0:00:03.25,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 462 215 l 473 232 478 248 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.25,0:00:03.39,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 476 212 l 484 228 491 244 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.39,0:00:03.49,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 488 208 l 498 226 504 241 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.49,0:00:03.62,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 504 205 l 512 221 520 240 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.62,0:00:03.76,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 522 202 l 531 217 540 236 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.76,0:00:03.89,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 536 199 l 547 218 559 236 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.89,0:00:03.99,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 551 196 l 564 219 571 234 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:03.99,0:00:04.12,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 569 196 l 580 215 591 235 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:04.12,0:00:04.26,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 585 193 l 596 210 606 228 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:04.26,0:00:04.39,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 603 190 l 614 210 621 225 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:04.39,0:00:04.49,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 617 190 l 627 207 635 226 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:04.49,0:00:04.62,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 634 185 l 644 203 652 224 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:02.35,0:00:04.15,Default,,0,0,0,,Bye-bye.
+Dialogue: 0,0:00:04.62,0:00:06.52,Default,,0,0,0,,I’m Kohinata Nijika.
+Dialogue: 0,0:00:06.52,0:00:09.69,Default,,0,0,0,,Although I look like an adult, I'm only a sixth grader.
+Dialogue: 0,0:00:10.89,0:00:11.99,Default,,0,0,0,,Look at that!
+Dialogue: 0,0:00:12.96,0:00:15.19,Default,,0,0,0,,Touya-kun’s on that billboard!
+Dialogue: 1,0:00:12.96,0:00:12.99,Sign,,0,0,0,,{\fscx66.38\fscy66.38\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(208.71,171.09)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:12.96,0:00:12.99,Sign,,0,0,0,,{\fscx66.38\fscy66.38\be1\c&HDB2406&\an7\fnAuxinMedium\pos(208.71,171.09)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:12.99,0:00:13.03,Sign,,0,0,0,,{\fscx66.62\fscy66.62\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(209.01,171.33)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:12.99,0:00:13.03,Sign,,0,0,0,,{\fscx66.62\fscy66.62\be1\c&HDB2406&\an7\fnAuxinMedium\pos(209.01,171.33)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.03,0:00:13.06,Sign,,0,0,0,,{\fscx66.86\fscy66.86\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(209.29,171.51)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.03,0:00:13.06,Sign,,0,0,0,,{\fscx66.86\fscy66.86\be1\c&HDB2406&\an7\fnAuxinMedium\pos(209.29,171.51)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.06,0:00:13.09,Sign,,0,0,0,,{\fscx67.11\fscy67.11\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(209.56,171.7)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.06,0:00:13.09,Sign,,0,0,0,,{\fscx67.11\fscy67.11\be1\c&HDB2406&\an7\fnAuxinMedium\pos(209.56,171.7)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.09,0:00:13.13,Sign,,0,0,0,,{\fscx67.36\fscy67.36\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(209.82,171.92)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.09,0:00:13.13,Sign,,0,0,0,,{\fscx67.36\fscy67.36\be1\c&HDB2406&\an7\fnAuxinMedium\pos(209.82,171.92)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.13,0:00:13.16,Sign,,0,0,0,,{\fscx67.61\fscy67.61\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(210.09,172.11)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.13,0:00:13.16,Sign,,0,0,0,,{\fscx67.61\fscy67.61\be1\c&HDB2406&\an7\fnAuxinMedium\pos(210.09,172.11)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.16,0:00:13.19,Sign,,0,0,0,,{\fscx67.86\fscy67.86\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(210.39,172.32)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.16,0:00:13.19,Sign,,0,0,0,,{\fscx67.86\fscy67.86\be1\c&HDB2406&\an7\fnAuxinMedium\pos(210.39,172.32)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.19,0:00:13.23,Sign,,0,0,0,,{\fscx68.12\fscy68.12\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(210.64,172.52)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.19,0:00:13.23,Sign,,0,0,0,,{\fscx68.12\fscy68.12\be1\c&HDB2406&\an7\fnAuxinMedium\pos(210.64,172.52)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.23,0:00:13.26,Sign,,0,0,0,,{\fscx68.37\fscy68.37\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(210.94,172.73)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.23,0:00:13.26,Sign,,0,0,0,,{\fscx68.37\fscy68.37\be1\c&HDB2406&\an7\fnAuxinMedium\pos(210.94,172.73)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.26,0:00:13.29,Sign,,0,0,0,,{\fscx68.64\fscy68.64\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(211.21,172.93)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.26,0:00:13.29,Sign,,0,0,0,,{\fscx68.64\fscy68.64\be1\c&HDB2406&\an7\fnAuxinMedium\pos(211.21,172.93)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.29,0:00:13.33,Sign,,0,0,0,,{\fscx68.89\fscy68.89\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(211.52,173.14)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.29,0:00:13.33,Sign,,0,0,0,,{\fscx68.89\fscy68.89\be1\c&HDB2406&\an7\fnAuxinMedium\pos(211.52,173.14)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.33,0:00:13.36,Sign,,0,0,0,,{\fscx69.16\fscy69.16\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(211.82,173.35)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.33,0:00:13.36,Sign,,0,0,0,,{\fscx69.16\fscy69.16\be1\c&HDB2406&\an7\fnAuxinMedium\pos(211.82,173.35)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.36,0:00:13.39,Sign,,0,0,0,,{\fscx69.43\fscy69.43\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(212.09,173.55)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.36,0:00:13.39,Sign,,0,0,0,,{\fscx69.43\fscy69.43\be1\c&HDB2406&\an7\fnAuxinMedium\pos(212.09,173.55)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.39,0:00:13.43,Sign,,0,0,0,,{\fscx69.69\fscy69.69\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(212.38,173.78)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.39,0:00:13.43,Sign,,0,0,0,,{\fscx69.69\fscy69.69\be1\c&HDB2406&\an7\fnAuxinMedium\pos(212.38,173.78)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.43,0:00:13.46,Sign,,0,0,0,,{\fscx69.96\fscy69.96\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(212.66,173.98)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.43,0:00:13.46,Sign,,0,0,0,,{\fscx69.96\fscy69.96\be1\c&HDB2406&\an7\fnAuxinMedium\pos(212.66,173.98)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.46,0:00:13.49,Sign,,0,0,0,,{\fscx70.23\fscy70.23\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(212.97,174.2)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.46,0:00:13.49,Sign,,0,0,0,,{\fscx70.23\fscy70.23\be1\c&HDB2406&\an7\fnAuxinMedium\pos(212.97,174.2)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.49,0:00:13.53,Sign,,0,0,0,,{\fscx70.51\fscy70.51\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(213.26,174.41)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.49,0:00:13.53,Sign,,0,0,0,,{\fscx70.51\fscy70.51\be1\c&HDB2406&\an7\fnAuxinMedium\pos(213.26,174.41)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.53,0:00:13.56,Sign,,0,0,0,,{\fscx70.78\fscy70.78\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(213.6,174.63)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.53,0:00:13.56,Sign,,0,0,0,,{\fscx70.78\fscy70.78\be1\c&HDB2406&\an7\fnAuxinMedium\pos(213.6,174.63)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.56,0:00:13.59,Sign,,0,0,0,,{\fscx71.06\fscy71.06\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(213.88,174.85)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.56,0:00:13.59,Sign,,0,0,0,,{\fscx71.06\fscy71.06\be1\c&HDB2406&\an7\fnAuxinMedium\pos(213.88,174.85)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.59,0:00:13.63,Sign,,0,0,0,,{\fscx71.35\fscy71.35\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(214.17,175.07)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.59,0:00:13.63,Sign,,0,0,0,,{\fscx71.35\fscy71.35\be1\c&HDB2406&\an7\fnAuxinMedium\pos(214.17,175.07)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.63,0:00:13.66,Sign,,0,0,0,,{\fscx71.65\fscy71.65\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(214.46,175.28)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.63,0:00:13.66,Sign,,0,0,0,,{\fscx71.65\fscy71.65\be1\c&HDB2406&\an7\fnAuxinMedium\pos(214.46,175.28)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.66,0:00:13.69,Sign,,0,0,0,,{\fscx71.93\fscy71.93\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(214.79,175.51)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.66,0:00:13.69,Sign,,0,0,0,,{\fscx71.93\fscy71.93\be1\c&HDB2406&\an7\fnAuxinMedium\pos(214.79,175.51)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.69,0:00:13.73,Sign,,0,0,0,,{\fscx72.21\fscy72.21\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(215.11,175.73)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.69,0:00:13.73,Sign,,0,0,0,,{\fscx72.21\fscy72.21\be1\c&HDB2406&\an7\fnAuxinMedium\pos(215.11,175.73)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.73,0:00:13.76,Sign,,0,0,0,,{\fscx72.5\fscy72.5\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(215.44,175.96)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.73,0:00:13.76,Sign,,0,0,0,,{\fscx72.5\fscy72.5\be1\c&HDB2406&\an7\fnAuxinMedium\pos(215.44,175.96)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.76,0:00:13.79,Sign,,0,0,0,,{\fscx72.8\fscy72.8\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(215.76,176.19)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.76,0:00:13.79,Sign,,0,0,0,,{\fscx72.8\fscy72.8\be1\c&HDB2406&\an7\fnAuxinMedium\pos(215.76,176.19)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.79,0:00:13.83,Sign,,0,0,0,,{\fscx73.09\fscy73.09\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(216.06,176.41)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.79,0:00:13.83,Sign,,0,0,0,,{\fscx73.09\fscy73.09\be1\c&HDB2406&\an7\fnAuxinMedium\pos(216.06,176.41)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.83,0:00:13.86,Sign,,0,0,0,,{\fscx73.4\fscy73.4\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(216.38,176.63)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.83,0:00:13.86,Sign,,0,0,0,,{\fscx73.4\fscy73.4\be1\c&HDB2406&\an7\fnAuxinMedium\pos(216.38,176.63)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.86,0:00:13.89,Sign,,0,0,0,,{\fscx73.7\fscy73.7\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(216.73,176.87)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.86,0:00:13.89,Sign,,0,0,0,,{\fscx73.7\fscy73.7\be1\c&HDB2406&\an7\fnAuxinMedium\pos(216.73,176.87)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.89,0:00:13.93,Sign,,0,0,0,,{\fscx74\fscy74\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(217.05,177.09)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.89,0:00:13.93,Sign,,0,0,0,,{\fscx74\fscy74\be1\c&HDB2406&\an7\fnAuxinMedium\pos(217.05,177.09)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.93,0:00:13.96,Sign,,0,0,0,,{\fscx74.32\fscy74.32\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(217.39,177.32)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.93,0:00:13.96,Sign,,0,0,0,,{\fscx74.32\fscy74.32\be1\c&HDB2406&\an7\fnAuxinMedium\pos(217.39,177.32)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.96,0:00:13.99,Sign,,0,0,0,,{\fscx74.61\fscy74.61\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(217.76,177.59)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.96,0:00:13.99,Sign,,0,0,0,,{\fscx74.61\fscy74.61\be1\c&HDB2406&\an7\fnAuxinMedium\pos(217.76,177.59)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:13.99,0:00:14.03,Sign,,0,0,0,,{\fscx74.94\fscy74.94\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(218.07,177.82)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:13.99,0:00:14.03,Sign,,0,0,0,,{\fscx74.94\fscy74.94\be1\c&HDB2406&\an7\fnAuxinMedium\pos(218.07,177.82)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.03,0:00:14.06,Sign,,0,0,0,,{\fscx75.27\fscy75.27\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(218.38,178.06)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.03,0:00:14.06,Sign,,0,0,0,,{\fscx75.27\fscy75.27\be1\c&HDB2406&\an7\fnAuxinMedium\pos(218.38,178.06)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.06,0:00:14.09,Sign,,0,0,0,,{\fscx75.58\fscy75.58\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(218.75,178.31)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.06,0:00:14.09,Sign,,0,0,0,,{\fscx75.58\fscy75.58\be1\c&HDB2406&\an7\fnAuxinMedium\pos(218.75,178.31)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.09,0:00:14.13,Sign,,0,0,0,,{\fscx75.9\fscy75.9\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(219.1,178.56)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.09,0:00:14.13,Sign,,0,0,0,,{\fscx75.9\fscy75.9\be1\c&HDB2406&\an7\fnAuxinMedium\pos(219.1,178.56)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.13,0:00:14.16,Sign,,0,0,0,,{\fscx76.21\fscy76.21\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(219.5,178.8)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.13,0:00:14.16,Sign,,0,0,0,,{\fscx76.21\fscy76.21\be1\c&HDB2406&\an7\fnAuxinMedium\pos(219.5,178.8)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.16,0:00:14.19,Sign,,0,0,0,,{\fscx76.54\fscy76.54\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(219.84,179.06)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.16,0:00:14.19,Sign,,0,0,0,,{\fscx76.54\fscy76.54\be1\c&HDB2406&\an7\fnAuxinMedium\pos(219.84,179.06)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.19,0:00:14.23,Sign,,0,0,0,,{\fscx76.88\fscy76.88\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(220.16,179.31)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.19,0:00:14.23,Sign,,0,0,0,,{\fscx76.88\fscy76.88\be1\c&HDB2406&\an7\fnAuxinMedium\pos(220.16,179.31)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.23,0:00:14.26,Sign,,0,0,0,,{\fscx77.2\fscy77.2\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(220.56,179.56)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.23,0:00:14.26,Sign,,0,0,0,,{\fscx77.2\fscy77.2\be1\c&HDB2406&\an7\fnAuxinMedium\pos(220.56,179.56)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.26,0:00:14.29,Sign,,0,0,0,,{\fscx77.52\fscy77.52\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(220.97,179.82)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.26,0:00:14.29,Sign,,0,0,0,,{\fscx77.52\fscy77.52\be1\c&HDB2406&\an7\fnAuxinMedium\pos(220.97,179.82)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.29,0:00:14.33,Sign,,0,0,0,,{\fscx77.85\fscy77.85\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(221.33,180.08)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.29,0:00:14.33,Sign,,0,0,0,,{\fscx77.85\fscy77.85\be1\c&HDB2406&\an7\fnAuxinMedium\pos(221.33,180.08)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.33,0:00:14.36,Sign,,0,0,0,,{\fscx78.2\fscy78.2\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(221.68,180.35)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.33,0:00:14.36,Sign,,0,0,0,,{\fscx78.2\fscy78.2\be1\c&HDB2406&\an7\fnAuxinMedium\pos(221.68,180.35)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.36,0:00:14.39,Sign,,0,0,0,,{\fscx78.53\fscy78.53\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(222.07,180.6)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.36,0:00:14.39,Sign,,0,0,0,,{\fscx78.53\fscy78.53\be1\c&HDB2406&\an7\fnAuxinMedium\pos(222.07,180.6)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.39,0:00:14.43,Sign,,0,0,0,,{\fscx78.89\fscy78.89\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(222.43,180.89)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.39,0:00:14.43,Sign,,0,0,0,,{\fscx78.89\fscy78.89\be1\c&HDB2406&\an7\fnAuxinMedium\pos(222.43,180.89)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.43,0:00:14.46,Sign,,0,0,0,,{\fscx79.23\fscy79.23\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(222.81,181.13)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.43,0:00:14.46,Sign,,0,0,0,,{\fscx79.23\fscy79.23\be1\c&HDB2406&\an7\fnAuxinMedium\pos(222.81,181.13)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.46,0:00:14.49,Sign,,0,0,0,,{\fscx79.58\fscy79.58\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(223.23,181.42)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.46,0:00:14.49,Sign,,0,0,0,,{\fscx79.58\fscy79.58\be1\c&HDB2406&\an7\fnAuxinMedium\pos(223.23,181.42)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.49,0:00:14.53,Sign,,0,0,0,,{\fscx79.92\fscy79.92\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(223.64,181.69)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.49,0:00:14.53,Sign,,0,0,0,,{\fscx79.92\fscy79.92\be1\c&HDB2406&\an7\fnAuxinMedium\pos(223.64,181.69)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.53,0:00:14.56,Sign,,0,0,0,,{\fscx80.28\fscy80.28\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(224.01,181.99)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.53,0:00:14.56,Sign,,0,0,0,,{\fscx80.28\fscy80.28\be1\c&HDB2406&\an7\fnAuxinMedium\pos(224.01,181.99)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.56,0:00:14.59,Sign,,0,0,0,,{\fscx80.64\fscy80.64\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(224.4,182.26)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.56,0:00:14.59,Sign,,0,0,0,,{\fscx80.64\fscy80.64\be1\c&HDB2406&\an7\fnAuxinMedium\pos(224.4,182.26)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.59,0:00:14.63,Sign,,0,0,0,,{\fscx81\fscy81\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(224.81,182.54)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.59,0:00:14.63,Sign,,0,0,0,,{\fscx81\fscy81\be1\c&HDB2406&\an7\fnAuxinMedium\pos(224.81,182.54)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.63,0:00:14.66,Sign,,0,0,0,,{\fscx81.37\fscy81.37\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(225.21,182.82)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.63,0:00:14.66,Sign,,0,0,0,,{\fscx81.37\fscy81.37\be1\c&HDB2406&\an7\fnAuxinMedium\pos(225.21,182.82)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.66,0:00:14.69,Sign,,0,0,0,,{\fscx81.73\fscy81.73\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(225.65,183.11)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.66,0:00:14.69,Sign,,0,0,0,,{\fscx81.73\fscy81.73\be1\c&HDB2406&\an7\fnAuxinMedium\pos(225.65,183.11)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.69,0:00:14.73,Sign,,0,0,0,,{\fscx82.09\fscy82.09\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(226.06,183.41)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.69,0:00:14.73,Sign,,0,0,0,,{\fscx82.09\fscy82.09\be1\c&HDB2406&\an7\fnAuxinMedium\pos(226.06,183.41)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.73,0:00:14.76,Sign,,0,0,0,,{\fscx82.47\fscy82.47\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(226.5,183.68)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.73,0:00:14.76,Sign,,0,0,0,,{\fscx82.47\fscy82.47\be1\c&HDB2406&\an7\fnAuxinMedium\pos(226.5,183.68)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.76,0:00:14.79,Sign,,0,0,0,,{\fscx82.84\fscy82.84\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(226.92,183.98)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.76,0:00:14.79,Sign,,0,0,0,,{\fscx82.84\fscy82.84\be1\c&HDB2406&\an7\fnAuxinMedium\pos(226.92,183.98)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.79,0:00:14.83,Sign,,0,0,0,,{\fscx83.23\fscy83.23\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(227.35,184.28)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.79,0:00:14.83,Sign,,0,0,0,,{\fscx83.23\fscy83.23\be1\c&HDB2406&\an7\fnAuxinMedium\pos(227.35,184.28)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.83,0:00:14.86,Sign,,0,0,0,,{\fscx83.6\fscy83.6\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(227.82,184.59)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.83,0:00:14.86,Sign,,0,0,0,,{\fscx83.6\fscy83.6\be1\c&HDB2406&\an7\fnAuxinMedium\pos(227.82,184.59)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.86,0:00:14.89,Sign,,0,0,0,,{\fscx83.99\fscy83.99\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(228.26,184.9)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.86,0:00:14.89,Sign,,0,0,0,,{\fscx83.99\fscy83.99\be1\c&HDB2406&\an7\fnAuxinMedium\pos(228.26,184.9)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.89,0:00:14.93,Sign,,0,0,0,,{\fscx84.37\fscy84.37\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(228.71,185.2)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.89,0:00:14.93,Sign,,0,0,0,,{\fscx84.37\fscy84.37\be1\c&HDB2406&\an7\fnAuxinMedium\pos(228.71,185.2)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.93,0:00:14.96,Sign,,0,0,0,,{\fscx84.77\fscy84.77\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(229.18,185.51)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.93,0:00:14.96,Sign,,0,0,0,,{\fscx84.77\fscy84.77\be1\c&HDB2406&\an7\fnAuxinMedium\pos(229.18,185.51)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.96,0:00:14.99,Sign,,0,0,0,,{\fscx85.16\fscy85.16\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(229.63,185.85)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.96,0:00:14.99,Sign,,0,0,0,,{\fscx85.16\fscy85.16\be1\c&HDB2406&\an7\fnAuxinMedium\pos(229.63,185.85)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:14.99,0:00:15.03,Sign,,0,0,0,,{\fscx85.56\fscy85.56\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(230.08,186.16)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:14.99,0:00:15.03,Sign,,0,0,0,,{\fscx85.56\fscy85.56\be1\c&HDB2406&\an7\fnAuxinMedium\pos(230.08,186.16)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.03,0:00:15.06,Sign,,0,0,0,,{\fscx85.96\fscy85.96\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(230.56,186.48)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.03,0:00:15.06,Sign,,0,0,0,,{\fscx85.96\fscy85.96\be1\c&HDB2406&\an7\fnAuxinMedium\pos(230.56,186.48)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.06,0:00:15.09,Sign,,0,0,0,,{\fscx86.37\fscy86.37\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(231.03,186.81)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.06,0:00:15.09,Sign,,0,0,0,,{\fscx86.37\fscy86.37\be1\c&HDB2406&\an7\fnAuxinMedium\pos(231.03,186.81)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.09,0:00:15.13,Sign,,0,0,0,,{\fscx86.78\fscy86.78\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(231.49,187.12)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.09,0:00:15.13,Sign,,0,0,0,,{\fscx86.78\fscy86.78\be1\c&HDB2406&\an7\fnAuxinMedium\pos(231.49,187.12)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.13,0:00:15.16,Sign,,0,0,0,,{\fscx87.18\fscy87.18\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(232.01,187.45)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.13,0:00:15.16,Sign,,0,0,0,,{\fscx87.18\fscy87.18\be1\c&HDB2406&\an7\fnAuxinMedium\pos(232.01,187.45)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.16,0:00:15.19,Sign,,0,0,0,,{\fscx87.6\fscy87.6\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(232.49,187.79)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.16,0:00:15.19,Sign,,0,0,0,,{\fscx87.6\fscy87.6\be1\c&HDB2406&\an7\fnAuxinMedium\pos(232.49,187.79)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.19,0:00:15.23,Sign,,0,0,0,,{\fscx88.03\fscy88.03\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(232.97,188.12)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.19,0:00:15.23,Sign,,0,0,0,,{\fscx88.03\fscy88.03\be1\c&HDB2406&\an7\fnAuxinMedium\pos(232.97,188.12)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.23,0:00:15.26,Sign,,0,0,0,,{\fscx88.47\fscy88.47\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(233.46,188.47)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.23,0:00:15.26,Sign,,0,0,0,,{\fscx88.47\fscy88.47\be1\c&HDB2406&\an7\fnAuxinMedium\pos(233.46,188.47)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.26,0:00:15.29,Sign,,0,0,0,,{\fscx88.91\fscy88.91\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(233.94,188.81)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.26,0:00:15.29,Sign,,0,0,0,,{\fscx88.91\fscy88.91\be1\c&HDB2406&\an7\fnAuxinMedium\pos(233.94,188.81)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.29,0:00:15.33,Sign,,0,0,0,,{\fscx89.36\fscy89.36\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(234.41,189.15)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.29,0:00:15.33,Sign,,0,0,0,,{\fscx89.36\fscy89.36\be1\c&HDB2406&\an7\fnAuxinMedium\pos(234.41,189.15)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.33,0:00:15.36,Sign,,0,0,0,,{\fscx89.79\fscy89.79\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(234.95,189.51)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.33,0:00:15.36,Sign,,0,0,0,,{\fscx89.79\fscy89.79\be1\c&HDB2406&\an7\fnAuxinMedium\pos(234.95,189.51)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.36,0:00:15.39,Sign,,0,0,0,,{\fscx90.24\fscy90.24\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(235.44,189.86)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.36,0:00:15.39,Sign,,0,0,0,,{\fscx90.24\fscy90.24\be1\c&HDB2406&\an7\fnAuxinMedium\pos(235.44,189.86)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.39,0:00:15.43,Sign,,0,0,0,,{\fscx90.69\fscy90.69\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(235.97,190.22)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.39,0:00:15.43,Sign,,0,0,0,,{\fscx90.69\fscy90.69\be1\c&HDB2406&\an7\fnAuxinMedium\pos(235.97,190.22)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.43,0:00:15.46,Sign,,0,0,0,,{\fscx91.16\fscy91.16\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(236.49,190.58)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.43,0:00:15.46,Sign,,0,0,0,,{\fscx91.16\fscy91.16\be1\c&HDB2406&\an7\fnAuxinMedium\pos(236.49,190.58)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.46,0:00:15.49,Sign,,0,0,0,,{\fscx91.62\fscy91.62\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(237.01,190.95)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.46,0:00:15.49,Sign,,0,0,0,,{\fscx91.62\fscy91.62\be1\c&HDB2406&\an7\fnAuxinMedium\pos(237.01,190.95)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.49,0:00:15.53,Sign,,0,0,0,,{\fscx92.09\fscy92.09\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(237.53,191.33)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.49,0:00:15.53,Sign,,0,0,0,,{\fscx92.09\fscy92.09\be1\c&HDB2406&\an7\fnAuxinMedium\pos(237.53,191.33)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.53,0:00:15.56,Sign,,0,0,0,,{\fscx92.56\fscy92.56\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(238.06,191.71)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.53,0:00:15.56,Sign,,0,0,0,,{\fscx92.56\fscy92.56\be1\c&HDB2406&\an7\fnAuxinMedium\pos(238.06,191.71)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.56,0:00:15.59,Sign,,0,0,0,,{\fscx93.05\fscy93.05\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(238.58,192.06)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.56,0:00:15.59,Sign,,0,0,0,,{\fscx93.05\fscy93.05\be1\c&HDB2406&\an7\fnAuxinMedium\pos(238.58,192.06)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.59,0:00:15.63,Sign,,0,0,0,,{\fscx93.55\fscy93.55\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(239.1,192.46)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.59,0:00:15.63,Sign,,0,0,0,,{\fscx93.55\fscy93.55\be1\c&HDB2406&\an7\fnAuxinMedium\pos(239.1,192.46)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.63,0:00:15.66,Sign,,0,0,0,,{\fscx94.04\fscy94.04\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(239.67,192.84)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.63,0:00:15.66,Sign,,0,0,0,,{\fscx94.04\fscy94.04\be1\c&HDB2406&\an7\fnAuxinMedium\pos(239.67,192.84)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.66,0:00:15.69,Sign,,0,0,0,,{\fscx94.53\fscy94.53\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(240.23,193.23)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.66,0:00:15.69,Sign,,0,0,0,,{\fscx94.53\fscy94.53\be1\c&HDB2406&\an7\fnAuxinMedium\pos(240.23,193.23)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.69,0:00:15.73,Sign,,0,0,0,,{\fscx95.04\fscy95.04\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(240.76,193.62)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.69,0:00:15.73,Sign,,0,0,0,,{\fscx95.04\fscy95.04\be1\c&HDB2406&\an7\fnAuxinMedium\pos(240.76,193.62)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.73,0:00:15.76,Sign,,0,0,0,,{\fscx95.55\fscy95.55\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(241.34,194.02)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.73,0:00:15.76,Sign,,0,0,0,,{\fscx95.55\fscy95.55\be1\c&HDB2406&\an7\fnAuxinMedium\pos(241.34,194.02)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.76,0:00:15.79,Sign,,0,0,0,,{\fscx96.06\fscy96.06\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(241.91,194.42)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.76,0:00:15.79,Sign,,0,0,0,,{\fscx96.06\fscy96.06\be1\c&HDB2406&\an7\fnAuxinMedium\pos(241.91,194.42)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.79,0:00:15.83,Sign,,0,0,0,,{\fscx96.59\fscy96.59\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(242.46,194.83)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.79,0:00:15.83,Sign,,0,0,0,,{\fscx96.59\fscy96.59\be1\c&HDB2406&\an7\fnAuxinMedium\pos(242.46,194.83)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.83,0:00:15.86,Sign,,0,0,0,,{\fscx97.11\fscy97.11\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(243.04,195.24)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.83,0:00:15.86,Sign,,0,0,0,,{\fscx97.11\fscy97.11\be1\c&HDB2406&\an7\fnAuxinMedium\pos(243.04,195.24)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.86,0:00:15.90,Sign,,0,0,0,,{\fscx97.64\fscy97.64\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(243.64,195.66)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.86,0:00:15.90,Sign,,0,0,0,,{\fscx97.64\fscy97.64\be1\c&HDB2406&\an7\fnAuxinMedium\pos(243.64,195.66)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.90,0:00:15.93,Sign,,0,0,0,,{\fscx98.18\fscy98.18\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(244.23,196.08)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.90,0:00:15.93,Sign,,0,0,0,,{\fscx98.18\fscy98.18\be1\c&HDB2406&\an7\fnAuxinMedium\pos(244.23,196.08)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.93,0:00:15.96,Sign,,0,0,0,,{\fscx98.72\fscy98.72\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(244.83,196.51)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.93,0:00:15.96,Sign,,0,0,0,,{\fscx98.72\fscy98.72\be1\c&HDB2406&\an7\fnAuxinMedium\pos(244.83,196.51)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:15.96,0:00:16.00,Sign,,0,0,0,,{\fscx99.25\fscy99.25\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(245.46,196.93)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:15.96,0:00:16.00,Sign,,0,0,0,,{\fscx99.25\fscy99.25\be1\c&HDB2406&\an7\fnAuxinMedium\pos(245.46,196.93)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 1,0:00:16.00,0:00:16.03,Sign,,0,0,0,,{\fscx100\fscy100\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(246.21,197.35)\alpha&H7D&}The Latest\NDigital Camera
+Dialogue: 2,0:00:16.00,0:00:16.03,Sign,,0,0,0,,{\fscx100\fscy100\be1\c&HDB2406&\an7\fnAuxinMedium\pos(246.21,197.35)}The Latest\N{\c&H210E11&}Digital Camera
+Dialogue: 0,0:00:16.03,0:00:20.23,Sign,,0,0,0,,{\org(100000,56)\shad0\c&HDB2406&\3c&HFFFFFF&\fnAuxinMedium\bord3\3a11\fs60\pos(187,56)\t(19,2255,\frz.158)\t(2255,4190,.95,\frz.28)}The Latest {\c&H210E11&}Digital Camera
+Dialogue: 0,0:00:17.03,0:00:21.40,Default,,0,0,0,,Ichinose Touya-kun only debuted a few weeks ago, and he’s already so popular!
+Dialogue: 0,0:00:21.40,0:00:23.70,Default,,0,0,0,,He’s a natural-born star!
+Dialogue: 0,0:00:23.70,0:00:26.74,Default,,0,0,0,,And he's only fourteen!
+Dialogue: 0,0:00:26.74,0:00:29.24,Default,,0,0,0,,I wish I had a big brother like him!
+Dialogue: 0,0:00:29.24,0:00:33.65,Default,,0,0,0,,I want to live with a prince like him!
+Dialogue: 0,0:00:33.65,0:00:36.28,Default,,0,0,0,,They just don’t get it.
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}M
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz23.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}a
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz21.3\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}k
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz19\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}e
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz15.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}Y
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}o
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}u
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz9\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}r
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}D
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz2.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}r
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}e
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-1.7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}a
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-4.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}m
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}s
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}C
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}o
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-16\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}m
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-18.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-22\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}T
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-24\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}r
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}u
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-28\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\frz-30\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}!
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\yshad4\4a44\xshad0\blur2\pos(418,403)}Rainbow Prism Girl
+Dialogue: 0,0:00:36.28,0:00:42.29,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\xshad3.5\yshad-4\pos(418,403)\3c&HC29900&\4c&HC29900&}R{\3c&HCEA500&\4c&HCEA500&}a{\3c&HB6B135&\4c&HB6B135&}i{\xshad2.25\3c&HA1B04F&\4c&HA1B04F&}n{\3c&HB2B144&\4c&HB2B144&}b{\3c&H9EC564&\4c&H9EC564&}o{\xshad0.75\3c&H87C888&\4c&H87C888&}w {\3c&H68D19F&\4c&H68D19F&}P{\xshad-0.75\3c&H20E0E9&}r{\3c&H38C0F8&\4c&H38C0F8&}i{\3c&H56B1E1&\4c&H56B1E1&}s{\xshad-2.25\3c&H529DF7&}m {\3c&H6689F7&\4c&H6689F7&}G{\xshad-3.5\3c&H7066FF&\4c&H7066FF&}i{\3c&H7946FF&\4c&H7946FF&}r{\3c&H8438F7&\4c&H8438F7&}l
+Dialogue: 0,0:00:42.29,0:00:45.02,Sign,Title,0,0,0,,{\be1\fad(1053,0)\fnETH\fs23\pos(536,372)\3c&H8959CF&\b1}Episode 1     Make Your Dreams Come True!!
+Dialogue: 0,0:00:43.96,0:00:45.02,Default,,0,0,20,,I’m home!
+Dialogue: 0,0:00:46.59,0:00:48.33,Default,,0,0,0,,It’s good to see you, Kakitama-kun.
+Dialogue: 0,0:00:48.79,0:00:49.96,Default,,0,0,0,,It’s good to see you too, Nijika.
+Dialogue: 0,0:00:49.96,0:00:52.26,Default,,0,0,0,,Y-You too.
+Dialogue: 0,0:00:52.73,0:00:57.80,Default,,0,0,0,,Touya-kun left Hokkaido and he’s working for my father’s entertainment company.
+Dialogue: 0,0:00:58.34,0:01:02.01,Default,,0,0,0,,He’s staying with us right now.
+Dialogue: 0,0:01:02.51,0:01:04.41,Default,,0,0,0,,I can’t tell anyone about this!
+Dialogue: 0,0:01:04.71,0:01:06.05,Default,,0,0,0,,Okay, Nijika.
+Dialogue: 0,0:01:06.41,0:01:08.25,Default,,0,0,0,,I’ve made some wonderful food for you today!
+Dialogue: 0,0:01:08.61,0:01:13.69,Default,,0,0,0,,I’ll keep feeding you green peppers until you learn to like them!
+Dialogue: 0,0:01:16.82,0:01:18.99,Default,,0,0,0,,You hate green peppers.
+Dialogue: 0,0:01:18.99,0:01:21.49,Default,,0,0,0,,You're still a kid.
+Dialogue: 0,0:01:21.49,0:01:23.50,Default,,0,0,0,,You’re such a pain!
+Dialogue: 0,0:01:23.50,0:01:26.00,Default,,0,0,0,,Fine, I’ll eat them!
+Dialogue: 0,0:01:26.30,0:01:31.34,Default,,0,0,0,,Touya-kun’s not like a prince at all!
+Dialogue: 0,0:01:31.97,0:01:33.17,Default,,0,0,0,,I’m home!
+Dialogue: 0,0:01:33.47,0:01:33.87,Default,,0,0,0,,Dad!
+Dialogue: 0,0:01:35.81,0:01:37.88,Default,,0,0,0,,Sorry to make you do all the cooking, Touya-kun.
+Dialogue: 0,0:01:37.88,0:01:39.48,Default,,0,0,0,,You’ve been so good to us.
+Dialogue: 0,0:01:39.48,0:01:40.55,Default,,0,0,0,,Don’t mention it.
+Dialogue: 0,0:01:40.55,0:01:42.18,Default,,0,0,0,,I love cooking.
+Dialogue: 0,0:01:42.18,0:01:45.72,Default,,0,0,0,,You’re the President, and you’re letting me stay at your house.
+Dialogue: 0,0:01:45.72,0:01:46.62,Default,,0,0,0,,This is the least I could do.
+Dialogue: 0,0:01:47.59,0:01:50.56,Sign,,0,0,0,,{\b1\shad0\c&H9C5D45&\3c&HFFFCCB&\bord2\blur1\fsp-1\fscx100\fscy68\pos(442.901,78.5)}Information  Cafe{next to cafe}
+Dialogue: 0,0:01:47.99,0:01:48.95,Default,,0,0,0,,Good evening.
+Dialogue: 0,0:01:48.95,0:01:50.56,Default,,0,0,0,,It’s time for the evening news.
+Dialogue: 0,0:01:50.56,0:01:53.93,Default,,0,0,0,,It’s almost time for another audition!
+Dialogue: 0,0:01:53.93,0:01:57.00,Default,,0,0,0,,The executives are looking for the next Fujimiya Saori!
+Dialogue: 0,0:01:57.36,0:02:01.00,Default,,0,0,0,,My company’s invested quite a lot into these auditions.
+Dialogue: 0,0:02:01.27,0:02:04.47,Default,,0,0,0,,Fujimiya Kaori-san has been in many TV shows and movies,
+Dialogue: 0,0:02:04.47,0:02:08.94,Default,,0,0,0,,but she retired when she was only sixteen.
+Dialogue: 0,0:02:08.94,0:02:11.31,Default,,0,0,0,,She died soon after.
+Dialogue: 0,0:02:11.31,0:02:11.98,Default,,0,0,0,,Mama…
+Dialogue: 0,0:02:12.51,0:02:15.81,Sign,,0,0,0,,{\b1\shad0\c&H9C5D45&\3c&HFFFCCB&\bord2\blur1\fsp-1\fscx100\fscy68\fs40\pos(452.286,65.722)}Information  Cafe{next to cafe}
+Dialogue: 0,0:02:12.51,0:02:15.81,Default,,0,0,0,,The companies are looking for girls over sixteen to apply…
+Dialogue: 0,0:02:16.15,0:02:17.18,Default,,0,0,0,,Sixteen?
+Dialogue: 0,0:02:17.18,0:02:20.69,Default,,0,0,0,,It’s unfortunate, but you won’t be able to enter.
+Dialogue: 0,0:02:22.42,0:02:25.16,Default,,0,0,0,,I’m not interested in showbiz.
+Dialogue: 0,0:02:26.03,0:02:26.96,Default,,0,0,0,,Thanks for dinner.
+Dialogue: 0,0:02:30.20,0:02:31.90,Default,,0,0,0,,What’s her problem?
+Dialogue: 0,0:02:32.40,0:02:34.70,Default,,0,0,0,,She’s always hated showbusiness.
+Dialogue: 0,0:02:35.80,0:02:37.44,Sign,,0,0,0,,{\fnBirdie\b1\shad0\bord4\blur1\fs70\c&H3E41A1&\3c&HF6BFF6&\an1\fsp13\pos(264,415)}Nijika’s\N\N\N\N\N\N Room
+Dialogue: 0,0:02:43.64,0:02:47.48,Default,,0,0,0,,When I was little, I wanted to be an actress like my mom.
+Dialogue: 0,0:02:47.48,0:02:49.15,Default,,0,0,0,,I learned all kinds of things.
+Dialogue: 0,0:02:52.18,0:02:53.35,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:02:53.35,0:03:00.09,Default,,50,50,0,,Actresses are wonderful people who can impact their audiences and make them happy.
+Dialogue: 0,0:03:00.09,0:03:00.76,Default,,0,0,0,,Okay!
+Dialogue: 0,0:03:01.23,0:03:03.86,Default,,0,0,0,,I’ll be an actress when I grow up!
+Dialogue: 0,0:03:03.86,0:03:05.30,Default,,0,0,0,,I’ll help you with your work, Mom!
+Dialogue: 0,0:03:06.60,0:03:08.67,Default,,0,0,0,,That dream will never come true.
+Dialogue: 0,0:03:09.50,0:03:13.87,Default,,0,0,0,,There’s no point in training to be an actress.
+Dialogue: 0,0:03:15.71,0:03:19.48,Default,,0,0,0,,I want to work hard to do what Mom couldn’t do.
+Dialogue: 0,0:03:19.95,0:03:22.75,Default,,0,0,0,,It’s what she would’ve wanted.
+Dialogue: 0,0:03:24.95,0:03:28.09,Sign,,0,0,0,,{\fnArnovaITC TT\fs90\bord0\shad0\fsp18\c&H131213&\t(21,922,\c&H878687&)\q2\move(726,265,-100,265,21,3125)}The Next Fujimiya Saori\N\N\N{\c&H131213&\t(21,922,\c&H3B393A&)} Audition Auditorium
+Dialogue: 0,0:03:30.29,0:03:32.49,Default,,0,0,0,,Everyone looks so mature.
+Dialogue: 0,0:03:33.16,0:03:36.56,Default,,0,0,0,,I lied about my age on the application form.
+Dialogue: 0,0:03:37.46,0:03:40.27,Default,,0,0,0,,Do I look sixteen?
+Dialogue: 0,0:03:41.90,0:03:41.93,Sign,,0,0,0,,{\fscx100\fscy100\be2\fsp2\fs36\c&H974C93&\pos(639.79,129.95)}The Next Fujimiya Saori
+Dialogue: 0,0:03:41.90,0:03:41.93,Sign,,0,0,0,,{\fscx100\fscy100\be2\fs36\c&H974C93&\fsp24\pos(639.79,383.58)} Auditions
+Dialogue: 0,0:03:41.93,0:03:41.97,Sign,,0,0,0,,{\fscx100.41\fscy100.41\be2\fsp2\fs36\c&H974C93&\pos(639.23,129.49)}The Next Fujimiya Saori
+Dialogue: 0,0:03:41.93,0:03:41.97,Sign,,0,0,0,,{\fscx100.41\fscy100.41\be2\fs36\c&H974C93&\fsp24\pos(639.23,384.16)} Auditions
+Dialogue: 0,0:03:41.97,0:03:42.00,Sign,,0,0,0,,{\fscx100.83\fscy100.83\be2\fsp2\fs36\c&H974C93&\pos(638.68,129.01)}The Next Fujimiya Saori
+Dialogue: 0,0:03:41.97,0:03:42.00,Sign,,0,0,0,,{\fscx100.83\fscy100.83\be2\fs36\c&H974C93&\fsp24\pos(638.68,384.76)} Auditions
+Dialogue: 0,0:03:42.00,0:03:42.03,Sign,,0,0,0,,{\fscx101.25\fscy101.25\be2\fsp2\fs36\c&H974C93&\pos(638.12,128.55)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.00,0:03:42.03,Sign,,0,0,0,,{\fscx101.25\fscy101.25\be2\fs36\c&H974C93&\fsp24\pos(638.12,385.36)} Auditions
+Dialogue: 0,0:03:42.03,0:03:42.07,Sign,,0,0,0,,{\fscx101.68\fscy101.68\be2\fsp2\fs36\c&H974C93&\pos(637.55,128.06)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.03,0:03:42.07,Sign,,0,0,0,,{\fscx101.68\fscy101.68\be2\fs36\c&H974C93&\fsp24\pos(637.55,385.95)} Auditions
+Dialogue: 0,0:03:42.07,0:03:42.10,Sign,,0,0,0,,{\fscx102.11\fscy102.11\be2\fsp2\fs36\c&H974C93&\pos(636.98,127.59)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.07,0:03:42.10,Sign,,0,0,0,,{\fscx102.11\fscy102.11\be2\fs36\c&H974C93&\fsp24\pos(636.98,386.56)} Auditions
+Dialogue: 0,0:03:42.10,0:03:42.13,Sign,,0,0,0,,{\fscx102.54\fscy102.54\be2\fsp2\fs36\c&H974C93&\pos(636.4,127.1)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.10,0:03:42.13,Sign,,0,0,0,,{\fscx102.54\fscy102.54\be2\fs36\c&H974C93&\fsp24\pos(636.4,387.17)} Auditions
+Dialogue: 0,0:03:42.13,0:03:42.17,Sign,,0,0,0,,{\fscx102.97\fscy102.97\be2\fsp2\fs36\c&H974C93&\pos(635.81,126.61)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.13,0:03:42.17,Sign,,0,0,0,,{\fscx102.97\fscy102.97\be2\fs36\c&H974C93&\fsp24\pos(635.81,387.78)} Auditions
+Dialogue: 0,0:03:42.17,0:03:42.20,Sign,,0,0,0,,{\fscx103.41\fscy103.41\be2\fsp2\fs36\c&H974C93&\pos(635.22,126.11)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.17,0:03:42.20,Sign,,0,0,0,,{\fscx103.41\fscy103.41\be2\fs36\c&H974C93&\fsp24\pos(635.22,388.39)} Auditions
+Dialogue: 0,0:03:42.20,0:03:42.23,Sign,,0,0,0,,{\fscx103.86\fscy103.86\be2\fsp2\fs36\c&H974C93&\pos(634.64,125.6)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.20,0:03:42.23,Sign,,0,0,0,,{\fscx103.86\fscy103.86\be2\fs36\c&H974C93&\fsp24\pos(634.64,389.01)} Auditions
+Dialogue: 0,0:03:42.20,0:03:44.27,Default,,0,0,0,,The winner will get to follow in Mom’s footsteps.
+Dialogue: 0,0:03:42.23,0:03:42.27,Sign,,0,0,0,,{\fscx104.29\fscy104.29\be2\fsp2\fs36\c&H974C93&\pos(634.03,125.1)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.23,0:03:42.27,Sign,,0,0,0,,{\fscx104.29\fscy104.29\be2\fs36\c&H974C93&\fsp24\pos(634.03,389.62)} Auditions
+Dialogue: 0,0:03:42.27,0:03:42.30,Sign,,0,0,0,,{\fscx104.76\fscy104.76\be2\fsp2\fs36\c&H974C93&\pos(633.43,124.58)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.27,0:03:42.30,Sign,,0,0,0,,{\fscx104.76\fscy104.76\be2\fs36\c&H974C93&\fsp24\pos(633.43,390.28)} Auditions
+Dialogue: 0,0:03:42.30,0:03:42.33,Sign,,0,0,0,,{\fscx105.21\fscy105.21\be2\fsp2\fs36\c&H974C93&\pos(632.83,124.08)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.30,0:03:42.33,Sign,,0,0,0,,{\fscx105.21\fscy105.21\be2\fs36\c&H974C93&\fsp24\pos(632.83,390.92)} Auditions
+Dialogue: 0,0:03:42.33,0:03:42.37,Sign,,0,0,0,,{\fscx105.67\fscy105.67\be2\fsp2\fs36\c&H974C93&\pos(632.21,123.55)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.33,0:03:42.37,Sign,,0,0,0,,{\fscx105.67\fscy105.67\be2\fs36\c&H974C93&\fsp24\pos(632.21,391.58)} Auditions
+Dialogue: 0,0:03:42.37,0:03:42.40,Sign,,0,0,0,,{\fscx106.14\fscy106.14\be2\fsp2\fs36\c&H974C93&\pos(631.59,123.02)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.37,0:03:42.40,Sign,,0,0,0,,{\fscx106.14\fscy106.14\be2\fs36\c&H974C93&\fsp24\pos(631.59,392.24)} Auditions
+Dialogue: 0,0:03:42.40,0:03:42.43,Sign,,0,0,0,,{\fscx106.61\fscy106.61\be2\fsp2\fs36\c&H974C93&\pos(630.97,122.49)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.40,0:03:42.43,Sign,,0,0,0,,{\fscx106.61\fscy106.61\be2\fs36\c&H974C93&\fsp24\pos(630.97,392.89)} Auditions
+Dialogue: 0,0:03:42.43,0:03:42.47,Sign,,0,0,0,,{\fscx107.09\fscy107.09\be2\fsp2\fs36\c&H974C93&\pos(630.33,121.94)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.43,0:03:42.47,Sign,,0,0,0,,{\fscx107.09\fscy107.09\be2\fs36\c&H974C93&\fsp24\pos(630.33,393.57)} Auditions
+Dialogue: 0,0:03:42.47,0:03:42.50,Sign,,0,0,0,,{\fscx107.56\fscy107.56\be2\fsp2\fs36\c&H974C93&\pos(629.71,121.44)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.47,0:03:42.50,Sign,,0,0,0,,{\fscx107.56\fscy107.56\be2\fs36\c&H974C93&\fsp24\pos(629.71,394.25)} Auditions
+Dialogue: 0,0:03:42.50,0:03:42.53,Sign,,0,0,0,,{\fscx108.04\fscy108.04\be2\fsp2\fs36\c&H974C93&\pos(629.06,120.89)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.50,0:03:42.53,Sign,,0,0,0,,{\fscx108.04\fscy108.04\be2\fs36\c&H974C93&\fsp24\pos(629.06,394.91)} Auditions
+Dialogue: 0,0:03:42.53,0:03:42.57,Sign,,0,0,0,,{\fscx108.53\fscy108.53\be2\fsp2\fs36\c&H974C93&\pos(628.41,120.34)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.53,0:03:42.57,Sign,,0,0,0,,{\fscx108.53\fscy108.53\be2\fs36\c&H974C93&\fsp24\pos(628.41,395.61)} Auditions
+Dialogue: 0,0:03:42.57,0:03:42.60,Sign,,0,0,0,,{\fscx109.03\fscy109.03\be2\fsp2\fs36\c&H974C93&\pos(627.76,119.78)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.57,0:03:42.60,Sign,,0,0,0,,{\fscx109.03\fscy109.03\be2\fs36\c&H974C93&\fsp24\pos(627.76,396.31)} Auditions
+Dialogue: 0,0:03:42.60,0:03:42.63,Sign,,0,0,0,,{\fscx109.51\fscy109.51\be2\fsp2\fs36\c&H974C93&\pos(627.1,119.23)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.60,0:03:42.63,Sign,,0,0,0,,{\fscx109.51\fscy109.51\be2\fs36\c&H974C93&\fsp24\pos(627.1,397)} Auditions
+Dialogue: 0,0:03:42.63,0:03:42.67,Sign,,0,0,0,,{\fscx110.02\fscy110.02\be2\fsp2\fs36\c&H974C93&\pos(626.43,118.66)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.63,0:03:42.67,Sign,,0,0,0,,{\fscx110.02\fscy110.02\be2\fs36\c&H974C93&\fsp24\pos(626.43,397.71)} Auditions
+Dialogue: 0,0:03:42.67,0:03:42.70,Sign,,0,0,0,,{\fscx110.53\fscy110.53\be2\fsp2\fs36\c&H974C93&\pos(625.76,118.08)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.67,0:03:42.70,Sign,,0,0,0,,{\fscx110.53\fscy110.53\be2\fs36\c&H974C93&\fsp24\pos(625.76,398.42)} Auditions
+Dialogue: 0,0:03:42.70,0:03:42.73,Sign,,0,0,0,,{\fscx111.02\fscy111.02\be2\fsp2\fs36\c&H974C93&\pos(625.09,117.52)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.70,0:03:42.73,Sign,,0,0,0,,{\fscx111.02\fscy111.02\be2\fs36\c&H974C93&\fsp24\pos(625.09,399.11)} Auditions
+Dialogue: 0,0:03:42.73,0:03:42.77,Sign,,0,0,0,,{\fscx111.54\fscy111.54\be2\fsp2\fs36\c&H974C93&\pos(624.4,116.96)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.73,0:03:42.77,Sign,,0,0,0,,{\fscx111.54\fscy111.54\be2\fs36\c&H974C93&\fsp24\pos(624.4,399.86)} Auditions
+Dialogue: 0,0:03:42.77,0:03:42.80,Sign,,0,0,0,,{\fscx112.07\fscy112.07\be2\fsp2\fs36\c&H974C93&\pos(623.71,116.35)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.77,0:03:42.80,Sign,,0,0,0,,{\fscx112.07\fscy112.07\be2\fs36\c&H974C93&\fsp24\pos(623.71,400.6)} Auditions
+Dialogue: 0,0:03:42.80,0:03:42.84,Sign,,0,0,0,,{\fscx112.6\fscy112.6\be2\fsp2\fs36\c&H974C93&\pos(623.01,115.75)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.80,0:03:42.84,Sign,,0,0,0,,{\fscx112.6\fscy112.6\be2\fs36\c&H974C93&\fsp24\pos(623.01,401.33)} Auditions
+Dialogue: 0,0:03:42.84,0:03:42.87,Sign,,0,0,0,,{\fscx113.12\fscy113.12\be2\fsp2\fs36\c&H974C93&\pos(622.31,115.17)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.84,0:03:42.87,Sign,,0,0,0,,{\fscx113.12\fscy113.12\be2\fs36\c&H974C93&\fsp24\pos(622.31,402.08)} Auditions
+Dialogue: 0,0:03:42.87,0:03:42.90,Sign,,0,0,0,,{\fscx113.66\fscy113.66\be2\fsp2\fs36\c&H974C93&\pos(621.6,114.56)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.87,0:03:42.90,Sign,,0,0,0,,{\fscx113.66\fscy113.66\be2\fs36\c&H974C93&\fsp24\pos(621.6,402.83)} Auditions
+Dialogue: 0,0:03:42.90,0:03:42.94,Sign,,0,0,0,,{\fscx114.2\fscy114.2\be2\fsp2\fs36\c&H974C93&\pos(620.89,113.94)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.90,0:03:42.94,Sign,,0,0,0,,{\fscx114.2\fscy114.2\be2\fs36\c&H974C93&\fsp24\pos(620.89,403.6)} Auditions
+Dialogue: 0,0:03:42.94,0:03:42.97,Sign,,0,0,0,,{\fscx114.74\fscy114.74\be2\fsp2\fs36\c&H974C93&\pos(620.16,113.34)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.94,0:03:42.97,Sign,,0,0,0,,{\fscx114.74\fscy114.74\be2\fs36\c&H974C93&\fsp24\pos(620.16,404.35)} Auditions
+Dialogue: 0,0:03:42.97,0:03:43.00,Sign,,0,0,0,,{\fscx115.3\fscy115.3\be2\fsp2\fs36\c&H974C93&\pos(619.43,112.7)}The Next Fujimiya Saori
+Dialogue: 0,0:03:42.97,0:03:43.00,Sign,,0,0,0,,{\fscx115.3\fscy115.3\be2\fs36\c&H974C93&\fsp24\pos(619.43,405.14)} Auditions
+Dialogue: 0,0:03:43.00,0:03:43.04,Sign,,0,0,0,,{\fscx115.84\fscy115.84\be2\fsp2\fs36\c&H974C93&\pos(618.69,112.08)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.00,0:03:43.04,Sign,,0,0,0,,{\fscx115.84\fscy115.84\be2\fs36\c&H974C93&\fsp24\pos(618.69,405.9)} Auditions
+Dialogue: 0,0:03:43.04,0:03:43.07,Sign,,0,0,0,,{\fscx116.41\fscy116.41\be2\fsp2\fs36\c&H974C93&\pos(617.94,111.45)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.04,0:03:43.07,Sign,,0,0,0,,{\fscx116.41\fscy116.41\be2\fs36\c&H974C93&\fsp24\pos(617.94,406.7)} Auditions
+Dialogue: 0,0:03:43.07,0:03:43.10,Sign,,0,0,0,,{\fscx116.98\fscy116.98\be2\fsp2\fs36\c&H974C93&\pos(617.19,110.79)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.07,0:03:43.10,Sign,,0,0,0,,{\fscx116.98\fscy116.98\be2\fs36\c&H974C93&\fsp24\pos(617.19,407.51)} Auditions
+Dialogue: 0,0:03:43.10,0:03:43.14,Sign,,0,0,0,,{\fscx117.56\fscy117.56\be2\fsp2\fs36\c&H974C93&\pos(616.43,110.15)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.10,0:03:43.14,Sign,,0,0,0,,{\fscx117.56\fscy117.56\be2\fs36\c&H974C93&\fsp24\pos(616.43,408.31)} Auditions
+Dialogue: 0,0:03:43.14,0:03:43.17,Sign,,0,0,0,,{\fscx118.13\fscy118.13\be2\fsp2\fs36\c&H974C93&\pos(615.66,109.5)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.14,0:03:43.17,Sign,,0,0,0,,{\fscx118.13\fscy118.13\be2\fs36\c&H974C93&\fsp24\pos(615.66,409.12)} Auditions
+Dialogue: 0,0:03:43.17,0:03:43.20,Sign,,0,0,0,,{\fscx118.73\fscy118.73\be2\fsp2\fs36\c&H974C93&\pos(614.89,108.83)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.17,0:03:43.20,Sign,,0,0,0,,{\fscx118.73\fscy118.73\be2\fs36\c&H974C93&\fsp24\pos(614.89,409.98)} Auditions
+Dialogue: 0,0:03:43.20,0:03:43.24,Sign,,0,0,0,,{\fscx119.31\fscy119.31\be2\fsp2\fs36\c&H974C93&\pos(614.12,108.16)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.20,0:03:43.24,Sign,,0,0,0,,{\fscx119.31\fscy119.31\be2\fs36\c&H974C93&\fsp24\pos(614.12,410.77)} Auditions
+Dialogue: 0,0:03:43.24,0:03:43.27,Sign,,0,0,0,,{\fscx119.91\fscy119.91\be2\fsp2\fs36\c&H974C93&\pos(613.33,107.47)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.24,0:03:43.27,Sign,,0,0,0,,{\fscx119.91\fscy119.91\be2\fs36\c&H974C93&\fsp24\pos(613.33,411.61)} Auditions
+Dialogue: 0,0:03:43.27,0:03:43.30,Sign,,0,0,0,,{\fscx120.51\fscy120.51\be2\fsp2\fs36\c&H974C93&\pos(612.53,106.8)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.27,0:03:43.30,Sign,,0,0,0,,{\fscx120.51\fscy120.51\be2\fs36\c&H974C93&\fsp24\pos(612.53,412.47)} Auditions
+Dialogue: 0,0:03:43.30,0:03:43.34,Sign,,0,0,0,,{\fscx121.12\fscy121.12\be2\fsp2\fs36\c&H974C93&\pos(611.73,106.12)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.30,0:03:43.34,Sign,,0,0,0,,{\fscx121.12\fscy121.12\be2\fs36\c&H974C93&\fsp24\pos(611.73,413.33)} Auditions
+Dialogue: 0,0:03:43.34,0:03:43.37,Sign,,0,0,0,,{\fscx121.73\fscy121.73\be2\fsp2\fs36\c&H974C93&\pos(610.91,105.43)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.34,0:03:43.37,Sign,,0,0,0,,{\fscx121.73\fscy121.73\be2\fs36\c&H974C93&\fsp24\pos(610.91,414.17)} Auditions
+Dialogue: 0,0:03:43.37,0:03:43.40,Sign,,0,0,0,,{\fscx122.35\fscy122.35\be2\fsp2\fs36\c&H974C93&\pos(610.1,104.73)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.37,0:03:43.40,Sign,,0,0,0,,{\fscx122.35\fscy122.35\be2\fs36\c&H974C93&\fsp24\pos(610.1,415.05)} Auditions
+Dialogue: 0,0:03:43.40,0:03:43.44,Sign,,0,0,0,,{\fscx122.99\fscy122.99\be2\fsp2\fs36\c&H974C93&\pos(609.28,104)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.40,0:03:43.44,Sign,,0,0,0,,{\fscx122.99\fscy122.99\be2\fs36\c&H974C93&\fsp24\pos(609.28,415.95)} Auditions
+Dialogue: 0,0:03:43.44,0:03:43.47,Sign,,0,0,0,,{\fscx123.61\fscy123.61\be2\fsp2\fs36\c&H974C93&\pos(608.43,103.29)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.44,0:03:43.47,Sign,,0,0,0,,{\fscx123.61\fscy123.61\be2\fs36\c&H974C93&\fsp24\pos(608.43,416.81)} Auditions
+Dialogue: 0,0:03:43.47,0:03:43.50,Sign,,0,0,0,,{\fscx124.26\fscy124.26\be2\fsp2\fs36\c&H974C93&\pos(607.59,102.57)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.47,0:03:43.50,Sign,,0,0,0,,{\fscx124.26\fscy124.26\be2\fs36\c&H974C93&\fsp24\pos(607.59,417.73)} Auditions
+Dialogue: 0,0:03:43.50,0:03:43.54,Sign,,0,0,0,,{\fscx124.88\fscy124.88\be2\fsp2\fs36\c&H974C93&\pos(606.73,101.86)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.50,0:03:43.54,Sign,,0,0,0,,{\fscx124.88\fscy124.88\be2\fs36\c&H974C93&\fsp24\pos(606.73,418.61)} Auditions
+Dialogue: 0,0:03:43.54,0:03:43.57,Sign,,0,0,0,,{\fscx125.56\fscy125.56\be2\fsp2\fs36\c&H974C93&\pos(605.87,101.09)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.54,0:03:43.57,Sign,,0,0,0,,{\fscx125.56\fscy125.56\be2\fs36\c&H974C93&\fsp24\pos(605.87,419.56)} Auditions
+Dialogue: 0,0:03:43.57,0:03:43.60,Sign,,0,0,0,,{\fscx126.21\fscy126.21\be2\fsp2\fs36\c&H974C93&\pos(604.99,100.36)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.57,0:03:43.60,Sign,,0,0,0,,{\fscx126.21\fscy126.21\be2\fs36\c&H974C93&\fsp24\pos(604.99,420.47)} Auditions
+Dialogue: 0,0:03:43.60,0:03:43.64,Sign,,0,0,0,,{\fscx126.88\fscy126.88\be2\fsp2\fs36\c&H974C93&\pos(604.11,99.61)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.60,0:03:43.64,Sign,,0,0,0,,{\fscx126.88\fscy126.88\be2\fs36\c&H974C93&\fsp24\pos(604.11,421.42)} Auditions
+Dialogue: 0,0:03:43.64,0:03:43.67,Sign,,0,0,0,,{\fscx127.54\fscy127.54\be2\fsp2\fs36\c&H974C93&\pos(603.21,98.86)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.64,0:03:43.67,Sign,,0,0,0,,{\fscx127.54\fscy127.54\be2\fs36\c&H974C93&\fsp24\pos(603.21,422.34)} Auditions
+Dialogue: 0,0:03:43.67,0:03:43.70,Sign,,0,0,0,,{\fscx128.23\fscy128.23\be2\fsp2\fs36\c&H974C93&\pos(602.32,98.09)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.67,0:03:43.70,Sign,,0,0,0,,{\fscx128.23\fscy128.23\be2\fs36\c&H974C93&\fsp24\pos(602.32,423.31)} Auditions
+Dialogue: 0,0:03:43.70,0:03:43.74,Sign,,0,0,0,,{\fscx128.91\fscy128.91\be2\fsp2\fs36\c&H974C93&\pos(601.42,97.31)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.70,0:03:43.74,Sign,,0,0,0,,{\fscx128.91\fscy128.91\be2\fs36\c&H974C93&\fsp24\pos(601.42,424.26)} Auditions
+Dialogue: 0,0:03:43.74,0:03:43.77,Sign,,0,0,0,,{\fscx129.61\fscy129.61\be2\fsp2\fs36\c&H974C93&\pos(600.51,96.52)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.74,0:03:43.77,Sign,,0,0,0,,{\fscx129.61\fscy129.61\be2\fs36\c&H974C93&\fsp24\pos(600.51,425.26)} Auditions
+Dialogue: 0,0:03:43.77,0:03:43.80,Sign,,0,0,0,,{\fscx130.3\fscy130.3\be2\fsp2\fs36\c&H974C93&\pos(599.57,95.74)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.77,0:03:43.80,Sign,,0,0,0,,{\fscx130.3\fscy130.3\be2\fs36\c&H974C93&\fsp24\pos(599.57,426.22)} Auditions
+Dialogue: 0,0:03:43.80,0:03:43.84,Sign,,0,0,0,,{\fscx131.01\fscy131.01\be2\fsp2\fs36\c&H974C93&\pos(598.64,94.93)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.80,0:03:43.84,Sign,,0,0,0,,{\fscx131.01\fscy131.01\be2\fs36\c&H974C93&\fsp24\pos(598.64,427.21)} Auditions
+Dialogue: 0,0:03:43.84,0:03:43.87,Sign,,0,0,0,,{\fscx131.71\fscy131.71\be2\fsp2\fs36\c&H974C93&\pos(597.69,94.13)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.84,0:03:43.87,Sign,,0,0,0,,{\fscx131.71\fscy131.71\be2\fs36\c&H974C93&\fsp24\pos(597.69,428.21)} Auditions
+Dialogue: 0,0:03:43.87,0:03:43.90,Sign,,0,0,0,,{\fscx132.44\fscy132.44\be2\fsp2\fs36\c&H974C93&\pos(596.74,93.31)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.87,0:03:43.90,Sign,,0,0,0,,{\fscx132.44\fscy132.44\be2\fs36\c&H974C93&\fsp24\pos(596.74,429.23)} Auditions
+Dialogue: 0,0:03:43.90,0:03:43.94,Sign,,0,0,0,,{\fscx133.17\fscy133.17\be2\fsp2\fs36\c&H974C93&\pos(595.78,92.5)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.90,0:03:43.94,Sign,,0,0,0,,{\fscx133.17\fscy133.17\be2\fs36\c&H974C93&\fsp24\pos(595.78,430.26)} Auditions
+Dialogue: 0,0:03:43.94,0:03:43.97,Sign,,0,0,0,,{\fscx133.9\fscy133.9\be2\fsp2\fs36\c&H974C93&\pos(594.8,91.66)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.94,0:03:43.97,Sign,,0,0,0,,{\fscx133.9\fscy133.9\be2\fs36\c&H974C93&\fsp24\pos(594.8,431.28)} Auditions
+Dialogue: 0,0:03:43.97,0:03:44.00,Sign,,0,0,0,,{\fscx134.64\fscy134.64\be2\fsp2\fs36\c&H974C93&\pos(593.82,90.82)}The Next Fujimiya Saori
+Dialogue: 0,0:03:43.97,0:03:44.00,Sign,,0,0,0,,{\fscx134.64\fscy134.64\be2\fs36\c&H974C93&\fsp24\pos(593.82,432.33)} Auditions
+Dialogue: 0,0:03:44.00,0:03:44.04,Sign,,0,0,0,,{\fscx135.39\fscy135.39\be2\fsp2\fs36\c&H974C93&\pos(592.82,89.98)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.00,0:03:44.04,Sign,,0,0,0,,{\fscx135.39\fscy135.39\be2\fs36\c&H974C93&\fsp24\pos(592.82,433.37)} Auditions
+Dialogue: 0,0:03:44.04,0:03:44.07,Sign,,0,0,0,,{\fscx136.14\fscy136.14\be2\fsp2\fs36\c&H974C93&\pos(591.82,89.12)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.04,0:03:44.07,Sign,,0,0,0,,{\fscx136.14\fscy136.14\be2\fs36\c&H974C93&\fsp24\pos(591.82,434.43)} Auditions
+Dialogue: 0,0:03:44.07,0:03:44.10,Sign,,0,0,0,,{\fscx136.91\fscy136.91\be2\fsp2\fs36\c&H974C93&\pos(590.81,88.26)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.07,0:03:44.10,Sign,,0,0,0,,{\fscx136.91\fscy136.91\be2\fs36\c&H974C93&\fsp24\pos(590.81,435.5)} Auditions
+Dialogue: 0,0:03:44.10,0:03:44.14,Sign,,0,0,0,,{\fscx137.68\fscy137.68\be2\fsp2\fs36\c&H974C93&\pos(589.79,87.38)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.10,0:03:44.14,Sign,,0,0,0,,{\fscx137.68\fscy137.68\be2\fs36\c&H974C93&\fsp24\pos(589.79,436.59)} Auditions
+Dialogue: 0,0:03:44.14,0:03:44.17,Sign,,0,0,0,,{\fscx138.47\fscy138.47\be2\fsp2\fs36\c&H974C93&\pos(588.75,86.49)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.14,0:03:44.17,Sign,,0,0,0,,{\fscx138.47\fscy138.47\be2\fs36\c&H974C93&\fsp24\pos(588.75,437.69)} Auditions
+Dialogue: 0,0:03:44.17,0:03:44.20,Sign,,0,0,0,,{\fscx139.24\fscy139.24\be2\fsp2\fs36\c&H974C93&\pos(587.71,85.61)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.17,0:03:44.20,Sign,,0,0,0,,{\fscx139.24\fscy139.24\be2\fs36\c&H974C93&\fsp24\pos(587.71,438.78)} Auditions
+Dialogue: 0,0:03:44.20,0:03:44.24,Sign,,0,0,0,,{\fscx140.04\fscy140.04\be2\fsp2\fs36\c&H974C93&\pos(586.66,84.7)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.20,0:03:44.24,Sign,,0,0,0,,{\fscx140.04\fscy140.04\be2\fs36\c&H974C93&\fsp24\pos(586.66,439.91)} Auditions
+Dialogue: 0,0:03:44.24,0:03:44.27,Sign,,0,0,0,,{\fscx140.84\fscy140.84\be2\fsp2\fs36\c&H974C93&\pos(585.59,83.8)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.24,0:03:44.27,Sign,,0,0,0,,{\fscx140.84\fscy140.84\be2\fs36\c&H974C93&\fsp24\pos(585.59,441.02)} Auditions
+Dialogue: 0,0:03:44.27,0:03:44.30,Sign,,0,0,0,,{\fscx141.66\fscy141.66\be2\fsp2\fs36\c&H974C93&\pos(584.52,82.88)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.27,0:03:44.30,Sign,,0,0,0,,{\fscx141.66\fscy141.66\be2\fs36\c&H974C93&\fsp24\pos(584.52,442.18)} Auditions
+Dialogue: 0,0:03:44.30,0:03:44.34,Sign,,0,0,0,,{\fscx142.47\fscy142.47\be2\fsp2\fs36\c&H974C93&\pos(583.43,81.96)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.30,0:03:44.34,Sign,,0,0,0,,{\fscx142.47\fscy142.47\be2\fs36\c&H974C93&\fsp24\pos(583.43,443.32)} Auditions
+Dialogue: 0,0:03:44.34,0:03:44.37,Sign,,0,0,0,,{\fscx143.29\fscy143.29\be2\fsp2\fs36\c&H974C93&\pos(582.33,81.02)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.34,0:03:44.37,Sign,,0,0,0,,{\fscx143.29\fscy143.29\be2\fs36\c&H974C93&\fsp24\pos(582.33,444.47)} Auditions
+Dialogue: 0,0:03:44.37,0:03:44.40,Sign,,0,0,0,,{\fscx144.14\fscy144.14\be2\fsp2\fs36\c&H974C93&\pos(581.22,80.07)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.37,0:03:44.40,Sign,,0,0,0,,{\fscx144.14\fscy144.14\be2\fs36\c&H974C93&\fsp24\pos(581.22,445.66)} Auditions
+Dialogue: 0,0:03:44.40,0:03:44.44,Sign,,0,0,0,,{\fscx144.98\fscy144.98\be2\fsp2\fs36\c&H974C93&\pos(580.11,79.12)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.40,0:03:44.44,Sign,,0,0,0,,{\fscx144.98\fscy144.98\be2\fs36\c&H974C93&\fsp24\pos(580.11,446.84)} Auditions
+Dialogue: 0,0:03:44.44,0:03:44.47,Sign,,0,0,0,,{\fscx145.82\fscy145.82\be2\fsp2\fs36\c&H974C93&\pos(578.98,78.16)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.44,0:03:44.47,Sign,,0,0,0,,{\fscx145.82\fscy145.82\be2\fs36\c&H974C93&\fsp24\pos(578.98,448.02)} Auditions
+Dialogue: 0,0:03:44.47,0:03:44.50,Sign,,0,0,0,,{\fscx146.69\fscy146.69\be2\fsp2\fs36\c&H974C93&\pos(577.84,77.17)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.47,0:03:44.50,Sign,,0,0,0,,{\fscx146.69\fscy146.69\be2\fs36\c&H974C93&\fsp24\pos(577.84,449.24)} Auditions
+Dialogue: 0,0:03:44.50,0:03:44.54,Sign,,0,0,0,,{\fscx147.55\fscy147.55\be2\fsp2\fs36\c&H974C93&\pos(576.69,76.2)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.50,0:03:44.54,Sign,,0,0,0,,{\fscx147.55\fscy147.55\be2\fs36\c&H974C93&\fsp24\pos(576.69,450.45)} Auditions
+Dialogue: 0,0:03:44.54,0:03:44.57,Sign,,0,0,0,,{\fscx148.42\fscy148.42\be2\fsp2\fs36\c&H974C93&\pos(575.53,75.22)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.54,0:03:44.57,Sign,,0,0,0,,{\fscx148.42\fscy148.42\be2\fs36\c&H974C93&\fsp24\pos(575.53,451.67)} Auditions
+Dialogue: 0,0:03:44.57,0:03:44.60,Sign,,0,0,0,,{\fscx149.3\fscy149.3\be2\fsp2\fs36\c&H974C93&\pos(574.36,74.23)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.57,0:03:44.60,Sign,,0,0,0,,{\fscx149.3\fscy149.3\be2\fs36\c&H974C93&\fsp24\pos(574.36,452.92)} Auditions
+Dialogue: 0,0:03:44.60,0:03:44.64,Sign,,0,0,0,,{\fscx150.2\fscy150.2\be2\fsp2\fs36\c&H974C93&\pos(573.18,73.21)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.60,0:03:44.64,Sign,,0,0,0,,{\fscx150.2\fscy150.2\be2\fs36\c&H974C93&\fsp24\pos(573.18,454.17)} Auditions
+Dialogue: 0,0:03:44.64,0:03:44.67,Sign,,0,0,0,,{\fscx151.1\fscy151.1\be2\fsp2\fs36\c&H974C93&\pos(571.98,72.2)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.64,0:03:44.67,Sign,,0,0,0,,{\fscx151.1\fscy151.1\be2\fs36\c&H974C93&\fsp24\pos(571.98,455.44)} Auditions
+Dialogue: 0,0:03:44.67,0:03:44.70,Sign,,0,0,0,,{\fscx151.99\fscy151.99\be2\fsp2\fs36\c&H974C93&\pos(570.78,71.18)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.67,0:03:44.70,Sign,,0,0,0,,{\fscx151.99\fscy151.99\be2\fs36\c&H974C93&\fsp24\pos(570.78,456.69)} Auditions
+Dialogue: 0,0:03:44.70,0:03:44.74,Sign,,0,0,0,,{\fscx152.92\fscy152.92\be2\fsp2\fs36\c&H974C93&\pos(569.58,70.14)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.70,0:03:44.74,Sign,,0,0,0,,{\fscx152.92\fscy152.92\be2\fs36\c&H974C93&\fsp24\pos(569.58,457.99)} Auditions
+Dialogue: 0,0:03:44.74,0:03:44.77,Sign,,0,0,0,,{\fscx153.84\fscy153.84\be2\fsp2\fs36\c&H974C93&\pos(568.35,69.09)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.74,0:03:44.77,Sign,,0,0,0,,{\fscx153.84\fscy153.84\be2\fs36\c&H974C93&\fsp24\pos(568.35,459.28)} Auditions
+Dialogue: 0,0:03:44.74,0:03:46.87,Default,,0,0,0,,I want to win!
+Dialogue: 0,0:03:44.77,0:03:44.80,Sign,,0,0,0,,{\fscx154.76\fscy154.76\be2\fsp2\fs36\c&H974C93&\pos(567.11,68.05)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.77,0:03:44.80,Sign,,0,0,0,,{\fscx154.76\fscy154.76\be2\fs36\c&H974C93&\fsp24\pos(567.11,460.58)} Auditions
+Dialogue: 0,0:03:44.80,0:03:44.84,Sign,,0,0,0,,{\fscx155.7\fscy155.7\be2\fsp2\fs36\c&H974C93&\pos(565.87,66.99)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.80,0:03:44.84,Sign,,0,0,0,,{\fscx155.7\fscy155.7\be2\fs36\c&H974C93&\fsp24\pos(565.87,461.91)} Auditions
+Dialogue: 0,0:03:44.84,0:03:44.87,Sign,,0,0,0,,{\fscx156.64\fscy156.64\be2\fsp2\fs36\c&H974C93&\pos(564.61,65.93)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.84,0:03:44.87,Sign,,0,0,0,,{\fscx156.64\fscy156.64\be2\fs36\c&H974C93&\fsp24\pos(564.61,463.22)} Auditions
+Dialogue: 0,0:03:44.87,0:03:44.90,Sign,,0,0,0,,{\fscx157.59\fscy157.59\be2\fsp2\fs36\c&H974C93&\pos(563.35,64.85)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.87,0:03:44.90,Sign,,0,0,0,,{\fscx157.59\fscy157.59\be2\fs36\c&H974C93&\fsp24\pos(563.35,464.57)} Auditions
+Dialogue: 0,0:03:44.90,0:03:44.94,Sign,,0,0,0,,{\fscx158.55\fscy158.55\be2\fsp2\fs36\c&H974C93&\pos(562.08,63.76)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.90,0:03:44.94,Sign,,0,0,0,,{\fscx158.55\fscy158.55\be2\fs36\c&H974C93&\fsp24\pos(562.08,465.9)} Auditions
+Dialogue: 0,0:03:44.94,0:03:44.97,Sign,,0,0,0,,{\fscx159.53\fscy159.53\be2\fsp2\fs36\c&H974C93&\pos(560.8,62.65)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.94,0:03:44.97,Sign,,0,0,0,,{\fscx159.53\fscy159.53\be2\fs36\c&H974C93&\fsp24\pos(560.8,467.27)} Auditions
+Dialogue: 0,0:03:44.97,0:03:45.00,Sign,,0,0,0,,{\fscx160.49\fscy160.49\be2\fsp2\fs36\c&H974C93&\pos(559.5,61.57)}The Next Fujimiya Saori
+Dialogue: 0,0:03:44.97,0:03:45.00,Sign,,0,0,0,,{\fscx160.49\fscy160.49\be2\fs36\c&H974C93&\fsp24\pos(559.5,468.63)} Auditions
+Dialogue: 0,0:03:45.00,0:03:45.04,Sign,,0,0,0,,{\fscx161.47\fscy161.47\be2\fsp2\fs36\c&H974C93&\pos(558.21,60.46)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.00,0:03:45.04,Sign,,0,0,0,,{\fscx161.47\fscy161.47\be2\fs36\c&H974C93&\fsp24\pos(558.21,470)} Auditions
+Dialogue: 0,0:03:45.04,0:03:45.07,Sign,,0,0,0,,{\fscx162.45\fscy162.45\be2\fsp2\fs36\c&H974C93&\pos(556.9,59.35)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.04,0:03:45.07,Sign,,0,0,0,,{\fscx162.45\fscy162.45\be2\fs36\c&H974C93&\fsp24\pos(556.9,471.38)} Auditions
+Dialogue: 0,0:03:45.07,0:03:45.10,Sign,,0,0,0,,{\fscx163.44\fscy163.44\be2\fsp2\fs36\c&H974C93&\pos(555.59,58.22)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.07,0:03:45.10,Sign,,0,0,0,,{\fscx163.44\fscy163.44\be2\fs36\c&H974C93&\fsp24\pos(555.59,472.77)} Auditions
+Dialogue: 0,0:03:45.10,0:03:45.14,Sign,,0,0,0,,{\fscx164.43\fscy164.43\be2\fsp2\fs36\c&H974C93&\pos(554.27,57.12)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.10,0:03:45.14,Sign,,0,0,0,,{\fscx164.43\fscy164.43\be2\fs36\c&H974C93&\fsp24\pos(554.27,474.17)} Auditions
+Dialogue: 0,0:03:45.14,0:03:45.17,Sign,,0,0,0,,{\fscx165.43\fscy165.43\be2\fsp2\fs36\c&H974C93&\pos(552.94,55.97)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.14,0:03:45.17,Sign,,0,0,0,,{\fscx165.43\fscy165.43\be2\fs36\c&H974C93&\fsp24\pos(552.94,475.57)} Auditions
+Dialogue: 0,0:03:45.17,0:03:45.20,Sign,,0,0,0,,{\fscx166.44\fscy166.44\be2\fsp2\fs36\c&H974C93&\pos(551.61,54.83)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.17,0:03:45.20,Sign,,0,0,0,,{\fscx166.44\fscy166.44\be2\fs36\c&H974C93&\fsp24\pos(551.61,476.99)} Auditions
+Dialogue: 0,0:03:45.20,0:03:45.24,Sign,,0,0,0,,{\fscx167.44\fscy167.44\be2\fsp2\fs36\c&H974C93&\pos(550.28,53.69)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.20,0:03:45.24,Sign,,0,0,0,,{\fscx167.44\fscy167.44\be2\fs36\c&H974C93&\fsp24\pos(550.28,478.39)} Auditions
+Dialogue: 0,0:03:45.24,0:03:45.27,Sign,,0,0,0,,{\fscx168.45\fscy168.45\be2\fsp2\fs36\c&H974C93&\pos(548.93,52.55)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.24,0:03:45.27,Sign,,0,0,0,,{\fscx168.45\fscy168.45\be2\fs36\c&H974C93&\fsp24\pos(548.93,479.81)} Auditions
+Dialogue: 0,0:03:45.27,0:03:45.30,Sign,,0,0,0,,{\fscx169.47\fscy169.47\be2\fsp2\fs36\c&H974C93&\pos(547.59,51.4)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.27,0:03:45.30,Sign,,0,0,0,,{\fscx169.47\fscy169.47\be2\fs36\c&H974C93&\fsp24\pos(547.59,481.24)} Auditions
+Dialogue: 0,0:03:45.30,0:03:45.34,Sign,,0,0,0,,{\fscx170.49\fscy170.49\be2\fsp2\fs36\c&H974C93&\pos(546.24,50.25)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.30,0:03:45.34,Sign,,0,0,0,,{\fscx170.49\fscy170.49\be2\fs36\c&H974C93&\fsp24\pos(546.24,482.67)} Auditions
+Dialogue: 0,0:03:45.34,0:03:45.37,Sign,,0,0,0,,{\fscx171.49\fscy171.49\be2\fsp2\fs36\c&H974C93&\pos(544.89,49.11)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.34,0:03:45.37,Sign,,0,0,0,,{\fscx171.49\fscy171.49\be2\fs36\c&H974C93&\fsp24\pos(544.89,484.08)} Auditions
+Dialogue: 0,0:03:45.37,0:03:45.40,Sign,,0,0,0,,{\fscx172.52\fscy172.52\be2\fsp2\fs36\c&H974C93&\pos(543.54,47.95)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.37,0:03:45.40,Sign,,0,0,0,,{\fscx172.52\fscy172.52\be2\fs36\c&H974C93&\fsp24\pos(543.54,485.52)} Auditions
+Dialogue: 0,0:03:45.40,0:03:45.44,Sign,,0,0,0,,{\fscx173.54\fscy173.54\be2\fsp2\fs36\c&H974C93&\pos(542.19,46.8)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.40,0:03:45.44,Sign,,0,0,0,,{\fscx173.54\fscy173.54\be2\fs36\c&H974C93&\fsp24\pos(542.19,486.95)} Auditions
+Dialogue: 0,0:03:45.44,0:03:45.47,Sign,,0,0,0,,{\fscx174.55\fscy174.55\be2\fsp2\fs36\c&H974C93&\pos(540.84,45.65)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.44,0:03:45.47,Sign,,0,0,0,,{\fscx174.55\fscy174.55\be2\fs36\c&H974C93&\fsp24\pos(540.84,488.37)} Auditions
+Dialogue: 0,0:03:45.47,0:03:45.50,Sign,,0,0,0,,{\fscx175.57\fscy175.57\be2\fsp2\fs36\c&H974C93&\pos(539.5,44.5)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.47,0:03:45.50,Sign,,0,0,0,,{\fscx175.57\fscy175.57\be2\fs36\c&H974C93&\fsp24\pos(539.5,489.8)} Auditions
+Dialogue: 0,0:03:45.50,0:03:45.54,Sign,,0,0,0,,{\fscx176.58\fscy176.58\be2\fsp2\fs36\c&H974C93&\pos(538.16,43.35)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.50,0:03:45.54,Sign,,0,0,0,,{\fscx176.58\fscy176.58\be2\fs36\c&H974C93&\fsp24\pos(538.16,491.24)} Auditions
+Dialogue: 0,0:03:45.54,0:03:45.57,Sign,,0,0,0,,{\fscx177.59\fscy177.59\be2\fsp2\fs36\c&H974C93&\pos(536.82,42.19)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.54,0:03:45.57,Sign,,0,0,0,,{\fscx177.59\fscy177.59\be2\fs36\c&H974C93&\fsp24\pos(536.82,492.63)} Auditions
+Dialogue: 0,0:03:45.57,0:03:45.60,Sign,,0,0,0,,{\fscx178.59\fscy178.59\be2\fsp2\fs36\c&H974C93&\pos(535.49,41.08)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.57,0:03:45.60,Sign,,0,0,0,,{\fscx178.59\fscy178.59\be2\fs36\c&H974C93&\fsp24\pos(535.49,494.05)} Auditions
+Dialogue: 0,0:03:45.60,0:03:45.64,Sign,,0,0,0,,{\fscx179.59\fscy179.59\be2\fsp2\fs36\c&H974C93&\pos(534.17,39.94)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.60,0:03:45.64,Sign,,0,0,0,,{\fscx179.59\fscy179.59\be2\fs36\c&H974C93&\fsp24\pos(534.17,495.45)} Auditions
+Dialogue: 0,0:03:45.64,0:03:45.67,Sign,,0,0,0,,{\fscx180.58\fscy180.58\be2\fsp2\fs36\c&H974C93&\pos(532.85,38.83)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.64,0:03:45.67,Sign,,0,0,0,,{\fscx180.58\fscy180.58\be2\fs36\c&H974C93&\fsp24\pos(532.85,496.84)} Auditions
+Dialogue: 0,0:03:45.67,0:03:45.70,Sign,,0,0,0,,{\fscx181.56\fscy181.56\be2\fsp2\fs36\c&H974C93&\pos(531.56,37.71)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.67,0:03:45.70,Sign,,0,0,0,,{\fscx181.56\fscy181.56\be2\fs36\c&H974C93&\fsp24\pos(531.56,498.21)} Auditions
+Dialogue: 0,0:03:45.70,0:03:45.74,Sign,,0,0,0,,{\fscx182.53\fscy182.53\be2\fsp2\fs36\c&H974C93&\pos(530.26,36.62)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.70,0:03:45.74,Sign,,0,0,0,,{\fscx182.53\fscy182.53\be2\fs36\c&H974C93&\fsp24\pos(530.26,499.58)} Auditions
+Dialogue: 0,0:03:45.74,0:03:45.77,Sign,,0,0,0,,{\fscx183.49\fscy183.49\be2\fsp2\fs36\c&H974C93&\pos(529,35.52)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.74,0:03:45.77,Sign,,0,0,0,,{\fscx183.49\fscy183.49\be2\fs36\c&H974C93&\fsp24\pos(529,500.92)} Auditions
+Dialogue: 0,0:03:45.77,0:03:45.80,Sign,,0,0,0,,{\fscx184.44\fscy184.44\be2\fsp2\fs36\c&H974C93&\pos(527.74,34.45)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.77,0:03:45.80,Sign,,0,0,0,,{\fscx184.44\fscy184.44\be2\fs36\c&H974C93&\fsp24\pos(527.74,502.25)} Auditions
+Dialogue: 0,0:03:45.80,0:03:45.84,Sign,,0,0,0,,{\fscx185.38\fscy185.38\be2\fsp2\fs36\c&H974C93&\pos(526.51,33.39)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.80,0:03:45.84,Sign,,0,0,0,,{\fscx185.38\fscy185.38\be2\fs36\c&H974C93&\fsp24\pos(526.51,503.58)} Auditions
+Dialogue: 0,0:03:45.84,0:03:45.87,Sign,,0,0,0,,{\fscx186.29\fscy186.29\be2\fsp2\fs36\c&H974C93&\pos(525.29,32.35)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.84,0:03:45.87,Sign,,0,0,0,,{\fscx186.29\fscy186.29\be2\fs36\c&H974C93&\fsp24\pos(525.29,504.84)} Auditions
+Dialogue: 0,0:03:45.87,0:03:45.90,Sign,,0,0,0,,{\fscx187.19\fscy187.19\be2\fsp2\fs36\c&H974C93&\pos(524.1,31.34)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.87,0:03:45.90,Sign,,0,0,0,,{\fscx187.19\fscy187.19\be2\fs36\c&H974C93&\fsp24\pos(524.1,506.12)} Auditions
+Dialogue: 0,0:03:45.90,0:03:45.94,Sign,,0,0,0,,{\fscx188.07\fscy188.07\be2\fsp2\fs36\c&H974C93&\pos(522.94,30.34)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.90,0:03:45.94,Sign,,0,0,0,,{\fscx188.07\fscy188.07\be2\fs36\c&H974C93&\fsp24\pos(522.94,507.36)} Auditions
+Dialogue: 0,0:03:45.94,0:03:45.97,Sign,,0,0,0,,{\fscx188.93\fscy188.93\be2\fsp2\fs36\c&H974C93&\pos(521.8,29.36)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.94,0:03:45.97,Sign,,0,0,0,,{\fscx188.93\fscy188.93\be2\fs36\c&H974C93&\fsp24\pos(521.8,508.56)} Auditions
+Dialogue: 0,0:03:45.97,0:03:46.00,Sign,,0,0,0,,{\fscx189.77\fscy189.77\be2\fsp2\fs36\c&H974C93&\pos(520.69,28.41)}The Next Fujimiya Saori
+Dialogue: 0,0:03:45.97,0:03:46.00,Sign,,0,0,0,,{\fscx189.77\fscy189.77\be2\fs36\c&H974C93&\fsp24\pos(520.69,509.74)} Auditions
+Dialogue: 0,0:03:46.00,0:03:46.04,Sign,,0,0,0,,{\fscx190.58\fscy190.58\be2\fsp2\fs36\c&H974C93&\pos(519.61,27.51)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.00,0:03:46.04,Sign,,0,0,0,,{\fscx190.58\fscy190.58\be2\fs36\c&H974C93&\fsp24\pos(519.61,510.88)} Auditions
+Dialogue: 0,0:03:46.04,0:03:46.07,Sign,,0,0,0,,{\fscx191.36\fscy191.36\be2\fsp2\fs36\c&H974C93&\pos(518.56,26.62)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.04,0:03:46.07,Sign,,0,0,0,,{\fscx191.36\fscy191.36\be2\fs36\c&H974C93&\fsp24\pos(518.56,511.97)} Auditions
+Dialogue: 0,0:03:46.07,0:03:46.11,Sign,,0,0,0,,{\fscx192.13\fscy192.13\be2\fsp2\fs36\c&H974C93&\pos(517.55,25.74)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.07,0:03:46.11,Sign,,0,0,0,,{\fscx192.13\fscy192.13\be2\fs36\c&H974C93&\fsp24\pos(517.55,513.05)} Auditions
+Dialogue: 0,0:03:46.11,0:03:46.14,Sign,,0,0,0,,{\fscx192.86\fscy192.86\be2\fsp2\fs36\c&H974C93&\pos(516.58,24.91)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.11,0:03:46.14,Sign,,0,0,0,,{\fscx192.86\fscy192.86\be2\fs36\c&H974C93&\fsp24\pos(516.58,514.07)} Auditions
+Dialogue: 0,0:03:46.14,0:03:46.17,Sign,,0,0,0,,{\fscx193.58\fscy193.58\be2\fsp2\fs36\c&H974C93&\pos(515.64,24.1)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.14,0:03:46.17,Sign,,0,0,0,,{\fscx193.58\fscy193.58\be2\fs36\c&H974C93&\fsp24\pos(515.64,515.08)} Auditions
+Dialogue: 0,0:03:46.17,0:03:46.21,Sign,,0,0,0,,{\fscx194.26\fscy194.26\be2\fsp2\fs36\c&H974C93&\pos(514.74,23.33)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.17,0:03:46.21,Sign,,0,0,0,,{\fscx194.26\fscy194.26\be2\fs36\c&H974C93&\fsp24\pos(514.74,516.05)} Auditions
+Dialogue: 0,0:03:46.21,0:03:46.24,Sign,,0,0,0,,{\fscx194.92\fscy194.92\be2\fsp2\fs36\c&H974C93&\pos(513.88,22.58)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.21,0:03:46.24,Sign,,0,0,0,,{\fscx194.92\fscy194.92\be2\fs36\c&H974C93&\fsp24\pos(513.88,516.97)} Auditions
+Dialogue: 0,0:03:46.24,0:03:46.27,Sign,,0,0,0,,{\fscx195.53\fscy195.53\be2\fsp2\fs36\c&H974C93&\pos(513.06,21.88)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.24,0:03:46.27,Sign,,0,0,0,,{\fscx195.53\fscy195.53\be2\fs36\c&H974C93&\fsp24\pos(513.06,517.81)} Auditions
+Dialogue: 0,0:03:46.27,0:03:46.31,Sign,,0,0,0,,{\fscx196.12\fscy196.12\be2\fsp2\fs36\c&H974C93&\pos(512.29,21.22)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.27,0:03:46.31,Sign,,0,0,0,,{\fscx196.12\fscy196.12\be2\fs36\c&H974C93&\fsp24\pos(512.29,518.65)} Auditions
+Dialogue: 0,0:03:46.31,0:03:46.34,Sign,,0,0,0,,{\fscx196.67\fscy196.67\be2\fsp2\fs36\c&H974C93&\pos(511.55,20.59)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.31,0:03:46.34,Sign,,0,0,0,,{\fscx196.67\fscy196.67\be2\fs36\c&H974C93&\fsp24\pos(511.55,519.42)} Auditions
+Dialogue: 0,0:03:46.34,0:03:46.37,Sign,,0,0,0,,{\fscx197.2\fscy197.2\be2\fsp2\fs36\c&H974C93&\pos(510.85,20.01)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.34,0:03:46.37,Sign,,0,0,0,,{\fscx197.2\fscy197.2\be2\fs36\c&H974C93&\fsp24\pos(510.85,520.18)} Auditions
+Dialogue: 0,0:03:46.37,0:03:46.41,Sign,,0,0,0,,{\fscx197.69\fscy197.69\be2\fsp2\fs36\c&H974C93&\pos(510.2,19.45)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.37,0:03:46.41,Sign,,0,0,0,,{\fscx197.69\fscy197.69\be2\fs36\c&H974C93&\fsp24\pos(510.2,520.86)} Auditions
+Dialogue: 0,0:03:46.41,0:03:46.44,Sign,,0,0,0,,{\fscx198.15\fscy198.15\be2\fsp2\fs36\c&H974C93&\pos(509.6,18.94)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.41,0:03:46.44,Sign,,0,0,0,,{\fscx198.15\fscy198.15\be2\fs36\c&H974C93&\fsp24\pos(509.6,521.51)} Auditions
+Dialogue: 0,0:03:46.44,0:03:46.47,Sign,,0,0,0,,{\fscx198.56\fscy198.56\be2\fsp2\fs36\c&H974C93&\pos(509.02,18.47)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.44,0:03:46.47,Sign,,0,0,0,,{\fscx198.56\fscy198.56\be2\fs36\c&H974C93&\fsp24\pos(509.02,522.1)} Auditions
+Dialogue: 0,0:03:46.47,0:03:46.51,Sign,,0,0,0,,{\fscx198.96\fscy198.96\be2\fsp2\fs36\c&H974C93&\pos(508.51,18.02)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.47,0:03:46.51,Sign,,0,0,0,,{\fscx198.96\fscy198.96\be2\fs36\c&H974C93&\fsp24\pos(508.51,522.65)} Auditions
+Dialogue: 0,0:03:46.51,0:03:46.54,Sign,,0,0,0,,{\fscx199.33\fscy199.33\be2\fsp2\fs36\c&H974C93&\pos(508.01,17.61)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.51,0:03:46.54,Sign,,0,0,0,,{\fscx199.33\fscy199.33\be2\fs36\c&H974C93&\fsp24\pos(508.01,523.18)} Auditions
+Dialogue: 0,0:03:46.54,0:03:46.57,Sign,,0,0,0,,{\fscx199.67\fscy199.67\be2\fsp2\fs36\c&H974C93&\pos(507.56,17.23)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.54,0:03:46.57,Sign,,0,0,0,,{\fscx199.67\fscy199.67\be2\fs36\c&H974C93&\fsp24\pos(507.56,523.66)} Auditions
+Dialogue: 0,0:03:46.57,0:03:46.61,Sign,,0,0,0,,{\fscx199.99\fscy199.99\be2\fsp2\fs36\c&H974C93&\pos(507.15,16.86)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.57,0:03:46.61,Sign,,0,0,0,,{\fscx199.99\fscy199.99\be2\fs36\c&H974C93&\fsp24\pos(507.15,524.11)} Auditions
+Dialogue: 0,0:03:46.61,0:03:46.64,Sign,,0,0,0,,{\fscx200.26\fscy200.26\be2\fsp2\fs36\c&H974C93&\pos(506.79,16.55)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.61,0:03:46.64,Sign,,0,0,0,,{\fscx200.26\fscy200.26\be2\fs36\c&H974C93&\fsp24\pos(506.79,524.49)} Auditions
+Dialogue: 0,0:03:46.64,0:03:46.67,Sign,,0,0,0,,{\fscx200.52\fscy200.52\be2\fsp2\fs36\c&H974C93&\pos(506.44,16.25)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.64,0:03:46.67,Sign,,0,0,0,,{\fscx200.52\fscy200.52\be2\fs36\c&H974C93&\fsp24\pos(506.44,524.85)} Auditions
+Dialogue: 0,0:03:46.67,0:03:46.71,Sign,,0,0,0,,{\fscx200.74\fscy200.74\be2\fsp2\fs36\c&H974C93&\pos(506.15,16.02)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.67,0:03:46.71,Sign,,0,0,0,,{\fscx200.74\fscy200.74\be2\fs36\c&H974C93&\fsp24\pos(506.15,525.16)} Auditions
+Dialogue: 0,0:03:46.71,0:03:46.74,Sign,,0,0,0,,{\fscx200.94\fscy200.94\be2\fsp2\fs36\c&H974C93&\pos(505.88,15.78)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.71,0:03:46.74,Sign,,0,0,0,,{\fscx200.94\fscy200.94\be2\fs36\c&H974C93&\fsp24\pos(505.88,525.44)} Auditions
+Dialogue: 0,0:03:46.74,0:03:46.77,Sign,,0,0,0,,{\fscx201.12\fscy201.12\be2\fsp2\fs36\c&H974C93&\pos(505.63,15.58)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.74,0:03:46.77,Sign,,0,0,0,,{\fscx201.12\fscy201.12\be2\fs36\c&H974C93&\fsp24\pos(505.63,525.7)} Auditions
+Dialogue: 0,0:03:46.77,0:03:46.81,Sign,,0,0,0,,{\fscx201.3\fscy201.3\be2\fsp2\fs36\c&H974C93&\pos(505.44,15.39)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.77,0:03:46.81,Sign,,0,0,0,,{\fscx201.3\fscy201.3\be2\fs36\c&H974C93&\fsp24\pos(505.44,525.97)} Auditions
+Dialogue: 0,0:03:46.81,0:03:46.84,Sign,,0,0,0,,{\fscx201.44\fscy201.44\be2\fsp2\fs36\c&H974C93&\pos(505.27,15.23)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.81,0:03:46.84,Sign,,0,0,0,,{\fscx201.44\fscy201.44\be2\fs36\c&H974C93&\fsp24\pos(505.27,526.16)} Auditions
+Dialogue: 0,0:03:46.84,0:03:46.87,Sign,,0,0,0,,{\fscx201.57\fscy201.57\be2\fsp2\fs36\c&H974C93&\pos(505.1,15.09)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.84,0:03:46.87,Sign,,0,0,0,,{\fscx201.57\fscy201.57\be2\fs36\c&H974C93&\fsp24\pos(505.1,526.34)} Auditions
+Dialogue: 0,0:03:46.87,0:03:46.91,Sign,,0,0,0,,{\fscx201.65\fscy201.65\be2\fsp2\fs36\c&H974C93&\pos(504.99,15)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.87,0:03:46.91,Sign,,0,0,0,,{\fscx201.65\fscy201.65\be2\fs36\c&H974C93&\fsp24\pos(504.99,526.45)} Auditions
+Dialogue: 0,0:03:46.91,0:03:46.94,Sign,,0,0,0,,{\fscx201.73\fscy201.73\be2\fsp2\fs36\c&H974C93&\pos(504.88,14.91)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.91,0:03:46.94,Sign,,0,0,0,,{\fscx201.73\fscy201.73\be2\fs36\c&H974C93&\fsp24\pos(504.88,526.57)} Auditions
+Dialogue: 0,0:03:46.94,0:03:46.97,Sign,,0,0,0,,{\fscx201.79\fscy201.79\be2\fsp2\fs36\c&H974C93&\pos(504.78,14.84)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.94,0:03:46.97,Sign,,0,0,0,,{\fscx201.79\fscy201.79\be2\fs36\c&H974C93&\fsp24\pos(504.78,526.65)} Auditions
+Dialogue: 0,0:03:46.97,0:03:47.01,Sign,,0,0,0,,{\fscx201.84\fscy201.84\be2\fsp2\fs36\c&H974C93&\pos(504.73,14.79)}The Next Fujimiya Saori
+Dialogue: 0,0:03:46.97,0:03:47.01,Sign,,0,0,0,,{\fscx201.84\fscy201.84\be2\fs36\c&H974C93&\fsp24\pos(504.73,526.73)} Auditions
+Dialogue: 0,0:03:47.01,0:03:47.04,Sign,,0,0,0,,{\fscx201.88\fscy201.88\be2\fsp2\fs36\c&H974C93&\pos(504.68,14.74)}The Next Fujimiya Saori
+Dialogue: 0,0:03:47.01,0:03:47.04,Sign,,0,0,0,,{\fscx201.88\fscy201.88\be2\fs36\c&H974C93&\fsp24\pos(504.68,526.78)} Auditions
+Dialogue: 0,0:03:47.04,0:03:47.07,Sign,,0,0,0,,{\fscx201.91\fscy201.91\be2\fsp2\fs36\c&H974C93&\pos(504.63,14.7)}The Next Fujimiya Saori
+Dialogue: 0,0:03:47.04,0:03:47.07,Sign,,0,0,0,,{\fscx201.91\fscy201.91\be2\fs36\c&H974C93&\fsp24\pos(504.63,526.83)} Auditions
+Dialogue: 0,0:03:47.07,0:03:47.17,Sign,,0,0,0,,{\fscx201.93\fscy201.93\be2\fsp2\fs36\c&H974C93&\pos(504.62,14.69)}The Next Fujimiya Saori
+Dialogue: 0,0:03:47.07,0:03:47.17,Sign,,0,0,0,,{\fscx201.93\fscy201.93\be2\fs36\c&H974C93&\fsp24\pos(504.62,526.85)} Auditions
+Dialogue: 0,0:03:47.17,0:03:47.37,Sign,,0,0,0,,{\fscx201.93\fscy201.93\be2\fsp2\fs36\c&H974C93&\pos(504.61,14.69)}The Next Fujimiya Saori
+Dialogue: 0,0:03:47.17,0:03:47.54,Sign,,0,0,0,,{\fscx201.93\fscy201.93\be2\fs36\c&H974C93&\fsp24\pos(504.61,526.85)} Auditions
+Dialogue: 0,0:03:47.37,0:03:47.54,Sign,,0,0,0,,{\fscx201.93\fscy201.93\be2\fsp2\fs36\c&H974C93&\pos(504.61,14.68)}The Next Fujimiya Saori
+Dialogue: 0,0:03:47.54,0:03:53.98,Default,,0,0,0,,The first ten contestants will perform an acting on the stage.
+Dialogue: 0,0:03:53.98,0:04:00.15,Default,,0,0,0,,The famous idol Ichinose Touya-kun will be their partner!
+Dialogue: 0,0:04:00.59,0:04:04.52,Sign,,0,0,0,,{\be1\fnArnovaITC TT\shad0\c&H6A4C8B&\3c&H2D0F25&\bord1\fs30\pos(421,453)}Touya
+Dialogue: 0,0:04:00.59,0:04:01.62,Default,,0,0,0,,Touya
+Dialogue: 0,0:04:01.65,0:04:03.09,Default,,0,666,0,,Touya-kun!
+Dialogue: 0,0:04:03.09,0:04:04.52,Default,,555,0,0,,Touya!
+Dialogue: 0,0:04:04.52,0:04:06.39,Default,,0,0,0,,We’ll be performing with Touya-kun!?
+Dialogue: 0,0:04:06.76,0:04:08.09,Default,,0,0,0,,It’s so exciting!
+Dialogue: 0,0:04:08.09,0:04:09.76,Default,,0,0,0,,T-Touya-kun!?
+Dialogue: 0,0:04:10.13,0:04:14.17,Default,,0,0,0,,The contestants will be playing the role of a wealthy lady, Saya.
+Dialogue: 0,0:04:14.50,0:04:18.60,Default,,0,0,0,,Touya-kun will play the role of their butler, Ren.
+Dialogue: 1,0:04:19.00,0:04:22.81,Sign,,0,0,0,,{\be2\c&HEAEAEA&\fad(493,0)\fs65\shad2\4a&HFF&\t(0,500,\4a&H82&)\pos(364.663,358.115)}Love Between Two Classes
+Dialogue: 9,0:04:19.30,0:04:22.67,Default,,0,0,0,,They are two people of different social classes in love.
+Dialogue: 1,0:04:22.81,0:04:22.84,Sign,,0,0,0,,{\fscx100\fscy100\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.66,358.12)}Love Between Two Classes
+Dialogue: 1,0:04:22.84,0:04:22.88,Sign,,0,0,0,,{\fscx99.96\fscy99.96\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.69,357.73)}Love Between Two Classes
+Dialogue: 1,0:04:22.88,0:04:22.91,Sign,,0,0,0,,{\fscx99.92\fscy99.92\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.73,357.32)}Love Between Two Classes
+Dialogue: 1,0:04:22.91,0:04:22.94,Sign,,0,0,0,,{\fscx99.85\fscy99.85\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.76,356.86)}Love Between Two Classes
+Dialogue: 1,0:04:22.94,0:04:22.98,Sign,,0,0,0,,{\fscx99.76\fscy99.76\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.84,356.2)}Love Between Two Classes
+Dialogue: 1,0:04:22.98,0:04:23.01,Sign,,0,0,0,,{\fscx99.67\fscy99.67\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.91,355.5)}Love Between Two Classes
+Dialogue: 1,0:04:23.01,0:04:23.04,Sign,,0,0,0,,{\fscx99.58\fscy99.58\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.99,354.73)}Love Between Two Classes
+Dialogue: 1,0:04:23.04,0:04:23.08,Sign,,0,0,0,,{\fscx99.48\fscy99.48\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.07,353.94)}Love Between Two Classes
+Dialogue: 1,0:04:23.08,0:04:23.11,Sign,,0,0,0,,{\fscx99.36\fscy99.36\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.16,353.08)}Love Between Two Classes
+Dialogue: 1,0:04:23.11,0:04:23.14,Sign,,0,0,0,,{\fscx99.24\fscy99.24\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.26,352.15)}Love Between Two Classes
+Dialogue: 1,0:04:23.14,0:04:23.18,Sign,,0,0,0,,{\fscx99.11\fscy99.11\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.35,351.23)}Love Between Two Classes
+Dialogue: 1,0:04:23.18,0:04:23.21,Sign,,0,0,0,,{\fscx98.97\fscy98.97\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.45,350.22)}Love Between Two Classes
+Dialogue: 1,0:04:23.21,0:04:23.24,Sign,,0,0,0,,{\fscx98.83\fscy98.83\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.56,349.15)}Love Between Two Classes
+Dialogue: 1,0:04:23.24,0:04:23.28,Sign,,0,0,0,,{\fscx98.69\fscy98.69\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.69,348.04)}Love Between Two Classes
+Dialogue: 1,0:04:23.28,0:04:23.31,Sign,,0,0,0,,{\fscx98.53\fscy98.53\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.8,346.9)}Love Between Two Classes
+Dialogue: 1,0:04:23.31,0:04:23.34,Sign,,0,0,0,,{\fscx98.38\fscy98.38\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(365.92,345.74)}Love Between Two Classes
+Dialogue: 1,0:04:23.34,0:04:23.38,Sign,,0,0,0,,{\fscx98.23\fscy98.23\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.03,344.55)}Love Between Two Classes
+Dialogue: 1,0:04:23.38,0:04:23.41,Sign,,0,0,0,,{\fscx98.06\fscy98.06\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.17,343.34)}Love Between Two Classes
+Dialogue: 1,0:04:23.41,0:04:23.44,Sign,,0,0,0,,{\fscx97.89\fscy97.89\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.3,342.07)}Love Between Two Classes
+Dialogue: 1,0:04:23.44,0:04:23.48,Sign,,0,0,0,,{\fscx97.73\fscy97.73\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.42,340.81)}Love Between Two Classes
+Dialogue: 1,0:04:23.48,0:04:23.51,Sign,,0,0,0,,{\fscx97.55\fscy97.55\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.56,339.5)}Love Between Two Classes
+Dialogue: 1,0:04:23.51,0:04:23.54,Sign,,0,0,0,,{\fscx97.37\fscy97.37\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.7,338.16)}Love Between Two Classes
+Dialogue: 1,0:04:23.54,0:04:23.58,Sign,,0,0,0,,{\fscx97.19\fscy97.19\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.84,336.84)}Love Between Two Classes
+Dialogue: 1,0:04:23.58,0:04:23.61,Sign,,0,0,0,,{\fscx97.01\fscy97.01\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(366.98,335.47)}Love Between Two Classes
+Dialogue: 1,0:04:23.61,0:04:23.64,Sign,,0,0,0,,{\fscx96.82\fscy96.82\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(367.14,334.08)}Love Between Two Classes
+Dialogue: 1,0:04:23.64,0:04:23.68,Sign,,0,0,0,,{\fscx96.64\fscy96.64\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(367.3,332.68)}Love Between Two Classes
+Dialogue: 1,0:04:23.68,0:04:23.71,Sign,,0,0,0,,{\fscx96.45\fscy96.45\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(367.42,331.28)}Love Between Two Classes
+Dialogue: 1,0:04:23.71,0:04:23.74,Sign,,0,0,0,,{\fscx96.25\fscy96.25\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(367.56,329.84)}Love Between Two Classes
+Dialogue: 1,0:04:23.74,0:04:23.78,Sign,,0,0,0,,{\fscx96.06\fscy96.06\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(367.71,328.4)}Love Between Two Classes
+Dialogue: 1,0:04:23.78,0:04:23.81,Sign,,0,0,0,,{\fscx95.86\fscy95.86\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(367.86,326.95)}Love Between Two Classes
+Dialogue: 1,0:04:23.81,0:04:23.84,Sign,,0,0,0,,{\fscx95.67\fscy95.67\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(368.02,325.49)}Love Between Two Classes
+Dialogue: 1,0:04:23.84,0:04:23.88,Sign,,0,0,0,,{\fscx95.47\fscy95.47\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(368.16,324.02)}Love Between Two Classes
+Dialogue: 1,0:04:23.88,0:04:23.91,Sign,,0,0,0,,{\fscx95.28\fscy95.28\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(368.32,322.55)}Love Between Two Classes
+Dialogue: 1,0:04:23.91,0:04:23.94,Sign,,0,0,0,,{\fscx95.08\fscy95.08\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(368.47,321.05)}Love Between Two Classes
+Dialogue: 1,0:04:23.94,0:04:23.98,Sign,,0,0,0,,{\fscx94.87\fscy94.87\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(368.62,319.56)}Love Between Two Classes
+Dialogue: 1,0:04:23.98,0:04:24.01,Sign,,0,0,0,,{\fscx94.67\fscy94.67\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(368.77,318.06)}Love Between Two Classes
+Dialogue: 1,0:04:24.01,0:04:24.04,Sign,,0,0,0,,{\fscx94.47\fscy94.47\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(368.93,316.55)}Love Between Two Classes
+Dialogue: 1,0:04:24.04,0:04:24.08,Sign,,0,0,0,,{\fscx94.27\fscy94.27\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(369.07,315.06)}Love Between Two Classes
+Dialogue: 1,0:04:24.08,0:04:24.11,Sign,,0,0,0,,{\fscx94.06\fscy94.06\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(369.23,313.53)}Love Between Two Classes
+Dialogue: 1,0:04:24.11,0:04:24.14,Sign,,0,0,0,,{\fscx93.86\fscy93.86\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(369.38,312.01)}Love Between Two Classes
+Dialogue: 1,0:04:24.14,0:04:24.18,Sign,,0,0,0,,{\fscx93.66\fscy93.66\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(369.54,310.5)}Love Between Two Classes
+Dialogue: 1,0:04:24.18,0:04:24.21,Sign,,0,0,0,,{\fscx93.45\fscy93.45\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(369.7,308.97)}Love Between Two Classes
+Dialogue: 1,0:04:24.21,0:04:24.24,Sign,,0,0,0,,{\fscx93.25\fscy93.25\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(369.84,307.45)}Love Between Two Classes
+Dialogue: 1,0:04:24.24,0:04:24.28,Sign,,0,0,0,,{\fscx93.04\fscy93.04\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(370,305.92)}Love Between Two Classes
+Dialogue: 1,0:04:24.28,0:04:24.31,Sign,,0,0,0,,{\fscx92.83\fscy92.83\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(370.15,304.4)}Love Between Two Classes
+Dialogue: 1,0:04:24.31,0:04:24.34,Sign,,0,0,0,,{\fscx92.63\fscy92.63\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(370.3,302.86)}Love Between Two Classes
+Dialogue: 1,0:04:24.34,0:04:24.38,Sign,,0,0,0,,{\fscx92.42\fscy92.42\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(370.46,301.34)}Love Between Two Classes
+Dialogue: 1,0:04:24.38,0:04:24.41,Sign,,0,0,0,,{\fscx92.22\fscy92.22\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(370.61,299.81)}Love Between Two Classes
+Dialogue: 1,0:04:24.41,0:04:24.44,Sign,,0,0,0,,{\fscx92.01\fscy92.01\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(370.76,298.28)}Love Between Two Classes
+Dialogue: 1,0:04:24.44,0:04:24.48,Sign,,0,0,0,,{\fscx91.81\fscy91.81\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(370.92,296.75)}Love Between Two Classes
+Dialogue: 1,0:04:24.48,0:04:24.51,Sign,,0,0,0,,{\fscx91.6\fscy91.6\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(371.08,295.23)}Love Between Two Classes
+Dialogue: 1,0:04:24.51,0:04:24.54,Sign,,0,0,0,,{\fscx91.4\fscy91.4\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(371.24,293.7)}Love Between Two Classes
+Dialogue: 1,0:04:24.54,0:04:24.58,Sign,,0,0,0,,{\fscx91.19\fscy91.19\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(371.39,292.18)}Love Between Two Classes
+Dialogue: 1,0:04:24.58,0:04:24.61,Sign,,0,0,0,,{\fscx90.99\fscy90.99\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(371.55,290.65)}Love Between Two Classes
+Dialogue: 1,0:04:24.61,0:04:24.64,Sign,,0,0,0,,{\fscx90.78\fscy90.78\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(371.7,289.14)}Love Between Two Classes
+Dialogue: 1,0:04:24.64,0:04:24.68,Sign,,0,0,0,,{\fscx90.58\fscy90.58\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(371.85,287.61)}Love Between Two Classes
+Dialogue: 1,0:04:24.68,0:04:24.71,Sign,,0,0,0,,{\fscx90.37\fscy90.37\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(372.01,286.1)}Love Between Two Classes
+Dialogue: 1,0:04:24.71,0:04:24.74,Sign,,0,0,0,,{\fscx90.17\fscy90.17\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(372.17,284.59)}Love Between Two Classes
+Dialogue: 1,0:04:24.74,0:04:24.78,Sign,,0,0,0,,{\fscx89.97\fscy89.97\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(372.32,283.08)}Love Between Two Classes
+Dialogue: 1,0:04:24.78,0:04:24.81,Sign,,0,0,0,,{\fscx89.77\fscy89.77\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(372.47,281.57)}Love Between Two Classes
+Dialogue: 1,0:04:24.81,0:04:24.84,Sign,,0,0,0,,{\fscx89.57\fscy89.57\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(372.63,280.07)}Love Between Two Classes
+Dialogue: 1,0:04:24.84,0:04:24.88,Sign,,0,0,0,,{\fscx89.36\fscy89.36\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(372.78,278.57)}Love Between Two Classes
+Dialogue: 1,0:04:24.88,0:04:24.91,Sign,,0,0,0,,{\fscx89.17\fscy89.17\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(372.93,277.08)}Love Between Two Classes
+Dialogue: 1,0:04:24.91,0:04:24.94,Sign,,0,0,0,,{\fscx88.96\fscy88.96\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(373.08,275.59)}Love Between Two Classes
+Dialogue: 1,0:04:24.94,0:04:24.98,Sign,,0,0,0,,{\fscx88.76\fscy88.76\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(373.23,274.11)}Love Between Two Classes
+Dialogue: 1,0:04:24.98,0:04:25.01,Sign,,0,0,0,,{\fscx88.56\fscy88.56\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(373.38,272.63)}Love Between Two Classes
+Dialogue: 1,0:04:25.01,0:04:25.04,Sign,,0,0,0,,{\fscx88.36\fscy88.36\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(373.53,271.17)}Love Between Two Classes
+Dialogue: 1,0:04:25.04,0:04:25.08,Sign,,0,0,0,,{\fscx88.17\fscy88.17\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(373.68,269.7)}Love Between Two Classes
+Dialogue: 1,0:04:25.08,0:04:25.11,Sign,,0,0,0,,{\fscx87.97\fscy87.97\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(373.82,268.24)}Love Between Two Classes
+Dialogue: 1,0:04:25.11,0:04:25.14,Sign,,0,0,0,,{\fscx87.77\fscy87.77\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(373.97,266.78)}Love Between Two Classes
+Dialogue: 1,0:04:25.14,0:04:25.18,Sign,,0,0,0,,{\fscx87.57\fscy87.57\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(374.13,265.33)}Love Between Two Classes
+Dialogue: 1,0:04:25.18,0:04:25.21,Sign,,0,0,0,,{\fscx87.39\fscy87.39\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(374.27,263.9)}Love Between Two Classes
+Dialogue: 1,0:04:25.21,0:04:25.24,Sign,,0,0,0,,{\fscx87.19\fscy87.19\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(374.43,262.44)}Love Between Two Classes
+Dialogue: 1,0:04:25.24,0:04:25.28,Sign,,0,0,0,,{\fscx87\fscy87\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(374.57,261.05)}Love Between Two Classes
+Dialogue: 1,0:04:25.28,0:04:25.31,Sign,,0,0,0,,{\fscx86.81\fscy86.81\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(374.72,259.6)}Love Between Two Classes
+Dialogue: 1,0:04:25.31,0:04:25.34,Sign,,0,0,0,,{\fscx86.62\fscy86.62\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(374.86,258.21)}Love Between Two Classes
+Dialogue: 1,0:04:25.34,0:04:25.38,Sign,,0,0,0,,{\fscx86.43\fscy86.43\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.01,256.8)}Love Between Two Classes
+Dialogue: 1,0:04:25.38,0:04:25.41,Sign,,0,0,0,,{\fscx86.24\fscy86.24\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.15,255.4)}Love Between Two Classes
+Dialogue: 1,0:04:25.41,0:04:25.44,Sign,,0,0,0,,{\fscx86.05\fscy86.05\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.29,254)}Love Between Two Classes
+Dialogue: 1,0:04:25.44,0:04:25.48,Sign,,0,0,0,,{\fscx85.87\fscy85.87\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.44,252.64)}Love Between Two Classes
+Dialogue: 1,0:04:25.48,0:04:25.51,Sign,,0,0,0,,{\fscx85.68\fscy85.68\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.57,251.24)}Love Between Two Classes
+Dialogue: 1,0:04:25.51,0:04:25.54,Sign,,0,0,0,,{\fscx85.5\fscy85.5\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.71,249.89)}Love Between Two Classes
+Dialogue: 1,0:04:25.54,0:04:25.58,Sign,,0,0,0,,{\fscx85.32\fscy85.32\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.85,248.54)}Love Between Two Classes
+Dialogue: 1,0:04:25.58,0:04:25.61,Sign,,0,0,0,,{\fscx85.13\fscy85.13\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(375.99,247.19)}Love Between Two Classes
+Dialogue: 1,0:04:25.61,0:04:25.64,Sign,,0,0,0,,{\fscx84.96\fscy84.96\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(376.11,245.86)}Love Between Two Classes
+Dialogue: 1,0:04:25.64,0:04:25.68,Sign,,0,0,0,,{\fscx84.78\fscy84.78\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(376.25,244.53)}Love Between Two Classes
+Dialogue: 1,0:04:25.68,0:04:25.71,Sign,,0,0,0,,{\fscx84.6\fscy84.6\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(376.39,243.2)}Love Between Two Classes
+Dialogue: 1,0:04:25.71,0:04:25.74,Sign,,0,0,0,,{\fscx84.43\fscy84.43\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(376.52,241.91)}Love Between Two Classes
+Dialogue: 1,0:04:25.74,0:04:25.78,Sign,,0,0,0,,{\fscx84.25\fscy84.25\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(376.65,240.6)}Love Between Two Classes
+Dialogue: 1,0:04:25.78,0:04:25.81,Sign,,0,0,0,,{\fscx84.07\fscy84.07\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(376.79,239.31)}Love Between Two Classes
+Dialogue: 1,0:04:25.81,0:04:25.84,Sign,,0,0,0,,{\fscx83.91\fscy83.91\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(376.92,238.03)}Love Between Two Classes
+Dialogue: 1,0:04:25.84,0:04:25.88,Sign,,0,0,0,,{\fscx83.74\fscy83.74\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.06,236.75)}Love Between Two Classes
+Dialogue: 1,0:04:25.88,0:04:25.91,Sign,,0,0,0,,{\fscx83.56\fscy83.56\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.19,235.49)}Love Between Two Classes
+Dialogue: 1,0:04:25.91,0:04:25.94,Sign,,0,0,0,,{\fscx83.4\fscy83.4\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.31,234.26)}Love Between Two Classes
+Dialogue: 1,0:04:25.94,0:04:25.98,Sign,,0,0,0,,{\fscx83.24\fscy83.24\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.43,233.03)}Love Between Two Classes
+Dialogue: 1,0:04:25.98,0:04:26.01,Sign,,0,0,0,,{\fscx83.07\fscy83.07\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.55,231.8)}Love Between Two Classes
+Dialogue: 1,0:04:26.01,0:04:26.04,Sign,,0,0,0,,{\fscx82.91\fscy82.91\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.68,230.59)}Love Between Two Classes
+Dialogue: 1,0:04:26.04,0:04:26.08,Sign,,0,0,0,,{\fscx82.76\fscy82.76\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.81,229.39)}Love Between Two Classes
+Dialogue: 1,0:04:26.08,0:04:26.11,Sign,,0,0,0,,{\fscx82.59\fscy82.59\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(377.93,228.21)}Love Between Two Classes
+Dialogue: 1,0:04:26.11,0:04:26.15,Sign,,0,0,0,,{\fscx82.43\fscy82.43\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.05,227.03)}Love Between Two Classes
+Dialogue: 1,0:04:26.15,0:04:26.18,Sign,,0,0,0,,{\fscx82.28\fscy82.28\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.17,225.86)}Love Between Two Classes
+Dialogue: 1,0:04:26.18,0:04:26.21,Sign,,0,0,0,,{\fscx82.12\fscy82.12\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.29,224.71)}Love Between Two Classes
+Dialogue: 1,0:04:26.21,0:04:26.25,Sign,,0,0,0,,{\fscx81.97\fscy81.97\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.39,223.58)}Love Between Two Classes
+Dialogue: 1,0:04:26.25,0:04:26.28,Sign,,0,0,0,,{\fscx81.82\fscy81.82\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.52,222.46)}Love Between Two Classes
+Dialogue: 1,0:04:26.28,0:04:26.31,Sign,,0,0,0,,{\fscx81.66\fscy81.66\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.62,221.34)}Love Between Two Classes
+Dialogue: 1,0:04:26.31,0:04:26.35,Sign,,0,0,0,,{\fscx81.52\fscy81.52\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.74,220.24)}Love Between Two Classes
+Dialogue: 1,0:04:26.35,0:04:26.38,Sign,,0,0,0,,{\fscx81.38\fscy81.38\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.85,219.15)}Love Between Two Classes
+Dialogue: 1,0:04:26.38,0:04:26.41,Sign,,0,0,0,,{\fscx81.22\fscy81.22\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(378.96,218.09)}Love Between Two Classes
+Dialogue: 1,0:04:26.41,0:04:26.45,Sign,,0,0,0,,{\fscx81.1\fscy81.1\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.06,217.04)}Love Between Two Classes
+Dialogue: 1,0:04:26.45,0:04:26.48,Sign,,0,0,0,,{\fscx80.96\fscy80.96\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.17,215.97)}Love Between Two Classes
+Dialogue: 1,0:04:26.48,0:04:26.51,Sign,,0,0,0,,{\fscx80.81\fscy80.81\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.28,214.97)}Love Between Two Classes
+Dialogue: 1,0:04:26.51,0:04:26.55,Sign,,0,0,0,,{\fscx80.69\fscy80.69\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.38,213.94)}Love Between Two Classes
+Dialogue: 1,0:04:26.55,0:04:26.58,Sign,,0,0,0,,{\fscx80.55\fscy80.55\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.47,212.96)}Love Between Two Classes
+Dialogue: 1,0:04:26.58,0:04:26.61,Sign,,0,0,0,,{\fscx80.41\fscy80.41\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.57,211.99)}Love Between Two Classes
+Dialogue: 1,0:04:26.61,0:04:26.65,Sign,,0,0,0,,{\fscx80.29\fscy80.29\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.66,211.05)}Love Between Two Classes
+Dialogue: 1,0:04:26.65,0:04:26.68,Sign,,0,0,0,,{\fscx80.16\fscy80.16\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.77,210.1)}Love Between Two Classes
+Dialogue: 1,0:04:26.68,0:04:26.71,Sign,,0,0,0,,{\fscx80.03\fscy80.03\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.85,209.19)}Love Between Two Classes
+Dialogue: 1,0:04:26.71,0:04:26.75,Sign,,0,0,0,,{\fscx79.93\fscy79.93\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(379.94,208.29)}Love Between Two Classes
+Dialogue: 1,0:04:26.75,0:04:26.78,Sign,,0,0,0,,{\fscx79.8\fscy79.8\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.01,207.41)}Love Between Two Classes
+Dialogue: 1,0:04:26.78,0:04:26.81,Sign,,0,0,0,,{\fscx79.67\fscy79.67\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.1,206.56)}Love Between Two Classes
+Dialogue: 1,0:04:26.81,0:04:26.85,Sign,,0,0,0,,{\fscx79.56\fscy79.56\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.19,205.71)}Love Between Two Classes
+Dialogue: 1,0:04:26.85,0:04:26.88,Sign,,0,0,0,,{\fscx79.46\fscy79.46\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.26,204.9)}Love Between Two Classes
+Dialogue: 1,0:04:26.88,0:04:26.91,Sign,,0,0,0,,{\fscx79.35\fscy79.35\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.33,204.11)}Love Between Two Classes
+Dialogue: 1,0:04:26.91,0:04:26.95,Sign,,0,0,0,,{\fscx79.25\fscy79.25\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.41,203.34)}Love Between Two Classes
+Dialogue: 1,0:04:26.95,0:04:26.98,Sign,,0,0,0,,{\fscx79.16\fscy79.16\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.48,202.57)}Love Between Two Classes
+Dialogue: 1,0:04:26.98,0:04:27.01,Sign,,0,0,0,,{\fscx79.05\fscy79.05\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.55,201.84)}Love Between Two Classes
+Dialogue: 1,0:04:27.01,0:04:27.05,Sign,,0,0,0,,{\fscx78.96\fscy78.96\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.64,201.14)}Love Between Two Classes
+Dialogue: 1,0:04:27.05,0:04:27.08,Sign,,0,0,0,,{\fscx78.88\fscy78.88\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.72,200.46)}Love Between Two Classes
+Dialogue: 1,0:04:27.08,0:04:27.11,Sign,,0,0,0,,{\fscx78.8\fscy78.8\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.78,199.81)}Love Between Two Classes
+Dialogue: 1,0:04:27.11,0:04:27.15,Sign,,0,0,0,,{\fscx78.72\fscy78.72\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.83,199.19)}Love Between Two Classes
+Dialogue: 1,0:04:27.15,0:04:27.18,Sign,,0,0,0,,{\fscx78.64\fscy78.64\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.9,198.61)}Love Between Two Classes
+Dialogue: 1,0:04:27.18,0:04:27.21,Sign,,0,0,0,,{\fscx78.57\fscy78.57\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(380.97,198.06)}Love Between Two Classes
+Dialogue: 1,0:04:27.21,0:04:27.25,Sign,,0,0,0,,{\fscx78.51\fscy78.51\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.01,197.6)}Love Between Two Classes
+Dialogue: 1,0:04:27.25,0:04:27.28,Sign,,0,0,0,,{\fscx78.44\fscy78.44\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.05,197.18)}Love Between Two Classes
+Dialogue: 1,0:04:27.28,0:04:27.31,Sign,,0,0,0,,{\fscx78.4\fscy78.4\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.09,196.78)}Love Between Two Classes
+Dialogue: 1,0:04:27.31,0:04:27.35,Sign,,0,0,0,,{\fscx78.36\fscy78.36\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.14,196.39)}Love Between Two Classes
+Dialogue: 1,0:04:27.35,0:04:27.38,Sign,,0,0,0,,{\fscx78.33\fscy78.33\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.17,196.05)}Love Between Two Classes
+Dialogue: 1,0:04:27.38,0:04:27.41,Sign,,0,0,0,,{\fscx78.3\fscy78.3\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.2,195.73)}Love Between Two Classes
+Dialogue: 1,0:04:27.41,0:04:27.45,Sign,,0,0,0,,{\fscx78.27\fscy78.27\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.21,195.62)}Love Between Two Classes
+Dialogue: 1,0:04:27.45,0:04:27.65,Sign,,0,0,0,,{\fscx78.26\fscy78.26\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(381.22,195.53)}Love Between Two Classes
+Dialogue: 0,0:04:23.01,0:04:25.21,Default,,0,0,0,,Their love grows despite being taboo!
+Dialogue: 0,0:04:25.21,0:04:27.65,Default,,0,0,0,,It’s not easy, but give it your best!
+Dialogue: 0,0:04:27.65,0:04:31.55,Default,,0,0,0,,I can’t pretend to be a wealthy lady!
+Dialogue: 0,0:04:31.55,0:04:34.12,Default,,0,0,0,,Touya-kun’s my lover!?
+Dialogue: 1,0:04:34.12,0:04:40.29,Sign,,0,0,0,,{\c&HD9E9E6&\p1\move(0,1,0.02,-82.28,21,6160)\an7\blur1}m 733 332 l 772 332 772 366 733 366
+Dialogue: 2,0:04:34.12,0:04:40.29,Sign,,0,0,0,,{\blur0.8\fnArno Pro SmText\fs30\shad0\bord0\c&H03190B&\move(746.73,355.24,746.76,271.95,21,6160)}Dream
+Dialogue: 3,0:04:34.12,0:04:40.29,Sign,,0,0,0,,{\blur0.8\fnArno Pro SmText\fs30\shad0\bord0\c&H03190B&\move(746.73,372.86,746.76,289.57,21,6160)}Lovers
+Dialogue: 0,0:04:34.12,0:04:36.49,Default,,0,0,0,,We’ll display your lines on the monitor.
+Dialogue: 0,0:04:36.82,0:04:40.29,Default,,0,0,0,,Will the first contestant please step forward?
+Dialogue: 0,0:04:42.90,0:04:45.86,Default,,0,0,0,,Please welcome contestant #10, Kohinata Nijika!
+Dialogue: 0,0:04:45.86,0:04:47.53,Default,,0,0,0,,What!? Nijika!?
+Dialogue: 0,0:04:47.53,0:04:50.07,Default,,0,0,0,,Nijika applied for the audition?!
+Dialogue: 0,0:04:51.74,0:04:54.61,Default,,0,0,0,,W-What am I supposed to do?
+Dialogue: 0,0:04:55.51,0:04:56.31,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:04:56.71,0:04:58.08,Default,,0,0,0,,Just read your lines.
+Dialogue: 0,0:04:58.08,0:04:59.68,Default,,0,0,0,,R-Right.
+Dialogue: 0,0:05:00.08,0:05:01.65,Default,,0,0,0,,I have to do it.
+Dialogue: 0,0:05:02.35,0:05:08.52,Default,,0,0,0,,H-H-How do you f-f-feel about me, Rei-san?
+Dialogue: 0,0:05:08.52,0:05:10.66,Default,,0,0,0,,She’s not a very good lady.
+Dialogue: 0,0:05:10.66,0:05:12.19,Default,,0,0,0,,Her lines are so unnatural.
+Dialogue: 0,0:05:12.19,0:05:13.99,Default,,0,0,0,,What now!?
+Dialogue: 0,0:05:13.99,0:05:15.56,Default,,0,0,0,,This is horrible!
+Dialogue: 0,0:05:15.56,0:05:20.47,Default,,0,0,0,,If you’ll permit me, please let me hold your hand, milady.
+Dialogue: 0,0:05:22.07,0:05:24.04,Default,,0,0,0,,I want everything.
+Dialogue: 0,0:05:26.47,0:05:27.74,Default,,0,0,0,,How wonderful!
+Dialogue: 0,0:05:28.41,0:05:30.34,Default,,0,0,0,,Touya-kun’s incredible.
+Dialogue: 0,0:05:30.78,0:05:32.04,Default,,0,0,0,,He’s completely absorbed in the role.
+Dialogue: 0,0:05:32.04,0:05:34.01,Default,,0,0,0,,The audience loves him.
+Dialogue: 0,0:05:35.01,0:05:36.75,Default,,0,0,0,,Get a hold of yourself, Nijika.
+Dialogue: 0,0:05:37.28,0:05:38.75,Default,,0,0,0,,I should be able to do it, too.
+Dialogue: 0,0:05:39.45,0:05:42.15,Default,,0,0,0,,I’m the daughter of a star!
+Dialogue: 0,0:05:43.02,0:05:46.43,Default,,0,0,0,,I’m not Kohinata Nijika right now.
+Dialogue: 0,0:05:47.66,0:05:48.59,Default,,0,0,0,,I’m Saya!
+Dialogue: 0,0:05:51.36,0:05:55.87,Default,,0,0,0,,She’s suddenly like a real lady!
+Dialogue: 0,0:05:57.67,0:06:01.47,Default,,0,0,0,,I learned to play the violin when I was little.
+Dialogue: 0,0:06:02.14,0:06:04.18,Default,,0,0,0,,I hope I haven’t forgotten.
+Dialogue: 0,0:06:25.56,0:06:27.73,Default,,0,0,0,,How wonderful!
+Dialogue: 0,0:06:28.10,0:06:29.57,Default,,0,0,0,,She’s completely different now!
+Dialogue: 0,0:06:29.57,0:06:32.37,Default,,0,0,0,,It’s like she’s a real lady!
+Dialogue: 0,0:06:35.74,0:06:41.51,Default,,0,0,0,,Ren, I’ll go to the ends of the Earth with you and my violin.
+Dialogue: 0,0:06:42.18,0:06:45.22,Default,,0,0,0,,It’s like she’s doing it for real.
+Dialogue: 0,0:06:45.22,0:06:46.02,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:06:46.02,0:06:49.12,Default,,0,0,0,,I can see the sorrow in her face.
+Dialogue: 0,0:06:55.59,0:06:56.26,Default,,0,0,0,,Saya.
+Dialogue: 1,0:06:58.70,0:07:01.37,Sign,,0,0,0,,{\fnArnovaITC TT\shad0\c&H6A4C8B&\b1\3c&H46223E&\bord1\fs30\pos(421,453)}Touya
+Dialogue: 9,0:06:59.43,0:07:00.10,Default,,0,0,0,,No way!
+Dialogue: 9,0:07:00.70,0:07:01.37,Default,,0,0,0,,Is he really going to-
+Dialogue: 0,0:07:03.94,0:07:05.60,Default,,0,0,0,,NO!
+Dialogue: 0,0:07:08.41,0:07:10.61,Default,,0,0,0,,I-I've done it...!
+Dialogue: 0,0:07:12.28,0:07:15.21,Default,,0,0,0,,This is exactly why I like you.
+Dialogue: 1,0:07:16.65,0:07:20.59,Sign,,0,0,0,,{\fnArnovaITC TT\shad0\c&H6A4C8B&\b1\3c&H46223E&\bord1\fs30\pos(421,453)}Touya
+Dialogue: 9,0:07:17.88,0:07:18.98,Default,,0,0,0,,How wonderful!
+Dialogue: 9,0:07:19.35,0:07:20.59,Default,,0,0,0,,Touya-kun!
+Dialogue: 0,0:07:20.85,0:07:23.42,Default,,0,0,0,,This must be part of the act!
+Dialogue: 0,0:07:23.82,0:07:27.09,Default,,0,0,0,,He’s mocking me.
+Dialogue: 0,0:07:27.79,0:07:29.36,Default,,0,0,0,,He’s really good.
+Dialogue: 0,0:07:29.80,0:07:31.60,Default,,0,0,0,,He improvised instead of giving up.
+Dialogue: 0,0:07:31.93,0:07:33.27,Default,,0,0,0,,He didn’t disappoint the audience.
+Dialogue: 0,0:07:33.77,0:07:37.00,Default,,0,0,0,,I'm starting to enjoy acting!
+Dialogue: 0,0:07:40.77,0:07:41.41,Default,,0,0,0,,Nijika!
+Dialogue: 0,0:07:41.41,0:07:42.21,Default,,0,0,0,,Look out!
+Dialogue: 0,0:07:48.21,0:07:48.88,Default,,0,0,0,,Phew.
+Dialogue: 0,0:07:48.88,0:07:50.38,Default,,0,0,0,,That was close.
+Dialogue: 0,0:07:50.68,0:07:51.95,Default,,0,0,0,,Wow!
+Dialogue: 0,0:07:51.95,0:07:52.62,Default,,0,0,0,,What happened?
+Dialogue: 0,0:07:52.62,0:07:54.09,Default,,0,0,0,,Was that part of the act?
+Dialogue: 0,0:07:54.09,0:07:56.82,Default,,0,0,0,,No real lady would do something like that.
+Dialogue: 0,0:07:56.82,0:07:58.36,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:07:58.36,0:08:01.26,Default,,0,0,0,,I forgot I was supposed to be a lady!
+Dialogue: 0,0:08:01.86,0:08:03.46,Default,,0,0,0,,What’ll I do now?
+Dialogue: 0,0:08:04.20,0:08:06.37,Default,,0,0,0,,This is terrible.
+Dialogue: 0,0:08:06.83,0:08:11.77,Default,,0,0,0,,I never wanted to give away my athletics skills.
+Dialogue: 0,0:08:12.34,0:08:15.14,Default,,0,0,0,,You should’ve saved me, Ren.
+Dialogue: 0,0:08:15.54,0:08:19.71,Default,,0,0,0,,She could’ve been hurt, but she’s moving along like nothing happened.
+Dialogue: 0,0:08:20.55,0:08:23.12,Default,,0,0,0,,That’s right. I’m Saya.
+Dialogue: 0,0:08:23.62,0:08:26.95,Default,,0,0,0,,I’m doing my best for the one I love.
+Dialogue: 0,0:08:27.32,0:08:29.99,Default,,0,0,0,,I want everyone to know how I feel.
+Dialogue: 0,0:08:31.02,0:08:33.93,Default,,0,0,0,,Ren… I love you.
+Dialogue: 0,0:08:38.00,0:08:39.20,Default,,0,0,0,,Jump into my arms, Saya!
+Dialogue: 0,0:08:47.01,0:08:48.54,Default,,0,0,0,,What is this feeling?
+Dialogue: 0,0:08:48.94,0:08:49.98,Default,,0,0,0,,I’m so happy.
+Dialogue: 0,0:08:49.98,0:08:51.81,Default,,0,0,0,,This is so much fun.
+Dialogue: 0,0:08:51.81,0:08:53.95,Default,,0,0,0,,My heart’s pounding.
+Dialogue: 0,0:08:53.95,0:08:56.08,Default,,0,0,0,,I love acting!
+Dialogue: 0,0:08:56.52,0:09:00.05,Default,,0,0,0,,I never thought I could make everyone so happy with my acting!
+Dialogue: 0,0:09:00.69,0:09:03.56,Default,,0,0,0,,I understand what Mom was trying to tell me.
+Dialogue: 0,0:09:03.96,0:09:06.83,Default,,0,0,0,,I want to be an actress just like her!
+Dialogue: 0,0:09:06.83,0:09:08.99,Default,,0,0,0,,I want to do much more acting!
+Dialogue: 0,0:09:11.30,0:09:16.37,Default,,0,0,0,,We will now announce the results of the audition!
+Dialogue: 0,0:09:16.37,0:09:17.67,Default,,0,0,0,,The unanimous winner is…
+Dialogue: 0,0:09:17.67,0:09:19.67,Default,,0,0,0,,…Kohinata Nijika!
+Dialogue: 0,0:09:21.77,0:09:22.64,Default,,0,0,0,,Congratulations.
+Dialogue: 0,0:09:23.24,0:09:24.21,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:09:24.61,0:09:26.14,Default,,0,0,0,,What were you thinking!?
+Dialogue: 0,0:09:26.55,0:09:28.88,Default,,0,0,0,,How could you lie about your age like that?
+Dialogue: 0,0:09:29.38,0:09:33.02,Default,,0,0,0,,You’ve got to keep up the act, or you’ll be in big trouble!
+Dialogue: 0,0:09:33.35,0:09:36.79,Default,,0,0,0,,H-He’s right!
+Dialogue: 0,0:09:39.72,0:09:40.66,Default,,0,0,0,,Good morning!
+Dialogue: 0,0:09:41.39,0:09:43.20,Default,,0,0,0,,Good morning, Nijika!
+Dialogue: 0,0:09:43.20,0:09:45.20,Default,,0,0,0,,We saw the audition!
+Dialogue: 0,0:09:45.20,0:09:47.00,Default,,0,0,0,,Congratulations!
+Dialogue: 0,0:09:47.47,0:09:50.34,Default,,0,0,0,,I have a favor to ask, okay?
+Dialogue: 0,0:09:50.34,0:09:51.60,Default,,0,0,0,,Okay.
+Dialogue: 0,0:09:52.07,0:09:56.31,Default,,0,0,0,,We won’t tell anyone that you’re only twelve.
+Dialogue: 0,0:09:56.64,0:09:57.84,Default,,0,0,0,,We promise.
+Dialogue: 0,0:09:57.84,0:09:59.28,Default,,0,0,0,,Your secret’s safe with us!
+Dialogue: 0,0:09:59.48,0:10:00.48,Default,,0,0,0,,Everyone...
+Dialogue: 0,0:10:00.48,0:10:01.88,Default,,0,0,0,,Give it your best!
+Dialogue: 0,0:10:02.25,0:10:02.95,Default,,0,0,0,,I will!
+Dialogue: 0,0:10:06.38,0:10:06.49,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.89,222.5)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.49,0:10:06.62,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.61,199.85)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.62,0:10:06.75,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.61,185.28)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.75,0:10:06.79,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.61,199.85)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.79,0:10:06.85,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.61,199.86)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.85,0:10:06.92,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.89,222.51)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.92,0:10:06.95,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.89,222.5)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.95,0:10:06.99,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.9,222.5)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.99,0:10:07.12,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.61,199.85)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.12,0:10:07.25,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.61,185.28)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.25,0:10:07.29,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.61,199.86)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.29,0:10:07.35,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.6,199.86)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.35,0:10:07.49,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.89,222.5)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.49,0:10:07.62,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.6,199.85)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.62,0:10:07.75,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.6,185.28)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.75,0:10:07.85,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.6,199.85)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.85,0:10:07.99,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.88,222.49)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:07.99,0:10:08.02,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.6,199.85)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.02,0:10:08.05,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.6,199.84)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.05,0:10:08.12,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.59,199.84)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.12,0:10:08.25,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.59,185.27)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.25,0:10:08.29,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.59,199.85)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.29,0:10:08.35,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.59,199.84)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.35,0:10:08.45,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.87,222.49)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.45,0:10:08.49,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.87,222.48)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.49,0:10:08.62,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.59,199.84)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:08.62,0:10:08.65,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(469.59,185.26)\frz345.6\fax-0.25}KURODA Confectionery
+Dialogue: 0,0:10:06.38,0:10:06.49,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.52,294.17)\fs24}New Chocolate Product
+Dialogue: 0,0:10:06.49,0:10:06.52,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,271.51)\fs24}New Chocolate Product
+Dialogue: 0,0:10:06.52,0:10:06.62,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,271.52)\fs24}New Chocolate Product
+Dialogue: 0,0:10:06.62,0:10:06.75,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,256.95)\fs24}New Chocolate Product
+Dialogue: 0,0:10:06.75,0:10:06.85,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,271.52)\fs24}New Chocolate Product
+Dialogue: 0,0:10:06.85,0:10:06.99,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.52,294.17)\fs24}New Chocolate Product
+Dialogue: 0,0:10:06.99,0:10:07.12,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,271.52)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.12,0:10:07.25,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,256.95)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.25,0:10:07.35,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,271.52)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.35,0:10:07.45,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.51,294.17)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.45,0:10:07.49,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.51,294.16)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.49,0:10:07.62,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.23,271.51)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.62,0:10:07.75,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.22,256.94)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.75,0:10:07.85,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.22,271.52)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.85,0:10:07.95,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.51,294.16)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.95,0:10:07.99,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.51,294.15)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.99,0:10:08.12,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.22,271.51)\fs24}New Chocolate Product
+Dialogue: 0,0:10:08.12,0:10:08.25,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.22,256.94)\fs24}New Chocolate Product
+Dialogue: 0,0:10:08.25,0:10:08.35,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.22,271.51)\fs24}New Chocolate Product
+Dialogue: 0,0:10:08.35,0:10:08.39,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.5,294.16)\fs24}New Chocolate Product
+Dialogue: 0,0:10:08.39,0:10:08.49,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.5,294.15)\fs24}New Chocolate Product
+Dialogue: 0,0:10:08.49,0:10:08.62,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.21,271.51)\fs24}New Chocolate Product
+Dialogue: 0,0:10:08.62,0:10:08.65,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(423.21,256.92)\fs24}New Chocolate Product
+Dialogue: 0,0:10:07.22,0:10:08.69,Default,,0,0,0,,Congratulations, Nijika.
+Dialogue: 0,0:10:09.22,0:10:10.59,Default,,0,0,0,,You made this choice yourself.
+Dialogue: 0,0:10:11.19,0:10:12.02,Default,,0,0,0,,Give it your best.
+Dialogue: 0,0:10:12.66,0:10:14.73,Default,,0,0,0,,A company wants you in their commercial.
+Dialogue: 0,0:10:15.83,0:10:18.30,Default,,0,0,0,,Everyone wants me to succeed.
+Dialogue: 0,0:10:18.30,0:10:19.26,Default,,0,0,0,,I have to do my best!
+Dialogue: 0,0:10:21.03,0:10:22.60,Default,,0,0,0,,What a pretty rainbow!
+Dialogue: 0,0:10:24.07,0:10:27.44,Default,,0,0,0,,I’m going to shine just like that rainbow!
+Dialogue: 0,0:10:27.44,0:10:28.91,Default,,0,0,0,,I’ll make my dream come true!
+Dialogue: 0,0:10:30.01,0:10:34.01,credits,,0,0,0,,{\pos(561,349)}TL: Moho \N Edit: Webbmaster62 \N TS: Langes01x \N QC: Fuko_Ibuki \N
+Dialogue: 0,0:10:35.31,0:10:40.59,Song-Eng 1,,0,0,0,,You hide in the light because you’re scared of the dark
+Dialogue: 0,0:10:40.59,0:10:43.32,Song-Eng 1,,0,0,0,,You don’t think you can do it right now!
+Dialogue: 0,0:10:45.82,0:10:51.20,Song-Eng 1,,0,0,0,,But if not now, then when?
+Dialogue: 0,0:10:51.20,0:10:55.33,Song-Eng 1,,0,0,0,,You must have realized it, right?
+Dialogue: 0,0:10:55.33,0:10:59.64,Song-Eng 1,,0,0,0,,I don’t care if you cry. I don’t care if you’re covered in dirt.
+Dialogue: 0,0:10:59.64,0:11:05.58,Song-Eng 1,,0,0,0,,You’re perfect when you’re giving it your all.
+Dialogue: 0,0:11:05.58,0:11:11.15,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:11.15,0:11:15.85,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:15.85,0:11:18.79,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:18.79,0:11:21.43,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:21.43,0:11:23.73,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:23.73,0:11:29.10,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:29.10,0:11:34.07,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:34.07,0:11:37.08,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:37.08,0:11:39.48,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:39.48,0:11:42.88,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:44.48,0:11:45.85,Song-Eng 1,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:10:35.31,0:10:40.59,song,,0,0,0,,Yami wo osore hikari wo kakushi
+Dialogue: 0,0:10:40.59,0:10:43.32,song,,0,0,0,,Ima wa “Dame da!” to…
+Dialogue: 0,0:10:45.82,0:10:51.20,song,,0,0,0,,Ima ja na kya itsu nan da?
+Dialogue: 0,0:10:51.20,0:10:55.33,song,,0,0,0,,Hontou wa kizuiterun darou?
+Dialogue: 0,0:10:55.33,0:10:59.64,song,,0,0,0,,Naitemo ii dorokusakute ii
+Dialogue: 0,0:10:59.64,0:11:05.58,song,,0,0,0,,Kuishibaru kurai ga choudo ii
+Dialogue: 0,0:11:05.58,0:11:11.15,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:11.15,0:11:15.85,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:15.85,0:11:18.79,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:18.79,0:11:21.43,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:21.43,0:11:23.73,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:23.73,0:11:29.10,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:29.10,0:11:34.07,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:34.07,0:11:37.08,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:37.08,0:11:39.48,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:39.48,0:11:42.88,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:44.48,0:11:45.85,song,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:11:50.62,0:11:54.63,credits,,0,0,0,,{\pos(437,440.5)}Brought to you by KiteSeekers. \NNot for sale, rent or auction.
+Comment: 0,0:00:00.81,0:00:02.99,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)}Akane Public Elementary School #1
+Comment: 1,0:00:12.96,0:00:16.03,Sign,,0,0,0,,{\c&HFFFFFF&\bord1.5\blur1\3c&HFFFFFF&\an7\fnAuxinMedium\pos(246.205,197.345)\alpha&H7D&}The Latest\NDigital Camera
+Comment: 2,0:00:12.96,0:00:16.03,Sign,,0,0,0,,{\be1\c&HDB2406&\an7\fnAuxinMedium\pos(246.205,197.345)}The Latest\N{\c&H210E11&}Digital Camera
+Comment: 0,0:03:41.90,0:03:47.54,Sign,,0,0,0,,{\be2\fsp2\fs36\c&H974C93&\pos(639.786,129.947)}The Next Fujimiya Saori
+Comment: 0,0:03:41.90,0:03:47.54,Sign,,0,0,0,,{\be2\fs36\c&H974C93&\fsp24\pos(639.786,383.584)} Auditions
+Comment: 1,0:04:22.81,0:04:27.65,Sign,,0,0,0,,{\be2\c&HEAEAEA&\fs65\shad2\4a&H82&\pos(364.663,358.115)}Love Between Two Classes
+Comment: 0,0:10:06.38,0:10:08.65,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\pos(467.891,222.5)\frz345.6\fax-0.25}KURODA Confectionery
+Comment: 0,0:10:06.38,0:10:08.65,Sign,,0,0,0,,{\be1\c&H000000&\fnAuxinMedium\frz345.6\fax-0.2\pos(421.516,294.167)\fs24}New Chocolate Product
+

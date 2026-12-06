@@ -1,0 +1,293 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Linux Biolinum,33,&H00FFFFFF,&H00FFFFFF,&H002A9C25,&H001D531A,-1,0,0,0,100,100,0,0,1,2,0,2,100,100,40,1
+Style: Sign,Arial,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: song,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,8,10,10,10,1
+Style: Song-Eng,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Song-Eng 1,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: credits,Ariendezze,25,&H00FFFFFF,&H000000FF,&H00D6A22D,&H00FFEAC6,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}M
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz23.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}a
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz21.3\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}k
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz19\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz15.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}Y
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}o
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}u
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz9\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}D
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz2.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-1.7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}a
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-4.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}m
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}s
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}C
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}o
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-16\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}m
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-18.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-22\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}T
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-24\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}u
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-28\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\frz-30\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}!
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\yshad4\4a44\xshad0\blur2\pos(418,403)\clip()}Rainbow Prism Girl
+Dialogue: 0,0:00:00.01,0:00:06.00,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\xshad3.5\yshad-4\pos(418,403)\3c&HC29900&\4c&HC29900&}R{\3c&HCEA500&\4c&HCEA500&}a{\3c&HB6B135&\4c&HB6B135&}i{\xshad2.25\3c&HA1B04F&\4c&HA1B04F&}n{\3c&HB2B144&\4c&HB2B144&}b{\3c&H9EC564&\4c&H9EC564&}o{\xshad0.75\3c&H87C888&\4c&H87C888&}w {\3c&H68D19F&\4c&H68D19F&}P{\xshad-0.75\3c&H20E0E9&}r{\3c&H38C0F8&\4c&H38C0F8&}i{\3c&H56B1E1&\4c&H56B1E1&}s{\xshad-2.25\3c&H529DF7&}m {\3c&H6689F7&\4c&H6689F7&}G{\xshad-3.5\3c&H7066FF&\4c&H7066FF&}i{\3c&H7946FF&\4c&H7946FF&}r{\3c&H8438F7&\4c&H8438F7&}l
+Dialogue: 0,0:00:06.00,0:00:08.43,Sign,Title,0,0,0,,{\fad(1053,0)\fnETH\shad0\fs23\3c&H9868BE&\b1\pos(605,357)}Episode 2     The Two Prodigies
+Dialogue: 0,0:00:08.73,0:00:10.37,Default,,0,0,0,,I’m Kohinata Nijika.
+Dialogue: 0,0:00:10.97,0:00:12.90,Default,,0,0,0,,I’ve always looked up to my mom.
+Dialogue: 0,0:00:12.90,0:00:14.60,Default,,0,0,0,,I want to be an actress just like her.
+Dialogue: 0,0:00:15.17,0:00:20.48,Default,,0,0,0,,I’m going to be in a commercial for a chocolate company today.
+Dialogue: 0,0:00:17.87,0:00:21.31,Sign,,0,0,0,,{\blur1\c&H313234&\fnAuxinMedium\frz345.6\fax-0.25\pos(467.063,198.333)\fad(300,750)}KURODA Confectionery
+Dialogue: 0,0:00:17.87,0:00:21.31,Sign,,0,0,0,,{\blur1\c&H444647&\fnAuxinMedium\frz345.6\fax-0.2\fs24\pos(423.172,268.334)\fad(300,750)}New Chocolate Product
+Dialogue: 0,0:00:22.31,0:00:23.15,Default,,0,0,0,,Listen, Nijika.
+Dialogue: 0,0:00:23.98,0:00:27.12,Default,,0,0,0,,If you do well here, millions of people will know who you are.
+Dialogue: 0,0:00:27.68,0:00:30.32,Default,,0,0,0,,You might get an offer to be on a TV show.
+Dialogue: 0,0:00:30.69,0:00:31.35,Default,,0,0,0,,Good luck.
+Dialogue: 0,0:00:31.95,0:00:33.16,Default,,0,0,0,,I'll do my best.
+Dialogue: 0,0:00:33.62,0:00:37.06,Default,,0,0,0,,You didn’t have to come with me, you know.
+Dialogue: 0,0:00:37.33,0:00:39.23,Default,,0,0,0,,The President asked me to come along.
+Dialogue: 0,0:00:39.23,0:00:40.43,Default,,0,0,0,,Don’t blame me.
+Dialogue: 0,0:00:41.16,0:00:45.40,Default,,0,0,0,,You might look mature, but you’re still in elementary school.
+Dialogue: 0,0:00:45.94,0:00:46.94,Default,,0,0,0,,Touya-kun!
+Dialogue: 0,0:00:46.94,0:00:49.27,Default,,0,0,0,,I’m supposed to be sixteen!
+Dialogue: 0,0:00:49.27,0:00:50.51,Default,,0,0,0,,Don’t go blabbing to everyone about it!
+Dialogue: 0,0:00:50.51,0:00:51.61,Default,,0,0,0,,I know.
+Dialogue: 0,0:00:52.27,0:00:55.18,Default,,0,0,0,,I’m worried about the commercial.
+Dialogue: 0,0:00:55.81,0:00:59.88,Default,,0,0,0,,You did well in the audition, but still…
+Dialogue: 0,0:01:00.75,0:01:03.39,Default,,0,0,0,,Touya-kun actually praised me.
+Dialogue: 0,0:01:03.69,0:01:05.96,Default,,0,0,0,,T-That wasn’t a compliment!
+Dialogue: 0,0:01:06.52,0:01:08.29,Default,,0,0,0,,C’mon! We’re gonna be late!
+Dialogue: 0,0:01:09.16,0:01:10.06,Default,,0,0,0,,Wait!
+Dialogue: 0,0:01:10.06,0:01:11.19,Default,,0,0,0,,Touya-kun!
+Dialogue: 0,0:01:12.26,0:01:12.80,Default,,0,0,0,,Capybara-kun!
+Dialogue: 0,0:01:17.83,0:01:18.83,Default,,0,0,0,,I’m so sorry.
+Dialogue: 0,0:01:19.74,0:01:20.47,Default,,0,0,0,,Here you go.
+Dialogue: 0,0:01:21.04,0:01:22.07,Default,,0,0,0,,I know you!
+Dialogue: 0,0:01:23.27,0:01:24.84,Default,,0,0,0,,She’s that actress, Ria!
+Dialogue: 0,0:01:24.84,0:01:25.94,Default,,0,0,0,,You’re right!
+Dialogue: 0,0:01:25.94,0:01:26.91,Default,,0,0,0,,She’s so beautiful!
+Dialogue: 0,0:01:27.18,0:01:28.18,Default,,0,0,0,,Ria!
+Dialogue: 0,0:01:28.18,0:01:30.61,Default,,0,0,0,,I’m your biggest fan!
+Dialogue: 0,0:01:30.98,0:01:32.05,Default,,0,0,0,,What should I do?
+Dialogue: 0,0:01:32.05,0:01:33.92,Default,,0,0,0,,This is all because I bumped into her.
+Dialogue: 0,0:01:34.28,0:01:35.38,Default,,0,0,0,,I have to do something.
+Dialogue: 0,0:01:35.82,0:01:38.32,Default,,0,0,0,,Help me, Mom!
+Dialogue: 0,0:01:40.12,0:01:43.69,Default,,0,0,0,,I may be a delinquent, but I won’t allow any harassment.
+Dialogue: 0,0:01:44.79,0:01:45.63,Default,,0,0,0,,I know those lines.
+Dialogue: 0,0:01:45.89,0:01:49.00,Default,,0,0,0,,I’m Ijuin Aya, the Delinquent Detective!
+Dialogue: 0,0:01:51.03,0:01:53.50,Default,,0,0,0,,She reminds me of that legendary actress who passed away,
+Dialogue: 0,0:01:53.50,0:01:55.44,Default,,0,0,0,,Fujimiya Saori.
+Dialogue: 0,0:01:56.01,0:01:58.37,Default,,0,0,0,,T-The Delinquent Detective?
+Dialogue: 0,0:01:58.37,0:02:00.31,Default,,0,0,0,,That was the drama she did a long time ago.
+Dialogue: 0,0:02:00.61,0:02:02.54,Default,,0,0,0,,Are they shooting a drama here?
+Dialogue: 0,0:02:03.45,0:02:07.02,Default,,0,0,0,,Don’t embarrass me like that!
+Dialogue: 0,0:02:07.95,0:02:09.18,Default,,0,0,0,,Ow!
+Dialogue: 0,0:02:09.18,0:02:12.62,Default,,0,0,0,,Even if God forgives you, I won’t!
+Dialogue: 0,0:02:17.43,0:02:19.96,Default,,0,0,0,,I’m Ijuin Aya right now!
+Dialogue: 0,0:02:20.53,0:02:21.53,Default,,0,0,0,,Ijuin Aya!
+Dialogue: 0,0:02:21.96,0:02:23.27,Default,,0,0,0,,Stop drawing attention to yourself!
+Dialogue: 0,0:02:24.20,0:02:26.14,Default,,0,0,0,,That’s Ichinose Touya-kun!
+Dialogue: 0,0:02:26.14,0:02:27.67,Default,,0,0,0,,He’s so cool!
+Dialogue: 0,0:02:27.67,0:02:28.54,Default,,0,0,0,,Wow!
+Dialogue: 0,0:02:28.90,0:02:30.91,Default,,0,0,0,,They must be shooting a drama here!
+Dialogue: 0,0:02:30.91,0:02:32.17,Default,,0,0,0,,We're going.
+Dialogue: 0,0:02:32.17,0:02:33.01,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:02:33.01,0:02:34.48,Default,,0,0,0,,You too.
+Dialogue: 0,0:02:34.48,0:02:36.41,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:02:41.95,0:02:45.52,Default,,0,0,0,,I hope we managed to fool everyone.
+Dialogue: 0,0:02:46.12,0:02:48.42,Default,,0,0,0,,I didn’t know what to do.
+Dialogue: 0,0:02:48.42,0:02:49.99,Default,,0,0,0,,It was kinda fun, though.
+Dialogue: 0,0:02:51.86,0:02:52.96,Default,,0,0,0,,I guess.
+Dialogue: 0,0:02:54.16,0:02:57.17,Default,,0,0,0,,Your natural smile is better than your TV smile.
+Dialogue: 0,0:02:58.57,0:03:00.84,Default,,0,0,0,,I’ve got work to do.
+Dialogue: 0,0:03:03.44,0:03:04.07,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:03:04.67,0:03:05.81,Default,,0,0,0,,We should get going too.
+Dialogue: 0,0:03:05.81,0:03:07.04,Default,,0,0,0,,R-Right.
+Dialogue: 0,0:03:10.88,0:03:13.12,Default,,0,0,0,,They’re shooting the commercial here?
+Dialogue: 0,0:03:13.12,0:03:15.05,Default,,0,0,0,,Come on, introduce yourself.
+Dialogue: 0,0:03:15.05,0:03:16.09,Default,,0,0,0,,R-Right.
+Dialogue: 0,0:03:16.35,0:03:17.85,Default,,0,0,0,,G-Good afternoon.
+Dialogue: 0,0:03:18.59,0:03:19.29,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:03:19.59,0:03:21.39,Default,,0,0,0,,It’s still early.
+Dialogue: 0,0:03:21.39,0:03:23.56,Default,,0,0,0,,Tell them who you are.
+Dialogue: 0,0:03:24.23,0:03:25.03,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:03:25.36,0:03:26.86,Default,,0,0,0,,Good morning!
+Dialogue: 0,0:03:26.86,0:03:28.23,Default,,0,0,0,,I’m Kohinata Nijika.
+Dialogue: 0,0:03:28.56,0:03:30.00,Default,,0,0,0,,It’s a pleasure to be here.
+Dialogue: 0,0:03:30.27,0:03:32.40,Default,,0,0,0,,So you’re Kohinata Nijika-kun.
+Dialogue: 0,0:03:32.40,0:03:33.24,Default,,0,0,0,,It’s good to meet you.
+Dialogue: 0,0:03:33.64,0:03:36.31,Default,,0,0,0,,You must be that famous actor-
+Dialogue: 0,0:03:36.31,0:03:37.54,Default,,0,0,0,,I’m Ichinose Touya.
+Dialogue: 0,0:03:38.07,0:03:40.58,Default,,0,0,0,,She’s a new actress at my company.
+Dialogue: 0,0:03:40.94,0:03:43.88,Default,,0,0,0,,C’mon, Nijika. Get changed into your costume.
+Dialogue: 0,0:03:43.88,0:03:45.05,Default,,0,0,0,,R-Right!
+Dialogue: 0,0:03:53.19,0:03:55.46,Default,,0,0,0,,Sorry I took so long!
+Dialogue: 0,0:03:56.59,0:03:57.96,Default,,0,0,0,,She’s so cute!
+Dialogue: 0,0:03:57.96,0:03:59.46,Default,,0,0,0,,It looks perfect on her.
+Dialogue: 0,0:04:01.70,0:04:02.90,Default,,0,0,0,,Good morning.
+Dialogue: 0,0:04:03.33,0:04:06.07,Default,,0,0,0,,It’s a pleasure to be here.
+Dialogue: 0,0:04:06.07,0:04:07.57,Default,,0,0,0,,She’s so beautiful!
+Dialogue: 0,0:04:07.57,0:04:09.00,Default,,0,0,0,,She’s so radiant!
+Dialogue: 0,0:04:09.34,0:04:11.94,Default,,0,0,0,,W-What’s Ria-san doing here!?
+Dialogue: 0,0:04:12.21,0:04:13.74,Default,,0,0,0,,Didn’t you hear?
+Dialogue: 0,0:04:13.74,0:04:17.28,Default,,0,0,0,,She’s your co-star for the commercial.
+Dialogue: 0,0:04:17.28,0:04:18.68,Default,,0,0,0,,My co-star!?
+Dialogue: 0,0:04:19.18,0:04:21.35,Default,,0,0,0,,No one told me anything about this!
+Dialogue: 0,0:04:21.35,0:04:21.95,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:04:22.32,0:04:24.95,Default,,0,0,0,,Ria-san’s been acting since she was five.
+Dialogue: 0,0:04:25.62,0:04:28.22,Default,,0,0,0,,She’s very talented and has won countless awards.
+Dialogue: 0,0:04:28.22,0:04:31.53,Default,,0,0,0,,She’s sixteen, and the most popular idol in Japan right now.
+Dialogue: 0,0:04:32.29,0:04:35.16,Default,,0,0,0,,This is a huge chance for you.
+Dialogue: 0,0:04:36.00,0:04:37.13,Default,,0,0,0,,You’re right.
+Dialogue: 0,0:04:37.13,0:04:38.13,Default,,0,0,0,,Go on, Nijika.
+Dialogue: 0,0:04:38.13,0:04:39.40,Default,,0,0,0,,Introduce yourself.
+Dialogue: 0,0:04:39.40,0:04:40.60,Default,,0,0,0,,R-Right.
+Dialogue: 0,0:04:41.24,0:04:42.17,Default,,0,0,0,,Ria-san.
+Dialogue: 0,0:04:42.17,0:04:43.97,Default,,0,0,0,,I’m glad you weren’t hurt earlier today.
+Dialogue: 0,0:04:44.41,0:04:46.44,Default,,0,0,0,,I look forward to working with you.
+Dialogue: 0,0:04:48.88,0:04:50.41,Default,,0,0,0,,H-Huh?
+Dialogue: 0,0:04:50.41,0:04:52.31,Default,,0,0,0,,Why’d she ignore me like that?
+Dialogue: 0,0:04:52.82,0:04:53.55,Default,,0,0,0,,Listen.
+Dialogue: 0,0:04:53.55,0:04:54.25,Default,,0,0,0,,Yes?
+Dialogue: 0,0:04:54.75,0:04:59.76,Default,,0,0,0,,You passed the Fujimiya Saori audition, didn’t you?
+Dialogue: 0,0:04:59.76,0:05:01.46,Default,,0,0,0,,Oh, yes, that’s right.
+Dialogue: 0,0:05:01.92,0:05:04.53,Default,,0,0,0,,Is that why you pretended to be the Delinquent Detective?
+Dialogue: 0,0:05:04.89,0:05:10.70,Default,,0,0,0,,Well, actually my mom played...
+Dialogue: 0,0:05:10.70,0:05:13.20,Default,,0,0,0,,Erm, I mean, my mom was a huge fan of Fujimiya Saori.
+Dialogue: 0,0:05:13.47,0:05:14.20,Default,,0,0,0,,I see.
+Dialogue: 0,0:05:14.77,0:05:18.71,Default,,0,0,0,,I’ve always loved that show.
+Dialogue: 0,0:05:19.98,0:05:23.41,Default,,0,0,0,,I’ve always admired her noble and passionate acting.
+Dialogue: 0,0:05:23.78,0:05:25.51,Default,,0,0,0,,That’s why I’m an actress now.
+Dialogue: 0,0:05:26.38,0:05:29.08,Default,,0,0,0,,I won’t let you upstage me.
+Dialogue: 0,0:05:29.55,0:05:35.69,Default,,0,0,0,,If you mess up here, I’ll never acknowledge you as the next Fujimiya Saori.
+Dialogue: 0,0:05:37.03,0:05:42.10,Default,,0,0,0,,W-Well, let me explain today’s schedule.
+Dialogue: 0,0:05:42.70,0:05:45.37,Default,,0,0,0,,I have a suggestion, Director.
+Dialogue: 0,0:05:46.50,0:05:49.57,Default,,0,0,0,,Why don’t we ad-lib the commercial?
+Dialogue: 0,0:05:50.94,0:05:53.38,Default,,0,0,0,,Well, but… Ria-kun.
+Dialogue: 0,0:05:53.38,0:05:57.25,Default,,0,0,0,,I think that will result in a better commercial.
+Dialogue: 0,0:05:57.25,0:05:58.65,Default,,0,0,0,,At least let us give it a try.
+Dialogue: 0,0:05:59.58,0:06:02.12,Default,,0,0,0,,Well, if you insist.
+Dialogue: 0,0:06:02.12,0:06:03.35,Default,,0,0,0,,Thank you so much!
+Dialogue: 0,0:06:04.02,0:06:07.09,Default,,0,0,0,,The main point of the commercial is the friendship between two angels.
+Dialogue: 0,0:06:08.79,0:06:11.26,Default,,0,0,0,,The friendship between two angels…
+Dialogue: 0,0:06:11.99,0:06:14.80,Default,,0,0,0,,Please start the shooting now, Director.
+Dialogue: 0,0:06:15.93,0:06:17.70,Default,,0,0,0,,NO WAY!
+Dialogue: 0,0:06:18.07,0:06:19.43,Default,,0,0,0,,Touya-kun!
+Dialogue: 0,0:06:19.43,0:06:22.10,Default,,0,0,0,,She wants to challenge you, face-to-face.
+Dialogue: 0,0:06:22.47,0:06:23.87,Default,,0,0,0,,You’ll have to overcome this on your own.
+Dialogue: 0,0:06:29.75,0:06:30.95,Default,,0,0,0,,Action!
+Dialogue: 0,0:06:34.65,0:06:36.82,Default,,0,0,0,,I don’t even know how to begin.
+Dialogue: 0,0:06:37.32,0:06:39.52,Default,,0,0,0,,Ria-san’s testing me.
+Dialogue: 0,0:06:40.69,0:06:41.29,Default,,0,0,0,,Fine.
+Dialogue: 0,0:06:44.49,0:06:47.30,Default,,0,0,0,,There’s a delicious chocolate forest over there!
+Dialogue: 0,0:06:47.63,0:06:48.43,Default,,0,0,0,,Won’t you come with me?
+Dialogue: 0,0:06:48.73,0:06:49.63,Default,,0,0,0,,I see.
+Dialogue: 0,0:06:50.10,0:06:52.87,Default,,0,0,0,,They’re angels, so it makes sense to pretend they’re in a fantasy world.
+Dialogue: 0,0:06:53.20,0:06:54.07,Default,,0,0,0,,Good.
+Dialogue: 0,0:06:54.07,0:06:58.77,Default,,0,0,0,,Now we can eat chocolate in the forest like best friends!
+Dialogue: 0,0:07:01.11,0:07:05.05,Default,,0,0,0,,Why do you have to drag me everywhere with you?
+Dialogue: 0,0:07:06.92,0:07:09.48,Default,,0,0,0,,This is all so sudden.
+Dialogue: 0,0:07:09.48,0:07:12.12,Default,,0,0,0,,You look like an elementary school girl!
+Dialogue: 0,0:07:12.42,0:07:14.82,Default,,0,0,0,,I don’t like kids like you.
+Dialogue: 0,0:07:14.82,0:07:17.33,Default,,0,0,0,,What’s she up to now?
+Dialogue: 0,0:07:17.33,0:07:19.53,Default,,0,0,0,,She really makes me mad!
+Dialogue: 0,0:07:20.30,0:07:24.23,Default,,0,0,0,,I don’t like how indirect you are!
+Dialogue: 0,0:07:24.70,0:07:28.50,Default,,0,0,0,,If you don’t like me, just come out and say it!
+Dialogue: 0,0:07:28.84,0:07:29.77,Default,,0,0,0,,I don’t hate you.
+Dialogue: 0,0:07:29.77,0:07:31.94,Default,,0,0,0,,I just don’t like being around you.
+Dialogue: 0,0:07:32.31,0:07:33.98,Default,,0,0,0,,This is turning into a catfight.
+Dialogue: 0,0:07:39.61,0:07:43.59,Default,,0,0,0,,Did she provoke me into an argument on purpose?
+Dialogue: 0,0:07:43.92,0:07:46.96,Default,,0,0,0,,Is this how she wanted to test me?
+Dialogue: 0,0:07:47.69,0:07:49.96,Default,,0,0,0,,This is a way to show our friendship through acting.
+Dialogue: 0,0:07:50.39,0:07:51.93,Default,,0,0,0,,It’s not a real argument.
+Dialogue: 0,0:07:52.76,0:07:54.96,Default,,0,0,0,,I have to get through this!
+Dialogue: 0,0:08:02.37,0:08:03.44,Default,,0,0,0,,Wow!
+Dialogue: 0,0:08:03.44,0:08:06.07,Default,,0,0,0,,It’s like she’s actually flying!
+Dialogue: 0,0:08:07.78,0:08:10.08,Default,,0,0,0,,She’s like a real angel!
+Dialogue: 0,0:08:10.85,0:08:13.42,Default,,0,0,0,,I’m an angel right now.
+Dialogue: 0,0:08:13.95,0:08:16.25,Default,,0,0,0,,I want to be Ria’s friend.
+Dialogue: 0,0:08:17.99,0:08:19.69,Default,,0,0,0,,I know how you feel.
+Dialogue: 0,0:08:20.09,0:08:23.66,Default,,0,0,0,,I know how beautiful your smile can be.
+Dialogue: 0,0:08:24.16,0:08:27.10,Default,,0,0,0,,I love it when you smile.
+Dialogue: 0,0:08:28.50,0:08:31.63,Default,,0,0,0,,We might not get along all the time,
+Dialogue: 0,0:08:32.40,0:08:34.87,Default,,0,0,0,,but I hope we can be friends forever!
+Dialogue: 0,0:08:35.97,0:08:40.21,Default,,0,0,0,,I love how earnest you are!
+Dialogue: 0,0:08:45.11,0:08:46.35,Default,,0,0,0,,R-Really!?
+Dialogue: 0,0:08:47.02,0:08:50.02,Default,,0,0,0,,U-Um, I…
+Dialogue: 0,0:08:50.02,0:08:52.25,Default,,0,0,0,,Let’s have some chocolate and make up.
+Dialogue: 0,0:08:52.62,0:08:53.69,Default,,0,0,0,,With chocolate?
+Dialogue: 0,0:08:53.99,0:08:56.29,Default,,0,0,0,,You love sweets, don’t you?
+Dialogue: 0,0:08:57.53,0:09:01.63,Default,,0,0,0,,All girls love chocolate sweets!
+Dialogue: 0,0:09:02.93,0:09:03.93,Default,,0,0,0,,Have one.
+Dialogue: 0,0:09:04.47,0:09:05.33,Default,,0,0,0,,All right.
+Dialogue: 0,0:09:09.64,0:09:12.51,Default,,0,0,0,,They’re like real angels.
+Dialogue: 0,0:09:13.41,0:09:14.68,Default,,0,0,0,,Cut!
+Dialogue: 0,0:09:15.04,0:09:17.11,Default,,0,0,0,,You were both wonderful!
+Dialogue: 0,0:09:17.11,0:09:18.48,Default,,0,0,0,,We’ll use this footage for our commercial!
+Dialogue: 0,0:09:21.58,0:09:24.12,Default,,0,0,0,,You did very well.
+Dialogue: 0,0:09:24.12,0:09:26.66,Default,,0,0,0,,I provoked you into an argument, and you turned it into an opportunity for friendship.
+Dialogue: 0,0:09:27.49,0:09:32.53,Default,,0,0,0,,When you flew like an angel, the mood completely changed.
+Dialogue: 0,0:09:33.50,0:09:37.13,Default,,0,0,0,,I just kinda jumped on my own.
+Dialogue: 0,0:09:38.10,0:09:44.04,Default,,0,0,0,,That proves you have real talent as an actress.
+Dialogue: 0,0:09:44.64,0:09:45.74,Default,,0,0,0,,Talent?
+Dialogue: 0,0:09:45.74,0:09:46.54,Default,,0,0,0,,Me?
+Dialogue: 0,0:09:46.81,0:09:53.65,Default,,0,0,0,,Nijika, we’ll be competing against each other to see who deserves to be the next Fujimiya Saori.
+Dialogue: 0,0:09:54.85,0:09:58.12,Default,,0,0,0,,I acknowledge you as my one and only rival.
+Dialogue: 0,0:09:59.05,0:10:01.29,Default,,0,0,0,,I hope we’ll be able to compete on even footing soon.
+Dialogue: 0,0:10:07.20,0:10:09.23,Default,,0,0,0,,We’re friends!
+Dialogue: 0,0:10:09.23,0:10:10.53,Default,,0,0,0,,I like you too.
+Dialogue: 0,0:10:10.53,0:10:14.64,Default,,0,0,0,,Wow! They’re playing that commercial here, too!
+Dialogue: 0,0:10:14.64,0:10:18.21,Default,,0,0,0,,The Angel’s Chocolate, Sugar Kiss, is now on sale!
+Dialogue: 0,0:10:18.57,0:10:20.11,Default,,0,0,0,,Who is she?
+Dialogue: 0,0:10:20.11,0:10:22.08,Default,,0,0,0,,She’s just as cute as Ria!
+Dialogue: 0,0:10:22.71,0:10:25.61,Default,,0,0,0,,No one knows who I am.
+Dialogue: 0,0:10:26.18,0:10:30.02,Default,,0,0,0,,That’s why I have to work even harder now!
+Dialogue: 0,0:00:00.01,0:00:00.01,Default,,0,0,0,,{Ending Song}
+Dialogue: 0,0:00:00.01,0:00:06.00,Default,,0,0,0,,Japanese Romaji
+Dialogue: 0,0:10:35.16,0:10:40.60,song,,0,0,0,,Yami wo osore hikari wo kakushi
+Dialogue: 0,0:10:40.60,0:10:43.33,song,,0,0,0,,Ima wa “Dame da!” to…
+Dialogue: 0,0:10:45.83,0:10:51.21,song,,0,0,0,,Ima ja na kya itsu nan da?
+Dialogue: 0,0:10:51.21,0:10:55.34,song,,0,0,0,,Hontou wa kizuiterun darou?
+Dialogue: 0,0:10:55.34,0:10:59.65,song,,0,0,0,,Naitemo ii dorokusakute ii
+Dialogue: 0,0:10:59.65,0:11:05.59,song,,0,0,0,,Kuishibaru kurai ga choudo ii
+Dialogue: 0,0:11:05.59,0:11:11.16,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:11.16,0:11:15.86,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:15.86,0:11:18.80,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:18.80,0:11:21.44,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:21.44,0:11:23.74,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:23.74,0:11:29.11,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:29.11,0:11:34.05,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:34.05,0:11:37.09,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:37.09,0:11:39.49,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:39.49,0:11:42.89,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:44.49,0:11:45.86,song,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:10:35.16,0:10:40.60,Song-Eng 1,,0,0,0,,You hide in the light because you’re scared of the dark.
+Dialogue: 0,0:10:40.60,0:10:43.33,Song-Eng 1,,0,0,0,,You don’t think you can do it right now!
+Dialogue: 0,0:10:45.83,0:10:51.21,Song-Eng 1,,0,0,0,,But if not now, then when?
+Dialogue: 0,0:10:51.21,0:10:55.34,Song-Eng 1,,0,0,0,,You must have realized it, right?
+Dialogue: 0,0:10:55.34,0:10:59.65,Song-Eng 1,,0,0,0,,I don’t care if you cry. I don’t care if you’re covered in dirt.
+Dialogue: 0,0:10:59.65,0:11:05.59,Song-Eng 1,,0,0,0,,You’re perfect when you’re giving it your all.
+Dialogue: 0,0:11:05.59,0:11:11.16,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:11.16,0:11:15.86,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:15.86,0:11:18.80,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:18.80,0:11:21.44,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:21.44,0:11:23.74,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:23.74,0:11:29.11,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:29.11,0:11:34.05,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:34.05,0:11:37.09,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:37.09,0:11:39.49,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:39.49,0:11:42.89,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:44.49,0:11:45.86,Song-Eng 1,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:10:30.02,0:10:34.02,credits,,0,0,0,,{\pos(561,349)}TL: Moho \N Edit: Webbmaster62 \N TS: Langes01x \N QC: Fuko_Ibuki
+Dialogue: 0,0:11:50.63,0:11:54.64,credits,,0,0,0,,{\pos(434,444)}Brought to you by KiteSeekers. \NNot for sale, rent or auction.
+

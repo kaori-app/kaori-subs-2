@@ -1,0 +1,267 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Linux Biolinum,33,&H00FFFFFF,&H00FFFFFF,&H002A9C25,&H001D531A,-1,0,0,0,100,100,0,0,1,2,0,2,100,100,40,1
+Style: Sign,Ariendezze,30,&H00FFFFFF,&H000000FF,&H00000000,&HCB000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: song,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,8,10,10,10,1
+Style: Song-Eng,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Song-Eng 1,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: credits,Ariendezze,25,&H00FFFFFF,&H000000FF,&H00D6A22D,&H00FFEAC6,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}M
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz23.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}a
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz21.3\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}k
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz19\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz15.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}Y
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}o
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}u
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz9\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}D
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz2.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-1.7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}a
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-4.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}m
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}s
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}C
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}o
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-16\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}m
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-18.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-22\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}T
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-24\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}u
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-28\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\frz-30\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}!
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\yshad4\4a44\xshad0\blur2\pos(418,403)}Rainbow Prism Girl
+Dialogue: 0,0:00:00.02,0:00:06.01,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\xshad3.5\yshad-4\pos(418,403)\3c&HC29900&\4c&HC29900&}R{\3c&HCEA500&\4c&HCEA500&}a{\3c&HB6B135&\4c&HB6B135&}i{\xshad2.25\3c&HA1B04F&\4c&HA1B04F&}n{\3c&HB2B144&\4c&HB2B144&}b{\3c&H9EC564&\4c&H9EC564&}o{\xshad0.75\3c&H87C888&\4c&H87C888&}w {\3c&H68D19F&\4c&H68D19F&}P{\xshad-0.75\3c&H20E0E9&}r{\3c&H38C0F8&\4c&H38C0F8&}i{\3c&H56B1E1&\4c&H56B1E1&}s{\xshad-2.25\3c&H529DF7&}m {\3c&H6689F7&\4c&H6689F7&}G{\xshad-3.5\3c&H7066FF&\4c&H7066FF&}i{\3c&H7946FF&\4c&H7946FF&}r{\3c&H8438F7&\4c&H8438F7&}l
+Dialogue: 0,0:00:21.22,0:00:27.26,Default,,0,0,0,,{\an8}The talented young actress Ria and the promising rookie actress
+Dialogue: 0,0:00:27.26,0:00:30.93,Default,,0,0,0,,{\an8}Kohinata Nijika will be duking it out for this year’s Diamond Prism Award!
+Dialogue: 0,0:00:25.22,0:00:30.23,Sign,Title,0,0,0,,{\bord2\fad(1053,1014)\fnETH\shad0\fs23\3c&H9868BE&\b1\pos(500,372)}Episode 4              Rainbow Prism Girl!!
+Dialogue: 0,0:00:30.93,0:00:33.03,Default,,0,0,0,,{\an8}Who will come out on top?
+Dialogue: 0,0:00:33.40,0:00:36.00,Default,,0,0,0,,Ria and Nijika are finally going head-to-head.
+Dialogue: 0,0:00:36.60,0:00:42.91,Default,,0,0,0,,This is the award that my mother, Fujimiya Saori, wanted to win more than anything.
+Dialogue: 0,0:00:43.74,0:00:44.94,Default,,0,0,0,,I want to win it, too.
+Dialogue: 0,0:00:46.31,0:00:48.71,Default,,0,0,0,,Are you watching me, Mom?
+Dialogue: 0,0:00:50.62,0:00:53.69,Default,,0,0,0,,When my mom was in the hospital, I promised to make her dream come true for her.
+Dialogue: 0,0:00:54.39,0:00:56.76,Default,,0,0,0,,I’ve trained so hard for this day.
+Dialogue: 0,0:00:59.09,0:01:02.53,Default,,0,0,0,,I’m Ijuin Aya, the Delinquent Detective!
+Dialogue: 0,0:01:02.53,0:01:04.16,Default,,0,0,0,,Very good, Nijika!
+Dialogue: 0,0:01:04.16,0:01:05.73,Default,,0,0,0,,You’re better than me!
+Dialogue: 0,0:01:06.83,0:01:08.70,Default,,0,0,0,,You’re much better than me, Mom.
+Dialogue: 0,0:01:09.10,0:01:10.80,Default,,0,0,0,,You’re a wonderful actress.
+Dialogue: 0,0:01:11.17,0:01:12.77,Default,,0,0,0,,Actresses are incredible.
+Dialogue: 0,0:01:12.77,0:01:13.91,Default,,0,0,0,,That’s right.
+Dialogue: 0,0:01:13.91,0:01:17.64,Default,,0,0,0,,Actresses can move the hearts of the entire audiences with their acting.
+Dialogue: 0,0:01:17.64,0:01:20.41,Default,,0,0,0,,It’s a wonderful profession.
+Dialogue: 0,0:01:21.15,0:01:23.08,Default,,0,0,0,,I’m gonna be an actress, too!
+Dialogue: 0,0:01:23.08,0:01:25.68,Default,,0,0,0,,When I grow up, I’m gonna be an actress!
+Dialogue: 0,0:01:26.72,0:01:32.12,Default,,0,0,0,,When I get better, we can perform together!
+Dialogue: 0,0:01:35.39,0:01:37.10,Default,,0,0,0,,Yeah! It’s a promise!
+Dialogue: 0,0:01:37.10,0:01:41.47,Default,,0,0,0,,I’ll get better and work as an actress again.
+Dialogue: 0,0:01:42.74,0:01:43.94,Default,,0,0,0,,But…
+Dialogue: 0,0:01:46.14,0:01:49.11,Default,,0,0,0,,Mom promised she’d be here.
+Dialogue: 0,0:01:50.78,0:01:51.81,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:01:51.81,0:01:52.68,Default,,0,0,0,,Dad.
+Dialogue: 0,0:01:52.68,0:01:53.55,Default,,0,0,0,,Where’s Mom?
+Dialogue: 0,0:01:53.91,0:01:56.82,Default,,0,0,0,,The doctors wouldn’t give her permisison to leave the hospital.
+Dialogue: 0,0:01:57.15,0:01:58.65,Default,,0,0,0,,I’m the lead actress.
+Dialogue: 0,0:01:58.65,0:02:00.32,Default,,0,0,0,,I really wanted her to see me.
+Dialogue: 0,0:02:03.36,0:02:09.16,Sign,,0,0,0,,{\fad(0,745)\bord1\fs25\3c&HFFFFFF&\shad0\blur1\t(17,751,\c&HC2DFEE&\3c&H588AA4&)\t(751,5055,\c&HDBE7EF&\3c&HB9B0BD&)\fnArtificeSSK\frx6\fry12\frz352.7\move(472,128,472,-4,17,5789)}Takoyaki
+Dialogue: 0,0:02:04.39,0:02:08.29,Default,,0,0,0,,Mom promised she’d go to festivals with me
+Dialogue: 0,0:02:08.29,0:02:11.10,Default,,0,0,0,,and see me perform on sports day.
+Dialogue: 0,0:02:08.43,0:02:12.77,Sign,,0,0,0,,{\blur1\fad(752,0)\fnBirdie\b0\shad0\bord0\c&H88868B&\t(3288,4323,\c&HFFFFFF&)\pos(424,333)\fry340\fs24}K{\fry346}o{\fry352}h{\fry358}i{\fry362}n{\fry368}a{\fry374}t{\fry380}a
+Dialogue: 0,0:02:14.67,0:02:17.10,Default,,0,0,0,,Wow! You’re going on a school trip?
+Dialogue: 0,0:02:17.47,0:02:20.97,Default,,0,0,0,,I’ll ask the doctors to let me go with you.
+Dialogue: 0,0:02:20.97,0:02:22.04,Default,,0,0,0,,Liar.
+Dialogue: 0,0:02:22.94,0:02:23.88,Default,,0,0,0,,Nijika?
+Dialogue: 0,0:02:23.88,0:02:26.21,Default,,0,0,0,,You never come to see me at school!
+Dialogue: 0,0:02:26.55,0:02:28.81,Default,,0,0,0,,You always break your promises!
+Dialogue: 0,0:02:29.18,0:02:33.92,Default,,0,0,0,,We’ll never be able to perform together if you don’t get better!
+Dialogue: 0,0:02:34.69,0:02:35.62,Default,,0,0,0,,Nijika!
+Dialogue: 0,0:02:35.62,0:02:39.46,Sign,,0,0,0,,{\blur1\fnBangle\b1\bord0\xshad-1\yshad-1\fs28\c&H535354&\move(533.01,290.61,532.95,3.71,22,3826)\4c&H000000&\4a&H29&}Examination Room
+Dialogue: 0,0:02:42.06,0:02:43.76,Default,,0,0,0,,What’s wrong, Nijika?
+Dialogue: 0,0:02:44.03,0:02:46.50,Default,,0,0,0,,I said such terrible things to Mom.
+Dialogue: 0,0:02:47.70,0:02:50.44,Default,,0,0,0,,Let’s go apologize to her.
+Dialogue: 0,0:02:53.64,0:02:54.57,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:02:56.01,0:02:58.44,Default,,0,0,0,,I’m sorry, Mom.
+Dialogue: 0,0:03:00.01,0:03:02.25,Default,,0,0,0,,I’m sorry too.
+Dialogue: 0,0:03:02.25,0:03:05.45,Default,,0,0,0,,I’m sorry I couldn’t keep my promises to you.
+Dialogue: 0,0:03:07.52,0:03:09.42,Default,,0,0,0,,Something smells good.
+Dialogue: 0,0:03:12.73,0:03:14.63,Default,,0,0,0,,What pretty flowers!
+Dialogue: 0,0:03:14.63,0:03:16.93,Default,,0,0,0,,These are anemones.
+Dialogue: 0,0:03:17.40,0:03:21.23,Default,,0,0,0,,I gave them to your mother when I asked her to marry me.
+Dialogue: 0,0:03:21.87,0:03:23.94,Default,,0,0,0,,It means “true love” in the language of flowers.
+Dialogue: 0,0:03:23.94,0:03:25.67,Default,,0,0,0,,I remember it like it was yesterday.
+Dialogue: 0,0:03:29.04,0:03:30.31,Default,,0,0,0,,Listen, Nijika.
+Dialogue: 0,0:03:30.31,0:03:34.15,Default,,0,0,0,,Why don’t we go on a picnic next Sunday, just the two of us?
+Dialogue: 0,0:03:34.58,0:03:37.18,Default,,0,0,0,,It’s the least I can do to make things up to you.
+Dialogue: 0,0:03:38.65,0:03:39.35,Default,,0,0,0,,Okay!
+Dialogue: 0,0:03:43.02,0:03:45.99,Default,,0,0,0,,Wow! This field is huge!
+Dialogue: 0,0:03:50.33,0:03:51.13,Default,,0,0,0,,Mom!
+Dialogue: 0,0:03:51.66,0:03:54.30,Default,,0,0,0,,This is the first trip we’ve been on together since you went to the hospital!
+Dialogue: 0,0:03:55.87,0:03:56.74,Default,,0,0,0,,Mom?
+Dialogue: 0,0:03:56.74,0:03:57.80,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:03:59.74,0:04:02.34,Default,,0,0,0,,You fell for it, Nijika!
+Dialogue: 0,0:04:02.34,0:04:04.78,Default,,0,0,0,,I’m perfectly healthy!
+Dialogue: 0,0:04:04.78,0:04:06.04,Default,,0,0,0,,Oh, good.
+Dialogue: 0,0:04:06.04,0:04:08.21,Default,,0,0,0,,She’s all better now.
+Dialogue: 0,0:04:09.41,0:04:12.75,Default,,0,0,0,,Let’s go over there, Mom!
+Dialogue: 0,0:04:13.72,0:04:14.99,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:04:16.09,0:04:17.16,Default,,0,0,0,,Please, God…
+Dialogue: 0,0:04:17.62,0:04:20.16,Default,,0,0,0,,Just give me a little more time…
+Dialogue: 0,0:04:21.09,0:04:23.13,Default,,0,0,0,,Dad told me later.
+Dialogue: 0,0:04:23.50,0:04:25.53,Default,,0,0,0,,Mom was…
+Dialogue: 0,0:04:25.53,0:04:29.30,Default,,0,0,0,,I hope Nijika and Saori are having fun.
+Dialogue: 0,0:04:29.97,0:04:32.24,Default,,0,0,0,,I’m so lonely.
+Dialogue: 0,0:04:32.24,0:04:34.41,Default,,0,0,0,,Are you sure about this, Kohinata-san?
+Dialogue: 0,0:04:35.44,0:04:39.38,Default,,0,0,0,,The doctor gave your wife special permission to leave the hospital today,
+Dialogue: 0,0:04:39.38,0:04:43.55,Default,,0,0,0,,but it’s not good for her health.
+Dialogue: 0,0:04:44.32,0:04:46.19,Default,,0,0,0,,She’ll die sooner if she doesn’t look after herself.
+Dialogue: 0,0:04:46.92,0:04:53.19,Default,,0,0,0,,I wanted to grant her first and last selfish request.
+Dialogue: 0,0:04:53.86,0:04:56.73,Default,,0,0,0,,I wanted them to spend some time together.
+Dialogue: 0,0:04:57.90,0:05:00.17,Default,,0,0,0,,This might be their last chance.
+Dialogue: 0,0:05:05.84,0:05:07.04,Default,,0,0,0,,I made lunch for you!
+Dialogue: 0,0:05:07.34,0:05:09.27,Default,,0,0,0,,I put my heart and soul into it!
+Dialogue: 0,0:05:09.61,0:05:10.98,Default,,0,0,0,,Lunch…
+Dialogue: 0,0:05:15.65,0:05:18.48,Default,,0,0,0,,This doesn’t taste edible.
+Dialogue: 0,0:05:19.69,0:05:20.75,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:05:20.75,0:05:23.49,Default,,0,0,0,,I’m a terrible cook.
+Dialogue: 0,0:05:23.89,0:05:24.62,Default,,0,0,0,,Still…
+Dialogue: 0,0:05:25.82,0:05:27.73,Default,,0,0,0,,You made all this for me!
+Dialogue: 0,0:05:28.06,0:05:29.86,Default,,0,0,0,,I’m so happy!
+Dialogue: 0,0:05:35.07,0:05:36.94,Default,,0,0,0,,Thank you, Nijika.
+Dialogue: 0,0:05:38.47,0:05:40.17,Default,,0,0,0,,I can’t find any.
+Dialogue: 0,0:05:40.17,0:05:42.71,Default,,0,0,0,,What are you looking for?
+Dialogue: 0,0:05:42.71,0:05:49.68,Default,,0,0,0,,I’m looking for an anemone, like the one Dad gave you.
+Dialogue: 0,0:05:51.02,0:05:55.75,Default,,0,0,0,,Nijika, anemones don’t bloom this time of year.
+Dialogue: 0,0:05:55.75,0:05:58.16,Default,,0,0,0,,I want to give it to you as a present!
+Dialogue: 0,0:06:01.29,0:06:02.33,Default,,0,0,0,,Okay!
+Dialogue: 0,0:06:02.33,0:06:03.90,Default,,0,0,0,,I’ll help you look.
+Dialogue: 0,0:06:03.90,0:06:05.50,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:06:09.57,0:06:12.00,Default,,0,0,0,,There aren’t any around here.
+Dialogue: 0,0:06:12.00,0:06:13.44,Default,,0,0,0,,Look, Nijika!
+Dialogue: 0,0:06:13.71,0:06:15.51,Default,,0,0,0,,I found some!
+Dialogue: 0,0:06:15.87,0:06:17.64,Default,,0,0,0,,There are plenty over there!
+Dialogue: 0,0:06:18.24,0:06:19.34,Default,,0,0,0,,Where?
+Dialogue: 0,0:06:21.11,0:06:21.68,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:21.68,0:06:24.65,Default,,0,0,0,,There aren’t any here, Mom.
+Dialogue: 0,0:06:24.65,0:06:26.29,Default,,0,0,0,,There’s nothing but grass here.
+Dialogue: 0,0:06:31.89,0:06:33.93,Default,,0,0,0,,Doesn’t it smell nice?
+Dialogue: 0,0:06:33.93,0:06:36.36,Default,,0,0,0,,But there aren’t any flowers here.
+Dialogue: 0,0:06:42.94,0:06:45.17,Default,,0,0,0,,I saw a flower!
+Dialogue: 0,0:06:45.17,0:06:46.61,Default,,0,0,0,,You’re incredible, Mom!
+Dialogue: 0,0:06:46.97,0:06:49.54,Default,,0,0,0,,I had no idea actresses could do things like that!
+Dialogue: 0,0:06:49.54,0:06:51.68,Default,,0,0,0,,Didn’t I tell you, Nijika?
+Dialogue: 0,0:06:52.04,0:06:56.35,Default,,0,0,0,,Actresses can make people happy with their performances.
+Dialogue: 0,0:06:57.95,0:07:02.79,Default,,0,0,0,,I want to become an actress and perform with you!
+Dialogue: 0,0:07:03.46,0:07:06.49,Default,,0,0,0,,You’re gonna get better soon, right?
+Dialogue: 0,0:07:09.13,0:07:09.90,Default,,0,0,0,,That’s right!
+Dialogue: 0,0:07:09.90,0:07:11.93,Default,,0,0,0,,I’ll be fine in no time!
+Dialogue: 0,0:07:11.93,0:07:13.03,Default,,0,0,0,,Okay!
+Dialogue: 0,0:07:13.03,0:07:15.33,Default,,0,0,0,,I’m gonna be an actress just like you!
+Dialogue: 0,0:07:16.37,0:07:17.27,Default,,0,0,0,,Nijika!
+Dialogue: 0,0:07:17.27,0:07:19.47,Default,,0,0,0,,Look out! The hill’s steep over there!
+Dialogue: 0,0:07:22.67,0:07:23.84,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:07:24.11,0:07:25.91,Default,,0,0,0,,Are you okay, Nijika?
+Dialogue: 0,0:07:25.91,0:07:27.55,Default,,0,0,0,,I’m just fine.
+Dialogue: 0,0:07:28.91,0:07:29.58,Default,,0,0,0,,This can’t be real.
+Dialogue: 0,0:07:30.68,0:07:31.98,Default,,0,0,0,,I know this smell.
+Dialogue: 0,0:07:38.42,0:07:39.83,Default,,0,0,0,,Anemones!
+Dialogue: 0,0:07:39.83,0:07:41.46,Default,,0,0,0,,There’s so many of them!
+Dialogue: 0,0:07:41.46,0:07:42.19,Default,,0,0,0,,This can’t be real.
+Dialogue: 0,0:07:42.83,0:07:46.37,Default,,0,0,0,,How could they bloom out of season?
+Dialogue: 0,0:07:46.37,0:07:48.80,Default,,0,0,0,,It’s like a miracle.
+Dialogue: 0,0:07:48.80,0:07:50.94,Default,,0,0,0,,This is for you, Mom.
+Dialogue: 0,0:07:51.44,0:07:55.01,Default,,0,0,0,,Get better soon so we can perform together!
+Dialogue: 0,0:07:57.11,0:07:58.04,Default,,0,0,0,,Oh, God!
+Dialogue: 0,0:07:58.44,0:08:00.65,Default,,0,0,0,,What’s wrong, Mom?
+Dialogue: 0,0:08:01.31,0:08:02.15,Default,,0,0,0,,Nijika?
+Dialogue: 0,0:08:02.15,0:08:03.08,Default,,0,0,0,,Yes?
+Dialogue: 0,0:08:03.08,0:08:05.35,Default,,0,0,0,,You’ve got your whole life ahead of you.
+Dialogue: 0,0:08:05.75,0:08:07.49,Default,,0,0,0,,You’ll be faced with many challenges.
+Dialogue: 0,0:08:08.12,0:08:12.22,Default,,0,0,0,,There will be times when you won’t know what to do.
+Dialogue: 0,0:08:13.29,0:08:18.40,Default,,0,0,0,,Never forget this, as long as you have a strong will, you can make any miracle happen.
+Dialogue: 0,0:08:19.16,0:08:21.07,Default,,0,0,0,,Your dreams will come true.
+Dialogue: 0,0:08:21.93,0:08:23.94,Default,,0,0,0,,Are you crying, Mom?
+Dialogue: 0,0:08:24.57,0:08:25.87,Default,,0,0,0,,Are you in pain?
+Dialogue: 0,0:08:26.24,0:08:28.31,Default,,0,0,0,,I’m fine, Nijika.
+Dialogue: 0,0:08:28.71,0:08:33.01,Default,,0,0,0,,I promise I’ll perform with you.
+Dialogue: 0,0:08:33.41,0:08:37.05,Default,,0,0,0,,I’ll always be right there with you.
+Dialogue: 0,0:08:40.02,0:08:40.52,Default,,0,0,0,,Mom…
+Dialogue: 0,0:08:41.69,0:08:43.56,Default,,0,0,0,,I’ll make a miracle happen.
+Dialogue: 0,0:08:43.96,0:08:45.99,Default,,0,0,0,,I’ll make my dream come true.
+Dialogue: 0,0:08:46.59,0:08:49.26,Default,,0,0,0,,Saori retired when she was only sixteen.
+Dialogue: 0,0:08:49.26,0:08:51.53,Default,,0,0,0,,That’s why she couldn’t win the Diamond Prism Show.
+Dialogue: 0,0:08:52.30,0:08:56.50,Default,,0,0,0,,Countless actresses have worked hard to win this award.
+Dialogue: 0,0:08:57.94,0:08:58.64,Default,,0,0,0,,Nijika.
+Dialogue: 0,0:08:59.10,0:09:03.08,Default,,0,0,0,,Can you surpass your mother, Fujimiya Saori?
+Dialogue: 0,0:09:04.18,0:09:07.91,Default,,0,0,0,,Who will win this award?
+Dialogue: 0,0:09:08.78,0:09:11.05,Default,,0,0,0,,The results are in!
+Dialogue: 0,0:09:12.38,0:09:16.22,Default,,0,0,0,,The winner of this year’s Diamond Tiara…
+Dialogue: 0,0:09:16.22,0:09:17.96,Default,,0,0,0,,This year’s No. 1 actress is…
+Dialogue: 0,0:09:30.97,0:09:32.30,Default,,0,0,0,,See you later!
+Dialogue: 0,0:09:32.30,0:09:34.87,Default,,0,0,0,,Take care, Nijika!
+Dialogue: 0,0:09:35.47,0:09:36.91,Default,,0,0,0,,Oh, Nijika.
+Dialogue: 0,0:09:37.21,0:09:40.35,Default,,0,0,0,,Your drama starts shooting at 6pm tonight.
+Dialogue: 0,0:09:40.35,0:09:41.21,Default,,0,0,0,,Okay!
+Dialogue: 0,0:09:41.65,0:09:45.02,Default,,0,0,0,,Have you memorized your lines?
+Dialogue: 0,0:09:45.52,0:09:47.35,Default,,0,0,0,,You’ll be performing with me.
+Dialogue: 0,0:09:47.35,0:09:48.79,Default,,0,0,0,,Don’t make me look bad.
+Dialogue: 0,0:09:48.79,0:09:50.32,Default,,0,0,0,,I’ve got them memorized perfectly!
+Dialogue: 0,0:09:50.66,0:09:52.46,Default,,0,0,0,,See you later!
+Dialogue: 0,0:09:53.79,0:09:55.56,Default,,0,0,0,,Don’t panic and fall down on your way to school!
+Dialogue: 0,0:09:55.56,0:09:57.23,Default,,0,0,0,,I’ll be fine!
+Dialogue: 0,0:09:58.56,0:09:59.93,Default,,0,0,0,,Good grief.
+Dialogue: 0,0:09:59.93,0:10:02.23,Default,,0,0,0,,She’s still a kid.
+Dialogue: 0,0:10:02.50,0:10:04.34,Default,,0,0,0,,No I’m not!
+Dialogue: 0,0:10:04.34,0:10:06.20,Default,,0,0,0,,I’ll see you at the studio.
+Dialogue: 0,0:10:07.44,0:10:09.24,Default,,0,0,0,,I’m still worried about her.
+Dialogue: 0,0:10:09.61,0:10:13.38,Default,,0,0,0,,I know she’ll be just as good as-
+Dialogue: 0,0:10:13.38,0:10:16.92,Default,,0,0,0,,No, she’ll be even better than Fujimiya Saori-san.
+Dialogue: 0,0:10:18.12,0:10:18.75,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:10:19.82,0:10:21.39,Sign,,0,0,0,,{\fnBirdie\b1\shad0\bord4\blur1\fs70\c&H3E41A1&\3c&HF6BFF6&\an1\fsp13\pos(264,415)}Nijika’s\N\N\N\N\N\N Room
+Dialogue: 0,0:10:35.17,0:10:40.61,song,,0,0,0,,Yami wo osore hikari wo kakushi
+Dialogue: 0,0:10:40.61,0:10:43.34,song,,0,0,0,,Ima wa “Dame da!” to…
+Dialogue: 0,0:10:45.84,0:10:51.22,song,,0,0,0,,Ima ja na kya itsu nan da?
+Dialogue: 0,0:10:51.22,0:10:55.35,song,,0,0,0,,Hontou wa kizuiterun darou?
+Dialogue: 0,0:10:55.35,0:10:59.66,song,,0,0,0,,Naitemo ii dorokusakute ii
+Dialogue: 0,0:10:59.66,0:11:05.60,song,,0,0,0,,Kuishibaru kurai ga choudo ii
+Dialogue: 0,0:11:05.60,0:11:11.17,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:11.17,0:11:15.87,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:15.87,0:11:18.81,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:18.81,0:11:21.45,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:21.45,0:11:23.75,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:23.75,0:11:29.12,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:29.12,0:11:34.06,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:34.06,0:11:37.10,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:37.10,0:11:39.50,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:39.50,0:11:42.90,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:44.50,0:11:45.87,song,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:10:35.17,0:10:40.61,Song-Eng 1,,0,0,0,,You hide in the light because you’re scared of the dark.
+Dialogue: 0,0:10:40.61,0:10:43.34,Song-Eng 1,,0,0,0,,You don’t think you can do it right now!
+Dialogue: 0,0:10:45.84,0:10:51.22,Song-Eng 1,,0,0,0,,But if not now, then when?
+Dialogue: 0,0:10:51.22,0:10:55.35,Song-Eng 1,,0,0,0,,You must have realized it, right?
+Dialogue: 0,0:10:55.35,0:10:59.66,Song-Eng 1,,0,0,0,,I don’t care if you cry. I don’t care if you’re covered in dirt.
+Dialogue: 0,0:10:59.66,0:11:05.60,Song-Eng 1,,0,0,0,,You’re perfect when you’re giving it your all.
+Dialogue: 0,0:11:05.60,0:11:11.17,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:11.17,0:11:15.87,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:15.87,0:11:18.81,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:18.81,0:11:21.45,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:21.45,0:11:23.75,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:23.75,0:11:29.12,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:29.12,0:11:34.06,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:34.06,0:11:37.10,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:37.10,0:11:39.50,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:39.50,0:11:42.90,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:44.50,0:11:45.87,Song-Eng 1,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:10:30.03,0:10:34.03,credits,,0,0,0,,{\pos(561,349)}TL: Moho \N Edit: Webbmaster62 \N TS: Langes01x \N QC: Fuko_Ibuki
+Dialogue: 0,0:11:50.64,0:11:54.65,credits,,0,0,0,,{\pos(434,444)}Brought to you by KiteSeekers. \NNot for sale, rent or auction.
+

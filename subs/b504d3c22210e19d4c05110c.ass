@@ -1,0 +1,1650 @@
+[Script Info]
+Title: Magical Suite Prism Nana - ep2 (Vol 2)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Nunito ExtraBold,52,&H00FFFFFF,&H000000FF,&H00201018,&H96000000,0,0,0,0,100,100,0,0,1,2.8,1.2,2,110,110,36,1
+Style: Song,Kalam,46,&H00FFF2E0,&H000000FF,&H00803818,&H96000000,-1,0,0,0,100,100,0,0,1,2.6,1,8,110,110,24,1
+Style: Alt,Nunito ExtraBold,42,&H00F0FFFF,&H000000FF,&H00402810,&H96000000,0,0,0,0,100,100,0,0,1,2.5,1,8,110,110,24,1
+Style: TLNote,Nunito SemiBold,32,&H00DFFFFF,&H000000FF,&H00202020,&H96000000,0,-1,0,0,100,100,0,0,1,2.2,0.5,8,110,110,26,1
+Style: Sign,Nunito ExtraBold,40,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,2.4,0,5,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:43.72,0:00:45.70,Default,Mako,0,0,0,,The world is slippery.
+Dialogue: 1,0:00:48.31,0:00:50.59,Default,Mako,0,0,0,,See-through, just like a ghost...
+Dialogue: 1,0:00:51.10,0:00:53.03,Default,Mako,0,0,0,,And my body, like a marshmallow...
+Dialogue: 1,0:00:53.44,0:00:56.50,Default,Mako,0,0,0,,...feels floaty, floaty, floaty.
+Dialogue: 1,0:01:12.67,0:01:15.26,Default,Mako,0,0,0,,The world I can see is always pure white.
+Dialogue: 0,0:01:13.18,0:01:14.45,Sign,ep2-b01-01,0,0,0,,{\an2\pos(475,224)\fnNunito ExtraBold\fs30\b0\i0\c&HFFFFFF&\3c&H38307A&\bord2.5\shad0\blur0.5}Nanagou Library\NBus Stop
+Dialogue: 1,0:01:15.79,0:01:17.29,Default,Mako,0,0,0,,White as white can be.
+Dialogue: 1,0:01:20.30,0:01:21.79,Default,Mako,0,0,0,,The clothes I wear...
+Dialogue: 1,0:01:22.37,0:01:23.79,Default,Mako,0,0,0,,...have no color.
+Dialogue: 1,0:01:24.66,0:01:27.11,Default,Mako,0,0,0,,I can't tell traffic light colors, either.
+Dialogue: 1,0:01:31.87,0:01:33.50,Default,Mako,0,0,0,,A transparent person.
+Dialogue: 1,0:01:47.72,0:01:48.69,Default,Mako,0,0,0,,This sigh...
+Dialogue: 1,0:01:49.29,0:01:50.71,Default,Mako,0,0,0,,The sky after the rain...
+Dialogue: 1,0:01:50.96,0:01:52.03,Default,Mako,0,0,0,,How many is that now?
+Dialogue: 1,0:02:07.01,0:02:08.40,Default,Mako,0,0,0,,I'm a clumsy...
+Dialogue: 1,0:02:08.76,0:02:09.71,Default,Mako,0,0,0,,...slowpoke turtle.
+Dialogue: 0,0:02:09.71,0:02:11.44,Sign,ep2-b01-03,0,0,0,,{\an8\pos(380,120)\fnLato\fs44\b1\i0\c&H4A4A4A&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Infirmary
+Dialogue: 0,0:02:09.71,0:02:11.44,Sign,ep2-b01-04,0,0,0,,{\an5\pos(1040,127)\fnMali SemiBold\fs50\b0\i0\c&H7C60E8&\3c&HFFFFFF&\bord2.5\shad0\blur0.5\frz35.5}Health News
+Dialogue: 0,0:02:09.71,0:02:11.44,Sign,ep2-b01-05,0,0,0,,{\an2\pos(335,568)\fnKalam\fs36\b1\i0\c&HFFFFFF&\3c&H3A3A3A&\bord2.5\shad0\blur0.5\frz10}Knock quietly!
+Dialogue: 1,0:02:12.10,0:02:13.63,Default,Nurse,0,0,0,,Take your medicine properly.
+Dialogue: 1,0:02:14.12,0:02:15.07,Default,Mako,0,0,0,,Yes...
+Dialogue: 1,0:02:15.07,0:02:16.35,Default,Nurse,0,0,0,,See you.
+Dialogue: 0,0:02:18.85,0:02:20.45,Sign,ep2-b01-02,0,0,0,,{\an2\pos(475,224)\fnNunito ExtraBold\fs30\b0\i0\c&HFFFFFF&\3c&H38307A&\bord2.5\shad0\blur0.5}Nanagou Library\NBus Stop
+Dialogue: 1,0:02:19.78,0:02:21.68,Default,Mako,0,0,0,,I can't keep up with everyone...
+Dialogue: 1,0:02:24.95,0:02:28.86,Default,Mako,0,0,0,,I long for the dusk, and the sunlit places dazzle me...
+Dialogue: 1,0:02:31.94,0:02:33.43,Default,Mako,0,0,0,,Today, too, I'm a little...
+Dialogue: 1,0:02:33.43,0:02:34.76,Default,Mako,0,0,0,,...in despair.
+Dialogue: 1,0:02:42.83,0:02:43.83,Default,Mako,0,0,0,,But...
+Dialogue: 1,0:02:42.90,0:02:48.77,Song,Song,0,0,0,,Go on, take a big, deep breath
+Dialogue: 1,0:02:44.40,0:02:45.71,Default,Mako,0,0,0,,But...
+Dialogue: 1,0:02:48.23,0:02:52.72,Default,Mako,0,0,0,,Even someone like me had a little dream and a little hope.
+Dialogue: 1,0:02:49.12,0:02:54.22,Song,Song,0,0,0,,You don't have to believe
+Dialogue: 1,0:02:54.54,0:02:59.22,Song,Song,0,0,0,,You don't have to doubt
+Dialogue: 1,0:02:59.83,0:03:05.23,Song,Song,0,0,0,,Let's sing a song, for our dreams (and for hope, too)
+Dialogue: 1,0:03:05.56,0:03:11.29,Song,Song,0,0,0,,Go on, take a big, deep breath (stretch up tall, go on)
+Dialogue: 1,0:03:05.89,0:03:08.63,Default,Mako,0,0,0,,The same song as always. The song I love.
+Dialogue: 1,0:03:09.50,0:03:11.99,Default,Mako,0,0,0,,Someday, I want to sing it with them.
+Dialogue: 1,0:03:11.29,0:03:17.02,Song,Song,0,0,0,,Look beyond the clouds (don't hang your head):
+Dialogue: 1,0:03:12.60,0:03:14.76,Default,Mako,0,0,0,,My senpai are my goal.
+Dialogue: 1,0:03:17.02,0:03:22.75,Song,Song,0,0,0,,it's always blue sky there (come on, let's look at the sky)
+Dialogue: 1,0:03:17.67,0:03:19.19,Default,Mako,0,0,0,,Someday, together...
+Dialogue: 1,0:03:22.75,0:03:28.48,Song,Song,0,0,0,,Grab a whole lot of what you love (love and courage)
+Dialogue: 1,0:03:23.88,0:03:29.21,Default,Mako,0,0,0,,M-m-m-m-m-my... dream is...
+Dialogue: 1,0:03:28.48,0:03:34.21,Song,Song,0,0,0,,and squeeze it tight, come on (hug them close, come on)
+Dialogue: 1,0:03:29.21,0:03:30.41,Default,Riino,0,0,0,,Fooound you...
+Dialogue: 1,0:03:33.74,0:03:35.00,Default,Riino,0,0,0,,Goood!
+Dialogue: 1,0:03:34.21,0:03:39.60,Song,Song,0,0,0,,Come on, let's play (in a great big voice)
+Dialogue: 1,0:03:35.71,0:03:37.63,Default,Riino,0,0,0,,Nice heart-catch!
+Dialogue: 1,0:03:39.93,0:03:43.46,Song,?,0,0,0,,a melody (hum along)
+Dialogue: 1,0:03:52.06,0:03:52.84,Default,Riino,0,0,0,,Sparkle.
+Dialogue: 1,0:03:53.13,0:03:55.41,Default,Mako,0,0,0,,Huh? U-Um, I, uh...
+Dialogue: 1,0:04:00.68,0:04:02.49,Default,Riino,0,0,0,,The name of your hope?
+Dialogue: 1,0:04:03.49,0:04:04.62,Default,Riino,0,0,0,,Now!
+Dialogue: 1,0:04:04.62,0:04:09.03,Default,Riino,0,0,0,,Right here... fly!
+Dialogue: 0,0:04:10.69,0:04:15.47,Sign,ep2-sign-01,0,0,0,,{\an8\pos(640,498)\fnZen Maru Gothic\fs36\b1\i0\c&HD6A3F7&\3c&H842AB0&\bord1\shad0\blur1\fad(2350,0)}Starry Sky Chapter
+Dialogue: 1,0:04:15.47,0:04:20.37,Song,Song (OP),0,0,0,,"They can meet only once in 365 days"—
+Dialogue: 0,0:04:15.57,0:04:20.50,Sign,ep2-b01-06,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(420,500)}Original Work: PRISM NANA PROJECT
+Dialogue: 1,0:04:20.37,0:04:26.69,Song,Song (OP),0,0,0,,and yet even today, their love has never stopped—
+Dialogue: 0,0:04:21.07,0:04:25.11,Sign,ep2-b01-07,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Original Character Design: Kantoku
+Dialogue: 0,0:04:26.48,0:04:30.51,Sign,ep2-b01-08,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Character Design: Iwamoto Rina
+Dialogue: 1,0:04:26.69,0:04:31.20,Song,Song (OP),0,0,0,,just thinking of it, I couldn't stand still,
+Dialogue: 1,0:04:31.20,0:04:37.20,Song,Song (OP),0,0,0,,and I ran out barefoot
+Dialogue: 0,0:04:31.51,0:04:35.52,Sign,ep2-b01-09,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Screenplay: Numata Seiya
+Dialogue: 0,0:04:37.52,0:04:41.52,Sign,ep2-b01-10,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Animation Director: Iwamoto Rina
+Dialogue: 1,0:04:38.01,0:04:41.36,Song,Song (OP),0,0,0,,Spread across the night sky,
+Dialogue: 1,0:04:41.36,0:04:47.70,Song,Song (OP),0,0,0,,in that twinkling, too vast and yet so small,
+Dialogue: 0,0:04:42.49,0:04:47.50,Sign,ep2-b01-11,0,0,0,,{\an8\pos(823,345)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Art Design: Tanaka Rei, Hayasaka Satsuki\NDesign Works: Kyun Lab.
+Dialogue: 0,0:04:48.53,0:04:53.57,Sign,ep2-b02-01,0,0,0,,{\an8\pos(790,372)\fnNunito ExtraBold\fs28\b0\i0\c&H5F5F5F&\3c&HFFFFFF&\bord3\shad0\blur0.6\fad(220,400)}Art Director: Mochizuki Takuma (Studio Tulip)\NColor Design: Takaya Tomoe\NColor Coordination: Iwamoto Rina
+Dialogue: 1,0:04:49.05,0:04:53.61,Song,Song (OP),0,0,0,,the dream drawn there now
+Dialogue: 1,0:04:53.61,0:05:02.02,Song,Song (OP),0,0,0,,starts to spin a story that's mine alone
+Dialogue: 0,0:04:54.54,0:04:59.54,Sign,ep2-b02-02,0,0,0,,{\an8\pos(812,362)\fnNunito ExtraBold\fs28\b0\i0\c&H5F5F5F&\3c&HFFFFFF&\bord3\shad0\blur0.6\fad(220,400)}Director of Photography: Matsui Shinya (Chiptune)\NEditing: Numata Seiya, Hon'ami Jin
+Dialogue: 0,0:05:01.58,0:05:08.55,Sign,ep2-b02-03,0,0,0,,{\an8\pos(825,388)\fnNunito ExtraBold\fs28\b0\i0\c&H5F5F5F&\3c&HFFFFFF&\bord3\shad0\blur0.6\fad(250,400)}Opening Theme: "Hoshizora Connection"\NLyrics, Composition, Arrangement: Mukai Kenji\NVocals: Daisy×Daisy
+Dialogue: 1,0:05:02.02,0:05:04.78,Song,Song (OP),0,0,0,,So far that even starlight grows faint,
+Dialogue: 1,0:05:04.78,0:05:07.56,Song,Song (OP),0,0,0,,even this far, far distance,
+Dialogue: 1,0:05:07.56,0:05:10.28,Song,Song (OP),0,0,0,,and tears of nothing but "I want to see you,"
+Dialogue: 0,0:05:09.59,0:05:16.56,Sign,ep2-b02-04,0,0,0,,{\an8\pos(825,392)\fnNunito ExtraBold\fs28\b0\i0\c&H5F5F5F&\3c&HFFFFFF&\bord3\shad0\blur0.6\fad(250,400)}Sound Director: Numata Seiya\NSound Producer: Enomoto Hiroki\NSound Director (Music): Mukai Kenji\NMusic Production: EPX
+Dialogue: 1,0:05:10.28,0:05:14.34,Song,Song (OP),0,0,0,,even those, in unbelievable amounts—
+Dialogue: 1,0:05:14.34,0:05:18.12,Song,Song (OP),0,0,0,,all of it is the one and only
+Dialogue: 0,0:05:17.59,0:05:23.57,Sign,ep2-b02-05,0,0,0,,{\an8\pos(800,374)\fnNunito ExtraBold\fs28\b0\i0\c&H5F5F5F&\3c&HFFFFFF&\bord3\shad0\blur0.6\fad(250,400)}Cast\NWashioka Itaru: Mimori Suzuko\NAsagi Asuka: Imai Asami\NOribe Kotone: Kitamura Eri
+Dialogue: 1,0:05:18.12,0:05:23.97,Song,Song (OP),0,0,0,,Tanabata story of you and me
+Dialogue: 1,0:05:23.97,0:05:26.73,Song,Song (OP),0,0,0,,I want it to be a really fun one
+Dialogue: 0,0:05:24.57,0:05:30.57,Sign,ep2-b02-06,0,0,0,,{\an8\pos(820,377)\fnNunito ExtraBold\fs28\b0\i0\c&H5F5F5F&\3c&HFFFFFF&\bord3\shad0\blur0.6\fad(250,400)}Cast\NHiiragi Mako: Anzai Chika\NHoesaki Riino: Nanjou Yoshino\NHina: Daisy×Daisy
+Dialogue: 1,0:05:26.73,0:05:29.53,Song,Song (OP),0,0,0,,But it can have its sad parts too
+Dialogue: 1,0:05:29.53,0:05:32.23,Song,Song (OP),0,0,0,,Let's draw all kinds of constellations,
+Dialogue: 0,0:05:31.47,0:05:36.61,Sign,ep2-b03-01,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Planning: Kubota Mitsutoshi
+Dialogue: 1,0:05:32.23,0:05:36.21,Song,Song (OP),0,0,0,,so many that we run out of stars
+Dialogue: 1,0:05:36.21,0:05:45.91,Song,Song (OP),0,0,0,,Let's tie together more memories than the myth,
+Dialogue: 0,0:05:37.55,0:05:42.55,Sign,ep2-b03-02,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Producer: Satou Keiichi
+Dialogue: 0,0:05:43.55,0:05:48.62,Sign,ep2-b03-03,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Animation Producer: Okada Yasuhiro
+Dialogue: 1,0:05:45.91,0:05:50.66,Song,Song (OP),0,0,0,,linking our two stars
+Dialogue: 0,0:05:50.06,0:05:56.07,Sign,ep2-b03-04,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Director: Numata Seiya
+Dialogue: 0,0:05:57.07,0:06:02.07,Sign,ep2-b03-05,0,0,0,,{\an8\pos(823,290)\fnZen Maru Gothic\fs28\b1\i0\c&H6A6A6A&\3c&HFFFFFF&\bord2\shad0\blur0.5\fad(400,600)}Animation Production: Shaft
+Dialogue: 0,0:06:19.19,0:06:21.19,Sign,ep2-b03-06,0,0,0,,{\an4\pos(912,100)\fnLato\fs30\b1\i0\c&HE7F1F6&\3c&H16243B&\bord2.5\shad0\blur0.5}Notice of\NExtracurricular\NActivities
+Dialogue: 0,0:06:19.19,0:06:21.19,Sign,ep2-b03-07,0,0,0,,{\an4\pos(940,335)\fnLato\fs24\b1\i0\c&HE7F1F6&\3c&H16243B&\bord2.5\shad0\blur0.5}Details\NDate: June 13,\N5th & 6th periods
+Dialogue: 0,0:06:26.46,0:06:27.70,Sign,ep2-b03-08,0,0,0,,{\an5\pos(640,568)\fnKalam\fs72\b1\i0\c&HCCE6F3&\3c&H121A2B&\bord3\shad0\blur0.5}Choir Club
+Dialogue: 1,0:06:30.59,0:06:31.58,Default,Itaru,0,0,0,,Password?
+Dialogue: 1,0:06:31.58,0:06:34.33,Default,Mako,0,0,0,,Huh? U-Um, I, uh...
+Dialogue: 1,0:06:34.33,0:06:35.33,Default,Kotone,0,0,0,,Wild Rose!
+Dialogue: 1,0:06:34.33,0:06:40.33,TLNote,TL note,0,0,0,,TL note: Nobara (Wild Rose): Goethe's Heidenroeslein, a staple of Japanese school choirs.
+Dialogue: 1,0:06:37.74,0:06:39.41,Default,Kotone,0,0,0,,Good morniiing!
+Dialogue: 1,0:06:39.41,0:06:40.11,Default,Itaru,0,0,0,,You scum!
+Dialogue: 1,0:06:41.00,0:06:42.30,Default,Itaru,0,0,0,,You're rebels, aren't you!
+Dialogue: 0,0:06:42.35,0:06:44.35,Sign,ep2-b03-09,0,0,0,,{\an8\pos(1130,181)\fnNunito ExtraBold\fs22\b0\i0\c&H356F2F&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Club Activity\NRegulations
+Dialogue: 0,0:06:42.35,0:06:45.21,Sign,ep2-b03-11,0,0,0,,{\an5\pos(932,188)\fnNunito ExtraBold\fs22\b0\i0\c&H4A4A4A&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Class\NNewspaper
+Dialogue: 0,0:06:42.35,0:06:47.95,Sign,ep2-b03-12,0,0,0,,{\an5\pos(725,572)\fnNunito ExtraBold\fs22\b0\i0\c&HFFFFFF&\3c&H282A2E&\bord2.5\shad0\blur0.5}Non-burnable
+Dialogue: 0,0:06:42.35,0:06:46.72,Sign,ep2-b03-13,0,0,0,,{\an5\pos(860,572)\fnNunito ExtraBold\fs22\b0\i0\c&HFFFFFF&\3c&H282A2E&\bord2.5\shad0\blur0.5}Burnable
+Dialogue: 1,0:06:42.80,0:06:43.86,Default,Kotone,0,0,0,,Let's see...
+Dialogue: 1,0:06:43.86,0:06:45.96,Default,Kotone,0,0,0,,Call me... the Masked One. Hah!
+Dialogue: 1,0:06:46.43,0:06:48.21,Default,Itaru,0,0,0,,Never give up!
+Dialogue: 1,0:06:48.21,0:06:49.99,Default,Kotone,0,0,0,,Live long and prosper!
+Dialogue: 0,0:06:48.75,0:06:58.13,Sign,ep2-fix-02,0,0,0,,{\an5\pos(860,572)\fnNunito ExtraBold\fs22\b0\i0\c&HFFFFFF&\3c&H282A2E&\bord2.5\shad0\blur0.5}Burnable
+Dialogue: 0,0:06:49.62,0:06:58.13,Sign,ep2-fix-01,0,0,0,,{\an5\pos(725,572)\fnNunito ExtraBold\fs22\b0\i0\c&HFFFFFF&\3c&H282A2E&\bord2.5\shad0\blur0.5}Non-burnable
+Dialogue: 1,0:06:50.28,0:06:51.68,Default,Itaru,0,0,0,,Wrooong!
+Dialogue: 0,0:06:50.85,0:06:58.13,Sign,ep2-b03-10,0,0,0,,{\an8\pos(1132,181)\fnNunito ExtraBold\fs22\b0\i0\c&H356F2F&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Club Activity\NRegulations
+Dialogue: 1,0:06:56.26,0:06:59.51,Default,Itaru,0,0,0,,Ooh!? Asukacchi, what's thaaat?
+Dialogue: 1,0:06:59.91,0:07:01.77,Default,Itaru,0,0,0,,Thanks for the fooood!
+Dialogue: 1,0:07:01.77,0:07:02.85,Default,Asuka,0,0,0,,Help yourselves.
+Dialogue: 1,0:07:02.85,0:07:05.26,Default,Kotone,0,0,0,,Deluxe!
+Dialogue: 1,0:07:07.03,0:07:09.13,Default,Mako,0,0,0,,U-Um, I, uh...
+Dialogue: 1,0:07:09.13,0:07:10.33,Default,Asuka,0,0,0,,Oh?
+Dialogue: 1,0:07:10.33,0:07:11.56,Default,Asuka,0,0,0,,Oh my, my, my...
+Dialogue: 1,0:07:12.08,0:07:14.34,Default,Asuka,0,0,0,,Oh, I know! Tanzaku-chan!
+Dialogue: 1,0:07:12.08,0:07:16.38,TLNote,TL note,0,0,0,,TL note: Tanzaku: paper strips for Tanabata wishes.
+Dialogue: 1,0:07:14.84,0:07:16.07,Default,Kotone,0,0,0,,Tiny!
+Dialogue: 1,0:07:16.07,0:07:17.07,Default,Itaru,0,0,0,,A year below us?
+Dialogue: 1,0:07:17.74,0:07:18.74,Default,Mako,0,0,0,,Yes...
+Dialogue: 1,0:07:19.15,0:07:22.22,Default,Itaru,0,0,0,,Washioka Itaru! Aiming for space!
+Dialogue: 1,0:07:22.22,0:07:25.33,Default,Asuka,0,0,0,,Asagi Asuka. I'm searching for myself.
+Dialogue: 1,0:07:25.33,0:07:27.72,Default,Kotone,0,0,0,,Oribe Kotone. Rebellious phase!
+Dialogue: 1,0:07:28.27,0:07:31.53,Default,Mako,0,0,0,,U-Um... well, I... uh... I-I...
+Dialogue: 1,0:07:31.53,0:07:35.53,Default,Mako,0,0,0,,H-H-Hii...
+Dialogue: 1,0:07:35.53,0:07:40.63,Default,Mako,0,0,0,,Hi... hi... h-hiho... hi...
+Dialogue: 1,0:07:40.63,0:07:42.41,Default,Mako,0,0,0,,Hiiragi Mako!
+Dialogue: 1,0:07:45.98,0:07:48.75,Default,Mako,0,0,0,,U-U-Um, I, uh...
+Dialogue: 1,0:07:49.15,0:07:50.15,Default,Kotone,0,0,0,,Mako-Mako?
+Dialogue: 1,0:07:50.15,0:07:51.23,Default,Asuka,0,0,0,,Makorin?
+Dialogue: 1,0:07:51.23,0:07:52.56,Default,Itaru,0,0,0,,Makocchan, right?
+Dialogue: 1,0:07:53.40,0:07:54.99,Default,Riino,0,0,0,,Makomi. It's decided.
+Dialogue: 1,0:07:55.72,0:07:56.72,Default,Mako,0,0,0,,Mi?
+Dialogue: 1,0:07:57.84,0:07:59.25,Default,Riino,0,0,0,,President's orders.
+Dialogue: 0,0:07:59.12,0:08:00.46,Sign,ep2-b03-14,0,0,0,,{\an8\pos(780,250)\fnNunito ExtraBold\fs26\b0\i0\c&H356F2F&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Club Activity\NRegulations
+Dialogue: 0,0:07:59.12,0:08:00.66,Sign,ep2-b03-16,0,0,0,,{\an5\pos(548,185)\fnNunito ExtraBold\fs24\b0\i0\c&H4A4A4A&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Class Newspaper
+Dialogue: 0,0:07:59.12,0:08:06.63,Sign,ep2-fix-12,0,0,0,,{\an5\pos(358,101)\fnKalam\fs22\b1\i0\c&H7A7A7A&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Life... with a smile...
+Dialogue: 1,0:07:59.63,0:08:01.33,Default,Itaru,0,0,0,,No fair, Nocchon!
+Dialogue: 0,0:08:01.06,0:08:06.63,Sign,ep2-b03-15,0,0,0,,{\an8\pos(780,250)\fnNunito ExtraBold\fs26\b0\i0\c&H356F2F&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Club Activity\NRegulations
+Dialogue: 1,0:08:01.33,0:08:02.53,Default,Kotone,0,0,0,,Mako-Mako!
+Dialogue: 0,0:08:01.36,0:08:06.63,Sign,ep2-b03-17,0,0,0,,{\an5\pos(548,185)\fnNunito ExtraBold\fs24\b0\i0\c&H4A4A4A&\3c&HFFFFFF&\bord2.5\shad0\blur0.5}Class Newspaper
+Dialogue: 1,0:08:02.93,0:08:04.79,Default,Itaru,0,0,0,,That makes no sense, Prez.
+Dialogue: 1,0:08:04.79,0:08:07.17,Default,Kotone,0,0,0,,Mako-Mako!
+Dialogue: 1,0:08:07.17,0:08:08.73,Default,Riino,0,0,0,,The 'mi' in 'cute', obviously.
+Dialogue: 1,0:08:09.07,0:08:09.90,Default,Riino,0,0,0,,Dummy.
+Dialogue: 1,0:08:09.90,0:08:10.77,Default,Mako,0,0,0,,Mi?
+Dialogue: 1,0:08:10.77,0:08:12.16,Default,Itaru,0,0,0,,I'm gonna cry!
+Dialogue: 1,0:08:12.16,0:08:12.90,Default,Kotone,0,0,0,,Gonna cry?
+Dialogue: 1,0:08:13.90,0:08:16.28,Default,Riino,0,0,0,,No crying until the ending.
+Dialogue: 1,0:08:13.90,0:08:19.40,TLNote,TL note,0,0,0,,TL note: The tagline of the 1989 game MOTHER (EarthBound Beginnings).
+Dialogue: 1,0:08:22.83,0:08:24.06,Default,?,0,0,0,,Urasenke, huh.
+Dialogue: 1,0:08:22.83,0:08:28.83,TLNote,TL note,0,0,0,,TL note: 'Ura' is short for Urasenke, one of the main schools of tea ceremony.
+Dialogue: 1,0:08:24.06,0:08:25.70,Default,Riino,0,0,0,,Thank you for coming.
+Dialogue: 1,0:08:26.00,0:08:27.23,Default,Mako,0,0,0,,U-Um...
+Dialogue: 1,0:08:27.23,0:08:29.05,Default,Itaru,0,0,0,,Man, am I glad we kept singing!
+Dialogue: 0,0:08:29.09,0:08:38.56,Sign,ep2-fix-04,0,0,0,,{\an5\pos(1152,622)\fnNunito ExtraBold\fs22\b0\i0\c&HFFFFFF&\3c&H282A2E&\bord2.5\shad0\blur0.5}Non-burnable
+Dialogue: 1,0:08:29.57,0:08:31.49,Default,Asuka,0,0,0,,Effort matters, doesn't it?
+Dialogue: 1,0:08:31.49,0:08:34.84,Default,Kotone,0,0,0,,Thanks for hearing Kotone and everyone's song.
+Dialogue: 1,0:08:34.84,0:08:35.98,Default,Mako,0,0,0,,Hearing it...?
+Dialogue: 1,0:08:36.24,0:08:37.94,Default,Riino,0,0,0,,Hiiragi Makomi-chan?
+Dialogue: 1,0:08:37.94,0:08:38.98,Default,Mako,0,0,0,,Mi?
+Dialogue: 1,0:08:38.98,0:08:40.54,Default,Mako,0,0,0,,Ah, y-yes.
+Dialogue: 1,0:08:40.54,0:08:42.68,Default,Riino,0,0,0,,Won't you try singing with us?
+Dialogue: 1,0:08:43.11,0:08:44.22,Default,Mako,0,0,0,,Huh...?
+Dialogue: 1,0:08:44.22,0:08:45.22,Default,Mako,0,0,0,,Whaaat!?
+Dialogue: 1,0:08:45.73,0:08:48.81,Default,Riino,0,0,0,,If you could catch that tanzaku, you can surely sing. And...
+Dialogue: 1,0:08:49.34,0:08:50.67,Default,Riino,0,0,0,,...your dream will come true.
+Dialogue: 1,0:08:51.56,0:08:52.65,Default,Mako,0,0,0,,A dream...?
+Dialogue: 1,0:08:52.65,0:08:53.94,Default,Mako,0,0,0,,A dream!
+Dialogue: 1,0:08:56.04,0:08:56.95,Default,Riino,0,0,0,,...Yes.
+Dialogue: 1,0:08:56.95,0:09:00.53,Default,Riino,0,0,0,,Our Choir Club saves this world with song.
+Dialogue: 1,0:09:00.53,0:09:03.49,Default,Riino,0,0,0,,We sing songs to lift everyone's spirits.
+Dialogue: 1,0:09:03.49,0:09:04.88,Default,Mako,0,0,0,,Lift their spirits...?
+Dialogue: 0,0:09:04.35,0:09:12.66,Sign,ep2-fix-05,0,0,0,,{\an2\pos(826,528)\fnNunito ExtraBold\fs22\b0\i0\c&HD8EFF2&\3c&H304A4E&\bord2.5\shad0\blur0.5}Sardine
+Dialogue: 1,0:09:04.88,0:09:07.19,Default,Riino,0,0,0,,A song lifts the heart.
+Dialogue: 1,0:09:07.19,0:09:09.55,Default,Riino,0,0,0,,It gives you courage, or comfort.
+Dialogue: 1,0:09:10.00,0:09:12.16,Default,Riino,0,0,0,,It gives you strength to believe in hope.
+Dialogue: 1,0:09:12.16,0:09:16.58,Default,Itaru,0,0,0,,Yes, yes! We've got that kinda hope ourselves, y'know!
+Dialogue: 1,0:09:16.93,0:09:19.64,Default,Asuka,0,0,0,,So you need hope to become an adult.
+Dialogue: 0,0:09:17.07,0:09:24.84,Sign,ep2-fix-06,0,0,0,,{\an2\pos(826,528)\fnNunito ExtraBold\fs22\b0\i0\c&HD8EFF2&\3c&H304A4E&\bord2.5\shad0\blur0.5}Sardine
+Dialogue: 1,0:09:19.64,0:09:23.77,Default,Kotone,0,0,0,,A world this full of poison just won't do, huh. It's POISON, huh.
+Dialogue: 1,0:09:19.64,0:09:25.64,TLNote,TL note,0,0,0,,TL note: From Sorimachi Takashi's 1998 hit 'POISON': a world where you can't say what you want to say.
+Dialogue: 1,0:09:24.11,0:09:27.34,Default,Mako,0,0,0,,But... I wonder if I could do it, too?
+Dialogue: 1,0:09:28.08,0:09:29.65,Default,Riino,0,0,0,,That's tasty, you know.
+Dialogue: 1,0:09:30.51,0:09:31.96,Default,Mako,0,0,0,,Oh, um, well...
+Dialogue: 1,0:09:31.96,0:09:33.70,Default,Itaru,0,0,0,,Nocchon's a gourmet, y'know.
+Dialogue: 1,0:09:33.70,0:09:36.13,Default,Kotone,0,0,0,,Gets! Sweets... and GETS!
+Dialogue: 1,0:09:33.70,0:09:38.27,TLNote,TL note,0,0,0,,TL note: 'Gets!': catchphrase of comedian Dandy Sakano.
+Dialogue: 1,0:09:36.13,0:09:37.03,Default,Asuka,0,0,0,,Care for one?
+Dialogue: 1,0:09:37.03,0:09:38.03,Default,Mako,0,0,0,,Huh?
+Dialogue: 1,0:09:39.68,0:09:40.76,Default,Mako,0,0,0,,Wow...
+Dialogue: 0,0:09:40.39,0:09:42.22,Sign,ep2-fix-07,0,0,0,,{\an2\pos(818,528)\fnNunito ExtraBold\fs22\b0\i0\c&HD8EFF2&\3c&H304A4E&\bord2.5\shad0\blur0.5}Sardine
+Dialogue: 1,0:09:44.28,0:09:45.28,Default,Riino,0,0,0,,Hey.
+Dialogue: 1,0:09:45.58,0:09:46.58,Default,Riino,0,0,0,,Makomi.
+Dialogue: 1,0:09:46.93,0:09:47.93,Default,Mako,0,0,0,,Huh?
+Dialogue: 1,0:09:48.88,0:09:50.37,Default,Riino,0,0,0,,Can you picture it?
+Dialogue: 1,0:09:50.37,0:09:51.48,Default,Mako,0,0,0,,Huh?
+Dialogue: 1,0:09:51.48,0:09:54.27,Default,Riino,0,0,0,,The world holds exceptionally delicious things.
+Dialogue: 1,0:09:54.71,0:09:58.14,Default,Riino,0,0,0,,The world is full of beautiful melodies, making hearts flutter.
+Dialogue: 1,0:09:58.14,0:10:00.14,Default,Mako,0,0,0,,Beautiful melodies...
+Dialogue: 1,0:10:01.15,0:10:03.40,Default,Riino,0,0,0,,Set your heart on it, and wishes come true...
+Dialogue: 1,0:10:05.74,0:10:06.79,Default,Riino,0,0,0,,Say, tell me.
+Dialogue: 1,0:10:07.87,0:10:10.09,Default,Riino,0,0,0,,Makomi, what color is your dream?
+Dialogue: 0,0:10:10.12,0:10:12.09,Sign,ep2-fix-08,0,0,0,,{\an8\pos(868,229)\fnNunito ExtraBold\fs22\b0\i0\c&HC4C9A9&\3c&H2A2010&\bord2.5\shad0\blur0.5}Sardine
+Dialogue: 0,0:10:10.12,0:10:12.09,Sign,ep2-fix-21,0,0,0,,{\an8\pos(88,160)\fnNunito ExtraBold\fs21\b0\i0\c&HC4C9A9&\3c&H2A2010&\bord2.5\shad0\blur0.5}Non-burnable
+Dialogue: 0,0:10:10.12,0:10:12.09,Sign,ep2-fix-22,0,0,0,,{\an4\pos(178,95)\fnNunito ExtraBold\fs21\b0\i0\c&HC4C9A9&\3c&H2A2010&\bord2.5\shad0\blur0.5}Burnable
+Dialogue: 1,0:10:10.75,0:10:12.09,Default,Riino,0,0,0,,Hm?
+Dialogue: 1,0:10:12.67,0:10:15.09,Default,Riino,0,0,0,,Tell me the name of your hope.
+Dialogue: 1,0:10:15.86,0:10:17.09,Default,Mako,0,0,0,,The name...
+Dialogue: 1,0:10:17.09,0:10:18.09,Default,Mako,0,0,0,,...of my hope...
+Dialogue: 1,0:10:18.67,0:10:20.98,Default,Mako,0,0,0,,My... dream... is...
+Dialogue: 1,0:10:23.12,0:10:24.11,Default,Mako,0,0,0,,Dream...
+Dialogue: 1,0:10:24.11,0:10:25.69,Default,Mako,0,0,0,,Hope...
+Dialogue: 1,0:10:25.69,0:10:27.62,Default,Mako,0,0,0,,Dream, hope...
+Dialogue: 1,0:10:28.40,0:10:30.11,Default,Mako,0,0,0,,The name of my hope...
+Dialogue: 1,0:10:30.44,0:10:32.03,Default,Mako,0,0,0,,The color of my dream...
+Dialogue: 1,0:10:49.96,0:10:57.13,Song,Mako,0,0,0,,Pure white, white sky, the sun wavering
+Dialogue: 1,0:10:57.13,0:11:03.04,Song,Mako,0,0,0,,My heart is slippery, about to slip away
+Dialogue: 1,0:10:59.30,0:11:03.04,Default,Riino,0,0,0,,What color does this world look to you, I wonder?
+Dialogue: 1,0:11:04.03,0:11:07.71,Default,Riino,0,0,0,,What color would you like this world to be, I wonder?
+Dialogue: 1,0:11:04.79,0:11:11.91,Song,Mako,0,0,0,,Even if I vanish from sight in the sunset, you'll look for me
+Dialogue: 1,0:11:08.75,0:11:11.91,Default,Riino,0,0,0,,Will we get to meet again this year, I wonder?
+Dialogue: 1,0:11:17.89,0:11:19.42,Default,Riino,0,0,0,,Lectu mihi Mars!
+Dialogue: 1,0:11:20.51,0:11:22.88,Song,Mako,0,0,0,,...no smile to be seen
+Dialogue: 1,0:11:23.22,0:11:28.01,Song,Mako,0,0,0,,Unless I sparkle and shine,
+Dialogue: 1,0:11:24.88,0:11:28.76,Default,Ghost girl,0,0,0,,Senpai? Hehe, still not giving up?
+Dialogue: 1,0:11:28.01,0:11:31.18,Song,Mako,0,0,0,,you won't find me
+Dialogue: 1,0:11:30.92,0:11:32.60,Default,Riino,0,0,0,,The dead should stay quiet.
+Dialogue: 1,0:11:34.16,0:11:39.66,Song,Mako,0,0,0,,Like lemon drops,
+Dialogue: 1,0:11:39.66,0:11:46.98,Song,Mako,0,0,0,,tears bounced and slipped right through my body, but
+Dialogue: 1,0:11:46.98,0:11:49.01,Song,Mako,0,0,0,,my heart hurts
+Dialogue: 1,0:11:49.19,0:11:54.09,Default,Itaru,0,0,0,,Awright! It cleared up! Time to sing! ...Wait, huh?
+Dialogue: 1,0:11:50.09,0:11:54.79,Song,Mako,0,0,0,,melting into the sand (?) and vanishing,
+Dialogue: 1,0:11:54.52,0:11:56.75,Default,Itaru,0,0,0,,Nocchon! Mornin', mornin'!
+Dialogue: 1,0:11:55.68,0:11:58.26,Song,Mako,0,0,0,,sweet and bitter, softly, a gentle color (?)
+Dialogue: 1,0:11:57.00,0:11:59.20,Default,Itaru,0,0,0,,Floral print, old orchid.
+Dialogue: 1,0:11:59.20,0:12:02.07,Default,Itaru,0,0,0,,Sopping, soaking wet... you'll catch a cold, Prez.
+Dialogue: 1,0:12:02.35,0:12:03.60,Default,Riino,0,0,0,,Dummy.
+Dialogue: 1,0:12:04.11,0:12:07.88,Default,Itaru,0,0,0,,Makomi didn't come today either, huh. It's been a week already.
+Dialogue: 1,0:12:08.26,0:12:09.26,Default,Asuka,0,0,0,,Yes, it has.
+Dialogue: 1,0:12:09.74,0:12:11.54,Default,Asuka,0,0,0,,We still have a long way to go.
+Dialogue: 1,0:12:11.80,0:12:15.65,Default,Itaru,0,0,0,,All right! Let's make it reach space again today! Our voices!
+Dialogue: 1,0:12:15.65,0:12:17.03,Default,Asuka,0,0,0,,Please let it reach!
+Dialogue: 1,0:12:17.61,0:12:20.19,Default,Itaru,0,0,0,,Awright, let's gooo!
+Dialogue: 1,0:12:20.19,0:12:22.40,Default,Riino,0,0,0,,You're dazzling, you three.
+Dialogue: 1,0:12:33.62,0:12:35.44,Default,Hina,0,0,0,,Long time no see, Mako-chan.
+Dialogue: 1,0:12:36.71,0:12:39.00,Default,Hina,0,0,0,,I'll put your handouts here.
+Dialogue: 0,0:12:37.67,0:12:39.00,Sign,ep2-b03-19,0,0,0,,{\an7\pos(24,20)\fnLato\fs26\b1\i0\c&HFFFFFF&\3c&H080E2A&\bord2.5\shad0\blur0.5\fad(250,0)}Details\N1. Date: July 7, 17:00-20:00\N2. Place: Meeting room and rooftop\N3. Programme\N(1) Writing tanzaku: 17:00-, meeting room\N(2) Decorating the bamboo: 17:30-, rooftop\N(3) Toast: 18:00-
+Dialogue: 0,0:12:37.67,0:12:39.00,Sign,ep2-b03-20,0,0,0,,{\an3\pos(1262,617)\fnLato\fs22\b1\i0\c&HFFFFFF&\3c&H080E2A&\bord2.5\shad0\blur0.5\fad(250,0)}To all parents and\Nguardians: we trust this\Nseason finds you well. We will\Nhold a Tanabata festival on the dates\Nbelow. We know you are busy, but we hope as\Nmany of you as possible will be able to attend.
+Dialogue: 0,0:12:37.93,0:12:39.00,Sign,ep2-b03-18,0,0,0,,{\an5\pos(811,280)\fnLato\fs22\b1\i0\c&H333333&\3c&HE8F0F4&\bord2\shad0\blur0.5\frz-46}Regarding the Tanabata\NFestival (Notice)
+Dialogue: 1,0:12:41.75,0:12:45.83,Default,Hina,0,0,0,,Also, I'm supposed to ask: what about your Choir Club trial membership?
+Dialogue: 1,0:12:49.18,0:12:52.42,Default,Mako,0,0,0,,Hey, Hina-chan... what color is your dream?
+Dialogue: 1,0:12:53.74,0:12:55.35,Default,Hina,0,0,0,,Hmm...
+Dialogue: 1,0:12:56.50,0:12:58.97,Default,Hina,0,0,0,,Hehe, sorry. That's a hard one.
+Dialogue: 1,0:12:58.97,0:13:01.16,Default,Mako,0,0,0,,All this time... I've been thinking.
+Dialogue: 1,0:13:01.65,0:13:06.20,Default,Mako,0,0,0,,And then my world was transparent, and had no color...
+Dialogue: 1,0:13:06.81,0:13:11.03,Default,Mako,0,0,0,,I couldn't make out anyone's face anymore... not even yours, Hina-chan...
+Dialogue: 1,0:13:11.47,0:13:17.13,Default,Mako,0,0,0,,Itaru-senpai, Kotone-senpai, Asuka-senpai, President Nocchon-san, Otou-san, Okaa-san...
+Dialogue: 1,0:13:17.13,0:13:18.30,Default,Hina,0,0,0,,Mako-chan, I'm right here.
+Dialogue: 1,0:13:18.30,0:13:19.54,Default,Mako,0,0,0,,There's no one here.
+Dialogue: 1,0:13:19.54,0:13:21.46,Default,Hina,0,0,0,,I'm right here.
+Dialogue: 1,0:13:21.74,0:13:24.95,Default,Mako,0,0,0,,I wonder if I'm just going to disappear like this...
+Dialogue: 1,0:13:24.95,0:13:29.52,Default,Hina,0,0,0,,Mako-chan! I'll find you, I'll try with everything I have...!
+Dialogue: 1,0:13:35.02,0:13:36.19,Default,Mako,0,0,0,,...I'm sorry.
+Dialogue: 1,0:13:36.19,0:13:37.19,Default,Mako,0,0,0,,Hina-chan...
+Dialogue: 1,0:13:39.52,0:13:44.57,Default,Mako,0,0,0,,Hina-chan is my precious childhood friend, always with me since we were little.
+Dialogue: 1,0:13:45.34,0:13:49.67,Default,Mako,0,0,0,,Even when I unload my feelings on her, she always thinks so hard about them,
+Dialogue: 1,0:13:49.96,0:13:54.08,Default,Mako,0,0,0,,trying to find an answer, as if they were her own, with an open heart.
+Dialogue: 1,0:13:55.10,0:13:57.58,Default,Mako,0,0,0,,A kind girl, raised with lots of love.
+Dialogue: 1,0:13:58.48,0:14:00.05,Default,Mako,0,0,0,,For always helping me...
+Dialogue: 1,0:14:00.43,0:14:01.43,Default,Mako,0,0,0,,...thank you.
+Dialogue: 1,0:14:28.33,0:14:30.35,Default,Mako,0,0,0,,If I sing a song...
+Dialogue: 1,0:14:30.35,0:14:32.11,Default,Mako,0,0,0,,...lift their spirits...
+Dialogue: 1,0:14:33.83,0:14:36.81,Default,Mako,0,0,0,,Notice me... Someone...
+Dialogue: 1,0:14:39.59,0:14:41.02,Default,Riino,0,0,0,,Fooound you!
+Dialogue: 1,0:14:43.41,0:14:45.08,Default,Riino,0,0,0,,Did it reach you, I wonder?
+Dialogue: 1,0:14:45.58,0:14:46.98,Default,Asuka,0,0,0,,It's been a while.
+Dialogue: 1,0:14:46.98,0:14:49.15,Default,Itaru,0,0,0,,C'mon, notice us too!
+Dialogue: 1,0:14:49.15,0:14:51.63,Default,Mako,0,0,0,,A-Amazing...
+Dialogue: 1,0:14:54.73,0:14:56.38,Default,Riino,0,0,0,,Don't be hasty, young one.
+Dialogue: 1,0:14:57.06,0:14:59.14,Default,Riino,0,0,0,,It's all right. Someday, you will sing.
+Dialogue: 1,0:15:00.56,0:15:02.75,Default,Riino,0,0,0,,Listen to a song, and we can find you.
+Dialogue: 1,0:15:03.35,0:15:05.52,Default,Riino,0,0,0,,Sing a song, and someone will find you.
+Dialogue: 1,0:15:05.89,0:15:12.72,Default,Riino,0,0,0,,And we, the Choir Club, turn feelings into song and sing to convey them to someone.
+Dialogue: 1,0:15:13.99,0:15:16.07,Default,Itaru,0,0,0,,To become someone's hope!
+Dialogue: 1,0:15:17.10,0:15:19.39,Default,Kotone,0,0,0,,To feel what someone feels.
+Dialogue: 1,0:15:20.47,0:15:22.60,Default,Asuka,0,0,0,,To become someone's courage.
+Dialogue: 1,0:15:23.56,0:15:25.39,Default,Riino,0,0,0,,With so many wonderful colors...
+Dialogue: 1,0:15:25.65,0:15:27.54,Default,Riino,0,0,0,,...so we can color the world.
+Dialogue: 1,0:15:28.32,0:15:30.50,Default,Riino,0,0,0,,Our song is hope.
+Dialogue: 1,0:15:31.09,0:15:32.18,Default,Riino,0,0,0,,That is magic.
+Dialogue: 1,0:15:32.76,0:15:34.15,Default,Mako,0,0,0,,Ma... gic...
+Dialogue: 1,0:15:34.15,0:15:36.67,Default,Riino,0,0,0,,Yes. You could hear it, Makomi.
+Dialogue: 1,0:15:36.67,0:15:40.22,Default,Riino,0,0,0,,Our song, our feelings, our magic reached you.
+Dialogue: 1,0:15:41.52,0:15:42.92,Default,Riino,0,0,0,,And so, Makomi...
+Dialogue: 1,0:15:42.92,0:15:46.83,Default,Riino,0,0,0,,Someday, you too will be able to color the world in wonderful colors.
+Dialogue: 1,0:15:47.26,0:15:49.23,Default,Mako,0,0,0,,Color the world...
+Dialogue: 1,0:15:51.04,0:15:53.86,Default,Riino,0,0,0,,Do you have the tanzaku you caught that day?
+Dialogue: 1,0:15:55.18,0:15:56.18,Default,Mako,0,0,0,,Y-Yes...!
+Dialogue: 1,0:15:56.99,0:16:02.20,Default,Riino,0,0,0,,When you can write a wish on it, you will surely be able to use magic.
+Dialogue: 1,0:16:03.13,0:16:04.80,Default,Riino,0,0,0,,You'll sing a song of salvation.
+Dialogue: 1,0:16:05.86,0:16:10.75,Default,Riino,0,0,0,,A tanzaku of hope, won at despair's brink, isn't something just anyone can catch.
+Dialogue: 1,0:16:11.40,0:16:12.82,Default,Mako,0,0,0,,But I...
+Dialogue: 1,0:16:13.42,0:16:16.80,Default,Mako,0,0,0,,I'm not someone who gets chosen... I'm a clumsy, slowpoke...
+Dialogue: 1,0:16:16.80,0:16:18.04,Default,Riino,0,0,0,,That's exactly why.
+Dialogue: 1,0:16:18.04,0:16:19.35,Default,Riino,0,0,0,,Because you're immature.
+Dialogue: 1,0:16:19.88,0:16:23.07,Default,Riino,0,0,0,,Everyone here sings because they're struggling.
+Dialogue: 1,0:16:24.84,0:16:26.28,Default,Riino,0,0,0,,Awkward Makomi.
+Dialogue: 1,0:16:27.43,0:16:29.00,Default,Itaru,0,0,0,,Together with us...!
+Dialogue: 1,0:16:29.46,0:16:30.46,Default,Asuka,0,0,0,,Let's sing.
+Dialogue: 1,0:16:30.75,0:16:31.86,Default,Kotone,0,0,0,,Let's make it reach!
+Dialogue: 1,0:16:32.62,0:16:34.24,Default,Riino,0,0,0,,Let's sing magic.
+Dialogue: 1,0:16:40.20,0:16:43.75,Default,Riino,0,0,0,,Here, despair all you want, and turn every bit of it into hope.
+Dialogue: 1,0:16:46.02,0:16:47.02,Default,Mako,0,0,0,,Yes!
+Dialogue: 0,0:16:56.73,0:16:59.23,Sign,ep2-b04-01,0,0,0,,{\an5\pos(150,192)\fnLato\fs30\b1\i0\c&H2B2B2B&\3c&HFFFFFF&\bord2\shad0\blur0\frz22}…hereby join the club.
+Dialogue: 0,0:16:56.73,0:16:59.23,Sign,ep2-b04-02,0,0,0,,{\an5\pos(205,378)\fnLato\fs30\b1\i0\c&H2B2B2B&\3c&HFFFFFF&\bord2\shad0\blur0\frz22}Club
+Dialogue: 0,0:16:56.73,0:16:59.23,Sign,ep2-b04-03,0,0,0,,{\an5\pos(250,478)\fnLato\fs30\b1\i0\c&H2B2B2B&\3c&HFFFFFF&\bord2\shad0\blur0\frz22}No.
+Dialogue: 0,0:16:56.73,0:16:59.23,Sign,ep2-b04-04,0,0,0,,{\an5\pos(310,592)\fnLato\fs30\b1\i0\c&H2B2B2B&\3c&HFFFFFF&\bord2\shad0\blur0\frz22}Name
+Dialogue: 0,0:16:56.73,0:16:59.23,Sign,ep2-sign-02,0,0,0,,{\an5\pos(420,262)\fnLato\fs40\b1\i0\c&H2B2B2B&\3c&HFFFFFF&\bord2\shad0\blur0\frz22}Club Application
+Dialogue: 0,0:16:56.73,0:16:59.23,Sign,ep2-sign-03,0,0,0,,{\an5\pos(940,105)\fnKalam\fs40\b1\i0\c&H5A5A5A&\3c&HFFFFFF&\bord2\shad0\blur0\frz22}Choir
+Dialogue: 0,0:16:56.73,0:16:59.23,Sign,ep2-sign-04,0,0,0,,{\an5\pos(881,432)\fnKalam\fs44\b1\i0\c&H5A5A5A&\3c&HFFFFFF&\bord2\shad0\blur0\frz22}Hiiragi Mako
+Dialogue: 1,0:17:01.82,0:17:06.28,Default,Riino,0,0,0,,Far, far away, the Cowherd Star; bright, bright, the Maid by the River of Heaven.
+Dialogue: 1,0:17:01.82,0:17:07.82,TLNote,TL note,0,0,0,,TL note: A Chinese poem (c. 2nd century), the oldest about the Tanabata lovers: Cowherd = Hikoboshi, Weaver Maid = Orihime.
+Dialogue: 1,0:17:07.22,0:17:09.31,Default,Riino,0,0,0,,Slender, slender, she lifts her pale hands;
+Dialogue: 1,0:17:09.31,0:17:11.55,Default,Riino,0,0,0,,clack, clack, she works the shuttle of her loom.
+Dialogue: 1,0:17:11.55,0:17:13.60,Default,Riino,0,0,0,,All day long, and no pattern is finished.
+Dialogue: 1,0:17:14.02,0:17:16.65,Default,Riino,0,0,0,,Her tears come falling like rain.
+Dialogue: 1,0:17:16.65,0:17:20.96,Default,Riino,0,0,0,,The River of Heaven runs clear and shallow; how far apart can they really be?
+Dialogue: 1,0:17:21.66,0:17:26.29,Default,Riino,0,0,0,,One brimming stream lies between them; they gaze and gaze, and cannot speak.
+Dialogue: 1,0:17:26.79,0:17:30.04,Default,Riino,0,0,0,,A maiden in love cries a lot and the boy goes weak at the knees.
+Dialogue: 1,0:17:30.04,0:17:31.74,Default,Riino,0,0,0,,That's the fairy tale.
+Dialogue: 1,0:17:32.15,0:17:34.24,Default,Kotone,0,0,0,,Got someone you like, Nocchon?
+Dialogue: 1,0:17:34.24,0:17:35.28,Default,Riino,0,0,0,,Dummy.
+Dialogue: 1,0:17:35.58,0:17:37.18,Default,Asuka,0,0,0,,Oh? Oh my, my, my?
+Dialogue: 1,0:17:37.86,0:17:40.25,Default,Kotone,0,0,0,,How do you even cry enough to make a river?
+Dialogue: 1,0:17:40.58,0:17:42.55,Default,Riino,0,0,0,,Girls are creatures that cry.
+Dialogue: 1,0:17:42.55,0:17:43.87,Default,Kotone,0,0,0,,You cry too, Nocchon?
+Dialogue: 1,0:17:43.87,0:17:44.87,Default,Riino,0,0,0,,Dummy.
+Dialogue: 1,0:17:45.52,0:17:47.25,Default,Asuka,0,0,0,,Happy tears are best.
+Dialogue: 1,0:17:48.55,0:17:50.80,Default,Itaru,0,0,0,,Nocchon, this is so good!
+Dialogue: 1,0:17:50.80,0:17:51.81,Default,Riino,0,0,0,,Sparkle.
+Dialogue: 1,0:17:52.58,0:17:54.82,Default,Riino,0,0,0,,Here. Try it with no sugar.
+Dialogue: 1,0:17:56.32,0:17:58.04,Default,Mako,0,0,0,,Hwah!?
+Dialogue: 1,0:17:58.31,0:18:03.37,Default,Riino,0,0,0,,Smitten on sight at the gods' matchmaking, Orihime and Hikoboshi soon became lovers.
+Dialogue: 1,0:18:04.15,0:18:07.06,Default,Riino,0,0,0,,But, drowning in love, the two grew decadent...
+Dialogue: 1,0:18:07.62,0:18:10.33,Default,Riino,0,0,0,,...so an angry god split them apart.
+Dialogue: 1,0:18:10.78,0:18:12.06,Default,Itaru,0,0,0,,They're such kids.
+Dialogue: 1,0:18:12.38,0:18:14.25,Default,Asuka,0,0,0,,I'd like a love like that.
+Dialogue: 1,0:18:14.25,0:18:16.52,Default,Kotone,0,0,0,,Kotone says no way, no way to long-distance.
+Dialogue: 1,0:18:17.07,0:18:22.92,Default,Riino,0,0,0,,And then, Orihime cried so very much that the whole world ended up underwater.
+Dialogue: 1,0:18:23.47,0:18:28.33,Default,Riino,0,0,0,,The god couldn't bear to watch. Provided she atoned to the flood's victims...
+Dialogue: 1,0:18:28.33,0:18:31.63,Default,Riino,0,0,0,,...she was allowed to meet Hikoboshi just once a year.
+Dialogue: 1,0:18:31.92,0:18:32.86,Default,Mako,0,0,0,,Tanabata...
+Dialogue: 1,0:18:33.45,0:18:34.45,Default,Riino,0,0,0,,Yes.
+Dialogue: 1,0:18:34.70,0:18:40.64,Default,Riino,0,0,0,,And when Orihime read aloud a wish written on a tanzaku, that wish came true.
+Dialogue: 1,0:18:41.43,0:18:44.87,Default,Riino,0,0,0,,And so, year after year, she went on atoning.
+Dialogue: 1,0:18:45.32,0:18:46.44,Default,Mako,0,0,0,,Magic...?
+Dialogue: 1,0:18:46.44,0:18:51.37,Default,Riino,0,0,0,,In time, Orihime's words became song and were handed down to us. And so...
+Dialogue: 1,0:18:51.97,0:18:54.82,Default,Riino,0,0,0,,...you could call everyone here her successors.
+Dialogue: 1,0:18:55.24,0:18:59.77,Default,Itaru,0,0,0,,Good work explaining, Nocchon. 'Cause we all caught a tanzaku, y'know.
+Dialogue: 1,0:19:00.80,0:19:02.11,Default,Mako,0,0,0,,You did too, Senpai...
+Dialogue: 1,0:19:02.64,0:19:04.86,Default,Riino,0,0,0,,Everyone is here for a reason.
+Dialogue: 1,0:19:04.86,0:19:08.47,Default,Riino,0,0,0,,But, well, you wouldn't get it yet, so... the rest is omitted.
+Dialogue: 1,0:19:08.89,0:19:13.43,Default,Mako,0,0,0,,So reading out the wishes is the same thing as our singing.
+Dialogue: 1,0:19:13.43,0:19:16.13,Default,Kotone,0,0,0,,So when do Kotone and everyone become magical girls?
+Dialogue: 1,0:19:16.99,0:19:18.08,Default,Riino,0,0,0,,You already are.
+Dialogue: 1,0:19:18.08,0:19:18.86,Default,Kotone,0,0,0,,Huh?
+Dialogue: 1,0:19:18.86,0:19:21.92,Default,Riino,0,0,0,,Girls can use magic at any time.
+Dialogue: 1,0:19:22.80,0:19:25.24,Default,Itaru,0,0,0,,Nocchon's started leaking radio waves.
+Dialogue: 1,0:19:22.80,0:19:28.80,TLNote,TL note,0,0,0,,TL note: 'Denpa' (radio waves): slang for someone spacey, as if tuned to signals no one else hears.
+Dialogue: 1,0:19:25.24,0:19:27.11,Default,Asuka,0,0,0,,As oracular as ever, isn't she?
+Dialogue: 1,0:19:27.11,0:19:31.41,Default,Itaru,0,0,0,,Can't be helped. Nocchon's our mystery senpai, y'know. Plus she's German.
+Dialogue: 1,0:19:33.62,0:19:34.75,Default,Riino,0,0,0,,Danke schoen?
+Dialogue: 1,0:19:35.28,0:19:37.35,Default,Mako,0,0,0,,B-Baumkuchen...
+Dialogue: 1,0:19:39.02,0:19:43.90,Default,Riino,0,0,0,,By Tanabata, write a wish on your tanzaku. Your dream. Your hope.
+Dialogue: 1,0:19:44.57,0:19:47.68,Default,Riino,0,0,0,,Your voices, reading them aloud, become magic.
+Dialogue: 1,0:19:47.68,0:19:49.54,Default,Riino,0,0,0,,That is your club activity.
+Dialogue: 1,0:19:50.15,0:19:54.21,Default,Riino,0,0,0,,This Choir Club has no goals like competitions or recitals.
+Dialogue: 1,0:19:54.56,0:19:57.63,Default,Riino,0,0,0,,Once a year, we sing a song for Tanabata.
+Dialogue: 1,0:19:57.92,0:20:00.99,Default,Riino,0,0,0,,If you can't sing it, you wait until next year.
+Dialogue: 1,0:20:01.14,0:20:01.89,Default,Mako,0,0,0,,No way...
+Dialogue: 1,0:20:01.89,0:20:05.65,Default,Riino,0,0,0,,It's all right. Keep singing, and someday you'll surely understand.
+Dialogue: 1,0:20:09.48,0:20:10.32,Default,Mako,0,0,0,,A wish...
+Dialogue: 1,0:20:11.03,0:20:13.79,Default,Mako,0,0,0,,What do I write to make it magic...?
+Dialogue: 1,0:20:17.76,0:20:19.20,Default,Mako,0,0,0,,A wish...
+Dialogue: 1,0:20:19.90,0:20:24.50,Default,Mako,0,0,0,,A spell, a spell, a spell, a spell... a spell...
+Dialogue: 1,0:20:25.97,0:20:27.47,Default,Mako,0,0,0,,I want to sing...
+Dialogue: 0,0:20:27.60,0:20:30.61,Sign,ep2-sign-05,0,0,0,,{\an8\pos(653,548)\fnLato\fs40\b1\i0\c&HE6F0F2&\3c&H0C1515&\bord2\shad0\blur0\fad(550,0)}Career Counseling
+Dialogue: 0,0:20:37.51,0:20:38.11,Sign,ep2-b04-05,0,0,0,,{\an8\pos(653,548)\fnLato\fs40\b1\i0\c&HE6F0F2&\3c&H0C1515&\bord2\shad0\blur0\fad(100,100)}Career Counseling
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-b04-06,0,0,0,,{\an8\pos(222,58)\fnLato\fs22\b1\i0\c&H464C3F&\3c&HD6E6F6&\bord2\shad0\blur0}Geography\NHistory\NScience
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-b04-07,0,0,0,,{\an8\pos(322,58)\fnLato\fs22\b1\i0\c&H464C3F&\3c&HD6E6F6&\bord2\shad0\blur0}Biology\NSpace\NStars
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-b04-08,0,0,0,,{\an8\pos(768,58)\fnLato\fs22\b1\i0\c&H464C3F&\3c&HD6E6F6&\bord2\shad0\blur0}Health\NMeals\NDaily Life
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-b04-09,0,0,0,,{\an8\pos(858,58)\fnLato\fs22\b1\i0\c&H464C3F&\3c&HD6E6F6&\bord2\shad0\blur0}Cooking
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-b04-10,0,0,0,,{\an4\pos(1048,529)\fnLato\fs26\b1\i0\c&H50C8E8&\3c&H2E3826&\bord2\shad0\blur0}Tannhäuser Theory
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-b04-11,0,0,0,,{\an4\pos(1048,592)\fnLato\fs26\b1\i0\c&HB0B8F8&\3c&H302E7A&\bord2\shad0\blur0}Eleven Dimensions
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-b04-12,0,0,0,,{\an2\pos(562,531)\fnLato\fs22\b1\i0\c&H84CCF4&\3c&H10304A&\bord2\shad0\blur0}Artificial\NSatellites
+Dialogue: 0,0:20:44.12,0:20:45.62,Sign,ep2-fix-13,0,0,0,,{\an8\pos(548,614)\fnLato\fs22\b1\i0\c&HF0C4A8&\3c&H5A2A1E&\bord2\shad0\blur0}Rocket Engineering
+Dialogue: 0,0:20:45.65,0:20:47.12,Sign,ep2-fix-14,0,0,0,,{\an5\pos(346,84)\fnLato\fs22\b1\i0\c&HF0C4A8&\3c&H5A2A1E&\bord2\shad0\blur0\frz36.5}Rocket\NEngineering
+Dialogue: 0,0:20:48.62,0:20:50.13,Sign,ep2-sign-06,0,0,0,,{\an4\pos(900,300)\fnLato\fs28\b1\i0\c&HFFFFFF&\3c&H14243A&\bord2\shad0\blur0}Mama: No.\N— No matter what?\NMama: For the great cause of\Nshouldering the nation.\N— ....\NMama: Obey.
+Dialogue: 0,0:20:50.99,0:20:51.99,Sign,ep2-b05-01,0,0,0,,{\an2\pos(296,228)\fnMali SemiBold\fs56\b1\i0\c&HFFFFFF&\3c&HC9627A&\bord3\shad0\blur0.5}Kotone Live\NJuly 4
+Dialogue: 0,0:20:51.99,0:20:53.16,Sign,ep2-b05-02,0,0,0,,{\an2\pos(308,348)\fnMali SemiBold\fs32\b1\i0\c&HFFFFFF&\3c&HC9627A&\bord2.5\shad0\blur0.5}Kotone Live\NJuly 4
+Dialogue: 1,0:21:15.23,0:21:16.42,Default,Mako,0,0,0,,It's no use...
+Dialogue: 1,0:21:20.24,0:21:21.35,Default,Mako,0,0,0,,Good morn—
+Dialogue: 1,0:21:21.35,0:21:22.36,Default,Itaru,0,0,0,,Discipline!
+Dialogue: 1,0:21:27.48,0:21:28.36,Default,Itaru,0,0,0,,Hey!
+Dialogue: 1,0:21:29.11,0:21:30.09,Default,Kotone,0,0,0,,Don't get in my way!
+Dialogue: 1,0:21:30.09,0:21:32.06,Default,Mako,0,0,0,,Wai— Mmph!?
+Dialogue: 1,0:21:34.30,0:21:35.87,Default,Itaru,0,0,0,,You block-toppling delinquent!
+Dialogue: 1,0:21:34.30,0:21:40.30,TLNote,TL note,0,0,0,,TL note: From 'Tsumiki Kuzushi' (Toppling Blocks), a famous 1980s drama about a delinquent daughter.
+Dialogue: 1,0:21:36.34,0:21:41.86,Default,Kotone,0,0,0,,What was that!? You aether-brained idiot! Neurons going zap-zap!
+Dialogue: 1,0:21:42.37,0:21:44.01,Default,Mako,0,0,0,,Um, I, uh...
+Dialogue: 1,0:21:44.01,0:21:46.20,Default,Itaru,0,0,0,,Oraaah!
+Dialogue: 1,0:21:52.83,0:21:53.84,Default,Itaru / Mako,0,0,0,,You too, scum!?
+Dialogue: 1,0:21:53.84,0:21:55.89,Default,Itaru / Mako,0,0,0,,C-Comrade Lieutenant! Please stop...
+Dialogue: 1,0:21:55.89,0:21:58.82,Default,Itaru,0,0,0,,I'll discipline you! Ratatatatata!
+Dialogue: 1,0:22:01.44,0:22:04.59,Default,Itaru,0,0,0,,You're saying you won't sing either, scum!? You're giving up!?
+Dialogue: 1,0:22:05.49,0:22:07.14,Default,Itaru,0,0,0,,You're really giving up!?
+Dialogue: 1,0:22:07.14,0:22:08.54,Default,Kotone,0,0,0,,What else can we do!?
+Dialogue: 1,0:22:09.12,0:22:10.54,Default,Itaru,0,0,0,,Can you really give it up!?
+Dialogue: 1,0:22:11.47,0:22:13.59,Default,Mako,0,0,0,,I... I...
+Dialogue: 1,0:22:14.53,0:22:17.96,Default,Mako,0,0,0,,That's it! I've had it up to HERE!
+Dialogue: 1,0:22:17.96,0:22:21.50,Default,Mako,0,0,0,,Quit Itaru-ing around!
+Dialogue: 1,0:22:22.56,0:22:24.05,Default,Riino,0,0,0,,Dummy...
+Dialogue: 1,0:22:24.78,0:22:26.68,Default,Riino,0,0,0,,Kotone and Asuka.
+Dialogue: 1,0:22:27.18,0:22:28.29,Default,Riino,0,0,0,,You two are dummies too.
+Dialogue: 1,0:22:30.23,0:22:31.84,Default,Itaru,0,0,0,,You can't even cry...
+Dialogue: 1,0:22:31.84,0:22:33.54,Default,Itaru,0,0,0,,...you mannequin in a uniform!
+Dialogue: 1,0:22:33.54,0:22:34.73,Default,Asuka,0,0,0,,Y-You... homeless bum!
+Dialogue: 1,0:22:35.23,0:22:37.12,Default,Itaru,0,0,0,,If you're gonna pity me, gimme money!
+Dialogue: 1,0:22:35.23,0:22:41.00,TLNote,TL note,0,0,0,,TL note: A famous line from the 1994 drama 'Ie Naki Ko' (Homeless Child).
+Dialogue: 1,0:22:37.62,0:22:41.73,Default,Itaru,0,0,0,,Why've we been singing all this time!? We're gonna make our dreams come true, right!?
+Dialogue: 1,0:22:41.73,0:22:43.38,Default,Asuka,0,0,0,,I thought, maybe I can't go on...
+Dialogue: 1,0:22:44.41,0:22:47.30,Default,Asuka,0,0,0,,Now that Makomi-san has come, you'll be all right...
+Dialogue: 1,0:22:48.32,0:22:52.63,Default,Kotone,0,0,0,,That's not true, Asuka. Whatever happens from here on, everything up to now—
+Dialogue: 1,0:22:52.63,0:22:55.34,Default,Asuka,0,0,0,,I can't understand other people's feelings anyway...
+Dialogue: 0,0:22:56.08,0:22:59.09,Sign,ep2-b05-03,0,0,0,,{\an8\pos(74,514)\fnNunito ExtraBold\fs30\b1\i0\c&H1E1E1E&\3c&HF0F4F4&\bord3\shad0\blur0.5}Burnable
+Dialogue: 0,0:23:00.32,0:23:04.29,Sign,ep2-fix-09,0,0,0,,{\an5\pos(632,624)\fnNunito ExtraBold\fs24\b0\i0\c&HA6BFAE&\3c&H18221A&\bord2.5\shad0\blur0.5}Club Activity\NRegulations
+Dialogue: 0,0:23:00.32,0:23:04.29,Sign,ep2-fix-10,0,0,0,,{\an6\pos(412,690)\fnNunito ExtraBold\fs22\b0\i0\c&HB4B9B9&\3c&H1E1E1E&\bord2.5\shad0\blur0.5}Class\NNewspaper
+Dialogue: 0,0:23:00.32,0:23:04.29,Sign,ep2-fix-11,0,0,0,,{\an4\pos(272,408)\fnKalam\fs24\b1\i0\c&HC8D0D8&\3c&H222E2A&\bord2.5\shad0\blur0.5}Life... with\Na smile...
+Dialogue: 1,0:23:08.16,0:23:09.57,Default,Asuka,0,0,0,,Crying won't solve—
+Dialogue: 1,0:23:11.93,0:23:13.38,Default,Itaru,0,0,0,,Let it all out!
+Dialogue: 1,0:23:13.65,0:23:14.77,Default,Itaru,0,0,0,,Hurts, doesn't it!?
+Dialogue: 1,0:23:18.28,0:23:21.34,Default,Kotone,0,0,0,,Stop it already! Asuka's gonna die!
+Dialogue: 0,0:23:34.62,0:23:37.16,Sign,ep2-b05-04,0,0,0,,{\an7\pos(4,140)\fnNunito ExtraBold\fs24\b1\i0\c&H1E1E1E&\3c&HF0F4F4&\bord3\shad0\blur0.5}Non-\Nburnable
+Dialogue: 0,0:23:34.62,0:23:37.16,Sign,ep2-b05-05,0,0,0,,{\an8\pos(124,90)\fnNunito ExtraBold\fs24\b1\i0\c&H1E1E1E&\3c&HF0F4F4&\bord3\shad0\blur0.5}Burnable
+Dialogue: 1,0:23:49.03,0:23:50.56,Default,Mako,0,0,0,,I'm sorry...
+Dialogue: 1,0:24:01.38,0:24:02.76,Default,Mako,0,0,0,,It hurts...
+Dialogue: 1,0:24:03.38,0:24:05.15,Default,Mako,0,0,0,,The rain... it hurts...
+Dialogue: 1,0:24:13.00,0:24:14.00,Default,Riino,0,0,0,,Makomi.
+Dialogue: 1,0:24:15.85,0:24:17.06,Default,Mako,0,0,0,,I...
+Dialogue: 1,0:24:17.06,0:24:22.03,Default,Mako,0,0,0,,If everyone can make up, I don't need a wish at all.
+Dialogue: 1,0:24:22.03,0:24:24.65,Default,Riino,0,0,0,,Asuka came out and said she's quitting the club.
+Dialogue: 1,0:24:25.63,0:24:27.71,Default,Riino,0,0,0,,They hit a wall, those girls.
+Dialogue: 0,0:24:27.61,0:24:31.55,Sign,ep2-b05-06,0,0,0,,{\an6\pos(560,212)\fnKalam\fs44\b1\i0\c&HDDEBF0&\3c&H12171A&\bord3\shad0\blur0.5\fad(450,0)}Official Business\Nin Distant Lands
+Dialogue: 1,0:24:28.54,0:24:32.06,Default,Riino,0,0,0,,Asuka's family is enormously rich, her parents strict.
+Dialogue: 1,0:24:32.38,0:24:34.37,Default,Riino,0,0,0,,A wealthy home, but a cold one.
+Dialogue: 1,0:24:36.22,0:24:40.87,Default,Riino,0,0,0,,Itaru is a coin-locker baby, alone in the world, a homeless middle-schooler.
+Dialogue: 1,0:24:36.22,0:24:42.22,TLNote,TL note,0,0,0,,TL note: Coin-locker baby: an infant abandoned in a station locker, a notorious social problem in 1970s Japan.
+Dialogue: 0,0:24:42.02,0:24:44.56,Sign,ep2-b05-07,0,0,0,,{\an4\pos(1062,250)\fnNunito ExtraBold\fs36\b1\i0\c&H8CDCF1&\3c&H3B4924&\bord3\shad0\blur0.5\fad(500,0)}Elementary\NSchool
+Dialogue: 0,0:24:42.02,0:24:44.56,Sign,ep2-s5b-01,0,0,0,,{\an4\pos(752,516)\fnKalam\fs30\b1\i0\c&H4A4A4A&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(500,0)}Oribe\NKotone
+Dialogue: 1,0:24:43.08,0:24:47.07,Default,Riino,0,0,0,,Kotone hated being ordinary. She wanted to rebel against society.
+Dialogue: 0,0:24:44.59,0:24:46.06,Sign,ep2-b05-08,0,0,0,,{\an4\pos(1062,236)\fnNunito ExtraBold\fs36\b1\i0\c&H8CDCF1&\3c&H3B4924&\bord3\shad0\blur0.5}Elementary\NSchool
+Dialogue: 0,0:24:44.59,0:24:46.06,Sign,ep2-s5b-02,0,0,0,,{\an4\pos(752,512)\fnKalam\fs30\b1\i0\c&H4A4A4A&\3c&HFFFFFF&\bord2\shad0\blur0.4}Oribe\NKotone
+Dialogue: 1,0:24:47.63,0:24:49.05,Default,Riino,0,0,0,,Still sentimental, even now.
+Dialogue: 1,0:24:50.76,0:24:53.25,Default,Riino,0,0,0,,What connected them was song.
+Dialogue: 1,0:24:54.12,0:24:59.23,Default,Riino,0,0,0,,Each layered her own melody, and they were connected by a wonderful harmony.
+Dialogue: 1,0:24:59.99,0:25:01.65,Default,Riino,0,0,0,,They were all covered in scars.
+Dialogue: 1,0:25:02.95,0:25:04.13,Default,Riino,0,0,0,,You are too, aren't you...
+Dialogue: 1,0:25:04.13,0:25:05.13,Default,Riino,0,0,0,,...Transparent-chan?
+Dialogue: 1,0:25:08.10,0:25:10.92,Default,Mako,0,0,0,,Why is Asuka-senpai quitting the club?
+Dialogue: 1,0:25:10.92,0:25:12.08,Default,Riino,0,0,0,,Career counseling.
+Dialogue: 1,0:25:12.36,0:25:13.50,Default,Mako,0,0,0,,Huh?
+Dialogue: 1,0:25:13.50,0:25:15.07,Default,Riino,0,0,0,,It's that 'family standing' thing.
+Dialogue: 1,0:25:15.07,0:25:16.19,Default,Mako,0,0,0,,B-But...
+Dialogue: 1,0:25:16.57,0:25:19.35,Default,Riino,0,0,0,,She grew up in a cold birdcage, so that girl...
+Dialogue: 1,0:25:19.70,0:25:21.08,Default,Riino,0,0,0,,...doesn't know how to laugh.
+Dialogue: 1,0:25:21.08,0:25:24.38,Default,Mako,0,0,0,,Huh? But she's always so—
+Dialogue: 1,0:25:24.38,0:25:25.38,Default,Riino,0,0,0,,It's on purpose.
+Dialogue: 1,0:25:25.87,0:25:30.00,Default,Riino,0,0,0,,Whatever happens, she makes herself smile, hoping to learn how to laugh.
+Dialogue: 1,0:25:30.00,0:25:32.58,Default,Riino,0,0,0,,In truth, a girl who can't show her feelings well.
+Dialogue: 1,0:25:32.58,0:25:34.43,Default,Riino,0,0,0,,A girl who can't show herself well.
+Dialogue: 1,0:25:34.43,0:25:36.55,Default,Mako,0,0,0,,{\i1}She's just like me.
+Dialogue: 1,0:25:36.55,0:25:41.07,Default,Mako,0,0,0,,I don't even know my own wish, let alone other people's wishes...
+Dialogue: 1,0:25:41.07,0:25:42.83,Default,Riino,0,0,0,,Oh, but everyone's the same.
+Dialogue: 1,0:25:42.83,0:25:43.83,Default,Mako,0,0,0,,Huh?
+Dialogue: 1,0:25:45.82,0:25:47.11,Default,Riino,0,0,0,,It'll let up soon.
+Dialogue: 1,0:25:47.49,0:25:49.03,Default,Riino,0,0,0,,I'm a sunshine girl.
+Dialogue: 1,0:25:47.49,0:25:52.79,TLNote,TL note,0,0,0,,TL note: 'Hare-onna': a woman whom good weather is said to follow.
+Dialogue: 1,0:25:59.29,0:26:00.29,Default,Riino,0,0,0,,Hey.
+Dialogue: 1,0:26:03.34,0:26:04.97,Default,Riino,0,0,0,,Mind if I kidnap you for a bit?
+Dialogue: 1,0:26:06.13,0:26:08.11,Default,Mako,0,0,0,,Eeeek!?
+Dialogue: 1,0:26:10.84,0:26:11.84,Default,Itaru,0,0,0,,Sorry...
+Dialogue: 1,0:26:12.14,0:26:15.01,Default,Asuka,0,0,0,,Please don't. I don't want to be apologized to...
+Dialogue: 1,0:26:15.69,0:26:18.68,Default,Itaru,0,0,0,,Asukacchi, c'mon, you can't say it like that.
+Dialogue: 1,0:26:19.78,0:26:22.59,Default,Asuka,0,0,0,,Because you meant it, Itaru. And I...
+Dialogue: 1,0:26:23.15,0:26:24.21,Default,Asuka,0,0,0,,...meant it too.
+Dialogue: 1,0:26:25.99,0:26:26.99,Default,Asuka,0,0,0,,But...
+Dialogue: 1,0:26:27.63,0:26:28.87,Default,Asuka,0,0,0,,It hurt.
+Dialogue: 1,0:26:28.87,0:26:29.87,Default,Itaru,0,0,0,,Sorry...
+Dialogue: 1,0:26:30.34,0:26:31.34,Default,Asuka,0,0,0,,Right here...
+Dialogue: 1,0:26:32.66,0:26:33.74,Default,Itaru,0,0,0,,A-Asukacchi...
+Dialogue: 1,0:26:34.34,0:26:37.83,Default,Kotone,0,0,0,,Kotone and everyone haven't changed a bit in a year, huh.
+Dialogue: 1,0:26:37.83,0:26:38.97,Default,Itaru,0,0,0,,We're hopeless.
+Dialogue: 1,0:26:38.97,0:26:39.91,Default,Asuka,0,0,0,,We are hopeless.
+Dialogue: 1,0:26:39.91,0:26:40.99,Default,Kotone,0,0,0,,Hopeless, huh.
+Dialogue: 1,0:26:41.38,0:26:42.85,Default,Kotone,0,0,0,,Still blank. Pure white.
+Dialogue: 1,0:26:43.25,0:26:44.72,Default,Asuka,0,0,0,,We couldn't figure it out.
+Dialogue: 1,0:26:44.72,0:26:46.22,Default,Itaru,0,0,0,,It's last year all over again.
+Dialogue: 1,0:26:46.53,0:26:47.80,Default,Kotone,0,0,0,,We did it again...
+Dialogue: 1,0:26:48.35,0:26:52.12,Default,Asuka,0,0,0,,But that time, President Nocchon's song saved us.
+Dialogue: 1,0:26:52.90,0:26:53.92,Default,Kotone,0,0,0,,Yeah.
+Dialogue: 1,0:26:54.28,0:26:55.98,Default,Itaru,0,0,0,,This year was awful too.
+Dialogue: 1,0:26:55.98,0:26:57.50,Default,Kotone,0,0,0,,Another dramatic day.
+Dialogue: 1,0:26:57.50,0:27:00.31,Default,Asuka,0,0,0,,But this time is a little different, isn't it?
+Dialogue: 1,0:27:00.31,0:27:01.83,Default,Itaru,0,0,0,,Yeah. This tiny kid...
+Dialogue: 1,0:27:03.35,0:27:04.80,Default,Itaru,0,0,0,,...a year below us showed up.
+Dialogue: 1,0:27:05.48,0:27:08.44,Default,Itaru,0,0,0,,Ah! The time, the time! We gotta get it done!
+Dialogue: 1,0:27:08.44,0:27:10.04,Default,Asuka,0,0,0,,Yes. This year for sure!
+Dialogue: 1,0:27:10.33,0:27:12.08,Default,Kotone,0,0,0,,Guess the rebellious phase is over.
+Dialogue: 1,0:27:12.58,0:27:13.56,Default,Kotone,0,0,0,,We can write 'em!
+Dialogue: 1,0:27:13.56,0:27:14.49,Default,Asuka,0,0,0,,Yes, we can!
+Dialogue: 1,0:27:14.49,0:27:15.44,Default,Itaru,0,0,0,,We sure can!
+Dialogue: 1,0:27:16.34,0:27:17.95,Default,Trio,0,0,0,,Thanks to that girl!
+Dialogue: 1,0:27:18.88,0:27:22.78,Default,Asuka,0,0,0,,Ahahaha! Ahaha!
+Dialogue: 1,0:27:22.78,0:27:29.68,Default,Asuka,0,0,0,,What's the matter, you two? Your eyes are round as saucers. Hehe... ahaha!
+Dialogue: 1,0:27:29.68,0:27:32.46,Default,Itaru & Kotone,0,0,0,,Asuka laughed!
+Dialogue: 1,0:27:35.92,0:27:37.23,Default,Mako,0,0,0,,What is this place...?
+Dialogue: 1,0:27:37.23,0:27:38.37,Default,Mako,0,0,0,,Amazing...
+Dialogue: 1,0:27:38.37,0:27:39.37,Default,Riino,0,0,0,,Isn't it?
+Dialogue: 1,0:27:41.68,0:27:43.97,Default,Mako,0,0,0,,But somehow, it looks sad...
+Dialogue: 1,0:27:44.50,0:27:47.74,Default,Riino,0,0,0,,This is the place where, long ago, Orihime sang.
+Dialogue: 1,0:27:48.61,0:27:52.10,Default,Riino,0,0,0,,For every atonement Orihime made, this tree has answered,
+Dialogue: 1,0:27:52.54,0:27:54.71,Default,Riino,0,0,0,,to shoulder the people's wishes.
+Dialogue: 1,0:27:55.35,0:27:59.08,Default,Riino,0,0,0,,Each time, it grew so much, and grew so tired.
+Dialogue: 1,0:27:59.88,0:28:04.76,Default,Riino,0,0,0,,Perhaps this tree is the very mercy of the god who cared for Orihime.
+Dialogue: 1,0:28:05.14,0:28:07.83,Default,Mako,0,0,0,,I... I don't know anymore.
+Dialogue: 1,0:28:08.35,0:28:10.05,Default,Mako,0,0,0,,What I should wish for...
+Dialogue: 1,0:28:10.38,0:28:11.23,Default,Riino,0,0,0,,Mm.
+Dialogue: 1,0:28:11.23,0:28:14.99,Default,Mako,0,0,0,,Even if someone like me sang, what would be the point?
+Dialogue: 1,0:28:16.25,0:28:21.06,Default,Mako,0,0,0,,I hate how tiny and immature I am. I'm so pathetic, I can't stand it...
+Dialogue: 1,0:28:21.82,0:28:26.94,Default,Mako,0,0,0,,I can't sing at all, and I wonder if someone like me is even needed...
+Dialogue: 1,0:28:27.28,0:28:29.28,Default,Riino,0,0,0,,Don't get full of yourself, Private.
+Dialogue: 1,0:28:29.56,0:28:32.58,Default,Mako,0,0,0,,But I... I'm a clumsy, slowpoke...
+Dialogue: 1,0:28:32.58,0:28:37.29,Default,Riino,0,0,0,,Dummy. You're my hope.
+Dialogue: 1,0:28:37.80,0:28:39.00,Default,Mako,0,0,0,,Hope...?
+Dialogue: 1,0:28:39.54,0:28:41.74,Default,Riino,0,0,0,,I found her, in this whole wide world.
+Dialogue: 1,0:28:42.50,0:28:44.80,Default,Riino,0,0,0,,A girl whose dream is a truly wonderful color.
+Dialogue: 1,0:28:45.39,0:28:48.69,Default,Mako,0,0,0,,I... my dream has no color.
+Dialogue: 1,0:28:48.69,0:28:49.69,Default,Mako,0,0,0,,That's why...
+Dialogue: 1,0:28:50.13,0:28:51.78,Default,Riino,0,0,0,,I told you, 'that's exactly why'.
+Dialogue: 1,0:28:52.13,0:28:53.14,Default,Mako,0,0,0,,Huh?
+Dialogue: 1,0:28:53.14,0:28:56.91,Default,Riino,0,0,0,,Because you're a clumsy, slowpoke turtle, you can find a wonderful color.
+Dialogue: 1,0:28:53.14,0:28:58.51,TLNote,TL note,0,0,0,,TL note: A catchphrase from the 1983 drama 'Stewardess Monogatari'.
+Dialogue: 1,0:28:58.42,0:28:59.78,Default,Riino,0,0,0,,After all, you're still...
+Dialogue: 1,0:29:00.24,0:29:02.82,Default,Riino,0,0,0,,...only standing at the starting line.
+Dialogue: 1,0:29:05.86,0:29:09.69,Default,Riino,0,0,0,,Your song, your dream, all of it... still lies ahead. Okay?
+Dialogue: 1,0:29:10.74,0:29:11.69,Default,Riino,0,0,0,,This...
+Dialogue: 1,0:29:12.34,0:29:16.01,Default,Riino,0,0,0,,For every tanzaku lying here, someone has grown,
+Dialogue: 1,0:29:16.36,0:29:18.16,Default,Riino,0,0,0,,using this tree as a stepping stone.
+Dialogue: 1,0:29:18.80,0:29:21.11,Default,Riino,0,0,0,,Someday your time will come too, Makomi.
+Dialogue: 1,0:29:21.96,0:29:24.10,Default,Riino,0,0,0,,Growing is the privilege of the immature.
+Dialogue: 1,0:29:28.40,0:29:29.71,Default,Riino,0,0,0,,It's time.
+Dialogue: 1,0:29:31.89,0:29:32.99,Default,Riino,0,0,0,,Hiiragi Mako!
+Dialogue: 1,0:29:36.44,0:29:37.67,Default,Riino,0,0,0,,Don't look back!
+Dialogue: 1,0:29:39.39,0:29:40.72,Default,Riino,0,0,0,,Eyes front!
+Dialogue: 1,0:29:41.53,0:29:42.51,Default,Mako,0,0,0,,Yes...!
+Dialogue: 1,0:29:42.51,0:29:45.83,Default,Riino,0,0,0,,Now grit your teeth and shine with everything you've got!
+Dialogue: 1,0:29:50.77,0:29:52.38,Default,Riino,0,0,0,,Right heeere—!
+Dialogue: 1,0:29:52.38,0:29:55.17,Default,Riino,0,0,0,,Flyyy—!
+Dialogue: 1,0:29:57.02,0:29:58.11,Song,Mako and Hina,0,0,0,,The stars twinkle;
+Dialogue: 1,0:29:58.11,0:30:00.93,Song,Mako and Hina,0,0,0,,we pour our wishes into the tanzaku,
+Dialogue: 1,0:30:00.93,0:30:02.81,Song,Mako and Hina,0,0,0,,and once we've cast our magic,
+Dialogue: 1,0:30:02.81,0:30:10.32,Song,Mako and Hina,0,0,0,,let's meet here again...!
+Dialogue: 0,0:30:21.66,0:30:24.97,Sign,ep2-b05-09,0,0,0,,{\an6\pos(1076,176)\fnMali SemiBold\fs36\b1\i0\c&HFFFFFF&\3c&H8F70C0&\bord3\shad0\blur0.6\fad(400,500)}Dream!
+Dialogue: 0,0:30:21.66,0:30:24.97,Sign,ep2-b05-10,0,0,0,,{\an6\pos(1076,308)\fnMali SemiBold\fs36\b1\i0\c&HFFFFFF&\3c&H2E8C9A&\bord3\shad0\blur0.6\fad(400,500)}Hope!
+Dialogue: 0,0:30:21.66,0:30:24.97,Sign,ep2-b05-11,0,0,0,,{\an6\pos(1076,420)\fnMali SemiBold\fs36\b1\i0\c&HFFFFFF&\3c&H3C7FB0&\bord3\shad0\blur0.6\fad(400,500)}Practice!
+Dialogue: 0,0:30:21.66,0:30:24.97,Sign,ep2-b05-12,0,0,0,,{\an6\pos(1076,528)\fnMali SemiBold\fs36\b1\i0\c&HFFFFFF&\3c&HA88F4A&\bord3\shad0\blur0.6\fad(400,500)}Don't run\Naway!
+Dialogue: 1,0:30:26.13,0:30:27.46,Default,Riino,0,0,0,,Okay.
+Dialogue: 1,0:30:27.97,0:30:31.11,Song,Mako and Hina,0,0,0,,Hey, you know? A pounding heart is all I need
+Dialogue: 1,0:30:31.11,0:30:34.85,Song,Mako and Hina,0,0,0,,Even back to back, I'm fine
+Dialogue: 1,0:30:34.85,0:30:38.76,Song,Mako and Hina,0,0,0,,I can feel my connection with you
+Dialogue: 1,0:30:38.76,0:30:42.16,Song,Mako and Hina,0,0,0,,Hey! Unseen by the sun,
+Dialogue: 1,0:30:42.16,0:30:44.46,Song,Mako and Hina,0,0,0,,unknown to the blue sky,
+Dialogue: 1,0:30:44.46,0:30:48.96,Song,Mako and Hina,0,0,0,,the stars twinkle and sparkle for us
+Dialogue: 1,0:30:49.60,0:30:55.37,Song,Mako and Hina,0,0,0,,Found another one! Look, a shooting star
+Dialogue: 1,0:30:55.35,0:30:56.77,Default,Asuka,0,0,0,,Sorry, Makomi!
+Dialogue: 1,0:30:55.37,0:30:59.16,Song,Mako and Hina,0,0,0,,It'll vanish if we close our eyes, so
+Dialogue: 1,0:30:57.23,0:30:58.86,Default,Mako,0,0,0,,Thank you so much!
+Dialogue: 1,0:30:59.16,0:31:04.86,Song,Mako and Hina,0,0,0,,before we make a wish, let's fly right here!
+Dialogue: 1,0:31:04.86,0:31:09.60,Song,Mako and Hina,0,0,0,,"Let's meet just once in 365 days!"
+Dialogue: 1,0:31:09.60,0:31:14.88,Song,Mako and Hina,0,0,0,,Run, overflowing heart! Faster than my feelings!
+Dialogue: 1,0:31:15.17,0:31:18.09,Song,Mako and Hina,0,0,0,,By tomorrow, we can't meet anymore
+Dialogue: 1,0:31:18.09,0:31:20.41,Song,Mako and Hina,0,0,0,,So don't leave my side
+Dialogue: 1,0:31:20.41,0:31:23.23,Song,Mako and Hina,0,0,0,,Hey! Keep holding me tight
+Dialogue: 1,0:31:23.23,0:31:28.63,Song,Mako and Hina,0,0,0,,Right here, let's fly!
+Dialogue: 1,0:31:33.82,0:31:35.82,Default,Mako,0,0,0,,The world is slippery.
+Dialogue: 1,0:31:36.27,0:31:40.48,Default,Mako,0,0,0,,So I'll run looking straight ahead, so I don't slip and fall.
+Dialogue: 1,0:31:41.30,0:31:43.01,Default,Mako,0,0,0,,If I fall, I'll take it all in:
+Dialogue: 1,0:31:43.27,0:31:46.48,Default,Mako,0,0,0,,the pain of being hurt. And then I'll get back up,
+Dialogue: 1,0:31:46.48,0:31:48.11,Default,Mako,0,0,0,,remembering my hope.
+Dialogue: 1,0:31:49.52,0:31:50.98,Default,Mako,0,0,0,,I will sing my dream.
+Dialogue: 1,0:31:51.50,0:31:57.19,Song,Song,0,0,0,,Let's sing a song, for our dreams
+Dialogue: 1,0:31:57.19,0:32:03.06,Song,Song,0,0,0,,Go on, take a big, deep breath
+Dialogue: 1,0:32:03.41,0:32:08.83,Song,Song,0,0,0,,You don't have to believe
+Dialogue: 1,0:32:08.83,0:32:14.12,Song,Song,0,0,0,,You don't have to doubt
+Dialogue: 1,0:32:14.12,0:32:19.89,Song,Song,0,0,0,,Let's sing a song, for our dreams (and for hope, too)
+Dialogue: 1,0:32:19.68,0:32:21.27,Default,Hina,0,0,0,,Mako-chan...?
+Dialogue: 1,0:32:19.89,0:32:26.25,Song,Song,0,0,0,,Go on, take a big, deep breath (stretch up tall, go on)
+Dialogue: 1,0:32:21.27,0:32:22.95,Default,Hina,0,0,0,,Good night.
+Dialogue: 1,0:32:22.95,0:32:26.25,Default,Riino,0,0,0,,Fail plenty, and succeed plenty.
+Dialogue: 1,0:32:26.25,0:32:32.26,Default,Riino,0,0,0,,Every girl can use magic. A very special spell, as ordinary as they come.
+Dialogue: 1,0:32:26.25,0:32:31.44,Song,Song,0,0,0,,Look beyond the clouds (don't hang your head):
+Dialogue: 1,0:32:31.44,0:32:37.04,Song,Song,0,0,0,,it's always blue sky there (come on, let's look at the sky)
+Dialogue: 1,0:32:34.35,0:32:35.76,Default,Riino,0,0,0,,Someday, I too...
+Dialogue: 1,0:32:36.76,0:32:37.76,Default,Riino,0,0,0,,Wait for me,
+Dialogue: 1,0:32:37.04,0:32:42.27,Song,Song,0,0,0,,Grab a whole lot of what you love (love and courage)
+Dialogue: 1,0:32:38.56,0:32:39.56,Default,Riino,0,0,0,,Onii-chan.
+Dialogue: 0,0:32:42.30,0:32:45.37,Sign,ep2-sign-07,0,0,0,,{\an8\pos(215,456)\fnMali\fs54\b1\i0\c&HFFFFFF&\3c&HB06F2A&\bord3\shad0\blur0.5\fad(200,350)}Gonna do\Nmy best
+Dialogue: 0,0:32:42.30,0:32:45.37,Sign,ep2-sign-08,0,0,0,,{\an2\pos(500,250)\fnMali\fs54\b1\i0\c&HFFFFFF&\3c&H1E60C8&\bord3\shad0\blur0.5\fad(200,350)}Do your\Nbest♪
+Dialogue: 0,0:32:42.30,0:32:45.37,Sign,ep2-sign-09,0,0,0,,{\an4\pos(866,330)\fnKalam\fs46\b1\i0\c&HFFFFFF&\3c&H0874A8&\bord3\shad0\blur0.5\fad(200,350)}I'll do\Nmy best
+Dialogue: 0,0:32:42.30,0:32:45.37,Sign,ep2-sign-10,0,0,0,,{\an2\pos(1105,250)\fnKalam\fs50\b1\i0\c&HFFFFFF&\3c&H3A9A3E&\bord3\shad0\blur0.5\fad(200,350)}I shall do\Nmy best
+Dialogue: 1,0:32:42.58,0:32:44.98,Default,Mako,0,0,0,,What is the name of your hope?
+Dialogue: 1,0:32:45.36,0:32:48.50,Song,Song,0,0,0,,and squeeze it tight, come on (hug them close, come on)
+Dialogue: 1,0:32:45.88,0:32:47.83,Default,Mako,0,0,0,,Please tell me the color of your dream.
+Dialogue: 1,0:32:48.50,0:32:54.22,Song,Song,0,0,0,,Come on, let's play (in a great big voice)
+Dialogue: 1,0:32:48.53,0:32:51.08,Default,Mako,0,0,0,,Let's sing together. I'm sure...
+Dialogue: 1,0:32:51.84,0:32:53.15,Default,Mako,0,0,0,,...you'll find it!
+Dialogue: 1,0:32:54.28,0:32:59.84,Song,Song,0,0,0,,a melody (hum along)
+Dialogue: 1,0:32:59.84,0:33:05.26,Song,Song,0,0,0,,With today's tears,
+Dialogue: 0,0:32:59.95,0:33:09.40,Sign,ep2-roll0-000a,0,0,0,,{\an4\move(712,708.2,712,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Cast
+Dialogue: 0,0:33:00.39,0:33:10.67,Sign,ep2-roll0-001b,0,0,0,,{\an4\move(813,763,813,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Mimori Suzuko
+Dialogue: 0,0:33:00.42,0:33:10.73,Sign,ep2-roll0-001a,0,0,0,,{\an6\move(440,763,440,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Washioka Itaru
+Dialogue: 0,0:33:01.92,0:33:12.20,Sign,ep2-roll0-002b,0,0,0,,{\an4\move(814,763,814,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Imai Asami
+Dialogue: 0,0:33:01.99,0:33:12.23,Sign,ep2-roll0-002a,0,0,0,,{\an6\move(441,761,441,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Asagi Asuka
+Dialogue: 0,0:33:03.46,0:33:13.74,Sign,ep2-roll0-003b,0,0,0,,{\an4\move(814,763,814,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kitamura Eri
+Dialogue: 0,0:33:03.56,0:33:13.77,Sign,ep2-roll0-003a,0,0,0,,{\an6\move(442,758,442,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Oribe Kotone
+Dialogue: 0,0:33:04.99,0:33:15.27,Sign,ep2-roll0-004b,0,0,0,,{\an4\move(813,763,813,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Anzai Chika
+Dialogue: 0,0:33:05.06,0:33:15.30,Sign,ep2-roll0-004a,0,0,0,,{\an6\move(440,761,440,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hiiragi Mako
+Dialogue: 1,0:33:05.60,0:33:10.98,Song,Song,0,0,0,,tomorrow turns beautiful
+Dialogue: 0,0:33:06.49,0:33:16.80,Sign,ep2-roll0-005b,0,0,0,,{\an4\move(813,763,813,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Nanjou Yoshino
+Dialogue: 0,0:33:06.59,0:33:16.80,Sign,ep2-roll0-005a,0,0,0,,{\an6\move(418,760,418,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hoesaki Riino
+Dialogue: 0,0:33:08.10,0:33:18.34,Sign,ep2-roll0-006a,0,0,0,,{\an6\move(487,762,487,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hina
+Dialogue: 0,0:33:09.56,0:33:19.84,Sign,ep2-roll0-007b,0,0,0,,{\an4\move(815,763,815,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sagami Kana
+Dialogue: 0,0:33:09.60,0:33:19.87,Sign,ep2-roll0-007a,0,0,0,,{\an6\move(464,763,464,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Myure
+Dialogue: 1,0:33:11.24,0:33:16.86,Song,Song,0,0,0,,Let's sing a song,
+Dialogue: 1,0:33:17.17,0:33:22.31,Song,Song,0,0,0,,for the future, la la
+Dialogue: 0,0:33:49.47,0:33:54.94,Sign,ep2-roll1-000a,0,0,0,,{\an4\move(697,729.9,697,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Original Work
+Dialogue: 1,0:33:50.00,0:33:54.66,Song,Song,0,0,0,,"They couldn't meet even once in 365 days"—
+Dialogue: 0,0:33:51.91,0:33:57.58,Sign,ep2-roll1-002a,0,0,0,,{\an4\move(753,752,753,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Original Character Design
+Dialogue: 0,0:33:52.14,0:33:57.85,Sign,ep2-roll1-003a,0,0,0,,{\an4\move(729,757,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kantoku
+Dialogue: 0,0:33:54.58,0:34:00.21,Sign,ep2-roll1-004a,0,0,0,,{\an4\move(764,749,764,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Screenplay, Storyboard, Episode Director
+Dialogue: 1,0:33:54.66,0:34:01.51,Song,Song,0,0,0,,a story I can hardly believe, seeing how
+Dialogue: 0,0:33:54.81,0:34:00.48,Sign,ep2-roll1-005a,0,0,0,,{\an4\move(728,753,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Numata Seiya
+Dialogue: 0,0:33:56.64,0:34:02.28,Sign,ep2-roll1-006a,0,0,0,,{\an4\move(772,749,772,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Character Design
+Dialogue: 0,0:33:56.91,0:34:02.55,Sign,ep2-roll1-007a,0,0,0,,{\an4\move(728,753,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Iwamoto Rina
+Dialogue: 0,0:33:58.71,0:34:04.35,Sign,ep2-roll1-008a,0,0,0,,{\an4\move(817,751,817,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Key Animation
+Dialogue: 0,0:33:58.98,0:34:04.62,Sign,ep2-roll1-009b,0,0,0,,{\an4\move(817,753,817,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hayasaka Satsuki
+Dialogue: 0,0:33:58.98,0:34:04.62,Sign,ep2-roll1-009a,0,0,0,,{\an6\move(465,752,465,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Iwamoto Rina
+Dialogue: 0,0:33:59.25,0:34:04.92,Sign,ep2-roll1-010a,0,0,0,,{\an6\move(465,753,465,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Numata Seiya
+Dialogue: 0,0:33:59.68,0:34:05.32,Sign,ep2-roll1-011a,0,0,0,,{\an6\move(464,753,464,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Koga Miyuki
+Dialogue: 0,0:33:59.68,0:34:05.32,Sign,ep2-roll1-011b,0,0,0,,{\an4\move(817,753,817,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Fujimoto Mayu
+Dialogue: 0,0:33:59.95,0:34:05.62,Sign,ep2-roll1-012a,0,0,0,,{\an6\move(464,753,464,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Katori Yasue
+Dialogue: 0,0:33:59.95,0:34:05.62,Sign,ep2-roll1-012b,0,0,0,,{\an4\move(817,753,817,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Ayabe Miho
+Dialogue: 0,0:34:01.22,0:34:06.85,Sign,ep2-roll1-013a,0,0,0,,{\an4\move(704,751,704,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}In-Between Animation
+Dialogue: 1,0:34:01.51,0:34:03.41,Song,Song,0,0,0,,they're always snuggled close
+Dialogue: 0,0:34:03.02,0:34:08.66,Sign,ep2-roll1-015a,0,0,0,,{\an4\move(773,749,773,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Color Coordinator
+Dialogue: 0,0:34:03.25,0:34:08.92,Sign,ep2-roll1-016a,0,0,0,,{\an4\move(729,753,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Iwamoto Rina
+Dialogue: 1,0:34:03.41,0:34:06.69,Song,Song,0,0,0,,and laughing together,
+Dialogue: 0,0:34:04.25,0:34:09.86,Sign,ep2-roll1-017a,0,0,0,,{\an4\move(775,749,775,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Color Design, Color Coordination, Check
+Dialogue: 0,0:34:04.49,0:34:10.12,Sign,ep2-roll1-018a,0,0,0,,{\an4\move(728,753,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Takaya Tomoe
+Dialogue: 0,0:34:05.42,0:34:11.09,Sign,ep2-roll1-019a,0,0,0,,{\an4\move(704,755,704,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Finishing
+Dialogue: 1,0:34:06.69,0:34:12.21,Song,Song,0,0,0,,gazing up at the summer constellations
+Dialogue: 0,0:34:07.22,0:34:13.43,Sign,ep2-roll1-021a,0,0,0,,{\an4\move(707,751,707,24.7)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Art Director
+Dialogue: 0,0:34:07.49,0:34:13.43,Sign,ep2-roll1-022a,0,0,0,,{\an4\move(728,753,728,56.6)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Mochizuki Takuma
+Dialogue: 0,0:34:07.79,0:34:13.43,Sign,ep2-roll1-023a,0,0,0,,{\an4\move(757,746,757,85.9)\fnNunito ExtraBold\fs20\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}(Studio Tulip)
+Dialogue: 0,0:34:08.72,0:34:14.36,Sign,ep2-roll1-024a,0,0,0,,{\an4\move(708,750,708,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Art Setting
+Dialogue: 0,0:34:08.96,0:34:14.63,Sign,ep2-roll1-025a,0,0,0,,{\an4\move(730,757,730,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Tanaka Rei
+Dialogue: 0,0:34:09.26,0:34:14.90,Sign,ep2-roll1-026a,0,0,0,,{\an4\move(730,753,730,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hayasaka Satsuki
+Dialogue: 0,0:34:10.22,0:34:15.86,Sign,ep2-roll1-027a,0,0,0,,{\an4\move(748,752,748,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Design Works
+Dialogue: 0,0:34:10.49,0:34:16.13,Sign,ep2-roll1-028a,0,0,0,,{\an4\move(739,753,739,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kyun Lab.
+Dialogue: 0,0:34:11.46,0:34:17.10,Sign,ep2-roll1-029a,0,0,0,,{\an4\move(707,750,707,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Art Assistance
+Dialogue: 0,0:34:11.69,0:34:17.37,Sign,ep2-roll1-030a,0,0,0,,{\an4\move(728,755,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Naitou Mayu
+Dialogue: 0,0:34:12.66,0:34:18.33,Sign,ep2-roll1-031a,0,0,0,,{\an4\move(695,750,695,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Backgrounds
+Dialogue: 0,0:34:12.93,0:34:18.57,Sign,ep2-roll1-032a,0,0,0,,{\an4\move(788,752,788,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Studio Tulip
+Dialogue: 0,0:34:13.19,0:34:18.87,Sign,ep2-roll1-033b,0,0,0,,{\an4\move(906,756,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Ooya Naoki  ·  Kashikawa Eiji
+Dialogue: 0,0:34:13.19,0:34:18.87,Sign,ep2-roll1-033a,0,0,0,,{\an6\move(376,753,376,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Oota Makoto
+Dialogue: 1,0:34:13.42,0:34:18.63,Song,Song,0,0,0,,However far apart two people are,
+Dialogue: 0,0:34:13.49,0:34:19.13,Sign,ep2-roll1-034b,0,0,0,,{\an4\move(906,753,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Suzuki Daisuke  ·  Takiguchi Katsuhisa
+Dialogue: 0,0:34:13.49,0:34:19.17,Sign,ep2-roll1-034a,0,0,0,,{\an6\move(376,751,376,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kataoka Yukino
+Dialogue: 0,0:34:13.76,0:34:19.43,Sign,ep2-roll1-035b,0,0,0,,{\an4\move(906,756,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Tomatsu Haruka  ·  Park Kyung-seok
+Dialogue: 0,0:34:13.80,0:34:19.43,Sign,ep2-roll1-035a,0,0,0,,{\an6\move(376,751,376,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Takeuchi Saori
+Dialogue: 0,0:34:14.06,0:34:19.70,Sign,ep2-roll1-036b,0,0,0,,{\an4\move(906,753,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Tomita Erisa  ·  Akutsu Haruka
+Dialogue: 0,0:34:14.06,0:34:19.70,Sign,ep2-roll1-036a,0,0,0,,{\an6\move(376,753,376,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Takahashi Masako
+Dialogue: 0,0:34:14.30,0:34:20.00,Sign,ep2-roll1-037b,0,0,0,,{\an4\move(906,757,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Enomoto Ayano  ·  Wei Siman
+Dialogue: 0,0:34:14.33,0:34:20.00,Sign,ep2-roll1-037a,0,0,0,,{\an6\move(376,754,376,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Wu Junming
+Dialogue: 0,0:34:14.60,0:34:20.27,Sign,ep2-roll1-038b,0,0,0,,{\an4\move(906,757,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Zhong Qi  ·  Negishi Daisuke
+Dialogue: 0,0:34:14.60,0:34:20.27,Sign,ep2-roll1-038a,0,0,0,,{\an6\move(376,756,376,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Satou Hitomi
+Dialogue: 0,0:34:14.90,0:34:20.57,Sign,ep2-roll1-039a,0,0,0,,{\an6\move(376,756,376,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hosoi Tomoyasu
+Dialogue: 0,0:34:14.90,0:34:20.57,Sign,ep2-roll1-039b,0,0,0,,{\an4\move(906,756,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Song Meiling
+Dialogue: 0,0:34:15.16,0:34:20.84,Sign,ep2-roll1-040b,0,0,0,,{\an4\move(907,756,907,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Ogawa Ryou  ·  Hashimoto Yuuta
+Dialogue: 0,0:34:15.20,0:34:20.84,Sign,ep2-roll1-040a,0,0,0,,{\an6\move(375,754,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hashimoto Yuuta
+Dialogue: 0,0:34:15.43,0:34:21.14,Sign,ep2-roll1-041b,0,0,0,,{\an4\move(907,758,907,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Wang Baochong  ·  Kawasaki Haruna
+Dialogue: 0,0:34:15.46,0:34:21.14,Sign,ep2-roll1-041a,0,0,0,,{\an6\move(375,756,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Katou Manabu
+Dialogue: 0,0:34:15.73,0:34:21.40,Sign,ep2-roll1-042b,0,0,0,,{\an4\move(907,756,907,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sugawara Azusa  ·  Ding Ruiyuan
+Dialogue: 0,0:34:15.76,0:34:21.40,Sign,ep2-roll1-042a,0,0,0,,{\an6\move(375,753,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Taira Haruka
+Dialogue: 0,0:34:16.03,0:34:21.70,Sign,ep2-roll1-043b,0,0,0,,{\an4\move(906,756,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kimura Akihiro  ·  Huang Tianyong
+Dialogue: 0,0:34:16.03,0:34:21.70,Sign,ep2-roll1-043a,0,0,0,,{\an6\move(375,754,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Wang Shen
+Dialogue: 0,0:34:16.33,0:34:21.97,Sign,ep2-roll1-044a,0,0,0,,{\an6\move(375,753,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Mutou Tomomi
+Dialogue: 0,0:34:16.33,0:34:22.00,Sign,ep2-roll1-044b,0,0,0,,{\an4\move(906,752,906,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sunagawa Tomomi  ·  Tanaka Sayuri
+Dialogue: 0,0:34:16.56,0:34:22.27,Sign,ep2-roll1-045b,0,0,0,,{\an4\move(906,757,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Wang  ·  Ge Lin
+Dialogue: 0,0:34:16.60,0:34:22.27,Sign,ep2-roll1-045a,0,0,0,,{\an6\move(375,753,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Zhang Changqian
+Dialogue: 0,0:34:16.90,0:34:22.57,Sign,ep2-roll1-046b,0,0,0,,{\an4\move(906,754,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kobayashi Ryou  ·  Negishi Daisuke
+Dialogue: 0,0:34:16.90,0:34:22.54,Sign,ep2-roll1-046a,0,0,0,,{\an6\move(375,753,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Saitou Taiga
+Dialogue: 0,0:34:17.30,0:34:22.97,Sign,ep2-roll1-047b,0,0,0,,{\an4\move(906,757,906,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Choi Ah-young
+Dialogue: 0,0:34:17.33,0:34:22.97,Sign,ep2-roll1-047a,0,0,0,,{\an6\move(375,754,375,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Mukumoto Yuri
+Dialogue: 1,0:34:18.63,0:34:23.66,Song,Song,0,0,0,,someday they'll be joined
+Dialogue: 0,0:34:19.43,0:34:25.07,Sign,ep2-roll1-049a,0,0,0,,{\an4\move(707,750,707,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Director of Photography
+Dialogue: 0,0:34:19.67,0:34:25.34,Sign,ep2-roll1-050a,0,0,0,,{\an4\move(728,754,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Matsui Shin'ya
+Dialogue: 0,0:34:20.00,0:34:25.61,Sign,ep2-roll1-051a,0,0,0,,{\an4\move(728,746,728,86)\fnNunito ExtraBold\fs20\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}(Chiptune)
+Dialogue: 0,0:34:20.87,0:34:26.51,Sign,ep2-roll1-052a,0,0,0,,{\an4\move(697,751,697,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Photography
+Dialogue: 0,0:34:21.17,0:34:26.81,Sign,ep2-roll1-053a,0,0,0,,{\an4\move(741,749,741,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Chiptune
+Dialogue: 0,0:34:21.40,0:34:27.07,Sign,ep2-roll1-054a,0,0,0,,{\an4\move(818,756,818,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Matsui Shin'ya  ·  Asagi Yasuhiro
+Dialogue: 0,0:34:21.67,0:34:27.34,Sign,ep2-roll1-055a,0,0,0,,{\an4\move(818,755,818,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kanehara Tomoya  ·  Yamamoto Satoshi
+Dialogue: 0,0:34:21.97,0:34:27.64,Sign,ep2-roll1-056a,0,0,0,,{\an6\move(464,753,464,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hamada Taishi
+Dialogue: 0,0:34:23.54,0:34:29.18,Sign,ep2-roll1-057a,0,0,0,,{\an4\move(695,748,695,87)\fnNunito ExtraBold\fs22\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Editing
+Dialogue: 0,0:34:23.77,0:34:29.41,Sign,ep2-roll1-058a,0,0,0,,{\an4\move(729,753,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Numata Seiya
+Dialogue: 0,0:34:24.17,0:34:29.84,Sign,ep2-roll1-059a,0,0,0,,{\an4\move(729,756,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hon'ami Hitoshi
+Dialogue: 1,0:34:25.00,0:34:29.96,Song,Song,0,0,0,,The distance between them now
+Dialogue: 0,0:34:25.14,0:34:30.81,Sign,ep2-roll1-060a,0,0,0,,{\an4\move(709,752,709,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Assistant Editor
+Dialogue: 0,0:34:25.41,0:34:31.08,Sign,ep2-roll1-061a,0,0,0,,{\an4\move(728,753,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Takarakura Shun'ya
+Dialogue: 0,0:34:26.41,0:34:32.05,Sign,ep2-roll1-062a,0,0,0,,{\an4\move(727,750,727,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Editing Studio
+Dialogue: 0,0:34:28.74,0:34:34.38,Sign,ep2-roll1-064a,0,0,0,,{\an4\move(763,752,763,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Opening Theme
+Dialogue: 0,0:34:29.01,0:34:34.68,Sign,ep2-roll1-065a,0,0,0,,{\an4\move(792,756,792,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}"Hoshizora Connection"
+Dialogue: 0,0:34:29.91,0:34:35.62,Sign,ep2-roll1-067a,0,0,0,,{\an4\move(782,756,782,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Lyrics, Composition, Arrangement: Mukai Kenji
+Dialogue: 1,0:34:29.96,0:34:33.04,Song,Song,0,0,0,,leads to me,
+Dialogue: 1,0:34:33.04,0:34:38.88,Song,Song,0,0,0,,linking their feelings from long ago
+Dialogue: 0,0:34:33.18,0:34:38.82,Sign,ep2-roll1-068a,0,0,0,,{\an4\move(702,751,702,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Insert Song 1
+Dialogue: 0,0:34:33.88,0:34:39.55,Sign,ep2-roll1-070a,0,0,0,,{\an4\move(784,755,784,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hiiragi Mako (CV Anzai Chika)
+Dialogue: 0,0:34:34.35,0:34:40.02,Sign,ep2-roll1-071a,0,0,0,,{\an4\move(780,755,780,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Lyrics: Numata Seiya
+Dialogue: 0,0:34:34.68,0:34:40.35,Sign,ep2-roll1-072a,0,0,0,,{\an4\move(780,755,780,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Composition, Arrangement: Mukai Kenji
+Dialogue: 0,0:34:37.95,0:34:43.59,Sign,ep2-roll1-073a,0,0,0,,{\an4\move(707,753,707,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Insert Song 2
+Dialogue: 0,0:34:38.22,0:34:43.89,Sign,ep2-roll1-074a,0,0,0,,{\an4\move(803,755,803,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}"Treue of Dreams and Hope"
+Dialogue: 0,0:34:38.65,0:34:44.33,Sign,ep2-roll1-075a,0,0,0,,{\an4\move(803,754,803,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hoesaki Riino (CV Nanjou Yoshino)
+Dialogue: 1,0:34:38.88,0:34:41.76,Song,Song,0,0,0,,All the lights set in this wide night sky,
+Dialogue: 0,0:34:39.12,0:34:44.79,Sign,ep2-roll1-076a,0,0,0,,{\an4\move(781,755,781,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Lyrics: Numata Seiya
+Dialogue: 0,0:34:39.42,0:34:45.13,Sign,ep2-roll1-077b,0,0,0,,{\an4\move(781,757,781,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Mukai Kenji
+Dialogue: 0,0:34:39.45,0:34:45.13,Sign,ep2-roll1-077a,0,0,0,,{\an6\move(493,753,493,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Composition, Arrangement
+Dialogue: 1,0:34:41.76,0:34:44.66,Song,Song,0,0,0,,hundreds of millions of years' worth,
+Dialogue: 0,0:34:42.72,0:34:48.36,Sign,ep2-roll1-078a,0,0,0,,{\an4\move(706,753,706,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Insert Song 3
+Dialogue: 0,0:34:42.99,0:34:48.66,Sign,ep2-roll1-079a,0,0,0,,{\an4\move(777,756,777,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}"Hoshizora Harmony"
+Dialogue: 0,0:34:43.42,0:34:49.10,Sign,ep2-roll1-080a,0,0,0,,{\an4\move(850,756,850,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hiiragi Mako (CV Anzai Chika)
+Dialogue: 0,0:34:43.76,0:34:49.43,Sign,ep2-roll1-081a,0,0,0,,{\an4\move(850,756,850,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hina (CV Daisy×Daisy)
+Dialogue: 0,0:34:44.23,0:34:49.90,Sign,ep2-roll1-082a,0,0,0,,{\an4\move(850,754,850,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Lyrics: Numata Seiya
+Dialogue: 0,0:34:44.53,0:34:50.20,Sign,ep2-roll1-083a,0,0,0,,{\an4\move(780,755,780,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Composition, Arrangement: Mukai Kenji
+Dialogue: 1,0:34:44.66,0:34:51.94,Song,Song,0,0,0,,this ring set with every star, as good as eternity itself—
+Dialogue: 0,0:34:47.76,0:34:53.43,Sign,ep2-roll1-084a,0,0,0,,{\an4\move(707,753,707,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Insert Song 4
+Dialogue: 0,0:34:48.53,0:34:54.20,Sign,ep2-roll1-086a,0,0,0,,{\an4\move(803,755,803,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Washioka Itaru (CV Mimori Suzuko)
+Dialogue: 0,0:34:48.83,0:34:54.50,Sign,ep2-roll1-087a,0,0,0,,{\an4\move(804,755,804,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Asagi Asuka (CV Imai Asami)
+Dialogue: 0,0:34:49.16,0:34:54.84,Sign,ep2-roll1-088a,0,0,0,,{\an4\move(804,755,804,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Oribe Kotone (CV Kitamura Eri)
+Dialogue: 0,0:34:49.46,0:34:55.14,Sign,ep2-roll1-089a,0,0,0,,{\an4\move(804,755,804,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Hiiragi Mako (CV Anzai Chika)
+Dialogue: 0,0:34:49.93,0:34:55.60,Sign,ep2-roll1-090b,0,0,0,,{\an4\move(780,754,780,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Numata Seiya
+Dialogue: 0,0:34:49.96,0:34:55.60,Sign,ep2-roll1-090a,0,0,0,,{\an6\move(494,752,494,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Lyrics
+Dialogue: 0,0:34:50.26,0:34:55.94,Sign,ep2-roll1-091b,0,0,0,,{\an4\move(780,754,780,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Mukai Kenji
+Dialogue: 0,0:34:50.26,0:34:55.94,Sign,ep2-roll1-091a,0,0,0,,{\an6\move(494,753,494,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Composition, Arrangement
+Dialogue: 1,0:34:51.94,0:34:58.49,Song,Song,0,0,0,,I give them to the past that is theirs alone:
+Dialogue: 0,0:34:53.53,0:34:59.14,Sign,ep2-roll1-092a,0,0,0,,{\an4\move(762,749,762,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Ending Theme
+Dialogue: 0,0:34:53.77,0:34:59.44,Sign,ep2-roll1-093a,0,0,0,,{\an4\move(780,756,780,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}"Hoshizora Memorial"
+Dialogue: 0,0:34:54.67,0:35:00.34,Sign,ep2-roll1-095a,0,0,0,,{\an4\move(781,755,781,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Lyrics, Composition, Arrangement: Mukai Kenji
+Dialogue: 0,0:34:57.94,0:35:03.58,Sign,ep2-roll1-096a,0,0,0,,{\an4\move(707,751,707,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sound Director
+Dialogue: 0,0:34:58.17,0:35:03.85,Sign,ep2-roll1-097a,0,0,0,,{\an4\move(728,753,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Numata Seiya
+Dialogue: 1,0:34:58.49,0:35:02.13,Song,Song,0,0,0,,a Starry Sky Memorial
+Dialogue: 0,0:34:59.14,0:35:04.78,Sign,ep2-roll1-098a,0,0,0,,{\an4\move(707,750,707,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sound Effects
+Dialogue: 0,0:34:59.41,0:35:05.05,Sign,ep2-roll1-099a,0,0,0,,{\an4\move(729,754,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Yaso Shouta
+Dialogue: 0,0:34:59.71,0:35:05.35,Sign,ep2-roll1-100a,0,0,0,,{\an4\move(729,746,729,86)\fnNunito ExtraBold\fs20\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}(Swara Pro)
+Dialogue: 0,0:35:00.61,0:35:06.25,Sign,ep2-roll1-101a,0,0,0,,{\an4\move(696,750,696,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Recording
+Dialogue: 0,0:35:00.81,0:35:06.51,Sign,ep2-roll1-102a,0,0,0,,{\an4\move(728,756,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Yoshida Kouhei
+Dialogue: 0,0:35:02.04,0:35:07.68,Sign,ep2-roll1-104a,0,0,0,,{\an4\move(708,750,708,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Recording Assistant
+Dialogue: 1,0:35:02.13,0:35:05.09,Song,Song,0,0,0,,Even if we fade away,
+Dialogue: 0,0:35:02.28,0:35:07.95,Sign,ep2-roll1-105a,0,0,0,,{\an4\move(729,756,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Saitou Takuya
+Dialogue: 0,0:35:03.51,0:35:09.15,Sign,ep2-roll1-107a,0,0,0,,{\an4\move(729,750,729,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Recording Studio
+Dialogue: 0,0:35:04.71,0:35:10.35,Sign,ep2-roll1-109a,0,0,0,,{\an4\move(729,750,729,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sound Production Manager
+Dialogue: 0,0:35:04.98,0:35:10.62,Sign,ep2-roll1-110a,0,0,0,,{\an4\move(729,753,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Yoshizawa Miyuki
+Dialogue: 1,0:35:05.09,0:35:07.99,Song,Song,0,0,0,,this feeling never will
+Dialogue: 0,0:35:05.95,0:35:11.59,Sign,ep2-roll1-111a,0,0,0,,{\an4\move(717,751,717,88)\fnNunito ExtraBold\fs24\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sound Production
+Dialogue: 0,0:35:06.15,0:35:11.85,Sign,ep2-roll1-112a,0,0,0,,{\an4\move(717,757,717,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Groove
+Dialogue: 1,0:35:07.99,0:35:10.87,Song,Song,0,0,0,,This feeling, born today,
+Dialogue: 0,0:35:08.28,0:35:13.92,Sign,ep2-roll1-113a,0,0,0,,{\an4\move(785,750,785,87.5)\fnNunito ExtraBold\fs23\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sound Producer
+Dialogue: 0,0:35:08.55,0:35:14.19,Sign,ep2-roll1-114a,0,0,0,,{\an4\move(729,754,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Enomoto Hiroki
+Dialogue: 0,0:35:09.48,0:35:15.16,Sign,ep2-roll1-115a,0,0,0,,{\an4\move(773,752,773,88.5)\fnNunito ExtraBold\fs25\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Sound Director
+Dialogue: 0,0:35:09.75,0:35:15.42,Sign,ep2-roll1-116a,0,0,0,,{\an4\move(729,756,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Mukai Kenji
+Dialogue: 0,0:35:10.72,0:35:16.36,Sign,ep2-roll1-117a,0,0,0,,{\an4\move(709,753,709,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Music Production
+Dialogue: 1,0:35:10.87,0:35:15.21,Song,Song,0,0,0,,is wished a happy birthday every year
+Dialogue: 0,0:35:13.65,0:35:19.29,Sign,ep2-roll1-119a,0,0,0,,{\an4\move(708,753,708,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Production Assistant
+Dialogue: 0,0:35:13.89,0:35:19.56,Sign,ep2-roll1-120a,0,0,0,,{\an4\move(728,756,728,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Morihana Masanori
+Dialogue: 0,0:35:14.86,0:35:20.53,Sign,ep2-roll1-121a,0,0,0,,{\an4\move(709,753,709,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Setting Production
+Dialogue: 0,0:35:15.12,0:35:20.80,Sign,ep2-roll1-122a,0,0,0,,{\an4\move(729,756,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Ono Youta
+Dialogue: 1,0:35:15.21,0:35:24.66,Song,Song,0,0,0,,I'll wish it more happy returns than the myth ever got
+Dialogue: 0,0:35:16.09,0:35:21.73,Sign,ep2-roll1-123a,0,0,0,,{\an4\move(708,754,708,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Production Support
+Dialogue: 0,0:35:16.32,0:35:22.03,Sign,ep2-roll1-124a,0,0,0,,{\an4\move(729,756,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Okuyama Koudai
+Dialogue: 0,0:35:16.62,0:35:22.30,Sign,ep2-roll1-125a,0,0,0,,{\an4\move(729,756,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Kamiyama Masato
+Dialogue: 0,0:35:16.82,0:35:22.56,Sign,ep2-roll1-126a,0,0,0,,{\an4\move(729,762,729,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Iguchi Tomoya
+Dialogue: 0,0:35:18.06,0:35:23.70,Sign,ep2-roll1-127a,0,0,0,,{\an4\move(708,754,708,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Production Cooperation
+Dialogue: 0,0:35:24.37,0:35:30.04,Sign,ep2-roll1-129a,0,0,0,,{\an4\move(764,756,764,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Animation Production
+Dialogue: 0,0:35:24.60,0:35:30.34,Sign,ep2-roll1-130a,0,0,0,,{\an4\move(713,761,713,89)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4\fad(0,200)}Shaft
+Dialogue: 1,0:35:25.39,0:35:31.04,Song,Song,0,0,0,,linking their days and months
+Dialogue: 0,0:35:27.30,0:35:34.01,Sign,ep2-roll1-131a,0,0,0,,{\an4\move(697,754,697,-34)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Planning
+Dialogue: 0,0:35:27.54,0:35:34.31,Sign,ep2-roll1-132a,0,0,0,,{\an4\move(729,758,729,-38)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Kubota Mitsutoshi
+Dialogue: 0,0:35:29.07,0:35:35.84,Sign,ep2-roll1-133a,0,0,0,,{\an4\move(742,757,742,-37)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Producer
+Dialogue: 0,0:35:29.30,0:35:36.14,Sign,ep2-roll1-134a,0,0,0,,{\an4\move(729,761,729,-41)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Satou Keiichi
+Dialogue: 0,0:35:30.87,0:35:37.61,Sign,ep2-roll1-135a,0,0,0,,{\an4\move(820,755,820,-35)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Animation Producer
+Dialogue: 0,0:35:31.14,0:35:37.88,Sign,ep2-roll1-136a,0,0,0,,{\an4\move(728,757,728,-37)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Okada Yasuhiro
+Dialogue: 0,0:35:37.51,0:35:44.05,Sign,ep2-roll1-137a,0,0,0,,{\an4\move(708,754,708,-17.4)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Animation Director
+Dialogue: 0,0:35:37.71,0:35:44.05,Sign,ep2-roll1-138a,0,0,0,,{\an4\move(729,760,729,15.1)\fnNunito ExtraBold\fs26\b0\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Iwamoto Rina
+Dialogue: 0,0:35:44.45,0:35:46.45,Sign,ep2-b05-13,0,0,0,,{\an5\move(640.5,779.6,640.5,547)\fnNunito ExtraBold\fs26\b1\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Director: Numata Seiya
+Dialogue: 0,0:35:46.45,0:35:47.26,Sign,ep2-b05-14,0,0,0,,{\an5\move(640.5,547,640.5,474.5)\fnNunito ExtraBold\fs26\b1\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Director: Numata Seiya
+Dialogue: 0,0:35:47.26,0:35:47.86,Sign,ep2-b05-15,0,0,0,,{\an5\move(640.5,474.5,640.5,434.5)\fnNunito ExtraBold\fs26\b1\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Director: Numata Seiya
+Dialogue: 0,0:35:47.86,0:35:48.46,Sign,ep2-b05-16,0,0,0,,{\an5\move(640.5,434.5,640.5,412)\fnNunito ExtraBold\fs26\b1\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Director: Numata Seiya
+Dialogue: 0,0:35:48.46,0:35:53.36,Sign,ep2-b05-17,0,0,0,,{\an5\move(640.5,412,640.5,407.5,0,400)\fnNunito ExtraBold\fs26\b1\i0\c&HC860D0&\3c&HFFFFFF&\bord2\shad0\blur0.4}Director: Numata Seiya
+Dialogue: 1,0:36:00.13,0:36:02.71,Default,Hina,0,0,0,,Makomi-chaaan!
+Dialogue: 1,0:36:07.03,0:36:08.06,Default,Mako,0,0,0,,Good morning!
+Comment: 0,0:00:43.66,0:00:45.64,Default,ep2-0000,0,0,0,,世界がツルツルしてる。
+Comment: 0,0:00:48.25,0:00:50.53,Default,ep2-0001,0,0,0,,まるでお化けみたいにスケスケで…
+Comment: 0,0:00:51.04,0:00:52.97,Default,ep2-0002,0,0,0,,体がマシュマロみたいに…
+Comment: 0,0:00:53.38,0:00:56.44,Default,ep2-0003,0,0,0,,ふわふわ、ふわふわ、ふわふわ気分。
+Comment: 0,0:01:12.61,0:01:15.20,Default,ep2-0004,0,0,0,,目に見える世界はいつも真っ白。
+Comment: 0,0:01:13.14,0:01:14.40,Sign,ep2-b01-01,0,0,0,,七業図書館前 / のりば
+Comment: 0,0:01:15.73,0:01:17.23,Default,ep2-0005,0,0,0,,真っ白けっけ。
+Comment: 0,0:01:20.24,0:01:21.73,Default,ep2-0006,0,0,0,,私の着る服には…
+Comment: 0,0:01:22.31,0:01:23.73,Default,ep2-0007,0,0,0,,色がありません。
+Comment: 0,0:01:24.60,0:01:27.05,Default,ep2-0008,0,0,0,,信号の色もわかりません。
+Comment: 0,0:01:31.81,0:01:33.44,Default,ep2-0009,0,0,0,,透明人間。
+Comment: 0,0:01:47.66,0:01:48.63,Default,ep2-0010,0,0,0,,このため息…
+Comment: 0,0:01:49.23,0:01:50.65,Default,ep2-0011,0,0,0,,雨上がりの空…
+Comment: 0,0:01:50.90,0:01:51.97,Default,ep2-0012,0,0,0,,何度目か。
+Comment: 0,0:02:06.95,0:02:08.34,Default,ep2-0014,0,0,0,,私はドジで…
+Comment: 0,0:02:08.70,0:02:09.65,Default,ep2-0015,0,0,0,,のろまの亀。
+Comment: 0,0:02:09.66,0:02:11.38,Sign,ep2-b01-03,0,0,0,,保健室
+Comment: 0,0:02:09.66,0:02:11.38,Sign,ep2-b01-04,0,0,0,,ほけんだより
+Comment: 0,0:02:09.66,0:02:11.38,Sign,ep2-b01-05,0,0,0,,しずかにノック!
+Comment: 0,0:02:12.04,0:02:13.57,Default,ep2-0016,0,0,0,,薬、ちゃんと飲むんだぞ。
+Comment: 0,0:02:14.06,0:02:15.01,Default,ep2-0017,0,0,0,,はい…
+Comment: 0,0:02:15.01,0:02:16.29,Default,ep2-0018,0,0,0,,じゃあね。
+Comment: 0,0:02:18.80,0:02:20.40,Sign,ep2-b01-02,0,0,0,,七業図書館前 / のりば
+Comment: 0,0:02:19.72,0:02:21.62,Default,ep2-0019,0,0,0,,みんなについていけない…
+Comment: 0,0:02:24.89,0:02:28.80,Default,ep2-0020,0,0,0,,夕暮れが恋しくて、日向が眩しくて…
+Comment: 0,0:02:31.88,0:02:33.37,Default,ep2-0021,0,0,0,,今日もちょっと…
+Comment: 0,0:02:33.37,0:02:34.70,Default,ep2-0022,0,0,0,,絶望です。
+Comment: 0,0:02:42.77,0:02:43.77,Default,ep2-0024,0,0,0,,でも…
+Comment: 0,0:02:42.84,0:02:48.71,Song,ep2-0570,0,0,0,,大きく息をしてごらん
+Comment: 0,0:02:44.34,0:02:45.65,Default,ep2-0025,0,0,0,,でも…
+Comment: 0,0:02:48.17,0:02:52.66,Default,ep2-0028,0,0,0,,こんな私でも、ちょっぴり夢と希望がありました。
+Comment: 0,0:02:49.06,0:02:54.16,Song,ep2-0571,0,0,0,,信じなくていい
+Comment: 0,0:02:54.48,0:02:59.16,Song,ep2-0572,0,0,0,,疑わなくていい
+Comment: 0,0:02:59.77,0:03:05.17,Song,ep2-0030,0,0,0,,歌を唄おう（希望の） 夢のために（ためにも）
+Comment: 0,0:03:05.50,0:03:11.23,Song,ep2-0573,0,0,0,,大きく息を（背伸び）してごらん（してごらん）
+Comment: 0,0:03:05.83,0:03:08.57,Default,ep2-0031,0,0,0,,いつもの歌。大好きな歌。
+Comment: 0,0:03:09.44,0:03:11.93,Default,ep2-0032,0,0,0,,いつか一緒に歌いたい。
+Comment: 0,0:03:11.23,0:03:16.96,Song,ep2-0574,0,0,0,,雲の向こうを見て（うつむかないで）
+Comment: 0,0:03:12.54,0:03:14.70,Default,ep2-0033,0,0,0,,先輩たちが私の目標。
+Comment: 0,0:03:16.96,0:03:22.69,Song,ep2-0575,0,0,0,,いつも青空（ホラ空見よう）
+Comment: 0,0:03:17.61,0:03:19.13,Default,ep2-0035,0,0,0,,いつか一緒に…
+Comment: 0,0:03:22.69,0:03:28.42,Song,ep2-0576,0,0,0,,大好きを（愛と）いっぱい（勇気）
+Comment: 0,0:03:23.82,0:03:29.15,Default,ep2-0037,0,0,0,,わ、わ、わ、わ、わ、私の、夢は…
+Comment: 0,0:03:28.42,0:03:34.15,Song,ep2-0577,0,0,0,,にぎりしめてほら（抱きしめてほら）
+Comment: 0,0:03:29.15,0:03:30.35,Default,ep2-0038,0,0,0,,みーつけた…
+Comment: 0,0:03:33.68,0:03:34.94,Default,ep2-0039,0,0,0,,グーッ!
+Comment: 0,0:03:34.15,0:03:39.54,Song,ep2-0578,0,0,0,,奏でよう（大きな） さあ（声で）
+Comment: 0,0:03:35.65,0:03:37.57,Default,ep2-0040,0,0,0,,ナイス、ハートキャッチ!
+Comment: 0,0:03:39.87,0:03:43.40,Song,ep2-0042,0,0,0,,メロディを（口ずさんで）
+Comment: 0,0:03:52.00,0:03:52.78,Default,ep2-0043,0,0,0,,キラリン。
+Comment: 0,0:03:53.07,0:03:55.35,Default,ep2-0559,0,0,0,,え? あ、あの、その…
+Comment: 0,0:04:00.62,0:04:02.43,Default,ep2-0045,0,0,0,,希望の名前は?
+Comment: 0,0:04:03.43,0:04:04.56,Default,ep2-0046,0,0,0,,さあ!
+Comment: 0,0:04:04.56,0:04:08.97,Default,ep2-0047,0,0,0,,ここで…飛べー!
+Comment: 0,0:04:10.65,0:04:15.42,Sign,ep2-sign-01,0,0,0,,星空編
+Comment: 0,0:04:15.41,0:04:20.31,Song,ep2-0048,0,0,0,,「365日に一度しか会えない」
+Comment: 0,0:04:15.50,0:04:20.45,Sign,ep2-b01-06,0,0,0,,原作 PRISM NANA PROJECT
+Comment: 0,0:04:20.31,0:04:26.63,Song,ep2-0049,0,0,0,,でも現代(いま)でも ずっと想いが続いているなんて
+Comment: 0,0:04:21.02,0:04:25.05,Sign,ep2-b01-07,0,0,0,,キャラクター原案 カントク
+Comment: 0,0:04:26.42,0:04:30.45,Sign,ep2-b01-08,0,0,0,,キャラクターデザイン 岩本里奈
+Comment: 0,0:04:26.63,0:04:31.14,Song,ep2-0050,0,0,0,,考えてるだけでもう 立ち止まれなくて
+Comment: 0,0:04:31.14,0:04:37.14,Song,ep2-0051,0,0,0,,裸足で駆け出したんだ
+Comment: 0,0:04:31.45,0:04:35.45,Sign,ep2-b01-09,0,0,0,,脚本 沼田誠也
+Comment: 0,0:04:37.45,0:04:41.45,Sign,ep2-b01-10,0,0,0,,作画監督 岩本里奈
+Comment: 0,0:04:37.95,0:04:41.30,Song,ep2-0052,0,0,0,,夜空に広がる
+Comment: 0,0:04:41.30,0:04:47.64,Song,ep2-0053,0,0,0,,大きすぎて小さな瞬きに
+Comment: 0,0:04:42.45,0:04:47.45,Sign,ep2-b01-11,0,0,0,,美術設定 田中怜 / 早坂皐月 ; デザインワークス キュンLab.
+Comment: 0,0:04:48.46,0:04:53.50,Sign,ep2-b02-01,0,0,0,,美術監督 望月卓磨 (スタジオちゅーりっぷ) / 色彩設計 高谷知恵 / カラーコーディネイト 岩本里奈
+Comment: 0,0:04:48.99,0:04:53.55,Song,ep2-0054,0,0,0,,描かれた夢は今
+Comment: 0,0:04:53.55,0:05:01.96,Song,ep2-0055,0,0,0,,私だけのストーリー紡ぎはじめる
+Comment: 0,0:04:54.48,0:04:59.50,Sign,ep2-b02-02,0,0,0,,撮影監督 松井伸哉 (チップチューン) / 編集 沼田誠也 本阿弥仁
+Comment: 0,0:05:01.52,0:05:08.50,Sign,ep2-b02-03,0,0,0,,オープニングテーマ 「星空コネクション」 / 作詞・作曲・編曲 向井健治 / 歌 Daisy×Daisy
+Comment: 0,0:05:01.96,0:05:04.72,Song,ep2-0056,0,0,0,,輝きさえかすむような
+Comment: 0,0:05:04.72,0:05:07.50,Song,ep2-0057,0,0,0,,遠い遠いこの距離も
+Comment: 0,0:05:07.50,0:05:10.22,Song,ep2-0058,0,0,0,,「会いたい」の気持ちだけの
+Comment: 0,0:05:09.52,0:05:16.50,Sign,ep2-b02-04,0,0,0,,音響監督 沼田誠也 / サウンドプロデューサー 榎本広樹 / サウンドディレクター 向井健治 / 音楽制作 EPX
+Comment: 0,0:05:10.22,0:05:14.28,Song,ep2-0059,0,0,0,,ウソみたいな量の涙さえも
+Comment: 0,0:05:14.28,0:05:18.06,Song,ep2-0060,0,0,0,,たったひとつだけ
+Comment: 0,0:05:17.52,0:05:23.50,Sign,ep2-b02-05,0,0,0,,キャスト / 鷲岡至 三森すずこ / 浅木飛鳥 今井麻美 / 織部琴音 喜多村英梨
+Comment: 0,0:05:18.06,0:05:23.91,Song,ep2-0061,0,0,0,,キミとの七夕ものがたり
+Comment: 0,0:05:23.91,0:05:26.67,Song,ep2-0062,0,0,0,,すごく楽しいものがいい
+Comment: 0,0:05:24.52,0:05:30.50,Sign,ep2-b02-06,0,0,0,,キャスト / 柊マコ 安済知佳 / 吠埜りいの 南條愛乃 / ヒナ Daisy×Daisy
+Comment: 0,0:05:26.67,0:05:29.47,Song,ep2-0063,0,0,0,,でも哀しいものもあっていい
+Comment: 0,0:05:29.47,0:05:32.17,Song,ep2-0064,0,0,0,,色んな星座を描いていこう
+Comment: 0,0:05:31.40,0:05:36.55,Sign,ep2-b03-01,0,0,0,,企画 久保田光俊
+Comment: 0,0:05:32.17,0:05:36.15,Song,ep2-0065,0,0,0,,星の数が足りなくなるくらい
+Comment: 0,0:05:36.15,0:05:45.85,Song,ep2-0066,0,0,0,,神話よりたくさんの想い出を結ぼう
+Comment: 0,0:05:37.50,0:05:42.50,Sign,ep2-b03-02,0,0,0,,プロデューサー 佐藤圭一
+Comment: 0,0:05:43.50,0:05:48.55,Sign,ep2-b03-03,0,0,0,,アニメーションプロデューサー 岡田康弘
+Comment: 0,0:05:45.85,0:05:50.60,Song,ep2-0067,0,0,0,,ふたりの星をつないで
+Comment: 0,0:05:50.00,0:05:56.00,Sign,ep2-b03-04,0,0,0,,監督 沼田誠也
+Comment: 0,0:05:57.00,0:06:02.00,Sign,ep2-b03-05,0,0,0,,アニメーション制作 シャフト
+Comment: 0,0:06:19.14,0:06:21.14,Sign,ep2-b03-06,0,0,0,,課外活動のご案内
+Comment: 0,0:06:19.14,0:06:21.14,Sign,ep2-b03-07,0,0,0,,記 / 日時：6月13日 5限、6限
+Comment: 0,0:06:26.41,0:06:27.65,Sign,ep2-b03-08,0,0,0,,合唱部
+Comment: 0,0:06:30.53,0:06:31.52,Default,ep2-0069,0,0,0,,合言葉は?
+Comment: 0,0:06:31.52,0:06:34.27,Default,ep2-0070,0,0,0,,え? あ、あの、その…
+Comment: 0,0:06:34.27,0:06:35.27,Default,ep2-0071,0,0,0,,野ばら!
+Comment: 0,0:06:37.68,0:06:39.35,Default,ep2-0073,0,0,0,,おはようございまーす!
+Comment: 0,0:06:39.35,0:06:40.05,Default,ep2-0074,0,0,0,,貴様ら!
+Comment: 0,0:06:40.94,0:06:42.24,Default,ep2-0075,0,0,0,,反乱軍だな!
+Comment: 0,0:06:42.30,0:06:44.30,Sign,ep2-b03-09,0,0,0,,部活動規定
+Comment: 0,0:06:42.30,0:06:45.15,Sign,ep2-b03-11,0,0,0,,学級新聞
+Comment: 0,0:06:42.30,0:06:47.90,Sign,ep2-b03-12,0,0,0,,不燃
+Comment: 0,0:06:42.30,0:06:46.65,Sign,ep2-b03-13,0,0,0,,可燃
+Comment: 0,0:06:42.74,0:06:43.80,Default,ep2-0076,0,0,0,,そうね。
+Comment: 0,0:06:43.80,0:06:45.90,Default,ep2-0077,0,0,0,,覆面とでも呼んで。はっ!
+Comment: 0,0:06:46.37,0:06:48.15,Default,ep2-0078,0,0,0,,ネバー・ギブアップ!
+Comment: 0,0:06:48.15,0:06:49.93,Default,ep2-0079,0,0,0,,長寿と繁栄を!
+Comment: 0,0:06:48.70,0:06:58.08,Sign,ep2-fix-02,0,0,0,,可燃
+Comment: 0,0:06:49.55,0:06:58.08,Sign,ep2-fix-01,0,0,0,,不燃
+Comment: 0,0:06:50.22,0:06:51.62,Default,ep2-0080,0,0,0,,ちがーう!
+Comment: 0,0:06:50.80,0:06:58.08,Sign,ep2-b03-10,0,0,0,,部活動規定
+Comment: 0,0:06:56.20,0:06:59.45,Default,ep2-0084,0,0,0,,おおっ!? アスカッチ、何それー?
+Comment: 0,0:06:59.85,0:07:01.71,Default,ep2-0085,0,0,0,,いっただっきまーす!
+Comment: 0,0:07:01.71,0:07:02.79,Default,ep2-0086,0,0,0,,召し上がれ。
+Comment: 0,0:07:02.79,0:07:05.20,Default,ep2-0087,0,0,0,,デラックス!
+Comment: 0,0:07:06.97,0:07:09.07,Default,ep2-0560,0,0,0,,あ、あの、その…
+Comment: 0,0:07:09.07,0:07:10.27,Default,ep2-0088,0,0,0,,あら? あらあらあら…
+Comment: 0,0:07:12.02,0:07:14.28,Default,ep2-0089,0,0,0,,そうだ、短冊ちゃん!
+Comment: 0,0:07:14.78,0:07:16.01,Default,ep2-0090,0,0,0,,ちっこ!
+Comment: 0,0:07:16.01,0:07:17.01,Default,ep2-0091,0,0,0,,一個下?
+Comment: 0,0:07:17.68,0:07:18.68,Default,ep2-0092,0,0,0,,はい…
+Comment: 0,0:07:19.09,0:07:22.16,Default,ep2-0093,0,0,0,,鷲岡至、宇宙目指してます!
+Comment: 0,0:07:22.16,0:07:25.27,Default,ep2-0094,0,0,0,,浅木飛鳥。自分探しをしてます。
+Comment: 0,0:07:25.27,0:07:27.66,Default,ep2-0095,0,0,0,,織部琴音、反抗期!
+Comment: 0,0:07:28.21,0:07:31.47,Default,ep2-0096,0,0,0,,え、ええと…あの、その…え、え…
+Comment: 0,0:07:31.47,0:07:35.47,Default,ep2-0097,0,0,0,,ひ、ひ、ひー…
+Comment: 0,0:07:35.47,0:07:40.57,Default,ep2-0098,0,0,0,,ひっ、ひっ、ひ、ひほっ、ひっ…
+Comment: 0,0:07:40.57,0:07:42.35,Default,ep2-0099,0,0,0,,柊マコです!
+Comment: 0,0:07:45.92,0:07:48.69,Default,ep2-0561,0,0,0,,あ、あ、あの、その…
+Comment: 0,0:07:49.09,0:07:50.09,Default,ep2-0100,0,0,0,,マコマコ?
+Comment: 0,0:07:50.09,0:07:51.17,Default,ep2-0101,0,0,0,,マコりん?
+Comment: 0,0:07:51.17,0:07:52.50,Default,ep2-0102,0,0,0,,マコっちゃんでしょ?
+Comment: 0,0:07:53.34,0:07:54.93,Default,ep2-0103,0,0,0,,マコミに決定。
+Comment: 0,0:07:55.66,0:07:56.66,Default,ep2-0104,0,0,0,,み?
+Comment: 0,0:07:57.78,0:07:59.19,Default,ep2-0105,0,0,0,,部長命令。
+Comment: 0,0:07:59.07,0:08:00.40,Sign,ep2-b03-14,0,0,0,,部活動規定
+Comment: 0,0:07:59.07,0:08:00.60,Sign,ep2-b03-16,0,0,0,,学級新聞
+Comment: 0,0:07:59.07,0:08:06.58,Sign,ep2-fix-12,0,0,0,,人生? / ?ね / えがおで / し?う / ?ば
+Comment: 0,0:07:59.57,0:08:01.27,Default,ep2-0106,0,0,0,,のっちょん、ずるい!
+Comment: 0,0:08:01.00,0:08:06.58,Sign,ep2-b03-15,0,0,0,,部活動規定
+Comment: 0,0:08:01.27,0:08:02.47,Default,ep2-0107,0,0,0,,マコマコ!
+Comment: 0,0:08:01.30,0:08:06.58,Sign,ep2-b03-17,0,0,0,,学級新聞
+Comment: 0,0:08:02.87,0:08:04.73,Default,ep2-0108,0,0,0,,意味わかんないよ、部長。
+Comment: 0,0:08:04.73,0:08:07.11,Default,ep2-0109,0,0,0,,マコマコ!
+Comment: 0,0:08:07.11,0:08:08.67,Default,ep2-0110,0,0,0,,キュートの「み」でしょ。
+Comment: 0,0:08:09.01,0:08:09.84,Default,ep2-0111,0,0,0,,バカね。
+Comment: 0,0:08:09.84,0:08:10.71,Default,ep2-0112,0,0,0,,み?
+Comment: 0,0:08:10.71,0:08:12.10,Default,ep2-0113,0,0,0,,泣くぞ!
+Comment: 0,0:08:12.10,0:08:12.84,Default,ep2-0114,0,0,0,,泣くの?
+Comment: 0,0:08:13.84,0:08:16.22,Default,ep2-0115,0,0,0,,エンディングまで泣くんじゃない。
+Comment: 0,0:08:22.77,0:08:24.00,Default,ep2-0117,0,0,0,,裏か。
+Comment: 0,0:08:24.00,0:08:25.64,Default,ep2-0118,0,0,0,,来てくれてありがとう。
+Comment: 0,0:08:25.94,0:08:27.17,Default,ep2-0119,0,0,0,,あ、あの…
+Comment: 0,0:08:27.17,0:08:28.99,Default,ep2-0120,0,0,0,,ずっと歌っててよかった!
+Comment: 0,0:08:29.03,0:08:38.50,Sign,ep2-fix-04,0,0,0,,不(燃)
+Comment: 0,0:08:29.51,0:08:31.43,Default,ep2-0121,0,0,0,,努力、大事ですね。
+Comment: 0,0:08:31.43,0:08:34.78,Default,ep2-0122,0,0,0,,琴音たちの歌、聞こえてくれてありがとう。
+Comment: 0,0:08:34.78,0:08:35.92,Default,ep2-0123,0,0,0,,聞こえて…?
+Comment: 0,0:08:36.18,0:08:37.88,Default,ep2-0124,0,0,0,,柊マコミちゃん?
+Comment: 0,0:08:37.88,0:08:38.92,Default,ep2-0125,0,0,0,,み?
+Comment: 0,0:08:38.92,0:08:40.48,Default,ep2-0126,0,0,0,,あ、あ、はい。
+Comment: 0,0:08:40.48,0:08:42.62,Default,ep2-0127,0,0,0,,私たちと一緒に歌ってみない?
+Comment: 0,0:08:43.05,0:08:44.16,Default,ep2-0128,0,0,0,,え…?
+Comment: 0,0:08:44.16,0:08:45.16,Default,ep2-0129,0,0,0,,ええっ!?
+Comment: 0,0:08:45.67,0:08:48.75,Default,ep2-0130,0,0,0,,あの短冊を掴めたなら、きっと歌える。そして…
+Comment: 0,0:08:49.28,0:08:50.61,Default,ep2-0131,0,0,0,,あなたの夢は叶うわ。
+Comment: 0,0:08:51.50,0:08:52.59,Default,ep2-0132,0,0,0,,夢…?
+Comment: 0,0:08:52.59,0:08:53.88,Default,ep2-0133,0,0,0,,夢!
+Comment: 0,0:08:55.98,0:08:56.89,Default,ep2-0135,0,0,0,,…そう。
+Comment: 0,0:08:56.89,0:09:00.47,Default,ep2-0136,0,0,0,,私たちの合唱部は、歌でこの世界を救う。
+Comment: 0,0:09:00.47,0:09:03.43,Default,ep2-0137,0,0,0,,みんなを元気にするために、歌を歌うの。
+Comment: 0,0:09:03.43,0:09:04.82,Default,ep2-0138,0,0,0,,元気に…?
+Comment: 0,0:09:04.28,0:09:12.60,Sign,ep2-fix-05,0,0,0,,鰯
+Comment: 0,0:09:04.82,0:09:07.13,Default,ep2-0139,0,0,0,,歌は心を元気にしてくれる。
+Comment: 0,0:09:07.13,0:09:09.49,Default,ep2-0140,0,0,0,,勇気をくれたり、慰めてくれる。
+Comment: 0,0:09:09.94,0:09:12.10,Default,ep2-0141,0,0,0,,希望を信じる力をくれる。
+Comment: 0,0:09:12.10,0:09:16.52,Default,ep2-0142,0,0,0,,はい、はい! あたしたち、そんな希望を持っているんだよ!
+Comment: 0,0:09:16.87,0:09:19.58,Default,ep2-0143,0,0,0,,大人になるには希望が必要なのね。
+Comment: 0,0:09:17.00,0:09:24.78,Sign,ep2-fix-06,0,0,0,,鰯
+Comment: 0,0:09:19.58,0:09:23.71,Default,ep2-0144,0,0,0,,毒だらけのこんな世の中じゃ、いけないよな。ポイズンだよな。
+Comment: 0,0:09:24.05,0:09:27.28,Default,ep2-0145,0,0,0,,でも、私にもできるかな?
+Comment: 0,0:09:28.02,0:09:29.59,Default,ep2-0146,0,0,0,,うまいよ、それ。
+Comment: 0,0:09:30.45,0:09:31.90,Default,ep2-0147,0,0,0,,え、あの、その…
+Comment: 0,0:09:31.90,0:09:33.64,Default,ep2-0148,0,0,0,,のっちょん、グルメだから。
+Comment: 0,0:09:33.64,0:09:36.07,Default,ep2-0149,0,0,0,,ゲッツ! 甘いのは、アンド・ゲッツ!
+Comment: 0,0:09:36.07,0:09:36.97,Default,ep2-0150,0,0,0,,どうぞ?
+Comment: 0,0:09:36.97,0:09:37.97,Default,ep2-0151,0,0,0,,え?
+Comment: 0,0:09:39.62,0:09:40.70,Default,ep2-0562,0,0,0,,うわぁ…
+Comment: 0,0:09:40.32,0:09:42.16,Sign,ep2-fix-07,0,0,0,,鰯
+Comment: 0,0:09:44.22,0:09:45.22,Default,ep2-0152,0,0,0,,ねえ。
+Comment: 0,0:09:45.52,0:09:46.52,Default,ep2-0153,0,0,0,,マコミ。
+Comment: 0,0:09:46.87,0:09:47.87,Default,ep2-0154,0,0,0,,え?
+Comment: 0,0:09:48.82,0:09:50.31,Default,ep2-0155,0,0,0,,イメージできる?
+Comment: 0,0:09:50.31,0:09:51.42,Default,ep2-0156,0,0,0,,えっ?
+Comment: 0,0:09:51.42,0:09:54.21,Default,ep2-0157,0,0,0,,世界にはとびきりおいしいものがある。
+Comment: 0,0:09:54.65,0:09:58.08,Default,ep2-0158,0,0,0,,世界には綺麗なメロディーがいっぱい、キュンキュンしてる。
+Comment: 0,0:09:58.08,0:10:00.08,Default,ep2-0159,0,0,0,,綺麗なメロディー…
+Comment: 0,0:10:01.09,0:10:03.34,Default,ep2-0160,0,0,0,,思えば、願いは叶う…
+Comment: 0,0:10:05.68,0:10:06.73,Default,ep2-0162,0,0,0,,ねえ、聞かせて。
+Comment: 0,0:10:07.81,0:10:10.03,Default,ep2-0163,0,0,0,,マコミの夢は、何色?
+Comment: 0,0:10:10.05,0:10:12.03,Sign,ep2-fix-08,0,0,0,,鰯
+Comment: 0,0:10:10.05,0:10:12.03,Sign,ep2-fix-21,0,0,0,,不燃
+Comment: 0,0:10:10.05,0:10:12.03,Sign,ep2-fix-22,0,0,0,,可燃
+Comment: 0,0:10:10.69,0:10:12.03,Default,ep2-0164,0,0,0,,…ね?
+Comment: 0,0:10:12.61,0:10:15.03,Default,ep2-0165,0,0,0,,キミの希望の名前、教えて。
+Comment: 0,0:10:15.80,0:10:17.03,Default,ep2-0166,0,0,0,,希望の…
+Comment: 0,0:10:17.03,0:10:18.03,Default,ep2-0167,0,0,0,,名前…
+Comment: 0,0:10:18.61,0:10:20.92,Default,ep2-0168,0,0,0,,私の、夢…は…
+Comment: 0,0:10:23.06,0:10:24.05,Default,ep2-0169,0,0,0,,夢…
+Comment: 0,0:10:24.05,0:10:25.63,Default,ep2-0170,0,0,0,,希望…
+Comment: 0,0:10:25.63,0:10:27.56,Default,ep2-0171,0,0,0,,夢、希望…
+Comment: 0,0:10:28.34,0:10:30.05,Default,ep2-0172,0,0,0,,希望の名前…
+Comment: 0,0:10:30.38,0:10:31.97,Default,ep2-0173,0,0,0,,夢の色…
+Comment: 0,0:10:49.90,0:10:57.07,Song,ep2-0174,0,0,0,,真っ白 白 空 ゆらゆら 太陽
+Comment: 0,0:10:57.07,0:11:02.98,Song,ep2-0586,0,0,0,,心がつるつる滑ってしまいそう
+Comment: 0,0:10:59.24,0:11:02.98,Default,ep2-0175,0,0,0,,あなたには、この世界が何色に見えるかしら?
+Comment: 0,0:11:03.97,0:11:07.65,Default,ep2-0176,0,0,0,,あなたには、この世界が何色になればいいのかしら?
+Comment: 0,0:11:04.73,0:11:11.85,Song,ep2-0588,0,0,0,,夕日で僕が見えなくなっても探してくれる
+Comment: 0,0:11:08.69,0:11:11.85,Default,ep2-0177,0,0,0,,今年もまた、会えるのかしら?
+Comment: 0,0:11:17.83,0:11:19.36,Default,ep2-0179,0,0,0,,レク・ミヒ・マルス!
+Comment: 0,0:11:20.45,0:11:22.82,Song,ep2-0180,0,0,0,,笑顔が見えないんだ
+Comment: 0,0:11:23.16,0:11:27.95,Song,ep2-0182,0,0,0,,キラキラ輝かないと見つけてくれない
+Comment: 0,0:11:24.82,0:11:28.70,Default,ep2-0181,0,0,0,,先輩? ふふっ、まだ諦めないの?
+Comment: 0,0:11:30.86,0:11:32.54,Default,ep2-0183,0,0,0,,死人は黙ってて。
+Comment: 0,0:11:34.10,0:11:39.60,Song,ep2-0184,0,0,0,,レモンドロップスのような
+Comment: 0,0:11:39.60,0:11:46.92,Song,ep2-0185,0,0,0,,涙跳ねて 体すり抜けたけど
+Comment: 0,0:11:46.92,0:11:48.95,Song,ep2-0587,0,0,0,,心が痛い
+Comment: 0,0:11:49.13,0:11:54.03,Default,ep2-0186,0,0,0,,よっしゃー! 晴れたー! 歌うぞー! …って、お?
+Comment: 0,0:11:50.03,0:11:54.73,Song,ep2-0589,0,0,0,,砂に溶けてなくなり
+Comment: 0,0:11:54.46,0:11:56.69,Default,ep2-0187,0,0,0,,のっちょん! おはよー、おはよー!
+Comment: 0,0:11:55.62,0:11:58.20,Song,ep2-0590,0,0,0,,甘く苦く ふわり やさしい色
+Comment: 0,0:11:56.94,0:11:59.14,Default,ep2-0188,0,0,0,,花柄、オールドオーキッド。
+Comment: 0,0:11:59.14,0:12:02.01,Default,ep2-0189,0,0,0,,ずぶずぶ濡れ濡れ、風邪ひくよ、部長。
+Comment: 0,0:12:02.29,0:12:03.54,Default,ep2-0190,0,0,0,,バカね。
+Comment: 0,0:12:04.05,0:12:07.82,Default,ep2-0191,0,0,0,,マコミ、今日も来なかったね。もう一週間だよ。
+Comment: 0,0:12:08.20,0:12:09.20,Default,ep2-0192,0,0,0,,そうね。
+Comment: 0,0:12:09.68,0:12:11.48,Default,ep2-0193,0,0,0,,私たちもまだまだですね。
+Comment: 0,0:12:11.74,0:12:15.59,Default,ep2-0194,0,0,0,,よーし! 今日も宇宙まで届けるよ! 歌声を!
+Comment: 0,0:12:15.59,0:12:16.97,Default,ep2-0195,0,0,0,,届きますように!
+Comment: 0,0:12:17.55,0:12:20.13,Default,ep2-0196,0,0,0,,よっしゃ、行くぞー!
+Comment: 0,0:12:20.13,0:12:22.34,Default,ep2-0197,0,0,0,,眩しいね、キミたち。
+Comment: 0,0:12:33.56,0:12:35.38,Default,ep2-0198,0,0,0,,おひさだね、マコちゃん。
+Comment: 0,0:12:36.65,0:12:38.94,Default,ep2-0199,0,0,0,,ここ、プリント置いとくね。
+Comment: 0,0:12:37.62,0:12:38.95,Sign,ep2-b03-19,0,0,0,,記 / 1 日時 7月7日 17:00～20:00 / 2 場所 会議室および屋上 / 3 内容 / (1) 短冊記入 17:00～ 会議室 / (2) 笹に飾り付け 17:30～ 屋上 / (3) 乾杯 18:00～
+Comment: 0,0:12:37.62,0:12:38.95,Sign,ep2-b03-20,0,0,0,,（時候）の候、保護者の皆様には益々ご清祥のこととお慶び申し上げます。さて、下記の日程で七夕祭りを開催いたします。ご多忙のこととは存じますが、多数の保護者の皆様のご参加を賜りますようご案内申し上げます。
+Comment: 0,0:12:37.89,0:12:38.95,Sign,ep2-b03-18,0,0,0,,七夕祭りの開催について（ご案内）
+Comment: 0,0:12:41.69,0:12:45.77,Default,ep2-0200,0,0,0,,あと、合唱部の仮入部、どうするか聞いてこいって。
+Comment: 0,0:12:49.12,0:12:52.36,Default,ep2-0201,0,0,0,,ねえ、ひなちゃんの夢って何色?
+Comment: 0,0:12:53.68,0:12:55.29,Default,ep2-0202,0,0,0,,うーん…
+Comment: 0,0:12:56.44,0:12:58.91,Default,ep2-0203,0,0,0,,ふふ、ごめんね。難しいな。
+Comment: 0,0:12:58.91,0:13:01.10,Default,ep2-0204,0,0,0,,ずっと…考えてたんだ。
+Comment: 0,0:13:01.59,0:13:06.14,Default,ep2-0205,0,0,0,,そしたら、私の世界は透明で、色がなくって…
+Comment: 0,0:13:06.75,0:13:10.97,Default,ep2-0206,0,0,0,,みんなの顔、わかんなくなっちゃって…ひなちゃんも…
+Comment: 0,0:13:11.41,0:13:17.07,Default,ep2-0207,0,0,0,,いたる先輩も、琴音先輩も、飛鳥先輩も、のっちょん部長さんも、お父さんも、お母さんも…
+Comment: 0,0:13:17.07,0:13:18.24,Default,ep2-0208,0,0,0,,マコちゃん、ここにいるよ?
+Comment: 0,0:13:18.24,0:13:19.48,Default,ep2-0209,0,0,0,,誰もいないんだよ。
+Comment: 0,0:13:19.48,0:13:21.40,Default,ep2-0210,0,0,0,,私、ここにいるよ。
+Comment: 0,0:13:21.68,0:13:24.89,Default,ep2-0211,0,0,0,,このまま私、消えちゃうのかなって…
+Comment: 0,0:13:24.89,0:13:29.46,Default,ep2-0212,0,0,0,,マコちゃん! 私、一生懸命見つけるよ…!
+Comment: 0,0:13:34.96,0:13:36.13,Default,ep2-0214,0,0,0,,…ごめんね。
+Comment: 0,0:13:36.13,0:13:37.13,Default,ep2-0215,0,0,0,,ひなちゃん…
+Comment: 0,0:13:39.46,0:13:44.51,Default,ep2-0216,0,0,0,,ひなちゃんは、ちっちゃい頃からいつも一緒だった、大切な幼なじみ。
+Comment: 0,0:13:45.28,0:13:49.61,Default,ep2-0217,0,0,0,,私が気持ちをぶつけても、いつも一生懸命考えてくれる。
+Comment: 0,0:13:49.90,0:13:54.02,Default,ep2-0218,0,0,0,,答えを見つけようと、自分のことのように、素直に。
+Comment: 0,0:13:55.04,0:13:57.52,Default,ep2-0219,0,0,0,,愛情いっぱいで育った優しい子。
+Comment: 0,0:13:58.42,0:13:59.99,Default,ep2-0220,0,0,0,,いつも助けてくれて…
+Comment: 0,0:14:00.37,0:14:01.37,Default,ep2-0221,0,0,0,,ありがとね…
+Comment: 0,0:14:28.27,0:14:30.29,Default,ep2-0222,0,0,0,,歌を歌えば…
+Comment: 0,0:14:30.29,0:14:32.05,Default,ep2-0593,0,0,0,,元気に…
+Comment: 0,0:14:33.77,0:14:36.75,Default,ep2-0225,0,0,0,,気づいて…誰か…
+Comment: 0,0:14:39.53,0:14:40.96,Default,ep2-0226,0,0,0,,みーつけた!
+Comment: 0,0:14:43.35,0:14:45.02,Default,ep2-0227,0,0,0,,届いた、かな?
+Comment: 0,0:14:45.52,0:14:46.92,Default,ep2-0228,0,0,0,,お久しぶりです。
+Comment: 0,0:14:46.92,0:14:49.09,Default,ep2-0229,0,0,0,,あたしたちにも気づいてよ。
+Comment: 0,0:14:49.09,0:14:51.57,Default,ep2-0230,0,0,0,,す、すごい…
+Comment: 0,0:14:54.67,0:14:56.32,Default,ep2-0232,0,0,0,,早まるな、若者よ。
+Comment: 0,0:14:57.00,0:14:59.08,Default,ep2-0233,0,0,0,,大丈夫、いつかきっと歌える。
+Comment: 0,0:15:00.50,0:15:02.69,Default,ep2-0234,0,0,0,,歌を聴いてくれれば、見つけられる。
+Comment: 0,0:15:03.29,0:15:05.46,Default,ep2-0235,0,0,0,,歌を歌えば、見つけてもらえる。
+Comment: 0,0:15:05.83,0:15:12.66,Default,ep2-0236,0,0,0,,そして私たち合唱部は、想いを歌にして、誰かに伝えるために歌うの。
+Comment: 0,0:15:13.93,0:15:16.01,Default,ep2-0237,0,0,0,,誰かの希望になるために!
+Comment: 0,0:15:17.04,0:15:19.33,Default,ep2-0238,0,0,0,,誰かの気持ちになるために。
+Comment: 0,0:15:20.41,0:15:22.54,Default,ep2-0239,0,0,0,,誰かの勇気になるために。
+Comment: 0,0:15:23.50,0:15:25.33,Default,ep2-0240,0,0,0,,たくさんの素敵な色で…
+Comment: 0,0:15:25.59,0:15:27.48,Default,ep2-0241,0,0,0,,世界を染められるように。
+Comment: 0,0:15:28.26,0:15:30.44,Default,ep2-0242,0,0,0,,私たちの歌は、希望。
+Comment: 0,0:15:31.03,0:15:32.12,Default,ep2-0243,0,0,0,,それが魔法。
+Comment: 0,0:15:32.70,0:15:34.09,Default,ep2-0244,0,0,0,,ま…ほう…
+Comment: 0,0:15:34.09,0:15:36.61,Default,ep2-0245,0,0,0,,そう。マコミには聞こえてくれた。
+Comment: 0,0:15:36.61,0:15:40.16,Default,ep2-0246,0,0,0,,私たちの歌が、想いが、魔法が届いたの。
+Comment: 0,0:15:41.46,0:15:42.86,Default,ep2-0247,0,0,0,,だからね、マコミ。
+Comment: 0,0:15:42.86,0:15:46.77,Default,ep2-0248,0,0,0,,あなたもいつか、世界を素敵な色で染めることができるわ。
+Comment: 0,0:15:47.20,0:15:49.17,Default,ep2-0249,0,0,0,,世界を染める…
+Comment: 0,0:15:50.98,0:15:53.80,Default,ep2-0251,0,0,0,,あの時キャッチした短冊、持ってる?
+Comment: 0,0:15:55.12,0:15:56.12,Default,ep2-0252,0,0,0,,は、はい…!
+Comment: 0,0:15:56.93,0:16:02.14,Default,ep2-0253,0,0,0,,そこに願い事が書けた時、キミはきっと魔法を使うことができる。
+Comment: 0,0:16:03.07,0:16:04.74,Default,ep2-0254,0,0,0,,救いの歌を歌える。
+Comment: 0,0:16:05.80,0:16:10.69,Default,ep2-0255,0,0,0,,絶望の淵で手にした希望の短冊は、誰にでも掴めるものじゃないわ。
+Comment: 0,0:16:11.34,0:16:12.76,Default,ep2-0256,0,0,0,,でも私は…
+Comment: 0,0:16:13.36,0:16:16.74,Default,ep2-0257,0,0,0,,そんな選ばれるような人間じゃ…ドジでのろまな…
+Comment: 0,0:16:16.74,0:16:17.98,Default,ep2-0258,0,0,0,,だからよ。
+Comment: 0,0:16:17.98,0:16:19.29,Default,ep2-0259,0,0,0,,未熟者だから。
+Comment: 0,0:16:19.82,0:16:23.01,Default,ep2-0260,0,0,0,,ここにいるみんなは、もがいているから歌を歌うの。
+Comment: 0,0:16:24.78,0:16:26.22,Default,ep2-0261,0,0,0,,不器用なマコミ。
+Comment: 0,0:16:27.37,0:16:28.94,Default,ep2-0262,0,0,0,,あたしたちと一緒に…!
+Comment: 0,0:16:29.40,0:16:30.40,Default,ep2-0263,0,0,0,,歌いましょう。
+Comment: 0,0:16:30.69,0:16:31.80,Default,ep2-0264,0,0,0,,届けよう!
+Comment: 0,0:16:32.56,0:16:34.18,Default,ep2-0265,0,0,0,,魔法を歌おう。
+Comment: 0,0:16:40.14,0:16:43.69,Default,ep2-0267,0,0,0,,ここではいっぱい絶望して、全部希望に変えなさい。
+Comment: 0,0:16:45.96,0:16:46.96,Default,ep2-0269,0,0,0,,はい!
+Comment: 0,0:16:56.68,0:16:59.18,Sign,ep2-b04-01,0,0,0,,…に入部します。
+Comment: 0,0:16:56.68,0:16:59.18,Sign,ep2-b04-02,0,0,0,,[部]名
+Comment: 0,0:16:56.68,0:16:59.18,Sign,ep2-b04-03,0,0,0,,[番]号
+Comment: 0,0:16:56.68,0:16:59.18,Sign,ep2-b04-04,0,0,0,,[氏]名
+Comment: 0,0:16:56.68,0:16:59.18,Sign,ep2-sign-02,0,0,0,,入部届け
+Comment: 0,0:16:56.68,0:16:59.18,Sign,ep2-sign-03,0,0,0,,合唱
+Comment: 0,0:16:56.68,0:16:59.18,Sign,ep2-sign-04,0,0,0,,柊 マコ
+Comment: 0,0:17:01.76,0:17:06.22,Default,ep2-0270,0,0,0,,迢迢たる牽牛の星、皎皎たる河漢の女。
+Comment: 0,0:17:07.16,0:17:09.25,Default,ep2-0271,0,0,0,,繊繊として素手を擢げ、札札として機杼を弄す。
+Comment: 0,0:17:11.49,0:17:13.54,Default,ep2-0272,0,0,0,,終日、章を成さず。
+Comment: 0,0:17:13.96,0:17:16.59,Default,ep2-0273,0,0,0,,泣涕零つること雨の如し。
+Comment: 0,0:17:16.59,0:17:20.90,Default,ep2-0274,0,0,0,,河漢は清くかつ浅く、相去ること復た幾許ぞ。
+Comment: 0,0:17:21.60,0:17:26.23,Default,ep2-0275,0,0,0,,盈盈として一水隔て、脈脈として語るを得ず。
+Comment: 0,0:17:26.73,0:17:29.98,Default,ep2-0276,0,0,0,,恋する乙女はよく泣くし、男子は骨抜きになるってお伽話よ。
+Comment: 0,0:17:32.09,0:17:34.18,Default,ep2-0277,0,0,0,,のっちょんは好きな人いるの?
+Comment: 0,0:17:34.18,0:17:35.22,Default,ep2-0278,0,0,0,,バカねえ。
+Comment: 0,0:17:35.52,0:17:37.12,Default,ep2-0279,0,0,0,,あら? あらららら?
+Comment: 0,0:17:37.80,0:17:40.19,Default,ep2-0280,0,0,0,,よく川になるくらい泣けるね。
+Comment: 0,0:17:40.52,0:17:42.49,Default,ep2-0281,0,0,0,,女の子は泣く生き物よ。
+Comment: 0,0:17:42.49,0:17:43.81,Default,ep2-0282,0,0,0,,のっちょんも泣くの?
+Comment: 0,0:17:43.81,0:17:44.81,Default,ep2-0283,0,0,0,,バカね。
+Comment: 0,0:17:45.46,0:17:47.19,Default,ep2-0284,0,0,0,,嬉しいのがいい。
+Comment: 0,0:17:48.49,0:17:50.74,Default,ep2-0285,0,0,0,,のっちょん、これおいしい!
+Comment: 0,0:17:50.74,0:17:51.75,Default,ep2-0286,0,0,0,,キラリン。
+Comment: 0,0:17:52.52,0:17:54.76,Default,ep2-0287,0,0,0,,ほれ、砂糖なしで飲んでみ。
+Comment: 0,0:17:56.26,0:17:57.98,Default,ep2-0288,0,0,0,,はわっ!?
+Comment: 0,0:17:58.25,0:18:03.31,Default,ep2-0289,0,0,0,,神々のお見合いで一目惚れした織姫と彦星は、すぐ恋仲になった。
+Comment: 0,0:18:04.09,0:18:07.00,Default,ep2-0290,0,0,0,,けど、恋愛に溺れた二人は堕落して…
+Comment: 0,0:18:07.56,0:18:10.27,Default,ep2-0291,0,0,0,,怒った神様が離れ離れにしたの。
+Comment: 0,0:18:10.72,0:18:12.00,Default,ep2-0292,0,0,0,,子供だなぁ。
+Comment: 0,0:18:12.32,0:18:14.19,Default,ep2-0293,0,0,0,,そんな恋してみたい。
+Comment: 0,0:18:14.19,0:18:16.46,Default,ep2-0294,0,0,0,,琴音は遠距離やだやだ。
+Comment: 0,0:18:17.01,0:18:22.86,Default,ep2-0295,0,0,0,,でね、織姫があんまり泣くもんだから、世界が水浸しになってしまったの。
+Comment: 0,0:18:23.41,0:18:28.27,Default,ep2-0296,0,0,0,,見かねた神様が、水害を受けた人々に償うことを条件に…
+Comment: 0,0:18:28.27,0:18:31.57,Default,ep2-0297,0,0,0,,年に一回だけ彦星と会うことを許したのね。
+Comment: 0,0:18:31.86,0:18:32.80,Default,ep2-0298,0,0,0,,七夕…
+Comment: 0,0:18:33.39,0:18:34.39,Default,ep2-0299,0,0,0,,そう。
+Comment: 0,0:18:34.64,0:18:40.58,Default,ep2-0300,0,0,0,,でね、短冊に書いた願い事を織姫が読み上げると、その願い事が叶った。
+Comment: 0,0:18:41.37,0:18:44.81,Default,ep2-0301,0,0,0,,そうして毎年毎年、償っていった。
+Comment: 0,0:18:45.26,0:18:46.38,Default,ep2-0302,0,0,0,,魔法…?
+Comment: 0,0:18:46.38,0:18:51.31,Default,ep2-0303,0,0,0,,織姫の言葉はやがて歌となって、私たちに受け継がれてきた。で…
+Comment: 0,0:18:51.91,0:18:54.76,Default,ep2-0304,0,0,0,,ここにいるみんなは、その後継者ってとこね。
+Comment: 0,0:18:55.18,0:18:59.71,Default,ep2-0305,0,0,0,,説明お疲れ、のっちょん。短冊を掴めたからね、あたしら。
+Comment: 0,0:19:00.74,0:19:02.05,Default,ep2-0306,0,0,0,,先輩たちも…
+Comment: 0,0:19:02.58,0:19:04.80,Default,ep2-0307,0,0,0,,ここにいるのは理由がある。
+Comment: 0,0:19:04.80,0:19:08.41,Default,ep2-0308,0,0,0,,けどまあ、今はよくわかんないでしょうから、以下省略。
+Comment: 0,0:19:08.83,0:19:13.37,Default,ep2-0309,0,0,0,,願い事を読むことが、私たちの歌うことと同じなんですね。
+Comment: 0,0:19:13.37,0:19:16.07,Default,ep2-0310,0,0,0,,で、いつ琴音たちは魔法少女になれるの?
+Comment: 0,0:19:16.93,0:19:18.02,Default,ep2-0311,0,0,0,,もうなってる。
+Comment: 0,0:19:18.02,0:19:18.80,Default,ep2-0312,0,0,0,,え?
+Comment: 0,0:19:18.80,0:19:21.86,Default,ep2-0313,0,0,0,,女の子はいつでも魔法を使えるのよ。
+Comment: 0,0:19:22.74,0:19:25.18,Default,ep2-0314,0,0,0,,のっちょん、電波漏れ始めた。
+Comment: 0,0:19:25.18,0:19:27.05,Default,ep2-0315,0,0,0,,いつも神がかってますね。
+Comment: 0,0:19:27.05,0:19:31.35,Default,ep2-0316,0,0,0,,しゃーないよ。のっちょん、謎先輩だからさ。ドイツ人だし。
+Comment: 0,0:19:33.56,0:19:34.69,Default,ep2-0317,0,0,0,,ダンケシェン?
+Comment: 0,0:19:35.22,0:19:37.29,Default,ep2-0318,0,0,0,,バ、バームクーヘン…
+Comment: 0,0:19:38.96,0:19:43.84,Default,ep2-0319,0,0,0,,七夕までに短冊に願い事を書くの。夢を、希望を。
+Comment: 0,0:19:44.51,0:19:47.62,Default,ep2-0320,0,0,0,,それを読み上げたキミたちの声が魔法になる。
+Comment: 0,0:19:47.62,0:19:49.48,Default,ep2-0321,0,0,0,,それがキミたちの部活動。
+Comment: 0,0:19:50.09,0:19:54.15,Default,ep2-0322,0,0,0,,この合唱部にはコンクールや発表会なんて目標はないわ。
+Comment: 0,0:19:54.50,0:19:57.57,Default,ep2-0323,0,0,0,,年に一回、七夕のために歌を歌う。
+Comment: 0,0:19:57.86,0:20:00.93,Default,ep2-0324,0,0,0,,歌えなかったら、来年までお預け。
+Comment: 0,0:20:01.08,0:20:01.83,Default,ep2-0325,0,0,0,,そんな…
+Comment: 0,0:20:01.83,0:20:05.59,Default,ep2-0326,0,0,0,,大丈夫。歌い続けていれば、いつかきっとわかる。
+Comment: 0,0:20:09.42,0:20:10.26,Default,ep2-0328,0,0,0,,願い事…
+Comment: 0,0:20:10.97,0:20:13.73,Default,ep2-0329,0,0,0,,なんて書けば魔法になるんだろう…
+Comment: 0,0:20:17.70,0:20:19.14,Default,ep2-0330,0,0,0,,願い事…
+Comment: 0,0:20:19.84,0:20:24.44,Default,ep2-0331,0,0,0,,呪文、呪文、呪文、呪文…呪文…
+Comment: 0,0:20:25.91,0:20:27.41,Default,ep2-0332,0,0,0,,歌いたい…
+Comment: 0,0:20:27.53,0:20:30.56,Sign,ep2-sign-05,0,0,0,,進路相談
+Comment: 0,0:20:37.47,0:20:38.07,Sign,ep2-b04-05,0,0,0,,進路相談
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-b04-06,0,0,0,,地理 / 歴史 / 科学
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-b04-07,0,0,0,,生物 / 宇宙 / 星
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-b04-08,0,0,0,,健康 / 食事 / 生活
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-b04-09,0,0,0,,料理
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-b04-10,0,0,0,,タンホイザ理論
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-b04-11,0,0,0,,十一次元
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-b04-12,0,0,0,,人工衛星
+Comment: 0,0:20:44.07,0:20:45.57,Sign,ep2-fix-13,0,0,0,,ロケット工学
+Comment: 0,0:20:45.58,0:20:47.06,Sign,ep2-fix-14,0,0,0,,ロケット工学
+Comment: 0,0:20:48.58,0:20:50.08,Sign,ep2-sign-06,0,0,0,,ママ / ダメ / どうしても? / 国を背負う大義のため / ・・・・ / 従いなさい
+Comment: 0,0:20:50.94,0:20:51.94,Sign,ep2-b05-01,0,0,0,,コトNe Live 7月4日
+Comment: 0,0:20:51.94,0:20:53.11,Sign,ep2-b05-02,0,0,0,,コトNe Live 7月4日
+Comment: 0,0:21:15.17,0:21:16.36,Default,ep2-0333,0,0,0,,ダメだ…
+Comment: 0,0:21:20.18,0:21:21.29,Default,ep2-0334,0,0,0,,おはようござい…
+Comment: 0,0:21:21.29,0:21:22.30,Default,ep2-0335,0,0,0,,指導ー!
+Comment: 0,0:21:27.42,0:21:28.30,Default,ep2-0563,0,0,0,,こら!
+Comment: 0,0:21:29.05,0:21:30.03,Default,ep2-0337,0,0,0,,邪魔するな!
+Comment: 0,0:21:30.03,0:21:32.00,Default,ep2-0338,0,0,0,,ちょ…んんっ!?
+Comment: 0,0:21:34.24,0:21:35.81,Default,ep2-0339,0,0,0,,この積み木崩れ!
+Comment: 0,0:21:36.28,0:21:41.80,Default,ep2-0340,0,0,0,,なんだと!このエーテルバカ!ニューロンバチバチ!
+Comment: 0,0:21:42.31,0:21:43.95,Default,ep2-0341,0,0,0,,あの、その…
+Comment: 0,0:21:43.95,0:21:46.14,Default,ep2-0342,0,0,0,,うらぁぁっ!
+Comment: 0,0:21:52.77,0:21:53.78,Default,ep2-0343,0,0,0,,貴様もか! ど、同志少尉!やめてください…
+Comment: 0,0:21:55.83,0:21:58.76,Default,ep2-0344,0,0,0,,指導してやる!ガガガガガ!
+Comment: 0,0:22:01.38,0:22:04.53,Default,ep2-0346,0,0,0,,貴様も歌わないって言うのか!諦めるのか!
+Comment: 0,0:22:05.43,0:22:07.08,Default,ep2-0347,0,0,0,,諦めるのかよ!
+Comment: 0,0:22:07.08,0:22:08.48,Default,ep2-0348,0,0,0,,仕方ないだろ!
+Comment: 0,0:22:09.06,0:22:10.48,Default,ep2-0349,0,0,0,,諦められんのか!
+Comment: 0,0:22:11.41,0:22:13.53,Default,ep2-0350,0,0,0,,わたし、わたし…
+Comment: 0,0:22:14.47,0:22:17.90,Default,ep2-0351,0,0,0,,もうっ!とさかに来たあああーっ!いたるんじゃねええーっ!
+Comment: 0,0:22:22.50,0:22:23.99,Default,ep2-0352,0,0,0,,馬鹿ね…
+Comment: 0,0:22:24.72,0:22:26.62,Default,ep2-0353,0,0,0,,琴音アンド飛鳥。
+Comment: 0,0:22:27.12,0:22:28.23,Default,ep2-0354,0,0,0,,キミたちもバカね。
+Comment: 0,0:22:30.17,0:22:31.78,Default,ep2-0355,0,0,0,,泣け…ない。
+Comment: 0,0:22:31.78,0:22:33.48,Default,ep2-0356,0,0,0,,制服マネキン!
+Comment: 0,0:22:33.48,0:22:34.67,Default,ep2-0357,0,0,0,,あ…ホームレス!
+Comment: 0,0:22:35.17,0:22:37.06,Default,ep2-0358,0,0,0,,同情するなら金くれろ!
+Comment: 0,0:22:37.56,0:22:41.67,Default,ep2-0359,0,0,0,,なんでずっと歌ってきたのさ!夢叶えるんだろ!
+Comment: 0,0:22:41.67,0:22:43.32,Default,ep2-0360,0,0,0,,もう無理かなって…
+Comment: 0,0:22:44.35,0:22:47.24,Default,ep2-0361,0,0,0,,マコミさんが来てくれたから大丈夫ですよ…
+Comment: 0,0:22:48.26,0:22:52.57,Default,ep2-0362,0,0,0,,それは違うよ、飛鳥。この先何があったって、今までの…
+Comment: 0,0:22:52.57,0:22:55.28,Default,ep2-0363,0,0,0,,どうせ私には人の気持ちはわかりませんよ…
+Comment: 0,0:22:56.03,0:22:59.03,Sign,ep2-b05-03,0,0,0,,可燃
+Comment: 0,0:23:00.28,0:23:04.25,Sign,ep2-fix-09,0,0,0,,部活動規定
+Comment: 0,0:23:00.28,0:23:04.25,Sign,ep2-fix-10,0,0,0,,学級新(聞)
+Comment: 0,0:23:00.28,0:23:04.25,Sign,ep2-fix-11,0,0,0,,人生? / ?ね / えがおで / し?う / ?ば
+Comment: 0,0:23:08.10,0:23:09.51,Default,ep2-0365,0,0,0,,泣いたって解決…
+Comment: 0,0:23:11.87,0:23:13.32,Default,ep2-0366,0,0,0,,吐き出せっ!
+Comment: 0,0:23:13.59,0:23:14.71,Default,ep2-0564,0,0,0,,痛いだろう!
+Comment: 0,0:23:18.22,0:23:21.28,Default,ep2-0565,0,0,0,,もうやめなさいよ!飛鳥が死んじゃう!
+Comment: 0,0:23:34.57,0:23:37.10,Sign,ep2-b05-04,0,0,0,,不燃
+Comment: 0,0:23:34.57,0:23:37.10,Sign,ep2-b05-05,0,0,0,,可燃
+Comment: 0,0:23:48.97,0:23:50.50,Default,ep2-0566,0,0,0,,ごめんなさい…
+Comment: 0,0:24:01.32,0:24:02.70,Default,ep2-0368,0,0,0,,痛いよ…
+Comment: 0,0:24:03.32,0:24:05.09,Default,ep2-0369,0,0,0,,雨…痛いよ…
+Comment: 0,0:24:12.94,0:24:13.94,Default,ep2-0370,0,0,0,,マコミ。
+Comment: 0,0:24:15.79,0:24:17.00,Default,ep2-0371,0,0,0,,私…
+Comment: 0,0:24:17.00,0:24:21.97,Default,ep2-0372,0,0,0,,みんなが仲直りできるなら、願い事なんていりません。
+Comment: 0,0:24:21.97,0:24:24.59,Default,ep2-0373,0,0,0,,飛鳥がね、退部するって言い出したの。
+Comment: 0,0:24:25.57,0:24:27.65,Default,ep2-0374,0,0,0,,挫折したの、彼女たち。
+Comment: 0,0:24:27.55,0:24:31.49,Sign,ep2-b05-06,0,0,0,,遠国御用
+Comment: 0,0:24:28.48,0:24:32.00,Default,ep2-0375,0,0,0,,飛鳥の家は大金持ちで、厳しい親で。
+Comment: 0,0:24:32.32,0:24:34.31,Default,ep2-0376,0,0,0,,裕福だったけど冷たかった。
+Comment: 0,0:24:36.16,0:24:40.81,Default,ep2-0377,0,0,0,,いたるはコインロッカーベイビー、天涯孤独、ホームレスJC。
+Comment: 0,0:24:41.95,0:24:44.50,Sign,ep2-b05-07,0,0,0,,小学校
+Comment: 0,0:24:41.95,0:24:44.50,Sign,ep2-s5b-01,0,0,0,,おりべことね
+Comment: 0,0:24:43.02,0:24:47.01,Default,ep2-0378,0,0,0,,琴音は普通が嫌で、世間に反逆したかったの。
+Comment: 0,0:24:44.53,0:24:46.00,Sign,ep2-b05-08,0,0,0,,小学校
+Comment: 0,0:24:44.53,0:24:46.00,Sign,ep2-s5b-02,0,0,0,,おりべことね
+Comment: 0,0:24:47.57,0:24:48.99,Default,ep2-0379,0,0,0,,今もセンチメンタル。
+Comment: 0,0:24:50.70,0:24:53.19,Default,ep2-0380,0,0,0,,彼女たちを繋いだのが歌だった。
+Comment: 0,0:24:54.06,0:24:59.17,Default,ep2-0381,0,0,0,,みんなそれぞれのメロディーを重ねて、素敵なハーモニーで繋がった。
+Comment: 0,0:24:59.93,0:25:01.59,Default,ep2-0382,0,0,0,,みんな傷だらけだった。
+Comment: 0,0:25:02.89,0:25:04.07,Default,ep2-0383,0,0,0,,キミもだろ?
+Comment: 0,0:25:04.07,0:25:05.07,Default,ep2-0384,0,0,0,,透明ちゃん。
+Comment: 0,0:25:08.04,0:25:10.86,Default,ep2-0386,0,0,0,,飛鳥先輩は、どうして部活を?
+Comment: 0,0:25:10.86,0:25:12.02,Default,ep2-0387,0,0,0,,進路相談。
+Comment: 0,0:25:12.30,0:25:13.44,Default,ep2-0388,0,0,0,,え?
+Comment: 0,0:25:13.44,0:25:15.01,Default,ep2-0389,0,0,0,,お家柄ってやつよ。
+Comment: 0,0:25:15.01,0:25:16.13,Default,ep2-0390,0,0,0,,で、でも…
+Comment: 0,0:25:16.51,0:25:19.29,Default,ep2-0391,0,0,0,,冷たい鳥籠で育ったもんだから、あいつ…
+Comment: 0,0:25:19.64,0:25:21.02,Default,ep2-0392,0,0,0,,笑い方知らないんだ。
+Comment: 0,0:25:21.02,0:25:24.32,Default,ep2-0393,0,0,0,,え?だって、いつもあんなに…
+Comment: 0,0:25:24.32,0:25:25.32,Default,ep2-0394,0,0,0,,わざとよ。
+Comment: 0,0:25:25.81,0:25:29.94,Default,ep2-0395,0,0,0,,どんな時でも笑顔を作って、笑うことを覚えようって。
+Comment: 0,0:25:29.94,0:25:32.52,Default,ep2-0396,0,0,0,,本当は感情を上手に出せない子。
+Comment: 0,0:25:32.52,0:25:34.37,Default,ep2-0397,0,0,0,,上手に自分を出せない子。
+Comment: 0,0:25:34.37,0:25:36.49,Default,ep2-0591,0,0,0,,私と同じだ。
+Comment: 0,0:25:36.49,0:25:41.01,Default,ep2-0398,0,0,0,,自分の願い事すらわからないのに、人の願いなんて…
+Comment: 0,0:25:41.01,0:25:42.77,Default,ep2-0399,0,0,0,,あら、みんな同じよ。
+Comment: 0,0:25:42.77,0:25:43.77,Default,ep2-0400,0,0,0,,え?
+Comment: 0,0:25:45.76,0:25:47.05,Default,ep2-0401,0,0,0,,もうすぐ上がるわ。
+Comment: 0,0:25:47.43,0:25:48.97,Default,ep2-0402,0,0,0,,私、晴れ女なの。
+Comment: 0,0:25:59.23,0:26:00.23,Default,ep2-0403,0,0,0,,ねえ。
+Comment: 0,0:26:03.28,0:26:04.91,Default,ep2-0406,0,0,0,,ちょっと誘拐していい?
+Comment: 0,0:26:06.07,0:26:08.05,Default,ep2-0407,0,0,0,,ひぃぃっ!?
+Comment: 0,0:26:10.78,0:26:11.78,Default,ep2-0408,0,0,0,,ごめん…
+Comment: 0,0:26:12.08,0:26:14.95,Default,ep2-0409,0,0,0,,困ります。謝られたくないです…
+Comment: 0,0:26:15.63,0:26:18.62,Default,ep2-0410,0,0,0,,飛鳥っち、そういう言い方、なしだよ。
+Comment: 0,0:26:19.72,0:26:22.53,Default,ep2-0411,0,0,0,,いたるは本気だったんだから。私だって…
+Comment: 0,0:26:23.09,0:26:24.15,Default,ep2-0412,0,0,0,,本気でした…
+Comment: 0,0:26:25.93,0:26:26.93,Default,ep2-0413,0,0,0,,でも…
+Comment: 0,0:26:27.57,0:26:28.81,Default,ep2-0414,0,0,0,,痛かった。
+Comment: 0,0:26:28.81,0:26:29.81,Default,ep2-0415,0,0,0,,ごめん…
+Comment: 0,0:26:30.28,0:26:31.28,Default,ep2-0416,0,0,0,,ここが…
+Comment: 0,0:26:32.60,0:26:33.68,Default,ep2-0417,0,0,0,,あ、飛鳥っち…
+Comment: 0,0:26:34.28,0:26:37.77,Default,ep2-0418,0,0,0,,琴音たち、一年前と全然変わってないね。
+Comment: 0,0:26:37.77,0:26:38.91,Default,ep2-0419,0,0,0,,ダメダメだ。
+Comment: 0,0:26:38.91,0:26:39.85,Default,ep2-0420,0,0,0,,ダメダメです。
+Comment: 0,0:26:39.85,0:26:40.93,Default,ep2-0421,0,0,0,,ダメダメね。
+Comment: 0,0:26:41.32,0:26:42.79,Default,ep2-0422,0,0,0,,真っ白なまんま。
+Comment: 0,0:26:43.19,0:26:44.66,Default,ep2-0423,0,0,0,,わからなかった。
+Comment: 0,0:26:44.66,0:26:46.16,Default,ep2-0424,0,0,0,,去年のリピートだ。
+Comment: 0,0:26:46.47,0:26:47.74,Default,ep2-0425,0,0,0,,またやっちゃった…
+Comment: 0,0:26:48.29,0:26:52.06,Default,ep2-0426,0,0,0,,でもあの時は、のっちょん部長の歌に助けられました。
+Comment: 0,0:26:52.84,0:26:53.86,Default,ep2-0427,0,0,0,,うん。
+Comment: 0,0:26:54.22,0:26:55.92,Default,ep2-0428,0,0,0,,今年もひどかったな。
+Comment: 0,0:26:55.92,0:26:57.44,Default,ep2-0429,0,0,0,,今日もドラマチック。
+Comment: 0,0:26:57.44,0:27:00.25,Default,ep2-0430,0,0,0,,でも、今回はちょっと違いますね。
+Comment: 0,0:27:00.25,0:27:01.77,Default,ep2-0431,0,0,0,,うん。ちっこいやつ…
+Comment: 0,0:27:03.29,0:27:04.74,Default,ep2-0432,0,0,0,,一個下が来た。
+Comment: 0,0:27:05.42,0:27:08.38,Default,ep2-0433,0,0,0,,あっ!時間時間、やらなきゃだよ!
+Comment: 0,0:27:08.38,0:27:09.98,Default,ep2-0434,0,0,0,,はい、今年こそ!
+Comment: 0,0:27:10.27,0:27:12.02,Default,ep2-0435,0,0,0,,反抗期は終わりかな。
+Comment: 0,0:27:12.52,0:27:13.50,Default,ep2-0436,0,0,0,,書けるね!
+Comment: 0,0:27:13.50,0:27:14.43,Default,ep2-0437,0,0,0,,書けます!
+Comment: 0,0:27:14.43,0:27:15.38,Default,ep2-0438,0,0,0,,書けるよ!
+Comment: 0,0:27:16.28,0:27:17.89,Default,ep2-0439,0,0,0,,あの子のおかげで!
+Comment: 0,0:27:18.82,0:27:22.72,Default,ep2-0440,0,0,0,,あはははっ、あはははっ!あははっ!
+Comment: 0,0:27:22.72,0:27:29.62,Default,ep2-0441,0,0,0,,二人とも、どうしたんですか?目を丸くして。ふふっ、あははっ!
+Comment: 0,0:27:29.62,0:27:32.40,Default,ep2-0442,0,0,0,,飛鳥が笑ったー!
+Comment: 0,0:27:35.86,0:27:37.17,Default,ep2-0443,0,0,0,,ここは…?
+Comment: 0,0:27:37.17,0:27:38.31,Default,ep2-0444,0,0,0,,凄い…
+Comment: 0,0:27:38.31,0:27:39.31,Default,ep2-0445,0,0,0,,でしょ?
+Comment: 0,0:27:41.62,0:27:43.91,Default,ep2-0446,0,0,0,,でも、なんだか悲しそう…
+Comment: 0,0:27:44.44,0:27:47.68,Default,ep2-0447,0,0,0,,ここはその昔、織姫が歌った場所。
+Comment: 0,0:27:48.55,0:27:52.04,Default,ep2-0448,0,0,0,,織姫の償いの分だけ、この木は応えてきた。
+Comment: 0,0:27:52.48,0:27:54.65,Default,ep2-0449,0,0,0,,人々の願いを背負うために。
+Comment: 0,0:27:55.29,0:27:59.02,Default,ep2-0450,0,0,0,,その度に大きく成長して、大きく疲れてきた。
+Comment: 0,0:27:59.82,0:28:04.70,Default,ep2-0451,0,0,0,,この木は織姫を想った神様の慈悲そのものなのかもしれないわ。
+Comment: 0,0:28:05.08,0:28:07.77,Default,ep2-0452,0,0,0,,私、わからなくなっちゃいました。
+Comment: 0,0:28:08.29,0:28:09.99,Default,ep2-0453,0,0,0,,何を願っていいのか…
+Comment: 0,0:28:10.32,0:28:11.17,Default,ep2-0454,0,0,0,,うん。
+Comment: 0,0:28:11.17,0:28:14.93,Default,ep2-0455,0,0,0,,私なんかが歌ったって、何の意味があるんだって。
+Comment: 0,0:28:16.19,0:28:21.00,Default,ep2-0456,0,0,0,,ちっぽけで未熟な自分が嫌で、情けなくてどうしようもなくて…
+Comment: 0,0:28:21.76,0:28:26.88,Default,ep2-0457,0,0,0,,ちっとも歌えないし、私なんかいらないんじゃないかなって…
+Comment: 0,0:28:27.22,0:28:29.22,Default,ep2-0458,0,0,0,,思い上がるなよ、二等兵。
+Comment: 0,0:28:29.50,0:28:32.52,Default,ep2-0459,0,0,0,,だって、私、ドジでのろまな…
+Comment: 0,0:28:32.52,0:28:37.23,Default,ep2-0460,0,0,0,,馬鹿ね。あんたは私の希望よ。
+Comment: 0,0:28:37.74,0:28:38.94,Default,ep2-0462,0,0,0,,希望…?
+Comment: 0,0:28:39.48,0:28:41.68,Default,ep2-0463,0,0,0,,この広い世界で見つけたのよ。
+Comment: 0,0:28:42.44,0:28:44.74,Default,ep2-0464,0,0,0,,とっても素敵な夢の色の子を。
+Comment: 0,0:28:45.33,0:28:48.63,Default,ep2-0465,0,0,0,,私、夢に色がないんです。
+Comment: 0,0:28:48.63,0:28:49.63,Default,ep2-0466,0,0,0,,だから…
+Comment: 0,0:28:50.07,0:28:51.72,Default,ep2-0467,0,0,0,,「だから」って言ったでしょ?
+Comment: 0,0:28:52.07,0:28:53.08,Default,ep2-0468,0,0,0,,え?
+Comment: 0,0:28:53.08,0:28:56.85,Default,ep2-0469,0,0,0,,ドジでのろまな亀だから、素敵な色を見つけられる。
+Comment: 0,0:28:58.36,0:28:59.72,Default,ep2-0470,0,0,0,,だって、キミはまだ…
+Comment: 0,0:29:00.18,0:29:02.76,Default,ep2-0471,0,0,0,,スタートラインに立ってるだけだから。
+Comment: 0,0:29:05.80,0:29:09.63,Default,ep2-0472,0,0,0,,歌も夢もみんな、これから…ね。
+Comment: 0,0:29:10.68,0:29:11.63,Default,ep2-0473,0,0,0,,これ…
+Comment: 0,0:29:12.28,0:29:15.95,Default,ep2-0474,0,0,0,,ここに落ちてる短冊の分だけ、みんな成長していった。
+Comment: 0,0:29:16.30,0:29:18.10,Default,ep2-0475,0,0,0,,この木を踏み台にして。
+Comment: 0,0:29:18.74,0:29:21.05,Default,ep2-0476,0,0,0,,いつかマコミも、その時がきっと来る。
+Comment: 0,0:29:21.90,0:29:24.04,Default,ep2-0477,0,0,0,,成長は未熟者の特権よ。
+Comment: 0,0:29:28.34,0:29:29.65,Default,ep2-0479,0,0,0,,時間ね。
+Comment: 0,0:29:31.83,0:29:32.93,Default,ep2-0480,0,0,0,,柊マコ!
+Comment: 0,0:29:36.38,0:29:37.61,Default,ep2-0481,0,0,0,,後ろを向くな!
+Comment: 0,0:29:39.33,0:29:40.66,Default,ep2-0482,0,0,0,,正面を見ろ!
+Comment: 0,0:29:41.47,0:29:42.45,Default,ep2-0567,0,0,0,,はい…!
+Comment: 0,0:29:42.45,0:29:45.77,Default,ep2-0483,0,0,0,,さあ、歯を食いしばって全力で輝け!
+Comment: 0,0:29:50.71,0:29:52.32,Default,ep2-0484,0,0,0,,ここでーっ! 飛べーっ!
+Comment: 0,0:29:56.96,0:29:58.05,Song,ep2-0485,0,0,0,,星がまたたき
+Comment: 0,0:29:58.05,0:30:00.87,Song,ep2-0486,0,0,0,,短冊に願いを込めて
+Comment: 0,0:30:00.87,0:30:02.75,Song,ep2-0487,0,0,0,,魔法をかけたら
+Comment: 0,0:30:02.75,0:30:10.26,Song,ep2-0488,0,0,0,,また ここで会おう…！
+Comment: 0,0:30:21.60,0:30:24.90,Sign,ep2-b05-09,0,0,0,,ゆめ!
+Comment: 0,0:30:21.60,0:30:24.90,Sign,ep2-b05-10,0,0,0,,きぼう!
+Comment: 0,0:30:21.60,0:30:24.90,Sign,ep2-b05-11,0,0,0,,れんしゅう!
+Comment: 0,0:30:21.60,0:30:24.90,Sign,ep2-b05-12,0,0,0,,にげない!
+Comment: 0,0:30:26.07,0:30:27.40,Default,ep2-0491,0,0,0,,はい。
+Comment: 0,0:30:27.91,0:30:31.05,Song,ep2-0492,0,0,0,,ねぇ？ドキドキだけでいい
+Comment: 0,0:30:31.05,0:30:34.79,Song,ep2-0493,0,0,0,,背中合わせでも 平気
+Comment: 0,0:30:34.79,0:30:38.70,Song,ep2-0494,0,0,0,,キミとのコネクション 感じる
+Comment: 0,0:30:38.70,0:30:42.10,Song,ep2-0495,0,0,0,,ねぇ！太陽には見えない
+Comment: 0,0:30:42.10,0:30:44.40,Song,ep2-0496,0,0,0,,青空は知らない
+Comment: 0,0:30:44.40,0:30:48.90,Song,ep2-0497,0,0,0,,ボクたちに星はキラリきらめく
+Comment: 0,0:30:49.54,0:30:55.31,Song,ep2-0498,0,0,0,,また見つけたよ！ホラ流れ星
+Comment: 0,0:30:55.29,0:30:56.71,Default,ep2-0499,0,0,0,,ごめんなさい、マコミ!
+Comment: 0,0:30:55.31,0:30:59.10,Song,ep2-0579,0,0,0,,目を閉じたら消えちゃうから
+Comment: 0,0:30:57.17,0:30:58.80,Default,ep2-0500,0,0,0,,ありがとうございます!
+Comment: 0,0:30:59.10,0:31:04.80,Song,ep2-0502,0,0,0,,願いごとする前にここで飛ぼおよ！
+Comment: 0,0:31:04.80,0:31:09.54,Song,ep2-0503,0,0,0,,「３６５日に 一度だけ会おうよ！」
+Comment: 0,0:31:09.54,0:31:14.82,Song,ep2-0504,0,0,0,,あふれるココロ走れ！キモチよりも速く！
+Comment: 0,0:31:15.11,0:31:18.03,Song,ep2-0505,0,0,0,,あしたにはもう会えない
+Comment: 0,0:31:18.03,0:31:20.35,Song,ep2-0506,0,0,0,,離れないで
+Comment: 0,0:31:20.35,0:31:23.17,Song,ep2-0507,0,0,0,,ねぇ！ギュッてしてて
+Comment: 0,0:31:23.17,0:31:28.57,Song,ep2-0508,0,0,0,,ここで飛ぼおよ！
+Comment: 0,0:31:33.76,0:31:35.76,Default,ep2-0509,0,0,0,,世界はつるつるしてる。
+Comment: 0,0:31:36.21,0:31:40.42,Default,ep2-0510,0,0,0,,だから、滑って転ばないように前を見て走る。
+Comment: 0,0:31:41.24,0:31:42.95,Default,ep2-0511,0,0,0,,転んだら噛みしめる。
+Comment: 0,0:31:43.21,0:31:46.42,Default,ep2-0512,0,0,0,,傷ついた痛みを。そして起き上がる。
+Comment: 0,0:31:46.42,0:31:48.05,Default,ep2-0513,0,0,0,,希望を思い出して。
+Comment: 0,0:31:49.46,0:31:50.92,Default,ep2-0514,0,0,0,,夢を歌います。
+Comment: 0,0:31:51.44,0:31:57.13,Song,ep2-0515,0,0,0,,歌を唄おう 夢のために
+Comment: 0,0:31:57.13,0:32:03.00,Song,ep2-0516,0,0,0,,大きく息をしてごらん
+Comment: 0,0:32:03.35,0:32:08.77,Song,ep2-0517,0,0,0,,信じなくていい
+Comment: 0,0:32:08.77,0:32:14.06,Song,ep2-0518,0,0,0,,疑わなくていい
+Comment: 0,0:32:14.06,0:32:19.83,Song,ep2-0519,0,0,0,,歌を唄おう（希望の） 夢のために（ためにも）
+Comment: 0,0:32:19.62,0:32:21.21,Default,ep2-0592,0,0,0,,マコちゃん…?
+Comment: 0,0:32:19.83,0:32:26.19,Song,ep2-0583,0,0,0,,大きく息を（背伸び）してごらん（してごらん）
+Comment: 0,0:32:21.21,0:32:22.89,Default,ep2-0520,0,0,0,,おやすみ。
+Comment: 0,0:32:22.89,0:32:26.19,Default,ep2-0521,0,0,0,,いっぱい失敗して、いっぱい成功するのよ。
+Comment: 0,0:32:26.19,0:32:32.20,Default,ep2-0522,0,0,0,,少女はみんな、魔法を使える。どこにでもありふれた、とっておきの呪文を。
+Comment: 0,0:32:26.19,0:32:31.38,Song,ep2-0584,0,0,0,,雲の向こうを見て（うつむかないで）
+Comment: 0,0:32:31.38,0:32:36.98,Song,ep2-0585,0,0,0,,いつも青空（ホラ空見よう）
+Comment: 0,0:32:34.29,0:32:35.70,Default,ep2-0523,0,0,0,,私も、いつかは…
+Comment: 0,0:32:36.70,0:32:37.70,Default,ep2-0524,0,0,0,,待っててね。
+Comment: 0,0:32:36.98,0:32:42.21,Song,ep2-0580,0,0,0,,大好きを（愛と）いっぱい（勇気）
+Comment: 0,0:32:38.50,0:32:39.50,Default,ep2-0525,0,0,0,,お兄ちゃん。
+Comment: 0,0:32:42.23,0:32:45.30,Sign,ep2-sign-07,0,0,0,,がンばる
+Comment: 0,0:32:42.23,0:32:45.30,Sign,ep2-sign-08,0,0,0,,ガンバ♪
+Comment: 0,0:32:42.23,0:32:45.30,Sign,ep2-sign-09,0,0,0,,がんばります
+Comment: 0,0:32:42.23,0:32:45.30,Sign,ep2-sign-10,0,0,0,,頑張ります
+Comment: 0,0:32:42.52,0:32:44.92,Default,ep2-0527,0,0,0,,君の希望の名前はなんですか?
+Comment: 0,0:32:45.30,0:32:48.44,Song,ep2-0581,0,0,0,,にぎりしめてほら（抱きしめてほら）
+Comment: 0,0:32:45.82,0:32:47.77,Default,ep2-0528,0,0,0,,夢の色を教えてください。
+Comment: 0,0:32:48.44,0:32:54.16,Song,ep2-0582,0,0,0,,奏でよう（大きな） さあ（声で）
+Comment: 0,0:32:48.47,0:32:51.02,Default,ep2-0529,0,0,0,,一緒に歌いましょう。きっと…
+Comment: 0,0:32:51.78,0:32:53.09,Default,ep2-0530,0,0,0,,見つけられるから!
+Comment: 0,0:32:54.22,0:32:59.78,Song,ep2-0531,0,0,0,,メロディを（口ずさんで）
+Comment: 0,0:32:59.78,0:33:05.20,Song,ep2-0532,0,0,0,,今日の涙で
+Comment: 0,0:32:59.91,0:33:09.36,Sign,ep2-roll0-000a,0,0,0,,声ノ出演
+Comment: 0,0:33:00.33,0:33:10.62,Sign,ep2-roll0-001b,0,0,0,,三森すずこ
+Comment: 0,0:33:00.38,0:33:10.66,Sign,ep2-roll0-001a,0,0,0,,鷲岡至
+Comment: 0,0:33:01.87,0:33:12.15,Sign,ep2-roll0-002b,0,0,0,,今井麻美
+Comment: 0,0:33:01.93,0:33:12.18,Sign,ep2-roll0-002a,0,0,0,,浅木飛鳥
+Comment: 0,0:33:03.40,0:33:13.68,Sign,ep2-roll0-003b,0,0,0,,喜多村英梨
+Comment: 0,0:33:03.50,0:33:13.71,Sign,ep2-roll0-003a,0,0,0,,織部琴音
+Comment: 0,0:33:04.92,0:33:15.20,Sign,ep2-roll0-004b,0,0,0,,安清知佳
+Comment: 0,0:33:04.99,0:33:15.24,Sign,ep2-roll0-004a,0,0,0,,格マコ
+Comment: 0,0:33:05.54,0:33:10.92,Song,ep2-0533,0,0,0,,明日はキレイになる
+Comment: 0,0:33:06.45,0:33:16.73,Sign,ep2-roll0-005b,0,0,0,,南條愛乃
+Comment: 0,0:33:06.53,0:33:16.76,Sign,ep2-roll0-005a,0,0,0,,吠埜りいの
+Comment: 0,0:33:08.02,0:33:18.29,Sign,ep2-roll0-006a,0,0,0,,ヒナ
+Comment: 0,0:33:09.50,0:33:19.78,Sign,ep2-roll0-007b,0,0,0,,紗上唄菜
+Comment: 0,0:33:09.53,0:33:19.81,Sign,ep2-roll0-007a,0,0,0,,ミュレ
+Comment: 0,0:33:11.18,0:33:16.80,Song,ep2-0534,0,0,0,,歌を唄おう
+Comment: 0,0:33:17.11,0:33:22.25,Song,ep2-0535,0,0,0,,未来のために ララ
+Comment: 0,0:33:49.41,0:33:54.88,Sign,ep2-roll1-000a,0,0,0,,原作
+Comment: 0,0:33:49.94,0:33:54.60,Song,ep2-0538,0,0,0,,「365日に一度も会えなかった」
+Comment: 0,0:33:51.86,0:33:57.51,Sign,ep2-roll1-002a,0,0,0,,キャラクター原案
+Comment: 0,0:33:52.09,0:33:57.78,Sign,ep2-roll1-003a,0,0,0,,カントク
+Comment: 0,0:33:54.52,0:34:00.16,Sign,ep2-roll1-004a,0,0,0,,脚本·絵コンテ·演出
+Comment: 0,0:33:54.60,0:34:01.45,Song,ep2-0539,0,0,0,,そんな話すぐに信じる事が出来ないほど
+Comment: 0,0:33:54.76,0:34:00.42,Sign,ep2-roll1-005a,0,0,0,,沼田誠也
+Comment: 0,0:33:56.60,0:34:02.23,Sign,ep2-roll1-006a,0,0,0,,キャラクターデザイン
+Comment: 0,0:33:56.84,0:34:02.49,Sign,ep2-roll1-007a,0,0,0,,岩本里奈
+Comment: 0,0:33:58.66,0:34:04.30,Sign,ep2-roll1-008a,0,0,0,,原画
+Comment: 0,0:33:58.91,0:34:04.56,Sign,ep2-roll1-009b,0,0,0,,早坂皐月
+Comment: 0,0:33:58.92,0:34:04.56,Sign,ep2-roll1-009a,0,0,0,,岩本里奈
+Comment: 0,0:33:59.20,0:34:04.85,Sign,ep2-roll1-010a,0,0,0,,沼田誠也
+Comment: 0,0:33:59.62,0:34:05.27,Sign,ep2-roll1-011a,0,0,0,,古賀美裕紀
+Comment: 0,0:33:59.62,0:34:05.27,Sign,ep2-roll1-011b,0,0,0,,藤本真由
+Comment: 0,0:33:59.90,0:34:05.56,Sign,ep2-roll1-012a,0,0,0,,香取泰江
+Comment: 0,0:33:59.90,0:34:05.56,Sign,ep2-roll1-012b,0,0,0,,綾部美穗
+Comment: 0,0:34:01.16,0:34:06.80,Sign,ep2-roll1-013a,0,0,0,,動画
+Comment: 0,0:34:01.45,0:34:03.35,Song,ep2-0540,0,0,0,,いつもくっついて
+Comment: 0,0:34:02.96,0:34:08.59,Sign,ep2-roll1-015a,0,0,0,,カラーコーディネイト
+Comment: 0,0:34:03.20,0:34:08.85,Sign,ep2-roll1-016a,0,0,0,,岩本里奈
+Comment: 0,0:34:03.35,0:34:06.63,Song,ep2-0541,0,0,0,,そして一緒に笑って
+Comment: 0,0:34:04.18,0:34:09.81,Sign,ep2-roll1-017a,0,0,0,,色彩設計·色指定·検查
+Comment: 0,0:34:04.42,0:34:10.07,Sign,ep2-roll1-018a,0,0,0,,高谷知恵
+Comment: 0,0:34:05.35,0:34:11.02,Sign,ep2-roll1-019a,0,0,0,,仕上
+Comment: 0,0:34:06.63,0:34:12.15,Song,ep2-0542,0,0,0,,夏の星座を眺めているから
+Comment: 0,0:34:07.18,0:34:13.36,Sign,ep2-roll1-021a,0,0,0,,美術監督
+Comment: 0,0:34:07.43,0:34:13.36,Sign,ep2-roll1-022a,0,0,0,,望月卓磨
+Comment: 0,0:34:07.74,0:34:13.36,Sign,ep2-roll1-023a,0,0,0,,(スタジオちゅーりっぶ)
+Comment: 0,0:34:08.65,0:34:14.29,Sign,ep2-roll1-024a,0,0,0,,美術設定
+Comment: 0,0:34:08.89,0:34:14.57,Sign,ep2-roll1-025a,0,0,0,,田中怜
+Comment: 0,0:34:09.20,0:34:14.85,Sign,ep2-roll1-026a,0,0,0,,早坂皐月
+Comment: 0,0:34:10.16,0:34:15.81,Sign,ep2-roll1-027a,0,0,0,,デザインワークス
+Comment: 0,0:34:10.42,0:34:16.08,Sign,ep2-roll1-028a,0,0,0,,キュンLab.
+Comment: 0,0:34:11.40,0:34:17.04,Sign,ep2-roll1-029a,0,0,0,,美術協力
+Comment: 0,0:34:11.63,0:34:17.30,Sign,ep2-roll1-030a,0,0,0,,内藤由
+Comment: 0,0:34:12.62,0:34:18.26,Sign,ep2-roll1-031a,0,0,0,,背景
+Comment: 0,0:34:12.87,0:34:18.52,Sign,ep2-roll1-032a,0,0,0,,スタジオちゅーりっぶ
+Comment: 0,0:34:13.12,0:34:18.80,Sign,ep2-roll1-033b,0,0,0,,太田真琴大屋直輝樫川英司
+Comment: 0,0:34:13.15,0:34:18.80,Sign,ep2-roll1-033a,0,0,0,,太田真琴
+Comment: 0,0:34:13.36,0:34:18.57,Song,ep2-0543,0,0,0,,どんなに離れた場所にいても
+Comment: 0,0:34:13.43,0:34:19.08,Sign,ep2-roll1-034b,0,0,0,,滝口勝久
+Comment: 0,0:34:13.45,0:34:19.10,Sign,ep2-roll1-034a,0,0,0,,片岡優樹乃
+Comment: 0,0:34:13.69,0:34:19.37,Sign,ep2-roll1-035b,0,0,0,,朴灵錫
+Comment: 0,0:34:13.74,0:34:19.38,Sign,ep2-roll1-035a,0,0,0,,竹内佐
+Comment: 0,0:34:14.00,0:34:19.66,Sign,ep2-roll1-036b,0,0,0,,阿久津春香
+Comment: 0,0:34:14.00,0:34:19.66,Sign,ep2-roll1-036a,0,0,0,,高橋雅子
+Comment: 0,0:34:14.25,0:34:19.94,Sign,ep2-roll1-037b,0,0,0,,魏斯曼
+Comment: 0,0:34:14.28,0:34:19.94,Sign,ep2-roll1-037a,0,0,0,,呉俊銘
+Comment: 0,0:34:14.54,0:34:20.22,Sign,ep2-roll1-038b,0,0,0,,根岸大輔
+Comment: 0,0:34:14.55,0:34:20.23,Sign,ep2-roll1-038a,0,0,0,,佐藤仁美
+Comment: 0,0:34:14.83,0:34:20.51,Sign,ep2-roll1-039a,0,0,0,,細井友保
+Comment: 0,0:34:14.83,0:34:20.51,Sign,ep2-roll1-039b,0,0,0,,宋美玲
+Comment: 0,0:34:15.11,0:34:20.79,Sign,ep2-roll1-040b,0,0,0,,橋本雄太
+Comment: 0,0:34:15.13,0:34:20.79,Sign,ep2-roll1-040a,0,0,0,,橋本雄太
+Comment: 0,0:34:15.38,0:34:21.07,Sign,ep2-roll1-041b,0,0,0,,川崎晴菜
+Comment: 0,0:34:15.39,0:34:21.07,Sign,ep2-roll1-041a,0,0,0,,加藤学
+Comment: 0,0:34:15.68,0:34:21.36,Sign,ep2-roll1-042b,0,0,0,,丁叡園
+Comment: 0,0:34:15.70,0:34:21.36,Sign,ep2-roll1-042a,0,0,0,,平良晴佳
+Comment: 0,0:34:15.96,0:34:21.64,Sign,ep2-roll1-043b,0,0,0,,黄添勇
+Comment: 0,0:34:15.98,0:34:21.64,Sign,ep2-roll1-043a,0,0,0,,王申
+Comment: 0,0:34:16.27,0:34:21.92,Sign,ep2-roll1-044a,0,0,0,,武藤友美
+Comment: 0,0:34:16.28,0:34:21.93,Sign,ep2-roll1-044b,0,0,0,,田中小百合
+Comment: 0,0:34:16.52,0:34:22.21,Sign,ep2-roll1-045b,0,0,0,,葛琳
+Comment: 0,0:34:16.55,0:34:22.21,Sign,ep2-roll1-045a,0,0,0,,張常謙
+Comment: 0,0:34:16.84,0:34:22.50,Sign,ep2-roll1-046b,0,0,0,,根岸大輔
+Comment: 0,0:34:16.84,0:34:22.50,Sign,ep2-roll1-046a,0,0,0,,齋藤大雅
+Comment: 0,0:34:17.23,0:34:22.92,Sign,ep2-roll1-047b,0,0,0,,崔娥榮
+Comment: 0,0:34:17.26,0:34:22.92,Sign,ep2-roll1-047a,0,0,0,,标本由里
+Comment: 0,0:34:18.57,0:34:23.60,Song,ep2-0544,0,0,0,,いつかは結ばれる
+Comment: 0,0:34:19.38,0:34:25.02,Sign,ep2-roll1-049a,0,0,0,,攝影監督
+Comment: 0,0:34:19.61,0:34:25.28,Sign,ep2-roll1-050a,0,0,0,,松井伸哉
+Comment: 0,0:34:19.94,0:34:25.55,Sign,ep2-roll1-051a,0,0,0,,(チップチューン)
+Comment: 0,0:34:20.82,0:34:26.46,Sign,ep2-roll1-052a,0,0,0,,撮影
+Comment: 0,0:34:21.12,0:34:26.75,Sign,ep2-roll1-053a,0,0,0,,チップチューン
+Comment: 0,0:34:21.33,0:34:27.01,Sign,ep2-roll1-054a,0,0,0,,松井伸哉浅黄康裕
+Comment: 0,0:34:21.62,0:34:27.29,Sign,ep2-roll1-055a,0,0,0,,金原友哉山本聖
+Comment: 0,0:34:21.93,0:34:27.58,Sign,ep2-roll1-056a,0,0,0,,瀘田大志
+Comment: 0,0:34:23.48,0:34:29.11,Sign,ep2-roll1-057a,0,0,0,,編集
+Comment: 0,0:34:23.71,0:34:29.36,Sign,ep2-roll1-058a,0,0,0,,沼田城也
+Comment: 0,0:34:24.11,0:34:29.79,Sign,ep2-roll1-059a,0,0,0,,本阿弥仁
+Comment: 0,0:34:24.94,0:34:29.90,Song,ep2-0545,0,0,0,,二人の距離は今
+Comment: 0,0:34:25.09,0:34:30.74,Sign,ep2-roll1-060a,0,0,0,,編集助手
+Comment: 0,0:34:25.36,0:34:31.01,Sign,ep2-roll1-061a,0,0,0,,寶藏旬也
+Comment: 0,0:34:26.33,0:34:31.98,Sign,ep2-roll1-062a,0,0,0,,編集スタジオ
+Comment: 0,0:34:28.67,0:34:34.32,Sign,ep2-roll1-064a,0,0,0,,オープニングテーマ
+Comment: 0,0:34:28.94,0:34:34.62,Sign,ep2-roll1-065a,0,0,0,,「星空コネクション」
+Comment: 0,0:34:29.87,0:34:35.55,Sign,ep2-roll1-067a,0,0,0,,作詞·作曲·編曲向井健治
+Comment: 0,0:34:29.90,0:34:32.98,Song,ep2-0546,0,0,0,,私に向け
+Comment: 0,0:34:32.98,0:34:38.82,Song,ep2-0547,0,0,0,,昔の 想いを繋いでる
+Comment: 0,0:34:33.13,0:34:38.77,Sign,ep2-roll1-068a,0,0,0,,挿入歌1
+Comment: 0,0:34:33.83,0:34:39.50,Sign,ep2-roll1-070a,0,0,0,,柊マコ(CV安消知佳)
+Comment: 0,0:34:34.29,0:34:39.96,Sign,ep2-roll1-071a,0,0,0,,作詞沼田誠也
+Comment: 0,0:34:34.61,0:34:40.28,Sign,ep2-roll1-072a,0,0,0,,作曲·編曲向井健治
+Comment: 0,0:34:37.88,0:34:43.53,Sign,ep2-roll1-073a,0,0,0,,挿入歌2
+Comment: 0,0:34:38.16,0:34:43.83,Sign,ep2-roll1-074a,0,0,0,,「夢と希望のトロイエ」
+Comment: 0,0:34:38.61,0:34:44.27,Sign,ep2-roll1-075a,0,0,0,,吠埜りいの(CV南條愛乃)
+Comment: 0,0:34:38.82,0:34:41.70,Song,ep2-0548,0,0,0,,この広い夜空に立てた何億年分もの灯を
+Comment: 0,0:34:39.06,0:34:44.73,Sign,ep2-roll1-076a,0,0,0,,作詞沼田誠也
+Comment: 0,0:34:39.36,0:34:45.05,Sign,ep2-roll1-077b,0,0,0,,向井健治
+Comment: 0,0:34:39.41,0:34:45.06,Sign,ep2-roll1-077a,0,0,0,,作曲·編曲
+Comment: 0,0:34:42.65,0:34:48.31,Sign,ep2-roll1-078a,0,0,0,,挿入歌3
+Comment: 0,0:34:42.93,0:34:48.61,Sign,ep2-roll1-079a,0,0,0,,「星空ハーモニー」
+Comment: 0,0:34:43.37,0:34:49.05,Sign,ep2-roll1-080a,0,0,0,,柊マコ(CV安済知佳)
+Comment: 0,0:34:43.70,0:34:49.38,Sign,ep2-roll1-081a,0,0,0,,ヒナ(CVDaisy×Daisy)
+Comment: 0,0:34:44.17,0:34:49.83,Sign,ep2-roll1-082a,0,0,0,,作詞沼田誠也
+Comment: 0,0:34:44.48,0:34:50.15,Sign,ep2-roll1-083a,0,0,0,,作曲·編曲向井健治
+Comment: 0,0:34:44.60,0:34:51.88,Song,ep2-0549,0,0,0,,この永遠と変わりない全ての星が飾られた指輪を
+Comment: 0,0:34:47.71,0:34:53.37,Sign,ep2-roll1-084a,0,0,0,,挿入歌4
+Comment: 0,0:34:48.46,0:34:54.14,Sign,ep2-roll1-086a,0,0,0,,鷲岡至(CV三森すずこ)
+Comment: 0,0:34:48.78,0:34:54.45,Sign,ep2-roll1-087a,0,0,0,,浅木飛鳥(CV今井麻美)
+Comment: 0,0:34:49.10,0:34:54.77,Sign,ep2-roll1-088a,0,0,0,,織部琴音(CV喜多村英梨)
+Comment: 0,0:34:49.42,0:34:55.09,Sign,ep2-roll1-089a,0,0,0,,柊マコ(CV安済知佳)
+Comment: 0,0:34:49.89,0:34:55.55,Sign,ep2-roll1-090b,0,0,0,,沼田誠也
+Comment: 0,0:34:49.91,0:34:55.56,Sign,ep2-roll1-090a,0,0,0,,作詞
+Comment: 0,0:34:50.21,0:34:55.87,Sign,ep2-roll1-091b,0,0,0,,向井健治
+Comment: 0,0:34:50.22,0:34:55.88,Sign,ep2-roll1-091a,0,0,0,,作曲·編曲
+Comment: 0,0:34:51.88,0:34:58.43,Song,ep2-0550,0,0,0,,二人だけの過去に贈るよ
+Comment: 0,0:34:53.46,0:34:59.10,Sign,ep2-roll1-092a,0,0,0,,エンディングテーマ
+Comment: 0,0:34:53.70,0:34:59.39,Sign,ep2-roll1-093a,0,0,0,,「星空メモリアル」
+Comment: 0,0:34:54.61,0:35:00.29,Sign,ep2-roll1-095a,0,0,0,,作詞·作曲·編曲向井健治
+Comment: 0,0:34:57.87,0:35:03.51,Sign,ep2-roll1-096a,0,0,0,,音響監督
+Comment: 0,0:34:58.12,0:35:03.78,Sign,ep2-roll1-097a,0,0,0,,沼田誠也
+Comment: 0,0:34:58.43,0:35:02.07,Song,ep2-0551,0,0,0,,星空メモリアル
+Comment: 0,0:34:59.10,0:35:04.74,Sign,ep2-roll1-098a,0,0,0,,音響効果
+Comment: 0,0:34:59.34,0:35:05.00,Sign,ep2-roll1-099a,0,0,0,,八十正太
+Comment: 0,0:34:59.66,0:35:05.28,Sign,ep2-roll1-100a,0,0,0,,(スワラ・プロ)
+Comment: 0,0:35:00.54,0:35:06.19,Sign,ep2-roll1-101a,0,0,0,,録音
+Comment: 0,0:35:00.76,0:35:06.45,Sign,ep2-roll1-102a,0,0,0,,吉田光平
+Comment: 0,0:35:01.99,0:35:07.64,Sign,ep2-roll1-104a,0,0,0,,錄音助手
+Comment: 0,0:35:02.07,0:35:05.03,Song,ep2-0552,0,0,0,,もし私たちが消えても
+Comment: 0,0:35:02.22,0:35:07.89,Sign,ep2-roll1-105a,0,0,0,,齋藤拓哉
+Comment: 0,0:35:03.44,0:35:09.08,Sign,ep2-roll1-107a,0,0,0,,録音スタジオ
+Comment: 0,0:35:04.66,0:35:10.30,Sign,ep2-roll1-109a,0,0,0,,音制作担当
+Comment: 0,0:35:04.91,0:35:10.56,Sign,ep2-roll1-110a,0,0,0,,吉澤美由希
+Comment: 0,0:35:05.03,0:35:07.93,Song,ep2-0553,0,0,0,,この想いは消えないから
+Comment: 0,0:35:05.87,0:35:11.52,Sign,ep2-roll1-111a,0,0,0,,音制作
+Comment: 0,0:35:06.09,0:35:11.78,Sign,ep2-roll1-112a,0,0,0,,グルーヴ
+Comment: 0,0:35:07.93,0:35:10.81,Song,ep2-0554,0,0,0,,今日生まれたこの想いは
+Comment: 0,0:35:08.24,0:35:13.88,Sign,ep2-roll1-113a,0,0,0,,サウンドプロデューサー
+Comment: 0,0:35:08.48,0:35:14.14,Sign,ep2-roll1-114a,0,0,0,,榎本広樹
+Comment: 0,0:35:09.44,0:35:15.09,Sign,ep2-roll1-115a,0,0,0,,サウンドディレクター
+Comment: 0,0:35:09.68,0:35:15.36,Sign,ep2-roll1-116a,0,0,0,,向井健治
+Comment: 0,0:35:10.65,0:35:16.31,Sign,ep2-roll1-117a,0,0,0,,音楽制作
+Comment: 0,0:35:10.81,0:35:15.15,Song,ep2-0555,0,0,0,,毎年誕生日を祝われる
+Comment: 0,0:35:13.58,0:35:19.24,Sign,ep2-roll1-119a,0,0,0,,制作進行
+Comment: 0,0:35:13.83,0:35:19.51,Sign,ep2-roll1-120a,0,0,0,,森鼻将則
+Comment: 0,0:35:14.81,0:35:20.46,Sign,ep2-roll1-121a,0,0,0,,设定制作
+Comment: 0,0:35:15.06,0:35:20.74,Sign,ep2-roll1-122a,0,0,0,,小野洋太
+Comment: 0,0:35:15.15,0:35:24.60,Song,ep2-0556,0,0,0,,神話よりたくさんのおめでとうを贈るよ
+Comment: 0,0:35:16.02,0:35:21.68,Sign,ep2-roll1-123a,0,0,0,,制作補佐
+Comment: 0,0:35:16.28,0:35:21.96,Sign,ep2-roll1-124a,0,0,0,,奥山広大
+Comment: 0,0:35:16.56,0:35:22.24,Sign,ep2-roll1-125a,0,0,0,,神山聖人
+Comment: 0,0:35:16.78,0:35:22.51,Sign,ep2-roll1-126a,0,0,0,,井口智也
+Comment: 0,0:35:17.99,0:35:23.65,Sign,ep2-roll1-127a,0,0,0,,制作協力
+Comment: 0,0:35:24.31,0:35:29.99,Sign,ep2-roll1-129a,0,0,0,,アミメーション制作
+Comment: 0,0:35:24.54,0:35:30.26,Sign,ep2-roll1-130a,0,0,0,,シャフト
+Comment: 0,0:35:25.33,0:35:30.98,Song,ep2-0557,0,0,0,,二人の月日を繋いで
+Comment: 0,0:35:27.25,0:35:33.96,Sign,ep2-roll1-131a,0,0,0,,企画
+Comment: 0,0:35:27.49,0:35:34.26,Sign,ep2-roll1-132a,0,0,0,,久保田光
+Comment: 0,0:35:29.01,0:35:35.77,Sign,ep2-roll1-133a,0,0,0,,プロデョ=サ=
+Comment: 0,0:35:29.24,0:35:36.07,Sign,ep2-roll1-134a,0,0,0,,佐藤圭一
+Comment: 0,0:35:30.82,0:35:37.54,Sign,ep2-roll1-135a,0,0,0,,アニメーションブロテョーサー
+Comment: 0,0:35:31.06,0:35:37.82,Sign,ep2-roll1-136a,0,0,0,,岡田康弘
+Comment: 0,0:35:37.44,0:35:44.01,Sign,ep2-roll1-137a,0,0,0,,作画監
+Comment: 0,0:35:37.67,0:35:44.01,Sign,ep2-roll1-138a,0,0,0,,岩本里亲
+Comment: 0,0:35:44.40,0:35:46.40,Sign,ep2-b05-13,0,0,0,,監督 沼田誠也
+Comment: 0,0:35:46.40,0:35:47.20,Sign,ep2-b05-14,0,0,0,,監督 沼田誠也
+Comment: 0,0:35:47.20,0:35:47.80,Sign,ep2-b05-15,0,0,0,,監督 沼田誠也
+Comment: 0,0:35:47.80,0:35:48.40,Sign,ep2-b05-16,0,0,0,,監督 沼田誠也
+Comment: 0,0:35:48.40,0:35:53.30,Sign,ep2-b05-17,0,0,0,,監督 沼田誠也
+Comment: 0,0:36:00.07,0:36:02.65,Default,ep2-0568,0,0,0,,マコミちゃーん!
+Comment: 0,0:36:06.97,0:36:08.00,Default,ep2-0569,0,0,0,,おはよう!

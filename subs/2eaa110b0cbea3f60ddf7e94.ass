@@ -1,0 +1,293 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Linux Biolinum,33,&H00FFFFFF,&H00FFFFFF,&H002A9C25,&H001D531A,-1,0,0,0,100,100,0,0,1,2,0,2,100,100,40,1
+Style: Sign,Ariendezze,30,&H00FFFFFF,&H000000FF,&H00000000,&HCB000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: song,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,8,10,10,10,1
+Style: Song-Eng 1,Felt,25,&H00FFFFFF,&H00FFFFFF,&H009057C8,&H009057C8,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: credits,Ariendezze,25,&H00FFFFFF,&H000000FF,&H00D6A22D,&H00FFEAC6,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}M
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz23.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}a
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz21.3\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}k
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz19\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz15.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}Y
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}o
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}u
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz9\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&H07E9EC&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}D
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz2.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-1.7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}a
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-4.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}m
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-7\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HEFEFFC&\3c&H973AF8&}s
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-11\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}C
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-13.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}o
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-16\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}m
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-18.5\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-22\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}T
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-24\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}r
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-26\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}u
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-28\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}e
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\frz-30\org(425,220)\bord2\b1\shad0\fs11\pos(424,45)\c&HF2CEA2&\3c&H973AF8&}!
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\yshad4\4a44\xshad0\blur2\pos(418,403)}Rainbow Prism Girl
+Dialogue: 0,0:00:00.00,0:00:05.99,Sign,,0,0,0,,{\fnEFN Karet\fs70\b0\bord3\xshad3.5\yshad-4\pos(418,403)\3c&HC29900&\4c&HC29900&}R{\3c&HCEA500&\4c&HCEA500&}a{\3c&HB6B135&\4c&HB6B135&}i{\xshad2.25\3c&HA1B04F&\4c&HA1B04F&}n{\3c&HB2B144&\4c&HB2B144&}b{\3c&H9EC564&\4c&H9EC564&}o{\xshad0.75\3c&H87C888&\4c&H87C888&}w {\3c&H68D19F&\4c&H68D19F&}P{\xshad-0.75\3c&H20E0E9&}r{\3c&H38C0F8&\4c&H38C0F8&}i{\3c&H56B1E1&\4c&H56B1E1&}s{\xshad-2.25\3c&H529DF7&}m {\3c&H6689F7&\4c&H6689F7&}G{\xshad-3.5\3c&H7066FF&\4c&H7066FF&}i{\3c&H7946FF&\4c&H7946FF&}r{\3c&H8438F7&\4c&H8438F7&}l
+Dialogue: 0,0:00:05.99,0:00:10.52,Sign,Title,0,0,0,,{\fad(560,0)\fnETH\shad0\fs23\3c&H9868BE&\b1\pos(492,371)}Episode 3      My First Confession!?
+Dialogue: 0,0:00:05.99,0:00:07.19,Default,,0,0,0,,Good morning.
+Dialogue: 0,0:00:10.52,0:00:12.39,Default,,0,0,0,,Hey! Get that tidied up!
+Dialogue: 0,0:00:13.66,0:00:15.29,Default,,0,0,0,,I’m Kohinata Nijika.
+Dialogue: 0,0:00:15.29,0:00:16.63,Default,,0,0,0,,I’m in the sixth grade.
+Dialogue: 0,0:00:15.29,0:00:15.33,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)}Akane Public Elementary School #1
+Dialogue: 0,0:00:15.33,0:00:15.46,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 450 211 l 463 234 469 249 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:15.46,0:00:15.59,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 462 215 l 473 232 478 248 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:15.59,0:00:15.73,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 476 212 l 484 228 491 244 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:15.73,0:00:15.83,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 488 208 l 498 226 504 241 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:15.83,0:00:15.96,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 504 205 l 512 221 520 240 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:15.96,0:00:16.10,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 522 202 l 531 217 540 236 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.10,0:00:16.23,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 536 199 l 547 218 559 236 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.23,0:00:16.33,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 551 196 l 564 219 571 234 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.33,0:00:16.46,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 569 196 l 580 215 591 235 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.46,0:00:16.60,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 585 193 l 596 210 606 228 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.60,0:00:16.73,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 603 190 l 614 210 621 225 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.73,0:00:16.83,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 617 190 l 627 207 635 226 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.83,0:00:16.96,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 634 185 l 644 203 652 224 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:16.96,0:00:17.10,Sign,,0,0,0,,{\blur1\c&H4D3829&\fay-0.14\fnFelt\fs18\pos(564.023,237.939)\clip(m 650 182 l 660 201 673 224 691 238 689 172)}Akane Public Elementary School #1
+Dialogue: 0,0:00:17.10,0:00:20.17,Default,,0,0,0,,I pretended to be sixteen for the audition.
+Dialogue: 0,0:00:20.80,0:00:23.27,Default,,0,0,0,,No one in the entertainment industry knows that I’m still in elementary school.
+Dialogue: 0,0:00:24.17,0:00:26.34,Default,,0,0,0,,They’re going to film me for a school drama today.
+Dialogue: 0,0:00:27.07,0:00:28.27,Default,,0,0,0,,Good morning!
+Dialogue: 0,0:00:28.77,0:00:31.78,Default,,0,0,0,,I’m Kohinata Nijika, and I’ll be playing Saionji Reika.
+Dialogue: 0,0:00:33.01,0:00:34.05,Default,,0,0,0,,Good morning!
+Dialogue: 0,0:00:34.51,0:00:37.38,Default,,0,0,0,,I’m Ichinose Touya, and I’ll be playing Toujou Tsukasa.
+Dialogue: 0,0:00:37.38,0:00:39.95,Default,,0,0,0,,I never thought I’d be performing with you.
+Dialogue: 0,0:00:40.35,0:00:43.49,Default,,0,0,0,,I’m here to make sure you don’t screw up.
+Dialogue: 0,0:00:45.59,0:00:49.83,Default,,0,0,0,,Touya-kun works for my dad’s entertainment company.
+Dialogue: 0,0:00:49.83,0:00:51.76,Default,,0,0,0,,He’s staying at our house.
+Dialogue: 0,0:00:52.73,0:00:54.27,Default,,0,0,0,,He can be mean sometimes though.
+Dialogue: 0,0:00:55.80,0:00:57.97,Default,,0,0,0,,Sakigake Delinquent High School is the first show of its kind.
+Dialogue: 0,0:00:57.97,0:01:02.07,Default,,0,0,0,,It’s very popular, and captures 30% of the audience.
+Dialogue: 0,0:01:02.51,0:01:03.14,Default,,0,0,0,,That’s right.
+Dialogue: 0,0:01:03.58,0:01:07.95,Default,,0,0,0,,It’s about Naruse Taiga, a delinquent with a strong sense of justice who’s never lost a fight.
+Dialogue: 0,0:01:07.95,0:01:10.42,Default,,0,0,0,,It’s about his battles in high school.
+Dialogue: 0,0:01:16.22,0:01:17.52,Default,,0,0,0,,Good morning.
+Dialogue: 0,0:01:17.52,0:01:19.93,Default,,0,0,0,,I’m Arisugawa Yuu, and I’ll be playing Taiga.
+Dialogue: 0,0:01:20.53,0:01:22.76,Default,,0,0,0,,He’s been acting since he was three.
+Dialogue: 0,0:01:22.76,0:01:23.86,Default,,0,0,0,,He’s a real veteran.
+Dialogue: 0,0:01:24.26,0:01:26.33,Default,,0,0,0,,He’s the only son of Arisugawa Sou-san.
+Dialogue: 0,0:01:27.60,0:01:31.67,Default,,0,0,0,,Wow! Your dad’s a famous actor, too?
+Dialogue: 0,0:01:31.67,0:01:32.57,Default,,0,0,0,,That’s incredible!
+Dialogue: 0,0:01:33.91,0:01:36.84,Default,,0,0,0,,You’re just here because you’re pretty.
+Dialogue: 0,0:01:37.54,0:01:38.74,Default,,0,0,0,,You’ve got no talent.
+Dialogue: 0,0:01:38.74,0:01:41.05,Default,,0,0,0,,You don’t deserve to work with a prodigy like me.
+Dialogue: 0,0:01:41.05,0:01:42.95,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:01:42.95,0:01:45.38,Default,,0,0,0,,You haven’t even seen me act before!
+Dialogue: 0,0:01:45.75,0:01:48.12,Default,,0,0,0,,What a jerk!
+Dialogue: 0,0:01:48.42,0:01:50.09,Default,,0,0,0,,I can’t let him outdo me!
+Dialogue: 0,0:01:51.29,0:01:54.66,Default,,0,0,0,,I’ll be playing the student council president at Taiga’s new school.
+Dialogue: 0,0:01:54.66,0:01:56.20,Default,,0,0,0,,I’m the real leader of Taiga’s gang.
+Dialogue: 0,0:01:56.86,0:01:58.80,Default,,0,0,0,,I give them orders behind the scenes.
+Dialogue: 0,0:01:58.80,0:02:00.73,Default,,0,0,0,,I have to do a good job here!
+Dialogue: 0,0:02:01.77,0:02:04.17,Default,,0,0,0,,We’ll start with scene seven.
+Dialogue: 0,0:02:04.17,0:02:05.17,Default,,0,0,0,,Action!
+Dialogue: 0,0:02:05.77,0:02:10.18,Default,,0,0,0,,I’m the president of Shirayuri High School’s student council.
+Dialogue: 0,0:02:10.18,0:02:11.81,Default,,0,0,0,,My name is Saionji Reika.
+Dialogue: 0,0:02:12.98,0:02:13.95,Default,,0,0,0,,Cut!
+Dialogue: 0,0:02:14.25,0:02:15.21,Default,,0,0,0,,That was perfect!
+Dialogue: 0,0:02:15.21,0:02:17.65,Default,,0,0,0,,Very good, Nijika-chan!
+Dialogue: 0,0:02:17.65,0:02:18.92,Default,,0,0,0,,Oh, good.
+Dialogue: 0,0:02:18.92,0:02:20.49,Default,,0,0,0,,The director praised me.
+Dialogue: 0,0:02:21.09,0:02:24.22,Default,,0,0,0,,You’re a terrible actress.
+Dialogue: 0,0:02:24.22,0:02:25.56,Default,,0,0,0,,Are you the best they could get?
+Dialogue: 0,0:02:27.93,0:02:28.76,Default,,0,0,0,,Why’d he say that?
+Dialogue: 0,0:02:29.13,0:02:31.00,Default,,0,0,0,,I thought I did a good job.
+Dialogue: 0,0:02:34.57,0:02:35.97,Default,,0,0,0,,Scene thirty!
+Dialogue: 0,0:02:35.97,0:02:37.04,Default,,0,0,0,,Action!
+Dialogue: 0,0:02:39.51,0:02:40.34,Default,,0,0,0,,Reika!
+Dialogue: 0,0:02:40.34,0:02:41.17,Default,,0,0,0,,Are you all right?
+Dialogue: 0,0:02:42.27,0:02:44.28,Default,,0,0,0,,H-He’s not tired, but he’s sweating!
+Dialogue: 0,0:02:44.61,0:02:46.61,Default,,0,0,0,,He’s a wonderful actor!
+Dialogue: 0,0:02:46.61,0:02:47.81,Default,,0,0,0,,Damn you!
+Dialogue: 0,0:02:48.95,0:02:52.08,Default,,0,0,0,,I’m gonna send you to hell!
+Dialogue: 0,0:02:55.55,0:02:57.32,Default,,0,0,0,,I can’t let him outdo me!
+Dialogue: 0,0:02:57.32,0:02:59.26,Default,,0,0,0,,You’re coming with me, Reika!
+Dialogue: 0,0:03:00.23,0:03:01.16,Default,,0,0,0,,Let me go.
+Dialogue: 0,0:03:01.59,0:03:03.06,Default,,0,0,0,,Ow-ow-ow-ow-ow!
+Dialogue: 0,0:03:04.00,0:03:04.93,Default,,0,0,0,,Damn you!
+Dialogue: 0,0:03:22.85,0:03:25.55,Default,,0,0,0,,I’m only a lady when I’m at school.
+Dialogue: 0,0:03:26.75,0:03:30.52,Default,,0,0,0,,I’m Saionji Reika, the shadow leader of the Shirayuri High School delinquents!
+Dialogue: 0,0:03:30.52,0:03:33.89,Default,,0,0,0,,Don’t you dare lay a hand on me!
+Dialogue: 0,0:03:37.56,0:03:38.56,Default,,0,0,0,,What’s going on?
+Dialogue: 0,0:03:39.00,0:03:40.70,Default,,0,0,0,,Her presence is so overwhelming.
+Dialogue: 0,0:03:41.37,0:03:44.77,Default,,0,0,0,,I won’t allow any misbehavior at my school!
+Dialogue: 0,0:03:45.47,0:03:46.44,Default,,0,0,0,,Give yourselves up!
+Dialogue: 0,0:03:47.04,0:03:48.24,Default,,0,0,0,,Cut!
+Dialogue: 0,0:03:49.48,0:03:53.68,Default,,0,0,0,,Well, you’re better than a doll, but you’ve got a long way to go.
+Dialogue: 0,0:03:53.68,0:03:55.91,Default,,0,0,0,,You’re not worthy to lick my feet.
+Dialogue: 0,0:03:56.38,0:03:58.05,Default,,0,0,0,,What’s his problem!?
+Dialogue: 0,0:04:03.56,0:04:06.56,Default,,0,0,0,,This is the scene when Taiga tells Reika how he feels.
+Dialogue: 0,0:04:07.16,0:04:10.66,Default,,0,0,0,,We’re just acting, but I’m not too keen on Yuu-kun doing it.
+Dialogue: 0,0:04:11.40,0:04:13.83,Default,,0,0,0,,Anyway, I still have to do a good job!
+Dialogue: 0,0:04:13.83,0:04:16.03,Default,,0,0,0,,You finally got changed.
+Dialogue: 0,0:04:19.27,0:04:21.27,Default,,0,0,0,,Thanks for waiting, Yuu-kun.
+Dialogue: 0,0:04:23.64,0:04:27.08,Default,,0,0,0,,You’re a terrible actress, but you look good in that costume.
+Dialogue: 0,0:04:28.21,0:04:29.78,Default,,0,0,0,,Yuu-kun!
+Dialogue: 0,0:04:29.78,0:04:32.48,Default,,0,0,0,,You were wonderful back there!
+Dialogue: 0,0:04:32.48,0:04:37.09,Default,,0,0,0,,You really are the son of Arisugawa Sou-san!
+Dialogue: 0,0:04:38.12,0:04:40.83,Default,,0,0,0,,Don’t compare my acting to my father’s!
+Dialogue: 0,0:04:41.29,0:04:42.46,Default,,0,0,0,,Hey, Yuu-kun?
+Dialogue: 0,0:04:49.47,0:04:54.27,Default,,0,0,0,,You think I’m only popular because of my father, don’t you?
+Dialogue: 0,0:04:54.77,0:04:55.91,Default,,0,0,0,,Yuu-kun.
+Dialogue: 0,0:04:55.91,0:04:56.98,Default,,0,0,0,,What?
+Dialogue: 0,0:04:56.98,0:04:58.71,Default,,0,0,0,,I understand how you feel.
+Dialogue: 0,0:04:59.01,0:05:02.41,Default,,0,0,0,,I know how talented you are.
+Dialogue: 0,0:05:03.78,0:05:07.19,Default,,0,0,0,,Your movements, expressions, the way you read your lines…
+Dialogue: 0,0:05:07.19,0:05:09.35,Default,,0,0,0,,Everyone wants to watch you perform.
+Dialogue: 0,0:05:09.79,0:05:13.56,Default,,0,0,0,,You shouldn’t worry about how others see you.
+Dialogue: 0,0:05:15.53,0:05:19.23,Default,,0,0,0,,Yuu-kun, you're blushing.
+Dialogue: 0,0:05:19.57,0:05:20.83,Default,,0,0,0,,No I’m not!
+Dialogue: 0,0:05:23.00,0:05:25.44,Default,,0,0,0,,W-What’s her problem?
+Dialogue: 0,0:05:25.44,0:05:26.94,Default,,0,0,0,,Scene fifty.
+Dialogue: 0,0:05:26.94,0:05:29.44,Default,,0,0,0,,This is Reika’s confession scene.
+Dialogue: 0,0:05:29.44,0:05:30.38,Default,,0,0,0,,Action!
+Dialogue: 0,0:05:30.68,0:05:33.75,Default,,0,0,0,,I’ll show Yuu-kun what I can do!
+Dialogue: 0,0:05:34.48,0:05:35.55,Default,,0,0,0,,Naruse Taiga.
+Dialogue: 0,0:05:36.18,0:05:38.78,Default,,0,0,0,,You’re leaving our school, aren’t you?
+Dialogue: 0,0:05:39.52,0:05:40.39,Default,,0,0,0,,That’s right.
+Dialogue: 0,0:05:46.79,0:05:49.23,Default,,0,0,0,,Goodbye, my lady.
+Dialogue: 0,0:05:50.73,0:05:52.53,Default,,0,0,0,,He kissed my hair!
+Dialogue: 0,0:05:55.37,0:05:57.00,Default,,0,0,0,,Calm down, Nijika!
+Dialogue: 0,0:05:57.47,0:06:01.31,Default,,0,0,0,,I’m Reika, and I’m in love with Naruse Taiga.
+Dialogue: 0,0:06:04.11,0:06:04.81,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:06:05.21,0:06:10.05,Default,,0,0,0,,I’m Saionji Reika, the shadow leader of the Shirayuri High School delinquents!
+Dialogue: 0,0:06:10.05,0:06:11.28,Default,,0,0,0,,You’ve got some nerve!
+Dialogue: 0,0:06:12.05,0:06:14.05,Default,,0,0,0,,Say your prayers!
+Dialogue: 0,0:06:14.05,0:06:15.42,Default,,0,0,0,,What’s going on?
+Dialogue: 0,0:06:15.79,0:06:18.99,Default,,0,0,0,,Reika’s supposed to tell me how much she loves me.
+Dialogue: 0,0:06:18.99,0:06:19.76,Default,,0,0,0,,Geez…
+Dialogue: 0,0:06:20.33,0:06:21.46,Default,,0,0,0,,Don’t make fun of me.
+Dialogue: 0,0:06:27.63,0:06:29.77,Default,,0,0,0,,She’s improvising to give the scene more impact.
+Dialogue: 0,0:06:30.20,0:06:32.50,Default,,0,0,0,,Did she plan this from the start?
+Dialogue: 0,0:06:33.04,0:06:34.24,Default,,0,0,0,,Or did she…
+Dialogue: 0,0:06:36.44,0:06:37.14,Default,,0,0,0,,I love you.
+Dialogue: 0,0:06:37.64,0:06:39.31,Default,,0,0,0,,I love you, Taiga.
+Dialogue: 0,0:06:43.38,0:06:44.22,Default,,0,0,0,,I…
+Dialogue: 0,0:06:44.85,0:06:46.59,Default,,0,0,0,,I love you too.
+Dialogue: 0,0:06:48.39,0:06:52.42,Default,,0,0,0,,Taiga was supposed to say something to Reika.
+Dialogue: 0,0:06:52.42,0:06:54.46,Default,,0,0,0,,Taiga was supposed to leave after that.
+Dialogue: 0,0:06:55.39,0:06:58.10,Default,,0,0,0,,I just wanted to say that.
+Dialogue: 0,0:06:58.46,0:07:01.33,Default,,0,0,0,,There’s something I have to do.
+Dialogue: 0,0:07:02.00,0:07:02.67,Default,,0,0,0,,Goodbye.
+Dialogue: 0,0:07:03.34,0:07:04.80,Default,,0,0,0,,C-Cut!
+Dialogue: 0,0:07:04.80,0:07:06.61,Default,,0,0,0,,I HATE HIM!
+Dialogue: 0,0:07:06.61,0:07:10.51,Default,,0,0,0,,He humiliated me with his acting!
+Dialogue: 0,0:07:10.88,0:07:14.31,Default,,0,0,0,,I hate to say it, but you’re a really good actor.
+Dialogue: 0,0:07:14.65,0:07:17.05,Default,,0,0,0,,I had no idea you were gonna do something like that.
+Dialogue: 0,0:07:19.38,0:07:20.65,Default,,0,0,0,,I wasn’t acting!
+Dialogue: 0,0:07:20.65,0:07:21.32,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:22.22,0:07:24.36,Default,,0,0,0,,I like you!
+Dialogue: 0,0:07:26.49,0:07:27.49,Default,,0,0,0,,Yuu-kun…
+Dialogue: 0,0:07:28.59,0:07:31.40,Default,,0,0,0,,We’ve already done that scene.
+Dialogue: 0,0:07:31.40,0:07:33.27,Default,,0,0,0,,The camera’s aren’t rolling.
+Dialogue: 0,0:07:33.27,0:07:34.20,Default,,0,0,0,,What are you thinking?
+Dialogue: 0,0:07:34.20,0:07:39.64,Default,,0,0,0,,I love you, Kohinata Nijika!
+Dialogue: 0,0:07:39.64,0:07:40.37,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:42.14,0:07:44.98,Default,,0,0,0,,Let’s finish the confession scene.
+Dialogue: 0,0:07:45.38,0:07:45.98,Default,,0,0,0,,Okay?
+Dialogue: 0,0:07:47.08,0:07:48.48,Default,,0,0,0,,Huh!?
+Dialogue: 0,0:07:48.68,0:07:51.95,Default,,0,0,0,,He likes me!?
+Dialogue: 0,0:07:52.78,0:07:54.45,Default,,0,0,0,,What’s up, Nijika?
+Dialogue: 0,0:07:54.75,0:07:56.49,Default,,0,0,0,,N-Nothing.
+Dialogue: 0,0:07:57.09,0:07:57.99,Default,,0,0,0,,What’ll I do?
+Dialogue: 0,0:07:58.72,0:08:02.49,Default,,0,0,0,,I don’t know if I like him or not.
+Dialogue: 0,0:08:04.60,0:08:10.87,Default,,0,0,0,,When you’re worried, you should think about what’s most important to you.
+Dialogue: 0,0:08:11.20,0:08:13.31,Default,,0,0,0,,What’s most important to me…
+Dialogue: 0,0:08:14.14,0:08:17.14,Default,,0,0,0,,What’s most important to me right now…
+Dialogue: 0,0:08:18.21,0:08:20.35,Default,,0,0,0,,This is the final scene!
+Dialogue: 0,0:08:20.35,0:08:24.18,Default,,0,0,0,,Reika says goodbye to Taiga at the school gates!
+Dialogue: 0,0:08:24.18,0:08:27.55,Default,,0,0,0,,Please take these flowers to remember me by.
+Dialogue: 0,0:08:27.92,0:08:29.32,Default,,0,0,0,,They don’t suit me.
+Dialogue: 0,0:08:30.06,0:08:31.99,Default,,0,0,0,,Goodbye, my lady.
+Dialogue: 0,0:08:31.99,0:08:33.89,Default,,0,0,0,,Taiga, wait!
+Dialogue: 0,0:08:33.89,0:08:36.36,Default,,0,0,0,,Reika’s supposed to cry here.
+Dialogue: 0,0:08:37.00,0:08:41.57,Default,,0,0,0,,Will you be fighting injustice at another school?
+Dialogue: 0,0:08:42.40,0:08:44.70,Default,,0,0,0,,I’ll be fighting injustice too.
+Dialogue: 0,0:08:45.57,0:08:49.11,Default,,0,0,0,,I made a vow to the students at this school.
+Dialogue: 0,0:08:50.08,0:08:52.94,Default,,0,0,0,,I made a vow to my mother in heaven.
+Dialogue: 0,0:08:53.68,0:08:59.75,Default,,0,0,0,,Protecting Shirayuri High School means the world to me.
+Dialogue: 0,0:09:00.89,0:09:02.85,Default,,0,0,0,,Mom wanted me to be a famous actress.
+Dialogue: 0,0:09:05.16,0:09:08.29,Default,,0,0,0,,Taiga, we’re comrades!
+Dialogue: 0,0:09:09.46,0:09:12.76,Default,,0,0,0,,You’re a precious rival to me, Yuu-kun!
+Dialogue: 0,0:09:13.73,0:09:14.53,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:09:15.03,0:09:17.07,Default,,0,0,0,,You’re a precious comrade to me, too.
+Dialogue: 0,0:09:23.81,0:09:25.04,Default,,0,0,0,,Thanks for your help today.
+Dialogue: 0,0:09:25.64,0:09:27.71,Default,,0,0,0,,Good work, Nijika-chan.
+Dialogue: 0,0:09:27.71,0:09:28.45,Default,,0,0,0,,Hey.
+Dialogue: 0,0:09:28.78,0:09:29.95,Default,,0,0,0,,Kohinata Nijika!
+Dialogue: 0,0:09:29.95,0:09:30.98,Default,,0,0,0,,Yuu-kun?
+Dialogue: 0,0:09:31.32,0:09:35.29,Default,,0,0,0,,I wish you hadn’t turned down, but you did a great job today.
+Dialogue: 0,0:09:35.65,0:09:36.86,Default,,0,0,0,,I understood how you felt.
+Dialogue: 0,0:09:37.19,0:09:38.92,Default,,0,0,0,,You have the strength to make your dreams come true.
+Dialogue: 0,0:09:39.59,0:09:40.79,Default,,0,0,0,,Yuu-kun.
+Dialogue: 0,0:09:40.79,0:09:44.16,Default,,0,0,0,,Well, this time I've lost to you!
+Dialogue: 0,0:09:44.60,0:09:45.33,Default,,0,0,0,,But…
+Dialogue: 0,0:09:46.13,0:09:46.93,Default,,0,0,0,,Yes?
+Dialogue: 0,0:09:47.50,0:09:48.97,Default,,0,0,0,,Nothing!
+Dialogue: 0,0:09:48.97,0:09:51.00,Default,,0,0,0,,Hey! Tell me!
+Dialogue: 0,0:09:51.27,0:09:54.07,Default,,0,0,0,,Can’t you tell that I’m in love with you?
+Dialogue: 0,0:09:54.91,0:10:00.65,Default,,0,0,0,,Well, you might be able to win the Diamond Prism Show someday.
+Dialogue: 0,0:10:01.75,0:10:03.78,Default,,0,0,0,,The Diamond Prism Show…
+Dialogue: 0,0:10:05.18,0:10:10.22,Default,,0,0,0,,It’s an award given to the best actress over sixteen.
+Dialogue: 0,0:10:10.79,0:10:13.99,Default,,0,0,0,,Mom really wanted to win, but she couldn’t.
+Dialogue: 0,0:10:14.86,0:10:15.56,Default,,0,0,0,,Goodbye.
+Dialogue: 0,0:10:17.70,0:10:18.30,Default,,0,0,0,,Nijika!
+Dialogue: 0,0:10:19.13,0:10:20.27,Default,,0,0,0,,Touya-kun!
+Dialogue: 0,0:10:20.27,0:10:21.40,Default,,0,0,0,,What’s wrong?
+Dialogue: 0,0:10:21.40,0:10:23.14,Default,,0,0,0,,You’re not gonna believe this!
+Dialogue: 0,0:10:24.44,0:10:28.04,Default,,0,0,0,,You’ve been nominated for the Diamond Prism Award!
+Dialogue: 0,0:10:28.54,0:10:29.64,Default,,0,0,0,,HUH!?
+Dialogue: 0,0:10:35.15,0:10:40.59,song,,0,0,0,,Yami wo osore hikari wo kakushi
+Dialogue: 0,0:10:40.59,0:10:43.32,song,,0,0,0,,Ima wa “Dame da!” to…
+Dialogue: 0,0:10:45.82,0:10:51.20,song,,0,0,0,,Ima ja na kya itsu nan da?
+Dialogue: 0,0:10:51.20,0:10:55.33,song,,0,0,0,,Hontou wa kizuiterun darou?
+Dialogue: 0,0:10:55.33,0:10:59.64,song,,0,0,0,,Naitemo ii dorokusakute ii
+Dialogue: 0,0:10:59.64,0:11:05.58,song,,0,0,0,,Kuishibaru kurai ga choudo ii
+Dialogue: 0,0:11:05.58,0:11:11.15,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:11.15,0:11:15.85,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:15.85,0:11:18.79,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:18.79,0:11:21.43,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:21.43,0:11:23.73,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:23.73,0:11:29.10,song,,0,0,0,,Saa me wo hiraite te wo hiraite
+Dialogue: 0,0:11:29.10,0:11:34.04,song,,0,0,0,,Akiramenai yume nara mayowazu Yeah!
+Dialogue: 0,0:11:34.04,0:11:37.08,song,,0,0,0,,Maji zetsubou no toki nara
+Dialogue: 0,0:11:37.08,0:11:39.48,song,,0,0,0,,Sono domannaka ni kibou ga aru
+Dialogue: 0,0:11:39.48,0:11:42.88,song,,0,0,0,,Kimi no souzou ga real ni
+Dialogue: 0,0:11:44.48,0:11:45.85,song,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:10:35.15,0:10:40.59,Song-Eng 1,,0,0,0,,You hide in the light because you’re scared of the dark.
+Dialogue: 0,0:10:40.59,0:10:43.32,Song-Eng 1,,0,0,0,,You don’t think you can do it right now!
+Dialogue: 0,0:10:45.82,0:10:51.20,Song-Eng 1,,0,0,0,,But if not now, then when?
+Dialogue: 0,0:10:51.20,0:10:55.33,Song-Eng 1,,0,0,0,,You must have realized it, right?
+Dialogue: 0,0:10:55.33,0:10:59.64,Song-Eng 1,,0,0,0,,I don’t care if you cry. I don’t care if you’re covered in dirt.
+Dialogue: 0,0:10:59.64,0:11:05.58,Song-Eng 1,,0,0,0,,You’re perfect when you’re giving it your all.
+Dialogue: 0,0:11:05.58,0:11:11.15,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:11.15,0:11:15.85,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:15.85,0:11:18.79,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:18.79,0:11:21.43,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:21.43,0:11:23.73,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:23.73,0:11:29.10,Song-Eng 1,,0,0,0,,Come on! Open your eyes. Open your hands.
+Dialogue: 0,0:11:29.10,0:11:34.04,Song-Eng 1,,0,0,0,,Never give up on your dreams! Give it your best! Yeah!
+Dialogue: 0,0:11:34.04,0:11:37.08,Song-Eng 1,,0,0,0,,Even in times of the greatest despair.
+Dialogue: 0,0:11:37.08,0:11:39.48,Song-Eng 1,,0,0,0,,There is always hope hidden inside.
+Dialogue: 0,0:11:39.48,0:11:42.88,Song-Eng 1,,0,0,0,,Imagine how you want things to be.
+Dialogue: 0,0:11:44.48,0:11:45.85,Song-Eng 1,,0,0,0,,Yay yay yay!
+Dialogue: 0,0:10:30.01,0:10:34.01,credits,,0,0,0,,{\pos(561,349)}TL: Moho \N Edit: Webbmaster62 \N TS: Langes01x \N QC: Fuko_Ibuki
+Dialogue: 0,0:11:50.62,0:11:54.63,credits,,0,0,0,,{\pos(434,444)}Brought to you by KiteSeekers. \NNot for sale, rent or auction.
+
