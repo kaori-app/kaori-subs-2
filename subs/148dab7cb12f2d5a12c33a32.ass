@@ -1,0 +1,874 @@
+[Script Info]
+Title: Funimation
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,LTFinnegan Medium,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,3.6,1.5,2,200,200,60,1
+Style: Sign,Arial,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 99,0:00:14.60,0:00:18.23,Default,,0,0,0,,I don't think I like this weather, no.
+Dialogue: 99,0:00:18.23,0:00:21.48,Default,,0,0,0,,Yeah, the weather's always \Ngloomy in this country, ain't it?
+Dialogue: 99,0:00:21.48,0:00:23.90,Default,,0,0,0,,When the sky's overcast every day like this, it—
+Dialogue: 99,0:00:29.07,0:00:30.78,Default,,0,0,0,,Hello there!
+Dialogue: 99,0:00:31.32,0:00:34.03,Default,,0,0,0,,Is the earl at home?
+Dialogue: 99,0:00:34.78,0:00:35.74,Default,,0,0,0,,Who the hell are you two?
+Dialogue: 99,0:00:36.29,0:00:37.83,Default,,0,0,0,,Why?
+Dialogue: 99,0:00:37.83,0:00:40.33,Default,,0,0,0,,Are you saying you'll play with me?
+Dialogue: 99,0:00:49.13,0:00:50.13,Default,,0,0,0,,He's fast.
+Dialogue: 99,0:01:04.61,0:01:07.65,Default,,0,0,0,,Wow, two guns? How spiffing!
+Dialogue: 99,0:01:20.45,0:01:23.92,Default,,0,0,0,,But I prevail in a close-quarters fight.
+Dialogue: 99,0:01:23.92,0:01:24.88,Default,,0,0,0,,This ends it!
+Dialogue: 99,0:01:29.63,0:01:30.80,Default,,0,0,0,,Too bad!
+Dialogue: 99,0:01:38.06,0:01:43.81,Default,,0,0,0,,Custard cream puffs, made with plenty of eggs \Nfrom our own Phantomhive chickens.
+Dialogue: 99,0:01:44.06,0:01:46.23,Default,,0,0,0,,Please, try one.
+Dialogue: 99,0:01:54.41,0:01:55.66,Default,,0,0,0,,I suppose it's all right.
+Dialogue: 99,0:01:55.99,0:01:57.78,Default,,0,0,0,,I'll give it a passing mark.
+Dialogue: 99,0:01:57.78,0:02:00.74,Default,,0,0,0,,Oi, Sebastian, who are these blokes?
+Dialogue: 99,0:02:01.12,0:02:03.37,Default,,0,0,0,,My name is Charles Grey.
+Dialogue: 99,0:02:04.25,0:02:06.29,Default,,0,0,0,,My name is Charles Phips.
+Dialogue: 99,0:02:06.58,0:02:09.71,Default,,0,0,0,,People call us the "Double Charleses."
+Dialogue: 99,0:02:09.71,0:02:13.88,Default,,0,0,0,,We serve as private secretaries \Nand butlers to Her Majesty.
+Dialogue: 99,0:02:13.88,0:02:15.76,Default,,0,0,0,,Pleased to meet you.
+Dialogue: 99,0:02:20.97,0:02:23.35,Default,,0,0,0,,A dinner party, here?
+Dialogue: 99,0:02:25.02,0:02:29.77,Default,,0,0,0,,The personage you'll be entertaining \Nis one Herr Georg von Siemens,
+Dialogue: 99,0:02:30.36,0:02:33.15,Default,,0,0,0,,a notable German gentleman \Nand a distant relation of Her Majesty's.
+Dialogue: 99,0:02:33.44,0:02:36.95,Default,,0,0,0,,He's quite interested in England's industry \Nand popular literature.
+Dialogue: 99,0:02:37.36,0:02:42.95,Default,,0,0,0,,Her Majesty feels you are uniquely qualified \Nto invite guests who please him.
+Dialogue: 99,0:02:42.95,0:02:49.08,Default,,0,0,0,,Still, I doubt he'd be able to relax around me, \Nsince we're not acquainted.
+Dialogue: 99,0:02:49.08,0:02:52.09,Default,,0,0,0,,Perhaps Her Majesty should give him \Na personal reception?
+Dialogue: 99,0:02:53.05,0:02:55.22,Default,,0,0,0,,Should you really refuse?
+Dialogue: 99,0:02:55.80,0:03:01.60,Default,,0,0,0,,She harbors certain doubts \Nabout your report on the serial kidnappings.
+Dialogue: 99,0:03:03.72,0:03:09.02,Default,,0,0,0,,You said the culprit died, and you disposed \Nof the children you were too late to save.
+Dialogue: 99,0:03:11.82,0:03:15.86,Default,,0,0,0,,Was that report entirely accurate?
+Dialogue: 99,0:03:15.86,0:03:18.86,Default,,0,0,0,,Her Majesty isn't sure she trusts you at the moment.
+Dialogue: 99,0:03:19.99,0:03:24.83,Default,,0,0,0,,I'd consider this order a chance \Nto restore your standing.
+Dialogue: 99,0:03:32.84,0:03:35.67,Default,,0,0,0,,I understand and accept.
+Dialogue: 99,0:03:37.01,0:03:42.01,Default,,0,0,0,,Also, I'll be attending to keep an eye on things. \NI assume you're amenable?
+Dialogue: 99,0:03:42.01,0:03:42.68,Default,,0,0,0,,Of course.
+Dialogue: 99,0:03:42.93,0:03:44.93,Default,,0,0,0,,We'll be on our way, then.
+Dialogue: 99,0:03:45.89,0:03:47.31,Default,,0,0,0,,No need to see us out.
+Dialogue: 99,0:03:51.61,0:03:53.77,Default,,0,0,0,,We look forward to your party in a fortnight.
+Dialogue: 99,0:03:58.78,0:04:00.99,Default,,0,0,0,,You heard them, Sebastian.
+Dialogue: 99,0:04:00.99,0:04:06.20,Default,,0,0,0,,Find out everything about this Siemens fellow, \Ndown to the smallest detail.
+Dialogue: 99,0:04:06.20,0:04:07.41,Default,,0,0,0,,Very good, my lord.
+Dialogue: 99,0:04:17.59,0:04:19.88,Default,,0,0,0,,I heard lots of noise coming from the kitchen.
+Dialogue: 99,0:04:20.84,0:04:22.30,Default,,0,0,0,,Was that you two?
+Dialogue: 99,0:04:22.85,0:04:24.30,Default,,0,0,0,,Good instincts.
+Dialogue: 99,0:04:26.52,0:04:29.18,Default,,0,0,0,,Still, you leave yourself vulnerable!
+Dialogue: 99,0:04:36.40,0:04:40.36,Default,,0,0,0,,Disheveled clothes reflect a distracted mind, young man.
+Dialogue: 99,0:04:40.99,0:04:42.03,Default,,0,0,0,,What was {\i1}that{\i}?
+Dialogue: 99,0:04:42.03,0:04:45.24,Default,,0,0,0,,A first-rate butler is prepared for any eventuality.
+Dialogue: 99,0:04:46.70,0:04:49.12,Default,,0,0,0,,Thank you very much!
+Dialogue: 99,0:04:50.71,0:04:52.04,Default,,0,0,0,,I did a fine job.
+Dialogue: 99,0:04:53.96,0:04:55.75,Default,,0,0,0,,She's clearly dropping a hint.
+Dialogue: 99,0:04:55.75,0:05:00.84,Default,,0,0,0,,Her Majesty evidently wants to test me again.
+Dialogue: 99,0:05:01.13,0:05:06.64,Default,,0,0,0,,To determine both my loyalty as her guard dog, \Nand capability for the role.
+Dialogue: 99,0:05:07.10,0:05:13.23,Default,,0,0,0,,Misinterpreting the intent \Nbehind her letter would lead to my ruin.
+Dialogue: 99,0:05:53.85,0:05:55.90,Default,,0,0,0,,Another rejection letter?
+Dialogue: 99,0:05:59.98,0:06:02.61,Default,,0,0,0,,"The Earl Phantomhive"?
+Dialogue: 99,0:06:03.82,0:06:10.79,Default,,0,0,0,,It was early in the spring of 1889,\Nbefore winter had quite left us.
+Dialogue: 99,0:06:10.79,0:06:14.25,Default,,0,0,0,,At the time I had a lowly \Nophthalmology practice in London
+Dialogue: 99,0:06:14.83,0:06:17.79,Default,,0,0,0,,and a struggling writing career.
+Dialogue: 99,0:06:18.29,0:06:24.76,Default,,0,0,0,,I say "career," but I'd only sold one book so far, \Nand I'd barely made a farthing from it.
+Dialogue: 99,0:06:25.55,0:06:32.47,Default,,0,0,0,,Just as I was wondering if I should give up my clinic \Nand go hole up in the country somewhere,
+Dialogue: 99,0:06:32.47,0:06:35.81,Default,,0,0,0,,I received an invitation in the post.
+Dialogue: 99,0:06:37.15,0:06:41.19,Default,,0,0,0,,Yes—that was how it all began.
+Dialogue: 99,0:06:42.48,0:06:52.83,Default,,0,0,0,,The events that happened at the Phantomhive estate \Nthat night would change my humdrum life entirely.
+Dialogue: 99,0:07:30.32,0:07:32.95,Default,,0,0,0,,What am I doing here?
+Dialogue: 99,0:07:39.79,0:07:41.84,Default,,0,0,0,,I-I'm so sorry!
+Dialogue: 99,0:07:41.84,0:07:43.42,Default,,0,0,0,,Oh, do excuse us.
+Dialogue: 99,0:07:43.42,0:07:47.55,Default,,0,0,0,,You should look where you're going. \NNow, say you're sorry.
+Dialogue: 99,0:07:47.55,0:07:48.34,Default,,0,0,0,,Sorry.
+Dialogue: 99,0:07:48.59,0:07:50.97,Default,,0,0,0,,Er, no need...
+Dialogue: 99,0:07:50.97,0:07:57.52,Default,,0,0,0,,My name is Lau. I'm the lowly hired \Nbranch manager of a trading company.
+Dialogue: 99,0:07:57.52,0:07:59.64,Default,,0,0,0,,This is my younger sister, Ran-Mao.
+Dialogue: 99,0:07:59.64,0:08:00.85,Default,,0,0,0,,And you?
+Dialogue: 99,0:08:00.85,0:08:05.11,Default,,0,0,0,,I-I'm an ophthalmologist, and I do a little writing...
+Dialogue: 99,0:08:05.40,0:08:08.74,Default,,0,0,0,,How impressive!\NWe should be calling you "Master"!
+Dialogue: 99,0:08:08.74,0:08:11.45,Default,,0,0,0,,Oh, no, I don't deserve that yet.
+Dialogue: 99,0:08:11.45,0:08:15.66,Default,,0,0,0,,I'm not even sure why I was invited \Nto such a fancy dinner...
+Dialogue: 99,0:08:17.29,0:08:20.33,Default,,0,0,0,,Who can tell what that fussy earl is thinking?
+Dialogue: 99,0:08:20.33,0:08:24.09,Default,,0,0,0,,I-Is he really very difficult to please?
+Dialogue: 99,0:08:24.46,0:08:30.05,Default,,0,0,0,,But I suppose one thing is certain:\Nsomething interesting will happen here.
+Dialogue: 99,0:08:31.34,0:08:34.93,Default,,0,0,0,,What sort of person is Lord Phantomhive?
+Dialogue: 99,0:08:35.18,0:08:37.14,Default,,0,0,0,,Let me see...
+Dialogue: 99,0:08:37.14,0:08:40.81,Default,,0,0,0,,He's extremely proud, \Nand he only has two facial expressions:
+Dialogue: 99,0:08:40.81,0:08:42.73,Default,,0,0,0,,sullen and angry.
+Dialogue: 99,0:08:42.73,0:08:43.65,Default,,0,0,0,,What?
+Dialogue: 99,0:08:43.65,0:08:48.19,Default,,0,0,0,,And there must be a story behind \Nthat pirate-like eye patch he wears.
+Dialogue: 99,0:08:48.19,0:08:49.90,Default,,0,0,0,,What?!
+Dialogue: 99,0:08:49.90,0:08:53.49,Default,,0,0,0,,I'll thank you to stop teasing my guests.
+Dialogue: 99,0:08:59.37,0:09:01.37,Default,,0,0,0,,A child...?
+Dialogue: 99,0:09:01.37,0:09:05.13,Default,,0,0,0,,Yes, that small child is Lord Phantomhive.
+Dialogue: 99,0:09:05.13,0:09:07.05,Default,,0,0,0,,The "small" was uncalled-for!
+Dialogue: 99,0:09:09.92,0:09:14.09,Default,,0,0,0,,Thank you all for coming today.
+Dialogue: 99,0:09:14.09,0:09:16.72,Default,,0,0,0,,I am Ciel Phantomhive, the current earl.
+Dialogue: 99,0:09:17.14,0:09:21.69,Default,,0,0,0,,I'd like to greet each of you \Npersonally once dinner begins,
+Dialogue: 99,0:09:22.02,0:09:24.06,Default,,0,0,0,,whether you're a longstanding acquaintance
+Dialogue: 99,0:09:24.06,0:09:27.07,Default,,0,0,0,,or someone I'm meeting for the first time.
+Dialogue: 99,0:09:32.99,0:09:34.99,Default,,0,0,0,,I don't see our guest of honor.
+Dialogue: 99,0:09:35.45,0:09:38.95,Default,,0,0,0,,The rough weather seems to have delayed him.
+Dialogue: 99,0:09:38.95,0:09:44.75,Default,,0,0,0,,That's awkward. We can't\Nkeep everyone waiting in the hall...
+Dialogue: 99,0:09:44.75,0:09:46.84,Default,,0,0,0,,The guest has arrived, yes!
+Dialogue: 99,0:09:54.80,0:09:59.22,Default,,0,0,0,,Georg von Siemens, at your service.
+Dialogue: 99,0:09:59.22,0:10:00.93,Default,,0,0,0,,I'm grateful for your invitation.
+Dialogue: 99,0:10:00.93,0:10:04.14,Default,,0,0,0,,Hello! All set for the party?
+Dialogue: 99,0:10:04.60,0:10:07.86,Default,,0,0,0,,Thank you for coming such a long way to see us.
+Dialogue: 99,0:10:07.86,0:10:09.77,Default,,0,0,0,,I am Ciel Phantomhive.
+Dialogue: 99,0:10:11.44,0:10:16.57,Default,,0,0,0,,We've made dinner buffet-style so that \Nyou can freely enjoy your conversations.
+Dialogue: 99,0:10:16.57,0:10:18.24,Default,,0,0,0,,Please, this way.
+Dialogue: 99,0:10:22.75,0:10:27.79,Default,,0,0,0,,Please proceed to the dining room as I announce you.
+Dialogue: 99,0:10:29.21,0:10:31.13,Default,,0,0,0,,Mr. Patrick Phelps.
+Dialogue: 99,0:10:31.13,0:10:32.92,Default,,0,0,0,,Y-Yes!
+Dialogue: 99,0:10:39.72,0:10:41.39,Default,,0,0,0,,Mr. Karl Woodley.
+Dialogue: 99,0:10:43.81,0:10:44.81,Default,,0,0,0,,See you inside.
+Dialogue: 99,0:10:45.39,0:10:49.19,Default,,0,0,0,,Mr. Grimsby Keane and Ms. Irene Diaz.
+Dialogue: 99,0:10:52.07,0:10:54.24,Default,,0,0,0,,She's the opera singer!
+Dialogue: 99,0:11:02.45,0:11:04.75,Default,,0,0,0,,Mr. Lau and Ms. Ran-Mao.
+Dialogue: 99,0:11:05.79,0:11:07.21,Default,,0,0,0,,See you.
+Dialogue: 99,0:11:10.04,0:11:13.88,Default,,0,0,0,,Why in the world was I called here?
+Dialogue: 99,0:11:26.10,0:11:27.77,Default,,0,0,0,,Would you like a drink?
+Dialogue: 99,0:11:28.73,0:11:29.77,Default,,0,0,0,,Thank you.
+Dialogue: 99,0:11:30.81,0:11:34.23,Default,,0,0,0,,Wow, what a handsome face \Nand commanding presence!
+Dialogue: 99,0:11:34.23,0:11:36.28,Default,,0,0,0,,He could almost be an Oscar Wilde character.
+Dialogue: 99,0:11:36.95,0:11:40.32,Default,,0,0,0,,So, first-rate families have first-rate servants...
+Dialogue: 99,0:11:41.95,0:11:43.70,Default,,0,0,0,,May I sit next to you?
+Dialogue: 99,0:11:43.70,0:11:45.25,Default,,0,0,0,,Yes, go right—
+Dialogue: 99,0:11:45.62,0:11:47.29,Default,,0,0,0,,M-My lord?!
+Dialogue: 99,0:11:48.04,0:11:49.87,Default,,0,0,0,,Are you enjoying yourself?
+Dialogue: 99,0:11:50.29,0:11:51.38,Default,,0,0,0,,Y-Yes!
+Dialogue: 99,0:11:52.67,0:11:55.17,Default,,0,0,0,,Please, Master Arthur, sit down.
+Dialogue: 99,0:11:55.17,0:12:00.01,Default,,0,0,0,,Oh, I'm certainly not important enough \Nfor you to call me that.
+Dialogue: 99,0:12:00.01,0:12:02.68,Default,,0,0,0,,But I want to, so why not?
+Dialogue: 99,0:12:02.68,0:12:06.52,Default,,0,0,0,,Or would you rather I didn't, Master?
+Dialogue: 99,0:12:06.52,0:12:09.89,Default,,0,0,0,,No, I... I don't mind...
+Dialogue: 99,0:12:12.15,0:12:19.78,Default,,0,0,0,,Forgive me if I'm being rude, my lord, \Nbut may I ask why you invited me?
+Dialogue: 99,0:12:20.57,0:12:25.16,Default,,0,0,0,,I read your novel the other day.
+Dialogue: 99,0:12:25.58,0:12:28.08,Default,,0,0,0,,The one that appeared in \N{\i1}Beeton's Christmas Annual.{\i}
+Dialogue: 99,0:12:28.87,0:12:33.00,Default,,0,0,0,,I'd no idea that high-ranking nobles \Nlike yourself read such minor magazines!
+Dialogue: 99,0:12:33.29,0:12:35.59,Default,,0,0,0,,How is rank relevant?
+Dialogue: 99,0:12:35.59,0:12:38.51,Default,,0,0,0,,Besides, my customers are the common folk.
+Dialogue: 99,0:12:39.26,0:12:41.47,Default,,0,0,0,,I even read {\i1}Punch.{\i}
+Dialogue: 99,0:12:41.47,0:12:46.22,Default,,0,0,0,,Your main character was so full of wit,\NI found him quite appealing.
+Dialogue: 99,0:12:46.47,0:12:48.35,Default,,0,0,0,,Truly?!
+Dialogue: 99,0:12:54.11,0:12:57.78,Default,,0,0,0,,That story has no following, though.
+Dialogue: 99,0:12:57.78,0:13:00.11,Default,,0,0,0,,I don't intend to write another.
+Dialogue: 99,0:13:00.90,0:13:05.99,Default,,0,0,0,,We can hardly be the world's most advanced nation \Nif our people don't recognize its novelty.
+Dialogue: 99,0:13:06.45,0:13:09.20,Default,,0,0,0,,Really I'd like to write historical novels,
+Dialogue: 99,0:13:09.20,0:13:12.58,Default,,0,0,0,,but all the publishers turn me down,\Nsaying they wouldn't sell.
+Dialogue: 99,0:13:12.58,0:13:16.00,Default,,0,0,0,,Why not just publish them once you're famous?
+Dialogue: 99,0:13:16.63,0:13:21.42,Default,,0,0,0,,Plenty of authors are still praised as "authorities" \Nwhen all they write is rubbish.
+Dialogue: 99,0:13:21.42,0:13:23.30,Default,,0,0,0,,Indeed! Well said!
+Dialogue: 99,0:13:23.72,0:13:25.51,Default,,0,0,0,,It's unforgivable.
+Dialogue: 99,0:13:25.51,0:13:29.18,Default,,0,0,0,,Barmy old codgers are throwing their \Nweight around in our industry as well!
+Dialogue: 99,0:13:29.18,0:13:32.69,Default,,0,0,0,,All that stuffy lot do is recite the scripts!\NAny amateur can do that!
+Dialogue: 99,0:13:32.69,0:13:34.02,Default,,0,0,0,,Don't you think?!
+Dialogue: 99,0:13:34.31,0:13:36.11,Default,,0,0,0,,Er, yes...
+Dialogue: 99,0:13:36.11,0:13:40.15,Default,,0,0,0,,But {\i1}your{\i} productions have wonderfully \Ndetailed backgrounds and costuming.
+Dialogue: 99,0:13:40.15,0:13:43.07,Default,,0,0,0,,Oh, you understand me!
+Dialogue: 99,0:13:43.07,0:13:47.53,Default,,0,0,0,,I'd love a chance to do even one job \Nwith a discerning promoter like you!
+Dialogue: 99,0:13:48.08,0:13:49.91,Default,,0,0,0,,What do you say, my lord?!
+Dialogue: 99,0:13:49.91,0:13:51.96,Default,,0,0,0,,Right, one of these days...
+Dialogue: 99,0:13:51.96,0:13:53.54,Default,,0,0,0,,I told you to stop!
+Dialogue: 99,0:13:53.54,0:13:56.46,Default,,0,0,0,,I won't stand for having your \Nfilthy paws all over me anymore!
+Dialogue: 99,0:13:56.46,0:13:58.71,Default,,0,0,0,,Oh, I must apologize.
+Dialogue: 99,0:13:58.71,0:14:01.88,Default,,0,0,0,,But the way you're dressed, \NI just can't help myself!
+Dialogue: 99,0:14:01.88,0:14:04.22,Default,,0,0,0,,S-Someone please stop Herr von Siemens!
+Dialogue: 99,0:14:04.22,0:14:06.34,Default,,0,0,0,,How rude! You ought to be ashamed!
+Dialogue: 99,0:14:06.72,0:14:09.22,Default,,0,0,0,,How dare you!
+Dialogue: 99,0:14:18.15,0:14:19.77,Default,,0,0,0,,This is a banquet.
+Dialogue: 99,0:14:19.77,0:14:22.44,Default,,0,0,0,,I beg you both to forgive and forget.
+Dialogue: 99,0:14:22.44,0:14:23.99,Default,,0,0,0,,You sly old man!
+Dialogue: 99,0:14:23.99,0:14:27.28,Default,,0,0,0,,How dare you presume to touch my woman!
+Dialogue: 99,0:14:47.68,0:14:52.60,Default,,0,0,0,,This is a rare wine from \Nthe village of Purcari in southeast Moldova.
+Dialogue: 99,0:14:52.60,0:14:55.14,Default,,0,0,0,,We do hope you'll all enjoy it.
+Dialogue: 99,0:14:55.60,0:14:58.77,Default,,0,0,0,,How lovely! What is this wine tree?
+Dialogue: 99,0:14:58.77,0:15:00.06,Default,,0,0,0,,When did he...?!
+Dialogue: 99,0:15:00.06,0:15:03.90,Default,,0,0,0,,And this aroma—we could be in a field of flowers!
+Dialogue: 99,0:15:04.99,0:15:08.07,Default,,0,0,0,,That smells good! Can I have a glass?
+Dialogue: 99,0:15:08.07,0:15:09.66,Default,,0,0,0,,Me, too!
+Dialogue: 99,0:15:09.66,0:15:10.91,Default,,0,0,0,,Me, too!
+Dialogue: 99,0:15:15.37,0:15:17.92,Default,,0,0,0,,Are you all right, young master?
+Dialogue: 99,0:15:17.92,0:15:20.38,Default,,0,0,0,,Another champagne tower?
+Dialogue: 99,0:15:20.38,0:15:22.25,Default,,0,0,0,,It seems everyone loves them.
+Dialogue: 99,0:15:22.25,0:15:23.63,Default,,0,0,0,,At any rate...
+Dialogue: 99,0:15:31.68,0:15:32.64,Default,,0,0,0,,French...?
+Dialogue: 99,0:15:58.54,0:16:01.58,Default,,0,0,0,,Oh dear, is Herr von Siemens asleep?
+Dialogue: 99,0:16:01.58,0:16:03.13,Default,,0,0,0,,Evidently...
+Dialogue: 99,0:16:03.13,0:16:06.51,Default,,0,0,0,,Sebastian, take him to his room for the night.
+Dialogue: 99,0:16:06.51,0:16:08.80,Default,,0,0,0,,I'll be turning in soon as well.
+Dialogue: 99,0:16:08.80,0:16:10.97,Default,,0,0,0,,Going to bed already, my lord?
+Dialogue: 99,0:16:10.97,0:16:14.01,Default,,0,0,0,,It's bedtime for children like me.
+Dialogue: 99,0:16:14.85,0:16:17.31,Default,,0,0,0,,Please enjoy the rest of the party, everyone.
+Dialogue: 99,0:16:22.40,0:16:23.77,Default,,0,0,0,,A game of billiards, anyone?
+Dialogue: 99,0:16:24.15,0:16:25.44,Default,,0,0,0,,That sounds good.
+Dialogue: 99,0:16:27.57,0:16:31.32,Default,,0,0,0,,I see you're a child whenever it's convenient.
+Dialogue: 99,0:16:31.32,0:16:32.32,Default,,0,0,0,,Shut it.
+Dialogue: 99,0:16:40.37,0:16:42.67,Default,,0,0,0,,No one will ever marry me now!
+Dialogue: 99,0:16:50.09,0:16:52.01,Default,,0,0,0,,It's Herr von Siemens's room, yes!
+Dialogue: 99,0:16:52.01,0:16:55.01,Default,,0,0,0,,He probably just woke up and wants some water.
+Dialogue: 99,0:16:55.01,0:16:58.39,Default,,0,0,0,,I don't want to go, no!\NHe did awful things to me earlier!
+Dialogue: 99,0:16:58.93,0:17:00.31,Default,,0,0,0,,I'll come with you.
+Dialogue: 99,0:17:00.31,0:17:04.11,Default,,0,0,0,,Oh Sebastian, you're worried about me?
+Dialogue: 99,0:17:04.11,0:17:06.36,Default,,0,0,0,,Herr von Siemens is the one I'm worried about.
+Dialogue: 99,0:17:07.07,0:17:09.61,Default,,0,0,0,,He drank quite a bit of wine.
+Dialogue: 99,0:17:16.03,0:17:18.33,Default,,0,0,0,,You called, Herr von Siemens?
+Dialogue: 99,0:17:22.33,0:17:24.63,Default,,0,0,0,,H-Herr von Siemens, what's the matter?!
+Dialogue: 99,0:17:26.54,0:17:28.21,Default,,0,0,0,,Herr von Siemens!
+Dialogue: 99,0:17:28.21,0:17:30.92,Default,,0,0,0,,What's all the commotion?
+Dialogue: 99,0:17:31.97,0:17:33.22,Default,,0,0,0,,I'll break down the door.
+Dialogue: 99,0:17:46.02,0:17:46.77,Default,,0,0,0,,Mr. Phelps!
+Dialogue: 99,0:17:46.77,0:17:47.77,Default,,0,0,0,,Pardon me!
+Dialogue: 99,0:17:57.20,0:17:58.08,Default,,0,0,0,,He's dead.
+Dialogue: 99,0:17:58.49,0:17:59.49,Default,,0,0,0,,What?!
+Dialogue: 99,0:17:59.49,0:18:00.95,Default,,0,0,0,,Oh, no!
+Dialogue: 99,0:18:00.95,0:18:02.87,Default,,0,0,0,,What's all the fuss about?
+Dialogue: 99,0:18:04.21,0:18:05.42,Default,,0,0,0,,Herr von Siemens!
+Dialogue: 99,0:18:16.89,0:18:20.64,Default,,0,0,0,,Loss of blood from his chest wound \Nis the most likely cause of death.
+Dialogue: 99,0:18:20.64,0:18:24.14,Default,,0,0,0,,W-Well, we shouldn't move anything \Nuntil the Yard gets here.
+Dialogue: 99,0:18:24.14,0:18:26.81,Default,,0,0,0,,Doesn't it feel pretty hot in here?
+Dialogue: 99,0:18:26.81,0:18:31.57,Default,,0,0,0,,I did warm up the room in advance,\Nbut perhaps he felt cold.
+Dialogue: 99,0:18:33.28,0:18:37.45,Default,,0,0,0,,I hate to say it, but at this \Ntemperature he'll decompose fast.
+Dialogue: 99,0:18:37.45,0:18:40.45,Default,,0,0,0,,Even if we put the fire out, \Nhis body won't last long near the hearth.
+Dialogue: 99,0:18:40.45,0:18:41.87,Default,,0,0,0,,Decompose...?
+Dialogue: 99,0:18:42.16,0:18:47.63,Default,,0,0,0,,Yes, we should lay him in a cool,\Ndark place until an expert can examine him.
+Dialogue: 99,0:18:47.63,0:18:52.80,Default,,0,0,0,,Then let us keep him in the cellar \Nuntil the Yard arrives.
+Dialogue: 99,0:18:52.80,0:18:54.01,Default,,0,0,0,,Finny, fetch a stretcher.
+Dialogue: 99,0:19:04.93,0:19:08.15,Default,,0,0,0,,I doubt the Yard will get here anytime soon.
+Dialogue: 99,0:19:08.48,0:19:10.57,Default,,0,0,0,,Look at this storm!
+Dialogue: 99,0:19:10.57,0:19:13.03,Default,,0,0,0,,We're isolated at the moment.
+Dialogue: 99,0:19:13.40,0:19:16.57,Default,,0,0,0,,I would bet that the murderer \Nis still somewhere in the mansion.
+Dialogue: 99,0:19:19.24,0:19:23.54,Default,,0,0,0,,Isn't it only logical that one of us must have done it?
+Dialogue: 99,0:19:24.20,0:19:26.50,Default,,0,0,0,,One of us?! Don't be absurd!
+Dialogue: 99,0:19:26.50,0:19:27.46,Default,,0,0,0,,Exactly!
+Dialogue: 99,0:19:27.83,0:19:31.38,Default,,0,0,0,,Most of us have never met before, after all...
+Dialogue: 99,0:19:32.21,0:19:36.22,Default,,0,0,0,,The door was locked when we got there, wasn't it?
+Dialogue: 99,0:19:36.22,0:19:38.18,Default,,0,0,0,,Oh, that's right, yes!
+Dialogue: 99,0:19:41.30,0:19:44.39,Default,,0,0,0,,Doesn't that mean that someone \Ncame in through the window,
+Dialogue: 99,0:19:44.39,0:19:48.90,Default,,0,0,0,,locked the door to buy time to escape, \Nthen left again through the window?
+Dialogue: 99,0:19:49.44,0:19:54.73,Default,,0,0,0,,But don't you think an intruder would've left footprints \Nif they came from outside in this rain?
+Dialogue: 99,0:19:54.73,0:19:57.24,Default,,0,0,0,,And the window is locked.
+Dialogue: 99,0:19:57.24,0:20:02.08,Default,,0,0,0,,Then the only option is that someone locked the door \Nfrom the hallway and escaped.
+Dialogue: 99,0:20:02.08,0:20:03.87,Default,,0,0,0,,That's impossible.
+Dialogue: 99,0:20:03.87,0:20:07.25,Default,,0,0,0,,We never gave any of you keys to your rooms.
+Dialogue: 99,0:20:08.16,0:20:14.96,Default,,0,0,0,,We had locks installed so that you could bolt \Nthe doors only from the inside.
+Dialogue: 99,0:20:14.96,0:20:16.92,Default,,0,0,0,,As you can see from the broken fittings,
+Dialogue: 99,0:20:18.05,0:20:22.60,Default,,0,0,0,,the door was clearly locked when I kicked it down.
+Dialogue: 99,0:20:23.14,0:20:23.81,Default,,0,0,0,,In other words...
+Dialogue: 99,0:20:24.14,0:20:26.10,Default,,0,0,0,,It's a locked-room murder!
+Dialogue: 99,0:20:26.10,0:20:28.68,Default,,0,0,0,,That's preposterous! We're not in a novel, here!
+Dialogue: 99,0:20:29.48,0:20:36.03,Default,,0,0,0,,True, audiences would probably jeer \Nat a clumsy locked-room drama like this.
+Dialogue: 99,0:20:36.03,0:20:37.99,Default,,0,0,0,,Don't you agree, Master?
+Dialogue: 99,0:20:38.90,0:20:42.57,Default,,0,0,0,,That's right! If he used that...
+Dialogue: 99,0:20:42.57,0:20:43.28,Default,,0,0,0,,Used what?
+Dialogue: 99,0:20:44.08,0:20:45.12,Default,,0,0,0,,A needle and thread.
+Dialogue: 99,0:20:46.49,0:20:51.87,Default,,0,0,0,,First, you fasten a threaded needle next to the latch.
+Dialogue: 99,0:20:51.87,0:20:55.25,Default,,0,0,0,,Next, you pass the thread underneath the door \Nbefore exiting the room.
+Dialogue: 99,0:20:55.25,0:20:59.88,Default,,0,0,0,,Then you simply close the door \Nand carefully pull the thread to release the needle.
+Dialogue: 99,0:21:01.68,0:21:05.10,Default,,0,0,0,,The trick is a well-worn cliché in mystery novels,
+Dialogue: 99,0:21:05.10,0:21:08.02,Default,,0,0,0,,but the murderer isn't trying to write a novel.
+Dialogue: 99,0:21:08.31,0:21:11.39,Default,,0,0,0,,It's just the only practicable method of deception.
+Dialogue: 99,0:21:11.69,0:21:15.77,Default,,0,0,0,,Right, I understand how \Nthat results in a locked room, but...
+Dialogue: 99,0:21:15.77,0:21:19.15,Default,,0,0,0,,...doesn't that mean anyone could have done it?
+Dialogue: 99,0:21:20.32,0:21:23.36,Default,,0,0,0,,Well, {\i1}we{\i} didn't! It must be someone else!
+Dialogue: 99,0:21:23.36,0:21:25.58,Default,,0,0,0,,I-I didn't either!
+Dialogue: 99,0:21:25.58,0:21:30.25,Default,,0,0,0,,Aren't you the most suspicious one?\NYou fought with him during dinner!
+Dialogue: 99,0:21:30.25,0:21:34.29,Default,,0,0,0,,Enough false accusations, old man!\NI wouldn't kill over {\i1}that{\i}!
+Dialogue: 99,0:21:34.29,0:21:36.67,Default,,0,0,0,,Now, gentlemen.
+Dialogue: 99,0:21:36.67,0:21:39.67,Default,,0,0,0,,Why don't we all sit down \Nand calmly sort out our alibis?
+Dialogue: 99,0:21:40.51,0:21:43.34,Default,,0,0,0,,He was killed after he retired to his room.
+Dialogue: 99,0:21:43.72,0:21:50.14,Default,,0,0,0,,To be precise, it was sometime between \Nwhen he rang for a servant and when they arrived.
+Dialogue: 99,0:21:50.14,0:21:52.94,Default,,0,0,0,,All you need is an alibi for that interval.
+Dialogue: 99,0:21:54.35,0:21:57.15,Default,,0,0,0,,Irene and I were in the billiard room.
+Dialogue: 99,0:21:57.15,0:21:57.77,Default,,0,0,0,,Yes.
+Dialogue: 99,0:21:58.27,0:22:00.03,Default,,0,0,0,,I was, too.
+Dialogue: 99,0:22:00.03,0:22:04.70,Default,,0,0,0,,Me, too—and so was Mr. Phelps. None of us left.
+Dialogue: 99,0:22:05.11,0:22:07.07,Default,,0,0,0,,What were you two doing?
+Dialogue: 99,0:22:08.16,0:22:11.87,Default,,0,0,0,,We were drinking in the lounge, with Mr. Woodley.
+Dialogue: 99,0:22:11.87,0:22:13.00,Default,,0,0,0,,Weren't we, Ran-Mao?
+Dialogue: 99,0:22:13.46,0:22:16.58,Default,,0,0,0,,Yes, we were together until the commotion began.
+Dialogue: 99,0:22:16.79,0:22:20.46,Default,,0,0,0,,A-All the servants were cleaning up together, yes!
+Dialogue: 99,0:22:20.67,0:22:22.09,Default,,0,0,0,,Which means...
+Dialogue: 99,0:22:23.09,0:22:27.39,Default,,0,0,0,,Pardon me, my lord, \Nbut where were you at the time?
+Dialogue: 99,0:22:29.26,0:22:31.14,Default,,0,0,0,,Asleep in my bed.
+Dialogue: 99,0:22:31.14,0:22:32.89,Default,,0,0,0,,Can you prove that?
+Dialogue: 99,0:22:32.89,0:22:33.73,Default,,0,0,0,,No.
+Dialogue: 99,0:22:33.73,0:22:39.27,Default,,0,0,0,,That would make you our prime suspect \Nat the moment, wouldn't it?
+Dialogue: 99,0:22:47.62,0:22:49.53,Default,,0,0,0,,Why did things turn out this way?
+Dialogue: 99,0:22:49.53,0:22:53.41,Default,,0,0,0,,This has turned into such a nuisance.
+Dialogue: 99,0:22:53.41,0:22:55.54,Default,,0,0,0,,I'm sorry, Master.
+Dialogue: 99,0:22:55.54,0:23:00.34,Default,,0,0,0,,I've caused you trouble thanks to \Ntheir needless suspicions.
+Dialogue: 99,0:23:01.34,0:23:02.34,Default,,0,0,0,,It's fine.
+Dialogue: 99,0:23:02.59,0:23:05.88,Default,,0,0,0,,I'd like some assurance that we'll all leave here alive.
+Dialogue: 99,0:23:05.88,0:23:09.72,Default,,0,0,0,,So would you chain yourself to the earl and guard him?
+Dialogue: 99,0:23:12.01,0:23:17.52,Default,,0,0,0,,My lord, Mr. Phelps said he didn't want to sleep \Nin the room that neighbors the murder scene.
+Dialogue: 99,0:23:17.52,0:23:18.85,Default,,0,0,0,,Not surprising.
+Dialogue: 99,0:23:18.85,0:23:25.24,Default,,0,0,0,,Your chamber was the only other one ready, \Nso I sent him there.
+Dialogue: 99,0:23:25.24,0:23:26.95,Default,,0,0,0,,I apologize.
+Dialogue: 99,0:23:26.95,0:23:27.61,Default,,0,0,0,,It's fine.
+Dialogue: 99,0:23:28.61,0:23:30.12,Default,,0,0,0,,It'll be chilly tonight.
+Dialogue: 99,0:23:30.12,0:23:31.99,Default,,0,0,0,,Take care not to let any of the fires go out.
+Dialogue: 99,0:23:32.37,0:23:35.91,Default,,0,0,0,,Make sure our guests receive \Nperfect hospitality, even without me.
+Dialogue: 99,0:23:36.33,0:23:38.46,Default,,0,0,0,,Yes, my lord.
+Dialogue: 99,0:23:38.46,0:23:39.79,Default,,0,0,0,,Pardon this liberty.
+Dialogue: 99,0:23:41.75,0:23:44.59,Default,,0,0,0,,Well, shall we go to sleep now?
+Dialogue: 99,0:23:44.59,0:23:45.92,Default,,0,0,0,,R-Right!
+Dialogue: 99,0:23:47.76,0:23:49.39,Default,,0,0,0,,Good night, then.
+Dialogue: 99,0:24:12.70,0:24:16.16,Default,,0,0,0,,Master Arthur, are you asleep?
+Dialogue: 99,0:24:17.71,0:24:18.58,Default,,0,0,0,,No.
+Dialogue: 99,0:24:19.83,0:24:24.80,Default,,0,0,0,,Pardon me, but... do you leave \Nyour patch on even in bed, my lord?
+Dialogue: 99,0:24:26.34,0:24:27.55,Default,,0,0,0,,Yes.
+Dialogue: 99,0:24:27.88,0:24:33.47,Default,,0,0,0,,Perhaps this is forward of me,\Nbut you should give your eye air at night.
+Dialogue: 99,0:24:34.06,0:24:35.51,Default,,0,0,0,,That will—
+Dialogue: 99,0:24:42.02,0:24:47.15,Default,,0,0,0,,Oh, this wound...\Nis from when I lost my family, so...
+Dialogue: 99,0:24:47.94,0:24:49.82,Default,,0,0,0,,I don't like seeing it.
+Dialogue: 99,0:24:50.99,0:24:52.87,Default,,0,0,0,,I had no idea—I'm so sorry!
+Dialogue: 99,0:24:53.37,0:24:54.33,Default,,0,0,0,,Not to worry.
+Dialogue: 99,0:24:54.91,0:25:00.29,Default,,0,0,0,,Hmm, it's been a long time \Nsince I shared a bed with someone...
+Dialogue: 99,0:25:01.00,0:25:06.21,Default,,0,0,0,,I once got afraid of the lightning \Non a stormy night like this,
+Dialogue: 99,0:25:06.21,0:25:10.47,Default,,0,0,0,,and crawled into my parents' bed—\Nthat might've been the last time.
+Dialogue: 99,0:25:13.05,0:25:14.93,Default,,0,0,0,,Now, no one...
+Dialogue: 99,0:25:16.97,0:25:18.31,Default,,0,0,0,,Master?
+Dialogue: 99,0:25:19.52,0:25:21.60,Default,,0,0,0,,I-I-I-I'm sorry!
+Dialogue: 99,0:25:21.60,0:25:26.27,Default,,0,0,0,,There were ten kids in my family,\Nand one of my brothers is just your age, so I...
+Dialogue: 99,0:25:26.73,0:25:27.65,Default,,0,0,0,,Brothers?
+Dialogue: 99,0:25:27.65,0:25:31.07,Default,,0,0,0,,I'm not patronizing you, I promise!
+Dialogue: 99,0:25:31.86,0:25:33.66,Default,,0,0,0,,Let's go to sleep now.
+Dialogue: 99,0:25:35.53,0:25:36.91,Default,,0,0,0,,Good night.
+Dialogue: 99,0:25:40.70,0:25:42.16,Default,,0,0,0,,Good night.
+Dialogue: 99,0:26:04.19,0:26:05.31,Default,,0,0,0,,Now, then...
+Dialogue: 99,0:26:08.61,0:26:13.15,Default,,0,0,0,,I believe the order was to not let any fires go out.
+Dialogue: 99,0:26:25.25,0:26:29.88,Default,,0,0,0,,Yes, as I suspected...
+Dialogue: 99,0:26:49.27,0:26:50.19,Default,,0,0,0,,Baldo.
+Dialogue: 99,0:26:55.11,0:26:58.20,Default,,0,0,0,,Jeez, it's you? What do you want?
+Dialogue: 99,0:26:58.45,0:27:00.95,Default,,0,0,0,,I'd like to go over tomorrow's menus.
+Dialogue: 99,0:27:00.95,0:27:03.87,Default,,0,0,0,,We can do that tomorrow.
+Dialogue: 99,0:27:03.87,0:27:05.92,Default,,0,0,0,,I want you to listen now.
+Dialogue: 99,0:27:09.34,0:27:10.71,Default,,0,0,0,,Okay, okay.
+Dialogue: 99,0:27:11.13,0:27:13.96,Default,,0,0,0,,Here are the next three days' menus,
+Dialogue: 99,0:27:13.96,0:27:16.93,Default,,0,0,0,,a list of which ingredients I've prepared \Nand where I've put them,
+Dialogue: 99,0:27:16.93,0:27:19.09,Default,,0,0,0,,as well as heating instructions.
+Dialogue: 99,0:27:19.76,0:27:22.43,Default,,0,0,0,,That's mighty thorough.
+Dialogue: 99,0:27:22.43,0:27:25.43,Default,,0,0,0,,But couldn't you just give me these orders tom—
+Dialogue: 99,0:27:25.43,0:27:27.27,Default,,0,0,0,,Hmm?
+Dialogue: 99,0:27:27.56,0:27:31.44,Default,,0,0,0,,Why are you here so late at night?
+Dialogue: 99,0:27:31.44,0:27:35.44,Default,,0,0,0,,Finny, this storm will keep you \Nfrom gardening for a while.
+Dialogue: 99,0:27:35.44,0:27:39.99,Default,,0,0,0,,Starting tomorrow, you're in charge \Nof replenishing the coke for the fires.
+Dialogue: 99,0:27:40.41,0:27:43.95,Default,,0,0,0,,Do it first thing tomorrow morning. Understood?
+Dialogue: 99,0:27:44.41,0:27:46.66,Default,,0,0,0,,Yes!
+Dialogue: 99,0:27:49.46,0:27:53.67,Default,,0,0,0,,Very well. Take care of things tomorrow, Chef.
+Dialogue: 99,0:27:54.17,0:27:55.17,Default,,0,0,0,,Sure.
+Dialogue: 99,0:28:02.72,0:28:03.97,Default,,0,0,0,,"Chef"?!
+Dialogue: 99,0:28:11.15,0:28:13.48,Default,,0,0,0,,Coming, yes!
+Dialogue: 99,0:28:17.49,0:28:19.36,Default,,0,0,0,,Thank you for waiting.
+Dialogue: 99,0:28:19.78,0:28:21.45,Default,,0,0,0,,I apologize for waking you.
+Dialogue: 99,0:28:21.45,0:28:23.74,Default,,0,0,0,,S-S-S-Sebastian?!
+Dialogue: 99,0:28:23.74,0:28:27.83,Default,,0,0,0,,Wh-Wh-What brings you here so late?!\NCould this be a tryst with—
+Dialogue: 99,0:28:27.83,0:28:31.71,Default,,0,0,0,,There's something I'd like you \Nto do first thing tomorrow morning.
+Dialogue: 99,0:28:32.42,0:28:35.46,Default,,0,0,0,,R-Right... I should have known...
+Dialogue: 99,0:28:35.46,0:28:39.17,Default,,0,0,0,,Please set this bird loose as soon as the sun rises.
+Dialogue: 99,0:28:39.17,0:28:41.18,Default,,0,0,0,,There's a letter attached to its leg.
+Dialogue: 99,0:28:41.18,0:28:44.51,Default,,0,0,0,,Remember, you're to do this first thing. Understood?
+Dialogue: 99,0:28:46.89,0:28:54.23,Default,,0,0,0,,Oh, and from now on, don't be so ready to open your door \Nat night without checking who's on the other side.
+Dialogue: 99,0:28:55.98,0:28:58.03,Default,,0,0,0,,You are a woman, after all.
+Dialogue: 99,0:29:02.66,0:29:04.62,Default,,0,0,0,,Sebastian...
+Dialogue: 99,0:29:11.79,0:29:13.63,Default,,0,0,0,,I can't sleep.
+Dialogue: 99,0:29:17.00,0:29:19.17,Default,,0,0,0,,Such long lashes...
+Dialogue: 99,0:29:19.67,0:29:22.18,Default,,0,0,0,,He's cute when he's asleep—he looks his age.
+Dialogue: 99,0:29:23.80,0:29:26.85,Default,,0,0,0,,More like a "Ciel" than a "my lord."
+Dialogue: 99,0:29:26.85,0:29:30.73,Default,,0,0,0,,True, he'd be cute if only he would stay asleep...
+Dialogue: 99,0:29:33.52,0:29:36.32,Default,,0,0,0,,Wait-when did you come back?
+Dialogue: 99,0:29:36.32,0:29:38.78,Default,,0,0,0,,You're late, Sebastian.
+Dialogue: 99,0:29:39.61,0:29:42.15,Default,,0,0,0,,M-My lord! You're awake?
+Dialogue: 99,0:29:42.15,0:29:44.57,Default,,0,0,0,,Give me my pillow this instant.
+Dialogue: 99,0:29:44.57,0:29:45.99,Default,,0,0,0,,What? Pillow?
+Dialogue: 99,0:29:46.87,0:29:51.00,Default,,0,0,0,,I suppose this is what you could \Ncall his "security blanket."
+Dialogue: 99,0:29:51.00,0:29:54.54,Default,,0,0,0,,No, I just like this pillow.
+Dialogue: 99,0:29:55.25,0:29:57.54,Default,,0,0,0,,Would you like a lullaby as well?
+Dialogue: 99,0:29:57.54,0:30:01.72,Default,,0,0,0,,No! And I've never once asked you to sing me one!
+Dialogue: 99,0:30:01.72,0:30:04.05,Default,,0,0,0,,Stop inviting misunderstandings.
+Dialogue: 99,0:30:04.05,0:30:07.01,Default,,0,0,0,,Go back to your room. I'm sleeping now.
+Dialogue: 99,0:30:07.51,0:30:09.10,Default,,0,0,0,,My apologies.
+Dialogue: 99,0:30:09.10,0:30:11.27,Default,,0,0,0,,I'll resume my duties, then.
+Dialogue: 99,0:30:14.98,0:30:16.06,Default,,0,0,0,,That was fast!
+Dialogue: 99,0:30:16.77,0:30:21.32,Default,,0,0,0,,I apologize for putting you out in this way, Master Arthur.
+Dialogue: 99,0:30:21.82,0:30:23.24,Default,,0,0,0,,It's fine.
+Dialogue: 99,0:30:23.24,0:30:26.16,Default,,0,0,0,,He really is only thirteen, isn't he?
+Dialogue: 99,0:30:27.07,0:30:30.12,Default,,0,0,0,,It must terrify him to be mixed up in this.
+Dialogue: 99,0:30:31.25,0:30:33.62,Default,,0,0,0,,You don't think he did it, then?
+Dialogue: 99,0:30:34.00,0:30:38.59,Default,,0,0,0,,No. I can't imagine him doing something like that.
+Dialogue: 99,0:30:40.09,0:30:41.71,Default,,0,0,0,,Thank you.
+Dialogue: 99,0:30:42.21,0:30:47.05,Default,,0,0,0,,I leave him in your hands, Master Arthur.
+Dialogue: 99,0:31:03.65,0:31:04.78,Default,,0,0,0,,Now, then...
+Dialogue: 99,0:31:10.78,0:31:11.79,Default,,0,0,0,,Master.
+Dialogue: 99,0:31:15.46,0:31:17.83,Default,,0,0,0,,Master, wake up.
+Dialogue: 99,0:31:19.75,0:31:20.84,Default,,0,0,0,,Good morning.
+Dialogue: 99,0:31:21.34,0:31:24.34,Default,,0,0,0,,Something is wrong.
+Dialogue: 99,0:31:25.17,0:31:30.26,Default,,0,0,0,,It's long past time for Sebastian \Nto come wake me, but he's not here yet.
+Dialogue: 99,0:31:34.18,0:31:36.02,Default,,0,0,0,,Pardon me.
+Dialogue: 99,0:31:38.40,0:31:41.15,Default,,0,0,0,,I apologize for my tardiness.
+Dialogue: 99,0:31:42.19,0:31:42.94,Default,,0,0,0,,Tanaka?
+Dialogue: 99,0:31:43.44,0:31:45.53,Default,,0,0,0,,Where's Sebastian?
+Dialogue: 99,0:31:46.99,0:31:49.07,Default,,0,0,0,,What the devil is going on?!
+Dialogue: 99,0:31:49.07,0:31:49.87,Default,,0,0,0,,How awful...
+Dialogue: 99,0:31:51.03,0:31:53.79,Default,,0,0,0,,I never dreamed this would happen.
+Dialogue: 99,0:31:56.37,0:31:58.33,Default,,0,0,0,,What will we tell the young master?!
+Dialogue: 99,0:32:00.46,0:32:02.21,Default,,0,0,0,,Young master...
+Dialogue: 99,0:32:08.43,0:32:10.18,Default,,0,0,0,,Sebastian...?
+Dialogue: 99,0:32:13.14,0:32:16.02,Default,,0,0,0,,No! You mustn't come in here, no!
+Dialogue: 99,0:32:16.02,0:32:16.60,Default,,0,0,0,,Unhand me!
+Dialogue: 99,0:32:16.60,0:32:17.77,Default,,0,0,0,,Don't do it!
+Dialogue: 99,0:32:17.77,0:32:19.48,Default,,0,0,0,,I'm your master! Don't give me orders!
+Dialogue: 99,0:32:22.23,0:32:25.32,Default,,0,0,0,,Sebastian, stop your playacting.
+Dialogue: 99,0:32:26.11,0:32:29.74,Default,,0,0,0,,I can't imagine that floor is comfortable to sleep on.
+Dialogue: 99,0:32:29.74,0:32:32.62,Default,,0,0,0,,How long do you intend to play possum?
+Dialogue: 99,0:32:34.99,0:32:36.54,Default,,0,0,0,,Young master...
+Dialogue: 99,0:32:37.25,0:32:39.58,Default,,0,0,0,,Can't you hear me, Sebastian?
+Dialogue: 99,0:32:39.58,0:32:41.00,Default,,0,0,0,,I'm telling you to wake up.
+Dialogue: 99,0:32:43.75,0:32:44.46,Default,,0,0,0,,Why, you!
+Dialogue: 99,0:32:45.80,0:32:46.55,Default,,0,0,0,,My lord!
+Dialogue: 99,0:32:48.30,0:32:51.64,Default,,0,0,0,,This is an order: wake up right now!
+Dialogue: 99,0:32:51.64,0:32:53.89,Default,,0,0,0,,Are you ignoring my orders?!
+Dialogue: 99,0:32:54.10,0:32:57.27,Default,,0,0,0,,Who gave you permission to die?\NI won't allow it, Sebastian!
+Dialogue: 99,0:32:57.27,0:32:58.52,Default,,0,0,0,,Wake up!
+Dialogue: 99,0:32:58.93,0:33:00.02,Default,,0,0,0,,Young master.
+Dialogue: 99,0:33:01.65,0:33:03.86,Default,,0,0,0,,Please, let him be.
+Dialogue: 99,0:33:04.69,0:33:06.36,Default,,0,0,0,,It's over...
+Dialogue: 99,0:33:10.32,0:33:11.82,Default,,0,0,0,,He's dead.
+Dialogue: 99,0:33:14.28,0:33:17.54,Default,,0,0,0,,That... can't be...
+Dialogue: 99,0:33:19.20,0:33:23.92,Default,,0,0,0,,Are you dead, Sebastian?
+Dialogue: 99,0:33:24.88,0:33:27.38,Default,,0,0,0,,You're my butler.
+Dialogue: 99,0:33:28.42,0:33:29.21,Default,,0,0,0,,You...
+Dialogue: 99,0:33:30.84,0:33:36.22,Default,,0,0,0,,You were supposed to be with me to the end...
+Dialogue: 99,0:33:41.10,0:33:43.98,Default,,0,0,0,,He'll decompose here.
+Dialogue: 99,0:33:43.98,0:33:46.52,Default,,0,0,0,,Maybe we should {\i1}move{\i} him now.
+Dialogue: 99,0:33:46.52,0:33:47.69,Default,,0,0,0,,Yes.
+Dialogue: 99,0:33:47.69,0:33:49.03,Default,,0,0,0,,Come with me, my lord...
+Dialogue: 99,0:33:49.03,0:33:50.44,Default,,0,0,0,,No! Let me go!
+Dialogue: 99,0:33:50.44,0:33:53.20,Default,,0,0,0,,Don't leave me behind, Sebastian! Sebastian!
+Dialogue: 99,0:33:53.20,0:33:56.95,Default,,0,0,0,,That's an order! That's an order! An order!
+Dialogue: 99,0:33:55.99,0:33:57.41,Default,,0,0,0,,{\an8}My lord!
+Dialogue: 99,0:33:57.41,0:33:58.62,Default,,0,0,0,,{\an8}Sebastian!
+Dialogue: 99,0:33:56.95,0:34:03.08,Default,,0,0,0,,Hmm, the earl couldn't have committed \Nthis murder, since he was locked up.
+Dialogue: 99,0:34:02.62,0:34:03.75,Default,,0,0,0,,{\an8}Let me go!
+Dialogue: 99,0:34:04.25,0:34:05.92,Default,,0,0,0,,This is getting interesting.
+Dialogue: 99,0:34:13.05,0:34:14.30,Default,,0,0,0,,My lord...
+Dialogue: 99,0:34:16.80,0:34:18.76,Default,,0,0,0,,So much rain.
+Dialogue: 99,0:34:19.51,0:34:22.64,Default,,0,0,0,,Even during monsoon season \NBengal doesn't get this much.
+Dialogue: 99,0:34:22.64,0:34:24.23,Default,,0,0,0,,Yes.
+Dialogue: 99,0:34:24.52,0:34:27.48,Default,,0,0,0,,We never get a glimpse of the sun.
+Dialogue: 99,0:34:27.48,0:34:30.36,Default,,0,0,0,,We'll lose Vishnu's protection at this rate.
+Dialogue: 99,0:34:31.11,0:34:32.82,Default,,0,0,0,,I have a bad feeling.
+Dialogue: 99,0:34:35.57,0:34:40.29,Default,,0,0,0,,I know Ciel kicked us out because he \Nexpected guests, but I'm worried about him.
+Dialogue: 99,0:34:43.54,0:34:45.46,Default,,0,0,0,,It's all right.
+Dialogue: 99,0:34:45.46,0:34:49.59,Default,,0,0,0,,Lord Phantomhive has Sebastian with him.
+Dialogue: 99,0:34:50.92,0:34:53.05,Default,,0,0,0,,There's no need to worry.
+Dialogue: 99,0:34:56.01,0:34:58.43,Default,,0,0,0,,He's been hit on the head.
+Dialogue: 99,0:34:58.43,0:35:01.68,Default,,0,0,0,,Someone may have struck him from \Nbehind while he was tending the fire.
+Dialogue: 99,0:35:02.18,0:35:08.56,Default,,0,0,0,,And since that didn't kill him, they finished him off \Nby stabbin' him in the chest with the poker?
+Dialogue: 99,0:35:08.90,0:35:13.19,Default,,0,0,0,,Or he made the attacks without checking \Nfor signs of life in between.
+Dialogue: 99,0:35:13.19,0:35:17.20,Default,,0,0,0,,Two blows kills more surely than one.
+Dialogue: 99,0:35:17.41,0:35:22.33,Default,,0,0,0,,No, actually... there may be more than one culprit.
+Dialogue: 99,0:35:23.58,0:35:27.37,Default,,0,0,0,,Even if the blow to the back of his head didn't kill him,
+Dialogue: 99,0:35:27.37,0:35:30.00,Default,,0,0,0,,why then stab him from the {\i1}front{\i}?
+Dialogue: 99,0:35:30.46,0:35:31.42,Default,,0,0,0,,The better explanation...
+Dialogue: 99,0:35:31.80,0:35:35.92,Default,,0,0,0,,...would be two killers? That makes sense.
+Dialogue: 99,0:35:35.92,0:35:38.34,Default,,0,0,0,,One killer or two,\Nwe can say one thing for sure:
+Dialogue: 99,0:35:38.34,0:35:41.81,Default,,0,0,0,,there are no signs of hesitation or mercy.
+Dialogue: 99,0:35:41.81,0:35:44.93,Default,,0,0,0,,And whoever could kill \Nthat butler must have been very—
+Dialogue: 99,0:35:44.93,0:35:46.27,Default,,0,0,0,,Stop it!
+Dialogue: 99,0:35:46.27,0:35:48.94,Default,,0,0,0,,Don't talk like that with the young master here!
+Dialogue: 99,0:35:48.94,0:35:51.02,Default,,0,0,0,,Think how he must feel!
+Dialogue: 99,0:35:51.02,0:35:52.27,Default,,0,0,0,,Finny!
+Dialogue: 99,0:35:53.23,0:35:55.19,Default,,0,0,0,,Very sorry, yes.
+Dialogue: 99,0:35:55.49,0:36:02.24,Default,,0,0,0,,True, there's no sense in carrying on our conversation \Nover the corpse. Might as well carry it down to the cellar.
+Dialogue: 99,0:36:02.49,0:36:05.00,Default,,0,0,0,,Yes, being impatient won't help any.
+Dialogue: 99,0:36:05.00,0:36:06.79,Default,,0,0,0,,Then it's settled.
+Dialogue: 99,0:36:06.79,0:36:09.71,Default,,0,0,0,,You servants clear that thing away...
+Dialogue: 99,0:36:10.58,0:36:12.71,Default,,0,0,0,,...and prepare some breakfast.
+Dialogue: 99,0:36:17.55,0:36:19.63,Default,,0,0,0,,They're right.
+Dialogue: 99,0:36:20.14,0:36:21.93,Default,,0,0,0,,Take Sebastian to the cellar.
+Dialogue: 99,0:36:22.72,0:36:24.81,Default,,0,0,0,,I'm sorry for losing my head like that.
+Dialogue: 99,0:36:24.81,0:36:26.22,Default,,0,0,0,,No, no!
+Dialogue: 99,0:36:26.22,0:36:27.35,Default,,0,0,0,,My lord...
+Dialogue: 99,0:36:28.56,0:36:29.69,Default,,0,0,0,,Tanaka.
+Dialogue: 99,0:36:32.69,0:36:34.86,Default,,0,0,0,,Sebastian is dead.
+Dialogue: 99,0:36:34.86,0:36:37.44,Default,,0,0,0,,Starting now, you are my butler.
+Dialogue: 99,0:36:38.07,0:36:41.20,Default,,0,0,0,,I leave you in charge of managing \Nthe estate and the servants.
+Dialogue: 99,0:36:42.03,0:36:43.16,Default,,0,0,0,,And this pin...
+Dialogue: 99,0:36:44.79,0:36:46.37,Default,,0,0,0,,I'm returning it to you.
+Dialogue: 99,0:36:46.87,0:36:49.12,Default,,0,0,0,,Ah, the majordomo's pin.
+Dialogue: 99,0:36:50.04,0:36:51.83,Default,,0,0,0,,This brings back memories.
+Dialogue: 99,0:36:52.38,0:36:56.38,Default,,0,0,0,,I'm not sure such an old fool \Nis qualified for the job.
+Dialogue: 99,0:36:56.71,0:36:59.30,Default,,0,0,0,,It's only until I have a replacement.
+Dialogue: 99,0:36:59.72,0:37:01.84,Default,,0,0,0,,Very good, my lord.
+Dialogue: 99,0:37:01.84,0:37:05.01,Default,,0,0,0,,I humbly accept the responsibility.
+Dialogue: 99,0:37:09.06,0:37:13.69,Default,,0,0,0,,First, I'll need you to prepare the morning baths.
+Dialogue: 99,0:37:13.69,0:37:15.90,Default,,0,0,0,,Mey-Rin, heat the water.
+Dialogue: 99,0:37:15.90,0:37:22.07,Default,,0,0,0,,Men, carry it up to the young master's bathroom \Nafter you {\i1}move{\i} Sebastian.
+Dialogue: 99,0:37:22.07,0:37:23.07,Default,,0,0,0,,Yes, sir!
+Dialogue: 99,0:37:23.53,0:37:27.45,Default,,0,0,0,,Young master, let's change your clothes.
+Dialogue: 99,0:37:27.45,0:37:34.75,Default,,0,0,0,,The head of the Phantomhives mustn't let \Nthe mere death of a servant shake him.
+Dialogue: 99,0:37:35.34,0:37:42.47,Default,,0,0,0,,The previous earl never lost \Nhis composure over such trifles.
+Dialogue: 99,0:37:42.93,0:37:46.93,Default,,0,0,0,,You're as strict as ever, {\i1}jiiya.{\i}
+Dialogue: 99,0:37:50.89,0:37:54.44,Default,,0,0,0,,Thank goodness he finished all \Nthe preparations in advance.
+Dialogue: 99,0:37:55.23,0:37:58.48,Default,,0,0,0,,It smells lovely! Time to dig in!
+Dialogue: 99,0:37:58.48,0:38:00.99,Default,,0,0,0,,Wait a moment. Who is that seat for?
+Dialogue: 99,0:38:04.66,0:38:07.91,Default,,0,0,0,,That's strange... Aren't all of us here?
+Dialogue: 99,0:38:08.58,0:38:11.75,Default,,0,0,0,,Oh! Mr. Phelps is missing!
+Dialogue: 99,0:38:11.75,0:38:14.67,Default,,0,0,0,,He's so quiet, I didn't notice.
+Dialogue: 99,0:38:14.67,0:38:17.25,Default,,0,0,0,,He's certainly sleeping late.
+Dialogue: 99,0:38:18.30,0:38:19.42,Default,,0,0,0,,Pardon me!
+Dialogue: 99,0:38:21.01,0:38:25.72,Default,,0,0,0,,Let's go have a look at his room.
+Dialogue: 99,0:38:28.26,0:38:29.81,Default,,0,0,0,,If I recall correctly—
+Dialogue: 99,0:38:29.81,0:38:33.98,Default,,0,0,0,,He should be in my chamber, since he didn't \Nwant to be next to Herr von Siemens's.
+Dialogue: 99,0:38:34.85,0:38:38.86,Default,,0,0,0,,Mr. Phelps! Mr. Phelps, \Nif you're in there, please answer me!
+Dialogue: 99,0:38:39.77,0:38:41.65,Default,,0,0,0,,Where is the key, my lord?
+Dialogue: 99,0:38:41.94,0:38:47.37,Default,,0,0,0,,Sebastian was in charge of the key,\Nand only he knew where he kept it.
+Dialogue: 99,0:38:47.37,0:38:50.54,Default,,0,0,0,,Now that he's dead,\Neven I don't know where it is...
+Dialogue: 99,0:38:50.87,0:38:52.45,Default,,0,0,0,,Out of the way.
+Dialogue: 99,0:38:56.50,0:39:00.38,Default,,0,0,0,,Hurry it up, already. I haven't had dessert!
+Dialogue: 99,0:39:03.88,0:39:05.05,Default,,0,0,0,,Mr. Phelps!
+Dialogue: 99,0:39:12.77,0:39:14.43,Default,,0,0,0,,Mr. Phelps...
+Dialogue: 99,0:39:19.86,0:39:21.02,Default,,0,0,0,,Why?
+Dialogue: 99,0:39:21.02,0:39:23.78,Default,,0,0,0,,Rigor mortis has set in.
+Dialogue: 99,0:39:23.78,0:39:25.45,Default,,0,0,0,,He's been dead for some time.
+Dialogue: 99,0:39:25.45,0:39:28.16,Default,,0,0,0,,He doesn't have any visible wounds like the other two...
+Dialogue: 99,0:39:30.78,0:39:33.25,Default,,0,0,0,,There are puncture wounds on his neck.
+Dialogue: 99,0:39:34.16,0:39:36.29,Default,,0,0,0,,They look like... needle marks?
+Dialogue: 99,0:39:36.83,0:39:38.75,Default,,0,0,0,,It may have been poison.
+Dialogue: 99,0:39:38.75,0:39:42.00,Default,,0,0,0,,What nice quarters you have, my lord!
+Dialogue: 99,0:39:42.00,0:39:45.30,Default,,0,0,0,,Don't rummage through my rooms!
+Dialogue: 99,0:39:45.30,0:39:48.64,Default,,0,0,0,,So you kept this outfit! Have you worn it?
+Dialogue: 99,0:39:48.64,0:39:50.18,Default,,0,0,0,,Certainly not!
+Dialogue: 99,0:39:50.18,0:39:51.43,Default,,0,0,0,,Listen to me!
+Dialogue: 99,0:39:51.97,0:39:53.14,Default,,0,0,0,,Good grief...
+Dialogue: 99,0:39:53.56,0:39:57.39,Default,,0,0,0,,They could be teeth marks, too...
+Dialogue: 99,0:39:57.69,0:39:59.48,Default,,0,0,0,,Teeth marks on his neck?
+Dialogue: 99,0:39:59.48,0:40:01.15,Default,,0,0,0,,That sounds just like Carmilla!
+Dialogue: 99,0:40:01.77,0:40:04.65,Default,,0,0,0,,You mean Le Fanu's vampire Carmilla?
+Dialogue: 99,0:40:04.65,0:40:06.86,Default,,0,0,0,,Yes. You know the book?
+Dialogue: 99,0:40:06.86,0:40:10.32,Default,,0,0,0,,Are you trying to say he was killed by a vampire?!
+Dialogue: 99,0:40:10.32,0:40:13.29,Default,,0,0,0,,Don't be absurd! This is the 19th century!
+Dialogue: 99,0:40:13.29,0:40:16.41,Default,,0,0,0,,Something so unscientific can't possibly exist!
+Dialogue: 99,0:40:16.79,0:40:18.50,Default,,0,0,0,,Two thirty-eight.
+Dialogue: 99,0:40:18.71,0:40:22.46,Default,,0,0,0,,He probably knocked it over in his death throes.
+Dialogue: 99,0:40:22.46,0:40:24.13,Default,,0,0,0,,It stopped when it broke.
+Dialogue: 99,0:40:24.13,0:40:29.22,Default,,0,0,0,,Which means that's when Phelps died?
+Dialogue: 99,0:40:29.68,0:40:30.47,Default,,0,0,0,,Yes.
+Dialogue: 99,0:40:34.51,0:40:37.52,Default,,0,0,0,,Let's sit down together and try to sort out
+Dialogue: 99,0:40:37.77,0:40:42.48,Default,,0,0,0,,who was killed when, in what order, \Nand who could have done it.
+Dialogue: 99,0:40:44.27,0:40:45.90,Default,,0,0,0,,A fine idea.
+Dialogue: 99,0:40:45.90,0:40:48.49,Default,,0,0,0,,Tanaka, show everyone to the drawing room.
+Dialogue: 99,0:40:48.99,0:40:50.95,Default,,0,0,0,,Very good, my lord.
+Dialogue: 99,0:40:52.57,0:40:58.62,Default,,0,0,0,,Putting together everyone's accounts, \Nit's clear that Herr von Siemens was killed first.
+Dialogue: 99,0:40:58.62,0:41:01.88,Default,,0,0,0,,The time of death was approximately 1:10 am.
+Dialogue: 99,0:41:02.38,0:41:06.46,Default,,0,0,0,,The second victim was Mr. Phelps, at approximately 2:38.
+Dialogue: 99,0:41:07.09,0:41:10.34,Default,,0,0,0,,That would make the final victim Sebastian.
+Dialogue: 99,0:41:10.55,0:41:13.09,Default,,0,0,0,,Oh, the butler was last?
+Dialogue: 99,0:41:13.09,0:41:14.93,Default,,0,0,0,,Yes. Because—
+Dialogue: 99,0:41:15.39,0:41:18.68,Default,,0,0,0,,We all saw Sebastian last night!
+Dialogue: 99,0:41:21.81,0:41:24.52,Default,,0,0,0,,That was at about 2:50.
+Dialogue: 99,0:41:24.73,0:41:27.03,Default,,0,0,0,,What did he want at that hour?
+Dialogue: 99,0:41:27.28,0:41:29.78,Default,,0,0,0,,He did an inventory of ingredients with me,
+Dialogue: 99,0:41:29.78,0:41:32.95,Default,,0,0,0,,and ordered Finny to tend the fireplaces.
+Dialogue: 99,0:41:32.95,0:41:38.91,Default,,0,0,0,,He instructed me to release a...\Na "carrier owl," I suppose, yes?
+Dialogue: 99,0:41:39.37,0:41:40.16,Default,,0,0,0,,Owl?
+Dialogue: 99,0:41:40.50,0:41:43.63,Default,,0,0,0,,Unlike pigeons, owls can fly in a storm.
+Dialogue: 99,0:41:43.63,0:41:45.54,Default,,0,0,0,,He never overlooked anything.
+Dialogue: 99,0:41:45.84,0:41:47.05,Default,,0,0,0,,What did the letter say?
+Dialogue: 99,0:41:47.05,0:41:49.42,Default,,0,0,0,,I didn't read it, no.
+Dialogue: 99,0:41:49.80,0:41:52.68,Default,,0,0,0,,He may have written to the police.
+Dialogue: 99,0:41:52.68,0:41:55.68,Default,,0,0,0,,Yes, the telephones won't work in this storm.
+Dialogue: 99,0:41:56.89,0:42:01.73,Default,,0,0,0,,Putting everyone's alibis \Nfor the night together into a timeline...
+Dialogue: 99,0:42:02.73,0:42:03.73,Default,,0,0,0,,...we get this.
+Dialogue: 99,0:42:04.23,0:42:08.48,Default,,0,0,0,,Only Lord Phantomhive could have\Nkilled Herr von Siemens.
+Dialogue: 99,0:42:08.48,0:42:12.45,Default,,0,0,0,,Since Sebastian had the key to the earl's rooms \Nand could have locked them,
+Dialogue: 99,0:42:12.45,0:42:15.07,Default,,0,0,0,,only he could have killed Mr. Phelps.
+Dialogue: 99,0:42:15.07,0:42:20.87,Default,,0,0,0,,And other than the earl and myself,\Nanyone could have killed Sebastian.
+Dialogue: 99,0:42:21.70,0:42:26.71,Default,,0,0,0,,In other words, it's impossible \Nfor one person to have committed all the murders.
+Dialogue: 99,0:42:30.13,0:42:34.13,Default,,0,0,0,,Then... how was it done?
+Dialogue: 99,0:42:34.13,0:42:35.68,Default,,0,0,0,,I've had it.
+Dialogue: 99,0:42:35.68,0:42:39.93,Default,,0,0,0,,I have had it! If no one could do it alone, \Nthen clearly the two who arrived as a pair did it!
+Dialogue: 99,0:42:39.93,0:42:40.64,Default,,0,0,0,,Seize them!
+Dialogue: 99,0:42:40.64,0:42:45.02,Default,,0,0,0,,That's just not on! First we're trapped here, \Nthen branded as criminals?!
+Dialogue: 99,0:42:45.02,0:42:46.94,Default,,0,0,0,,Calm down, Grimsby!
+Dialogue: 99,0:42:47.19,0:42:48.57,Default,,0,0,0,,Yes, please do.
+Dialogue: 99,0:42:48.57,0:42:52.44,Default,,0,0,0,,And the issue isn't as simple as whether a pair could—
+Dialogue: 99,0:42:52.44,0:42:55.32,Default,,0,0,0,,Shut it, you! I won't stay here another moment!
+Dialogue: 99,0:42:55.32,0:42:57.32,Default,,0,0,0,,Where will you go?
+Dialogue: 99,0:42:57.95,0:43:01.45,Default,,0,0,0,,In this situation, I can't allow you to act on your own.
+Dialogue: 99,0:43:01.45,0:43:04.46,Default,,0,0,0,,Excuse me?! This is all {\i1}your{\i}—
+Dialogue: 99,0:43:05.08,0:43:06.12,Default,,0,0,0,,My what?
+Dialogue: 99,0:43:07.88,0:43:10.75,Default,,0,0,0,,I know about you!
+Dialogue: 99,0:43:10.75,0:43:15.63,Default,,0,0,0,,You must have planned this \Nfrom the beginning, to get rid of us all!
+Dialogue: 99,0:43:15.63,0:43:16.93,Default,,0,0,0,,You're the Queen's dogsbody!
+Dialogue: 99,0:43:17.64,0:43:18.89,Default,,0,0,0,,Woodley.
+Dialogue: 99,0:43:20.10,0:43:22.64,Default,,0,0,0,,I'm telling you to sit down.
+Dialogue: 99,0:43:23.31,0:43:24.93,Default,,0,0,0,,Now sit.
+Dialogue: 99,0:43:26.14,0:43:28.65,Default,,0,0,0,,Don't give me orders!
+Dialogue: 99,0:43:28.65,0:43:29.69,Default,,0,0,0,,My lord!
+Dialogue: 99,0:43:34.49,0:43:37.66,Default,,0,0,0,,I apologize, Mr. Woodley, but in this mansion,
+Dialogue: 99,0:43:37.66,0:43:47.25,Default,,0,0,0,,the servants show no mercy to those \Nwho would harm our master, whoever they may be.
+Dialogue: 99,0:43:47.87,0:43:50.46,Default,,0,0,0,,Please keep that in mind.
+Dialogue: 99,0:43:50.71,0:43:53.96,Default,,0,0,0,,What is wrong with this household, dammit?!
+Dialogue: 99,0:43:53.96,0:43:56.55,Default,,0,0,0,,Wh-What just happened?
+Dialogue: 99,0:43:56.55,0:43:58.59,Default,,0,0,0,,I didn't even see him move.
+Dialogue: 99,0:43:58.59,0:44:01.89,Default,,0,0,0,,It's the Japanese art of "bartitsu,” I believe.
+Dialogue: 99,0:44:01.89,0:44:03.89,Default,,0,0,0,,B-Baritsu?
+Dialogue: 99,0:44:03.89,0:44:07.23,Default,,0,0,0,,Please tell me more about this "baritsu”! \NMust take notes...
+Dialogue: 99,0:44:07.89,0:44:10.48,Default,,0,0,0,,Tanaka, that'll do.
+Dialogue: 99,0:44:11.94,0:44:17.07,Default,,0,0,0,,Mr. Woodley, I assume you'll follow\Nour instructions from now on?
+Dialogue: 99,0:44:18.99,0:44:20.11,Default,,0,0,0,,Now, then.
+Dialogue: 99,0:44:20.78,0:44:24.45,Default,,0,0,0,,The only one we can absolutely rule out \Nas a culprit is Master Arthur.
+Dialogue: 99,0:44:25.12,0:44:31.63,Default,,0,0,0,,I believe the safest and fairest thing is \Nto let him determine our course of action.
+Dialogue: 99,0:44:32.04,0:44:34.13,Default,,0,0,0,,Me, my lord?
+Dialogue: 99,0:44:34.50,0:44:37.76,Default,,0,0,0,,Yes. Will that suit everyone?
+Dialogue: 99,0:44:38.05,0:44:41.09,Default,,0,0,0,,He does {\i1}seem{\i} trustworthy...
+Dialogue: 99,0:44:41.72,0:44:43.89,Default,,0,0,0,,We have no objections.
+Dialogue: 99,0:44:43.89,0:44:45.64,Default,,0,0,0,,That's decided, then.
+Dialogue: 99,0:44:46.02,0:44:50.23,Default,,0,0,0,,We have plenty of time before the storm lets up,
+Dialogue: 99,0:44:50.23,0:44:53.44,Default,,0,0,0,,so let's take our time running the criminals to earth.
+Dialogue: 99,0:44:54.27,0:44:56.28,Default,,0,0,0,,All right, Master?
+Dialogue: 99,0:44:56.28,0:44:58.15,Default,,0,0,0,,My lord...
+Dialogue: 99,0:44:58.57,0:44:59.36,Default,,0,0,0,,Yes?
+Dialogue: 99,0:45:01.16,0:45:03.95,Default,,0,0,0,,No, it's nothing.
+Dialogue: 99,0:45:04.91,0:45:06.45,Default,,0,0,0,,I couldn't say it.
+Dialogue: 99,0:45:07.16,0:45:14.09,Default,,0,0,0,,I couldn't tell you that you looked like a cruel imp \Nwho was enjoying this as though it were a game.
+Dialogue: 99,0:45:30.64,0:45:31.69,Default,,0,0,0,,Master.
+Dialogue: 99,0:45:32.56,0:45:33.52,Default,,0,0,0,,Yes?
+Dialogue: 99,0:45:33.77,0:45:36.27,Default,,0,0,0,,Please, tell us what to do.
+Dialogue: 99,0:45:37.98,0:45:42.41,Default,,0,0,0,,All right, my lord, could you give me \Na tour of the manor?
+Dialogue: 99,0:45:42.66,0:45:44.41,Default,,0,0,0,,Of course, but why?
+Dialogue: 99,0:45:44.41,0:45:49.95,Default,,0,0,0,,I want to search for this key to your rooms \Nthat you say Sebastian had.
+Dialogue: 99,0:45:58.21,0:46:01.22,Default,,0,0,0,,With all this gloom, I almost expect to see a ghost.
+Dialogue: 99,0:46:01.22,0:46:05.18,Default,,0,0,0,,Don't say that! There are no ghosts!
+Dialogue: 99,0:46:05.18,0:46:07.68,Default,,0,0,0,,I only believe in what I can cut with my sword!
+Dialogue: 99,0:46:08.31,0:46:11.48,Default,,0,0,0,,In that case, would you mind letting me go?
+Dialogue: 99,0:46:11.48,0:46:14.65,Default,,0,0,0,,I-I took your arm because I thought you'd be afraid!
+Dialogue: 99,0:46:14.65,0:46:16.48,Default,,0,0,0,,We're here, everybody!
+Dialogue: 99,0:46:29.08,0:46:31.00,Default,,0,0,0,,If you'll excuse me...
+Dialogue: 99,0:46:36.88,0:46:38.09,Default,,0,0,0,,He's wet...?
+Dialogue: 99,0:46:39.84,0:46:43.13,Default,,0,0,0,,Guess there must be a leak up there.
+Dialogue: 99,0:46:44.22,0:46:48.22,Default,,0,0,0,,That's awful for Sebastian!\NLet's {\i1}move{\i} him somewhere dry!
+Dialogue: 99,0:46:48.22,0:46:52.10,Default,,0,0,0,,Yes, let's. Moisture accelerates decay.
+Dialogue: 99,0:46:52.77,0:46:54.85,Default,,0,0,0,,De... cay...?
+Dialogue: 99,0:46:55.14,0:46:58.19,Default,,0,0,0,,I'd like to examine him,\Nbut it'll be a job taking his clothes off,
+Dialogue: 99,0:46:58.19,0:47:00.61,Default,,0,0,0,,since he's stiff with rigor mortis.
+Dialogue: 99,0:47:01.11,0:47:02.36,Default,,0,0,0,,Well, let's turn him over—
+Dialogue: 99,0:47:02.36,0:47:06.82,Default,,0,0,0,,Stop! Don't treat Sebastian like some {\i1}thing{\i}!
+Dialogue: 99,0:47:06.82,0:47:09.08,Default,,0,0,0,,He was our precious—
+Dialogue: 99,0:47:09.08,0:47:09.95,Default,,0,0,0,,Finny.
+Dialogue: 99,0:47:12.37,0:47:15.87,Default,,0,0,0,,Leave if you're just going to talk nonsense. \NYou're in the way.
+Dialogue: 99,0:47:21.38,0:47:24.67,Default,,0,0,0,,We can {\i1}move{\i} him later. The key comes first.
+Dialogue: 99,0:47:24.67,0:47:26.59,Default,,0,0,0,,It's not on his Albert chain...
+Dialogue: 99,0:47:26.59,0:47:29.47,Default,,0,0,0,,Maybe he wore it around his neck?
+Dialogue: 99,0:47:29.47,0:47:30.72,Default,,0,0,0,,Let's check.
+Dialogue: 99,0:47:33.52,0:47:34.77,Default,,0,0,0,,It's not there.
+Dialogue: 99,0:47:34.77,0:47:38.65,Default,,0,0,0,,Hmm, other possibilities... His room?
+Dialogue: 99,0:47:39.44,0:47:41.11,Default,,0,0,0,,Let's go find out.
+Dialogue: 99,0:47:42.61,0:47:44.65,Default,,0,0,0,,This is Sebastian's room.
+Dialogue: 99,0:47:45.86,0:47:48.16,Default,,0,0,0,,It's quite large...
+Dialogue: 99,0:47:48.16,0:47:50.83,Default,,0,0,0,,He's a high-ranking servant.
+Dialogue: 99,0:47:50.83,0:47:55.75,Default,,0,0,0,,Do you two have any idea \Nwhere he might hide a key?
+Dialogue: 99,0:47:55.75,0:47:58.37,Default,,0,0,0,,We've never been in here before.
+Dialogue: 99,0:47:58.37,0:48:02.13,Default,,0,0,0,,And I've only been in this room twice \Nsince I gave it to him...
+Dialogue: 99,0:48:02.13,0:48:05.97,Default,,0,0,0,,Let's just check anyplace there might be valuables.
+Dialogue: 99,0:48:32.16,0:48:34.74,Default,,0,0,0,,What's wr— Cats?!
+Dialogue: 99,0:48:34.74,0:48:37.50,Default,,0,0,0,,He kept them without telling me!
+Dialogue: 99,0:48:37.50,0:48:40.42,Default,,0,0,0,,Wow, this one's so cute!
+Dialogue: 99,0:48:41.67,0:48:42.88,Default,,0,0,0,,My lord?
+Dialogue: 99,0:48:43.09,0:48:46.76,Default,,0,0,0,,Finny, put it down... my allergies...
+Dialogue: 99,0:48:47.01,0:48:48.22,Default,,0,0,0,,What, my lord?
+Dialogue: 99,0:48:52.30,0:48:56.02,Default,,0,0,0,,I don't see anything personal here.
+Dialogue: 99,0:48:56.02,0:48:57.98,Default,,0,0,0,,Where was he from, anyway?
+Dialogue: 99,0:48:57.98,0:49:01.60,Default,,0,0,0,,Beats me. We don't know a thing about his private life.
+Dialogue: 99,0:49:02.31,0:49:08.57,Default,,0,0,0,,We only know he was ridiculously good \Nat his job—a perfect butler.
+Dialogue: 99,0:49:09.07,0:49:12.53,Default,,0,0,0,,The young master might know something, but...
+Dialogue: 99,0:49:12.53,0:49:13.91,Default,,0,0,0,,No, I don't.
+Dialogue: 99,0:49:13.91,0:49:20.96,Default,,0,0,0,,I don't know where he came from,\Nwhat he'd done, or who he'd served.
+Dialogue: 99,0:49:21.79,0:49:25.92,Default,,0,0,0,,I wasn't interested, and I didn't care.
+Dialogue: 99,0:49:26.96,0:49:29.26,Default,,0,0,0,,I would've taken anyone that day.
+Dialogue: 99,0:49:29.97,0:49:34.01,Default,,0,0,0,,Anyone who'd be loyal to me\Nand give me what I wanted.
+Dialogue: 99,0:49:35.72,0:49:37.14,Default,,0,0,0,,"That day"?
+Dialogue: 99,0:49:38.72,0:49:42.69,Default,,0,0,0,,If we haven't found it yet, I doubt it's here.
+Dialogue: 99,0:49:42.69,0:49:45.69,Default,,0,0,0,,Well, that's that. Where else, then?
+Dialogue: 99,0:49:46.02,0:49:54.07,Default,,0,0,0,,I'd like to search your rooms \Nand belongings for the key to the earl's quarters.
+Dialogue: 99,0:49:54.07,0:49:55.37,Default,,0,0,0,,Would that be all right?
+Dialogue: 99,0:49:55.37,0:50:00.37,Default,,0,0,0,,Naturally, the ladies will check each other's belongings.
+Dialogue: 99,0:50:00.37,0:50:02.75,Default,,0,0,0,,In that case, I don't mind.
+Dialogue: 99,0:50:02.75,0:50:03.67,Default,,0,0,0,,Go ahead.
+Dialogue: 99,0:50:03.67,0:50:05.08,Default,,0,0,0,,Do as you like.
+Dialogue: 99,0:50:09.88,0:50:10.92,Default,,0,0,0,,Is it there?
+Dialogue: 99,0:50:10.92,0:50:11.84,Default,,0,0,0,,No.
+Dialogue: 99,0:50:14.43,0:50:17.22,Default,,0,0,0,,Oh, no! I can't believe I left that out.
+Dialogue: 99,0:50:17.56,0:50:22.44,Default,,0,0,0,,I was surprised yesterday, yes!\NI didn't know you were lovers until then!
+Dialogue: 99,0:50:22.44,0:50:23.94,Default,,0,0,0,,I'm sorry.
+Dialogue: 99,0:50:23.94,0:50:28.69,Default,,0,0,0,,We're twelve years apart in age, \Nso we're embarrassed to tell people...
+Dialogue: 99,0:50:28.69,0:50:32.28,Default,,0,0,0,,Twelve?! You certainly don't look it, no!
+Dialogue: 99,0:50:32.28,0:50:34.11,Default,,0,0,0,,Why, thank you.
+Dialogue: 99,0:50:34.11,0:50:37.87,Default,,0,0,0,,Never underestimate a performer's anti-aging regimen!
+Dialogue: 99,0:50:42.91,0:50:44.50,Default,,0,0,0,,This bottle...
+Dialogue: 99,0:50:46.04,0:50:47.96,Default,,0,0,0,,Could this be... blood?!
+Dialogue: 99,0:50:47.96,0:50:51.13,Default,,0,0,0,,You mustn't put that on your head!
+Dialogue: 99,0:50:51.13,0:50:55.13,Default,,0,0,0,,Oh, Miss Ran-Mao, what are you doing?!
+Dialogue: 99,0:50:57.47,0:50:59.47,Default,,0,0,0,,We didn't find it.
+Dialogue: 99,0:51:00.10,0:51:04.02,Default,,0,0,0,,We'll have to assume\NSebastian hid it somewhere else.
+Dialogue: 99,0:51:04.27,0:51:08.27,Default,,0,0,0,,Or that the culprit threw it out the window.
+Dialogue: 99,0:51:08.27,0:51:12.19,Default,,0,0,0,,It's small enough that we'll probably \Nnever find it, thanks to the storm.
+Dialogue: 99,0:51:12.19,0:51:15.99,Default,,0,0,0,,My lord! I'll go outside to look for it!
+Dialogue: 99,0:51:15.99,0:51:17.82,Default,,0,0,0,,I will too, yes!
+Dialogue: 99,0:51:17.82,0:51:21.74,Default,,0,0,0,,That might give us a clue to the culprit, \Nbut you don't have to—
+Dialogue: 99,0:51:21.74,0:51:24.16,Default,,0,0,0,,I want to solve the crime!
+Dialogue: 99,0:51:24.50,0:51:29.17,Default,,0,0,0,,I'm stupid, so I can't figure it out \Nin my head like you!
+Dialogue: 99,0:51:29.38,0:51:33.71,Default,,0,0,0,,But if the key will help even a little, \NI want to look for it!
+Dialogue: 99,0:51:36.93,0:51:38.55,Default,,0,0,0,,Whoa, wait!
+Dialogue: 99,0:51:39.10,0:51:41.26,Default,,0,0,0,,Sorry about that. Excuse me, my lord!
+Dialogue: 99,0:51:47.27,0:51:49.90,Default,,0,0,0,,I'll look in the garden.
+Dialogue: 99,0:51:49.90,0:51:50.82,Default,,0,0,0,,Then I'll—
+Dialogue: 99,0:51:50.82,0:51:52.82,Default,,0,0,0,,Hold it, you two!
+Dialogue: 99,0:51:52.82,0:51:55.95,Default,,0,0,0,,You won't find it in this storm.\NCome back inside!
+Dialogue: 99,0:51:55.95,0:51:58.03,Default,,0,0,0,,We don't even know if the key is out here!
+Dialogue: 99,0:51:58.03,0:51:59.70,Default,,0,0,0,,But it {\i1}might{\i} be, yes!
+Dialogue: 99,0:52:02.45,0:52:03.54,Default,,0,0,0,,Go back.
+Dialogue: 99,0:52:03.54,0:52:06.33,Default,,0,0,0,,It's only March. You'll freeze to death out here.
+Dialogue: 99,0:52:06.33,0:52:11.42,Default,,0,0,0,,We couldn't have come here \Nif not for Sebastian, you know.
+Dialogue: 99,0:52:13.50,0:52:17.55,Default,,0,0,0,,We didn't have anything.
+Dialogue: 99,0:52:18.09,0:52:19.59,Default,,0,0,0,,{\t(1066,0,1,\c&H000000&)}No home...
+Dialogue: 99,0:52:19.59,0:52:21.43,Default,,0,0,0,,{\c&H000000&\t(0,275,1,\c&HFFFFFF&)\t(1400,0,1,\c&H000000&)}No friends...
+Dialogue: 99,0:52:21.43,0:52:23.43,Default,,0,0,0,,{\c&H000000&\t(0,275,1,\c&HFFFFFF&)\t(1560,0,1,\c&H000000&)}No freedom...
+Dialogue: 99,0:52:23.93,0:52:29.60,Default,,0,0,0,,{\t(4495,0,1,\c&H000000&)}The young master and Sebastian \Ngave us all of those things!
+Dialogue: 99,0:52:30.19,0:52:34.98,Default,,0,0,0,,But now Sebastian is... He's...
+Dialogue: 99,0:52:36.90,0:52:41.45,Default,,0,0,0,,Finny, quit crying!\NCrying won't bring Sebastian...
+Dialogue: 99,0:52:48.12,0:52:49.54,Default,,0,0,0,,Listen to me.
+Dialogue: 99,0:52:53.25,0:52:54.21,Default,,0,0,0,,Listen!
+Dialogue: 99,0:52:56.01,0:52:58.17,Default,,0,0,0,,What's our job?
+Dialogue: 99,0:52:58.17,0:53:03.01,Default,,0,0,0,,It's to guard this house \Nand the young master, ain't it?
+Dialogue: 99,0:53:03.01,0:53:05.35,Default,,0,0,0,,So we can't tempt fate out here in the rain!
+Dialogue: 99,0:53:05.97,0:53:08.89,Default,,0,0,0,,Remember when they first brought us here.
+Dialogue: 99,0:53:08.89,0:53:12.86,Default,,0,0,0,,We didn't know how to do anything but kill.
+Dialogue: 99,0:53:12.86,0:53:14.27,Default,,0,0,0,,And look at us now.
+Dialogue: 99,0:53:14.86,0:53:20.61,Default,,0,0,0,,Why do you think that superman \Nwho could do everything on his own
+Dialogue: 99,0:53:20.61,0:53:24.08,Default,,0,0,0,,still patiently taught our helpless, \Ndumbass selves to do stuff?!
+Dialogue: 99,0:53:24.83,0:53:27.12,Default,,0,0,0,,It was so that even if something happened to him,
+Dialogue: 99,0:53:27.12,0:53:30.00,Default,,0,0,0,,we could still protect the manor \Nand the young master!
+Dialogue: 99,0:53:30.92,0:53:34.13,Default,,0,0,0,,So there's only one thing \Nwe should be doing right now.
+Dialogue: 99,0:53:35.42,0:53:37.63,Default,,0,0,0,,Quite right.
+Dialogue: 99,0:53:38.26,0:53:39.72,Default,,0,0,0,,Tanaka...
+Dialogue: 99,0:53:39.72,0:53:42.76,Default,,0,0,0,,If he were here now, he'd say,
+Dialogue: 99,0:53:42.76,0:53:49.77,Default,,0,0,0,,"A Phantomhive servant who can't overcome \Nsuch a small crisis isn't worth his salt."
+Dialogue: 99,0:53:51.06,0:53:51.77,Default,,0,0,0,,Yes, sir!
+Dialogue: 99,0:53:55.69,0:53:57.48,Default,,0,0,0,,Where are you going?!
+Dialogue: 99,0:53:58.03,0:54:00.61,Default,,0,0,0,,Just to fetch my supplies.
+Dialogue: 99,0:54:00.61,0:54:02.78,Default,,0,0,0,,I'm on a deadline with this script.
+Dialogue: 99,0:54:02.78,0:54:03.70,Default,,0,0,0,,I'll be right back.
+Dialogue: 99,0:54:03.70,0:54:06.49,Default,,0,0,0,,Please, wait. Since we don't know \Nwho committed the murders,
+Dialogue: 99,0:54:06.49,0:54:09.91,Default,,0,0,0,,the best way to prevent more deaths is \Nfor us to act as a group!
+Dialogue: 99,0:54:11.54,0:54:17.13,Default,,0,0,0,,Yes, that would be best...\Nif the killer is really among us.
+Dialogue: 99,0:54:17.67,0:54:18.88,Default,,0,0,0,,What do you mean?
+Dialogue: 99,0:54:18.88,0:54:21.76,Default,,0,0,0,,Precisely what I said.
+Dialogue: 99,0:54:21.76,0:54:24.93,Default,,0,0,0,,If he's not here, then where is he?
+Dialogue: 99,0:54:24.93,0:54:27.85,Default,,0,0,0,,Could he be hiding outside?
+Dialogue: 99,0:54:27.85,0:54:31.31,Default,,0,0,0,,Wouldn't it be impossible for him\Nto come and go from locked rooms
+Dialogue: 99,0:54:31.31,0:54:34.94,Default,,0,0,0,,or wander about the manor\Nwithout leaving muddy footprints?
+Dialogue: 99,0:54:35.27,0:54:40.86,Default,,0,0,0,,What if there were a thirteenth party\Nwho made that possible?
+Dialogue: 99,0:54:40.86,0:54:44.78,Default,,0,0,0,,Preposterous. That's absolutely impossible.
+Dialogue: 99,0:54:44.78,0:54:46.53,Default,,0,0,0,,"Absolutely"?
+Dialogue: 99,0:54:46.53,0:54:50.91,Default,,0,0,0,,In this world, it's the absolutes which are impossible.
+Dialogue: 99,0:54:51.58,0:54:55.46,Default,,0,0,0,,If someone who can overturn your absolute \Nis lurking in this castle,
+Dialogue: 99,0:54:55.46,0:54:59.00,Default,,0,0,0,,watching with gleaming eyes for his chance to kill us...
+Dialogue: 99,0:54:59.50,0:55:03.34,Default,,0,0,0,,He may be right nearby.
+Dialogue: 99,0:55:10.76,0:55:14.19,Default,,0,0,0,,I'm telling you, that's unrealistic—
+Dialogue: 99,0:55:14.19,0:55:17.61,Default,,0,0,0,,Young master! We've captured someone suspicious!
+Dialogue: 99,0:55:17.61,0:55:19.06,Default,,0,0,0,,Well? Get in here!
+Dialogue: 99,0:55:25.32,0:55:28.78,Default,,0,0,0,,Wait, he does exist?! Where has he been hid—
+Dialogue: 99,0:55:29.45,0:55:30.41,Default,,0,0,0,,You're...
+Dialogue: 99,0:55:30.74,0:55:34.29,Default,,0,0,0,,Does this mean he's our killer?
+Dialogue: 99,0:55:35.58,0:55:40.67,Default,,0,0,0,,Who'd have thought the thirteenth man \Nwould call on us in person?
+Dialogue: 99,0:55:40.67,0:55:43.21,Default,,0,0,0,,Even I'm a bit surprised.
+Dialogue: 99,0:55:44.72,0:55:46.22,Default,,0,0,0,,So, who are you?
+Dialogue: 99,0:55:46.22,0:55:47.89,Default,,0,0,0,,This again, Lau?
+Dialogue: 99,0:55:48.51,0:55:49.72,Default,,0,0,0,,My name?
+Dialogue: 99,0:55:52.35,0:55:54.81,Default,,0,0,0,,It's been a long time, Jeremy.
+Dialogue: 99,0:55:54.81,0:55:57.56,Default,,0,0,0,,You know this old fellow, my lord?
+Dialogue: 99,0:55:57.56,0:55:59.10,Default,,0,0,0,,"Old"?
+Dialogue: 99,0:55:59.10,0:56:00.86,Default,,0,0,0,,Yes. This...
+Dialogue: 99,0:56:01.82,0:56:04.36,Default,,0,0,0,,...is the vicar Jeremy Rathbone.
+Dialogue: 99,0:56:09.03,0:56:13.83,Default,,0,0,0,,He's a beloved counselor in his local church, \Nwhere he's become rather famous.
+Dialogue: 99,0:56:14.08,0:56:18.08,Default,,0,0,0,,Please, feel free to call me Jeremy.
+Dialogue: 0,0:07:08.34,0:07:16.31,Sign,,0,0,0,,{\fad(817,0)\b1\fs130\blur0.5\fnMinster No 1\3c&HFFFFFF&\c&HFFFFFF&\bord4\1a&HFF&\t(772,817,\1a&H00&)\t(5000,0,1,\c&H000000&\3c&H000000&\1a&H50&)\pos(1000,237.4)}Black Butler
+Dialogue: 1,0:07:08.34,0:07:16.31,Sign,,0,0,0,,{\fad(817,0)\b1\fs130\blur0.5\fnMinster No 1\c&H141822&\bord0\4a&HFF&\t(5000,0,1,\c&H000000&\1a&H50&)\pos(1000,237.4)}Black Butler
+Dialogue: 0,0:07:08.34,0:07:16.31,Sign,,0,0,0,,{\fad(817,0)\b1\fs100\blur0.5\fnMinster No 1\3c&HFFFFFF&\c&HFFFFFF&\bord3\1a&HFF&\t(772,817,\1a&H00&)\t(5000,0,1,\c&H000000&\3c&H000000&\1a&H50&)\pos(1182.4,936)}Part 1
+Dialogue: 1,0:07:08.34,0:07:16.31,Sign,,0,0,0,,{\fad(817,0)\b1\fs100\blur0.5\fnMinster No 1\c&H141822&\bord0\4a&HFF&\t(5000,0,1,\c&H000000&\1a&H50&)\pos(1182.4,936)}Part 1
+Dialogue: 0,0:07:55.81,0:08:00.86,Sign,,0,0,0,,{\fad(269,0)\fs54\fnNyala\b1\blur0.5\bord1.999\pos(1381.001,634.601)\c&H000000&\1a&HFF&\2c&H2423D7&\t(224,269,\1a&H00&)}Lau
+Dialogue: 1,0:07:55.81,0:08:00.86,Sign,,0,0,0,,{\fad(269,0)\fs54\fnNyala\b1\blur0.5\pos(1381.001,634.601)\4a&HFF&\2c&H2423D7&}Lau
+Dialogue: 0,0:07:55.81,0:08:00.86,Sign,,0,0,0,,{\fad(269,0)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(1381.001,714.6)\c&H000000&\1a&HFF&\2c&H2423D7&\t(224,269,\1a&H00&)}Head of the English branch of Kunlun\N(a Shanghai trading company)
+Dialogue: 1,0:07:55.81,0:08:00.86,Sign,,0,0,0,,{\fad(269,0)\fnNyala\b1\fs34.999\blur0.5\pos(1381.001,714.6)\4a&HFF&\2c&H2423D7&}Head of the English branch of Kunlun\N(a Shanghai trading company)
+Dialogue: 0,0:07:58.60,0:08:00.86,Sign,,0,0,0,,{\fad(273,0)\fs54\fnNyala\b1\blur0.5\bord1.999\pos(558,76.49)\c&H000000&\1a&HFF&\2c&H2423D7&\t(268,313,\1a&H00&)}Ran-Mao
+Dialogue: 1,0:07:58.60,0:08:00.86,Sign,,0,0,0,,{\fad(273,0)\fs54\fnNyala\b1\blur0.5\pos(558,76.49)\4a&HFF&\2c&H2423D7&}Ran-Mao
+Dialogue: 0,0:07:58.60,0:08:00.86,Sign,,0,0,0,,{\fad(273,0)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(558,120.82)\c&H000000&\1a&HFF&\2c&H2423D7&\t(268,313,\1a&H00&)}Lau's Sister-In-Law
+Dialogue: 1,0:07:58.60,0:08:00.86,Sign,,0,0,0,,{\fad(273,0)\fnNyala\b1\fs34.999\blur0.5\pos(558,120.82)\4a&HFF&\2c&H2423D7&}Lau's Sister-In-Law
+Dialogue: 0,0:09:57.51,0:10:04.14,Sign,,0,0,0,,{\fad(357,0)\fs54\fnNyala\b1\blur0.5\bord1.999\c&H000000&\1a&HFF&\pos(1462.001,671.321)\2c&H2423D7&\t(312,357,\1a&H00&)}Georg von Siemens
+Dialogue: 1,0:09:57.51,0:10:04.14,Sign,,0,0,0,,{\fad(357,0)\fs54\fnNyala\b1\blur0.5\4a&HFF&\pos(1462.001,671.321)\2c&H2423D7&}Georg von Siemens
+Dialogue: 0,0:09:57.51,0:10:04.14,Sign,,0,0,0,,{\fad(357,0)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(1462.001,744.851)\c&H000000&\1a&HFF&\2c&H2423D7&\t(312,357,\1a&H00&)}Honorary Board Member,\NBamberger Bank
+Dialogue: 1,0:09:57.51,0:10:04.14,Sign,,0,0,0,,{\fad(357,0)\fnNyala\b1\fs34.999\blur0.5\pos(1462.001,744.851)\4a&HFF&\2c&H2423D7&}Honorary Board Member,\NBamberger Bank
+Dialogue: 0,0:10:01.18,0:10:04.14,Sign,,0,0,0,,{\fad(358,0)\fs54\fnNyala\b1\blur0.5\bord1.999\pos(460,362.171)\c&H000000&\1a&HFF&\2c&H2423D7&\t(313,358,\1a&H00&)}Charles Grey
+Dialogue: 1,0:10:01.18,0:10:04.14,Sign,,0,0,0,,{\fad(358,0)\fs54\fnNyala\b1\blur0.5\pos(460,362.171)\4a&HFF&\2c&H2423D7&}Charles Grey
+Dialogue: 0,0:10:01.18,0:10:04.14,Sign,,0,0,0,,{\fad(358,0)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(460,402.169)\c&H000000&\1a&HFF&\2c&H2423D7&\t(313,358,\1a&H00&)}The current Earl Grey
+Dialogue: 1,0:10:01.18,0:10:04.14,Sign,,0,0,0,,{\fad(358,0)\fnNyala\b1\fs34.999\blur0.5\pos(460,402.169)\4a&HFF&\2c&H2423D7&}The current Earl Grey
+Dialogue: 0,0:10:35.76,0:10:38.43,Sign,,0,0,0,,{\fad(354,356)\fs54\fnNyala\b1\blur0.5\bord1.999\c&H000000&\1a&HFF&\pos(480,645.63)\2c&H2423D7&\t(309,354,\1a&H00&)\t(2314,2359,\1a&HFF&)}Patrick Phelps
+Dialogue: 1,0:10:35.76,0:10:38.43,Sign,,0,0,0,,{\fad(354,356)\fs54\fnNyala\b1\blur0.5\4a&HFF&\pos(480,645.63)\2c&H2423D7&}Patrick Phelps
+Dialogue: 0,0:10:35.76,0:10:38.43,Sign,,0,0,0,,{\fad(354,356)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(480,721)\c&H000000&\1a&HFF&\2c&H2423D7&\t(309,354,\1a&H00&)\t(2314,2359,\1a&HFF&)}Trade Division Board Member,\NBlue Star Line (a shipping company)
+Dialogue: 1,0:10:35.76,0:10:38.43,Sign,,0,0,0,,{\fad(354,356)\fnNyala\b1\fs34.999\blur0.5\pos(480,721)\4a&HFF&\2c&H2423D7&}Trade Division Board Member,\NBlue Star Line (a shipping company)
+Dialogue: 0,0:10:41.10,0:10:43.77,Sign,,0,0,0,,{\fad(352,357)\fs54\fnNyala\b1\blur0.5\bord1.999\c&H000000&\1a&HFF&\pos(1399,645.27)\2c&H2423D7&\t(307,352,\1a&H00&)\t(2313,2358,\1a&HFF&)}Karl Woodley
+Dialogue: 1,0:10:41.10,0:10:43.77,Sign,,0,0,0,,{\fad(352,357)\fs54\fnNyala\b1\blur0.5\4a&HFF&\pos(1399,645.27)\2c&H2423D7&}Karl Woodley
+Dialogue: 0,0:10:41.10,0:10:43.77,Sign,,0,0,0,,{\fad(352,357)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(1399.001,721.2)\c&H000000&\1a&HFF&\2c&H2423D7&\t(307,352,\1a&H00&)\t(2313,2358,\1a&HFF&)}President\NWoodley Company (diamond cutters)
+Dialogue: 1,0:10:41.10,0:10:43.77,Sign,,0,0,0,,{\fad(352,357)\fnNyala\b1\fs34.999\blur0.5\pos(1399.001,721.2)\4a&HFF&\2c&H2423D7&}President\NWoodley Company (diamond cutters)
+Dialogue: 0,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fs54\fnNyala\b1\blur0.5\bord1.999\pos(1462.999,363.03)\c&H000000&\1a&HFF&\2c&H2423D7&\t(266,311,\1a&H00&)}Irene Diaz
+Dialogue: 1,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fs54\fnNyala\b1\blur0.5\pos(1462.999,363.03)\4a&HFF&\2c&H2423D7&}Irene Diaz
+Dialogue: 0,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(1462.999,399.03)\c&H000000&\1a&HFF&\2c&H2423D7&\t(266,311,\1a&H00&)}Opera Singer
+Dialogue: 1,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fnNyala\b1\fs34.999\blur0.5\pos(1462.999,399.03)\4a&HFF&\2c&H2423D7&}Opera Singer
+Dialogue: 0,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fs54\fnNyala\b1\blur0.5\bord1.999\pos(457,702.311)\c&H000000&\1a&HFF&\2c&H2423D7&\t(266,311,\1a&H00&)}Grimsby Keane
+Dialogue: 1,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fs54\fnNyala\b1\blur0.5\pos(457,702.311)\4a&HFF&\2c&H2423D7&}Grimsby Keane
+Dialogue: 0,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(457,740.31)\c&H000000&\1a&HFF&\2c&H2423D7&\t(266,311,\1a&H00&)}Stage Director
+Dialogue: 1,0:10:59.91,0:11:02.20,Sign,,0,0,0,,{\fad(311,0)\fnNyala\b1\fs34.999\blur0.5\pos(457,740.31)\4a&HFF&\2c&H2423D7&}Stage Director
+Dialogue: 0,0:11:10.75,0:11:14.13,Sign,,0,0,0,,{\fad(399,395)\fs54\fnNyala\b1\blur0.5\bord1.999\pos(1459.001,697.23)\c&H000000&\1a&HFF&\2c&H2423D7&\t(354,399,\1a&H00&)\t(2985,3030,\1a&HFF&)}Arthur
+Dialogue: 1,0:11:10.75,0:11:14.13,Sign,,0,0,0,,{\fad(399,395)\fs54\fnNyala\b1\blur0.5\pos(1459.001,697.23)\4a&HFF&\2c&H2423D7&}Arthur
+Dialogue: 0,0:11:10.75,0:11:14.13,Sign,,0,0,0,,{\fad(399,395)\fnNyala\b1\fs34.999\blur0.5\bord1.999\pos(1459.001,735.23)\c&H000000&\1a&HFF&\2c&H2423D7&\t(354,399,\1a&H00&)\t(2985,3030,\1a&HFF&)}Ophthalmologist and Author
+Dialogue: 1,0:11:10.75,0:11:14.13,Sign,,0,0,0,,{\fad(399,395)\fnNyala\b1\fs34.999\blur0.5\pos(1459.001,735.23)\4a&HFF&\2c&H2423D7&}Ophthalmologist and Author
+Dialogue: 0,0:15:23.88,0:15:29.09,Sign,,0,0,0,,{\fnAlegreya Sans\pos(964.001,919.001)\fsp-1.001\c&H000000&\blur0.8\2c&H2423D7&\fs75\1a&H40&}He seemed like a steady fellow,
+Dialogue: 1,0:15:23.88,0:15:29.09,Sign,,0,0,0,,{\fnAlegreya Sans\pos(960,915)\fsp-1.001\blur0.5\2c&H2423D7&\fs75}He seemed like a steady fellow,
+Dialogue: 0,0:15:23.88,0:15:29.09,Sign,,0,0,0,,{\fnAlegreya Sans\fsp-1.001\pos(964.001,1054.001)\c&H000000&\blur0.8\2c&H2423D7&\fs75\1a&H40&}but a little alcohol makes him like this...
+Dialogue: 1,0:15:23.88,0:15:29.09,Sign,,0,0,0,,{\fnAlegreya Sans\fsp-1.001\pos(960,1050)\blur0.5\2c&H2423D7&\fs75}but a little alcohol makes him like this...
+Dialogue: 0,0:15:29.09,0:15:31.68,Sign,,0,0,0,,{\fnAlegreya Sans\pos(964.001,1054.001)\fsp-1.001\c&H000000&\blur0.8\2c&H2423D7&\fs75\1a&H40&}And from the look of things, it's habitual.
+Dialogue: 1,0:15:29.09,0:15:31.68,Sign,,0,0,0,,{\fnAlegreya Sans\pos(960,1050)\fsp-1.001\blur0.5\2c&H2423D7&\fs75}And from the look of things, it's habitual.
+Dialogue: 0,0:15:32.64,0:15:37.10,Sign,,0,0,0,,{\fnAlegreya Sans\pos(964.001,1054.001)\fsp-1.001\c&H000000&\blur0.8\2c&H2423D7&\fs75\1a&H40&}And yet he can't control himself.
+Dialogue: 1,0:15:32.64,0:15:37.10,Sign,,0,0,0,,{\fnAlegreya Sans\pos(960,1050)\fsp-1.001\blur0.5\2c&H2423D7&\fs75}And yet he can't control himself.
+Dialogue: 0,0:15:37.10,0:15:41.86,Sign,,0,0,0,,{\fnAlegreya Sans\pos(964.001,1054.001)\fsp-1.001\c&H000000&\blur0.8\2c&H2423D7&\fs75\1a&H40&}He's a considerable fool, or has no sense of shame.
+Dialogue: 1,0:15:37.10,0:15:41.86,Sign,,0,0,0,,{\fnAlegreya Sans\pos(960,1050)\fsp-1.001\blur0.5\2c&H2423D7&\fs75}He's a considerable fool, or has no sense of shame.
+Dialogue: 0,0:15:42.23,0:15:48.74,Sign,,0,0,0,,{\fnAlegreya Sans\fsp-1.001\c&H000000&\pos(964.001,1054.001)\blur0.8\2c&H2423D7&\fs75\1a&H40&}The sort of sickness no doctor can save him from, eh?
+Dialogue: 1,0:15:42.23,0:15:48.74,Sign,,0,0,0,,{\fnAlegreya Sans\pos(960,1050)\fsp-1.001\4c&H0000FF&\blur0.5\2c&H2423D7&\fs75}The sort of sickness no doctor can save him from, eh?
+Comment: 0,0:15:23.61,0:15:29.07,Sign,,0,0,0,,He seemed like a steady fellow,\Nbut a little alcohol makes him like this...
+Comment: 0,0:15:29.07,0:15:31.66,Sign,,0,0,0,,And from the look of things, it's habitual.
+Comment: 0,0:15:32.62,0:15:37.08,Sign,,0,0,0,,And yet he can't control himself.
+Comment: 0,0:15:37.08,0:15:41.84,Sign,,0,0,0,,He's a considerable fool, or has no sense of shame.
+Comment: 0,0:15:42.21,0:15:48.72,Sign,,0,0,0,,The sort of sickness no doctor can save him from, eh?
+Comment: 0,0:07:08.32,0:07:16.37,Sign,,0,0,0,,"Black Butler: Book of Murder, Part 1"
+Comment: 0,0:07:55.79,0:08:00.84,Sign,,0,0,0,,"Lau: Head of the English branch of Kunlun\N(a Shanghai trading company)"
+Comment: 0,0:07:57.04,0:08:00.84,Sign,,0,0,0,,"Ran-Mao: Lau's sister-in-law"
+Comment: 0,0:09:57.49,0:10:04.12,Sign,,0,0,0,,"Georg von Siemens: Honorary board\Nmember of Bamberger Bank"
+Comment: 0,0:10:01.16,0:10:04.12,Sign,,0,0,0,,"Charles Grey: The current Earl Grey"
+Comment: 0,0:10:35.74,0:10:38.41,Sign,,0,0,0,,"Patrick Phelps: Trade division board member\Nat Blue Star Line (a shipping company)"
+Comment: 0,0:10:41.08,0:10:43.75,Sign,,0,0,0,,"Karl Woodley: President of the\NWoodley Company (diamond cutters)"
+Comment: 0,0:10:59.85,0:11:02.18,Sign,,0,0,0,,"Irene Diaz: Opera singer"
+Comment: 0,0:10:59.85,0:11:02.18,Sign,,0,0,0,,"Grimsby Keane: Stage director"
+Comment: 0,0:11:10.73,0:11:14.11,Sign,,0,0,0,,"Arthur: Ophthalmologist and author"
+
