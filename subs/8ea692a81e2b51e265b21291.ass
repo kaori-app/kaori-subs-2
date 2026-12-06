@@ -1,0 +1,394 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: 0
+Video Zoom: 7
+YCbCr Matrix: TV.709
+Original Script: m.3.3.w
+Original Editing: Dyna
+Script Updated By: SwareJonge
+Update Details: Restyled Signs to something that's closer to the original font and minor retiming for OP
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Signs,FOT-UDMincho Pro B,72,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,3.5,0,2,41,41,41,1
+Style: Dialogue,Munto,72,&H00FAEDE2,&H000000FF,&H00683305,&H96000000,-1,0,0,0,100,100,0,0,1,4.5,1.8,2,41,41,41,1
+Style: OP Romanji,Edwardian Com Medium,72,&H00FDE88B,&H000000FF,&H92BF2927,&H96000000,0,0,0,0,100,100,0,0,1,4.5,1.8,8,41,41,41,1
+Style: OP English,Edwardian Com Medium,72,&H00FDE88B,&H000000FF,&H92BF2927,&H96000000,0,0,0,0,100,100,0,0,1,4.5,1.8,2,41,41,41,1
+Style: Sign Opening,DFKai-SB,72,&H00FEC91A,&H000000FF,&H00E00403,&H96000000,-1,0,0,0,100,100,0,0,1,3.4,0,1,41,41,41,1
+Style: ED Romanji,Morris Black,72,&H00C5F3FF,&H000000FF,&H601B5150,&H96000000,0,0,0,0,100,100,0,0,1,4.5,1.8,8,41,41,41,1
+Style: ED English,Morris Black,72,&H00C5F3FF,&H000000FF,&H601B5150,&H96000000,0,0,0,0,100,100,0,0,1,4.5,1.8,2,41,41,41,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:36.71,0:01:39.97,Dialogue,,0,0,0,,{\be2}It's time to go home, Ichiko-san.
+Dialogue: 0,0:01:40.46,0:01:43.73,Dialogue,,0,0,0,,{\be2}Everyone already left because they were worried about their families.
+Dialogue: 0,0:01:45.68,0:01:49.37,Dialogue,,0,0,0,,{\be2}Cell phones aren't connecting and we can't call the fire department.
+Dialogue: 0,0:01:52.46,0:01:54.76,Dialogue,,0,0,0,,{\be2}Perhaps Hidaka-san is...
+Dialogue: 0,0:01:54.76,0:01:55.73,Dialogue,,0,0,0,,{\be2}Takashi!
+Dialogue: 0,0:01:55.73,0:01:56.99,Dialogue,,0,0,0,,{\be2}No, not that!
+Dialogue: 0,0:01:57.16,0:02:00.90,Dialogue,,0,0,0,,{\be2}At that time, I think I saw a shadow of a red person,
+Dialogue: 0,0:02:01.62,0:02:03.75,Dialogue,,0,0,0,,{\be2}and Hidaka-san, too, was...
+Dialogue: 0,0:02:04.09,0:02:05.67,Dialogue,,0,0,0,,{\be2}Takashi, you saw it too, didn't you?
+Dialogue: 0,0:02:07.36,0:02:11.76,Dialogue,,0,0,0,,{\be2}That red guy has been on Yumemi's mind since last summer.
+Dialogue: 0,0:02:12.55,0:02:15.45,Dialogue,,0,0,0,,{\be2}Yumemi was confused and troubled...
+Dialogue: 0,0:02:16.08,0:02:20.60,Dialogue,,0,0,0,,{\be2}Even so, I couldn't protect her.
+Dialogue: 0,0:02:20.60,0:02:25.52,Dialogue,,0,0,0,,{\be2}But it seems like Hidaka-san went of her own free will.
+Dialogue: 0,0:02:26.11,0:02:28.02,Dialogue,,0,0,0,,{\be2}She's doing it in order to protect us.
+Dialogue: 0,0:02:30.09,0:02:34.87,Dialogue,,0,0,0,,{\be2}She thinks she has no choice because that red guy said something about the end of the world...
+Dialogue: 0,0:02:36.29,0:02:38.62,Dialogue,,0,0,0,,{\be2}Could this be linked to that?
+Dialogue: 0,0:02:39.47,0:02:42.79,Dialogue,,0,0,0,,{\be2}Ichiko, do you want to chase after Yumemi?
+Dialogue: 0,0:02:47.44,0:02:47.84,Dialogue,,0,0,0,,{\be2}Let's go.
+Dialogue: 0,0:02:49.60,0:02:50.88,Dialogue,,0,0,0,,{\be2}Um...
+Dialogue: 0,0:02:54.01,0:02:55.80,Dialogue,,0,0,0,,{\be2}What are you doing, Ichiko-san?!
+Dialogue: 0,0:02:56.01,0:02:57.99,Dialogue,,0,0,0,,{\be2}That's absurd!
+Dialogue: 0,0:02:57.99,0:02:59.06,Dialogue,,0,0,0,,{\be2}Ichiko-san, no!
+Dialogue: 0,0:02:59.06,0:03:04.02,Dialogue,,0,0,0,,{\be2}{\fad(0,1936)}You can't do that!
+Dialogue: 0,0:03:05.21,0:03:07.51,Dialogue,,0,0,0,,{\be2}This is the last batch of evacuees.
+Dialogue: 0,0:03:07.94,0:03:10.15,Dialogue,,0,0,0,,{\be2}After we confirm their safety, we'll be returning to the palace.
+Dialogue: 0,0:03:10.53,0:03:12.44,Dialogue,,0,0,0,,{\be2}Are you worried about the Union?
+Dialogue: 0,0:03:12.44,0:03:14.81,Dialogue,,0,0,0,,{\be2}Yeah, we can't predict what they're going to do.
+Dialogue: 0,0:03:15.48,0:03:17.53,Dialogue,,0,0,0,,{\be2}It's the same everywhere.
+Dialogue: 0,0:03:17.53,0:03:19.86,Dialogue,,0,0,0,,{\be2}The world is beginning to fall.
+Dialogue: 0,0:03:19.86,0:03:22.54,Dialogue,,0,0,0,,{\be2}No country has enough strength left to do anything.
+Dialogue: 0,0:03:24.00,0:03:25.87,Dialogue,,0,0,0,,{\be2}That's good, then.
+Dialogue: 0,0:03:31.08,0:03:33.13,Dialogue,,0,0,0,,{\be2}You seem to be a bit nervous.
+Dialogue: 0,0:03:33.13,0:03:35.08,Dialogue,,0,0,0,,{\be2}Yeah...
+Dialogue: 0,0:03:35.08,0:03:37.96,Dialogue,,0,0,0,,{\be2}Um... What am I supposed to do for the preparation?
+Dialogue: 0,0:03:37.96,0:03:40.39,Dialogue,,0,0,0,,{\be2}Please look into the mirror.
+Dialogue: 0,0:03:41.97,0:03:45.18,Dialogue,,0,0,0,,{\be2}The only way to avert the destruction we're facing...
+Dialogue: 0,0:03:45.18,0:03:50.15,Dialogue,,0,0,0,,{\be2}...is to revive the circulation of the almighty Akuto.
+Dialogue: 0,0:03:50.83,0:03:54.90,Dialogue,,0,0,0,,{\be2}The circulation of Akuto will give a form to that pillar of light.
+Dialogue: 0,0:03:55.07,0:04:01.17,Dialogue,,0,0,0,,{\be2}With a form, that pillar of light will become the bridge that connects our two worlds.
+Dialogue: 0,0:04:03.10,0:04:07.20,Dialogue,,0,0,0,,{\be2}However, to give form to that pillar of light,
+Dialogue: 0,0:04:07.20,0:04:10.82,Dialogue,,0,0,0,,{\be2}there's something you still need.
+Dialogue: 0,0:04:10.82,0:04:15.89,Dialogue,,0,0,0,,{\be2}In order to know what that is,\Nplease look into the mirror now.
+Dialogue: 0,0:04:19.40,0:04:21.79,Dialogue,,0,0,0,,{\be2}Something I still need?
+Dialogue: 0,0:04:24.40,0:04:26.68,Dialogue,,0,0,0,,{\be2}So if I know what it is...
+Dialogue: 0,0:04:27.39,0:04:29.53,Dialogue,,0,0,0,,{\be2}The preparation will be complete.
+Dialogue: 0,0:04:30.15,0:04:34.69,Dialogue,,0,0,0,,{\be2}Stand in front of the mirror and look at the reflection.
+Dialogue: 0,0:04:35.46,0:04:39.99,Dialogue,,0,0,0,,{\be2}What is reflected will be you {\fscx200}-{\r} in other words, your spirit.
+Dialogue: 0,0:04:43.77,0:04:48.70,Dialogue,,0,0,0,,{\be2}Face your reflection through the mirror, understand it,
+Dialogue: 0,0:04:48.70,0:04:50.44,Dialogue,,0,0,0,,{\be2}and then accept your spirit.
+Dialogue: 0,0:04:50.97,0:04:54.13,Dialogue,,0,0,0,,{\be2}After that has been achieved, the preparation will be complete.
+Dialogue: 0,0:04:59.13,0:05:03.64,Dialogue,,0,0,0,,{\be2}If I can understand and accept the reflection...
+Dialogue: 0,0:05:05.61,0:05:08.39,Dialogue,,0,0,0,,{\be2}Munto, wait for me.
+Dialogue: 0,0:05:35.10,0:05:37.10,Dialogue,,0,0,0,,{\be2}T-This is...
+Dialogue: 0,0:05:37.10,0:05:43.17,Dialogue,,0,0,0,,{\be2}Darkness is taking over due to the distortion created by the accelerated decrease of Akuto.
+Dialogue: 0,0:05:44.72,0:05:49.64,Dialogue,,0,0,0,,{\be2}As expected, Munto cannot save the Heavens by himself.
+Dialogue: 0,0:05:50.21,0:05:51.82,Dialogue,,0,0,0,,{\be2}If I don't hurry...
+Dialogue: 0,0:06:01.98,0:06:03.39,Dialogue,,0,0,0,,{\be2}Uh...
+Dialogue: 0,0:06:03.39,0:06:08.27,Dialogue,,0,0,0,,{\be2}What this mirror projects are people, the world, the past, and the future.
+Dialogue: 0,0:06:10.77,0:06:13.27,Dialogue,,0,0,0,,{\be2}The world is the model of the spirit.
+Dialogue: 0,0:06:13.27,0:06:15.85,Dialogue,,0,0,0,,{\be2}The spirit is the mirror of the world.
+Dialogue: 0,0:06:15.85,0:06:17.53,Dialogue,,0,0,0,,{\be2}The future is a person's face.
+Dialogue: 0,0:06:17.53,0:06:19.45,Dialogue,,0,0,0,,{\be2}The past is a person's back.
+Dialogue: 0,0:06:20.15,0:06:24.43,Dialogue,,0,0,0,,{\be2}When they become one, it's known as the spirit.
+Dialogue: 0,0:06:26.09,0:06:28.30,Dialogue,,0,0,0,,{\be2}Don't be afraid, Miss Yumemi.
+Dialogue: 0,0:06:29.40,0:06:30.14,Dialogue,,0,0,0,,{\be2}Look.
+Dialogue: 0,0:07:03.27,0:07:10.23,Dialogue,,0,0,0,,{\be2}Your world is also welcoming the moment of destruction, just like the Heavens.
+Dialogue: 0,0:07:17.43,0:07:19.86,Dialogue,,0,0,0,,{\be2}Takashi, you don't need to come along!
+Dialogue: 0,0:07:20.68,0:07:22.07,Dialogue,,0,0,0,,{\be2}It's dangerous! Go back already!
+Dialogue: 0,0:07:22.22,0:07:24.25,Dialogue,,0,0,0,,{\be2}This is crazy, Ichiko-san!
+Dialogue: 0,0:07:24.25,0:07:25.95,Dialogue,,0,0,0,,{\be2}Even if we do this, Hidaka-san won't...
+Dialogue: 0,0:07:27.02,0:07:29.89,Dialogue,,0,0,0,,{\be2}Being alone, Yumemi is definitely troubled right now.
+Dialogue: 0,0:07:30.42,0:07:32.83,Dialogue,,0,0,0,,{\be2}It's because I didn't believe in her...
+Dialogue: 0,0:07:33.66,0:07:35.21,Dialogue,,0,0,0,,{\be2}It's because I doubted her...
+Dialogue: 0,0:07:35.68,0:07:37.63,Dialogue,,0,0,0,,{\be2}What are you talking about?!
+Dialogue: 0,0:07:37.63,0:07:38.72,Dialogue,,0,0,0,,{\be2}I don't get you!
+Dialogue: 0,0:07:38.72,0:07:44.43,Dialogue,,0,0,0,,{\be2}I didn't believe in Yumemi, who went forward by herself for our sake.
+Dialogue: 0,0:07:44.43,0:07:46.78,Dialogue,,0,0,0,,{\be2}I didn't have the courage to believe in her.
+Dialogue: 0,0:07:46.78,0:07:49.14,Dialogue,,0,0,0,,{\be2}But this time, I'll...
+Dialogue: 0,0:07:55.22,0:07:59.01,Dialogue,,0,0,0,,{\be2}Right now, those people are about to disappear.
+Dialogue: 0,0:07:59.98,0:08:04.61,Dialogue,,0,0,0,,{\be2}Along with your world, they're about to be swallowed by darkness.
+Dialogue: 0,0:08:05.55,0:08:10.41,Dialogue,,0,0,0,,{\be2}And now, along with them, your spirit is about...
+Dialogue: 0,0:08:10.74,0:08:12.41,Dialogue,,0,0,0,,{\be2}...to break.
+Dialogue: 0,0:08:14.82,0:08:16.90,Dialogue,,0,0,0,,{\be2}No matter how small it is,
+Dialogue: 0,0:08:16.90,0:08:21.42,Dialogue,,0,0,0,,{\be2}a thing that's created by a person can reflect that person's spirit.
+Dialogue: 0,0:08:22.23,0:08:25.86,Dialogue,,0,0,0,,{\be2}In order to know their shapeless spirits,
+Dialogue: 0,0:08:25.86,0:08:29.43,Dialogue,,0,0,0,,{\be2}people reflect their spirits and create the world.
+Dialogue: 0,0:08:30.13,0:08:34.27,Dialogue,,0,0,0,,{\be2}The world is actually created by people's spirits.
+Dialogue: 0,0:08:34.27,0:08:37.06,Dialogue,,0,0,0,,{\be2}The world is a reflection of people's spirits.
+Dialogue: 0,0:08:38.44,0:08:42.81,Dialogue,,0,0,0,,{\be2}Right now, that world is plunging into chaos and is about to disappear.
+Dialogue: 0,0:08:46.99,0:08:47.69,Dialogue,,0,0,0,,{\be2}Suzume!
+Dialogue: 0,0:08:49.71,0:08:50.90,Dialogue,,0,0,0,,{\be2}Don't move...
+Dialogue: 0,0:08:52.44,0:08:54.48,Dialogue,,0,0,0,,{\be2}Ichiko-san, I'm coming to help you now!
+Dialogue: 0,0:08:54.48,0:08:55.91,Dialogue,,0,0,0,,{\be2}You stay where you are!
+Dialogue: 0,0:08:56.40,0:08:59.56,Dialogue,,0,0,0,,{\be2}Everything your eyes see is a person's spirit.
+Dialogue: 0,0:09:00.16,0:09:04.25,Dialogue,,0,0,0,,{\be2}That applies to what you see right here, and to what you'll see in the future.
+Dialogue: 0,0:09:11.78,0:09:13.97,Dialogue,,0,0,0,,{\be2}Ichiko! Suzume!
+Dialogue: 0,0:09:26.71,0:09:27.46,Dialogue,,0,0,0,,{\be2}No!
+Dialogue: 0,0:09:45.67,0:09:46.63,Dialogue,,0,0,0,,{\be2}Yumemi.
+Dialogue: 0,0:10:13.89,0:10:16.40,Dialogue,,0,0,0,,{\be2}Akuto is the wave of a spirit.
+Dialogue: 0,0:10:16.40,0:10:17.46,Dialogue,,0,0,0,,{\be2}A spirit is...
+Dialogue: 0,0:10:17.46,0:10:20.58,Dialogue,,0,0,0,,{\be2}From Akuto, the world is granted form.
+Dialogue: 0,0:10:20.58,0:10:22.97,Dialogue,,0,0,0,,{\be2}People's spirits gave the world...
+Dialogue: 0,0:10:22.97,0:10:25.46,Dialogue,,0,0,0,,{\be2}The world is created by spirits.
+Dialogue: 0,0:10:25.46,0:10:27.29,Dialogue,,0,0,0,,{\be2}My spirit is...
+Dialogue: 0,0:10:28.22,0:10:30.39,Dialogue,,0,0,0,,{\be2}The world is in chaos.
+Dialogue: 0,0:10:32.09,0:10:34.35,Dialogue,,0,0,0,,{\be2}The world and the spirit are one.
+Dialogue: 0,0:10:34.35,0:10:37.23,Dialogue,,0,0,0,,{\be2}Did I break it?
+Dialogue: 0,0:10:38.52,0:10:40.56,Dialogue,,0,0,0,,{\be2}At the end... destruction.
+Dialogue: 0,0:10:41.35,0:10:43.94,Dialogue,,0,0,0,,{\be2}It's going to be destroyed?
+Dialogue: 0,0:10:43.94,0:10:45.58,Dialogue,,0,0,0,,{\be2}On the other side... darkness.
+Dialogue: 0,0:10:47.19,0:10:49.41,Dialogue,,0,0,0,,{\be2}The world is going to close...
+Dialogue: 0,0:10:50.13,0:10:51.53,Dialogue,,0,0,0,,{\be2}The future is darkness.
+Dialogue: 0,0:10:51.53,0:10:54.82,Dialogue,,0,0,0,,{\be2}Is my spirit that darkness?
+Dialogue: 0,0:10:54.82,0:10:56.33,Dialogue,,0,0,0,,{\be2}That darkness is the spirit.
+Dialogue: 0,0:10:56.33,0:10:57.59,Dialogue,,0,0,0,,{\be2}It can't be...
+Dialogue: 0,0:10:57.59,0:10:59.11,Dialogue,,0,0,0,,{\be2}The future is your spirit.
+Dialogue: 0,0:10:59.11,0:11:02.99,Dialogue,,0,0,0,,{\be2}I'm sorry, I'm already...
+Dialogue: 0,0:11:10.28,0:11:11.20,Dialogue,,0,0,0,,{\be2}Yumemi.
+Dialogue: 0,0:11:12.60,0:11:14.09,Dialogue,,0,0,0,,{\be2}Don't close your heart.
+Dialogue: 0,0:11:16.96,0:11:19.70,Dialogue,,0,0,0,,{\be2}Open your eyes and look, Yumemi.
+Dialogue: 0,0:11:25.14,0:11:28.74,Dialogue,,0,0,0,,{\be2}If you sink into that darkness, the world will end.
+Dialogue: 0,0:11:30.24,0:11:32.08,Dialogue,,0,0,0,,{\be2}The world will be sealed in darkness!
+Dialogue: 0,0:11:34.15,0:11:36.62,Dialogue,,0,0,0,,{\be2}Save me, I...
+Dialogue: 0,0:11:36.62,0:11:38.77,Dialogue,,0,0,0,,{\be2}Yumemi, have you forgotten?
+Dialogue: 0,0:11:38.77,0:11:41.60,Dialogue,,0,0,0,,{\be2}You broke through the continuum with your own will.
+Dialogue: 0,0:11:41.60,0:11:44.00,Dialogue,,0,0,0,,{\be2}You passed the wall by believing in your own strength.
+Dialogue: 0,0:11:45.86,0:11:50.75,Dialogue,,0,0,0,,{\be2}You're here in order to divert the darkness and call upon the light.
+Dialogue: 0,0:11:51.34,0:11:54.33,Dialogue,,0,0,0,,{\be2}I can't, because...
+Dialogue: 0,0:11:54.33,0:11:55.26,Dialogue,,0,0,0,,{\be2}The future is already...
+Dialogue: 0,0:11:55.95,0:12:01.26,Dialogue,,0,0,0,,{\be2}The future still isn't set in stone; you have to give shape to the future you desire.
+Dialogue: 0,0:12:01.54,0:12:05.39,Dialogue,,0,0,0,,{\be2}But my spirit destroyed the future!
+Dialogue: 0,0:12:06.02,0:12:09.25,Dialogue,,0,0,0,,{\be2}Now that you understand that, you can change.
+Dialogue: 0,0:12:09.84,0:12:12.26,Dialogue,,0,0,0,,{\be2}Yumemi, believe in yourself.
+Dialogue: 0,0:12:12.78,0:12:16.36,Dialogue,,0,0,0,,{\be2}Only you can give shape to the future that you desire.
+Dialogue: 0,0:12:17.86,0:12:22.54,Dialogue,,0,0,0,,{\be2}Believe in yourself, Yumemi! You can open up the future!
+Dialogue: 0,0:12:23.37,0:12:25.28,Dialogue,,0,0,0,,{\be2}You have the spirit that can give birth to dreams!
+Dialogue: 0,0:12:26.61,0:12:29.50,Dialogue,,0,0,0,,{\be2}You also have bonds that must never be lost.
+Dialogue: 0,0:12:35.01,0:12:39.76,Dialogue,,0,0,0,,{\be2}You still have people you want to protect!
+Dialogue: 0,0:12:56.89,0:12:57.94,Dialogue,,0,0,0,,{\be2}Ichiko-san!
+Dialogue: 0,0:13:04.97,0:13:06.33,Dialogue,,0,0,0,,{\be2}Suzume! Ichiko!
+Dialogue: 0,0:13:07.15,0:13:08.16,Dialogue,,0,0,0,,{\be2}Yumemi!
+Dialogue: 0,0:13:08.16,0:13:09.51,Dialogue,,0,0,0,,{\be2}Yumemi!
+Dialogue: 0,0:13:23.40,0:13:24.84,Dialogue,,0,0,0,,{\be2}That's...
+Dialogue: 0,0:13:49.53,0:13:50.47,Dialogue,,0,0,0,,{\be2}What...?
+Dialogue: 0,0:13:50.47,0:13:52.01,Dialogue,,0,0,0,,{\be2}Where are we?!
+Dialogue: 0,0:13:52.01,0:13:53.29,Dialogue,,0,0,0,,{\be2}What am I{\fscx200}-
+Dialogue: 0,0:14:02.12,0:14:03.76,Dialogue,,0,0,0,,{\be2}Yumemi!
+Dialogue: 0,0:14:03.76,0:14:04.74,Dialogue,,0,0,0,,{\be2}You're all right!
+Dialogue: 0,0:14:04.74,0:14:06.24,Dialogue,,0,0,0,,{\be2}We caught up!
+Dialogue: 0,0:14:06.24,0:14:07.94,Dialogue,,0,0,0,,{\be2}I was worried sick.
+Dialogue: 0,0:14:07.94,0:14:10.63,Dialogue,,0,0,0,,{\be2}It's all because you ran off by yourself...
+Dialogue: 0,0:14:10.63,0:14:12.27,Dialogue,,0,0,0,,{\be2}You were going to abandon us.
+Dialogue: 0,0:14:16.01,0:14:19.45,Dialogue,,0,0,0,,{\be2}But Suzume and I were climbing the Ferris wheel{\fscx200}-
+Dialogue: 0,0:14:21.41,0:14:22.78,Dialogue,,0,0,0,,{\be2}You came from the sky!
+Dialogue: 0,0:14:23.47,0:14:28.16,Dialogue,,0,0,0,,{\be2}Yeah, because I really wanted to save you and Suzume.
+Dialogue: 0,0:14:30.04,0:14:33.50,Dialogue,,0,0,0,,{\be2}I wanted to be with you two, so I brought you two here.
+Dialogue: 0,0:14:36.35,0:14:39.08,Dialogue,,0,0,0,,{\be2}Then this is... that floating island?
+Dialogue: 0,0:14:44.45,0:14:45.65,Dialogue,,0,0,0,,{\be2}We're here!
+Dialogue: 0,0:14:45.65,0:14:47.65,Dialogue,,0,0,0,,{\be2}It actually exists!
+Dialogue: 0,0:14:47.65,0:14:49.62,Dialogue,,0,0,0,,{\be2}But... What should I do?
+Dialogue: 0,0:14:49.62,0:14:51.17,Dialogue,,0,0,0,,{\be2}I don't know how to fly.
+Dialogue: 0,0:14:51.17,0:14:52.93,Dialogue,,0,0,0,,{\be2}How do I go back?
+Dialogue: 0,0:14:56.05,0:14:58.59,Dialogue,,0,0,0,,{\be2}Hello, um...
+Dialogue: 0,0:15:00.13,0:15:01.43,Dialogue,,0,0,0,,{\be2}She's Ryuely-san.
+Dialogue: 0,0:15:01.43,0:15:04.56,Dialogue,,0,0,0,,{\be2}She's from this country, and she took good care of me.
+Dialogue: 0,0:15:04.56,0:15:06.48,Dialogue,,0,0,0,,{\be2}Oh, really?
+Dialogue: 0,0:15:06.48,0:15:10.39,Dialogue,,0,0,0,,{\be2}Nice to meet you, I'm Ono Ichiko.
+Dialogue: 0,0:15:10.39,0:15:12.22,Dialogue,,0,0,0,,{\be2}My name is Imamura Suzume.
+Dialogue: 0,0:15:12.22,0:15:14.95,Dialogue,,0,0,0,,{\be2}Uh... Does she understand Japanese?
+Dialogue: 0,0:15:15.57,0:15:18.99,Dialogue,,0,0,0,,{\be2}Ichiko, I don't have time to explain everything.
+Dialogue: 0,0:15:21.87,0:15:23.49,Dialogue,,0,0,0,,{\be2}I was really shocked.
+Dialogue: 0,0:15:23.49,0:15:27.47,Dialogue,,0,0,0,,{\be2}This is a future that even {\i1}I{\i0\fscx140} {\r}didn't foresee.
+Dialogue: 0,0:15:27.76,0:15:29.97,Dialogue,,0,0,0,,{\be2}She can talk.
+Dialogue: 0,0:15:30.44,0:15:34.52,Dialogue,,0,0,0,,{\be2}Now, Miss Yumemi, please give shape to the future you wish for.
+Dialogue: 0,0:15:34.52,0:15:38.23,Dialogue,,0,0,0,,{\be2}The preparations are complete; Munto is waiting for you.
+Dialogue: 0,0:15:39.07,0:15:40.04,Dialogue,,0,0,0,,{\be2}Munto?
+Dialogue: 0,0:15:43.98,0:15:45.79,Dialogue,,0,0,0,,{\be2}You can't! Yumemi!
+Dialogue: 0,0:15:45.79,0:15:48.05,Dialogue,,0,0,0,,{\be2}Don't tell me you're planning to leave by yourself again!
+Dialogue: 0,0:15:48.05,0:15:48.86,Dialogue,,0,0,0,,{\be2}Ichiko...
+Dialogue: 0,0:15:48.57,0:15:49.42,Dialogue,,0,0,0,,{\be2}Yumemi!
+Dialogue: 0,0:15:49.42,0:15:53.47,Dialogue,,0,0,0,,{\be2}At that time, I couldn't fully believe in you.
+Dialogue: 0,0:15:53.47,0:15:56.77,Dialogue,,0,0,0,,{\be2}I let you go all by yourself. I'm sorry...
+Dialogue: 0,0:15:56.77,0:15:59.33,Dialogue,,0,0,0,,{\be2}I was really scared back then!
+Dialogue: 0,0:15:59.33,0:16:01.49,Dialogue,,0,0,0,,{\be2}But I won't allow myself to make the same mistake...
+Dialogue: 0,0:16:01.49,0:16:02.62,Dialogue,,0,0,0,,{\be2}Ichiko, listen to{\fscx200}-
+Dialogue: 0,0:16:02.62,0:16:05.76,Dialogue,,0,0,0,,{\be2}No! Suzume and I are here to bring you back!
+Dialogue: 0,0:16:06.10,0:16:09.38,Dialogue,,0,0,0,,{\be2}We've finally caught up to you, so we won't ever let you go again!
+Dialogue: 0,0:16:09.70,0:16:10.24,Dialogue,,0,0,0,,{\be2}Ichiko...
+Dialogue: 0,0:16:10.50,0:16:13.68,Dialogue,,0,0,0,,{\be2}No! If you're going somewhere, we're coming with you!
+Dialogue: 0,0:16:14.05,0:16:14.84,Dialogue,,0,0,0,,{\be2}Let's go together.
+Dialogue: 0,0:16:15.10,0:16:17.02,Dialogue,,0,0,0,,{\be2}I said no, I{\fscx200}-
+Dialogue: 0,0:16:20.62,0:16:21.49,Dialogue,,0,0,0,,{\be2}Really?!
+Dialogue: 0,0:16:21.49,0:16:23.79,Dialogue,,0,0,0,,{\be2}Even if it's the end of the world, I'll go!
+Dialogue: 0,0:16:23.79,0:16:25.42,Dialogue,,0,0,0,,{\be2}Thank you, Ichiko.
+Dialogue: 0,0:16:26.47,0:16:27.99,Dialogue,,0,0,0,,{\be2}Suzume, you can come too.
+Dialogue: 0,0:16:28.28,0:16:31.19,Dialogue,,0,0,0,,{\be2}Okay! As long as it's a place that you want to go!
+Dialogue: 0,0:16:31.19,0:16:32.81,Dialogue,,0,0,0,,{\be2}Thank you, Suzume.
+Dialogue: 0,0:16:39.45,0:16:45.17,Dialogue,,0,0,0,,{\be2}With your courage and the strength and gentleness of these children,
+Dialogue: 0,0:16:46.26,0:16:47.17,Dialogue,,0,0,0,,{\be2}it will definitely work.
+Dialogue: 0,0:16:50.34,0:16:51.89,Dialogue,,0,0,0,,{\be2}All right, go.
+Dialogue: 0,0:16:52.49,0:16:54.35,Dialogue,,0,0,0,,{\be2}Go towards your futures.
+Dialogue: 0,0:17:19.80,0:17:21.58,Dialogue,,0,0,0,,{\be2}There he is.
+Dialogue: 0,0:17:25.55,0:17:30.67,Dialogue,,0,0,0,,{\be2}Hey, Yumemi, about our futures that person mentioned...
+Dialogue: 0,0:17:46.47,0:17:49.28,Dialogue,,0,0,0,,{\be2}I see, so it's there.
+Dialogue: 0,0:17:50.20,0:17:52.40,Dialogue,,0,0,0,,{\be2}Munto is waiting for us there.
+Dialogue: 0,0:17:55.74,0:17:59.95,Dialogue,,0,0,0,,{\be2}All right, so how do you plan to get there?
+Dialogue: 0,0:18:00.52,0:18:02.34,Dialogue,,0,0,0,,{\be2}Considering we don't have much time...
+Dialogue: 0,0:18:06.47,0:18:08.84,Dialogue,,0,0,0,,{\be2}Don't tell me we're going to jump from here...
+Dialogue: 0,0:18:09.57,0:18:10.38,Dialogue,,0,0,0,,{\be2}We'll fly.
+Dialogue: 0,0:18:19.41,0:18:21.57,Dialogue,,0,0,0,,{\be2}Can I ask something?
+Dialogue: 0,0:18:21.57,0:18:22.35,Dialogue,,0,0,0,,{\be2}What is it?
+Dialogue: 0,0:18:23.06,0:18:24.48,Dialogue,,0,0,0,,{\be2}Am I able to fly?
+Dialogue: 0,0:18:27.38,0:18:30.32,Dialogue,,0,0,0,,{\be2}There's no one who can't fly, Ichiko!
+Dialogue: 0,0:18:30.32,0:18:32.61,Dialogue,,0,0,0,,{\be2}You just laughed, didn't you?
+Dialogue: 0,0:18:32.61,0:18:36.86,Dialogue,,0,0,0,,{\be2}I'm sorry, I never thought I'd be giving you encouragement.
+Dialogue: 0,0:18:40.81,0:18:41.99,Dialogue,,0,0,0,,{\be2}But Suzume is...
+Dialogue: 0,0:18:42.31,0:18:43.67,Dialogue,,0,0,0,,{\be2}Here!
+Dialogue: 0,0:18:44.26,0:18:46.33,Dialogue,,0,0,0,,{\be2}I forgot to take these off.
+Dialogue: 0,0:18:46.33,0:18:48.37,Dialogue,,0,0,0,,{\be2}It's easier to fly if you're lighter.
+Dialogue: 0,0:18:48.37,0:18:48.99,Dialogue,,0,0,0,,{\be2}Yeah!
+Dialogue: 0,0:18:49.49,0:18:50.25,Dialogue,,0,0,0,,{\be2}These guys...
+Dialogue: 0,0:18:51.68,0:18:53.13,Dialogue,,0,0,0,,{\be2}What?!
+Dialogue: 0,0:18:53.13,0:18:54.51,Dialogue,,0,0,0,,{\be2}The princess is...
+Dialogue: 0,0:18:54.51,0:18:57.20,Dialogue,,0,0,0,,{\be2}Is this a dream or is it an illusion?
+Dialogue: 0,0:18:57.20,0:18:59.01,Dialogue,,0,0,0,,{\be2}There are three princesses!
+Dialogue: 0,0:19:00.97,0:19:02.52,Dialogue,,0,0,0,,{\be2}Could this be...?
+Dialogue: 0,0:19:03.08,0:19:07.39,Dialogue,,0,0,0,,{\be2}The skill the first Magical King used when he united the Heavens...
+Dialogue: 0,0:19:07.62,0:19:11.47,Dialogue,,0,0,0,,{\be2}The legendary Magical King who defeated\Nevery single army of all the other countries...
+Dialogue: 0,0:19:11.47,0:19:16.45,Dialogue,,0,0,0,,{\be2}The lost, ancient, legendary magic...
+Dialogue: 0,0:19:16.85,0:19:23.70,Dialogue,,0,0,0,,{\be2}...that allowed him to clone himself and appear at different places at the same time!
+Dialogue: 0,0:19:24.39,0:19:26.60,Dialogue,,0,0,0,,{\be2}She learned it so easily!
+Dialogue: 0,0:19:26.60,0:19:27.43,Dialogue,,0,0,0,,{\be2}As expected...
+Dialogue: 0,0:19:27.43,0:19:29.13,Dialogue,,0,0,0,,{\be2}As expected of the princess!
+Dialogue: 0,0:19:30.25,0:19:31.96,Dialogue,,0,0,0,,{\be2}We're filled with awe!
+Dialogue: 0,0:19:32.63,0:19:33.47,Dialogue,,0,0,0,,{\be2}Um...
+Dialogue: 0,0:19:35.57,0:19:36.97,Dialogue,,0,0,0,,{\be2}Is something the matter?
+Dialogue: 0,0:19:37.16,0:19:38.72,Dialogue,,0,0,0,,{\be2}No, well...
+Dialogue: 0,0:19:39.25,0:19:43.98,Dialogue,,0,0,0,,{\be2}We heard that Princess Yumemi had\Nsuccessfully completed the preparation ritual.
+Dialogue: 0,0:19:43.98,0:19:45.47,Dialogue,,0,0,0,,{\be2}We just couldn't stay where we were.
+Dialogue: 0,0:19:47.30,0:19:54.65,Dialogue,,0,0,0,,{\be2}That ritual is originally for the sake of powerful mages who want to upgrade themselves.
+Dialogue: 0,0:19:54.65,0:19:56.43,Dialogue,,0,0,0,,{\be2}We nearly lost our lives to it.
+Dialogue: 0,0:19:56.43,0:19:59.95,Dialogue,,0,0,0,,{\be2}It's a really dangerous special training.
+Dialogue: 0,0:20:00.47,0:20:05.74,Dialogue,,0,0,0,,{\be2}Moreover, you used an amount of spirit that could support the whole sky!
+Dialogue: 0,0:20:05.74,0:20:08.57,Dialogue,,0,0,0,,{\be2}You must be really tired...
+Dialogue: 0,0:20:08.57,0:20:11.79,Dialogue,,0,0,0,,{\be2}...after completing that ritual!
+Dialogue: 0,0:20:12.21,0:20:15.04,Dialogue,,0,0,0,,{\be2}We've gotten permission from Lady Ryuely.
+Dialogue: 0,0:20:15.04,0:20:15.97,Dialogue,,0,0,0,,{\be2}Please take these.
+Dialogue: 0,0:20:17.71,0:20:19.85,Dialogue,,0,0,0,,{\be2}We thought that you'd like them.
+Dialogue: 0,0:20:20.45,0:20:21.89,Dialogue,,0,0,0,,{\be2}Thank you very much!
+Dialogue: 0,0:20:22.24,0:20:23.49,Dialogue,,0,0,0,,{\be2}Hello.
+Dialogue: 0,0:20:23.49,0:20:24.64,Dialogue,,0,0,0,,{\be2}Nice to meet you.
+Dialogue: 0,0:20:26.64,0:20:27.72,Dialogue,,0,0,0,,{\be2}I'm Ichiko.
+Dialogue: 0,0:20:27.72,0:20:28.64,Dialogue,,0,0,0,,{\be2}I'm Suzume.
+Dialogue: 0,0:20:29.74,0:20:31.04,Dialogue,,0,0,0,,{\be2}Fabulous!
+Dialogue: 0,0:20:31.04,0:20:32.15,Dialogue,,0,0,0,,{\be2}Amazing!
+Dialogue: 0,0:20:32.80,0:20:39.77,Dialogue,,0,0,0,,{\be2}You quickly grasped hold of the ancient magic even though you just completed the preparation just then!
+Dialogue: 0,0:20:39.77,0:20:44.02,Dialogue,,0,0,0,,{\be2}I can feel strong waves from all of you!
+Dialogue: 0,0:20:44.02,0:20:46.04,Dialogue,,0,0,0,,{\be2}This is the ultimate power!
+Dialogue: 0,0:20:46.55,0:20:50.74,Dialogue,,0,0,0,,{\be2}We now have three real princesses...
+Dialogue: 0,0:20:52.63,0:20:53.80,Dialogue,,0,0,0,,{\be2}Um...
+Dialogue: 0,0:20:54.29,0:20:55.02,Dialogue,,0,0,0,,{\be2}Princess.
+Dialogue: 0,0:20:55.02,0:20:55.61,Dialogue,,0,0,0,,{\be2}Yes?
+Dialogue: 0,0:20:56.00,0:20:59.17,Dialogue,,0,0,0,,{\be2}You're going to where Lord Munto is now, right?
+Dialogue: 0,0:21:01.23,0:21:01.68,Dialogue,,0,0,0,,{\be2}Yes.
+Dialogue: 0,0:21:02.81,0:21:10.84,Dialogue,,0,0,0,,{\be2}Because we're useless, Lord Munto has been shouldering the fate of this world ever since he was small.
+Dialogue: 0,0:21:10.84,0:21:15.09,Dialogue,,0,0,0,,{\be2}Even though he has an unyielding spirit, he has never shown his weak side.
+Dialogue: 0,0:21:15.09,0:21:18.69,Dialogue,,0,0,0,,{\be2}However, Lord Munto cannot hold up this world by himself.
+Dialogue: 0,0:21:19.29,0:21:23.70,Dialogue,,0,0,0,,{\be2}Princesses, please help Lord Munto.
+Dialogue: 0,0:21:28.08,0:21:29.16,Dialogue,,0,0,0,,{\be2}Don't worry.
+Dialogue: 0,0:21:31.04,0:21:32.92,Dialogue,,0,0,0,,{\be2}I won't let Munto be alone!
+Dialogue: 0,0:21:35.68,0:21:37.49,Dialogue,,0,0,0,,{\be2}Thank you.
+Dialogue: 0,0:21:40.10,0:21:41.94,Dialogue,,0,0,0,,{\be2}We'll be leaving now.
+Dialogue: 0,0:21:45.97,0:21:47.01,Dialogue,,0,0,0,,{\be2}No way...
+Dialogue: 0,0:22:11.90,0:22:13.50,Dialogue,,0,0,0,,{\be2}Come on, let's go!
+Dialogue: 0,0:24:22.20,0:24:22.96,Dialogue,,0,0,0,,{\be2}It's the final episode.
+Dialogue: 0,0:24:23.20,0:24:24.14,Dialogue,,0,0,0,,{\be2}It is, isn't it?
+Dialogue: 0,0:24:24.38,0:24:25.22,Dialogue,,0,0,0,,{\be2}It was long.
+Dialogue: 0,0:24:25.39,0:24:27.56,Dialogue,,0,0,0,,{\be2}Yeah, thanks for your hard work, Munto.
+Dialogue: 0,0:24:27.62,0:24:29.10,Dialogue,,0,0,0,,{\be2}Oh, yeah...
+Dialogue: 0,0:24:29.57,0:24:31.68,Dialogue,,0,0,0,,{\be2}Yumemi, if it's okay with you{\fscx200}-
+Dialogue: 0,0:24:31.68,0:24:32.58,Dialogue,,0,0,0,,{\be2}No.
+Dialogue: 0,0:24:32.58,0:24:33.44,Dialogue,,0,0,0,,{\be2}I haven't even said anything!
+Dialogue: 0,0:24:34.02,0:24:37.46,Dialogue,,0,0,0,,{\be2}Next episode of The World Reflected in the Eyes of the Girl Looking at the Sky:
+Dialogue: 0,0:24:37.46,0:24:38.46,Dialogue,,0,0,0,,{\be2}Loving.
+Dialogue: 0,0:03:05.60,0:03:09.69,Signs,,0,0,0,,{\pos(1460,834)\fad(1000, 500)\fs96}Unyielding
+Dialogue: 0,0:24:36.30,0:24:40.31,Signs,,0,0,0,,{\pos(960,752)\fad(500,0)\fs96}Loving
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,0,1920,157)\pos(380,284)\fs66)\fad(292,0)\c&HFEC91A&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,157,1920,161)\pos(380,284)\fs66)\fad(292,0)\c&HFEC91C&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,161,1920,165)\pos(380,284)\fs66)\fad(292,0)\c&HFECA1F&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,165,1920,169)\pos(380,284)\fs66)\fad(292,0)\c&HFECB23&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,169,1920,173)\pos(380,284)\fs66)\fad(292,0)\c&HFECC27&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,173,1920,177)\pos(380,284)\fs66)\fad(292,0)\c&HFECD2B&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,177,1920,181)\pos(380,284)\fs66)\fad(292,0)\c&HFECE30&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,181,1920,185)\pos(380,284)\fs66)\fad(292,0)\c&HFECF35&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,185,1920,189)\pos(380,284)\fs66)\fad(292,0)\c&HFED03A&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,189,1920,193)\pos(380,284)\fs66)\fad(292,0)\c&HFED240&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,193,1920,197)\pos(380,284)\fs66)\fad(292,0)\c&HFED345&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,197,1920,201)\pos(380,284)\fs66)\fad(292,0)\c&HFED44B&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,201,1920,205)\pos(380,284)\fs66)\fad(292,0)\c&HFED651&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,205,1920,209)\pos(380,284)\fs66)\fad(292,0)\c&HFED757&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,209,1920,213)\pos(380,284)\fs66)\fad(292,0)\c&HFED95D&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,213,1920,217)\pos(380,284)\fs66)\fad(292,0)\c&HFEDA63&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,217,1920,221)\pos(380,284)\fs66)\fad(292,0)\c&HFEDC6A&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,221,1920,225)\pos(380,284)\fs66)\fad(292,0)\c&HFEDE70&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,225,1920,229)\pos(380,284)\fs66)\fad(292,0)\c&HFEDF77&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,229,1920,233)\pos(380,284)\fs66)\fad(292,0)\c&HFEE17E&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,233,1920,237)\pos(380,284)\fs66)\fad(292,0)\c&HFEE385&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,237,1920,241)\pos(380,284)\fs66)\fad(292,0)\c&HFEE48C&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,241,1920,245)\pos(380,284)\fs66)\fad(292,0)\c&HFEE693&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,245,1920,249)\pos(380,284)\fs66)\fad(292,0)\c&HFEE89A&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,249,1920,253)\pos(380,284)\fs66)\fad(292,0)\c&HFEEAA2&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,253,1920,257)\pos(380,284)\fs66)\fad(292,0)\c&HFEEBA9&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,257,1920,261)\pos(380,284)\fs66)\fad(292,0)\c&HFEEDB1&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,261,1920,265)\pos(380,284)\fs66)\fad(292,0)\c&HFEEFB8&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,265,1920,269)\pos(380,284)\fs66)\fad(292,0)\c&HFEF1C0&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,269,1920,273)\pos(380,284)\fs66)\fad(292,0)\c&HFEF3C8&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,273,1920,277)\pos(380,284)\fs66)\fad(292,0)\c&HFEF5CF&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,277,1920,281)\pos(380,284)\fs66)\fad(292,0)\c&HFEF7D7&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,281,1920,285)\pos(380,284)\fs66)\fad(292,0)\c&HFEF9DF&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:10.93,0:00:14.43,Sign Opening,,0,0,0,,{\clip(0,285,1920,1080)\pos(380,284)\fs66)\fad(292,0)\c&HFFFBE8&}The World Reflected in the\NEyes of the Girl Looking at the Sky
+Dialogue: 0,0:00:07.26,0:00:13.22,OP Romanji,,0,0,0,,{\fad(458,0)\be6}miagete inori sae mo
+Dialogue: 0,0:00:13.22,0:00:16.60,OP Romanji,,0,0,0,,{\be6}kodoku wo tsutsumu
+Dialogue: 0,0:00:16.60,0:00:20.48,OP Romanji,,0,0,0,,{\be6}mezameru youni
+Dialogue: 0,0:00:20.48,0:00:26.78,OP Romanji,,0,0,0,,{\be6}tsutaetai koto shinjitai koto
+Dialogue: 0,0:00:26.78,0:00:33.78,OP Romanji,,0,0,0,,{\be6}futatsu no taiyou kokoro wo utsusu
+Dialogue: 0,0:00:33.78,0:00:37.20,OP Romanji,,0,0,0,,{\be6}sono te wo toreba kitto
+Dialogue: 0,0:00:37.20,0:00:40.50,OP Romanji,,0,0,0,,{\be6}nanika ga kawaru kara
+Dialogue: 0,0:00:40.50,0:00:46.80,OP Romanji,,0,0,0,,{\be6}sabita tsubasa wo sutete yokou
+Dialogue: 0,0:00:46.80,0:00:49.97,OP Romanji,,0,0,0,,{\be6}ima kaze wi naru
+Dialogue: 0,0:00:49.97,0:00:53.97,OP Romanji,,0,0,0,,{\be6}toki wo kage wo yume wo oikoshi nagara
+Dialogue: 0,0:00:53.97,0:00:56.60,OP Romanji,,0,0,0,,{\be6}hikari sasu
+Dialogue: 0,0:00:56.60,0:01:02.73,OP Romanji,,0,0,0,,{\be6}fukaku aoku tsuyoku mune ni kagayaitara
+Dialogue: 0,0:01:02.73,0:01:13.70,OP Romanji,,0,0,0,,{\be6}hirogaru kono sora ni egaite
+Dialogue: 0,0:00:07.26,0:00:13.22,OP English,,0,0,0,,{\fad(458,0)\be6}Even if I look up at the sky and pray
+Dialogue: 0,0:00:13.22,0:00:16.60,OP English,,0,0,0,,{\be6}Loneliness seems to fill my eyes
+Dialogue: 0,0:00:16.60,0:00:20.48,OP English,,0,0,0,,{\be6}And awaken me
+Dialogue: 0,0:00:20.48,0:00:26.78,OP English,,0,0,0,,{\be6}The things I want to tell you and the things I want to believe
+Dialogue: 0,0:00:26.78,0:00:33.78,OP English,,0,0,0,,{\be6}Are like two suns projecting upon my heart
+Dialogue: 0,0:00:33.78,0:00:37.20,OP English,,0,0,0,,{\be6}If we reach out our hands
+Dialogue: 0,0:00:37.20,0:00:40.50,OP English,,0,0,0,,{\be6}Something is bound to change
+Dialogue: 0,0:00:40.50,0:00:46.80,OP English,,0,0,0,,{\be6}Let's cast aside our rusty wings and fly
+Dialogue: 0,0:00:46.80,0:00:49.97,OP English,,0,0,0,,{\be6}Now we've become the wind
+Dialogue: 0,0:00:49.97,0:00:53.97,OP English,,0,0,0,,{\be6}As we pass through time, shadows, and dreams
+Dialogue: 0,0:00:53.97,0:00:56.60,OP English,,0,0,0,,{\be6}The light shines
+Dialogue: 0,0:00:56.60,0:01:02.73,OP English,,0,0,0,,{\be6}And illuminates our hearts with the deep, penetrating blue
+Dialogue: 0,0:01:02.73,0:01:13.70,OP English,,0,0,0,,{\be6}Of this vast sky it has painted
+Dialogue: 0,0:23:02.46,0:23:08.47,ED Romanji,,0,0,0,,{\be6}kono sora no kanata he to
+Dialogue: 0,0:23:08.47,0:23:14.43,ED Romanji,,0,0,0,,{\be6}hitori omoi haseru
+Dialogue: 0,0:23:14.43,0:23:26.45,ED Romanji,,0,0,0,,{\be6}dokoka ni wa kimi to mita keshiki ga aru kara
+Dialogue: 0,0:23:26.45,0:23:32.45,ED Romanji,,0,0,0,,{\be6}kanashimi mo tsubasa ni shite
+Dialogue: 0,0:23:32.45,0:23:38.46,ED Romanji,,0,0,0,,{\be6}yume wa habataku
+Dialogue: 0,0:23:38.46,0:23:44.30,ED Romanji,,0,0,0,,{\be6}kimi ga sazukete kureta mono wa
+Dialogue: 0,0:23:44.30,0:23:49.93,ED Romanji,,0,0,0,,{\be6}shinjiru to iu chikara
+Dialogue: 0,0:23:49.93,0:23:56.18,ED Romanji,,0,0,0,,{\be6}nagai yami ni terasu e
+Dialogue: 0,0:23:56.18,0:24:02.15,ED Romanji,,0,0,0,,{\be6}mayowazu ni arukidaseru
+Dialogue: 0,0:24:02.15,0:24:08.57,ED Romanji,,0,0,0,,{\be6\fad(0,500)}mata deaeru sono toki he
+Dialogue: 0,0:23:02.46,0:23:08.47,ED English,,0,0,0,,{\be6}I look at the faraway sky alone
+Dialogue: 0,0:23:08.47,0:23:14.43,ED English,,0,0,0,,{\be6}My feelings are floating away
+Dialogue: 0,0:23:14.43,0:23:26.45,ED English,,0,0,0,,{\be6}Because the scenery we viewed together is at that place
+Dialogue: 0,0:23:26.45,0:23:32.45,ED English,,0,0,0,,{\be6}The sadness also becomes wings
+Dialogue: 0,0:23:32.45,0:23:38.46,ED English,,0,0,0,,{\be6}And my dreams take off
+Dialogue: 0,0:23:38.46,0:23:44.30,ED English,,0,0,0,,{\be6}The power you granted me
+Dialogue: 0,0:23:44.30,0:23:49.93,ED English,,0,0,0,,{\be6}Is something called trust
+Dialogue: 0,0:23:49.93,0:23:56.18,ED English,,0,0,0,,{\be6}The picture that illuminates in the long darkness
+Dialogue: 0,0:23:56.18,0:24:02.15,ED English,,0,0,0,,{\be6}Is guiding me towards
+Dialogue: 0,0:24:02.15,0:24:08.57,ED English,,0,0,0,,{\be6\fad(0,500)}The time when we're able to meet again
+
