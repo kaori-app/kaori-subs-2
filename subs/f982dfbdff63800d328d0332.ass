@@ -1,0 +1,288 @@
+[Script Info]
+Title: SubsWhen
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,0,2,225,225,100,1
+Style: Signs,Gandhi Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,0,2,45,45,45,1
+Style: OP,Gandhi Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,0,7,150,150,45,1
+Style: ED,Gandhi Sans,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,0,8,50,50,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:51.73,0:01:55.68,Signs,,0,0,0,,{\an7\bord0\pos(1920,1080)\p1\c&HFFFFFF}m -1920 -1080 l 1920 -1080 1920 1080 -1920 1080
+Dialogue: 0,0:01:51.73,0:01:55.68,Signs,,0,0,0,,{\fs125}Episode 5{\fs65}\N\N\N\NThis is a work of fiction. Any resemblance to\Nactual persons or events is entirely coincidental.\N\N\NThe hair colors depicted in this work\Nare for the purpose of character variation.\NMinors are advised not to copy or imitate them.\N\N\N
+Dialogue: 0,0:08:07.64,0:08:10.15,Signs,,0,0,0,,{\an8}Zhuguang Table Tennis Club
+Dialogue: 0,0:09:19.47,0:09:21.23,Signs,,0,0,0,,{\an8}"The new school table tennis team\Nis aiming for championship!"
+Dialogue: 0,0:10:59.06,0:11:00.57,Signs,,0,0,0,,{\an8}Zhuguang Table Tennis Club
+Dialogue: 0,0:11:26.18,0:11:29.15,Signs,,0,0,0,,{\an8}Training Application Form
+Dialogue: 0,0:17:38.72,0:17:53.82,Signs,,0,0,0,,{\pos(245,940)}EPISODE\NPREVIEW
+Dialogue: 0,0:00:31.18,0:00:34.11,OP,,0,0,0,,The sun is shining through the window
+Dialogue: 0,0:00:34.14,0:00:36.07,OP,,0,0,0,,We blossom in the light
+Dialogue: 0,0:00:36.43,0:00:38.53,OP,,0,0,0,,The rhythm of the ping pongs
+Dialogue: 0,0:00:38.56,0:00:40.15,OP,,0,0,0,,Makes our hearts beat
+Dialogue: 0,0:00:40.18,0:00:43.03,OP,,0,0,0,,As we race toward the future
+Dialogue: 0,0:00:43.31,0:00:44.57,OP,,0,0,0,,Clutching the racket
+Dialogue: 0,0:00:44.60,0:00:46.11,OP,,0,0,0,,Shoot a curveball
+Dialogue: 0,0:00:46.14,0:00:48.23,OP,,0,0,0,,It spins like a white lightning
+Dialogue: 0,0:00:48.43,0:00:50.40,OP,,0,0,0,,We've just reached the end
+Dialogue: 0,0:00:50.72,0:00:55.07,OP,,0,0,0,,Turns out it's the start of another brand new day
+Dialogue: 0,0:00:55.47,0:00:58.19,OP,,0,0,0,,Sometimes we may feel alone in the dark
+Dialogue: 0,0:00:58.22,0:01:01.15,OP,,0,0,0,,And lose sight of our dreams ahead
+Dialogue: 0,0:01:01.47,0:01:04.15,OP,,0,0,0,,I hear a voice that's cheering for us
+Dialogue: 0,0:01:04.18,0:01:07.32,OP,,0,0,0,,It pushes me to go on
+Dialogue: 0,0:01:07.60,0:01:08.28,OP,,0,0,0,,Let it shine
+Dialogue: 0,0:01:08.31,0:01:10.57,OP,,0,0,0,,Press on and seize the moment
+Dialogue: 0,0:01:10.60,0:01:11.32,OP,,0,0,0,,Let it shine
+Dialogue: 0,0:01:11.35,0:01:13.48,OP,,0,0,0,,Hang tight and never give in
+Dialogue: 0,0:01:13.51,0:01:16.53,OP,,0,0,0,,Holding our breath as the ball crosses the net
+Dialogue: 0,0:01:16.56,0:01:18.07,OP,,0,0,0,,They cheer like thunder
+Dialogue: 0,0:01:18.10,0:01:19.61,OP,,0,0,0,,You hear it, right?
+Dialogue: 0,0:01:19.64,0:01:20.44,OP,,0,0,0,,Let it shine
+Dialogue: 0,0:01:20.47,0:01:22.65,OP,,0,0,0,,Ignite the flame in our hearts
+Dialogue: 0,0:01:22.68,0:01:25.69,OP,,0,0,0,,Together we'll get over the hurdles
+Dialogue: 0,0:01:25.72,0:01:28.61,OP,,0,0,0,,The fire within turns into lightning
+Dialogue: 0,0:01:28.64,0:01:31.61,OP,,0,0,0,,It lights up the way
+Dialogue: 0,0:01:31.85,0:01:34.65,OP,,0,0,0,,Sometimes we may find ourselves lost in the dark
+Dialogue: 0,0:01:34.68,0:01:37.82,OP,,0,0,0,,And lose sight of our dreams ahead
+Dialogue: 0,0:01:37.85,0:01:40.40,OP,,0,0,0,,No obstacles can ever stop us
+Dialogue: 0,0:01:40.43,0:01:45.23,OP,,0,0,0,,We'll embrace the light before us
+Dialogue: 0,0:02:03.76,0:02:06.65,Default,,0,0,0,,Are you interested in our table tennis classes?
+Dialogue: 0,0:02:06.89,0:02:07.90,Default,,0,0,0,,It's not far at all.
+Dialogue: 0,0:02:08.06,0:02:12.23,Default,,0,0,0,,We offer one-on-one training with free trials.\NSign up now to get a 30% discount.
+Dialogue: 0,0:02:12.35,0:02:15.36,Default,,0,0,0,,Our coaches were all provincial athletes.
+Dialogue: 0,0:02:23.14,0:02:24.61,Default,,0,0,0,,You can try it out for free.
+Dialogue: 0,0:02:25.81,0:02:27.90,Default,,0,0,0,,That's unnecessary.\NShe's on the school team.
+Dialogue: 0,0:02:29.81,0:02:31.48,Default,,0,0,0,,Oh, I see.
+Dialogue: 0,0:02:33.76,0:02:34.15,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:02:38.01,0:02:40.07,Default,,0,0,0,,Do you wanna give it a try instead?
+Dialogue: 0,0:02:40.81,0:02:42.07,Default,,0,0,0,,Our coaches are all pros!
+Dialogue: 0,0:02:49.47,0:02:53.07,Default,,0,0,0,,Please review what you got wrong. We'll go over them next time.
+Dialogue: 0,0:02:55.81,0:02:57.90,Default,,0,0,0,,This quiz was so difficult.
+Dialogue: 0,0:02:58.06,0:02:59.53,Default,,0,0,0,,Yeah, I can't pass.
+Dialogue: 0,0:03:00.18,0:03:02.48,Default,,0,0,0,,Come on! Let's head for training!
+Dialogue: 0,0:03:09.93,0:03:12.48,Default,,0,0,0,,Can you coach me on my forehand today?
+Dialogue: 0,0:03:13.26,0:03:13.69,Default,,0,0,0,,Sure.
+Dialogue: 0,0:03:16.26,0:03:18.23,Default,,0,0,0,,Do you think they can win something?
+Dialogue: 0,0:03:19.64,0:03:20.53,Default,,0,0,0,,With only Zhang Ruoyi?
+Dialogue: 0,0:03:21.68,0:03:23.36,Default,,0,0,0,,Our dear Lu already knew the answer.
+Dialogue: 0,0:03:23.81,0:03:24.90,Default,,0,0,0,,No shot.
+Dialogue: 0,0:03:26.85,0:03:28.23,Default,,0,0,0,,All right, I'll be going now.
+Dialogue: 0,0:03:28.72,0:03:29.94,Default,,0,0,0,,I have biology class.
+Dialogue: 0,0:03:45.89,0:03:49.53,Default,,0,0,0,,{\i1}Zhang Ruoyi is a strong defensive player.
+Dialogue: 0,0:03:50.10,0:03:53.53,Default,,0,0,0,,{\i1}But she lacks the confidence to go on the offensive.
+Dialogue: 0,0:03:55.56,0:03:58.65,Default,,0,0,0,,{\i1}She's under a lot of stress\Nas the sister of a national athlete.
+Dialogue: 0,0:03:59.89,0:04:01.82,Default,,0,0,0,,{\i1}Ding Xiao is a freestyle player.
+Dialogue: 0,0:04:02.64,0:04:05.36,Default,,0,0,0,,{\i1}But her performance is really unstable.
+Dialogue: 0,0:04:06.89,0:04:09.03,Default,,0,0,0,,{\i1}As for the others...
+Dialogue: 0,0:04:14.26,0:04:16.73,Default,,0,0,0,,{\i1}There's still hope for our little theorist.
+Dialogue: 0,0:04:19.93,0:04:20.82,Default,,0,0,0,,This is rough.
+Dialogue: 0,0:04:21.10,0:04:21.82,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:04:24.01,0:04:26.03,Default,,0,0,0,,We have a friendly with Linshi next month.
+Dialogue: 0,0:04:27.06,0:04:30.57,Default,,0,0,0,,But with how we're doing\Nright now, it's not looking good.
+Dialogue: 0,0:04:32.31,0:04:33.69,Default,,0,0,0,,Hot, hot, hot!
+Dialogue: 0,0:04:35.35,0:04:36.73,Default,,0,0,0,,What? Linshi?!
+Dialogue: 0,0:04:36.85,0:04:39.40,Default,,0,0,0,,You're joking, right?\NWe're up against Linshi?
+Dialogue: 0,0:04:41.85,0:04:44.11,Default,,0,0,0,,Wait, haven't I told you about it?
+Dialogue: 0,0:04:44.35,0:04:45.36,Default,,0,0,0,,You said nothing!
+Dialogue: 0,0:04:45.39,0:04:47.53,Default,,0,0,0,,Is that Linjiang Experimental High School?
+Dialogue: 0,0:04:49.76,0:04:52.15,Default,,0,0,0,,Huh, you don't know about Linshi?
+Dialogue: 0,0:04:55.39,0:04:57.82,Default,,0,0,0,,Known to be a strong team in our city,
+Dialogue: 0,0:04:58.10,0:05:00.98,Default,,0,0,0,,they're the best in their district, and always in the city's top 3.
+Dialogue: 0,0:05:01.39,0:05:05.61,Default,,0,0,0,,Their training is super tough, and they have several renowned players.
+Dialogue: 0,0:05:06.14,0:05:10.44,Default,,0,0,0,,Wh-Why are we up against\Nsuch a strong opponent?!
+Dialogue: 0,0:05:10.76,0:05:13.40,Default,,0,0,0,,Wow, you sure know a lot!
+Dialogue: 0,0:05:13.51,0:05:15.19,Default,,0,0,0,,Stop trying to deflect.
+Dialogue: 0,0:05:17.56,0:05:20.07,Default,,0,0,0,,I mean we've got strong players too.
+Dialogue: 0,0:05:24.72,0:05:28.57,Default,,0,0,0,,But we simply don't have enough.
+Dialogue: 0,0:05:29.47,0:05:32.53,Default,,0,0,0,,If only we can get ten more of them...
+Dialogue: 0,0:05:33.64,0:05:35.15,Default,,0,0,0,,Maybe I'm being too greedy.
+Dialogue: 0,0:05:35.97,0:05:37.61,Default,,0,0,0,,Just one more is fine.
+Dialogue: 0,0:05:43.51,0:05:46.98,Default,,0,0,0,,Coach, if you're pitting us\Nagainst Linshi this early on,
+Dialogue: 0,0:05:47.43,0:05:49.15,Default,,0,0,0,,I fear that their confidence may
+Dialogue: 0,0:05:49.97,0:05:50.65,Default,,0,0,0,,go poof.
+Dialogue: 0,0:05:54.72,0:05:56.07,Default,,0,0,0,,Listen closely.
+Dialogue: 0,0:05:56.26,0:05:58.19,Default,,0,0,0,,It's true that we're new to the scene.
+Dialogue: 0,0:05:59.14,0:06:01.78,Default,,0,0,0,,But at the same time,\Nour possibilities are endless.
+Dialogue: 0,0:06:02.18,0:06:04.61,Default,,0,0,0,,Our battle with Linshi is just the first step.
+Dialogue: 0,0:06:05.43,0:06:06.82,Default,,0,0,0,,I fully expect us to be
+Dialogue: 0,0:06:08.35,0:06:09.86,Default,,0,0,0,,the team champion of our city!
+Dialogue: 0,0:06:11.60,0:06:12.90,Default,,0,0,0,,Wh-What did he say?!
+Dialogue: 0,0:06:12.93,0:06:14.94,Default,,0,0,0,,Team champion?!
+Dialogue: 0,0:06:15.18,0:06:17.65,Default,,0,0,0,,Is he serious? There's no way!
+Dialogue: 0,0:06:18.51,0:06:20.11,Default,,0,0,0,,Is it {\i1}that{\i0} hard?
+Dialogue: 0,0:06:20.14,0:06:20.82,Default,,0,0,0,,It's doable.
+Dialogue: 0,0:06:24.10,0:06:25.65,Default,,0,0,0,,Just think about the cash prize!
+Dialogue: 0,0:06:27.18,0:06:29.07,Default,,0,0,0,,They're thinking that far ahead?!
+Dialogue: 0,0:06:30.18,0:06:32.44,Default,,0,0,0,,The reward isn't much.
+Dialogue: 0,0:06:33.26,0:06:36.44,Default,,0,0,0,,Probably enough for us to\Ngo barbecue around ten times.
+Dialogue: 0,0:06:37.18,0:06:38.07,Default,,0,0,0,,At full price.
+Dialogue: 0,0:06:38.10,0:06:40.36,Default,,0,0,0,,Awesome! We gotta win!
+Dialogue: 0,0:06:43.06,0:06:46.65,Default,,0,0,0,,We could refill our stock of tea leaves.
+Dialogue: 0,0:06:47.10,0:06:47.82,Default,,0,0,0,,We gotta win!
+Dialogue: 0,0:06:48.81,0:06:52.03,Default,,0,0,0,,We could also buy a new serving machine.
+Dialogue: 0,0:06:52.76,0:06:54.73,Default,,0,0,0,,Th-Then we gotta win!
+Dialogue: 0,0:06:54.89,0:06:57.32,Default,,0,0,0,,I wonder which brand has the best value!
+Dialogue: 0,0:06:55.89,0:07:01.94,Default,,0,0,0,,{\an8\pos(960,80)}Barbecue! Barbecue!
+Dialogue: 0,0:07:01.18,0:07:03.73,Default,,0,0,0,,That's good to hear.\NLet's continue our practice.
+Dialogue: 0,0:07:05.85,0:07:08.07,Default,,0,0,0,,We'll end it today. You're free to go.
+Dialogue: 0,0:07:08.18,0:07:08.98,Default,,0,0,0,,Got it!
+Dialogue: 0,0:07:09.01,0:07:10.19,Default,,0,0,0,,Gotta claim my table!
+Dialogue: 0,0:07:12.01,0:07:13.53,Default,,0,0,0,,We'll go now. Bye-bye!
+Dialogue: 0,0:07:17.31,0:07:19.44,Default,,0,0,0,,Li Xintong, are you free this Sunday?
+Dialogue: 0,0:07:20.18,0:07:22.03,Default,,0,0,0,,Yes, do you need something?
+Dialogue: 0,0:07:24.35,0:07:27.19,Default,,0,0,0,,Having received our subsidies,\Nwe can get uniforms now.
+Dialogue: 0,0:07:27.76,0:07:29.19,Default,,0,0,0,,You seem to know a lot about it.
+Dialogue: 0,0:07:30.14,0:07:32.28,Default,,0,0,0,,Count me in! Count me in!
+Dialogue: 0,0:07:32.93,0:07:36.07,Default,,0,0,0,,Meet me at 2 pm tomorrow at \NEntrance C of Longxiangqiao Station.
+Dialogue: 0,0:07:37.31,0:07:41.78,Default,,0,0,0,,Fashionable and breathable! That's the key!\NBoth pants and skirts could be nice!
+Dialogue: 0,0:07:41.93,0:07:42.57,Default,,0,0,0,,Oh, and—
+Dialogue: 0,0:07:42.60,0:07:43.65,Default,,0,0,0,,Hey, Ruoyi!
+Dialogue: 0,0:07:44.18,0:07:45.86,Default,,0,0,0,,You can join us too if you're free!
+Dialogue: 0,0:07:47.85,0:07:48.44,Default,,0,0,0,,Ruoyi?
+Dialogue: 0,0:07:50.56,0:07:51.57,Default,,0,0,0,,What's the matter?
+Dialogue: 0,0:07:52.56,0:07:53.73,Default,,0,0,0,,Oh, it's nothing.
+Dialogue: 0,0:07:54.72,0:07:56.03,Default,,0,0,0,,Coach wants more players.
+Dialogue: 0,0:07:56.97,0:07:58.19,Default,,0,0,0,,So, I'm thinking about...
+Dialogue: 0,0:07:59.31,0:08:01.98,Default,,0,0,0,,Oh, do you mean...
+Dialogue: 0,0:08:03.18,0:08:03.86,Default,,0,0,0,,... {\i1}her{\i0}?
+Dialogue: 0,0:08:22.31,0:08:23.53,Default,,0,0,0,,The trial ends here.
+Dialogue: 0,0:08:24.81,0:08:27.73,Default,,0,0,0,,You should pay more attention to those bad habits.
+Dialogue: 0,0:08:28.85,0:08:30.94,Default,,0,0,0,,But, you're a great player for your age.
+Dialogue: 0,0:08:31.81,0:08:34.36,Default,,0,0,0,,Going pro could get you\Nbonus points at school.
+Dialogue: 0,0:08:36.81,0:08:39.82,Default,,0,0,0,,Thanks, I do well at school,\Nso I don't need them.
+Dialogue: 0,0:08:42.56,0:08:43.15,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:08:44.31,0:08:46.69,Default,,0,0,0,,This can be a hobby if\Nit's something you enjoy.
+Dialogue: 0,0:08:47.47,0:08:49.07,Default,,0,0,0,,You're welcome to visit again.
+Dialogue: 0,0:08:56.47,0:08:57.48,Default,,0,0,0,,{\i1}Something I enjoy.
+Dialogue: 0,0:09:05.64,0:09:07.03,Default,,0,0,0,,The culprit is {\i1}you{\i0}!
+Dialogue: 0,0:09:07.85,0:09:10.69,Default,,0,0,0,,Be honest with yourself\Nand face your true feelings!
+Dialogue: 0,0:09:10.85,0:09:12.57,Default,,0,0,0,,Don't make the same mistakes again!
+Dialogue: 0,0:09:28.51,0:09:29.86,Default,,0,0,0,,{\an8\pos(960,80)}Interstellar.
+Dialogue: 0,0:09:30.97,0:09:32.19,Default,,0,0,0,,{\an8\pos(960,80)}Gravity.
+Dialogue: 0,0:09:33.39,0:09:34.69,Default,,0,0,0,,{\an8\pos(960,80)}Contact.
+Dialogue: 0,0:09:35.56,0:09:36.61,Default,,0,0,0,,{\an8\pos(960,80)}Table tennis.
+Dialogue: 0,0:09:38.14,0:09:39.19,Default,,0,0,0,,{\an8\pos(960,80)}Table tennis.
+Dialogue: 0,0:09:40.47,0:09:44.65,Default,,0,0,0,,{\an8\pos(960,80)}I am fond of table tennis.
+Dialogue: 0,0:09:48.31,0:09:50.57,Default,,0,0,0,,I didn't say that simply\Nbecause I'm your coach.
+Dialogue: 0,0:09:51.18,0:09:55.03,Default,,0,0,0,,I honestly think it'd be a pity\Nif you just stop playing.
+Dialogue: 0,0:10:05.81,0:10:07.57,Default,,0,0,0,,They want to be the team champion?
+Dialogue: 0,0:10:07.97,0:10:09.03,Default,,0,0,0,,In their dreams!
+Dialogue: 0,0:10:17.35,0:10:19.11,Default,,0,0,0,,"Are you free? Up for a match?"
+Dialogue: 0,0:10:22.97,0:10:24.94,Default,,0,0,0,,"Wait, are you studying right now?"
+Dialogue: 0,0:10:25.22,0:10:26.40,Default,,0,0,0,,"Are you? No way!"
+Dialogue: 0,0:10:26.85,0:10:28.94,Default,,0,0,0,,"Guess you really are an honor student!"
+Dialogue: 0,0:10:42.01,0:10:45.44,Default,,0,0,0,,"Let's meet at 2 pm tomorrow at Entrance C of Longxiangqiao Station."
+Dialogue: 0,0:11:01.01,0:11:03.78,Default,,0,0,0,,{\i1}Didn't she say she doesn't play anymore?
+Dialogue: 0,0:11:32.47,0:11:33.48,Default,,0,0,0,,{\i1}Maybe I should...
+Dialogue: 0,0:11:34.47,0:11:35.19,Default,,0,0,0,,{\i1}Forget it.
+Dialogue: 0,0:11:38.76,0:11:39.86,Default,,0,0,0,,Zhang Ruoyi?!
+Dialogue: 0,0:11:40.43,0:11:42.11,Default,,0,0,0,,Are you training here?
+Dialogue: 0,0:11:44.60,0:11:46.53,Default,,0,0,0,,Th-That's none of your business!
+Dialogue: 0,0:11:46.81,0:11:48.03,Default,,0,0,0,,Are you stalking me?!
+Dialogue: 0,0:11:48.31,0:11:48.94,Default,,0,0,0,,I'm not.
+Dialogue: 0,0:11:49.31,0:11:52.07,Default,,0,0,0,,If you really want to play,\Nwhy not join the school team?
+Dialogue: 0,0:11:56.06,0:11:56.86,Default,,0,0,0,,Not feeling it.
+Dialogue: 0,0:12:00.47,0:12:01.28,Default,,0,0,0,,What the heck?!
+Dialogue: 0,0:12:01.31,0:12:02.19,Default,,0,0,0,,Howdy!
+Dialogue: 0,0:12:04.51,0:12:06.03,Default,,0,0,0,,Lulu!
+Dialogue: 0,0:12:08.51,0:12:09.11,Default,,0,0,0,,Your friend?
+Dialogue: 0,0:12:10.97,0:12:12.94,Default,,0,0,0,,I've had enough! I'm leaving!
+Dialogue: 0,0:12:17.39,0:12:18.65,Default,,0,0,0,,Wait for me, Lulu!
+Dialogue: 0,0:12:21.93,0:12:24.28,Default,,0,0,0,,I came all the way here for you!
+Dialogue: 0,0:12:24.31,0:12:26.36,Default,,0,0,0,,Did you forget about me?
+Dialogue: 0,0:12:26.39,0:12:28.69,Default,,0,0,0,,Let go! Who are you?!
+Dialogue: 0,0:12:28.72,0:12:30.40,Default,,0,0,0,,It's me! I'm Long Shao!
+Dialogue: 0,0:12:30.43,0:12:33.57,Default,,0,0,0,,Does our friendship from\Nkindergarten mean nothing to you?
+Dialogue: 0,0:12:33.76,0:12:37.40,Default,,0,0,0,,I'm {\i1}so{\i0} sad right now!
+Dialogue: 0,0:12:38.76,0:12:39.98,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:12:43.97,0:12:45.11,Default,,0,0,0,,Let's talk somewhere else.
+Dialogue: 0,0:12:45.64,0:12:46.78,Default,,0,0,0,,So you {\i1}do{\i0} remember.
+Dialogue: 0,0:12:47.01,0:12:49.78,Default,,0,0,0,,I didn't expect you to\Ntake lessons in table tennis.
+Dialogue: 0,0:12:49.81,0:12:52.48,Default,,0,0,0,,You're still the hard-working girl I knew!
+Dialogue: 0,0:12:56.76,0:12:57.32,Default,,0,0,0,,{\i1}Crap.
+Dialogue: 0,0:13:03.56,0:13:06.69,Default,,0,0,0,,Perhaps Ruoyi got lost again.
+Dialogue: 0,0:13:13.22,0:13:15.78,Default,,0,0,0,,Ding Xiao, I heard you've made\Nyour name around here.
+Dialogue: 0,0:13:16.47,0:13:19.53,Default,,0,0,0,,I'm not {\i1}that{\i0} famous.\NI'm just your average gal.
+Dialogue: 0,0:13:19.93,0:13:23.32,Default,,0,0,0,,Old Zhao, Aunt Wang and Grandpa Liu are the real pros.
+Dialogue: 0,0:13:29.43,0:13:30.48,Default,,0,0,0,,Isn't that Wang Lu?
+Dialogue: 0,0:13:35.76,0:13:38.28,Default,,0,0,0,,{\i1}What is she doing here?\NThe plot thickens.
+Dialogue: 0,0:13:41.89,0:13:43.40,Default,,0,0,0,,I've seen that tall girl before.
+Dialogue: 0,0:13:43.97,0:13:44.94,Default,,0,0,0,,She's from Linshi.
+Dialogue: 0,0:13:46.47,0:13:47.73,Default,,0,0,0,,You sure know a lot.
+Dialogue: 0,0:13:48.10,0:13:51.32,Default,,0,0,0,,Li Xintong has told us about her.\NWe have a friendly after all.
+Dialogue: 0,0:13:52.64,0:13:54.57,Default,,0,0,0,,Why are they with Wang Lu?
+Dialogue: 0,0:14:00.35,0:14:00.82,Default,,0,0,0,,Ningning!
+Dialogue: 0,0:14:01.39,0:14:02.28,Default,,0,0,0,,I got her here!
+Dialogue: 0,0:14:02.76,0:14:05.57,Default,,0,0,0,,Nice to meet you.\NI'm Chen Ningning from Linshi.
+Dialogue: 0,0:14:07.60,0:14:08.07,Default,,0,0,0,,Wang Lu.
+Dialogue: 0,0:14:09.06,0:14:09.53,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:09.89,0:14:11.90,Default,,0,0,0,,You're not Zhang Ruoyi?
+Dialogue: 0,0:14:12.72,0:14:13.44,Default,,0,0,0,,Who's that?
+Dialogue: 0,0:14:17.56,0:14:21.28,Default,,0,0,0,,Coach said that Qiming has got\Nan incredible table tennis player.
+Dialogue: 0,0:14:21.60,0:14:23.61,Default,,0,0,0,,You've told me Wang Lu is a strong player.
+Dialogue: 0,0:14:24.10,0:14:26.07,Default,,0,0,0,,Yup! She's right here!
+Dialogue: 0,0:14:26.72,0:14:28.40,Default,,0,0,0,,Even Wang Lu has lost to her.
+Dialogue: 0,0:14:28.89,0:14:29.86,Default,,0,0,0,,Hasn't she told you?
+Dialogue: 0,0:14:32.39,0:14:33.73,Default,,0,0,0,,Her sister is a national player.
+Dialogue: 0,0:14:35.85,0:14:37.82,Default,,0,0,0,,Don't make fools out of yourselves.
+Dialogue: 0,0:14:38.56,0:14:38.82,Default,,0,0,0,,Bye.
+Dialogue: 0,0:14:40.01,0:14:41.28,Default,,0,0,0,,Don't throw idioms at us!
+Dialogue: 0,0:14:41.93,0:14:43.32,Default,,0,0,0,,Tell her to come here!
+Dialogue: 0,0:14:44.01,0:14:44.53,Default,,0,0,0,,I can't.
+Dialogue: 0,0:14:46.89,0:14:47.94,Default,,0,0,0,,She's your teammate!
+Dialogue: 0,0:14:48.72,0:14:51.40,Default,,0,0,0,,Just tell her we'd like to get some advice from her.
+Dialogue: 0,0:14:54.43,0:14:56.23,Default,,0,0,0,,Don't tell me you're not on the team.
+Dialogue: 0,0:14:57.43,0:15:00.23,Default,,0,0,0,,Are you not interested,\Nor are you scared?
+Dialogue: 0,0:15:00.76,0:15:02.40,Default,,0,0,0,,You were like this at the trials.
+Dialogue: 0,0:15:04.10,0:15:05.07,Default,,0,0,0,,That's right, Wang Lu!
+Dialogue: 0,0:15:05.51,0:15:06.78,Default,,0,0,0,,Why don't you join our team?
+Dialogue: 0,0:15:09.56,0:15:10.28,Default,,0,0,0,,Ding Xiao?
+Dialogue: 0,0:15:17.72,0:15:18.69,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:15:19.18,0:15:20.32,Default,,0,0,0,,I've been listening.
+Dialogue: 0,0:15:20.56,0:15:22.03,Default,,0,0,0,,You're looking for a fight.
+Dialogue: 0,0:15:22.60,0:15:24.36,Default,,0,0,0,,A fight with Zhang Ruoyi, that is.
+Dialogue: 0,0:15:24.93,0:15:26.48,Default,,0,0,0,,You have to go through me first!
+Dialogue: 0,0:15:26.97,0:15:28.82,Default,,0,0,0,,Mind your own business, pigtails!
+Dialogue: 0,0:15:29.14,0:15:29.90,Default,,0,0,0,,Are you sure?
+Dialogue: 0,0:15:33.35,0:15:35.57,Default,,0,0,0,,We only play doubles here.
+Dialogue: 0,0:15:37.43,0:15:38.69,Default,,0,0,0,,Fine with me!
+Dialogue: 0,0:15:38.72,0:15:40.57,Default,,0,0,0,,Wang Lu, let's go!
+Dialogue: 0,0:15:49.64,0:15:50.28,Default,,0,0,0,,How's this?
+Dialogue: 0,0:15:51.64,0:15:52.32,Default,,0,0,0,,Finally!
+Dialogue: 0,0:15:52.43,0:15:53.40,Default,,0,0,0,,Sorry about that.
+Dialogue: 0,0:15:53.81,0:15:54.78,Default,,0,0,0,,I got held up.
+Dialogue: 0,0:16:01.26,0:16:04.44,Default,,0,0,0,,"These chumps wanna know how they hold up against Zhang Ruoyi!"
+Dialogue: 0,0:16:05.68,0:16:08.07,Default,,0,0,0,,"Help! Ding Xiao is beefing with Linshi!"
+Dialogue: 0,0:16:08.71,0:16:10.07,Default,,0,0,0,,"Zhang Ruoyi is who they want!"
+Dialogue: 0,0:16:12.22,0:16:13.23,Default,,0,0,0,,Isn't that Wang Lu?
+Dialogue: 0,0:17:39.22,0:17:41.53,Default,,0,0,0,,If you really want to play,\Nwhy not join the school team?
+Dialogue: 0,0:17:41.64,0:17:42.82,Default,,0,0,0,,I don't want to lose again.
+Dialogue: 0,0:17:43.43,0:17:45.57,Default,,0,0,0,,They're just warming up.
+Dialogue: 0,0:17:45.89,0:17:46.44,Default,,0,0,0,,Lulu!
+Dialogue: 0,0:17:46.47,0:17:48.69,Default,,0,0,0,,Do you remember how\Nyou'd cry when I beat you?
+Dialogue: 0,0:17:49.18,0:17:50.40,Default,,0,0,0,,It's not over yet.
+Dialogue: 0,0:17:51.76,0:17:53.44,Default,,0,0,0,,This game hasn't been decided yet!
+Dialogue: 0,0:16:20.64,0:16:24.48,ED,,0,0,0,,All alone, I'm haunted by what it could've been
+Dialogue: 0,0:16:24.51,0:16:27.78,ED,,0,0,0,,Off and on, I simply can't help but wonder
+Dialogue: 0,0:16:27.81,0:16:34.65,ED,,0,0,0,,Whether we are born to persevere
+Dialogue: 0,0:16:36.01,0:16:39.69,ED,,0,0,0,,More and more, no longer am I afraid to fall
+Dialogue: 0,0:16:39.72,0:16:42.86,ED,,0,0,0,,With you all, our passion has grown into
+Dialogue: 0,0:16:42.89,0:16:49.57,ED,,0,0,0,,An inseparable part of our bond
+Dialogue: 0,0:16:49.60,0:16:52.40,ED,,0,0,0,,The turmoil in my heart
+Dialogue: 0,0:16:52.43,0:16:56.36,ED,,0,0,0,,I'll cast it to the sky
+Dialogue: 0,0:16:56.39,0:16:58.53,ED,,0,0,0,,As my tears shimmer
+Dialogue: 0,0:16:58.56,0:17:04.32,ED,,0,0,0,,I'm striving to be more than good enough
+Dialogue: 0,0:17:04.35,0:17:08.15,ED,,0,0,0,,Never give up, I'll be with you
+Dialogue: 0,0:17:08.18,0:17:13.82,ED,,0,0,0,,We'll overcome all the hardships without yielding to pain
+Dialogue: 0,0:17:13.85,0:17:16.82,ED,,0,0,0,,Our love will hold us close
+Dialogue: 0,0:17:17.51,0:17:24.44,ED,,0,0,0,,It's a dream as pure as snow
+
