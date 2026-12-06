@@ -1,0 +1,406 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: New,Tahoma,16,&H0028F7FF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,1,2,10,10,10,1
+Style: Caption-5,Arial,27,&H00A7CAFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4.0,1.0,2,20,20,20,1
+Style: Caption-18,Arial,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.98,0:00:12.28,New,,0,0,0,,I'm here, no matter when, I'm thinking...
+Dialogue: 0,0:00:04.98,0:00:12.28,New,,0,0,0,,{\an8}Watashi ga iru donna toki mo itsumo omotteru...
+Dialogue: 0,0:00:14.65,0:00:17.55,New,,0,0,0,,If I step forward while carrying a smile
+Dialogue: 0,0:00:14.65,0:00:17.55,New,,0,0,0,,{\an8}Egao daite fumi daseba
+Dialogue: 0,0:00:17.86,0:00:20.80,New,,0,0,0,,The dream will come closer
+Dialogue: 0,0:00:17.86,0:00:20.80,New,,0,0,0,,{\an8}Yume wa motto chikaku naru
+Dialogue: 0,0:00:21.08,0:00:25.89,New,,0,0,0,,No matter what wish, I will protect it
+Dialogue: 0,0:00:21.08,0:00:25.89,New,,0,0,0,,{\an8}Donna negai mo mamotte agetai
+Dialogue: 0,0:00:26.30,0:00:32.85,New,,0,0,0,,Under the night sky, in the Moon's Magic
+Dialogue: 0,0:00:26.30,0:00:32.85,New,,0,0,0,,{\an8}Yozora ni nobotta tsuki no mahou de
+Dialogue: 0,0:00:34.24,0:00:45.23,New,,0,0,0,,If I see your smile, my heart will be cheerful
+Dialogue: 0,0:00:34.24,0:00:45.23,New,,0,0,0,,{\an8}Anata ga waraeba kokoro ga hazumi dasuwa
+Dialogue: 0,0:00:47.05,0:00:55.82,New,,0,0,0,,At times of sorrow, "Get better"
+Dialogue: 0,0:00:47.05,0:00:55.82,New,,0,0,0,,{\an8}Kanashii toki ni wa itsudemo genki
+Dialogue: 0,0:00:55.91,0:00:57.41,New,,0,0,0,,I'll keep on supporting you
+Dialogue: 0,0:00:55.91,0:00:57.41,New,,0,0,0,,{\an8}Todokeru kara
+Dialogue: 0,0:00:59.38,0:01:06.63,New,,0,0,0,,I'm here, no matter when, thinking...
+Dialogue: 0,0:00:59.38,0:01:06.63,New,,0,0,0,,{\an8}Watashi ga iru donna toki mo itsumo omotteru...
+Dialogue: 0,0:01:09.07,0:01:12.07,New,,0,0,0,,Believing in your smile, I move forward
+Dialogue: 0,0:01:09.07,0:01:12.07,New,,0,0,0,,{\an8}Egao shinji tobikomeba
+Dialogue: 0,0:01:12.28,0:01:15.23,New,,0,0,0,,The dream will surely become reality
+Dialogue: 0,0:01:12.28,0:01:15.23,New,,0,0,0,,{\an8}Yume wa kitto karauhazu
+Dialogue: 0,0:01:15.47,0:01:20.29,New,,0,0,0,,No matter what wish, I will protect it
+Dialogue: 0,0:01:15.47,0:01:20.29,New,,0,0,0,,{\an8}Donna omoi mo mamotte agetai
+Dialogue: 0,0:01:20.66,0:01:28.01,New,,0,0,0,,Under the night sky, in the Moon's Magic
+Dialogue: 0,0:01:20.66,0:01:28.01,New,,0,0,0,,{\an8}Yozora ni ukanda tsuki no mahou de
+Dialogue: 0,0:01:36.41,0:01:37.72,New,,0,0,0,,I'm probably...
+Dialogue: 0,0:01:38.47,0:01:42.55,New,,0,0,0,,Troubled by something that for some\Nreason only I don't know about...
+Dialogue: 0,0:01:43.01,0:01:46.30,New,,0,0,0,,Please don't push, there's still a lot left...
+Dialogue: 0,0:01:46.68,0:01:47.51,New,,0,0,0,,Here you go.
+Dialogue: 0,0:01:47.76,0:01:50.22,New,,0,0,0,,Somehow, I've been dreaming about it...
+Dialogue: 0,0:01:50.30,0:01:50.86,New,,0,0,0,,Shao!
+Dialogue: 0,0:01:52.39,0:01:53.18,New,,0,0,0,,What are you doing?
+Dialogue: 0,0:01:53.60,0:01:54.34,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:01:55.01,0:01:57.55,New,,0,0,0,,I'm getting the melon bun, is that ok with you?
+Dialogue: 0,0:01:57.68,0:01:59.55,New,,0,0,0,,Umm, I'll go buy it.
+Dialogue: 0,0:02:00.18,0:02:02.26,New,,0,0,0,,Tasuke, what are you doing!? They're gonna be all gone!
+Dialogue: 0,0:02:03.05,0:02:04.00,New,,0,0,0,,Gotta hurry!
+Dialogue: 0,0:02:06.30,0:02:07.30,New,,0,0,0,,I wonder why...
+Dialogue: 0,0:02:13.55,0:02:15.05,New,,0,0,0,,Let me take care of this-deshi!
+Dialogue: 0,0:02:15.26,0:02:16.43,New,,0,0,0,,Yes, that will be 130 yen.
+Dialogue: 0,0:02:17.55,0:02:18.80,New,,0,0,0,,That's 250 yen.
+Dialogue: 0,0:02:19.64,0:02:20.55,New,,0,0,0,,10 melon buns over here!
+Dialogue: 0,0:02:20.74,0:02:21.93,New,,0,0,0,,10 melon buns over here!
+Dialogue: 0,0:02:24.55,0:02:26.34,New,,0,0,0,,For Ruuan-sensei!
+Dialogue: 0,0:02:26.89,0:02:28.43,New,,0,0,0,,Give me 2 too! 2!
+Dialogue: 0,0:02:31.22,0:02:32.68,New,,0,0,0,,Rishu-san, it's pretty dangerous.
+Dialogue: 0,0:02:33.51,0:02:35.09,New,,0,0,0,,Please sit here for a while.
+Dialogue: 0,0:02:35.89,0:02:38.09,New,,0,0,0,,Yes yes, sorry to keep you all waiting.
+Dialogue: 0,0:02:39.10,0:02:42.84,New,,0,0,0,,Yes? Jam bun right? That'll be 160 yen.
+Dialogue: 0,0:02:43.06,0:02:43.71,New,,0,0,0,,Shao-shama...
+Dialogue: 0,0:02:46.01,0:02:46.97,New,,0,0,0,,Shao-shama?
+Dialogue: 0,0:02:49.80,0:02:50.89,New,,0,0,0,,What is it...?
+Dialogue: 0,0:02:52.58,0:02:55.97,New,,0,0,0,,What is my relationship with Tasuke-sama?
+Dialogue: 0,0:02:56.22,0:03:02.43,New,,0,0,0,,{\an8}Still unknown feelings
+Dialogue: 0,0:02:56.22,0:03:02.43,New,,0,0,0,,{\an5\fs13}Mada Shiranai Kimochi
+Dialogue: 0,0:03:07.55,0:03:08.14,New,,0,0,0,,Umm...
+Dialogue: 0,0:03:09.10,0:03:11.68,New,,0,0,0,,Tasuke-sama, you're carrying a lot, isn't it heavy?
+Dialogue: 0,0:03:12.43,0:03:15.34,New,,0,0,0,,It is heavy, but I am a guy, so it's fine.
+Dialogue: 0,0:03:16.80,0:03:18.72,New,,0,0,0,,Err, I'll carry this one!
+Dialogue: 0,0:03:19.26,0:03:20.18,New,,0,0,0,,I said it's fine...
+Dialogue: 0,0:03:20.55,0:03:25.80,New,,0,0,0,,But... If don't carry it, it's weird...
+Dialogue: 0,0:03:29.39,0:03:32.71,New,,0,0,0,,Because... I'm a Shugogetten.
+Dialogue: 0,0:04:11.42,0:04:13.10,New,,0,0,0,,Shao-shama, Shao-shama!
+Dialogue: 0,0:04:13.26,0:04:15.20,New,,0,0,0,,You are cutting the potatoes too small!
+Dialogue: 0,0:04:18.39,0:04:22.55,New,,0,0,0,,Rishu, if you stand too close to the water, you'll get wet.
+Dialogue: 0,0:04:30.18,0:04:32.04,New,,0,0,0,,Huh? Morning.
+Dialogue: 0,0:04:34.64,0:04:37.51,New,,0,0,0,,Where are you going so early on a Sunday?
+Dialogue: 0,0:04:40.76,0:04:42.22,New,,0,0,0,,Ha? Izumo?
+Dialogue: 0,0:04:46.68,0:04:48.68,New,,0,0,0,,We're going-deshi!
+Dialogue: 0,0:04:54.80,0:04:58.30,New,,0,0,0,,I won't mess up today... Because I can't mess up again.
+Dialogue: 0,0:04:54.80,0:04:58.30,New,,0,0,0,,{\an8\fs11}Note: She's referring to cutting the potatoes too small yesterday, so she can't mess up cutting the apples this time.
+Dialogue: 0,0:05:02.35,0:05:07.59,New,,0,0,0,,Morning, Shao. Rishu and Kenen went somewhere just now...
+Dialogue: 0,0:05:15.76,0:05:17.72,New,,0,0,0,,Good morning...
+Dialogue: 0,0:05:19.10,0:05:20.14,New,,0,0,0,,S-Shao?
+Dialogue: 0,0:05:24.43,0:05:29.55,New,,0,0,0,,I wonder if Ruuan-san has woken up yet... I peeled too many apples...
+Dialogue: 0,0:05:31.43,0:05:35.18,New,,0,0,0,,I wonder. It's Sunday so she might not wake up until afternoon.
+Dialogue: 0,0:05:35.97,0:05:37.55,New,,0,0,0,,T-That's right...
+Dialogue: 0,0:05:39.05,0:05:40.31,New,,0,0,0,,Ah, by the way,
+Dialogue: 0,0:05:40.51,0:05:42.89,New,,0,0,0,,are Rishu and Kenen going to lzumo's place again today?
+Dialogue: 0,0:05:43.05,0:05:46.01,New,,0,0,0,,Ah... Yes...
+Dialogue: 0,0:05:46.47,0:05:48.80,New,,0,0,0,,It seems like they've been going there these last few weeks...
+Dialogue: 0,0:05:49.23,0:05:50.47,New,,0,0,0,,Ah, yes!
+Dialogue: 0,0:05:53.64,0:05:57.34,New,,0,0,0,,Then I'll be going to lzumo's place.
+Dialogue: 0,0:06:01.85,0:06:04.64,New,,0,0,0,,Umm, he's always been looking after Rishu and Kenen,
+Dialogue: 0,0:06:04.89,0:06:06.39,New,,0,0,0,,so I'm going to pick them up and say thanks.
+Dialogue: 0,0:06:08.85,0:06:11.43,New,,0,0,0,,Umm, sorry, I'll be back soon.
+Dialogue: 0,0:06:11.80,0:06:13.01,New,,0,0,0,,If you're going, I'll go too...
+Dialogue: 0,0:06:17.39,0:06:18.89,New,,0,0,0,,I-I'll be fine!
+Dialogue: 0,0:06:31.80,0:06:36.30,New,,0,0,0,,Ah, that's right. I've got some strawberry\Nmanjuu my mom made,
+Dialogue: 0,0:06:31.80,0:06:36.30,New,,0,0,0,,{\an8\fs11}Note: Manjuu is a steam yeast bun with filling.
+Dialogue: 0,0:06:36.51,0:06:38.43,New,,0,0,0,,can you give it to Shao-san for me later?
+Dialogue: 0,0:06:40.43,0:06:41.05,New,,0,0,0,,Rishu-san?
+Dialogue: 0,0:06:41.86,0:06:42.98,New,,0,0,0,,That's right-deshi!
+Dialogue: 0,0:07:02.47,0:07:07.34,New,,0,0,0,,Rishu-san, are you ok? It's alright,\Nlet me take care of the sweeping.
+Dialogue: 0,0:07:09.20,0:07:12.71,New,,0,0,0,,Please wait here for me, I'll be done soon.
+Dialogue: 0,0:07:15.18,0:07:15.84,New,,0,0,0,,Okay?
+Dialogue: 0,0:07:21.89,0:07:22.84,New,,0,0,0,,Well then...
+Dialogue: 0,0:07:26.05,0:07:28.09,New,,0,0,0,,I-isn't that Shao-san?
+Dialogue: 0,0:07:31.72,0:07:32.64,New,,0,0,0,,Did you come here by yourself?
+Dialogue: 0,0:07:33.05,0:07:37.22,New,,0,0,0,,Yes... I was worried if they were interfering with your work,
+Dialogue: 0,0:07:37.47,0:07:38.55,New,,0,0,0,,so I came to pick them up.
+Dialogue: 0,0:07:38.55,0:07:41.09,New,,0,0,0,,No, it's fine, that's...
+Dialogue: 0,0:07:42.55,0:07:46.39,New,,0,0,0,,Rishu, you see Izumo-san everyday at school right?
+Dialogue: 0,0:07:47.01,0:07:49.80,New,,0,0,0,,So let's go home today, ok?
+Dialogue: 0,0:07:55.68,0:08:00.18,New,,0,0,0,,Ah, that's right. If it's ok with you, please have this.
+Dialogue: 0,0:08:00.76,0:08:02.47,New,,0,0,0,,Ah, it smells good.
+Dialogue: 0,0:08:03.10,0:08:04.05,New,,0,0,0,,Apples I see.
+Dialogue: 0,0:08:04.80,0:08:06.97,New,,0,0,0,,I peeled too many...
+Dialogue: 0,0:08:07.47,0:08:09.45,New,,0,0,0,,Thank you very much, I'll take them.
+Dialogue: 0,0:08:09.93,0:08:12.94,New,,0,0,0,,Then sorry for disturbing you. I'll be going now.
+Dialogue: 0,0:08:17.80,0:08:18.55,New,,0,0,0,,Good bye!
+Dialogue: 0,0:08:18.89,0:08:19.43,New,,0,0,0,,Good bye.
+Dialogue: 0,0:08:20.60,0:08:24.68,New,,0,0,0,,Didn't I forget something... Ah! Shao-san!\NThe strawberry manjuu!
+Dialogue: 0,0:08:36.39,0:08:37.64,New,,0,0,0,,What's wrong Kenen?
+Dialogue: 0,0:08:38.30,0:08:39.47,New,,0,0,0,,Shao-shama...
+Dialogue: 0,0:08:40.43,0:08:43.18,New,,0,0,0,,Rishu isn't very useful, am I?
+Dialogue: 0,0:08:43.64,0:08:44.30,New,,0,0,0,,Why do you say that?
+Dialogue: 0,0:08:45.01,0:08:48.09,New,,0,0,0,,Rishu wants to help Izumo-san,
+Dialogue: 0,0:08:48.43,0:08:52.68,New,,0,0,0,,but he just kept saying, "it's fine"\Nand wouldn't let me do anything.
+Dialogue: 0,0:08:53.80,0:09:01.18,New,,0,0,0,,{\fs15}And... Rishu's a bit lonely because Shao-shama\Nhasn't talked with her for a while...
+Dialogue: 0,0:09:05.30,0:09:08.64,New,,0,0,0,,Kenen, is it ok if we go back to Izumo-san's place?
+Dialogue: 0,0:09:12.30,0:09:14.14,New,,0,0,0,,K-Kenen, what's wrong?
+Dialogue: 0,0:09:21.14,0:09:22.01,New,,0,0,0,,Hey, Kiryuu...
+Dialogue: 0,0:09:23.26,0:09:28.01,New,,0,0,0,,Sorry for asking all of a sudden, but how\Nlong does the duty of a spirit last?
+Dialogue: 0,0:09:28.97,0:09:29.93,New,,0,0,0,,What do you mean?
+Dialogue: 0,0:09:30.51,0:09:33.89,New,,0,0,0,,Spirits should at least have their own feelings too right? So...
+Dialogue: 0,0:09:34.85,0:09:39.69,New,,0,0,0,,I was wondering how much of a burden does their duty has?
+Dialogue: 0,0:09:41.85,0:09:42.34,New,,0,0,0,,Everything.
+Dialogue: 0,0:09:44.10,0:09:45.43,New,,0,0,0,,Did something happen?
+Dialogue: 0,0:09:47.55,0:09:48.76,New,,0,0,0,,Not really...
+Dialogue: 0,0:09:49.72,0:09:52.43,New,,0,0,0,,I was just wondering why...
+Dialogue: 0,0:09:53.51,0:09:56.05,New,,0,0,0,,We all live our lives like that.
+Dialogue: 0,0:10:03.47,0:10:06.43,New,,0,0,0,,Here here, please try some too Shao-san.
+Dialogue: 0,0:10:06.97,0:10:10.09,New,,0,0,0,,My mom said she made it really well today.
+Dialogue: 0,0:10:13.05,0:10:14.30,New,,0,0,0,,Thank you very much.
+Dialogue: 0,0:10:14.64,0:10:18.05,New,,0,0,0,,There's enough here for souvenirs,\Nplease take some back if you like.
+Dialogue: 0,0:10:18.14,0:10:18.51,New,,0,0,0,,Umm...
+Dialogue: 0,0:10:18.93,0:10:19.30,New,,0,0,0,,Yes?
+Dialogue: 0,0:10:20.43,0:10:21.26,New,,0,0,0,,What's wrong?
+Dialogue: 0,0:10:23.93,0:10:26.64,New,,0,0,0,,I've always had something to ask of you, but...
+Dialogue: 0,0:10:26.85,0:10:27.31,New,,0,0,0,,Yes?
+Dialogue: 0,0:10:27.51,0:10:27.97,New,,0,0,0,,Umm...
+Dialogue: 0,0:10:28.85,0:10:32.09,New,,0,0,0,,Rishu seems like she always wanted to help you.
+Dialogue: 0,0:10:32.47,0:10:34.72,New,,0,0,0,,Probably because you've always taken care of her,
+Dialogue: 0,0:10:35.22,0:10:40.76,New,,0,0,0,,and let her eat these delicious snacks, so, umm, she wants to re-pay you.
+Dialogue: 0,0:10:41.60,0:10:43.55,New,,0,0,0,,Re-paying me...
+Dialogue: 0,0:10:44.05,0:10:48.80,New,,0,0,0,,Even if it's something really simple, could you let her help you?
+Dialogue: 0,0:10:49.55,0:10:54.89,New,,0,0,0,,Rishu has been rather down recently and after talking with her just now,
+Dialogue: 0,0:10:54.89,0:10:57.14,New,,0,0,0,,I felt like that might be why...
+Dialogue: 0,0:11:00.55,0:11:03.80,New,,0,0,0,,I knew that this is trouble for you, but I\Nstlll thought it is still better to ask you.
+Dialogue: 0,0:11:05.43,0:11:08.64,New,,0,0,0,,When you want to do something for someone,
+Dialogue: 0,0:11:09.18,0:11:12.05,New,,0,0,0,,is having a reason that important?
+Dialogue: 0,0:11:15.14,0:11:20.18,New,,0,0,0,,For example, Rishu-san and I are not just connected by the offering of snacks.
+Dialogue: 0,0:11:20.39,0:11:25.72,New,,0,0,0,,And for her, I don't think that is the reason why she wants to help me out.
+Dialogue: 0,0:11:26.30,0:11:27.01,New,,0,0,0,,What do you think?
+Dialogue: 0,0:11:28.72,0:11:34.80,New,,0,0,0,,I only offer them snacks because\NI think they'll be happy if I did.
+Dialogue: 0,0:11:35.35,0:11:38.05,New,,0,0,0,,It's not that I want to thank them.
+Dialogue: 0,0:11:41.18,0:11:44.39,New,,0,0,0,,Taking that aside, don't you think it's\Nreally more of a problem with you?
+Dialogue: 0,0:11:45.60,0:11:50.80,New,,0,0,0,,From what I can see, it's you who is\Nfeeling down instead of Rishu-san.
+Dialogue: 0,0:11:55.05,0:11:58.65,New,,0,0,0,,Th-That's... that's not true.
+Dialogue: 0,0:11:58.76,0:12:01.09,New,,0,0,0,,That's... not true?
+Dialogue: 0,0:12:02.23,0:12:04.84,New,,0,0,0,,Well, that's not really important.
+Dialogue: 0,0:12:06.85,0:12:10.76,New,,0,0,0,,But for Rishu-san to come to me, is it probably...
+Dialogue: 0,0:12:11.97,0:12:15.01,New,,0,0,0,,Because she doesn't want to see you feeling down?
+Dialogue: 0,0:12:15.68,0:12:19.47,New,,0,0,0,,You should talk more about yourself, to Rishu-san...
+Dialogue: 0,0:12:19.85,0:12:21.64,New,,0,0,0,,Yes, and to me.
+Dialogue: 0,0:12:22.89,0:12:25.39,New,,0,0,0,,If you got problems, it's ok to talk about it with others.
+Dialogue: 0,0:12:26.60,0:12:29.51,New,,0,0,0,,I-Izumo-san, thank you very much!
+Dialogue: 0,0:12:30.14,0:12:32.84,New,,0,0,0,,A-And... Thanks for the meal!
+Dialogue: 0,0:12:34.14,0:12:35.43,New,,0,0,0,,Err, Shao-san...
+Dialogue: 0,0:12:41.26,0:12:43.34,New,,0,0,0,,Shao-san, the strawberry manjuu...!
+Dialogue: 0,0:12:44.97,0:12:46.47,New,,0,0,0,,I guess I was too late.
+Dialogue: 0,0:12:50.47,0:12:51.39,New,,0,0,0,,Here you go...
+Dialogue: 0,0:12:56.54,0:12:57.90,New,,0,0,0,,{\an4}Kin no Tsuki
+Dialogue: 0,0:12:58.35,0:13:00.00,New,,0,0,0,,{\an4}Golden Moon\NKouda Mariko (Shao)
+Dialogue: 0,0:13:03.14,0:13:07.59,New,,0,0,0,,{\an8}nee anata to miteru
+Dialogue: 0,0:13:03.14,0:13:07.59,New,,0,0,0,,You know, when I look at you
+Dialogue: 0,0:13:08.72,0:13:13.22,New,,0,0,0,,{\an8}sora wa ano iro janakute
+Dialogue: 0,0:13:08.72,0:13:13.22,New,,0,0,0,,The color is not like the sky
+Dialogue: 0,0:13:15.93,0:13:26.36,New,,0,0,0,,{\an8}aoku tooku tada hirogaru
+Dialogue: 0,0:13:15.93,0:13:26.36,New,,0,0,0,,{\an8\fs13}It's blue and far away, just stretching out infinitely...
+Dialogue: 0,0:13:24.26,0:13:27.09,New,,0,0,0,,If you got problems, it's okay to talk about it with others.
+Dialogue: 0,0:13:29.46,0:13:30.30,New,,0,0,0,,I...
+Dialogue: 0,0:13:32.01,0:13:34.51,New,,0,0,0,,...really do have something I still don't know about...
+Dialogue: 0,0:13:38.05,0:13:39.09,New,,0,0,0,,Shao-shama...
+Dialogue: 0,0:13:39.93,0:13:44.18,New,,0,0,0,,While I am lost and I pain
+Dialogue: 0,0:13:39.93,0:13:44.18,New,,0,0,0,,{\an8}tomadoi to setsunasa ni
+Dialogue: 0,0:13:46.35,0:13:50.89,New,,0,0,0,,{\an8}kokoni iru wakemotome
+Dialogue: 0,0:13:46.35,0:13:50.89,New,,0,0,0,,I wish for a reason to be here
+Dialogue: 0,0:13:53.01,0:13:58.43,New,,0,0,0,,{\an8}harete temo kumori demo
+Dialogue: 0,0:13:53.01,0:13:58.43,New,,0,0,0,,No matter if the sky is clear or cloudy
+Dialogue: 0,0:13:59.30,0:14:03.26,New,,0,0,0,,My memories always go around in circles
+Dialogue: 0,0:13:59.30,0:14:03.26,New,,0,0,0,,{\an8}itsumo omoi meguru
+Dialogue: 0,0:14:03.60,0:14:11.80,New,,0,0,0,,{\an8}mada shiranai kokoro e
+Dialogue: 0,0:14:03.60,0:14:11.80,New,,0,0,0,,Ending up at the heart still unknown to me
+Dialogue: 0,0:14:15.85,0:14:20.22,New,,0,0,0,,{\an8}nee anata ga kureta
+Dialogue: 0,0:14:15.85,0:14:20.22,New,,0,0,0,,You know, the color I got from you
+Dialogue: 0,0:14:21.43,0:14:26.18,New,,0,0,0,,is a bright blue sky color
+Dialogue: 0,0:14:21.43,0:14:26.18,New,,0,0,0,,{\an8}iro wa aoku hikaru sora
+Dialogue: 0,0:14:28.55,0:14:37.68,New,,0,0,0,,It's refreshing, because it's warm and gentle
+Dialogue: 0,0:14:28.55,0:14:37.68,New,,0,0,0,,{\an8}hare watatte yasashii kara
+Dialogue: 0,0:14:49.68,0:14:50.67,New,,0,0,0,,Shao-chan!
+Dialogue: 0,0:14:51.56,0:14:53.04,New,,0,0,0,,Takashi-san...
+Dialogue: 0,0:14:53.39,0:14:55.18,New,,0,0,0,,Shao-chan, what are you doing?
+Dialogue: 0,0:14:55.43,0:14:58.97,New,,0,0,0,,Ah... Umm... I guess I'm just walking.
+Dialogue: 0,0:14:59.51,0:15:00.68,New,,0,0,0,,That I can tell.
+Dialogue: 0,0:15:03.05,0:15:04.34,New,,0,0,0,,So, wha'cha doing?
+Dialogue: 0,0:15:04.47,0:15:05.30,New,,0,0,0,,Takashi-san...
+Dialogue: 0,0:15:06.05,0:15:06.51,New,,0,0,0,,What?
+Dialogue: 0,0:15:07.64,0:15:11.72,New,,0,0,0,,If I've got problems, is it ok to ask?
+Dialogue: 0,0:15:12.39,0:15:16.55,New,,0,0,0,,Huh? OOOHHH! Of course Shao-chan!
+Dialogue: 0,0:15:16.76,0:15:20.97,New,,0,0,0,,I'm... the kind of guy that lives just for that purpose!
+Dialogue: 0,0:15:23.55,0:15:24.09,New,,0,0,0,,Shao-chan...
+Dialogue: 0,0:15:30.35,0:15:31.34,New,,0,0,0,,Let's go somewhere!
+Dialogue: 0,0:15:32.43,0:15:34.72,New,,0,0,0,,Shao-chan, is there anywhere you want to go?
+Dialogue: 0,0:15:42.68,0:15:45.47,New,,0,0,0,,So this is the place you wanted to go.
+Dialogue: 0,0:15:58.85,0:16:01.93,New,,0,0,0,,Carrots? Are you making carrot miso soup today?
+Dialogue: 0,0:16:03.97,0:16:07.22,New,,0,0,0,,Shao-chan, are you troubled about something?
+Dialogue: 0,0:16:07.30,0:16:09.76,New,,0,0,0,,Y-Yes... Umm...
+Dialogue: 0,0:16:10.26,0:16:10.93,New,,0,0,0,,What is it, Shao-chan?
+Dialogue: 0,0:16:11.35,0:16:14.34,New,,0,0,0,,I'm not sure if it's troubling me or not, but...
+Dialogue: 0,0:16:15.26,0:16:17.97,New,,0,0,0,,But is it really ok to ask others about our problems?
+Dialogue: 0,0:16:21.14,0:16:22.40,New,,0,0,0,,Of course that's ok.
+Dialogue: 0,0:16:25.14,0:16:28.80,New,,0,0,0,,But I am a guy, I guess some things doesn't work...
+Dialogue: 0,0:16:28.80,0:16:29.72,New,,0,0,0,,I'll be going first!
+Dialogue: 0,0:16:30.89,0:16:32.93,New,,0,0,0,,I know, how about Yamanobe?
+Dialogue: 0,0:16:34.10,0:16:36.81,New,,0,0,0,,Yeah, you have a lot of friends right,
+Dialogue: 0,0:16:37.14,0:16:40.22,New,,0,0,0,,so why don't you talk about it with\Nsomeone you want to talk to?
+Dialogue: 0,0:16:42.68,0:16:44.30,New,,0,0,0,,Of course, I'm fine too.
+Dialogue: 0,0:16:49.51,0:16:50.39,New,,0,0,0,,I-I guess...
+Dialogue: 0,0:16:53.97,0:16:55.93,New,,0,0,0,,AAAAHHHHHH!
+Dialogue: 0,0:16:58.30,0:17:01.43,New,,0,0,0,,Nomura-senpai! What's going on!?
+Dialogue: 0,0:17:01.60,0:17:02.76,New,,0,0,0,,K-Kaori-chan?
+Dialogue: 0,0:17:03.01,0:17:05.84,New,,0,0,0,,This is great, I can't believe it!
+Dialogue: 0,0:17:07.10,0:17:08.26,New,,0,0,0,,I'm great ain't I?
+Dialogue: 0,0:17:08.97,0:17:10.05,New,,0,0,0,,Yeah right,
+Dialogue: 0,0:17:10.43,0:17:13.84,New,,0,0,0,,you must've just buffed something not\Nunderstandable like "it's my soul"...
+Dialogue: 0,0:17:14.30,0:17:17.30,New,,0,0,0,,and pulled her along right?
+Dialogue: 0,0:17:18.80,0:17:21.84,New,,0,0,0,,Not understandable... I didn't pull her along!
+Dialogue: 0,0:17:21.93,0:17:25.43,New,,0,0,0,,Boo, you must've just said "let's go\Nsomewhere" on your bike and...
+Dialogue: 0,0:17:25.43,0:17:26.30,New,,0,0,0,,How nice...
+Dialogue: 0,0:17:26.85,0:17:30.64,New,,0,0,0,,Takashi-san and Kaori-san really get along great.
+Dialogue: 0,0:17:31.76,0:17:33.22,New,,0,0,0,,Really... How nice...
+Dialogue: 0,0:17:49.80,0:17:50.93,New,,0,0,0,,Ah, it's raining...
+Dialogue: 0,0:17:52.43,0:17:55.09,New,,0,0,0,,I see, so you went to Izumo's place.
+Dialogue: 0,0:17:55.68,0:17:58.39,New,,0,0,0,,So, what's in that suspicious looking box?
+Dialogue: 0,0:18:02.63,0:18:03.51,New,,0,0,0,,Shouko-san...
+Dialogue: 0,0:18:10.80,0:18:12.31,New,,0,0,0,,This is Shichiri.
+Dialogue: 0,0:18:12.55,0:18:13.89,New,,0,0,0,,Ah, Tasuke-sama.
+Dialogue: 0,0:18:14.14,0:18:14.64,New,,0,0,0,,Shao?
+Dialogue: 0,0:18:15.22,0:18:17.51,New,,0,0,0,,Tasuke-sama... Umm, you see...
+Dialogue: 0,0:18:17.93,0:18:22.93,New,,0,0,0,,I want to go to Shouko-san's place and...\Nis it ok if I come back a bit late?
+Dialogue: 0,0:18:23.30,0:18:25.14,New,,0,0,0,,Ah, of course.
+Dialogue: 0,0:18:25.80,0:18:29.01,New,,0,0,0,,But I haven't made lunch yet...
+Dialogue: 0,0:18:29.30,0:18:33.59,New,,0,0,0,,And it's well into the afternoon already,\Nwhat should I do... s-sorry!
+Dialogue: 0,0:18:33.80,0:18:38.68,New,,0,0,0,,That's ok, everyone's eating those apples you peeled so...
+Dialogue: 0,0:18:41.89,0:18:43.30,New,,0,0,0,,Just... apples?
+Dialogue: 0,0:18:45.72,0:18:48.57,New,,0,0,0,,Sorry! I'm really sorry!
+Dialogue: 0,0:18:48.93,0:18:53.22,New,,0,0,0,,Err, that's not... What I meant...
+Dialogue: 0,0:19:03.55,0:19:07.89,New,,0,0,0,,Shao, you don't have to worry so much about me.
+Dialogue: 0,0:19:08.93,0:19:11.55,New,,0,0,0,,You don't have to apologize like that.
+Dialogue: 0,0:19:14.80,0:19:15.55,New,,0,0,0,,Because...
+Dialogue: 0,0:19:15.93,0:19:19.59,New,,0,0,0,,Taa-sama! If you don't come soon, Ruuan will eat them all!
+Dialogue: 0,0:19:21.14,0:19:24.09,New,,0,0,0,,Umm, well, take care.
+Dialogue: 0,0:19:35.22,0:19:39.05,New,,0,0,0,,Here, open wide, this is the last one...
+Dialogue: 0,0:19:43.01,0:19:47.34,New,,0,0,0,,What's wrong? T-A-S-U-K-E.
+Dialogue: 0,0:19:49.05,0:19:49.64,New,,0,0,0,,Nothing much.
+Dialogue: 0,0:19:52.14,0:19:55.72,New,,0,0,0,,But it's really not "nothing much" right?
+Dialogue: 0,0:20:01.47,0:20:03.30,New,,0,0,0,,Don't be so gloomy!
+Dialogue: 0,0:20:03.85,0:20:06.30,New,,0,0,0,,Hey, T-A-S-U-K-E.
+Dialogue: 0,0:20:07.55,0:20:10.30,New,,0,0,0,,Hey, Tasuke-kun, you don't look good.
+Dialogue: 0,0:20:11.68,0:20:13.39,New,,0,0,0,,Hey, Tasuke.
+Dialogue: 0,0:20:14.13,0:20:15.22,New,,0,0,0,,Shut...!
+Dialogue: 0,0:20:16.55,0:20:19.26,New,,0,0,0,,A troubled Taa-sama is cute but...
+Dialogue: 0,0:20:20.39,0:20:25.01,New,,0,0,0,,But I don't like an immobile Taa-sama.
+Dialogue: 0,0:20:34.74,0:20:35.45,New,,0,0,0,,I...
+Dialogue: 0,0:20:37.89,0:20:38.84,New,,0,0,0,,Don't like it either!
+Dialogue: 0,0:20:56.10,0:20:57.01,New,,0,0,0,,Shouko-san?
+Dialogue: 0,0:20:59.78,0:21:02.72,New,,0,0,0,,What does "thinking too much" mean?
+Dialogue: 0,0:21:04.26,0:21:07.01,New,,0,0,0,,There's a lot of things I don't know about.
+Dialogue: 0,0:21:07.68,0:21:10.72,New,,0,0,0,,Like why does Rishu wants to help Izumo-san...
+Dialogue: 0,0:21:11.35,0:21:14.55,New,,0,0,0,,Why Takashi-san and Kaori-san are the way they are...
+Dialogue: 0,0:21:15.47,0:21:16.30,New,,0,0,0,,Shouko-san...
+Dialogue: 0,0:21:19.55,0:21:24.72,New,,0,0,0,,Am l... am I different with Tasuke-sama?
+Dialogue: 0,0:21:26.72,0:21:29.09,New,,0,0,0,,Err... yeah, you're completely different.
+Dialogue: 0,0:21:32.43,0:21:35.59,New,,0,0,0,,Err... no no, that's not it... that's not it, Shao.
+Dialogue: 0,0:21:38.12,0:21:40.26,New,,0,0,0,,You're talking about your feelings right?
+Dialogue: 0,0:21:42.60,0:21:45.59,New,,0,0,0,,"Feelings"? Probably...
+Dialogue: 0,0:21:50.35,0:21:50.89,New,,0,0,0,,Yes!
+Dialogue: 0,0:21:52.18,0:21:54.09,New,,0,0,0,,Let's eat that.
+Dialogue: 0,0:22:21.97,0:22:23.51,New,,0,0,0,,This is really delicious!
+Dialogue: 0,0:22:24.60,0:22:26.30,New,,0,0,0,,Shao, you not eating it?
+Dialogue: 0,0:22:31.26,0:22:36.46,New,,0,0,0,,You know Shao, "being a Shugogetten means\Nyou must look after your master",
+Dialogue: 0,0:22:36.80,0:22:37.93,New,,0,0,0,,aren't you the only one who thinks that way?
+Dialogue: 0,0:22:38.89,0:22:41.30,New,,0,0,0,,It was Shichiri who said you were "thinking too much", right?
+Dialogue: 0,0:22:43.43,0:22:47.22,New,,0,0,0,,Nomura and Aihara are just fighting as usual,
+Dialogue: 0,0:22:47.51,0:22:52.18,New,,0,0,0,,Not making it too complicated, perhaps Rishu\Nsimply just wants to help Izumo out.
+Dialogue: 0,0:22:52.68,0:22:56.23,New,,0,0,0,,You're a Shugogetten, but Shichiri said\N"you don't need To think too much".
+Dialogue: 0,0:22:58.18,0:22:59.82,New,,0,0,0,,I'm your friend.
+Dialogue: 0,0:23:00.39,0:23:01.09,New,,0,0,0,,Shao?
+Dialogue: 0,0:23:01.30,0:23:02.45,New,,0,0,0,,Y-Yes?
+Dialogue: 0,0:23:03.05,0:23:06.30,New,,0,0,0,,Is it because you can't clearly figure out\Nwhat your relationship with Shichiri is...
+Dialogue: 0,0:23:06.64,0:23:07.33,New,,0,0,0,,...so you can't settle down?
+Dialogue: 0,0:23:13.85,0:23:20.01,New,,0,0,0,,But... If I'm not a Shugogetten, then we can't be together...
+Dialogue: 0,0:23:27.10,0:23:28.09,New,,0,0,0,,Even if...
+Dialogue: 0,0:23:28.97,0:23:30.76,New,,0,0,0,,Even if you weren't a Shugogetten...
+Dialogue: 0,0:23:31.70,0:23:34.39,New,,0,0,0,,Shichiri knows he will still need you.
+Dialogue: 0,0:23:37.11,0:23:40.14,New,,0,0,0,,Even if I was not a Shugogetten...
+Dialogue: 0,0:23:41.01,0:23:42.76,New,,0,0,0,,Tasuke-sama would still need me?
+Dialogue: 0,0:23:44.14,0:23:45.01,New,,0,0,0,,But...
+Dialogue: 0,0:23:46.72,0:23:48.34,New,,0,0,0,,But why?
+Dialogue: 0,0:23:49.18,0:23:51.68,New,,0,0,0,,Why? Even if I'm not a Shugogetten...
+Dialogue: 0,0:23:51.80,0:23:52.64,New,,0,0,0,,Don't worry about it!
+Dialogue: 0,0:23:53.76,0:23:57.44,New,,0,0,0,,Even if you don't worry about it, someday\Nyou will understand more.
+Dialogue: 0,0:23:57.99,0:24:01.47,New,,0,0,0,,Now... Just be happy!
+Dialogue: 0,0:24:02.55,0:24:03.76,New,,0,0,0,,Come on, take a bite.
+Dialogue: 0,0:24:07.18,0:24:08.64,New,,0,0,0,,How is it, Shao?
+Dialogue: 0,0:24:12.39,0:24:13.01,New,,0,0,0,,Delicious...
+Dialogue: 0,0:24:14.43,0:24:16.22,New,,0,0,0,,It's delicious, Shouko-san.
+Dialogue: 0,0:24:33.64,0:24:34.68,New,,0,0,0,,Tasuke-sama!
+Dialogue: 0,0:24:42.05,0:24:44.72,New,,0,0,0,,It's ok for you to stay here tonight, right?
+Dialogue: 0,0:24:46.39,0:24:47.97,New,,0,0,0,,Let's not be in their way.
+Dialogue: 0,0:24:57.84,0:25:01.93,New,,0,0,0,,Ah, they were delicious. We ate all the apples.
+Dialogue: 0,0:25:04.22,0:25:05.24,New,,0,0,0,,I'm sorry!
+Dialogue: 0,0:25:09.89,0:25:15.18,New,,0,0,0,,I also got some snacks from Izumo-san, but\Nwe ate them all at Shouko-san's place.
+Dialogue: 0,0:25:15.86,0:25:16.73,New,,0,0,0,,I'm sor...!
+Dialogue: 0,0:25:21.26,0:25:24.05,New,,0,0,0,,You don't have to apologize like that.
+Dialogue: 0,0:25:26.80,0:25:31.30,New,,0,0,0,,You don't have to follow what I say so carefully...
+Dialogue: 0,0:25:33.35,0:25:36.84,New,,0,0,0,,Maybe you see me as your master, but...
+Dialogue: 0,0:25:37.64,0:25:39.39,New,,0,0,0,,I think of you as...
+Dialogue: 0,0:25:42.51,0:25:44.43,New,,0,0,0,,You think of me as...?
+Dialogue: 0,0:25:53.30,0:25:54.05,New,,0,0,0,,A Baggage!
+Dialogue: 0,0:25:54.51,0:25:55.59,New,,0,0,0,,A Baggage?
+Dialogue: 0,0:25:55.64,0:25:57.26,New,,0,0,0,,Ah, you know when we went shopping,
+Dialogue: 0,0:25:57.51,0:26:00.47,New,,0,0,0,,the stuff was heavy and you asked\Nme if you'd carry it for me right?
+Dialogue: 0,0:26:01.05,0:26:02.36,New,,0,0,0,,Is it bags?
+Dialogue: 0,0:26:15.93,0:26:18.18,New,,0,0,0,,Now... just be happy!
+Dialogue: 0,0:26:18.51,0:26:19.55,New,,0,0,0,,There's a lot of complicated things...
+Dialogue: 0,0:26:20.01,0:26:23.34,New,,0,0,0,,that I don't understand even if I\Nthink over and over about them.
+Dialogue: 0,0:26:23.76,0:26:27.93,New,,0,0,0,,But for me, going shopping with\NTasuke-sama is very important.
+Dialogue: 0,0:26:28.80,0:26:30.34,New,,0,0,0,,That's why I wanted to go with you.
+Dialogue: 0,0:26:31.05,0:26:36.30,New,,0,0,0,,{\fs15}Much more important than my own problems,\Nthat's why, now... just be happy!
+Dialogue: 0,0:26:37.01,0:26:41.30,New,,0,0,0,,It's ok, if I don't think too much right?
+Dialogue: 0,0:26:42.75,0:26:43.59,New,,0,0,0,,Thinking too much?
+Dialogue: 0,0:26:44.01,0:26:48.64,New,,0,0,0,,I'm just like how Rishu wants to help out Izumo-san,
+Dialogue: 0,0:26:49.05,0:26:51.64,New,,0,0,0,,I want to carry bags with Tasuke-sama.
+Dialogue: 0,0:26:52.29,0:26:56.47,New,,0,0,0,,That's right, Tasuke-sama, would you like to go shopping?
+Dialogue: 0,0:26:57.60,0:26:58.47,New,,0,0,0,,Shopping...
+Dialogue: 0,0:27:00.60,0:27:01.39,New,,0,0,0,,Shopping huh?
+Dialogue: 0,0:27:02.10,0:27:03.64,New,,0,0,0,,Yes, it's shopping.
+Dialogue: 0,0:27:08.01,0:27:10.04,New,,0,0,0,,I guess, let's go shopping.
+Dialogue: 0,0:27:14.76,0:27:16.30,New,,0,0,0,,Hey, Shao!
+Dialogue: 0,0:27:21.97,0:27:22.97,New,,0,0,0,,Hurry up Koichirou!
+Dialogue: 0,0:27:25.97,0:27:27.31,New,,0,0,0,,Then I'll have one.
+Dialogue: 0,0:27:27.68,0:27:28.22,New,,0,0,0,,Got'cha.
+Dialogue: 0,0:27:32.59,0:27:37.18,New,,0,0,0,,Please don't push, there's still a lot left... here you go.
+Dialogue: 0,0:27:37.30,0:27:39.54,New,,0,0,0,,Please give me 10 melon buns!
+Dialogue: 0,0:27:40.05,0:27:41.72,New,,0,0,0,,3 for me! 3!
+Dialogue: 0,0:27:43.80,0:27:46.18,New,,0,0,0,,Is it for Ruuan-sensei again?
+Dialogue: 0,0:27:48.85,0:27:52.42,New,,0,0,0,,Rishu-san, would you help me hand out the change?
+Dialogue: 0,0:27:53.32,0:27:54.23,New,,0,0,0,,Yes-deshi!
+Dialogue: 0,0:27:58.01,0:27:58.46,New,,0,0,0,,Here you go-deshi!
+Dialogue: 0,0:28:00.43,0:28:01.30,New,,0,0,0,,Shao-shama!
+Dialogue: 0,0:28:03.68,0:28:05.35,New,,0,0,0,,That's good isn't it, Rishu.
+Dialogue: 0,0:28:06.39,0:28:07.39,New,,0,0,0,,Probably...
+Dialogue: 0,0:28:08.47,0:28:12.05,New,,0,0,0,,I have something very important I don't\Nunderstand in my heart right now.
+Dialogue: 0,0:28:12.97,0:28:16.72,New,,0,0,0,,After talking to a lot of people, I...
+Dialogue: 0,0:28:18.14,0:28:21.22,New,,0,0,0,,Until the time I understand what that important something is,
+Dialogue: 0,0:28:22.14,0:28:25.14,New,,0,0,0,,I will keep it in my heart so that it will not be forgotten.
+Dialogue: 0,0:28:26.66,0:28:28.02,New,,0,0,0,,Until that time comes.
+Dialogue: 0,0:28:51.07,0:28:57.11,New,,0,0,0,,I don't have great wings to reach the skies-deshi.
+Dialogue: 0,0:28:51.07,0:28:57.11,New,,0,0,0,,{\an8}Sora o toberu ookina tsubasa wa nai deshiga
+Dialogue: 0,0:28:58.68,0:29:04.83,New,,0,0,0,,I am only one of the many Hoshigami that serves Shao-sama-deshi
+Dialogue: 0,0:28:58.68,0:29:04.83,New,,0,0,0,,{\an8}Kore demo ripa ni SHAO-sama ni tsukaeru Hoshigami deshi
+Dialogue: 0,0:29:06.73,0:29:12.59,New,,0,0,0,,Why does everyone say they don't need my help-deshi?
+Dialogue: 0,0:29:06.73,0:29:12.59,New,,0,0,0,,{\an8}Nande minna tayorinai toka iu deshi ka
+Dialogue: 0,0:29:14.48,0:29:20.47,New,,0,0,0,,Someone small like me can also do great things-deshi
+Dialogue: 0,0:29:14.48,0:29:20.47,New,,0,0,0,,{\an8}Chiccha kutate yareru koto wa SUGOI n deshi
+Dialogue: 0,0:29:19.93,0:29:22.37,New,,0,0,0,,{\an8}Uketomete
+Dialogue: 0,0:29:21.59,0:29:31.10,New,,0,0,0,,Please don't forget the one always by your side
+Dialogue: 0,0:29:21.59,0:29:31.10,New,,0,0,0,,{\an8}Wasure nai de ite itsu datte sobade
+Dialogue: 0,0:29:31.82,0:29:36.03,New,,0,0,0,,The smiling Rishu
+Dialogue: 0,0:29:31.82,0:29:36.03,New,,0,0,0,,{\an8}Waratte iru Rishu ga
+Dialogue: 0,0:29:37.19,0:29:41.32,New,,0,0,0,,Can you hear it after you clear your ears-deshi?
+Dialogue: 0,0:29:37.19,0:29:41.32,New,,0,0,0,,{\an8}Mimi sumashitara kioeru deshi ka
+Dialogue: 0,0:29:41.41,0:29:47.00,New,,0,0,0,,My message is born from my smile-deshi!
+Dialogue: 0,0:29:41.41,0:29:47.00,New,,0,0,0,,{\an8}MESSEEJI wa egao no TANE deshi yo
+Dialogue: 0,0:29:47.68,0:29:50.12,New,,0,0,0,,Please accept it
+Dialogue: 0,0:29:47.68,0:29:50.12,New,,0,0,0,,{\an8}Uketomete
+

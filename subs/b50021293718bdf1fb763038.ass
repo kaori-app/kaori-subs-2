@@ -1,0 +1,434 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: New,Tahoma,16,&H0028F7FF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,1,2,10,10,10,1
+Style: Caption-5,Arial,27,&H00A7CAFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4.0,1.0,2,20,20,20,1
+Style: Caption-18,Arial,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.98,0:00:12.28,New,,0,0,0,,I'm here, no matter when, I'm thinking...
+Dialogue: 0,0:00:04.98,0:00:12.28,New,,0,0,0,,{\an8}Watashi ga iru donna toki mo itsumo omotteru...
+Dialogue: 0,0:00:14.65,0:00:17.55,New,,0,0,0,,If I step forward while carrying a smile
+Dialogue: 0,0:00:14.65,0:00:17.55,New,,0,0,0,,{\an8}Egao daite fumi daseba
+Dialogue: 0,0:00:17.86,0:00:20.80,New,,0,0,0,,The dream will come closer
+Dialogue: 0,0:00:17.86,0:00:20.80,New,,0,0,0,,{\an8}Yume wa motto chikaku naru
+Dialogue: 0,0:00:21.08,0:00:25.89,New,,0,0,0,,No matter what wish, I will protect it
+Dialogue: 0,0:00:21.08,0:00:25.89,New,,0,0,0,,{\an8}Donna negai mo mamotte agetai
+Dialogue: 0,0:00:26.30,0:00:32.85,New,,0,0,0,,Under the night sky, in the Moon's Magic
+Dialogue: 0,0:00:26.30,0:00:32.85,New,,0,0,0,,{\an8}Yozora ni nobotta tsuki no mahou de
+Dialogue: 0,0:00:34.24,0:00:45.23,New,,0,0,0,,If I see your smile, my heart will be cheerful
+Dialogue: 0,0:00:34.24,0:00:45.23,New,,0,0,0,,{\an8}Anata ga waraeba kokoro ga hazumi dasuwa
+Dialogue: 0,0:00:47.05,0:00:55.82,New,,0,0,0,,At times of sorrow, "Get better"
+Dialogue: 0,0:00:47.05,0:00:55.82,New,,0,0,0,,{\an8}Kanashii toki ni wa itsudemo genki
+Dialogue: 0,0:00:55.91,0:00:57.41,New,,0,0,0,,I'll keep on supporting you
+Dialogue: 0,0:00:55.91,0:00:57.41,New,,0,0,0,,{\an8}Todokeru kara
+Dialogue: 0,0:00:59.38,0:01:06.63,New,,0,0,0,,I'm here, no matter when, thinking...
+Dialogue: 0,0:00:59.38,0:01:06.63,New,,0,0,0,,{\an8}Watashi ga iru donna toki mo itsumo omotteru...
+Dialogue: 0,0:01:09.07,0:01:12.07,New,,0,0,0,,Believing in your smile, I move forward
+Dialogue: 0,0:01:09.07,0:01:12.07,New,,0,0,0,,{\an8}Egao shinji tobikomeba
+Dialogue: 0,0:01:12.28,0:01:15.23,New,,0,0,0,,The dream will surely become reality
+Dialogue: 0,0:01:12.28,0:01:15.23,New,,0,0,0,,{\an8}Yume wa kitto karauhazu
+Dialogue: 0,0:01:15.47,0:01:20.29,New,,0,0,0,,No matter what wish, I will protect it
+Dialogue: 0,0:01:15.47,0:01:20.29,New,,0,0,0,,{\an8}Donna omoi mo mamotte agetai
+Dialogue: 0,0:01:20.66,0:01:28.01,New,,0,0,0,,Under the night sky, in the Moon's Magic
+Dialogue: 0,0:01:20.66,0:01:28.01,New,,0,0,0,,{\an8}Yozora ni ukanda tsuki no mahou de
+Dialogue: 0,0:01:58.83,0:01:59.54,New,,0,0,0,,Rai Rai!
+Dialogue: 0,0:01:58.83,0:02:00.38,New,,0,0,0,,{\an8\fs11}Note: "Rai Rai" literally means "Come Come!"
+Dialogue: 0,0:02:09.43,0:02:13.88,New,,0,0,0,,I think the me of long ago is looking at the me now.
+Dialogue: 0,0:02:15.39,0:02:18.39,New,,0,0,0,,This is such a peaceful place...
+Dialogue: 0,0:02:19.89,0:02:25.83,New,,0,0,0,,It's as if finally finding a rest in the long and harsh journey.
+Dialogue: 0,0:02:27.00,0:02:30.25,New,,0,0,0,,But... there is a day when rest comes to an end...
+Dialogue: 0,0:02:33.22,0:02:40.39,New,,0,0,0,,{\an8}Happiness Forever
+Dialogue: 0,0:02:33.22,0:02:40.39,New,,0,0,0,,{\an5\fs13}Shiawase Itsumademo
+Dialogue: 0,0:02:40.49,0:02:42.91,New,,0,0,0,,{\an3\fs13}Crane Public\NHigh School
+Dialogue: 0,0:02:45.49,0:02:47.67,New,,0,0,0,,It looks exactly like Kiryuu-chan!
+Dialogue: 0,0:02:50.66,0:02:51.65,New,,0,0,0,,Next? What's next?
+Dialogue: 0,0:02:57.35,0:02:59.02,New,,0,0,0,,FUSAA...
+Dialogue: 0,0:02:57.35,0:02:58.27,New,,0,0,0,,{\an8\fs11}Note: This is the "sound word" Izumo makes when flips his hair.
+Dialogue: 0,0:03:01.11,0:03:03.08,New,,0,0,0,,That's exactly the move Izumo-san does!
+Dialogue: 0,0:03:03.48,0:03:05.86,New,,0,0,0,,This is too funny! More! Do it more!
+Dialogue: 0,0:03:08.57,0:03:10.23,New,,0,0,0,,Ah, that's... Aihara right?
+Dialogue: 0,0:03:17.83,0:03:19.02,New,,0,0,0,,Wah! It's Ruuan-sensei!
+Dialogue: 0,0:03:22.16,0:03:23.29,New,,0,0,0,,Hmm, who's this..
+Dialogue: 0,0:03:23.50,0:03:25.58,New,,0,0,0,,I know! It's Takashi-kun!
+Dialogue: 0,0:03:27.74,0:03:31.72,New,,0,0,0,,Yeah! It's exactly Takashi's hotheaded look!
+Dialogue: 0,0:03:32.00,0:03:36.72,New,,0,0,0,,Oh! I see! Kenen! You're really cute!
+Dialogue: 0,0:03:37.72,0:03:41.98,New,,0,0,0,,Yamanobe! Did you just say I'm hotheaded?
+Dialogue: 0,0:03:43.08,0:03:45.06,New,,0,0,0,,Wah! Takashi-kun!
+Dialogue: 0,0:03:46.24,0:03:49.39,New,,0,0,0,,Nomura! Let go! Kenen's suffocating!
+Dialogue: 0,0:03:51.95,0:03:52.60,New,,0,0,0,,Oh no!
+Dialogue: 0,0:03:53.18,0:03:55.84,New,,0,0,0,,What the hell did I do!?
+Dialogue: 0,0:03:56.23,0:03:58.89,New,,0,0,0,,Sorry, Kenen!
+Dialogue: 0,0:03:59.73,0:04:01.09,New,,0,0,0,,Takashi-kun!
+Dialogue: 0,0:04:04.21,0:04:06.46,New,,0,0,0,,S-Sorry Kenen!
+Dialogue: 0,0:04:06.51,0:04:10.00,New,,0,0,0,,That's why I said you're hotheaded...
+Dialogue: 0,0:04:11.97,0:04:16.45,New,,0,0,0,,Tasuke-sama, should we hurry to the gym and practice?
+Dialogue: 0,0:04:16.76,0:04:18.53,New,,0,0,0,,Practice? For what?
+Dialogue: 0,0:04:18.61,0:04:22.79,New,,0,0,0,,PE class in fifth period, there's going to be a hoop shooting test right?
+Dialogue: 0,0:04:23.27,0:04:28.04,New,,0,0,0,,Ah, right... Then let's go change and meet in front of the gym.
+Dialogue: 0,0:04:28.40,0:04:29.04,New,,0,0,0,,Yes!
+Dialogue: 0,0:04:32.26,0:04:36.48,New,,0,0,0,,It's not here... Oh no! I forgot to bring my PE gear!
+Dialogue: 0,0:04:36.87,0:04:40.34,New,,0,0,0,,What should I do... There's not enough time to go and get it now...
+Dialogue: 0,0:04:41.01,0:04:44.10,New,,0,0,0,,Tasuke-sama, should I have Kenen fetch it for you?
+Dialogue: 0,0:04:44.54,0:04:46.17,New,,0,0,0,,Kenen? But...
+Dialogue: 0,0:04:47.61,0:04:51.47,New,,0,0,0,,It's ok-deshi! Rishu will go too-deshi!
+Dialogue: 0,0:04:51.67,0:04:53.26,New,,0,0,0,,Did you just say you'll go too?
+Dialogue: 0,0:04:53.40,0:04:54.32,New,,0,0,0,,Yes-deshi!
+Dialogue: 0,0:04:54.59,0:04:56.67,New,,0,0,0,,It's ok, Tasuke-sama.
+Dialogue: 0,0:04:57.29,0:04:59.72,New,,0,0,0,,Make sure to be back in time for the test.
+Dialogue: 0,0:05:00.33,0:05:01.50,New,,0,0,0,,Yes-deshi!
+Dialogue: 0,0:05:02.21,0:05:04.97,New,,0,0,0,,Kenen-san, let's go -deshi!
+Dialogue: 0,0:05:07.43,0:05:10.11,New,,0,0,0,,We're counting on you, Rishu, Kenen!
+Dialogue: 0,0:05:10.21,0:05:12.73,New,,0,0,0,,You two! Be careful!
+Dialogue: 0,0:05:20.41,0:05:23.38,New,,0,0,0,,In 15 minutes we'll begin the shooting test...
+Dialogue: 0,0:05:23.75,0:05:25.48,New,,0,0,0,,Before that, everyone practice!
+Dialogue: 0,0:05:31.00,0:05:33.34,New,,0,0,0,,Shao, let's practice together.
+Dialogue: 0,0:05:33.83,0:05:34.38,New,,0,0,0,,Ok.
+Dialogue: 0,0:05:35.48,0:05:36.19,New,,0,0,0,,What's wrong?
+Dialogue: 0,0:05:36.97,0:05:38.27,New,,0,0,0,,Shichiri still not here?
+Dialogue: 0,0:05:38.45,0:05:41.93,New,,0,0,0,,Yes... It seems that Kenen and Rishu didn't come back yet..
+Dialogue: 0,0:05:42.48,0:05:45.54,New,,0,0,0,,Don't worry, I think he's just busy changing.
+Dialogue: 0,0:05:46.02,0:05:47.56,New,,0,0,0,,I hope it's just that...
+Dialogue: 0,0:05:50.07,0:05:53.13,New,,0,0,0,,Kid, bend your knees and shoot it out.
+Dialogue: 0,0:05:54.21,0:05:55.32,New,,0,0,0,,L-Like this?
+Dialogue: 0,0:05:57.98,0:06:01.06,New,,0,0,0,,Ah... guess it's no good...
+Dialogue: 0,0:06:01.09,0:06:02.78,New,,0,0,0,,You have to relax your arms more...
+Dialogue: 0,0:06:02.93,0:06:04.62,New,,0,0,0,,Hey, you listening kid?
+Dialogue: 0,0:06:06.43,0:06:08.67,New,,0,0,0,,Kenen and Rishu are pretty late...
+Dialogue: 0,0:06:09.13,0:06:12.37,New,,0,0,0,,Yeah... I wonder what those two are doing.
+Dialogue: 0,0:06:12.89,0:06:14.49,New,,0,0,0,,But they'll be back soon.
+Dialogue: 0,0:06:14.83,0:06:15.75,New,,0,0,0,,I guess...
+Dialogue: 0,0:06:16.30,0:06:18.13,New,,0,0,0,,Ok! Practice! Practice!
+Dialogue: 0,0:06:18.55,0:06:22.85,New,,0,0,0,,Let's see... Bend your knees and relax your arms...
+Dialogue: 0,0:06:23.49,0:06:28.31,New,,0,0,0,,{\fs15}Seems like practicing under Kohon-dono's commands\Nis a pretty good trial for the master.
+Dialogue: 0,0:06:36.45,0:06:37.68,New,,0,0,0,,Not bad, Shao.
+Dialogue: 0,0:06:37.99,0:06:40.28,New,,0,0,0,,Here, Shouko-san's next...
+Dialogue: 0,0:06:52.63,0:06:54.98,New,,0,0,0,,Oh yeah! It's in!
+Dialogue: 0,0:06:56.13,0:06:58.12,New,,0,0,0,,Huh? Shao?
+Dialogue: 0,0:07:03.48,0:07:06.64,New,,0,0,0,,Huh? Isn't that Getten-sama?
+Dialogue: 0,0:07:08.17,0:07:10.11,New,,0,0,0,,Shao! Where're you going?
+Dialogue: 0,0:07:10.96,0:07:11.81,New,,0,0,0,,Shao!
+Dialogue: 0,0:07:17.73,0:07:18.73,New,,0,0,0,,Road accident?
+Dialogue: 0,0:07:19.12,0:07:20.04,New,,0,0,0,,What's going on?
+Dialogue: 0,0:07:20.40,0:07:22.03,New,,0,0,0,,I've never seen this before..
+Dialogue: 0,0:07:22.20,0:07:23.03,New,,0,0,0,,Is it a doll?
+Dialogue: 0,0:07:24.62,0:07:25.68,New,,0,0,0,,What is this?
+Dialogue: 0,0:07:25.71,0:07:27.04,New,,0,0,0,,Looks like a dragon...
+Dialogue: 0,0:07:27.15,0:07:28.38,New,,0,0,0,,Looks hurt but...
+Dialogue: 0,0:07:30.33,0:07:31.04,New,,0,0,0,,What is that?
+Dialogue: 0,0:07:31.58,0:07:32.86,New,,0,0,0,,Is this dangerous?
+Dialogue: 0,0:07:34.89,0:07:36.41,New,,0,0,0,,Kenen! Rishu!
+Dialogue: 0,0:07:38.06,0:07:39.24,New,,0,0,0,,Shao-sama...
+Dialogue: 0,0:07:39.28,0:07:39.93,New,,0,0,0,,Rishu...
+Dialogue: 0,0:07:42.68,0:07:47.72,New,,0,0,0,,Shao-sama... Kenen-san was... Kenen-san was hit by a big car...
+Dialogue: 0,0:07:56.18,0:07:57.55,New,,0,0,0,,Kenen...
+Dialogue: 0,0:07:58.48,0:08:00.85,New,,0,0,0,,Is this her pet?
+Dialogue: 0,0:08:01.07,0:08:03.42,New,,0,0,0,,lsn't it better to call the police?
+Dialogue: 0,0:08:04.12,0:08:04.77,New,,0,0,0,,Excuse me!
+Dialogue: 0,0:08:05.45,0:08:05.99,New,,0,0,0,,Shao!
+Dialogue: 0,0:08:07.00,0:08:07.86,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:08:09.62,0:08:10.31,New,,0,0,0,,Kenen!
+Dialogue: 0,0:08:12.10,0:08:15.37,New,,0,0,0,,Wah! This is serious... are you ok, Kenen?
+Dialogue: 0,0:08:15.74,0:08:17.46,New,,0,0,0,,Kenen! Hang in there!
+Dialogue: 0,0:08:18.94,0:08:19.91,New,,0,0,0,,This is bad...
+Dialogue: 0,0:08:20.96,0:08:22.59,New,,0,0,0,,We've got to treat him quickly...
+Dialogue: 0,0:08:33.54,0:08:34.52,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:08:36.68,0:08:40.53,New,,0,0,0,,It's going to be ok here, please go back to school.
+Dialogue: 0,0:08:43.19,0:08:46.30,New,,0,0,0,,Instead of saying that, shouldn't we hurry to get him home instead?
+Dialogue: 0,0:08:47.32,0:08:47.98,New,,0,0,0,,B-But...
+Dialogue: 0,0:08:48.56,0:08:54.81,New,,0,0,0,,I'll carry him home. You stay behind\Nme to make sure he doesn't fall off.
+Dialogue: 0,0:08:55.66,0:08:56.25,New,,0,0,0,,Yes...
+Dialogue: 0,0:08:59.33,0:09:00.78,New,,0,0,0,,Excuse me, please give way.
+Dialogue: 0,0:09:29.39,0:09:32.00,New,,0,0,0,,RAI RAI! CHOUSA!
+Dialogue: 0,0:09:42.17,0:09:45.09,New,,0,0,0,,{\an8\fs11}Sign: "Heal"
+Dialogue: 0,0:09:43.74,0:09:45.09,New,,0,0,0,,Yeeeees!
+Dialogue: 0,0:09:48.51,0:09:50.22,New,,0,0,0,,Shao, who's this Hoshigami?
+Dialogue: 0,0:09:50.43,0:09:55.18,New,,0,0,0,,This is the Hoshigami who specializes in looking after humans, Chousa.
+Dialogue: 0,0:09:55.18,0:09:57.96,New,,0,0,0,,I see, then I guess we don't have to worry for now.
+Dialogue: 0,0:09:58.23,0:09:58.77,New,,0,0,0,,Yes
+Dialogue: 0,0:10:05.93,0:10:07.36,New,,0,0,0,,Naore - Naore (Heal, Heal)
+Dialogue: 0,0:10:12.74,0:10:13.74,New,,0,0,0,,Peta - Peta (Wipe, Wipe)
+Dialogue: 0,0:10:14.84,0:10:15.70,New,,0,0,0,,Nuri - Nuri (Rub, Rub)
+Dialogue: 0,0:10:16.51,0:10:17.43,New,,0,0,0,,Peta - Peta (Wipe, Wipe)
+Dialogue: 0,0:10:19.23,0:10:21.19,New,,0,0,0,,Rishu will help with the medicine too-deshi!
+Dialogue: 0,0:10:21.24,0:10:23.59,New,,0,0,0,,I'll help you with the bandages.
+Dialogue: 0,0:10:24.55,0:10:28.26,New,,0,0,0,,Thank goodness the gym bag acted as a barrier to soften the blow.
+Dialogue: 0,0:10:28.80,0:10:29.80,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:10:32.16,0:10:36.34,New,,0,0,0,,Thank you very much for bringing back Kenen.
+Dialogue: 0,0:10:38.18,0:10:40.27,New,,0,0,0,,You don't have to thank me..
+Dialogue: 0,0:10:40.69,0:10:48.17,New,,0,0,0,,{\fs15}Shao, sorry... if it wasn't for me... if I hadn't forgotten\Nmy PE gear... Kenen wouldn't have been hurt...
+Dialogue: 0,0:10:50.32,0:10:54.08,New,,0,0,0,,Tasuke-sama isn't to blame.
+Dialogue: 0,0:10:54.18,0:11:03.59,New,,0,0,0,,{\fs15}Besides, it was I who suggested for Kenen to fetch it,\Nand it's the Hoshigami's duty to serve the master...
+Dialogue: 0,0:11:05.90,0:11:12.72,New,,0,0,0,,If I hadn't forgotten, this wouldn't have\Nhappened... that's what I think...
+Dialogue: 0,0:11:14.11,0:11:18.69,New,,0,0,0,,Why... Tasuke-sama isn't to blame at all but...
+Dialogue: 0,0:11:19.37,0:11:24.61,New,,0,0,0,,And me being a Shugogetten haven't\Nbeen able to do anything for him..
+Dialogue: 0,0:11:32.62,0:11:34.16,New,,0,0,0,,Hello, Shichiri here.
+Dialogue: 0,0:11:36.04,0:11:37.24,New,,0,0,0,,Oh, Takashi.
+Dialogue: 0,0:11:37.41,0:11:41.62,New,,0,0,0,,What happened Tasuke, did you go back\Nhome? ls Shao-chan with you?
+Dialogue: 0,0:11:43.96,0:11:47.87,New,,0,0,0,,I didn't see you at PE class and you didn't\Ncome back no matter how long I waited...
+Dialogue: 0,0:11:48.20,0:11:50.34,New,,0,0,0,,I was thinking "What happened?”, we re all worried.
+Dialogue: 0,0:11:50.48,0:11:53.47,New,,0,0,0,,Actually, Kenen was injured.
+Dialogue: 0,0:11:53.60,0:11:54.00,New,,0,0,0,,Huh?
+Dialogue: 0,0:11:54.20,0:11:57.51,New,,0,0,0,,He went back home to get my gym gear and on his way back...
+Dialogue: 0,0:11:58.13,0:11:59.52,New,,0,0,0,,Kenen is... hurt?
+Dialogue: 0,0:11:59.58,0:12:00.46,New,,0,0,0,,What?
+Dialogue: 0,0:12:00.72,0:12:02.73,New,,0,0,0,,Hey! Hey! Wait!
+Dialogue: 0,0:12:04.39,0:12:06.44,New,,0,0,0,,Is Kenen ok?
+Dialogue: 0,0:12:06.61,0:12:08.45,New,,0,0,0,,It's Koichirou right?
+Dialogue: 0,0:12:08.70,0:12:10.03,New,,0,0,0,,We're treating him right now.
+Dialogue: 0,0:12:10.26,0:12:11.70,New,,0,0,0,,Give it to me, for a sec.
+Dialogue: 0,0:12:11.74,0:12:12.99,New,,0,0,0,,Yamanobe-san!
+Dialogue: 0,0:12:14.24,0:12:20.30,New,,0,0,0,,{\fs15}Hmm, it's serious... We'll come visit later.\NWe'll also bring back your bags for you.
+Dialogue: 0,0:12:20.30,0:12:22.71,New,,0,0,0,,{\fs15} Oh, and also Shao's clothes and shoes.
+Dialogue: 0,0:12:22.82,0:12:24.00,New,,0,0,0,,Sorry and thanks.
+Dialogue: 0,0:12:24.17,0:12:27.88,New,,0,0,0,,Hey! What'cha doing? Hurry up and give it to me!
+Dialogue: 0,0:12:28.77,0:12:30.49,New,,0,0,0,,Taa-sama!
+Dialogue: 0,0:12:33.43,0:12:37.22,New,,0,0,0,,What's this!? Did he hang up already!?
+Dialogue: 0,0:12:38.60,0:12:41.85,New,,0,0,0,,Ruuan-sensei! So this is where you were!
+Dialogue: 0,0:12:42.36,0:12:45.73,New,,0,0,0,,The teacher meeting, you're not going to skip it today!
+Dialogue: 0,0:12:46.20,0:12:47.45,New,,0,0,0,,Huh? Teacher meeting?
+Dialogue: 0,0:12:48.19,0:12:53.24,New,,0,0,0,,{\fs15}When Taa-sama and Shaorin are at home alone,\NI ain't got time for things like that!
+Dialogue: 0,0:12:53.36,0:12:55.49,New,,0,0,0,,What are you talking about?
+Dialogue: 0,0:12:55.53,0:12:57.62,New,,0,0,0,,Let's go, Ruuan-sensei!
+Dialogue: 0,0:12:57.66,0:13:01.96,New,,0,0,0,,No! Taa-sama! Save me!
+Dialogue: 0,0:13:02.95,0:13:04.50,New,,0,0,0,,Shao, where are you going?
+Dialogue: 0,0:13:05.83,0:13:07.96,New,,0,0,0,,I'm going to get dinner...
+Dialogue: 0,0:13:09.67,0:13:13.84,New,,0,0,0,,I'll go instead if it's shopping. Shouldn't you stay with Kenen now?
+Dialogue: 0,0:13:13.96,0:13:18.14,New,,0,0,0,,It's ok, we're used to dealing with injuries.
+Dialogue: 0,0:13:24.48,0:13:24.99,New,,0,0,0,,Well then...
+Dialogue: 0,0:13:27.36,0:13:29.58,New,,0,0,0,,You're surprised right, master?
+Dialogue: 0,0:13:31.32,0:13:31.99,New,,0,0,0,,Kiryuu...
+Dialogue: 0,0:13:33.16,0:13:36.03,New,,0,0,0,,You thought she'd be more concerned right?
+Dialogue: 0,0:13:38.45,0:13:41.19,New,,0,0,0,,Shao-dono won't be moved by such things.
+Dialogue: 0,0:13:42.22,0:13:43.65,New,,0,0,0,,She is a Shugogetten after all, you know...
+Dialogue: 0,0:14:01.39,0:14:03.18,New,,0,0,0,,I think I've got everything.
+Dialogue: 0,0:14:04.63,0:14:06.74,New,,0,0,0,,Ah, it's the medicine corner.
+Dialogue: 0,0:14:06.74,0:14:10.70,New,,0,0,0,,{\an8\fs11}Note: These are all energy drinks.
+Dialogue: 0,0:14:14.78,0:14:18.07,New,,0,0,0,,"SUPER X"... I wonder if it heals wounds...
+Dialogue: 0,0:14:18.22,0:14:20.33,New,,0,0,0,,Oh, is that you, Shao-san?
+Dialogue: 0,0:14:20.74,0:14:23.53,New,,0,0,0,,What a coincidence, for us to meet here.
+Dialogue: 0,0:14:23.53,0:14:24.64,New,,0,0,0,,Izumo-san!
+Dialogue: 0,0:14:24.90,0:14:26.57,New,,0,0,0,,{\fs15}Buying ingredients for dinner?
+Dialogue: 0,0:14:27.14,0:14:30.55,New,,0,0,0,,{\fs15}I'm here to buy the ingredients\Nfor Wagashi for my mom.
+Dialogue: 0,0:14:27.14,0:14:30.55,New,,0,0,0,,{\an8\fs11}Note: "Wagashi" = Japanese confectionery.
+Dialogue: 0,0:14:30.55,0:14:31.92,New,,0,0,0,,Oh, I see.
+Dialogue: 0,0:14:33.17,0:14:34.75,New,,0,0,0,,Shao-san, are you here by yourself?
+Dialogue: 0,0:14:34.96,0:14:36.80,New,,0,0,0,,Yes, I am...
+Dialogue: 0,0:14:42.41,0:14:44.64,New,,0,0,0,,YES!
+Dialogue: 0,0:14:47.27,0:14:51.44,New,,0,0,0,,Isn't this... isn't this the great chance for me to be alone with her?
+Dialogue: 0,0:14:54.82,0:14:58.12,New,,0,0,0,,Shao-san, would you mind going to have a drink afterwards?
+Dialogue: 0,0:14:58.42,0:15:01.87,New,,0,0,0,,I know a shop near here that serves delicious black tea.
+Dialogue: 0,0:15:01.94,0:15:04.92,New,,0,0,0,,Izumo-san, is "SUPER X" effective?
+Dialogue: 0,0:15:08.34,0:15:09.49,New,,0,0,0,,Effective...?
+Dialogue: 0,0:15:14.34,0:15:21.05,New,,0,0,0,,Haha, I'm still young enough to manage without those things.
+Dialogue: 0,0:15:21.05,0:15:22.69,New,,0,0,0,,Is it effective for wounds?
+Dialogue: 0,0:15:23.56,0:15:24.10,New,,0,0,0,,Wounds?
+Dialogue: 0,0:15:29.90,0:15:32.48,New,,0,0,0,,I see... so Kenen-san is hurt...
+Dialogue: 0,0:15:33.53,0:15:35.50,New,,0,0,0,,That's terrible isn't it, Shao-san?
+Dialogue: 0,0:15:36.32,0:15:40.14,New,,0,0,0,,I'll bring my mom's specially made Imoyokan later.
+Dialogue: 0,0:15:36.32,0:15:40.14,New,,0,0,0,,{\an8\fs11}Note: Imoyokan is the name of the type of Japanese confectionary Izumo's mom makes.
+Dialogue: 0,0:15:40.57,0:15:46.40,New,,0,0,0,,Kenen-san really likes Imoyokan. So if he\Nhas some, he'll surely get better soon.
+Dialogue: 0,0:15:49.58,0:15:57.30,New,,0,0,0,,What's wrong Shao-san? It's going to be ok.\NIf you keep worrying, it'll be tough for you.
+Dialogue: 0,0:16:03.64,0:16:04.06,New,,0,0,0,,Here you go.
+Dialogue: 0,0:16:04.45,0:16:05.14,New,,0,0,0,,Why?
+Dialogue: 0,0:16:06.73,0:16:09.40,New,,0,0,0,,Why are you so concerned?
+Dialogue: 0,0:16:14.07,0:16:15.30,New,,0,0,0,,We are...
+Dialogue: 0,0:16:21.16,0:16:23.17,New,,0,0,0,,We are not entitled to that.
+Dialogue: 0,0:16:25.70,0:16:26.91,New,,0,0,0,,I'm home.
+Dialogue: 0,0:16:28.97,0:16:29.74,New,,0,0,0,,Oh my?
+Dialogue: 0,0:16:34.65,0:16:35.41,New,,0,0,0,,Shao-chan!
+Dialogue: 0,0:16:35.52,0:16:36.80,New,,0,0,0,,Welcome back, Shao!
+Dialogue: 0,0:16:36.88,0:16:37.96,New,,0,0,0,,Sorry for intruding.
+Dialogue: 0,0:16:38.01,0:16:41.30,New,,0,0,0,,Shichiri-senpai! Shao-senpai is back.
+Dialogue: 0,0:16:41.64,0:16:44.05,New,,0,0,0,,Everyone... You all came...
+Dialogue: 0,0:16:45.08,0:16:46.10,New,,0,0,0,,Welcome back, Shao.
+Dialogue: 0,0:16:46.62,0:16:49.02,New,,0,0,0,,Everyone came to see Kenen.
+Dialogue: 0,0:16:49.94,0:16:51.69,New,,0,0,0,,Sorry for coming into your room without asking first.
+Dialogue: 0,0:16:51.85,0:16:53.72,New,,0,0,0,,It's ok...
+Dialogue: 0,0:16:57.70,0:16:59.62,New,,0,0,0,,The me of long ago...
+Dialogue: 0,0:17:00.78,0:17:01.99,New,,0,0,0,,Feels this is very strange...
+Dialogue: 0,0:17:03.84,0:17:09.00,New,,0,0,0,,This is just natural for us...
+Dialogue: 0,0:17:10.83,0:17:12.29,New,,0,0,0,,Poor Kenen...
+Dialogue: 0,0:17:12.50,0:17:14.99,New,,0,0,0,,He was fine in the morning.
+Dialogue: 0,0:17:15.46,0:17:17.09,New,,0,0,0,,Kenen, hang in there!
+Dialogue: 0,0:17:17.13,0:17:18.80,New,,0,0,0,,Get well soon, Kenen.
+Dialogue: 0,0:17:19.84,0:17:23.35,New,,0,0,0,,Although were not entitled to anyone worrying about...
+Dialogue: 0,0:17:37.94,0:17:38.57,New,,0,0,0,,Who could it be?
+Dialogue: 0,0:17:38.86,0:17:41.49,New,,0,0,0,,Ah, it must be Izumo-san.
+Dialogue: 0,0:17:42.70,0:17:47.58,New,,0,0,0,,I met him at the supermarket and he said he'd come to see Kenen.
+Dialogue: 0,0:17:47.80,0:17:48.45,New,,0,0,0,,I see.
+Dialogue: 0,0:17:51.66,0:17:55.88,New,,0,0,0,,Thanks for earlier, I'm here to see Kenen now.
+Dialogue: 0,0:17:56.07,0:17:58.34,New,,0,0,0,,Thank you for your kindness, Izumo-san.
+Dialogue: 0,0:17:58.96,0:18:00.88,New,,0,0,0,,Is Kenen-san doing ok?
+Dialogue: 0,0:18:01.33,0:18:03.38,New,,0,0,0,,He seems fine.
+Dialogue: 0,0:18:03.51,0:18:05.32,New,,0,0,0,,I see, that's good...
+Dialogue: 0,0:18:07.93,0:18:09.05,New,,0,0,0,,Ah, Izumo-san.
+Dialogue: 0,0:18:09.47,0:18:11.15,New,,0,0,0,,Oh, everyone's here...
+Dialogue: 0,0:18:11.30,0:18:14.10,New,,0,0,0,,Izumo-san is here to see Kenen too?
+Dialogue: 0,0:18:14.26,0:18:14.67,New,,0,0,0,,Yeah.
+Dialogue: 0,0:18:15.31,0:18:18.32,New,,0,0,0,,Oh, so Onii-san also has a good side.
+Dialogue: 0,0:18:18.74,0:18:22.40,New,,0,0,0,,Kenen-san is my special friend you know.
+Dialogue: 0,0:18:23.37,0:18:25.92,New,,0,0,0,,Well then Shao-san, this is for Kenen-san.
+Dialogue: 0,0:18:26.24,0:18:27.49,New,,0,0,0,,Thank you very much.
+Dialogue: 0,0:18:28.47,0:18:29.16,New,,0,0,0,,What's that?
+Dialogue: 0,0:18:29.45,0:18:32.62,New,,0,0,0,,Oh, it's nothing much. It's Kenen-san's...
+Dialogue: 0,0:18:32.62,0:18:34.11,New,,0,0,0,,F-A-V-O-R-I-T-E...
+Dialogue: 0,0:18:34.11,0:18:36.88,New,,0,0,0,,snack my mom makes.
+Dialogue: 0,0:18:37.06,0:18:42.19,New,,0,0,0,,Well, it's nothing much, just Kenen-san's...
+Dialogue: 0,0:18:42.19,0:18:43.47,New,,0,0,0,,F-A-V-0-R-I-T-E.
+Dialogue: 0,0:18:43.47,0:18:44.88,New,,0,0,0,,That's all.
+Dialogue: 0,0:18:48.76,0:18:50.31,New,,0,0,0,,Favorite heh?
+Dialogue: 0,0:18:50.78,0:18:55.10,New,,0,0,0,,Oh, I brought Kenen's favorite smack, too.
+Dialogue: 0,0:18:55.60,0:18:58.94,New,,0,0,0,,He loves this brand of pudding the best.
+Dialogue: 0,0:18:59.44,0:19:04.78,New,,0,0,0,,I bought Tulips, they're just like Ruuan-sensei's pureness.
+Dialogue: 0,0:19:05.11,0:19:07.72,New,,0,0,0,,I-I guess... thanks...
+Dialogue: 0,0:19:08.20,0:19:11.33,New,,0,0,0,,I bought my specially made stamina stew!
+Dialogue: 0,0:19:11.58,0:19:17.37,New,,0,0,0,,Look, Shichiri-senpai! It's delicious, it can\Nhelp you get better quickly! You try it!
+Dialogue: 0,0:19:17.41,0:19:18.74,New,,0,0,0,,Hold it right there!
+Dialogue: 0,0:19:20.09,0:19:22.17,New,,0,0,0,,I think it's better you stay away from that.
+Dialogue: 0,0:19:22.28,0:19:24.42,New,,0,0,0,,What do you mean, Nomura-senpai?
+Dialogue: 0,0:19:24.56,0:19:27.43,New,,0,0,0,,Kaori-chan, aren't you a Ryoriunchi?
+Dialogue: 0,0:19:24.56,0:19:27.43,New,,0,0,0,,{\an8\fs11}Note: "Ryoriunchi" is what you call people who can't cook.
+Dialogue: 0,0:19:27.51,0:19:30.17,New,,0,0,0,,What did you just say???
+Dialogue: 0,0:19:30.47,0:19:32.14,New,,0,0,0,,Err, nothing.
+Dialogue: 0,0:19:32.64,0:19:35.64,New,,0,0,0,,Umm, Takashi-kun, what did you bring?
+Dialogue: 0,0:19:35.73,0:19:36.80,New,,0,0,0,,M-Me?
+Dialogue: 0,0:19:37.02,0:19:39.94,New,,0,0,0,,What I brought is something very cool...
+Dialogue: 0,0:19:42.48,0:19:44.94,New,,0,0,0,,It's the Mono Mane Owarai Collection Video!
+Dialogue: 0,0:19:42.48,0:19:44.94,New,,0,0,0,,{\an8\fs11}Note: "Funny Impersonating Video Collection"
+Dialogue: 0,0:19:45.28,0:19:49.16,New,,0,0,0,,After Kenen watches this, he'll be even\Nbetter at impersonating others!
+Dialogue: 0,0:19:51.03,0:19:53.24,New,,0,0,0,,What's with that face Kaori-chan?
+Dialogue: 0,0:19:53.47,0:19:56.54,New,,0,0,0,,{\fs15}I guess you don't know Kenen's impersonation story...
+Dialogue: 0,0:19:56.54,0:19:58.29,New,,0,0,0,,What? What about it?
+Dialogue: 0,0:19:58.42,0:20:05.55,New,,0,0,0,,He's very good! Today, in the classroom at\Nlunch break, he imitated a lot of people!
+Dialogue: 0,0:20:05.74,0:20:08.62,New,,0,0,0,,{\fs15}And he was very good at it, it was extremely funny!
+Dialogue: 0,0:20:08.72,0:20:12.05,New,,0,0,0,,{\fs15}But I think his impersonation of\NKaori-chan was the best of the lot!
+Dialogue: 0,0:20:12.64,0:20:15.89,New,,0,0,0,,No way! Kenen was impersonating me?
+Dialogue: 0,0:20:15.96,0:20:17.77,New,,0,0,0,,Yup, and it looked very real.
+Dialogue: 0,0:20:19.31,0:20:21.63,New,,0,0,0,,Now that I think about it I can't stop laughing.
+Dialogue: 0,0:20:21.65,0:20:24.44,New,,0,0,0,,Ah, Izumo-san's impersonation was very good too.
+Dialogue: 0,0:20:26.31,0:20:28.99,New,,0,0,0,,What? He impersonated me too?
+Dialogue: 0,0:20:31.95,0:20:33.95,New,,0,0,0,,Well, that's a must see...
+Dialogue: 0,0:20:33.99,0:20:38.37,New,,0,0,0,,Yup, and he was just as "cool" as you!
+Dialogue: 0,0:20:38.41,0:20:41.20,New,,0,0,0,,"Cool"? What do you mean?
+Dialogue: 0,0:20:41.58,0:20:42.83,New,,0,0,0,,Hey, Kiryuu...
+Dialogue: 0,0:20:43.75,0:20:46.70,New,,0,0,0,,It seems like Shao's not worried about Kenen, but...
+Dialogue: 0,0:20:47.47,0:20:51.29,New,,0,0,0,,It feels like she's got her mind on something else...
+Dialogue: 0,0:20:51.93,0:20:53.64,New,,0,0,0,,Or is it just me thinking too much?
+Dialogue: 0,0:20:54.47,0:20:59.27,New,,0,0,0,,And then, from Kenen's impersonations,\NI saw the soul of a true artist!
+Dialogue: 0,0:20:59.60,0:21:03.02,New,,0,0,0,,To let this kind of talent remain buried is such a waste!
+Dialogue: 0,0:21:03.42,0:21:07.90,New,,0,0,0,,Therefore! In the next Bunkasai, I'll head\Nto the stage together with Kenen!
+Dialogue: 0,0:21:07.99,0:21:09.57,New,,0,0,0,,What do you think! Cool ain't it?
+Dialogue: 0,0:21:10.74,0:21:13.47,New,,0,0,0,,If it's with Nomura, then I'd pity Kenen.
+Dialogue: 0,0:21:13.63,0:21:15.66,New,,0,0,0,,Yeah, he might be in pain.
+Dialogue: 0,0:21:15.70,0:21:17.16,New,,0,0,0,,What's with that look...
+Dialogue: 0,0:21:17.75,0:21:21.71,New,,0,0,0,,Koichirou! Even you...!
+Dialogue: 0,0:21:21.71,0:21:22.96,New,,0,0,0,,I'm dying...
+Dialogue: 0,0:21:22.51,0:21:24.64,New,,0,0,0,,Say something! Say something!
+Dialogue: 0,0:21:24.67,0:21:26.50,New,,0,0,0,,Let go, Taka...
+Dialogue: 0,0:21:26.50,0:21:27.92,New,,0,0,0,,Ah, he opened his eyes!
+Dialogue: 0,0:21:33.42,0:21:35.20,New,,0,0,0,,{\an8\fs11}Signs: "Urusai" = Shut up, "A... mou" = Enough, "Uruse yo" = It's noisy, ...
+Dialogue: 0,0:21:35.67,0:21:39.02,New,,0,0,0,,His eyes seems to be saying "urusai..."!
+Dialogue: 0,0:21:39.02,0:21:40.13,New,,0,0,0,,That's understandable.
+Dialogue: 0,0:21:41.85,0:21:44.94,New,,0,0,0,,Ah, it's because you're all noisy people...
+Dialogue: 0,0:21:45.69,0:21:48.65,New,,0,0,0,,It's about time we leave.
+Dialogue: 0,0:21:53.32,0:21:57.74,New,,0,0,0,,Sorry, Shao-chan. Seems like we were a bother...
+Dialogue: 0,0:21:57.99,0:22:01.05,New,,0,0,0,,The only one being a bother was Nomura-senpai.
+Dialogue: 0,0:22:01.63,0:22:04.54,New,,0,0,0,,Ah, no... You're not bothering at all..
+Dialogue: 0,0:22:05.04,0:22:09.25,New,,0,0,0,,Please come-again, I think Kenen would be happy if you did.
+Dialogue: 0,0:22:09.96,0:22:11.09,New,,0,0,0,,Thank goodness!
+Dialogue: 0,0:22:11.26,0:22:15.50,New,,0,0,0,,Instead of saying we're a bother, why\Ndon't you say we show up uninvited?
+Dialogue: 0,0:22:16.05,0:22:16.78,New,,0,0,0,,Indeed.
+Dialogue: 0,0:22:20.43,0:22:22.78,New,,0,0,0,,Tasuke-kun, can I have a word with you?
+Dialogue: 0,0:22:27.14,0:22:29.94,New,,0,0,0,,We're lucky Izumo-san drove here...
+Dialogue: 0,0:22:30.08,0:22:33.99,New,,0,0,0,,Ok, let's make him our private chauffeur!
+Dialogue: 0,0:22:35.34,0:22:39.37,New,,0,0,0,,Earlier, Shao-san asked with a strange look.
+Dialogue: 0,0:22:40.08,0:22:42.89,New,,0,0,0,,Why are you so concerned?
+Dialogue: 0,0:22:46.78,0:22:49.71,New,,0,0,0,,I see... she said something like that...
+Dialogue: 0,0:22:50.17,0:22:54.74,New,,0,0,0,,That's all, I'm just a bit bothered by it. Well then, good bye.
+Dialogue: 0,0:22:58.07,0:22:59.43,New,,0,0,0,,Hai, sorry to keep you all waiting.
+Dialogue: 0,0:22:59.68,0:23:01.22,New,,0,0,0,,What were you talking about?
+Dialogue: 0,0:23:01.93,0:23:03.57,New,,0,0,0,,Thank you, Izumo.
+Dialogue: 0,0:23:04.43,0:23:08.54,New,,0,0,0,,I see, so that's what's been bothering her.
+Dialogue: 0,0:23:16.95,0:23:20.78,New,,0,0,0,,I guess it's been tough for Shao till now.
+Dialogue: 0,0:23:29.00,0:23:30.25,New,,0,0,0,,Kenen...
+Dialogue: 0,0:23:31.21,0:23:33.13,New,,0,0,0,,It's been surprising today hasn't it?
+Dialogue: 0,0:23:34.21,0:23:35.92,New,,0,0,0,,But it was fun wasn't it?
+Dialogue: 0,0:23:37.93,0:23:42.35,New,,0,0,0,,You need to get better soon and thank everyone, right?
+Dialogue: 0,0:23:45.39,0:23:46.23,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:23:46.77,0:23:50.61,New,,0,0,0,,It'll be troublesome for him to catch a\Ncold when he's already hurt, right?
+Dialogue: 0,0:23:52.54,0:23:53.40,New,,0,0,0,,Shao too...
+Dialogue: 0,0:24:00.34,0:24:01.20,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:24:02.70,0:24:07.04,New,,0,0,0,,Just now, Takashi said "Kenen is our friend”.
+Dialogue: 0,0:24:07.58,0:24:09.87,New,,0,0,0,,"That's why everyone came to see him."
+Dialogue: 0,0:24:11.24,0:24:13.12,New,,0,0,0,,Izumo said that too.
+Dialogue: 0,0:24:13.86,0:24:16.80,New,,0,0,0,,Everyone loves Kenen.
+Dialogue: 0,0:24:18.60,0:24:21.94,New,,0,0,0,,To me, Kenen is an important family member.
+Dialogue: 0,0:24:25.35,0:24:28.81,New,,0,0,0,,Therefore, get well soon, Kenen.
+Dialogue: 0,0:24:48.93,0:24:49.93,New,,0,0,0,,Ruuan-san...
+Dialogue: 0,0:24:51.40,0:24:55.92,New,,0,0,0,,I don't really care what's gonna happen to your pet but...
+Dialogue: 0,0:24:56.58,0:25:00.61,New,,0,0,0,,Taa-sama was so worried about him and so I'm worried, too.
+Dialogue: 0,0:25:01.80,0:25:06.56,New,,0,0,0,,Thank you, Ruuan-san. He's going to be alright.
+Dialogue: 0,0:25:07.93,0:25:08.52,New,,0,0,0,,I see.
+Dialogue: 0,0:25:14.94,0:25:16.13,New,,0,0,0,,That's good.
+Dialogue: 0,0:25:16.56,0:25:17.57,New,,0,0,0,,Ruuan-san...
+Dialogue: 0,0:25:19.78,0:25:23.12,New,,0,0,0,,This is really a peaceful place.
+Dialogue: 0,0:25:27.08,0:25:29.41,New,,0,0,0,,Even though it's just a little wound...
+Dialogue: 0,0:25:31.25,0:25:35.90,New,,0,0,0,,There are a lot of people that are worried...
+Dialogue: 0,0:25:50.39,0:25:54.10,New,,0,0,0,,There's someone who understands my feelings...
+Dialogue: 0,0:26:05.70,0:26:07.62,New,,0,0,0,,This place is... Really...
+Dialogue: 0,0:26:11.75,0:26:14.96,New,,0,0,0,,A place so peaceful that it makes you shed tears...
+Dialogue: 0,0:26:23.64,0:26:24.90,New,,0,0,0,,{\an3\fs13}Crane Hill\NPublic School
+Dialogue: 0,0:26:24.93,0:26:26.72,New,,0,0,0,,Oh! Kenen!
+Dialogue: 0,0:26:31.76,0:26:33.23,New,,0,0,0,,You're better!
+Dialogue: 0,0:26:35.79,0:26:38.52,New,,0,0,0,,Thank-goodness!
+Dialogue: 0,0:26:37.90,0:26:41.22,New,,0,0,0,,Takashi-san! What are you doing?
+Dialogue: 0,0:26:39.82,0:26:41.82,New,,0,0,0,,Let go you hotheaded idiot!
+Dialogue: 0,0:26:41.82,0:26:44.40,New,,0,0,0,,Takashi-kun, you're hugging him too tightly!
+Dialogue: 0,0:26:44.41,0:26:45.41,New,,0,0,0,,Takashi!
+Dialogue: 0,0:26:46.95,0:26:51.36,New,,0,0,0,,Geez! He just got better, you want to make him sick again?
+Dialogue: 0,0:26:52.37,0:26:55.51,New,,0,0,0,,NOOOOO! How could I..
+Dialogue: 0,0:26:58.64,0:27:00.96,New,,0,0,0,,Thank goodness you're better already, Kenen.
+Dialogue: 0,0:27:02.32,0:27:07.65,New,,0,0,0,,Back there, you got hurt because of me... I'm really sorry...
+Dialogue: 0,0:27:11.06,0:27:14.85,New,,0,0,0,,Although it's still the same me, please look after me again, Kenen.
+Dialogue: 0,0:27:15.99,0:27:18.67,New,,0,0,0,,Wah! Tasuke-sama! It hurts!
+Dialogue: 0,0:27:17.02,0:27:18.73,New,,0,0,0,,Kid... quit it... I'm dying...
+Dialogue: 0,0:27:18.78,0:27:22.50,New,,0,0,0,,Sorry, I'll hug you gently this time, so...
+Dialogue: 0,0:27:22.97,0:27:26.09,New,,0,0,0,,To see Nomura hugging Kenen... It's kinda disgusting...
+Dialogue: 0,0:27:26.49,0:27:29.32,New,,0,0,0,,Takashi ni... I mean, I agree.
+Dialogue: 0,0:27:29.77,0:27:32.33,New,,0,0,0,,What's that Koichirou? Some kind of joke?
+Dialogue: 0,0:27:32.42,0:27:33.78,New,,0,0,0,,Umm, well, kinda...
+Dialogue: 0,0:27:34.04,0:27:35.12,New,,0,0,0,,It's pretty stupid.
+Dialogue: 0,0:27:39.09,0:27:41.96,New,,0,0,0,,This place is really peaceful.
+Dialogue: 0,0:27:42.49,0:27:43.88,New,,0,0,0,,A place of happiness.
+Dialogue: 0,0:27:44.51,0:27:46.03,New,,0,0,0,,A temporary resting place.
+Dialogue: 0,0:27:48.26,0:27:52.45,New,,0,0,0,,But I hope it is not just a temporary rest.
+Dialogue: 0,0:27:54.01,0:27:57.96,New,,0,0,0,,I hope this happiness will last forever...
+Dialogue: 0,0:28:22.97,0:28:29.01,New,,0,0,0,,I don't have great wings to reach the skies-deshi.
+Dialogue: 0,0:28:22.97,0:28:29.01,New,,0,0,0,,{\an8}Sora o toberu ookina tsubasa wa nai deshiga
+Dialogue: 0,0:28:30.57,0:28:36.73,New,,0,0,0,,I am only one of the many Hoshigami that serves Shao-sama-deshi
+Dialogue: 0,0:28:30.57,0:28:36.73,New,,0,0,0,,{\an8}Kore demo ripa ni SHAO-sama ni tsukaeru Hoshigami deshi
+Dialogue: 0,0:28:38.62,0:28:44.48,New,,0,0,0,,Why does everyone say they don't need my help-deshi?
+Dialogue: 0,0:28:38.62,0:28:44.48,New,,0,0,0,,{\an8}Nande minna tayorinai toka iu deshi ka
+Dialogue: 0,0:28:46.38,0:28:52.37,New,,0,0,0,,Someone small like me can also do great things-deshi
+Dialogue: 0,0:28:46.38,0:28:52.37,New,,0,0,0,,{\an8}Chiccha kutate yareru koto wa SUGOI n deshi
+Dialogue: 0,0:28:53.49,0:29:03.00,New,,0,0,0,,Please don't forget the one always by your side
+Dialogue: 0,0:28:53.49,0:29:03.00,New,,0,0,0,,{\an8}Wasure nai de ite itsu datte sobade
+Dialogue: 0,0:29:03.72,0:29:07.92,New,,0,0,0,,The smiling Rishu
+Dialogue: 0,0:29:03.72,0:29:07.92,New,,0,0,0,,{\an8}Waratte iru Rishu ga
+Dialogue: 0,0:29:09.09,0:29:13.22,New,,0,0,0,,Can you hear it after you clear your ears-deshi?
+Dialogue: 0,0:29:09.09,0:29:13.22,New,,0,0,0,,{\an8}Mimi sumashitara kioeru deshi ka
+Dialogue: 0,0:29:13.30,0:29:18.89,New,,0,0,0,,My message is born from my smile-deshi!
+Dialogue: 0,0:29:13.30,0:29:18.89,New,,0,0,0,,{\an8}MESSEEJI wa egao no TANE deshi yo
+Dialogue: 0,0:29:19.58,0:29:22.02,New,,0,0,0,,Please accept it
+Dialogue: 0,0:29:19.58,0:29:22.02,New,,0,0,0,,{\an8}Uketomete
+Dialogue: 0,0:29:46.24,0:29:47.24,New,,0,0,0,,Tasuke-sama
+Dialogue: 0,0:29:48.20,0:29:49.24,New,,0,0,0,,...Shao
+

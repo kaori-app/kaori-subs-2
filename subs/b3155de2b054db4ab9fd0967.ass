@@ -1,0 +1,384 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: New,Tahoma,16,&H0028F7FF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.8,1,2,10,10,10,1
+Style: Caption-5,Arial,27,&H00A7CAFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4.0,1.0,2,20,20,20,1
+Style: Caption-18,Arial,27,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.93,0:00:04.80,New,,0,0,0,,I want to protect you
+Dialogue: 0,0:00:01.93,0:00:04.80,New,,0,0,0,,{\an8}Mamotte agetai
+Dialogue: 0,0:00:05.39,0:00:09.27,New,,0,0,0,,From sadness, from everything
+Dialogue: 0,0:00:05.39,0:00:09.27,New,,0,0,0,,{\an8}Kanashii koto subete kara
+Dialogue: 0,0:00:11.90,0:00:13.77,New,,0,0,0,,Everything about you...
+Dialogue: 0,0:00:11.90,0:00:13.77,New,,0,0,0,,{\an8}Anata goto...
+Dialogue: 0,0:00:19.24,0:00:21.99,New,,0,0,0,,The time when we cannot see each other
+Dialogue: 0,0:00:19.24,0:00:21.99,New,,0,0,0,,{\an8}Aenai shukan
+Dialogue: 0,0:00:22.61,0:00:25.37,New,,0,0,0,,My feelings start to overflow
+Dialogue: 0,0:00:22.61,0:00:25.37,New,,0,0,0,,{\an8}Setsunasa afureru
+Dialogue: 0,0:00:26.12,0:00:30.79,New,,0,0,0,,That unstoppable love towards you
+Dialogue: 0,0:00:26.12,0:00:30.79,New,,0,0,0,,{\an8}Tomaranai anata koshikute
+Dialogue: 0,0:00:33.04,0:00:39.26,New,,0,0,0,,Maybe it is a trial granted by the stars
+Dialogue: 0,0:00:33.04,0:00:39.26,New,,0,0,0,,{\an8}Kitto hoshi ga kureta shiren kamoshirenai
+Dialogue: 0,0:00:39.84,0:00:45.22,New,,0,0,0,,Telling me to "love you more"
+Dialogue: 0,0:00:39.84,0:00:45.22,New,,0,0,0,,{\an8}"Motto aiseruyo" to oshieteru
+Dialogue: 0,0:00:47.22,0:00:53.31,New,,0,0,0,,I thought I wanted to protect you
+Dialogue: 0,0:00:47.22,0:00:53.31,New,,0,0,0,,{\an8}Mamotte agetaito omouteruno ni
+Dialogue: 0,0:00:54.19,0:01:01.74,New,,0,0,0,,It was you who protected my smile
+Dialogue: 0,0:00:54.19,0:01:01.74,New,,0,0,0,,{\an8}Watashi no egao wa anata ni mamorareteruno
+Dialogue: 0,0:01:02.32,0:01:05.57,New,,0,0,0,,{\an8}Mitsumete itai no
+Dialogue: 0,0:01:02.32,0:01:05.57,New,,0,0,0,,I want to gaze at you
+Dialogue: 0,0:01:05.82,0:01:10.87,New,,0,0,0,,Always, always more than anyone else
+Dialogue: 0,0:01:05.82,0:01:10.87,New,,0,0,0,,{\an8}Zutto zutto dare yori mo
+Dialogue: 0,0:01:11.16,0:01:14.29,New,,0,0,0,,To be somewhere near you
+Dialogue: 0,0:01:11.16,0:01:14.29,New,,0,0,0,,{\an8}Chikai basho kara
+Dialogue: 0,0:01:14.92,0:01:19.38,New,,0,0,0,,So I want to protect you
+Dialogue: 0,0:01:14.92,0:01:19.38,New,,0,0,0,,{\an8}Dakara ne mamotte agetai
+Dialogue: 0,0:01:19.63,0:01:28.26,New,,0,0,0,,With even stronger and stronger kindness to envelop you
+Dialogue: 0,0:01:19.63,0:01:28.26,New,,0,0,0,,{\an8}Tsuyoi tsuyoi yasashisa de tsutsundekureru
+Dialogue: 0,0:01:28.72,0:01:33.52,New,,0,0,0,,Because it's you
+Dialogue: 0,0:01:28.72,0:01:33.52,New,,0,0,0,,{\an8}Anata dakara
+Dialogue: 0,0:01:46.69,0:01:51.62,New,,0,0,0,,Long ago, there was an old "Taketori”
+Dialogue: 0,0:01:46.69,0:01:51.62,New,,0,0,0,,{\an8\fs11}Note: "Taketori" means someone who gathers bamboo, in other words, a bamboo cutter.
+Dialogue: 0,0:01:53.32,0:01:59.81,New,,0,0,0,,One night, while he harvested\Nbamboo as he always did...
+Dialogue: 0,0:02:15.58,0:02:18.69,New,,0,0,0,,{\an6\fs11}2nd year Class 1\NTaketori Monogatari\N(Tale of The Bamboo Cutter)
+Dialogue: 0,0:02:16.87,0:02:18.60,New,,0,0,0,,Oh, this is...
+Dialogue: 0,0:02:22.25,0:02:26.25,New,,0,0,0,,There is a very beautiful story in Japan...
+Dialogue: 0,0:02:29.84,0:02:32.39,New,,0,0,0,,beautiful and gentle...
+Dialogue: 0,0:02:33.93,0:02:35.30,New,,0,0,0,,And yet somehow...
+Dialogue: 0,0:02:36.97,0:02:39.23,New,,0,0,0,,A very sad story...
+Dialogue: 0,0:02:42.47,0:02:46.86,New,,0,0,0,,...which started from a fateful encounter.
+Dialogue: 0,0:02:44.84,0:02:50.81,New,,0,0,0,,{\an8}"The Girl From the Moon"
+Dialogue: 0,0:02:44.84,0:02:50.81,New,,0,0,0,,{\an5\fs13}Tsu Kara Kita Shoujo
+Dialogue: 0,0:02:55.61,0:02:57.95,New,,0,0,0,,Oh, what's this?
+Dialogue: 0,0:02:58.50,0:03:00.83,New,,0,0,0,,A small girl came.out from the bamboo...
+Dialogue: 0,0:03:01.91,0:03:02.52,New,,0,0,0,,IT -
+Dialogue: 0,0:03:02.54,0:03:05.29,New,,0,0,0,,IT - IT'S NOT LIKE THAT!
+Dialogue: 0,0:03:06.04,0:03:12.47,New,,0,0,0,,{\fs15}Listen, shouldn't the Grandpa feel an energy he\Nhasn't felt before, when he meets Kaguya-hime!?
+Dialogue: 0,0:03:06.04,0:03:12.47,New,,0,0,0,,{\an8\fs11}Note: "Kaguya-hime" is the female lead of the story, and also the "small girl", which comes out of the bamboo.
+Dialogue: 0,0:03:12.84,0:03:13.49,New,,0,0,0,,E...
+Dialogue: 0,0:03:13.88,0:03:14.89,New,,0,0,0,,E...Energy!?
+Dialogue: 0,0:03:14.89,0:03:17.76,New,,0,0,0,,And you said it so plainly!
+Dialogue: 0,0:03:20.89,0:03:21.68,New,,0,0,0,,Listen up,
+Dialogue: 0,0:03:21.69,0:03:29.11,New,,0,0,0,,This Taketori Monogatari is a beautiful yet sad story.
+Dialogue: 0,0:03:29.53,0:03:31.69,New,,0,0,0,,If you can't even understand this,
+Dialogue: 0,0:03:32.36,0:03:33.90,New,,0,0,0,,there's no point in continuing.
+Dialogue: 0,0:03:34.78,0:03:35.44,New,,0,0,0,,Next,
+Dialogue: 0,0:03:35.95,0:03:39.91,New,,0,0,0,,we'll rehearse the scene where\Nthe five suitors are turned down.
+Dialogue: 0,0:03:45.92,0:03:47.50,New,,0,0,0,,Seems it's finally it's my turn.
+Dialogue: 0,0:03:50.76,0:03:53.92,New,,0,0,0,,I am Chunagon, Isonokami's retainer.
+Dialogue: 0,0:03:50.76,0:03:53.92,New,,0,0,0,,{\an8\fs11}Note: "Isonokami" is the name of a castle.
+Dialogue: 0,0:03:54.26,0:03:56.84,New,,0,0,0,,Please, come with me to the castle today.
+Dialogue: 0,0:03:56.85,0:03:58.64,New,,0,0,0,,Ah, I can't.
+Dialogue: 0,0:03:58.89,0:04:01.18,New,,0,0,0,,Good, that's the atmosphere, that's the atmosphere.
+Dialogue: 0,0:04:01.43,0:04:05.73,New,,0,0,0,,Ah, lzupi, I can't accept your feelings!
+Dialogue: 0,0:04:01.43,0:04:05.73,New,,0,0,0,,{\an8\fs11}Note: "Izupi" is a nickname Ruuan calls Izumo by.
+Dialogue: 0,0:04:07.27,0:04:09.19,New,,0,0,0,,Because I...
+Dialogue: 0,0:04:11.74,0:04:14.53,New,,0,0,0,,...belong to Taa-sama!
+Dialogue: 0,0:04:17.28,0:04:19.78,New,,0,0,0,,Ah, Ruuan! Not here!
+Dialogue: 0,0:04:20.24,0:04:21.16,New,,0,0,0,,Hey!
+Dialogue: 0,0:04:21.20,0:04:22.75,New,,0,0,0,,What the hell was that?
+Dialogue: 0,0:04:22.79,0:04:26.71,New,,0,0,0,,You kept on insisting that you do the\Nrole of Kaguya-hime, and you do this!?
+Dialogue: 0,0:04:26.79,0:04:27.65,New,,0,0,0,,Ruuan! Let go!
+Dialogue: 0,0:04:27.96,0:04:29.25,New,,0,0,0,,Yamanobe-san!
+Dialogue: 0,0:04:29.88,0:04:30.84,New,,0,0,0,,Where are you going?
+Dialogue: 0,0:04:31.25,0:04:33.05,New,,0,0,0,,Where am I going?
+Dialogue: 0,0:04:34.13,0:04:35.30,New,,0,0,0,,I'm going home...
+Dialogue: 0,0:04:35.30,0:04:41.14,New,,0,0,0,,You can't! The grandma you're\Nplaying is coming up next!
+Dialogue: 0,0:04:42.52,0:04:48.44,New,,0,0,0,,You can skip cleaning the classroom, but\Nyou can't skip rehearsing for the play!
+Dialogue: 0,0:04:42.52,0:04:48.44,New,,0,0,0,,{\an8\fs11}Note: Japanese students are expected to clean up the classroom everyday once classes are over.
+Dialogue: 0,0:04:49.11,0:04:51.48,New,,0,0,0,,Koichirou-san is really into it.
+Dialogue: 0,0:04:52.19,0:04:55.53,New,,0,0,0,,Ahh, that's because Ruuan is playing Kaguya-hime.
+Dialogue: 0,0:05:02.29,0:05:03.54,New,,0,0,0,,Ah, I'm tired...
+Dialogue: 0,0:05:03.54,0:05:04.79,New,,0,0,0,,Let's go eat something then go home.
+Dialogue: 0,0:05:25.18,0:05:26.35,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:05:28.48,0:05:30.10,New,,0,0,0,,I'm taking Kaguya-hime back with me!
+Dialogue: 0,0:05:30.69,0:05:32.57,New,,0,0,0,,Where is Kaguya-hime?
+Dialogue: 0,0:05:34.65,0:05:36.86,New,,0,0,0,,Koichirou-san is rehearsing...
+Dialogue: 0,0:05:37.95,0:05:41.24,New,,0,0,0,,Koichirou-san is working really hard.
+Dialogue: 0,0:05:43.20,0:05:45.83,New,,0,0,0,,I guess that's because Ruuan's playing Kaguya-hime.
+Dialogue: 0,0:05:47.08,0:05:51.04,New,,0,0,0,,Now that I think about it... what\Nwas that supposed to mean!
+Dialogue: 0,0:05:52.09,0:05:53.29,New,,0,0,0,,Please, I beg of you!
+Dialogue: 0,0:05:54.13,0:05:55.80,New,,0,0,0,,Please don't go back to the moon!
+Dialogue: 0,0:05:56.61,0:05:58.53,New,,0,0,0,,Please stay with me!
+Dialogue: 0,0:06:01.61,0:06:05.08,New,,0,0,0,,What if... What if I was playing Kaguya-hime.
+Dialogue: 0,0:06:10.33,0:06:11.79,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:06:12.96,0:06:16.29,New,,0,0,0,,Would Tasuke-sama also work hard for me?
+Dialogue: 0,0:06:17.34,0:06:20.17,New,,0,0,0,,Kaguya-hime... I will protect you!
+Dialogue: 0,0:06:20.80,0:06:23.01,New,,0,0,0,,Please don't go back to the moon!
+Dialogue: 0,0:06:26.64,0:06:29.52,New,,0,0,0,,There are too many things to do...
+Dialogue: 0,0:06:29.56,0:06:31.69,New,,0,0,0,,We'll never get it done...
+Dialogue: 0,0:06:32.00,0:06:34.79,New,,0,0,0,,{\an5}The text shown on the calendar reads as "Bunkansai", literally "Culture Festival".
+Dialogue: 0,0:06:32.00,0:06:34.79,New,,0,0,0,,{\an8\fs11}Note: The "Bunkansai" is something that is held every year in Japanese school, like a school fair.
+Dialogue: 0,0:06:41.90,0:06:43.57,New,,0,0,0,,Like I said...
+Dialogue: 0,0:06:43.86,0:06:46.66,New,,0,0,0,,Sit like Kaguya-hime would sit!
+Dialogue: 0,0:06:47.08,0:06:49.99,New,,0,0,0,,Ah, that's because l hate kneeling.
+Dialogue: 0,0:06:50.33,0:06:54.00,New,,0,0,0,,It's not the problem of you liking it or not!
+Dialogue: 0,0:06:54.21,0:06:57.29,New,,0,0,0,,It can't be helped, if I sit like\Nthat, my legs would go numb.
+Dialogue: 0,0:06:59.46,0:07:02.22,New,,0,0,0,,I knew that I should have gotten\NShao-chan to play Kaguya-hime instead.
+Dialogue: 0,0:07:06.68,0:07:08.22,New,,0,0,0,,Did you say... Shao-san?
+Dialogue: 0,0:07:09.47,0:07:10.31,New,,0,0,0,,Get Shao-chan to...?
+Dialogue: 0,0:07:10.56,0:07:11.43,New,,0,0,0,,Play Kaguya-hime?
+Dialogue: 0,0:07:12.89,0:07:14.06,New,,0,0,0,,Get Shao to...
+Dialogue: 0,0:07:15.81,0:07:17.02,New,,0,0,0,,Shao-chan to...
+Dialogue: 0,0:07:19.98,0:07:21.61,New,,0,0,0,,M... Me to...
+Dialogue: 0,0:07:24.24,0:07:26.78,New,,0,0,0,,Play Kaguya-hime?
+Dialogue: 0,0:07:29.58,0:07:32.58,New,,0,0,0,,Get Shao to... play Kaguya-hime?
+Dialogue: 0,0:07:33.66,0:07:38.84,New,,0,0,0,,If I was to play Kaguya-hime, would\NTasuke-sama work hard for me?
+Dialogue: 0,0:07:43.55,0:07:47.34,New,,0,0,0,,You just said something that didn't need to be said.
+Dialogue: 0,0:07:50.64,0:07:51.68,New,,0,0,0,,What is it...
+Dialogue: 0,0:07:57.15,0:07:59.15,New,,0,0,0,,Youtenshin Shourai!
+Dialogue: 0,0:08:04.90,0:08:11.24,New,,0,0,0,,So what!? It's just that Ruuan-sensei forced\Nyourself into the role of Kaguya-hime.
+Dialogue: 0,0:08:11.24,0:08:14.04,New,,0,0,0,,Everyone wanted Shao-chan to do it in the first place...
+Dialogue: 0,0:08:22.96,0:08:24.51,New,,0,0,0,,Those guys...
+Dialogue: 0,0:08:26.88,0:08:27.55,New,,0,0,0,,You...!
+Dialogue: 0,0:08:29.35,0:08:32.01,New,,0,0,0,,Tasuke-sama, please wait a moment.
+Dialogue: 0,0:08:37.98,0:08:39.94,New,,0,0,0,,WHAT ARE YOU TWO DOING!?
+Dialogue: 0,0:08:58.67,0:09:03.96,New,,0,0,0,,If you have time to ﬁght, then\Nuse it as time to rehearse!
+Dialogue: 0,0:09:04.59,0:09:05.38,New,,0,0,0,,Takashi-kun!
+Dialogue: 0,0:09:05.38,0:09:06.42,New,,0,0,0,,Ahh... Yes!
+Dialogue: 0,0:09:06.80,0:09:09.14,New,,0,0,0,,This is not just your Culture Festival.
+Dialogue: 0,0:09:09.50,0:09:14.10,New,,0,0,0,,Don't just order people around, you\Nmust take in everyone's opinions too!
+Dialogue: 0,0:09:14.68,0:09:15.43,New,,0,0,0,,Ruuan-sensei!
+Dialogue: 0,0:09:15.72,0:09:16.47,New,,0,0,0,,Y -Yes!
+Dialogue: 0,0:09:17.06,0:09:23.73,New,,0,0,0,,{\fs15}Since you got- the role of Kaguya-hime you should\Nremember your lines and do your acting seriously!
+Dialogue: 0,0:09:28.40,0:09:32.53,New,,0,0,0,,And everyone too! Everyone take this more seriously!
+Dialogue: 0,0:09:33.45,0:09:34.99,New,,0,0,0,,It's just like Koichirou said...
+Dialogue: 0,0:09:35.66,0:09:36.66,New,,0,0,0,,Tasuke-kun...
+Dialogue: 0,0:09:37.04,0:09:42.79,New,,0,0,0,,It's what everyone decided, we can't\Njust make Shao play Kaguya-hime now.
+Dialogue: 0,0:09:44.21,0:09:45.70,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:09:46.76,0:09:49.47,New,,0,0,0,,Is it wrong for me to play Kaguya-hime?
+Dialogue: 0,0:09:51.26,0:09:52.09,New,,0,0,0,,Why...?
+Dialogue: 0,0:09:58.35,0:10:01.64,New,,0,0,0,,Please! Don't go back to the moon!
+Dialogue: 0,0:10:02.94,0:10:04.94,New,,0,0,0,,Please stay by my side!
+Dialogue: 0,0:10:06.11,0:10:07.40,New,,0,0,0,,By my side...
+Dialogue: 0,0:10:08.07,0:10:09.03,New,,0,0,0,,Shao-sama...
+Dialogue: 0,0:10:10.36,0:10:12.49,New,,0,0,0,,Shao-sama looks sad-deshi.
+Dialogue: 0,0:10:13.62,0:10:14.78,New,,0,0,0,,Sorry, Rishu.
+Dialogue: 0,0:10:16.12,0:10:21.33,New,,0,0,0,,It's just that a lot of things have\Nhappened and I seem a bit lost.
+Dialogue: 0,0:10:22.92,0:10:23.88,New,,0,0,0,,Shao-sama...
+Dialogue: 0,0:10:25.34,0:10:27.09,New,,0,0,0,,But I wonder why...
+Dialogue: 0,0:10:27.59,0:10:35.14,New,,0,0,0,,{\fs15}I keep wondering if I was to play Kaguya-hime,\Nwould Tasuke-sama also work hard for me?
+Dialogue: 0,0:10:39.48,0:10:47.94,New,,0,0,0,,l just keep wondering why Koichirou-san\Nwould work so hard for Ruuan-san.
+Dialogue: 0,0:10:53.86,0:10:55.28,New,,0,0,0,,I don't know-deshi...
+Dialogue: 0,0:10:56.20,0:10:58.14,New,,0,0,0,,Thank you, Rishu.
+Dialogue: 0,0:10:58.41,0:11:05.54,New,,0,0,0,,But I am a Shugogetten. I shouldn't\Nbe thinking about such things.
+Dialogue: 0,0:11:07.46,0:11:09.42,New,,0,0,0,,But it's pretty shocking...
+Dialogue: 0,0:11:10.76,0:11:13.55,New,,0,0,0,,Koichirou losing his temper, that's a first.
+Dialogue: 0,0:11:15.84,0:11:19.31,New,,0,0,0,,I guess that's because Ruuan-sensei\Nis playing Kaguya-hime.
+Dialogue: 0,0:11:19.64,0:11:22.77,New,,0,0,0,,But I think Shao-chan is more suited for the role.
+Dialogue: 0,0:11:24.23,0:11:26.48,New,,0,0,0,,Shao-chan is a spirit from the moon, right?
+Dialogue: 0,0:11:28.52,0:11:31.40,New,,0,0,0,,Don't you think that really suits the role?
+Dialogue: 0,0:11:32.15,0:11:33.74,New,,0,0,0,,But it suits her TOO well...
+Dialogue: 0,0:11:35.32,0:11:40.45,New,,0,0,0,,It suits her so well, that I think\NRuuan would do a better job.
+Dialogue: 0,0:11:41.33,0:11:42.70,New,,0,0,0,,Ha? Why?
+Dialogue: 0,0:11:43.46,0:11:46.50,New,,0,0,0,,Taketori Monogatari is a sad story, right?
+Dialogue: 0,0:11:48.17,0:11:54.34,New,,0,0,0,,No matter how important you think she is,\Nno matter how much you want her to stay...
+Dialogue: 0,0:11:55.34,0:11:58.68,New,,0,0,0,,In the end, Kaguya-hime returns to the moon.
+Dialogue: 0,0:11:59.97,0:12:00.93,New,,0,0,0,,Tasuke-sama!
+Dialogue: 0,0:12:02.06,0:12:02.93,New,,0,0,0,,That's why...
+Dialogue: 0,0:12:03.64,0:12:04.48,New,,0,0,0,,So that's why.
+Dialogue: 0,0:12:05.44,0:12:07.31,New,,0,0,0,,That sorrowful face...
+Dialogue: 0,0:12:14.07,0:12:14.90,New,,0,0,0,,I...
+Dialogue: 0,0:12:17.20,0:12:18.04,New,,0,0,0,,I...
+Dialogue: 0,0:12:18.91,0:12:25.31,New,,0,0,0,,Tasuke-sama is lonely in his heart,\Nthat's why I stayed to protect him, but...
+Dialogue: 0,0:12:30.21,0:12:40.80,New,,0,0,0,,Looking up into the night sky filled\Nwith sparkling stars as if praying
+Dialogue: 0,0:12:30.21,0:12:40.80,New,,0,0,0,,{\an8}Hoshitachi ga kagayaku yosora o inoriyouni miageta
+Dialogue: 0,0:12:42.68,0:12:54.40,New,,0,0,0,,In the same sadness and pain everyone\Nelse is in, keep on shining, keep on living
+Dialogue: 0,0:12:42.68,0:12:54.40,New,,0,0,0,,{\an8}Daremomina onaji kanashimi o kakenagara ikiteruno
+Dialogue: 0,0:12:55.40,0:13:11.33,New,,0,0,0,,Holding tight that swaying thought,\Ncontinuing to walk towards you
+Dialogue: 0,0:12:55.40,0:13:11.33,New,,0,0,0,,{\an8}Yureru omoi daite aruki tsudzuketeku anata
+Dialogue: 0,0:13:13.75,0:13:24.76,New,,0,0,0,,The moon will surely be in the sky,\Nlike showing those lost the way home
+Dialogue: 0,0:13:13.75,0:13:24.76,New,,0,0,0,,{\an8}Tsukiga kanarazu sora ni maikaettekuru youni
+Dialogue: 0,0:13:26.26,0:13:37.02,New,,0,0,0,,Even though we are separated,\NI will keep watching over you
+Dialogue: 0,0:13:26.26,0:13:37.02,New,,0,0,0,,{\an8}Sukoshi hanaretei temo anata o mimamotteiru
+Dialogue: 0,0:13:38.78,0:13:45.03,New,,0,0,0,,Always watching over you
+Dialogue: 0,0:13:38.78,0:13:45.03,New,,0,0,0,,{\an8}Kanarazu mimamotteiru
+Dialogue: 0,0:13:46.72,0:13:47.96,New,,0,0,0,,{\an8}Taketori Monogatari\N(Tale of the Bamboo Cutter)
+Dialogue: 0,0:13:52.87,0:13:53.87,New,,0,0,0,,Koichirou-san!
+Dialogue: 0,0:13:55.25,0:13:58.50,New,,0,0,0,,Umm, is it okay if I practice with you?
+Dialogue: 0,0:13:59.25,0:14:00.38,New,,0,0,0,,Shao-chan?
+Dialogue: 0,0:14:03.51,0:14:09.56,New,,0,0,0,,Koichirou-san, are you working hard for Ruuan-san?
+Dialogue: 0,0:14:12.81,0:14:16.19,New,,0,0,0,,Why is that so? Why is it because of Ruuan-san?
+Dialogue: 0,0:14:19.78,0:14:23.15,New,,0,0,0,,Ahh sorry! I asked too much...
+Dialogue: 0,0:14:23.74,0:14:25.86,New,,0,0,0,,Shao? Shao?
+Dialogue: 0,0:14:26.45,0:14:30.12,New,,0,0,0,,Saying it's because of Ruuan-sensei isn't exactly true.
+Dialogue: 0,0:14:31.66,0:14:35.50,New,,0,0,0,,I might be really for my self-confidence...
+Dialogue: 0,0:14:35.69,0:14:37.57,New,,0,0,0,,For yourself?
+Dialogue: 0,0:14:38.32,0:14:44.41,New,,0,0,0,,The emperor that I play had been exchanging\Nletters with Kaguya-hime for three years.
+Dialogue: 0,0:14:44.87,0:14:49.75,New,,0,0,0,,That shows how deep their relationship was, right?
+Dialogue: 0,0:14:50.66,0:14:56.75,New,,0,0,0,,And at the end when Kaguya-hime needs to\Nreturn to the moon, the emperor says this:
+Dialogue: 0,0:14:58.96,0:15:02.51,New,,0,0,0,,Please don't go back to the moon!
+Dialogue: 0,0:15:02.93,0:15:04.89,New,,0,0,0,,Please stay by my side!
+Dialogue: 0,0:15:06.05,0:15:06.55,New,,0,0,0,,Maybe...
+Dialogue: 0,0:15:08.22,0:15:08.93,New,,0,0,0,,Maybe?
+Dialogue: 0,0:15:09.22,0:15:12.56,New,,0,0,0,,If I said these lines with all my feelings,
+Dialogue: 0,0:15:17.57,0:15:19.23,New,,0,0,0,,would Ruuan-sensei...
+Dialogue: 0,0:15:19.86,0:15:22.78,New,,0,0,0,,Say "yes” to me?
+Dialogue: 0,0:15:38.71,0:15:40.96,New,,0,0,0,,Don't worry, Koichirou-san...
+Dialogue: 0,0:15:41.72,0:15:42.97,New,,0,0,0,,Shao...
+Dialogue: 0,0:15:46.72,0:15:50.72,New,,0,0,0,,Ruuan-san would certainly say "yes” in return.
+Dialogue: 0,0:15:51.39,0:15:56.60,New,,0,0,0,,That's because Kaguya-hime doesn't\Nwant to go back to the moon either...
+Dialogue: 0,0:15:57.69,0:15:59.61,New,,0,0,0,,That's why she would surely...
+Dialogue: 0,0:16:00.61,0:16:01.32,New,,0,0,0,,Shao...
+Dialogue: 0,0:16:04.45,0:16:07.91,New,,0,0,0,,There's a really beautiful story in Japan...
+Dialogue: 0,0:16:09.12,0:16:12.95,New,,0,0,0,,beautiful, gentle, and yet somehow...
+Dialogue: 0,0:16:14.41,0:16:16.87,New,,0,0,0,,...a very sad story.
+Dialogue: 0,0:16:24.02,0:16:25.44,New,,0,0,0,,{\an6\fs13}Crane Hill\NPublic High School\NCulture Festival
+Dialogue: 0,0:16:25.47,0:16:29.55,New,,0,0,0,,Oh, what's this?
+Dialogue: 0,0:16:30.43,0:16:33.56,New,,0,0,0,,A small girl is in the bamboo!
+Dialogue: 0,0:16:37.69,0:16:38.73,New,,0,0,0,,Yo, Shichiri!
+Dialogue: 0,0:16:38.77,0:16:39.15,New,,0,0,0,,Huh!?
+Dialogue: 0,0:16:39.27,0:16:40.23,New,,0,0,0,,(Ahh, no.)
+Dialogue: 0,0:16:40.73,0:16:42.23,New,,0,0,0,,Yo! Gramps!
+Dialogue: 0,0:16:44.28,0:16:46.74,New,,0,0,0,,Did you find something interesting?
+Dialogue: 0,0:16:47.82,0:16:49.20,New,,0,0,0,,That idiot...
+Dialogue: 0,0:16:48.87,0:16:50.96,New,,0,0,0,,Ah, Grandma, take a look!
+Dialogue: 0,0:16:51.45,0:16:53.66,New,,0,0,0,,A cute small girl was in the bamboo!
+Dialogue: 0,0:16:53.87,0:16:55.25,New,,0,0,0,,Ah, really!
+Dialogue: 0,0:16:55.62,0:16:57.50,New,,0,0,0,,This fella's pretty cute!
+Dialogue: 0,0:17:00.17,0:17:02.30,New,,0,0,0,,What are you getting all tensed up for?
+Dialogue: 0,0:17:02.38,0:17:04.42,New,,0,0,0,,Ru - Ruuan-sensei...
+Dialogue: 0,0:17:09.47,0:17:12.18,New,,0,0,0,,Keep up the good work, emperor-sama.
+Dialogue: 0,0:17:15.35,0:17:17.85,New,,0,0,0,,Ah, this is so hot...
+Dialogue: 0,0:17:20.02,0:17:22.11,New,,0,0,0,,Ruuan-sensei! You're not going to go out like...!
+Dialogue: 0,0:17:22.11,0:17:25.82,New,,0,0,0,,Here we go! Taa-sama! (Ahh, no), Gramps!
+Dialogue: 0,0:17:38.29,0:17:40.00,New,,0,0,0,,Those guys...
+Dialogue: 0,0:17:41.96,0:17:43.25,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:17:44.30,0:17:45.05,New,,0,0,0,,Thanks!
+Dialogue: 0,0:17:46.13,0:17:48.26,New,,0,0,0,,Umm, do you have a moment?
+Dialogue: 0,0:17:50.26,0:17:54.93,New,,0,0,0,,R-Regret... Like the sparrow's\Nenriching I was thinking...
+Dialogue: 0,0:17:55.68,0:17:58.43,New,,0,0,0,,Good memories were just bad luck...
+Dialogue: 0,0:17:59.81,0:18:02.27,New,,0,0,0,,Good, that's a great atmosphere!
+Dialogue: 0,0:18:07.44,0:18:11.70,New,,0,0,0,,{\fs15}"Why would someone work hard for someone else\Neven if the other person is their master”, huh?
+Dialogue: 0,0:18:15.54,0:18:16.41,New,,0,0,0,,Are you...
+Dialogue: 0,0:18:18.08,0:18:22.04,New,,0,0,0,,Are you working hard for me because I'm your master?
+Dialogue: 0,0:18:29.59,0:18:30.30,New,,0,0,0,,That's not true...
+Dialogue: 0,0:18:37.06,0:18:41.81,New,,0,0,0,,You said it yourself that you can take care of yourself,
+Dialogue: 0,0:18:42.06,0:18:47.27,New,,0,0,0,,so, so I'm staying beside you because of...
+Dialogue: 0,0:18:49.28,0:18:51.95,New,,0,0,0,,If it was for you, I would work hard.
+Dialogue: 0,0:18:54.24,0:18:57.58,New,,0,0,0,,If it's for you, no matter how hard it is, I can do it.
+Dialogue: 0,0:18:59.45,0:19:05.17,New,,0,0,0,,{\fs15}Someone working hard for someone else it's not\Nbecause the other person is his or her master.
+Dialogue: 0,0:19:06.34,0:19:06.98,New,,0,0,0,,It's just...
+Dialogue: 0,0:19:07.88,0:19:08.63,New,,0,0,0,,Just?
+Dialogue: 0,0:19:10.89,0:19:11.73,New,,0,0,0,,Just...
+Dialogue: 0,0:19:12.02,0:19:13.15,New,,0,0,0,,Tasuke!
+Dialogue: 0,0:19:14.27,0:19:15.77,New,,0,0,0,,What are you two doing?
+Dialogue: 0,0:19:16.23,0:19:17.40,New,,0,0,0,,It's your turn!
+Dialogue: 0,0:19:18.15,0:19:19.46,New,,0,0,0,,Ok, got it!
+Dialogue: 0,0:19:23.41,0:19:28.12,New,,0,0,0,,It's just... The other person means a lot to him or her.
+Dialogue: 0,0:19:37.71,0:19:40.92,New,,0,0,0,,But Kaguya-hime is very troublesome too...
+Dialogue: 0,0:19:41.51,0:19:43.59,New,,0,0,0,,Hey Gramps, where'd that towel come from?
+Dialogue: 0,0:19:45.60,0:19:47.43,New,,0,0,0,,Why are you hiding it?
+Dialogue: 0,0:19:47.47,0:19:49.10,New,,0,0,0,,Koichirou, you ready?
+Dialogue: 0,0:19:58.48,0:20:00.32,New,,0,0,0,,Where is Kaguya-hime?
+Dialogue: 0,0:20:00.48,0:20:01.49,New,,0,0,0,,Where is she?
+Dialogue: 0,0:20:00.98,0:20:01.90,New,,0,0,0,,Good, good!
+Dialogue: 0,0:20:05.29,0:20:07.88,New,,0,0,0,,I will bring Kaguya-hime back with me!
+Dialogue: 0,0:20:08.67,0:20:10.25,New,,0,0,0,,E - Emperor-sama!
+Dialogue: 0,0:20:13.47,0:20:22.35,New,,0,0,0,,Emperor-sama, if you would take me\Nby force, you will not be able to see me.
+Dialogue: 0,0:20:26.81,0:20:27.65,New,,0,0,0,,Very well...
+Dialogue: 0,0:20:28.77,0:20:31.19,New,,0,0,0,,I will not take you back by force.
+Dialogue: 0,0:20:33.32,0:20:35.07,New,,0,0,0,,I understand, really.
+Dialogue: 0,0:20:38.08,0:20:42.33,New,,0,0,0,,Kaguya-hime wants to stay with Grandpa, right?
+Dialogue: 0,0:20:44.83,0:20:45.54,New,,0,0,0,,What about Grandma?
+Dialogue: 0,0:20:46.38,0:20:50.92,New,,0,0,0,,I know that I can never become Tasuke-kun, but...
+Dialogue: 0,0:20:51.42,0:20:54.17,New,,0,0,0,,But being like this would be fine.
+Dialogue: 0,0:20:57.51,0:21:05.60,New,,0,0,0,,Being like this, maybe I can move\NRuuan-sensei's heart with my words.
+Dialogue: 0,0:21:06.35,0:21:08.61,New,,0,0,0,,Even if it's just this moment.
+Dialogue: 0,0:21:15.03,0:21:18.11,New,,0,0,0,,Kaguya-hime, why are you crying?
+Dialogue: 0,0:21:18.57,0:21:23.66,New,,0,0,0,,Because, tonight, I have to return to the moon.
+Dialogue: 0,0:21:25.21,0:21:29.29,New,,0,0,0,,What!? How can something\Nlike that be allowed to happen?
+Dialogue: 0,0:21:30.80,0:21:32.47,New,,0,0,0,,Something like that...
+Dialogue: 0,0:21:34.92,0:21:39.93,New,,0,0,0,,I am like Kaguya-hime - someday I\Nwould have to leave Tasuke-sama's side...
+Dialogue: 0,0:21:43.72,0:21:46.89,New,,0,0,0,,Ah, that light is...
+Dialogue: 0,0:21:47.10,0:21:50.23,New,,0,0,0,,Yoshi! Shao-chan, your turn!
+Dialogue: 0,0:22:01.91,0:22:05.45,New,,0,0,0,,Finally, the one sent to take me back is here.
+Dialogue: 0,0:22:05.91,0:22:07.12,New,,0,0,0,,What's that?
+Dialogue: 0,0:22:09.92,0:22:11.54,New,,0,0,0,,Wow...
+Dialogue: 0,0:22:12.53,0:22:13.52,New,,0,0,0,,No way...
+Dialogue: 0,0:22:15.83,0:22:16.51,New,,0,0,0,,Wait!
+Dialogue: 0,0:22:17.55,0:22:19.81,New,,0,0,0,,I will protect Kaguya-hime!
+Dialogue: 0,0:22:30.65,0:22:32.90,New,,0,0,0,,Ah... My strength...
+Dialogue: 0,0:22:38.36,0:22:42.16,New,,0,0,0,,I will not... I will not allow her\Nto be taken back to the moon!
+Dialogue: 0,0:22:43.03,0:22:45.79,New,,0,0,0,,Kaguya-hime, I am here to take you back.
+Dialogue: 0,0:22:47.33,0:22:48.20,New,,0,0,0,,Come
+Dialogue: 0,0:23:03.68,0:23:05.64,New,,0,0,0,,Don't worry, Koichirou-san...
+Dialogue: 0,0:23:06.52,0:23:10.23,New,,0,0,0,,Ruuan-san would surely say "yes".
+Dialogue: 0,0:23:11.23,0:23:12.10,New,,0,0,0,,Because...
+Dialogue: 0,0:23:13.56,0:23:20.52,New,,0,0,0,,Kaguya-hime really... doesn't want to go back either.
+Dialogue: 0,0:23:26.58,0:23:27.91,New,,0,0,0,,Kaguya-hime!
+Dialogue: 0,0:23:37.21,0:23:40.84,New,,0,0,0,,Please... Please don't go back to the moon.
+Dialogue: 0,0:23:41.72,0:23:43.72,New,,0,0,0,,Please stay by my side!
+Dialogue: 0,0:23:50.73,0:24:00.25,New,,0,0,0,,Emperor-sama, although I'm not human like\Nyou, you still have such deep feelings for me.
+Dialogue: 0,0:24:01.28,0:24:03.13,New,,0,0,0,,Was that in the script?
+Dialogue: 0,0:24:03.91,0:24:10.33,New,,0,0,0,,But I have a place I must return\Nto so I cannot stay with you, but...
+Dialogue: 0,0:24:13.50,0:24:19.23,New,,0,0,0,,Those feelings of yours... I'm very happy.
+Dialogue: 0,0:24:33.85,0:24:34.89,New,,0,0,0,,Please wait!
+Dialogue: 0,0:24:40.82,0:24:45.99,New,,0,0,0,,Kaguya-hime, you don't actually want\Nto return to the moon, am l right?
+Dialogue: 0,0:24:46.70,0:24:47.74,New,,0,0,0,,Shaorin...
+Dialogue: 0,0:24:48.37,0:24:49.12,New,,0,0,0,,Shao...
+Dialogue: 0,0:24:49.83,0:24:55.92,New,,0,0,0,,I am a messenger from the moon, but\NI will not take you back to the moon.
+Dialogue: 0,0:24:56.25,0:24:58.54,New,,0,0,0,,What?
+Dialogue: 0,0:24:58.84,0:25:03.17,New,,0,0,0,,Kaguya-hime, please stay with the emperor.
+Dialogue: 0,0:25:04.30,0:25:08.39,New,,0,0,0,,Please don't leave the person\Nwho is working hard for you.
+Dialogue: 0,0:25:09.26,0:25:14.52,New,,0,0,0,,Please don't leave painful memories for\Nthe one who thinks importantly of you.
+Dialogue: 0,0:25:15.31,0:25:18.48,New,,0,0,0,,Please, I beg of you, Kaguya-hime...
+Dialogue: 0,0:25:19.15,0:25:21.23,New,,0,0,0,,My stage...!
+Dialogue: 0,0:25:30.91,0:25:31.78,New,,0,0,0,,It's ok.
+Dialogue: 0,0:25:32.95,0:25:39.88,New,,0,0,0,,Messenger, Kaguya-hime has a world\Nwhere she must return to, right?
+Dialogue: 0,0:25:40.84,0:25:43.07,New,,0,0,0,,I'm fine with that.
+Dialogue: 0,0:25:44.59,0:25:47.93,New,,0,0,0,,With those words the princess\Nhas left me with just now...
+Dialogue: 0,0:25:48.84,0:25:50.97,New,,0,0,0,,It's enough for me.
+Dialogue: 0,0:25:54.93,0:25:56.06,New,,0,0,0,,Why...
+Dialogue: 0,0:25:58.06,0:25:59.77,New,,0,0,0,,Then, let us leave.
+Dialogue: 0,0:26:02.32,0:26:03.86,New,,0,0,0,,W... Why...
+Dialogue: 0,0:26:05.36,0:26:08.93,New,,0,0,0,,Does Koichirou-san really\Nthink this is the right ending?
+Dialogue: 0,0:26:10.62,0:26:11.74,New,,0,0,0,,Really...
+Dialogue: 0,0:26:11.74,0:26:13.58,New,,0,0,0,,Just like this?
+Dialogue: 0,0:26:17.16,0:26:18.03,New,,0,0,0,,Really...
+Dialogue: 0,0:26:24.56,0:26:25.42,New,,0,0,0,,Like this...?
+Dialogue: 0,0:26:45.99,0:26:47.32,New,,0,0,0,,Hey, Shaorin.
+Dialogue: 0,0:26:47.90,0:26:48.57,New,,0,0,0,,Yes?
+Dialogue: 0,0:26:49.70,0:26:53.87,New,,0,0,0,,Endou-kun seems more adult than you ever were.
+Dialogue: 0,0:26:56.83,0:27:00.33,New,,0,0,0,,You thought you were Kaguya-hime.
+Dialogue: 0,0:27:01.08,0:27:03.25,New,,0,0,0,,Like how you don't want to return to the moon...
+Dialogue: 0,0:27:03.42,0:27:07.67,New,,0,0,0,,{\fs15}Like not wanting to leave someone, or not\Nwanting to leave others with painful memories,
+Dialogue: 0,0:27:07.88,0:27:12.18,New,,0,0,0,,that's actually all the words in your heart.
+Dialogue: 0,0:27:14.47,0:27:16.18,New,,0,0,0,,Before that, you must...
+Dialogue: 0,0:27:18.27,0:27:19.81,New,,0,0,0,,Before... That?
+Dialogue: 0,0:27:20.35,0:27:23.02,New,,0,0,0,,Ahh, this is so hot!
+Dialogue: 0,0:27:24.82,0:27:29.61,New,,0,0,0,,Yup, you must understand them,\Nyou've got feelings too, right?
+Dialogue: 0,0:27:34.49,0:27:40.29,New,,0,0,0,,Not wanting to separate with her important\Nsomeone, the weeping Kaguya-hime...
+Dialogue: 0,0:27:42.33,0:27:46.33,New,,0,0,0,,In the end, is returning to the moon...
+Dialogue: 0,0:27:47.55,0:27:48.46,New,,0,0,0,,Shao!
+Dialogue: 0,0:27:49.09,0:27:50.26,New,,0,0,0,,Tasuke-sama...
+Dialogue: 0,0:27:51.89,0:27:52.72,New,,0,0,0,,Thanks for the hard work.
+Dialogue: 0,0:27:54.51,0:28:05.31,New,,0,0,0,,{\fs15}In the end, did she return to the moon because\Nshe realized the feelings I still don't understand?
+Dialogue: 0,0:28:11.75,0:28:20.39,New,,0,0,0,,The first time I met the important you
+Dialogue: 0,0:28:11.75,0:28:20.39,New,,0,0,0,,{\an8}Taisetsuna anata o hajimete mita toki
+Dialogue: 0,0:28:22.97,0:28:31.69,New,,0,0,0,,I realized that you have always been waiting for me
+Dialogue: 0,0:28:22.97,0:28:31.69,New,,0,0,0,,{\an8}Zutto watashi no koto matteita kigashitano
+Dialogue: 0,0:28:34.44,0:28:42.99,New,,0,0,0,,Therefore, now I use my love\Nto overcome time and space
+Dialogue: 0,0:28:34.44,0:28:42.99,New,,0,0,0,,{\an8}Dakara ima jikuu o koeta ai
+Dialogue: 0,0:28:45.58,0:28:59.93,New,,0,0,0,,Taking care of each other, growing\Ntogether, quietly, slowly...
+Dialogue: 0,0:28:45.58,0:28:59.93,New,,0,0,0,,{\an8}Tasukeai sorateruno sotto sotto
+Dialogue: 0,0:29:01.26,0:29:03.64,New,,0,0,0,,I'll Follow You
+Dialogue: 0,0:29:04.05,0:29:12.27,New,,0,0,0,,Even if darkness engulfs us
+Dialogue: 0,0:29:04.05,0:29:12.27,New,,0,0,0,,{\an8}Kurai yami ga futari o tsutsundemo
+Dialogue: 0,0:29:12.74,0:29:22.78,New,,0,0,0,,No matter how long, I will never let go of your hand
+Dialogue: 0,0:29:12.74,0:29:22.78,New,,0,0,0,,{\an8}itsumo tsunaida te o hanasanai kara
+Dialogue: 0,0:29:23.62,0:29:25.91,New,,0,0,0,,I'll Follow You
+Dialogue: 0,0:29:26.38,0:29:34.34,New,,0,0,0,,Sharing pain and joy
+Dialogue: 0,0:29:26.38,0:29:34.34,New,,0,0,0,,{\an8}Wakachigauno itami mo yokobimo
+Dialogue: 0,0:29:35.03,0:29:46.85,New,,0,0,0,,Until the day we return to the far away star
+Dialogue: 0,0:29:35.03,0:29:46.85,New,,0,0,0,,{\an8}Yagate tooihoshi ni kaeru sono hi made
+Dialogue: 0,0:29:47.29,0:29:52.60,New,,0,0,0,,I'll Follow You
+
