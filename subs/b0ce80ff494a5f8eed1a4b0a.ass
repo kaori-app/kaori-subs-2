@@ -1,0 +1,394 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title:
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 853
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Funimitation,28.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,0.0,2,40,40,25,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.44,0:00:19.50,Default,,0,0,0,,Hey, cutie. Tell me\Nyour mail address.
+Dialogue: 0,0:00:20.04,0:00:21.58,Default,,0,0,0,,Let's get something\Nto eat at WacDonald's.
+Dialogue: 0,0:00:21.58,0:00:23.75,Default,,0,0,0,,Hey, come on, cutie~
+Dialogue: 0,0:00:25.09,0:00:28.72,Default,,0,0,0,,Shut up! I'm a guy!
+Dialogue: 0,0:00:38.49,0:00:41.46,Default,,0,0,0,,Hi, everyone! How're ya doing?
+Dialogue: 0,0:00:41.92,0:00:43.85,Default,,0,0,0,,I'm doing great!
+Dialogue: 0,0:00:44.48,0:00:45.02,Default,,0,0,0,,A demon?!
+Dialogue: 0,0:00:45.79,0:00:49.02,Default,,0,0,0,,Pretty soon, a fantastic\Nparty is gonna start up.
+Dialogue: 0,0:00:49.74,0:00:51.53,Default,,0,0,0,,So there are demons\Nin this age as well?
+Dialogue: 0,0:00:52.08,0:00:55.08,Default,,0,0,0,,I hope everyone has fun!
+Dialogue: 0,0:00:57.53,0:01:01.66,Default,,0,0,0,,I'll take some time out of my\Njourney to exterminate you!
+Dialogue: 0,0:01:01.66,0:01:02.28,Default,,0,0,0,,Sit!
+Dialogue: 0,0:01:03.64,0:01:04.76,Default,,0,0,0,,What was that?
+Dialogue: 0,0:01:04.76,0:01:07.87,Default,,0,0,0,,Inuyasha! What are you thinking?
+Dialogue: 0,0:01:09.16,0:01:09.79,Default,,0,0,0,,Huh?
+Dialogue: 0,0:01:10.49,0:01:14.54,Default,,0,0,0,,I don't know which one of\Nthe cursed springs you fell into,
+Dialogue: 0,0:01:14.54,0:01:18.86,Default,,0,0,0,,but your transformation\Nlooks a little incomplete, huh?
+Dialogue: 0,0:01:18.86,0:01:21.12,Default,,0,0,0,,Hey, your voice\Nsounds a lot like mine.
+Dialogue: 0,0:01:26.01,0:01:27.30,Default,,0,0,0,,What the hell do you\Nthink you're doing?!
+Dialogue: 0,0:01:28.01,0:01:32.05,Default,,0,0,0,,In this form, you\Nlook {\i1}so much better{\i0}!
+Dialogue: 0,0:01:33.64,0:01:35.72,Default,,0,0,0,,Yo, you're pretty awesome too!
+Dialogue: 0,0:01:36.26,0:01:38.94,Default,,0,0,0,,Hey, what's your name?\NWhat's your mail address?
+Dialogue: 0,0:01:38.94,0:01:40.35,Default,,0,0,0,,What are your 3 sizes?
+Dialogue: 0,0:01:40.35,0:01:42.22,Default,,0,0,0,,Are you Miroku-sama's teacher?
+Dialogue: 0,0:01:42.23,0:01:47.10,Default,,0,0,0,,Hey you! You've got some guts to\Nbe flirting with Kagome in front of me!
+Dialogue: 0,0:01:48.81,0:01:51.51,Default,,0,0,0,,Everyone, let's\Nbe friends, okay?
+Dialogue: 0,0:01:53.04,0:01:55.06,Default,,0,0,0,,Daaaarliiiiing!
+Dialogue: 0,0:01:55.37,0:01:58.15,Default,,0,0,0,,Wha, wait, wait, Lum! I'm sorry!
+Dialogue: 0,0:01:58.15,0:02:01.36,Default,,0,0,0,,I won't forgive infidelity!
+Dialogue: 0,0:02:03.64,0:02:05.40,Default,,0,0,0,,I'll protect Kagome!
+Dialogue: 0,0:02:05.87,0:02:07.70,Default,,0,0,0,,Adamant Barrage!
+Dialogue: 0,0:02:10.54,0:02:12.74,Default,,0,0,0,,Trying to grope {\i1}me{\i0}?!
+Dialogue: 0,0:02:12.74,0:02:15.20,Default,,0,0,0,,I won't forgive you for that!
+Dialogue: 0,0:02:15.20,0:02:19.71,Default,,0,0,0,,Lion's Roar Shot!\NProud Fierce Tiger!
+Dialogue: 0,0:02:27.38,0:02:28.88,Default,,0,0,0,,Daarliiing!
+Dialogue: 0,0:02:28.88,0:02:30.17,Default,,0,0,0,,Wait up, damn it!
+Dialogue: 0,0:02:30.17,0:02:32.59,Default,,0,0,0,,Like you'll get away!
+Dialogue: 0,0:02:34.84,0:02:35.84,Default,,0,0,0,,At any rate...
+Dialogue: 0,0:02:35.84,0:02:39.13,Default,,0,0,0,,For the Weekly Shonen Sunday\N50th Anniversary Celebration...
+Dialogue: 0,0:02:39.14,0:02:41.71,Default,,0,0,0,,Everyone's gathered\Nfor a fantastic party!
+Dialogue: 0,0:02:42.37,0:02:44.81,Default,,0,0,0,,Let's begin!
+Dialogue: 0,0:02:44.83,0:02:46.05,Default,,0,0,0,,Good job!
+Dialogue: 0,0:03:30.83,0:03:34.93,Default,,0,0,0,,Tessaiga gains the\Npower of defeated enemies.
+Dialogue: 0,0:03:35.23,0:03:39.11,Default,,0,0,0,,But Tenseiga doesn't\Nhave that ability.
+Dialogue: 0,0:03:40.29,0:03:42.46,Default,,0,0,0,,Father's true intent...
+Dialogue: 0,0:03:42.86,0:03:46.69,Default,,0,0,0,,...is that my Dark Path of the\NDawn Moon's Wave becomes perfect.
+Dialogue: 0,0:03:47.87,0:03:52.34,Default,,0,0,0,,And once again Tenseiga\Nand Tessaiga become one.
+Dialogue: 0,0:03:53.26,0:03:57.02,Default,,0,0,0,,It's time you already\Naccept the will of your father.
+Dialogue: 0,0:04:01.00,0:04:05.99,Default,,0,0,0,,I, Sesshomaru, was\Nleft nothing by father.
+Dialogue: 0,0:04:06.22,0:04:07.55,Default,,0,0,0,,Was that your intention?
+Dialogue: 0,0:04:07.78,0:04:10.69,Default,,0,0,0,,Is that what your really\Nthink, Sesshomaru-sama?
+Dialogue: 0,0:04:19.61,0:04:22.93,Default,,0,0,0,,Did you mean to\Nkill me with that one?
+Dialogue: 0,0:04:23.63,0:04:27.61,Default,,0,0,0,,Sesshomaru-sama... there is\Nsomething I would like to give you.
+Dialogue: 0,0:04:28.48,0:04:30.20,Default,,0,0,0,,Byakuya of Illusions?
+Dialogue: 0,0:04:30.62,0:04:33.69,Default,,0,0,0,,You have problems\Nwith the sword, right?
+Dialogue: 0,0:04:34.79,0:04:37.76,Default,,0,0,0,,Don't get angry. I\Nknow everything.
+Dialogue: 0,0:04:38.15,0:04:42.98,Default,,0,0,0,,Your Tenseiga was formerly\Npart of Inuyasha's Tessaiga, right?
+Dialogue: 0,0:04:43.63,0:04:45.38,Default,,0,0,0,,Hmmm! With people like you...
+Dialogue: 0,0:04:47.05,0:04:49.26,Default,,0,0,0,,...I have nothing to talk about.
+Dialogue: 0,0:04:58.75,0:05:00.49,Default,,0,0,0,,Mirror shard...
+Dialogue: 0,0:05:01.83,0:05:04.31,Default,,0,0,0,,Hey you! How long are\Nyou going to sit here?
+Dialogue: 0,0:05:04.64,0:05:05.89,Default,,0,0,0,,Get out of here!
+Dialogue: 0,0:05:05.89,0:05:10.44,Default,,0,0,0,,Che?! We are here because you, the little things\Nare pot-bellied, are not capable of anything at all!
+Dialogue: 0,0:05:10.67,0:05:12.13,Default,,0,0,0,,Who is this trio\Nof pot-bellied..
+Dialogue: 0,0:05:12.79,0:05:14.20,Default,,0,0,0,,Paw, are those\Nsomething to tear off?
+Dialogue: 0,0:05:14.26,0:05:15.93,Default,,0,0,0,,Leave me alone, jerk!
+Dialogue: 0,0:05:16.03,0:05:19.28,Default,,0,0,0,,Inuyasha, you love\Nto hurt everyone...
+Dialogue: 0,0:05:19.75,0:05:23.01,Default,,0,0,0,,Ah... Miso Kagome-sama\Nis just delicious!
+Dialogue: 0,0:05:23.43,0:05:24.85,Default,,0,0,0,,Thanks, Rin-chan.
+Dialogue: 0,0:05:25.01,0:05:29.44,Default,,0,0,0,,What did I say? Food from the\Nworld of Kagome-sama is all delicious.
+Dialogue: 0,0:05:30.37,0:05:32.37,Default,,0,0,0,,Sister should learn from her...
+Dialogue: 0,0:05:32.40,0:05:34.03,Default,,0,0,0,,Did you say something to Kohaku?
+Dialogue: 0,0:05:34.40,0:05:35.52,Default,,0,0,0,,No, nothing.
+Dialogue: 0,0:05:36.07,0:05:41.40,Default,,0,0,0,,Kohaku, Sango is really a\Nfighting girl, who can only fight, but...
+Dialogue: 0,0:05:42.32,0:05:44.03,Default,,0,0,0,,... she's still sweet.
+Dialogue: 0,0:05:44.92,0:05:46.37,Default,,0,0,0,,Hands off my ass!
+Dialogue: 0,0:05:48.03,0:05:50.86,Default,,0,0,0,,Can I ever call him a brother?
+Dialogue: 0,0:05:53.99,0:05:56.11,Default,,0,0,0,,Wow, so stretchy!
+Dialogue: 0,0:05:56.16,0:05:57.76,Default,,0,0,0,,Enough, Inuyasha!
+Dialogue: 0,0:05:58.52,0:05:59.40,Default,,0,0,0,,Sit down!
+Dialogue: 0,0:06:02.13,0:06:06.08,Default,,0,0,0,,Sesshomaru-sama...\Ncome back faster.
+Dialogue: 0,0:06:06.46,0:06:08.08,Default,,0,0,0,,Oh! Sesshomaru-sama!
+Dialogue: 0,0:06:10.75,0:06:11.90,Default,,0,0,0,,Sesshomaru!
+Dialogue: 0,0:06:12.33,0:06:14.23,Default,,0,0,0,,Sesshomaru-sama!
+Dialogue: 0,0:06:15.48,0:06:17.34,Default,,0,0,0,,Sesshomaru-sama...
+Dialogue: 0,0:06:17.47,0:06:21.59,Default,,0,0,0,,... is a fragment of the\Nspirit of Kanna's mirror.
+Dialogue: 0,0:06:25.26,0:06:29.89,Default,,0,0,0,,With it, you can take\Npower from Tessaiga.
+Dialogue: 0,0:06:30.65,0:06:34.75,Default,,0,0,0,,Just insert this shard\Ninto the Tenseiga blade.
+Dialogue: 0,0:06:34.85,0:06:36.69,Default,,0,0,0,,That will be enough.
+Dialogue: 0,0:06:37.03,0:06:39.75,Default,,0,0,0,,Hmmm! That is what Naraku wants.
+Dialogue: 0,0:06:40.45,0:06:43.11,Default,,0,0,0,,So that I, Sesshomaru,\Nfight Inuyasha...
+Dialogue: 0,0:06:43.28,0:06:48.72,Default,,0,0,0,,...and if we are lucky that we both\Nweaken, will put our plan into action.
+Dialogue: 0,0:06:49.31,0:06:52.11,Default,,0,0,0,,However, it’s worth a try.
+Dialogue: 0,0:06:54.96,0:06:56.51,Default,,0,0,0,,Get the sword, Inuyasha.
+Dialogue: 0,0:06:56.93,0:06:57.66,Default,,0,0,0,,Oh?
+Dialogue: 0,0:07:05.44,0:07:10.28,Default,,0,0,0,,Inuyasha Black Tessaiga\NTranslated by: Term
+Dialogue: 0,0:07:11.75,0:07:14.39,Default,,0,0,0,,Sesshomaru, what do you want?
+Dialogue: 0,0:07:14.68,0:07:16.07,Default,,0,0,0,,He said the same,\Nreach for the sword.
+Dialogue: 0,0:07:16.46,0:07:17.41,Default,,0,0,0,,Sesshomaru...
+Dialogue: 0,0:07:17.65,0:07:19.41,Default,,0,0,0,,Going to fight Inuyasha?
+Dialogue: 0,0:07:19.71,0:07:22.07,Default,,0,0,0,,How grateful I am to\Nyou, Sesshomaru-sama!
+Dialogue: 0,0:07:22.11,0:07:27.07,Default,,0,0,0,,Inuyasha mocked your lovely\NJaken, teach him a lesson!
+Dialogue: 0,0:07:28.71,0:07:32.55,Default,,0,0,0,,Here is a stubborn\None! Still want my sword?
+Dialogue: 0,0:07:37.19,0:07:38.96,Default,,0,0,0,,It looks like you are serious.
+Dialogue: 0,0:07:39.49,0:07:41.65,Default,,0,0,0,,Then I won't hold back!
+Dialogue: 0,0:07:49.32,0:07:50.79,Default,,0,0,0,,Wind Scar!
+Dialogue: 0,0:07:53.83,0:07:55.52,Default,,0,0,0,,The Wind Scar didn't work!
+Dialogue: 0,0:08:02.02,0:08:04.43,Default,,0,0,0,,Tenseiga smells... Really...
+Dialogue: 0,0:08:05.34,0:08:07.02,Default,,0,0,0,,Wind Scar!
+Dialogue: 0,0:08:08.02,0:08:11.86,Default,,0,0,0,,Sesshomaru, you bastard!\NYou sold Naraku your soul!?
+Dialogue: 0,0:08:13.96,0:08:14.84,Default,,0,0,0,,How so?
+Dialogue: 0,0:08:15.34,0:08:16.52,Default,,0,0,0,,Sesshomaru-sama...
+Dialogue: 0,0:08:18.45,0:08:21.18,Default,,0,0,0,,From your sword bears\Nthe smell of Naraku.
+Dialogue: 0,0:08:21.78,0:08:24.10,Default,,0,0,0,,I'm sorry, this is how I smell.
+Dialogue: 0,0:08:26.05,0:08:27.26,Default,,0,0,0,,Mugen but Byakuya!
+Dialogue: 0,0:08:27.99,0:08:29.60,Default,,0,0,0,,A gift from Kanna.
+Dialogue: 0,0:08:29.73,0:08:33.66,Default,,0,0,0,,I gave Sesshomaru-sama a fragment\Nof the spirit of the Kanna mirror.
+Dialogue: 0,0:08:34.27,0:08:35.57,Default,,0,0,0,,Spirit of the Mirror...
+Dialogue: 0,0:08:36.14,0:08:40.53,Default,,0,0,0,,When Inuyasha fought him,\Nhe took all his strength from him.
+Dialogue: 0,0:08:40.77,0:08:43.26,Default,,0,0,0,,The demon who was\Ndefeated with difficulty...?
+Dialogue: 0,0:08:44.45,0:08:46.26,Default,,0,0,0,,Good monk, use the Wind Tunnel.
+Dialogue: 0,0:08:46.45,0:08:48.73,Default,,0,0,0,,Yes, if it works, then at\Nleast Tenseiga will be sucked.
+Dialogue: 0,0:08:49.47,0:08:51.16,Default,,0,0,0,,But Sesshomaru-sama...!
+Dialogue: 0,0:08:53.52,0:08:55.85,Default,,0,0,0,,Naraku wanted to kill Kohaku!
+Dialogue: 0,0:08:56.43,0:08:58.32,Default,,0,0,0,,But did you listen\Nto him anyway?
+Dialogue: 0,0:09:00.15,0:09:02.33,Default,,0,0,0,,Damn, how noisy here...
+Dialogue: 0,0:09:02.95,0:09:05.71,Default,,0,0,0,,How about I send you\Nsomewhere you can safely fight?
+Dialogue: 0,0:09:16.67,0:09:17.82,Default,,0,0,0,,Uh...? Moon?
+Dialogue: 0,0:09:19.32,0:09:20.58,Default,,0,0,0,,Oh! Gone!
+Dialogue: 0,0:09:20.95,0:09:22.89,Default,,0,0,0,,Where have they gone?
+Dialogue: 0,0:09:23.05,0:09:24.66,Default,,0,0,0,,In endless sleep.
+Dialogue: 0,0:09:25.42,0:09:28.54,Default,,0,0,0,,In eternal sleep, illusion.
+Dialogue: 0,0:09:28.98,0:09:30.13,Default,,0,0,0,,That's it.
+Dialogue: 0,0:09:30.22,0:09:32.13,Default,,0,0,0,,To you! Hiraikotsu!
+Dialogue: 0,0:09:35.45,0:09:36.26,Default,,0,0,0,,Ran away.
+Dialogue: 0,0:09:42.43,0:09:43.73,Default,,0,0,0,,Unbelievable...
+Dialogue: 0,0:09:44.06,0:09:47.08,Default,,0,0,0,,To use Sesshomaru,\NNaraku's power...
+Dialogue: 0,0:09:56.51,0:10:00.03,Default,,0,0,0,,I see. There really is\Nnothing stopping us.
+Dialogue: 0,0:10:00.62,0:10:04.74,Default,,0,0,0,,You disappointed me, Sesshomaru.\NFalling so much to get Tessaiga?
+Dialogue: 0,0:10:09.12,0:10:10.95,Default,,0,0,0,,Adamant Barrage!
+Dialogue: 0,0:10:17.07,0:10:19.47,Default,,0,0,0,,You disappointed\Nme too, Inuyasha.
+Dialogue: 0,0:10:19.86,0:10:22.26,Default,,0,0,0,,Is that all you can do?
+Dialogue: 0,0:10:23.11,0:10:28.24,Default,,0,0,0,,In this case, you were not\Noriginally worthy of Tessaiga.
+Dialogue: 0,0:10:30.71,0:10:33.97,Default,,0,0,0,,Hmmm! Did the scabbards\Nprotect you with their barrier?
+Dialogue: 0,0:10:34.64,0:10:36.22,Default,,0,0,0,,Sesshomaru, creature!
+Dialogue: 0,0:10:36.73,0:10:38.47,Default,,0,0,0,,You actually tried to kill me!
+Dialogue: 0,0:10:46.88,0:10:47.98,Default,,0,0,0,,Get it!
+Dialogue: 0,0:10:50.19,0:10:51.63,Default,,0,0,0,,If you are weak,\NI will kill you!
+Dialogue: 0,0:10:52.13,0:10:56.64,Default,,0,0,0,,And then I'll throw\NTessaiga and Tenseiga!
+Dialogue: 0,0:10:59.19,0:11:05.51,Default,,0,0,0,,Prove to me Inuyasha that not I, but\Nyou are the true receiver of Tessaiga.
+Dialogue: 0,0:11:06.00,0:11:07.22,Default,,0,0,0,,Prove it?
+Dialogue: 0,0:11:07.84,0:11:11.03,Default,,0,0,0,,I mean, if I win, will\Nyou finally give up?
+Dialogue: 0,0:11:11.35,0:11:12.40,Default,,0,0,0,,Well, try it.
+Dialogue: 0,0:11:17.57,0:11:22.81,Default,,0,0,0,,If it blows you away, Inuyasha,\Nit means you could do no more.
+Dialogue: 0,0:11:23.57,0:11:26.64,Default,,0,0,0,,This is not the\Nlimit of my strength!
+Dialogue: 0,0:11:38.49,0:11:42.15,Default,,0,0,0,,Well, you are a villain,\NSesshomaru. No pity at all.
+Dialogue: 0,0:11:42.64,0:11:45.20,Default,,0,0,0,,You strongly hate Inuyasha.
+Dialogue: 0,0:11:45.36,0:11:47.30,Default,,0,0,0,,This is what we use.
+Dialogue: 0,0:11:47.63,0:11:53.24,Default,,0,0,0,,Sesshomaru seems to be\Nstrongly tied to his father's sword.
+Dialogue: 0,0:11:54.62,0:11:55.78,Default,,0,0,0,,I see.
+Dialogue: 0,0:11:55.91,0:11:59.12,Default,,0,0,0,,Therefore, it was enough\Nto add fuel to the fire.
+Dialogue: 0,0:11:59.86,0:12:02.25,Default,,0,0,0,,Even knowing\Nthat this is a trap...
+Dialogue: 0,0:12:03.13,0:12:06.26,Default,,0,0,0,,... Sesshomaru went into it,\Nburned by the desire to kill Inuyasha.
+Dialogue: 0,0:12:06.65,0:12:08.79,Default,,0,0,0,,How I wanted it.
+Dialogue: 0,0:12:10.14,0:12:13.05,Default,,0,0,0,,Yes. And it seems he has\Nalready succeeded in this.
+Dialogue: 0,0:12:15.94,0:12:17.72,Default,,0,0,0,,I wonder if Inuyasha is alright?
+Dialogue: 0,0:12:18.64,0:12:20.10,Default,,0,0,0,,Sesshomaru-sama...!
+Dialogue: 0,0:12:23.18,0:12:25.18,Default,,0,0,0,,Those strange clouds thickened.
+Dialogue: 0,0:12:30.74,0:12:32.04,Default,,0,0,0,,Totosai-sama!
+Dialogue: 0,0:12:32.93,0:12:35.53,Default,,0,0,0,,It seems that everything\Nhas already begun.
+Dialogue: 0,0:12:35.76,0:12:37.25,Default,,0,0,0,,Do you know what's going on?
+Dialogue: 0,0:12:37.89,0:12:39.61,Default,,0,0,0,,U... and... Want to see?
+Dialogue: 0,0:12:39.76,0:12:41.09,Default,,0,0,0,,Please!
+Dialogue: 0,0:12:41.24,0:12:42.70,Default,,0,0,0,,Hmm... Here.
+Dialogue: 0,0:12:47.13,0:12:48.57,Default,,0,0,0,,Sesshomaru-sama!
+Dialogue: 0,0:12:48.87,0:12:50.92,Default,,0,0,0,,Inuyasha... Where is Inuyasha?
+Dialogue: 0,0:13:16.20,0:13:18.98,Default,,0,0,0,,Hmmm! In desperation,\Nturned into a demon?
+Dialogue: 0,0:13:25.88,0:13:26.82,Default,,0,0,0,,Inuyasha!
+Dialogue: 0,0:13:27.21,0:13:28.63,Default,,0,0,0,,But, that face...
+Dialogue: 0,0:13:28.90,0:13:32.09,Default,,0,0,0,,Yes... The demon's blood\Nin it began to take over.
+Dialogue: 0,0:13:33.69,0:13:36.52,Default,,0,0,0,,Tessaiga responds to\Nmy increased strength.
+Dialogue: 0,0:13:38.61,0:13:40.91,Default,,0,0,0,,It resonates with\NInuyasha's sword.
+Dialogue: 0,0:13:42.17,0:13:46.71,Default,,0,0,0,,The strength taken from\NTessaiga flows into me.
+Dialogue: 0,0:13:46.96,0:13:48.42,Default,,0,0,0,,Sesshomaru!
+Dialogue: 0,0:13:53.66,0:13:56.78,Default,,0,0,0,,Forces are back!
+Dialogue: 0,0:13:59.45,0:14:00.60,Default,,0,0,0,,Great!
+Dialogue: 0,0:14:03.52,0:14:07.57,Default,,0,0,0,,Hmmm! When did the swords\Nclash part of the force go back?
+Dialogue: 0,0:14:13.81,0:14:17.33,Default,,0,0,0,,So much you want to\Ngo back to Inuyasha?
+Dialogue: 0,0:14:17.48,0:14:19.32,Default,,0,0,0,,Wind Scar!
+Dialogue: 0,0:14:21.49,0:14:24.52,Default,,0,0,0,,Hmm... Backlash Wave!
+Dialogue: 0,0:14:30.47,0:14:33.40,Default,,0,0,0,,We'll handle it, Tessaiga!
+Dialogue: 0,0:14:33.42,0:14:35.13,Default,,0,0,0,,Backlash Wave!
+Dialogue: 0,0:14:43.19,0:14:44.07,Default,,0,0,0,,Amazing!
+Dialogue: 0,0:14:44.30,0:14:46.07,Default,,0,0,0,,He returned the Backlash\NWave with a Backlash Wave!
+Dialogue: 0,0:15:08.09,0:15:11.22,Default,,0,0,0,,Next I will return the\NAdamant Barrage!
+Dialogue: 0,0:15:11.68,0:15:15.87,Default,,0,0,0,,Inuyasha... if you are a true\Nreceiver of Tessaiga, then...
+Dialogue: 0,0:15:19.48,0:15:21.33,Default,,0,0,0,,Dark Path of the\NDawn Moon's Wave!
+Dialogue: 0,0:15:22.51,0:15:24.36,Default,,0,0,0,,Try to repel this blow.
+Dialogue: 0,0:15:34.20,0:15:39.36,Default,,0,0,0,,So Sesshomaru, looking him straight in the forehead,\Nused the Dark Path of the Dawn Moon's Wave.
+Dialogue: 0,0:15:39.80,0:15:41.47,Default,,0,0,0,,You can’t run away from it.
+Dialogue: 0,0:15:41.89,0:15:44.03,Default,,0,0,0,,Byakuya, show me this.
+Dialogue: 0,0:15:47.13,0:15:48.71,Default,,0,0,0,,Abomination.
+Dialogue: 0,0:15:49.95,0:15:51.68,Default,,0,0,0,,Surely you can see something?
+Dialogue: 0,0:15:51.93,0:15:53.68,Default,,0,0,0,,Yes, you can see perfectly.
+Dialogue: 0,0:15:54.11,0:15:56.94,Default,,0,0,0,,It can be seen how\NInuyasha disappears in Meidō.
+Dialogue: 0,0:16:03.41,0:16:07.88,Default,,0,0,0,,Dark Path of the Dawn Moon's\NWave, I studied the attack.
+Dialogue: 0,0:16:08.91,0:16:12.56,Default,,0,0,0,,If fate is destined\Nto be yours,...
+Dialogue: 0,0:16:13.07,0:16:15.44,Default,,0,0,0,,... then try to pick it up.
+Dialogue: 0,0:16:16.34,0:16:19.23,Default,,0,0,0,,Damn it. Nothing comes out!
+Dialogue: 0,0:16:19.23,0:16:21.91,Default,,0,0,0,,Need to think of\Nsomething! Anything!
+Dialogue: 0,0:16:23.01,0:16:25.21,Default,,0,0,0,,What should I do, Tessaiga?
+Dialogue: 0,0:16:27.18,0:16:29.24,Default,,0,0,0,,Is that all, Inuyasha?
+Dialogue: 0,0:16:30.01,0:16:33.18,Default,,0,0,0,,But you should have been\Nthe receiver of Tessaiga...
+Dialogue: 0,0:16:34.28,0:16:36.60,Default,,0,0,0,,Father, that's all he can do.
+Dialogue: 0,0:16:37.59,0:16:40.48,Default,,0,0,0,,Goodbye Disappear in\Nthe realm of the dead...
+Dialogue: 0,0:16:41.13,0:16:43.04,Default,,0,0,0,,... together with Inuyasha.
+Dialogue: 0,0:16:51.09,0:16:52.19,Default,,0,0,0,,T... Tessaiga...!
+Dialogue: 0,0:16:56.13,0:16:57.67,Default,,0,0,0,,W-What is this?
+Dialogue: 0,0:16:59.77,0:17:01.32,Default,,0,0,0,,Dragon Tessaiga!
+Dialogue: 0,0:17:10.15,0:17:11.85,Default,,0,0,0,,Is this the Inuyasha\Ndemonic energy?
+Dialogue: 0,0:17:13.18,0:17:17.42,Default,,0,0,0,,What does this mean? Does Dragon Tessaiga\Nwant to cut something with demonic energy?
+Dialogue: 0,0:17:18.33,0:17:19.46,Default,,0,0,0,,But what?
+Dialogue: 0,0:17:21.02,0:17:25.00,Default,,0,0,0,,There is nothing... Here,\Nonly my demonic energy.
+Dialogue: 0,0:17:25.86,0:17:27.46,Default,,0,0,0,,What to chop?
+Dialogue: 0,0:17:29.68,0:17:33.64,Default,,0,0,0,,Will Inuyasha achieve\NTessaiga's desire?
+Dialogue: 0,0:17:33.98,0:17:35.41,Default,,0,0,0,,- What?\N- Tessaiga's desire?
+Dialogue: 0,0:17:35.97,0:17:41.72,Default,,0,0,0,,Until Inuyasha realizes that he wants Tessaiga,\Nhe will not be able to get out of there.
+Dialogue: 0,0:17:41.90,0:17:45.44,Default,,0,0,0,,He can! Inuyasha fought\Nso long with the Tessaiga!
+Dialogue: 0,0:17:45.96,0:17:47.98,Default,,0,0,0,,He can not fail to understand\Nthe desires of Tessaiga!
+Dialogue: 0,0:17:48.52,0:17:53.10,Default,,0,0,0,,Hmm... Well, even if they\Nunderstand, will he succeed?
+Dialogue: 0,0:17:53.29,0:17:54.24,Default,,0,0,0,,Everything will be fine!
+Dialogue: 0,0:17:54.71,0:17:56.70,Default,,0,0,0,,Yes! Inuyasha can definitely!
+Dialogue: 0,0:17:57.33,0:17:58.61,Default,,0,0,0,,I think so too.
+Dialogue: 0,0:17:59.61,0:18:02.75,Default,,0,0,0,,That's just like Inuyasha,\Nstupid as a stump.
+Dialogue: 0,0:18:03.16,0:18:04.75,Default,,0,0,0,,And the evil thing.
+Dialogue: 0,0:18:05.44,0:18:11.88,Default,,0,0,0,,Dragon Tessaiga serves to chop the enemy’s demonic\Nenergy source, the demonic whirlwind, right?
+Dialogue: 0,0:18:12.58,0:18:15.77,Default,,0,0,0,,True, but Meidō is not a demon.
+Dialogue: 0,0:18:16.25,0:18:20.18,Default,,0,0,0,,A demonic aura or a whirl means nothing,\Nit will not be able to destroy Meidō.
+Dialogue: 0,0:18:21.20,0:18:23.99,Default,,0,0,0,,What do I need\Nto chop, Tessaiga?
+Dialogue: 0,0:18:25.57,0:18:26.85,Default,,0,0,0,,My demonic whirlwind?
+Dialogue: 0,0:18:28.06,0:18:30.99,Default,,0,0,0,,Is this who I have to chop?\NMy demonic whirlwind?
+Dialogue: 0,0:18:31.63,0:18:35.97,Default,,0,0,0,,In other words, you must\Ncut short your own life.
+Dialogue: 0,0:18:36.69,0:18:39.60,Default,,0,0,0,,Inuyasha, are you\Ncapable of this?
+Dialogue: 0,0:18:44.32,0:18:45.60,Default,,0,0,0,,This is not the end.
+Dialogue: 0,0:18:47.35,0:18:49.02,Default,,0,0,0,,It's too early to bury me!
+Dialogue: 0,0:18:49.28,0:18:51.87,Default,,0,0,0,,This will not break me!
+Dialogue: 0,0:18:51.91,0:18:52.74,Default,,0,0,0,,Inuyasha!
+Dialogue: 0,0:18:53.75,0:18:55.27,Default,,0,0,0,,Don't let me down, Tessaiga!
+Dialogue: 0,0:18:55.82,0:18:57.93,Default,,0,0,0,,I believe in you!
+Dialogue: 0,0:19:01.02,0:19:03.29,Default,,0,0,0,,Heh! Out of your mind, Inuyasha?
+Dialogue: 0,0:19:13.59,0:19:15.40,Default,,0,0,0,,Demonic energy is increasing!
+Dialogue: 0,0:19:20.10,0:19:24.34,Default,,0,0,0,,My demonic energy flows\Nthrough me and Tessaiga!
+Dialogue: 0,0:19:26.91,0:19:27.98,Default,,0,0,0,,This is...
+Dialogue: 0,0:19:31.33,0:19:34.78,Default,,0,0,0,,...proof of the\Nsword's true owner?
+Dialogue: 0,0:19:36.03,0:19:37.06,Default,,0,0,0,,What is going on?
+Dialogue: 0,0:19:37.42,0:19:40.73,Default,,0,0,0,,However, faster than I thought.
+Dialogue: 0,0:19:40.77,0:19:41.49,Default,,0,0,0,,{\i1}What?{\i0}
+Dialogue: 0,0:19:41.92,0:19:46.65,Default,,0,0,0,,Tessaiga and Tenseiga,\Ntwo swords merge into one.
+Dialogue: 0,0:19:47.18,0:19:50.55,Default,,0,0,0,,Does Inuyasha's demonic\Nenergy absorb Meidō?
+Dialogue: 0,0:19:51.05,0:19:52.47,Default,,0,0,0,,What are we going to do, Naraku?
+Dialogue: 0,0:19:52.57,0:19:55.33,Default,,0,0,0,,In the end, didn't\NInuyasha become stronger?
+Dialogue: 0,0:19:57.17,0:20:00.25,Default,,0,0,0,,In this case, it's\Ntime to end his life...
+Dialogue: 0,0:20:00.90,0:20:04.22,Default,,0,0,0,,... with the sword that\Nthrew Sesshomaru.
+Dialogue: 0,0:20:05.12,0:20:07.65,Default,,0,0,0,,Good! Great, Tessaiga!
+Dialogue: 0,0:20:07.97,0:20:10.68,Default,,0,0,0,,If it goes on like this,\Nthen I'll get out of Meidō!
+Dialogue: 0,0:20:16.32,0:20:18.06,Default,,0,0,0,,Sword Sesshomaru?
+Dialogue: 0,0:20:20.42,0:20:24.70,Default,,0,0,0,,In this sword is a fragment of\Nthe spirit of the mirror Kanna.
+Dialogue: 0,0:20:24.92,0:20:25.86,Default,,0,0,0,,Naraku!
+Dialogue: 0,0:20:26.08,0:20:30.92,Default,,0,0,0,,In other words, we can\Nsay that it is a part of me.
+Dialogue: 0,0:20:31.10,0:20:33.25,Default,,0,0,0,,Managing this is not difficult.
+Dialogue: 0,0:20:37.01,0:20:38.16,Default,,0,0,0,,Poison!
+Dialogue: 0,0:20:41.46,0:20:42.34,Default,,0,0,0,,Naraku!
+Dialogue: 0,0:20:55.97,0:20:57.89,Default,,0,0,0,,Scum!
+Dialogue: 0,0:20:59.42,0:21:00.16,Default,,0,0,0,,Up?
+Dialogue: 0,0:21:06.57,0:21:08.13,Default,,0,0,0,,Sesshomaru...
+Dialogue: 0,0:21:08.83,0:21:11.94,Default,,0,0,0,,- Sesshomaru-sama!\N- Sesshomaru-sama!
+Dialogue: 0,0:21:12.24,0:21:16.51,Default,,0,0,0,,Hmmm! I see that Inuyasha was weak,\Nand decided to use a discarded sword?
+Dialogue: 0,0:21:26.43,0:21:30.90,Default,,0,0,0,,So be it, Sesshomaru.\NYou can finish it yourself.
+Dialogue: 0,0:21:31.18,0:21:34.17,Default,,0,0,0,,Naraku, I already\Nhave my answer.
+Dialogue: 0,0:21:34.97,0:21:36.55,Default,,0,0,0,,Get ready, Inuyasha.
+Dialogue: 0,0:21:37.61,0:21:39.62,Default,,0,0,0,,Heh! Enough Talk!
+Dialogue: 0,0:21:41.99,0:21:45.44,Default,,0,0,0,,In my battle with\NInuyasha, Naraku...
+Dialogue: 0,0:21:45.60,0:21:47.70,Default,,0,0,0,,...you have no place.
+Dialogue: 0,0:22:09.38,0:22:11.23,Default,,0,0,0,,Mirror shard...
+Dialogue: 0,0:22:16.03,0:22:17.77,Default,,0,0,0,,What? Tenseig...?
+Dialogue: 0,0:22:31.60,0:22:34.32,Default,,0,0,0,,He turned black... What is it?
+Dialogue: 0,0:22:35.15,0:22:37.32,Default,,0,0,0,,Dark Path of the\NDawn Moon's Wave...
+Dialogue: 0,0:22:37.58,0:22:40.59,Default,,0,0,0,,They merged into one. So, so...
+Dialogue: 0,0:22:40.90,0:22:45.49,Default,,0,0,0,,It looks as if Sesshomaru\Npurposely broke his sword...
+Dialogue: 0,0:22:46.01,0:22:49.59,Default,,0,0,0,,And because of this, the only\Nway out of there disappeared.
+Dialogue: 0,0:22:52.88,0:22:55.21,Default,,0,0,0,,Damn it! Poison Naraku...
+Dialogue: 0,0:23:02.60,0:23:03.83,Default,,0,0,0,,This is the end.
+Dialogue: 0,0:23:04.21,0:23:08.07,Default,,0,0,0,,Inuyasha's demonic energy\Nhas disappeared, and now...
+Dialogue: 0,0:23:08.35,0:23:12.43,Default,,0,0,0,,... both of you cannot\Nreturn to this world.
+Dialogue: 0,0:23:12.95,0:23:14.74,Default,,0,0,0,,You broke the Poison Naraku...
+Dialogue: 0,0:23:15.26,0:23:17.49,Default,,0,0,0,,In the end, you're\Nonly a half-breed.
+Dialogue: 0,0:23:24.83,0:23:27.87,Default,,0,0,0,,Hey! How do they\Nget out of Meidō?
+Dialogue: 0,0:23:28.11,0:23:31.68,Default,,0,0,0,,What are you talking\Nabout? There is no way.
+Dialogue: 0,0:23:31.68,0:23:33.44,Default,,0,0,0,,- Not true!\N- Can not be!
+Dialogue: 0,0:23:39.22,0:23:42.33,Default,,0,0,0,,Sesshomaru...\NCan't you calm down?
+Dialogue: 0,0:23:42.70,0:23:44.15,Default,,0,0,0,,Meidō closed.
+Dialogue: 0,0:23:44.31,0:23:45.07,Default,,0,0,0,,Eh?!
+Dialogue: 0,0:23:45.22,0:23:50.92,Default,,0,0,0,,Meidō will absorb us like\Nthat? Or will we go back alive?
+Dialogue: 0,0:23:52.17,0:23:54.60,Default,,0,0,0,,Inuyasha, it depends on you.
+Dialogue: 0,0:23:55.05,0:23:56.17,Default,,0,0,0,,On me?
+Dialogue: 0,0:23:57.94,0:24:02.47,Default,,0,0,0,,You're here with such a calm face.. If you\Nknow how to get out of here, then speak faster!
+Dialogue: 0,0:24:03.03,0:24:06.09,Default,,0,0,0,,I said, it's up to you.
+Dialogue: 0,0:24:06.54,0:24:09.81,Default,,0,0,0,,Use the new Tessaiga or what?
+Dialogue: 0,0:24:10.46,0:24:12.11,Default,,0,0,0,,Black Tessaiga?
+Dialogue: 0,0:24:13.64,0:24:15.92,Default,,0,0,0,,We do not have\Ntime for nonsense.
+Dialogue: 0,0:24:16.35,0:24:18.39,Default,,0,0,0,,Wha...?! My body...!
+Dialogue: 0,0:24:19.47,0:24:21.90,Default,,0,0,0,,What should I do? Do I\Nneed to chop something up?
+Dialogue: 0,0:24:22.41,0:24:25.45,Default,,0,0,0,,Inuyasha, this\Nsword is yours now.
+Dialogue: 0,0:24:26.03,0:24:28.20,Default,,0,0,0,,It remains only to be\Nused by your hands.
+Dialogue: 0,0:24:30.93,0:24:32.58,Default,,0,0,0,,Do not disappear, Sesshomaru!
+Dialogue: 0,0:24:32.88,0:24:36.49,Default,,0,0,0,,Do not you dare to die before my\Neyes, after you gave me the sword!
+Dialogue: 0,0:24:37.15,0:24:39.44,Default,,0,0,0,,He is unarmed. Therefore, I...
+Dialogue: 0,0:24:39.51,0:24:41.93,Default,,0,0,0,,We have to do this, Tessaiga!
+Dialogue: 0,0:24:43.78,0:24:45.62,Default,,0,0,0,,Damn it! Where?!
+Dialogue: 0,0:24:49.43,0:24:50.34,Default,,0,0,0,,Light...
+Dialogue: 0,0:24:51.76,0:24:53.30,Default,,0,0,0,,Inuyasha!
+Dialogue: 0,0:24:53.70,0:24:54.76,Default,,0,0,0,,Inuyasha!
+Dialogue: 0,0:24:54.76,0:24:57.16,Default,,0,0,0,,Sesshomaru-sama! Inuyasha!
+Dialogue: 0,0:24:57.74,0:24:58.54,Default,,0,0,0,,Kagome!
+Dialogue: 0,0:24:58.63,0:25:00.10,Default,,0,0,0,,Inuyasha!
+Dialogue: 0,0:25:00.87,0:25:02.02,Default,,0,0,0,,Here!
+Dialogue: 0,0:25:24.98,0:25:26.10,Default,,0,0,0,,Meidō...
+Dialogue: 0,0:25:26.39,0:25:27.18,Default,,0,0,0,,Oh?
+Dialogue: 0,0:25:29.11,0:25:30.59,Default,,0,0,0,,Ho... this is...
+Dialogue: 0,0:25:34.48,0:25:37.47,Default,,0,0,0,,- Inuyasha!\N- Sesshomaru-sama!
+Dialogue: 0,0:25:40.26,0:25:41.27,Default,,0,0,0,,Terrible wounds.
+Dialogue: 0,0:25:42.72,0:25:46.08,Default,,0,0,0,,Sesshomaru, you did the same.
+Dialogue: 0,0:25:46.41,0:25:49.75,Default,,0,0,0,,Sesshomaru-sama,\NJaken is so sad.
+Dialogue: 0,0:25:50.05,0:25:53.83,Default,,0,0,0,,Tenseiga was\Nabsorbed by Tessaiga.
+Dialogue: 0,0:25:53.83,0:25:54.92,Default,,0,0,0,,It makes no difference to me.\NTenseiga was absorbed by Tessaiga.
+Dialogue: 0,0:25:55.17,0:25:56.14,Default,,0,0,0,,Come on, Jaken.
+Dialogue: 0,0:25:56.26,0:25:57.29,Default,,0,0,0,,Oh? Yes.
+Dialogue: 0,0:25:58.19,0:25:59.94,Default,,0,0,0,,Wait, Sesshomaru.
+Dialogue: 0,0:26:00.44,0:26:04.70,Default,,0,0,0,,Maybe you don’t really\Nneed it, but still take it.
+Dialogue: 0,0:26:04.88,0:26:07.41,Default,,0,0,0,,He fell from the\Nworld of the dead.
+Dialogue: 0,0:26:08.94,0:26:10.45,Default,,0,0,0,,Are you fine, Inuyasha?
+Dialogue: 0,0:26:12.58,0:26:15.08,Default,,0,0,0,,This is... Tenseiga.
+Dialogue: 0,0:26:15.46,0:26:17.89,Default,,0,0,0,,But this sword has broken.
+Dialogue: 0,0:26:18.50,0:26:22.02,Default,,0,0,0,,That's how... The light in\NMeidō was from Tenseiga.
+Dialogue: 0,0:26:25.48,0:26:30.66,Default,,0,0,0,,Sword that Cannot Be\NKilled, Tenseiga, but...
+Dialogue: 0,0:26:31.81,0:26:36.05,Default,,0,0,0,,And? Do you intend\Nme to save those people?
+Dialogue: 0,0:26:36.55,0:26:37.60,Default,,0,0,0,,Don't make me laugh.
+Dialogue: 0,0:26:37.76,0:26:40.28,Default,,0,0,0,,Wait for me, Sesshomaru-sama!
+Dialogue: 0,0:26:40.66,0:26:41.81,Default,,0,0,0,,Hey!
+Dialogue: 0,0:26:42.72,0:26:43.55,Default,,0,0,0,,This is...
+Dialogue: 0,0:26:43.55,0:26:44.46,Default,,0,0,0,,And what?
+Dialogue: 0,0:26:46.23,0:26:48.53,Default,,0,0,0,,I will give it to him when\Nhe is in a good mood.
+Dialogue: 0,0:26:48.81,0:26:50.53,Default,,0,0,0,,Sister, take care!
+Dialogue: 0,0:26:50.94,0:26:51.89,Default,,0,0,0,,Kohaku!
+Dialogue: 0,0:26:52.12,0:26:53.89,Default,,0,0,0,,Still, he went with them.
+Dialogue: 0,0:26:54.21,0:26:55.60,Default,,0,0,0,,Let him go.
+Dialogue: 0,0:26:56.22,0:26:57.90,Default,,0,0,0,,Do not worry.
+Dialogue: 0,0:26:58.58,0:27:01.28,Default,,0,0,0,,Kohaku has become a real man.
+Dialogue: 0,0:27:02.54,0:27:03.28,Default,,0,0,0,,Yes.
+Dialogue: 0,0:27:04.87,0:27:06.34,Default,,0,0,0,,Hey, Totosai.
+Dialogue: 0,0:27:06.71,0:27:07.56,Default,,0,0,0,,Eh?
+Dialogue: 0,0:27:07.69,0:27:09.67,Default,,0,0,0,,What will happen\Nto Sesshomaru now?
+Dialogue: 0,0:27:09.79,0:27:12.82,Default,,0,0,0,,Everything my\Nfather left is now mine.
+Dialogue: 0,0:27:13.35,0:27:18.59,Default,,0,0,0,,The worry for the brother, better learn\Nhow to use the new Tessaiga faster.
+Dialogue: 0,0:27:18.69,0:27:19.17,Default,,0,0,0,,Eh?
+Dialogue: 0,0:27:19.53,0:27:24.48,Default,,0,0,0,,You should understand that you got out\Nof Meidō not just because of your strength.
+Dialogue: 0,0:27:27.07,0:27:30.75,Default,,0,0,0,,If it were not for the light of\NTenseiga and the voice of Kagome...
+Dialogue: 0,0:27:32.04,0:27:32.76,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:27:33.22,0:27:34.53,Default,,0,0,0,,What, Inuyasha?
+Dialogue: 0,0:27:34.60,0:27:36.02,Default,,0,0,0,,N-Nothing.
+Dialogue: 0,0:27:36.30,0:27:38.21,Default,,0,0,0,,What are you doing?\NSpeak come on.
+Dialogue: 0,0:27:38.91,0:27:39.83,Default,,0,0,0,,I didn't say anything.
+Dialogue: 0,0:27:39.83,0:27:41.01,Default,,0,0,0,,Tell me about it!
+Dialogue: 0,0:27:41.01,0:27:43.01,Default,,0,0,0,,Go out, get it!
+Dialogue: 0,0:27:43.01,0:27:44.76,Default,,0,0,0,,Oh, yeah? Sit!
+Dialogue: 0,0:27:45.44,0:27:46.30,Default,,0,0,0,,Fool.
+Dialogue: 0,0:27:47.08,0:27:50.18,Default,,0,0,0,,Perhaps Sesshomaru\Ndidn't notice, but...
+Dialogue: 0,0:27:50.24,0:27:57.24,Default,,0,0,0,,...a little more and he can get not\Nhis father's gift, but his own weapon.
+
