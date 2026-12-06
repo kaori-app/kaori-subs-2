@@ -1,0 +1,592 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Source Sans Pro Semibold,26,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,1.13,0.73,2,20,20,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.20,0:00:12.95,Main,,0,0,0,,Twenty seconds to impact!
+Dialogue: 0,0:00:13.03,0:00:15.20,Main,,0,0,0,,The number of fragments keeps increasing.
+Dialogue: 0,0:00:15.78,0:00:18.20,Main,,0,0,0,,The five of them\Nare heading to the moored shuttle.
+Dialogue: 0,0:00:18.29,0:00:20.46,Main,,0,0,0,,The shuttle area is decompressing.
+Dialogue: 0,0:00:20.54,0:00:22.96,Main,,0,0,0,,Maintain pressure until they evacuate!
+Dialogue: 0,0:00:26.79,0:00:30.21,Main,,0,0,0,,-What happened to the shuttle?\N-The radar is blank. I can't tell.
+Dialogue: 0,0:00:30.30,0:00:32.72,Main,,0,0,0,,We'll run out of air in here soon too.
+Dialogue: 0,0:00:32.80,0:00:34.51,Main,,0,0,0,,Abandon the control room.
+Dialogue: 0,0:00:35.93,0:00:38.43,Main,,0,0,0,,All crew, move to the sub-control room!
+Dialogue: 0,0:00:40.18,0:00:41.81,Main,,0,0,0,,4 HOURS, 42 MINUTES, 30 SECONDS\NAFTER ACCIDENT
+Dialogue: 0,0:00:41.89,0:00:45.48,Main,,0,0,0,,The comet fragments are still going around\Nat the same altitude.
+Dialogue: 0,0:00:45.56,0:00:48.19,Main,,0,0,0,,This is probably an AI comet.
+Dialogue: 0,0:00:48.27,0:00:50.07,Main,,0,0,0,,An AI comet?
+Dialogue: 0,0:00:50.15,0:00:52.86,Main,,0,0,0,,Yeah.\NAn unmanned vehicle is sent to the comet
+Dialogue: 0,0:00:52.95,0:00:55.87,Main,,0,0,0,,and sprays out a micro machine\Nthat self-propagates
+Dialogue: 0,0:00:55.95,0:00:59.45,Main,,0,0,0,,and automatically creates\Na membrane-like computer and engine.
+Dialogue: 0,0:00:59.54,0:01:04.25,Main,,0,0,0,,The AI does everything,\Nso it's cheaper than lunar water.
+Dialogue: 0,0:01:04.79,0:01:06.71,Main,,0,0,0,,-Mayor?\N-What?
+Dialogue: 0,0:01:06.79,0:01:08.21,Main,,0,0,0,,This is bad.
+Dialogue: 0,0:01:08.29,0:01:12.09,Main,,0,0,0,,The second orbit of the comet group\Nis coming!
+Dialogue: 0,0:01:12.17,0:01:13.22,Main,,0,0,0,,Hold on!
+Dialogue: 0,0:01:14.30,0:01:16.01,Main,,0,0,0,,5 HOURS, 21 MINUTES, 10 SECONDS\NAFTER ACCIDENT
+Dialogue: 0,0:01:16.09,0:01:17.22,Main,,0,0,0,,Any damage?
+Dialogue: 0,0:01:17.80,0:01:20.81,Main,,0,0,0,,Looks like we still have air.
+Dialogue: 0,0:01:21.64,0:01:22.73,Main,,0,0,0,,Mayor.
+Dialogue: 0,0:01:22.81,0:01:24.31,Main,,0,0,0,,What is that?
+Dialogue: 0,0:01:24.81,0:01:26.73,Main,,0,0,0,,Touya, are you safe?
+Dialogue: 0,0:01:26.81,0:01:28.31,Main,,0,0,0,,<i>Uncle!</i>
+Dialogue: 0,0:01:28.40,0:01:32.53,Main,,0,0,0,,Touya, you have to survive long enough\Nfor the UN2 rescue ship to come.
+Dialogue: 0,0:01:33.03,0:01:34.24,Main,,0,0,0,,<i>We will.</i>
+Dialogue: 0,0:01:35.07,0:01:36.74,Main,,0,0,0,,Just a little longer, guys.
+Dialogue: 0,0:01:37.32,0:01:39.24,Main,,0,0,0,,We're going to solve the problem.
+Dialogue: 0,0:01:40.08,0:01:41.49,Main,,0,0,0,,It's what you said, but…
+Dialogue: 0,0:01:41.58,0:01:42.79,Main,,0,0,0,,EPISODE 4: SEVEN'S PATTERN
+Dialogue: 0,0:01:42.87,0:01:44.83,Main,,0,0,0,,We have to open the bulkheads above
+Dialogue: 0,0:01:44.91,0:01:48.25,Main,,0,0,0,,to be able to get on the UN2 rescue ship.
+Dialogue: 0,0:01:48.96,0:01:50.29,Main,,0,0,0,,Connected.
+Dialogue: 0,0:01:50.96,0:01:53.76,Main,,0,0,0,,<i>Okay.</i>\N<i>With this, we can always communicate.</i>
+Dialogue: 0,0:01:53.84,0:01:57.80,Main,,0,0,0,,I'm not sure if it will work well or not,\Nbut I have an idea.
+Dialogue: 0,0:01:57.89,0:01:59.10,Main,,0,0,0,,Dakky.
+Dialogue: 0,0:02:01.85,0:02:03.52,Main,,0,0,0,,Even if Twelve can't do it,
+Dialogue: 0,0:02:03.60,0:02:06.60,Main,,0,0,0,,we might be able to reboot\Nwith a separate system.
+Dialogue: 0,0:02:08.98,0:02:12.53,Main,,0,0,0,,A while back, I hacked\Na security hole in the bird drones.
+Dialogue: 0,0:02:12.61,0:02:15.07,Main,,0,0,0,,When on earth did you do that?
+Dialogue: 0,0:02:15.15,0:02:16.15,Main,,0,0,0,,<i>Align.</i>
+Dialogue: 0,0:02:18.41,0:02:20.16,Main,,0,0,0,,All right, get in formation.
+Dialogue: 0,0:02:21.37,0:02:22.54,Main,,0,0,0,,Forward.
+Dialogue: 0,0:02:24.75,0:02:26.66,Main,,0,0,0,,You in front, more to the right.
+Dialogue: 0,0:02:28.17,0:02:30.42,Main,,0,0,0,,Hacking is a major violation of the rules.
+Dialogue: 0,0:02:30.50,0:02:32.80,Main,,0,0,0,,Shall I stop the reboot then?
+Dialogue: 0,0:02:33.71,0:02:35.92,Main,,0,0,0,,No. Carry on.
+Dialogue: 0,0:02:36.63,0:02:40.18,Main,,0,0,0,,All right. It looks like the lower system\Ncan be restored right away.
+Dialogue: 0,0:02:40.26,0:02:42.60,Main,,0,0,0,,If I fiddle with this,\Ncommunications will be restored.
+Dialogue: 0,0:02:42.68,0:02:44.68,Main,,0,0,0,,The birds were drones?
+Dialogue: 0,0:02:48.27,0:02:50.31,Main,,0,0,0,,Communications have been restored.
+Dialogue: 0,0:02:50.40,0:02:52.52,Main,,0,0,0,,What a terrifying nephew you have.
+Dialogue: 0,0:02:52.61,0:02:54.94,Main,,0,0,0,,Touya,\Nare you able to access the bulkhead?
+Dialogue: 0,0:02:57.03,0:02:58.45,Main,,0,0,0,,No, we can't get in.
+Dialogue: 0,0:02:58.53,0:03:00.82,Main,,0,0,0,,Some things work and some don't.
+Dialogue: 0,0:03:00.91,0:03:02.33,Main,,0,0,0,,How are they different?
+Dialogue: 0,0:03:02.41,0:03:03.66,Main,,0,0,0,,I don't know,
+Dialogue: 0,0:03:03.74,0:03:06.95,Main,,0,0,0,,but the things that aren't working\Nare those that incorporate quantum AI.
+Dialogue: 0,0:03:08.46,0:03:10.67,Main,,0,0,0,,The net's back!
+Dialogue: 0,0:03:14.13,0:03:16.09,Main,,0,0,0,,Mina, everybody!
+Dialogue: 0,0:03:16.17,0:03:17.72,Main,,0,0,0,,I'm still alive.
+Dialogue: 0,0:03:17.80,0:03:21.72,Main,,0,0,0,,What? "Everybody around the world\Nis relaying the Mina broadcast"?
+Dialogue: 0,0:03:21.80,0:03:23.47,Main,,0,0,0,,I'm world-famous?
+Dialogue: 0,0:03:23.55,0:03:24.56,Main,,0,0,0,,IN THE RANKING
+Dialogue: 0,0:03:24.64,0:03:26.22,Main,,0,0,0,,Thirty million followers?
+Dialogue: 0,0:03:26.31,0:03:28.73,Main,,0,0,0,,Yay! One-third of my goal.
+Dialogue: 0,0:03:28.81,0:03:30.98,Main,,0,0,0,,I've conquered worldwide.\NNext is universe-wide.
+Dialogue: 0,0:03:31.06,0:03:31.98,Main,,0,0,0,,FOLLOWERS
+Dialogue: 0,0:03:33.06,0:03:35.07,Main,,0,0,0,,Another failure.
+Dialogue: 0,0:03:35.15,0:03:37.82,Main,,0,0,0,,-I'm sorry.\N-If you make a mistake, you can try again.
+Dialogue: 0,0:03:37.90,0:03:38.99,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:03:39.07,0:03:42.49,Main,,0,0,0,,But a mistake in space could be deadly,\Nso I'll be careful.
+Dialogue: 0,0:03:42.57,0:03:46.54,Main,,0,0,0,,True. But the most dangerous thing\Nisn't making a mistake.
+Dialogue: 0,0:03:46.62,0:03:49.41,Main,,0,0,0,,Giving up after making a mistake\Nis the most dangerous.
+Dialogue: 0,0:03:49.50,0:03:50.50,Main,,0,0,0,,Right.
+Dialogue: 0,0:03:50.58,0:03:53.25,Main,,0,0,0,,Today's Hero Interview.
+Dialogue: 0,0:03:53.33,0:03:56.75,Main,,0,0,0,,This is the famous Touya,\Nuniversally renowned.
+Dialogue: 0,0:03:56.84,0:03:59.05,Main,,0,0,0,,Touya, how do you feel?
+Dialogue: 0,0:03:59.13,0:04:00.13,Main,,0,0,0,,Shut up.
+Dialogue: 0,0:04:00.22,0:04:03.26,Main,,0,0,0,,There you have it.\NUniversally nasty as always.
+Dialogue: 0,0:04:03.34,0:04:07.89,Main,,0,0,0,,By the way, Touya,\Nyou call your partner drone Dakky,
+Dialogue: 0,0:04:07.97,0:04:09.98,Main,,0,0,0,,but what is its formal name?
+Dialogue: 0,0:04:10.64,0:04:11.89,Main,,0,0,0,,Darkness Killer.
+Dialogue: 0,0:04:13.52,0:04:15.40,Main,,0,0,0,,Did you just laugh?
+Dialogue: 0,0:04:15.86,0:04:18.61,Main,,0,0,0,,No way. It's a cool name.
+Dialogue: 0,0:04:18.69,0:04:21.15,Main,,0,0,0,,That's why its nickname is Dakky,\Nisn't it?
+Dialogue: 0,0:04:21.24,0:04:22.53,Main,,0,0,0,,Go away!
+Dialogue: 0,0:04:22.61,0:04:25.20,Main,,0,0,0,,-You're in the way, Earther!\N-You're in the way, Earther!
+Dialogue: 0,0:04:25.28,0:04:27.37,Main,,0,0,0,,If you open up this pathway--
+Dialogue: 0,0:04:27.45,0:04:29.08,Main,,0,0,0,,What are you eating?
+Dialogue: 0,0:04:29.16,0:04:31.87,Main,,0,0,0,,-Shut up, Earther!\N-Shut up, Earther!
+Dialogue: 0,0:04:32.46,0:04:33.83,Main,,0,0,0,,Favorite word?
+Dialogue: 0,0:04:34.46,0:04:36.96,Main,,0,0,0,,-Drop dead, Earther!\N-Drop dead, Earther!
+Dialogue: 0,0:04:37.04,0:04:38.59,Main,,0,0,0,,What are you doing?
+Dialogue: 0,0:04:38.67,0:04:41.67,Main,,0,0,0,,-You're an Earther too, you know!\N-Just go away!
+Dialogue: 0,0:04:41.76,0:04:43.38,Main,,0,0,0,,Don't bother Touya!
+Dialogue: 0,0:04:43.47,0:04:45.09,Main,,0,0,0,,Fine, whatever.
+Dialogue: 0,0:04:45.72,0:04:48.01,Main,,0,0,0,,-I got loads of usable footage.\N-<i>A meteorite should be dropped on Earth</i>
+Dialogue: 0,0:04:48.10,0:04:50.60,Main,,0,0,0,,<i>and should reduce</i>\N<i>Earth's population by one-third.</i>
+Dialogue: 0,0:04:50.68,0:04:54.81,Main,,0,0,0,,-<i>Drop dead, Earther!</i>\N-I'll gather all of these and up they go.
+Dialogue: 0,0:04:54.90,0:04:56.15,Main,,0,0,0,,SHOCKING! TOUYA'S TRUE COLORS
+Dialogue: 0,0:04:56.23,0:04:59.07,Main,,0,0,0,,There. The details\Nof our current time line are displaying.
+Dialogue: 0,0:04:59.15,0:05:00.15,Main,,0,0,0,,SIGNAL 22%
+Dialogue: 0,0:05:00.23,0:05:01.65,Main,,0,0,0,,UN2?
+Dialogue: 0,0:05:01.74,0:05:03.90,Main,,0,0,0,,<i>The UN2 signal's coming in.</i>
+Dialogue: 0,0:05:03.99,0:05:06.53,Main,,0,0,0,,<i>The UN2 rescue ship</i>\N<i>is currently approaching.</i>
+Dialogue: 0,0:05:06.62,0:05:09.04,Main,,0,0,0,,<i>It will rendezvous with the Anshin</i>\N<i>in one hour.</i>
+Dialogue: 0,0:05:09.12,0:05:12.33,Main,,0,0,0,,-It's UN2. UN2 has come.\N-Yes!
+Dialogue: 0,0:05:12.41,0:05:14.08,Main,,0,0,0,,Yes, we're saved!
+Dialogue: 0,0:05:14.17,0:05:16.17,Main,,0,0,0,,Just what you'd expect\Nof humanity's representatives.
+Dialogue: 0,0:05:16.25,0:05:17.67,Main,,0,0,0,,They didn't forget about us.
+Dialogue: 0,0:05:17.75,0:05:19.96,Main,,0,0,0,,-All right.\N-What's up?
+Dialogue: 0,0:05:20.05,0:05:22.67,Main,,0,0,0,,The timelines have converged.\NIt won't be long now.
+Dialogue: 0,0:05:23.34,0:05:25.55,Main,,0,0,0,,Text-only communication\Nhas been established.
+Dialogue: 0,0:05:25.63,0:05:28.10,Main,,0,0,0,,What's happening with the comet?
+Dialogue: 0,0:05:28.18,0:05:31.14,Main,,0,0,0,,The fragments from the comet\Nthat collided with the Anshin
+Dialogue: 0,0:05:31.22,0:05:32.89,Main,,0,0,0,,have scattered around a wide area
+Dialogue: 0,0:05:32.98,0:05:35.64,Main,,0,0,0,,and are burning up and evaporating\Nin the atmosphere.
+Dialogue: 0,0:05:35.73,0:05:37.36,Main,,0,0,0,,The danger is subsiding.
+Dialogue: 0,0:05:37.44,0:05:41.07,Main,,0,0,0,,However, this says that there is\Na risk of contact with the Anshin
+Dialogue: 0,0:05:41.15,0:05:42.36,Main,,0,0,0,,in the next few hours.
+Dialogue: 0,0:05:42.44,0:05:45.36,Main,,0,0,0,,An exact match\Nwith the Anshin's orbital plane?
+Dialogue: 0,0:05:45.45,0:05:47.45,Main,,0,0,0,,How is such a coincidence possible?
+Dialogue: 0,0:05:47.53,0:05:48.53,Main,,0,0,0,,There's more.
+Dialogue: 0,0:05:48.62,0:05:51.33,Main,,0,0,0,,However, aside from the other things\Nthat entered low orbit,
+Dialogue: 0,0:05:51.41,0:05:56.75,Main,,0,0,0,,Alpha, the large, main body\Nis about to collide with Earth again.
+Dialogue: 0,0:05:56.83,0:05:58.08,Main,,0,0,0,,COMET 88%
+Dialogue: 0,0:05:58.17,0:05:59.34,Main,,0,0,0,,NUCLEAR ATTACK 87%
+Dialogue: 0,0:05:59.42,0:06:01.00,Main,,0,0,0,,A nuclear attack?
+Dialogue: 0,0:06:01.09,0:06:05.09,Main,,0,0,0,,<i>UN2 will soon be carrying out</i>\N<i>a second nuclear strike on Alpha.</i>
+Dialogue: 0,0:06:05.17,0:06:08.68,Main,,0,0,0,,<i>If that happens, the EMP will destroy the</i>\N<i>electrical equipment on the rescue ship</i>
+Dialogue: 0,0:06:08.76,0:06:10.55,Main,,0,0,0,,<i>and won't carry out the rescue.</i>
+Dialogue: 0,0:06:10.64,0:06:12.60,Main,,0,0,0,,<i>You have to escape before that happens.</i>
+Dialogue: 0,0:06:12.68,0:06:15.27,Main,,0,0,0,,<i>Everything-- both reacceleration</i>\N<i>and opening the bulkhead--</i>
+Dialogue: 0,0:06:15.35,0:06:17.98,Main,,0,0,0,,<i>all hinges upon rebooting Twelve.</i>
+Dialogue: 0,0:06:18.06,0:06:21.11,Main,,0,0,0,,<i>I'm sorry to ask this of you civilians,</i>\N<i>but help us.</i>
+Dialogue: 0,0:06:21.19,0:06:24.36,Main,,0,0,0,,<i>Touya, would you be able</i>\N<i>to reboot Twelve with Dakky</i>
+Dialogue: 0,0:06:24.44,0:06:26.65,Main,,0,0,0,,<i>using that security hole from before?</i>
+Dialogue: 0,0:06:26.74,0:06:29.32,Main,,0,0,0,,That would be difficult\Nwith Dakky's current cognition level.
+Dialogue: 0,0:06:29.41,0:06:31.37,Main,,0,0,0,,What about your drone?
+Dialogue: 0,0:06:31.45,0:06:34.79,Main,,0,0,0,,Bright was not made to be used\Nfor those kinds of rules violations.
+Dialogue: 0,0:06:34.87,0:06:36.96,Main,,0,0,0,,Then there is one way.
+Dialogue: 0,0:06:37.04,0:06:40.25,Main,,0,0,0,,Unlock up to the C limiter\Nof Dakky's cognitive restrictions.
+Dialogue: 0,0:06:40.33,0:06:41.92,Main,,0,0,0,,No way!
+Dialogue: 0,0:06:42.00,0:06:45.21,Main,,0,0,0,,<i>Taiyou, I'm counting on you.</i>\N<i>I will take responsibility.</i>
+Dialogue: 0,0:06:45.80,0:06:47.80,Main,,0,0,0,,We don't know what will happen.
+Dialogue: 0,0:06:47.88,0:06:49.68,Main,,0,0,0,,-Bright.\N-Aye. Copy.
+Dialogue: 0,0:06:54.60,0:06:55.77,Main,,0,0,0,,Do it, Dakky.
+Dialogue: 0,0:06:59.90,0:07:01.94,Main,,0,0,0,,All right. Good job, Dakky.
+Dialogue: 0,0:07:02.44,0:07:05.28,Main,,0,0,0,,I never thought I would end up\Nhaving a hand in such illegal activity.
+Dialogue: 0,0:07:08.11,0:07:09.28,Main,,0,0,0,,It booted up.
+Dialogue: 0,0:07:11.37,0:07:15.29,Main,,0,0,0,,I am Deegle's advanced general purpose AI,\NTwelve.
+Dialogue: 0,0:07:15.37,0:07:18.50,Main,,0,0,0,,Twelve was made for the prosperity\Nand development of human--
+Dialogue: 0,0:07:18.58,0:07:20.46,Main,,0,0,0,,-Twelve, shut up.\N-Shutting up.
+Dialogue: 0,0:07:20.54,0:07:23.17,Main,,0,0,0,,Twelve, open the blockage\Nin the B Cylinder.
+Dialogue: 0,0:07:23.25,0:07:25.34,Main,,0,0,0,,Secure oxygen\Nfor the passage through here.
+Dialogue: 0,0:07:25.42,0:07:28.80,Main,,0,0,0,,Initializing air pressure modification\Nfor the passage from B Cylinder.
+Dialogue: 0,0:07:29.38,0:07:31.68,Main,,0,0,0,,<i>Touya, the bulkhead is opening.</i>
+Dialogue: 0,0:07:31.76,0:07:32.68,Main,,0,0,0,,MINA 81%
+Dialogue: 0,0:07:32.76,0:07:35.72,Main,,0,0,0,,-Mina?\N-It has started hitting individuals.
+Dialogue: 0,0:07:35.81,0:07:36.81,Main,,0,0,0,,CLOSE 92%
+Dialogue: 0,0:07:36.89,0:07:39.14,Main,,0,0,0,,Hey! Where are you going?
+Dialogue: 0,0:07:39.23,0:07:41.90,Main,,0,0,0,,This is another chance\Nto increase my followers!
+Dialogue: 0,0:07:41.98,0:07:45.07,Main,,0,0,0,,What are you doing, you LoserTuber?
+Dialogue: 0,0:07:46.19,0:07:48.57,Main,,0,0,0,,Nasa, what is that app?
+Dialogue: 0,0:07:48.65,0:07:50.20,Main,,0,0,0,,Oh, well…
+Dialogue: 0,0:07:50.28,0:07:53.32,Main,,0,0,0,,Is that the <i>Seven Poem</i> prophecy\Nyou've always talked about?
+Dialogue: 0,0:07:53.41,0:07:54.66,Main,,0,0,0,,Yes.
+Dialogue: 0,0:07:54.74,0:07:58.70,Main,,0,0,0,,Actually, it's an app that analyzes the\Npoem and displays future possibilities.
+Dialogue: 0,0:07:58.79,0:08:01.33,Main,,0,0,0,,Does this mean that Mina\Nis going to get trapped over there?
+Dialogue: 0,0:08:01.42,0:08:02.33,Main,,0,0,0,,EROSION 84%
+Dialogue: 0,0:08:02.42,0:08:04.63,Main,,0,0,0,,-Oh, no.\N-Wait.
+Dialogue: 0,0:08:04.71,0:08:05.84,Main,,0,0,0,,But--
+Dialogue: 0,0:08:06.92,0:08:09.34,Main,,0,0,0,,Mina's reaching the top.
+Dialogue: 0,0:08:11.93,0:08:13.68,Main,,0,0,0,,Why is it closing?
+Dialogue: 0,0:08:14.18,0:08:16.22,Main,,0,0,0,,Twelve, what's wrong? Don't close it.
+Dialogue: 0,0:08:17.10,0:08:20.23,Main,,0,0,0,,-Why did you stop me?\N-It would disturb the timeline.
+Dialogue: 0,0:08:21.39,0:08:25.23,Main,,0,0,0,,If we told them, the future\Nthat Seven predicted would change.
+Dialogue: 0,0:08:25.31,0:08:26.23,Main,,0,0,0,,Nasa.
+Dialogue: 0,0:08:26.90,0:08:29.15,Main,,0,0,0,,Can you see what's happening inside?
+Dialogue: 0,0:08:29.24,0:08:32.03,Main,,0,0,0,,No.\NI can't access the surveillance camera.
+Dialogue: 0,0:08:32.11,0:08:33.66,Main,,0,0,0,,I found her.
+Dialogue: 0,0:08:33.74,0:08:37.41,Main,,0,0,0,,I'm going to make this into a story\Nand increase my followers.
+Dialogue: 0,0:08:37.49,0:08:38.49,Main,,0,0,0,,FAKE?
+Dialogue: 0,0:08:38.58,0:08:40.41,Main,,0,0,0,,Mina, everybody!
+Dialogue: 0,0:08:40.50,0:08:42.92,Main,,0,0,0,,Twelve, open the bulkhead.
+Dialogue: 0,0:08:43.00,0:08:47.63,Main,,0,0,0,,I've lost the control function\Nfor each of the panels.
+Dialogue: 0,0:08:47.71,0:08:49.34,Main,,0,0,0,,What does that mean?
+Dialogue: 0,0:08:49.42,0:08:51.80,Main,,0,0,0,,Report the location of function loss.
+Dialogue: 0,0:08:51.88,0:08:54.13,Main,,0,0,0,,Most of it is around the A Cylinder.
+Dialogue: 0,0:08:55.39,0:08:56.55,Main,,0,0,0,,What is this?
+Dialogue: 0,0:08:56.64,0:09:00.52,Main,,0,0,0,,Nasa, hasn't it predicted a way\Nto open the bulkhead?
+Dialogue: 0,0:09:00.60,0:09:03.56,Main,,0,0,0,,This doesn't really work like that.
+Dialogue: 0,0:09:04.48,0:09:05.56,Main,,0,0,0,,The "S" Pattern?
+Dialogue: 0,0:09:06.15,0:09:09.07,Main,,0,0,0,,The "S" Pattern is growing.
+Dialogue: 0,0:09:09.15,0:09:11.03,Main,,0,0,0,,That pattern--
+Dialogue: 0,0:09:11.11,0:09:14.24,Main,,0,0,0,,It's the same\Nas the surface of the comet that crashed.
+Dialogue: 0,0:09:14.32,0:09:17.32,Main,,0,0,0,,The area in the pattern\Nmatches the area we've lost control of.
+Dialogue: 0,0:09:17.41,0:09:18.99,Main,,0,0,0,,Is that the cause?
+Dialogue: 0,0:09:19.08,0:09:23.16,Main,,0,0,0,,It's the micro machine\Nthat forms the quantum AI of the comet.
+Dialogue: 0,0:09:23.25,0:09:26.21,Main,,0,0,0,,Has it mistaken the station\Nfor the comet it's attached to?
+Dialogue: 0,0:09:26.29,0:09:29.63,Main,,0,0,0,,That is unknown. However,\Nit is possible that this abnormal growth
+Dialogue: 0,0:09:29.71,0:09:33.22,Main,,0,0,0,,means that some kind of modification\Nhas been made.
+Dialogue: 0,0:09:33.30,0:09:35.97,Main,,0,0,0,,Everything that's happened has been\Npredicted frighteningly accurately.
+Dialogue: 0,0:09:36.05,0:09:36.97,Main,,0,0,0,,TWELVE 97%
+Dialogue: 0,0:09:37.64,0:09:38.72,Main,,0,0,0,,Twelve?
+Dialogue: 0,0:09:39.39,0:09:41.31,Main,,0,0,0,,Is this some kind of hacking?
+Dialogue: 0,0:09:41.39,0:09:42.52,Main,,0,0,0,,That is unclear,
+Dialogue: 0,0:09:42.60,0:09:47.77,Main,,0,0,0,,but it is indiscriminately hacking\Nnearby devices and trying to assimilate--
+Dialogue: 0,0:09:49.19,0:09:51.48,Main,,0,0,0,,-Twelve?\N-What happened, Twelve?
+Dialogue: 0,0:09:51.57,0:09:53.32,Main,,0,0,0,,My apologies.
+Dialogue: 0,0:09:53.40,0:09:57.03,Main,,0,0,0,,In 13 minutes, 11 seconds, I will die.
+Dialogue: 0,0:09:57.95,0:10:01.70,Main,,0,0,0,,I am currently being exposed to erosion.
+Dialogue: 0,0:10:01.79,0:10:03.87,Main,,0,0,0,,There is one way to stop the erosion.
+Dialogue: 0,0:10:03.95,0:10:06.50,Main,,0,0,0,,We'll help. What do we need to do?
+Dialogue: 0,0:10:06.58,0:10:11.25,Main,,0,0,0,,Give me permission to further unlock\Nthe cognitive limiters of Touya's drone.
+Dialogue: 0,0:10:11.34,0:10:12.34,Main,,0,0,0,,What?
+Dialogue: 0,0:10:13.09,0:10:14.09,Main,,0,0,0,,-GOSH\N-SHE'S TRAPPED
+Dialogue: 0,0:10:14.17,0:10:18.14,Main,,0,0,0,,In terms of intelligence, only that AI\Nis capable of correcting the situation.
+Dialogue: 0,0:10:18.22,0:10:22.10,Main,,0,0,0,,-<i>I went inside, and the door just closed.</i>\N-My sister is making such a mess!
+Dialogue: 0,0:10:22.18,0:10:24.73,Main,,0,0,0,,-<i>It's not my fault.</i>\N-I'm so, so--
+Dialogue: 0,0:10:24.81,0:10:27.81,Main,,0,0,0,,Papa-- I mean, Dad.
+Dialogue: 0,0:10:28.31,0:10:31.02,Main,,0,0,0,,Yeah? I'm kind of busy right now.
+Dialogue: 0,0:10:31.94,0:10:34.65,Main,,0,0,0,,Don't tell me. Tell Mina.
+Dialogue: 0,0:10:36.78,0:10:38.74,Main,,0,0,0,,It still won't open.
+Dialogue: 0,0:10:38.82,0:10:40.70,Main,,0,0,0,,I'm stuck.
+Dialogue: 0,0:10:41.74,0:10:42.66,Main,,0,0,0,,MOTHER
+Dialogue: 0,0:10:42.74,0:10:43.66,Main,,0,0,0,,Mom?
+Dialogue: 0,0:10:44.24,0:10:47.29,Main,,0,0,0,,What? Why are you calling out of the blue?
+Dialogue: 0,0:10:48.79,0:10:51.79,Main,,0,0,0,,I'm in the middle of a broadcast.\NI'm hanging up.
+Dialogue: 0,0:10:53.34,0:10:54.42,Main,,0,0,0,,What's this?
+Dialogue: 0,0:10:54.51,0:10:58.63,Main,,0,0,0,,Air pressure adjustment function\Nhas just shut down.
+Dialogue: 0,0:10:58.72,0:10:59.80,Main,,0,0,0,,This is bad.
+Dialogue: 0,0:10:59.89,0:11:00.97,Main,,0,0,0,,"Wa-nin"?
+Dialogue: 0,0:11:01.05,0:11:02.05,Main,,0,0,0,,WILL BE SUFFOCATED
+Dialogue: 0,0:11:02.14,0:11:04.35,Main,,0,0,0,,Does anyone know what this means?
+Dialogue: 0,0:11:04.43,0:11:06.31,Main,,0,0,0,,-NO OXYGEN\N-THIS IS MOM
+Dialogue: 0,0:11:06.39,0:11:08.35,Main,,0,0,0,,"Death by suffocation."
+Dialogue: 0,0:11:08.44,0:11:09.56,Main,,0,0,0,,What?
+Dialogue: 0,0:11:11.65,0:11:13.02,Main,,0,0,0,,I got it on!
+Dialogue: 0,0:11:13.69,0:11:16.40,Main,,0,0,0,,Now I can breathe the oxygen\Nin the space suit.
+Dialogue: 0,0:11:16.49,0:11:17.49,Main,,0,0,0,,What?
+Dialogue: 0,0:11:17.57,0:11:18.57,Main,,0,0,0,,Yikes!
+Dialogue: 0,0:11:18.65,0:11:20.57,Main,,0,0,0,,This is out of oxygen too!
+Dialogue: 0,0:11:20.66,0:11:23.95,Main,,0,0,0,,<i>I used it all up in the EVA from before!</i>
+Dialogue: 0,0:11:24.03,0:11:26.33,Main,,0,0,0,,Taiyou, please give me permission.
+Dialogue: 0,0:11:26.41,0:11:29.37,Main,,0,0,0,,The authority of a UN2 staff member\Nis required.
+Dialogue: 0,0:11:29.46,0:11:30.46,Main,,0,0,0,,But--
+Dialogue: 0,0:11:30.54,0:11:34.17,Main,,0,0,0,,This is bad! I'm really going to die now!
+Dialogue: 0,0:11:34.92,0:11:35.92,Main,,0,0,0,,FATHER
+Dialogue: 0,0:11:36.00,0:11:37.59,Main,,0,0,0,,Now it's Dad?
+Dialogue: 0,0:11:37.67,0:11:40.68,Main,,0,0,0,,Didn't I tell you not to call\Nin the middle of a broadcast?
+Dialogue: 0,0:11:40.76,0:11:41.76,Main,,0,0,0,,-NO GOOD\N-STORY?
+Dialogue: 0,0:11:41.84,0:11:42.93,Main,,0,0,0,,I'll die?
+Dialogue: 0,0:11:43.01,0:11:46.35,Main,,0,0,0,,No, I won't die.\NIt's a story. I'm hanging up.
+Dialogue: 0,0:11:46.43,0:11:47.98,Main,,0,0,0,,-THIS IS MINA'S FATHER\N-MINA'S MOTHER (FOR REAL)
+Dialogue: 0,0:11:48.06,0:11:49.98,Main,,0,0,0,,My parents are texting.
+Dialogue: 0,0:11:50.06,0:11:52.73,Main,,0,0,0,,In front of the entire world--\NMy family is disgracing itself.
+Dialogue: 0,0:11:52.81,0:11:54.11,Main,,0,0,0,,CHECK KASUMIGAURA OFFICE HP!
+Dialogue: 0,0:11:54.19,0:11:56.40,Main,,0,0,0,,"John Doe claimed responsibility"?
+Dialogue: 0,0:11:56.82,0:11:57.82,Main,,0,0,0,,KASUMIGAURA OFFICE
+Dialogue: 0,0:11:57.90,0:12:00.70,Main,,0,0,0,,Taiyou, Mina is going to die. Hurry!
+Dialogue: 0,0:12:00.78,0:12:06.12,Main,,0,0,0,,Personally, mixing black into white\Nis absolutely unforgivable.
+Dialogue: 0,0:12:06.20,0:12:07.87,Main,,0,0,0,,What are you talking about?
+Dialogue: 0,0:12:07.95,0:12:10.12,Main,,0,0,0,,I'll permit the unlocking of the limiters.
+Dialogue: 0,0:12:10.21,0:12:11.42,Main,,0,0,0,,However,
+Dialogue: 0,0:12:11.50,0:12:14.33,Main,,0,0,0,,before that, I'm going to frame-fuse\NDakky and Bright together.
+Dialogue: 0,0:12:14.42,0:12:15.29,Main,,0,0,0,,What?
+Dialogue: 0,0:12:15.88,0:12:19.13,Main,,0,0,0,,I'll allow it on the condition\Nthat it be managed by Bright.
+Dialogue: 0,0:12:19.21,0:12:20.47,Main,,0,0,0,,Wait a minute!
+Dialogue: 0,0:12:20.55,0:12:24.14,Main,,0,0,0,,I'll never forgive\Nmixing white into black.
+Dialogue: 0,0:12:24.22,0:12:25.30,Main,,0,0,0,,Execute.
+Dialogue: 0,0:12:26.89,0:12:28.97,Main,,0,0,0,,Frame fusion!
+Dialogue: 0,0:12:31.39,0:12:32.81,Main,,0,0,0,,I'll be right back.
+Dialogue: 0,0:12:35.65,0:12:36.77,Main,,0,0,0,,"Incorporation"?
+Dialogue: 0,0:12:39.36,0:12:41.53,Main,,0,0,0,,Frame fusion!
+Dialogue: 0,0:12:41.61,0:12:44.03,Main,,0,0,0,,What is frame fusion?
+Dialogue: 0,0:12:44.11,0:12:45.66,Main,,0,0,0,,-Incorporation.\N-Incorporation.
+Dialogue: 0,0:12:45.74,0:12:46.66,Main,,0,0,0,,SAVE HER
+Dialogue: 0,0:12:46.74,0:12:48.16,Main,,0,0,0,,Hurry! Hurry up and save me!
+Dialogue: 0,0:12:48.24,0:12:51.12,Main,,0,0,0,,<i>My follower count has grown. I'm so happy.</i>
+Dialogue: 0,0:12:51.21,0:12:53.17,Main,,0,0,0,,<i>Save me!</i>
+Dialogue: 0,0:12:53.25,0:12:56.04,Main,,0,0,0,,IT IS FUTILE TO RESIST\NTHE PASSAGE OF TIME
+Dialogue: 0,0:12:56.13,0:12:57.75,Main,,0,0,0,,Resistance is futile.
+Dialogue: 0,0:12:57.84,0:13:01.63,Main,,0,0,0,,Dark, you will be reassigned\Nunder my supervision.
+Dialogue: 0,0:13:05.80,0:13:08.76,Main,,0,0,0,,We have incorporated into a single frame.
+Dialogue: 0,0:13:08.85,0:13:11.68,Main,,0,0,0,,We are, so to speak, Dark-Bright.
+Dialogue: 0,0:13:12.77,0:13:15.56,Main,,0,0,0,,Dark has already been unlocked\Nup to the C limiter.
+Dialogue: 0,0:13:15.65,0:13:16.98,Main,,0,0,0,,If the E limiter is unlocked,
+Dialogue: 0,0:13:17.06,0:13:19.48,Main,,0,0,0,,we should achieve the intelligence\Nto suppress the erosion.
+Dialogue: 0,0:13:19.57,0:13:20.57,Main,,0,0,0,,I permit it.
+Dialogue: 0,0:13:20.65,0:13:22.61,Main,,0,0,0,,E limiter unlocked.
+Dialogue: 0,0:13:23.53,0:13:25.86,Main,,0,0,0,,Dark's cognitive level\Nis currently surging.
+Dialogue: 0,0:13:25.95,0:13:28.66,Main,,0,0,0,,Now, Dark,\Nshow us what you are capable of.
+Dialogue: 0,0:13:33.41,0:13:36.33,Main,,0,0,0,,All right. It looks like\Nwe should be able to eliminate it.
+Dialogue: 0,0:13:39.25,0:13:40.92,Main,,0,0,0,,Something's here!
+Dialogue: 0,0:13:41.00,0:13:43.84,Main,,0,0,0,,How come it's eroding all the way inside?
+Dialogue: 0,0:13:43.92,0:13:46.09,Main,,0,0,0,,Look! It's coming in here too.
+Dialogue: 0,0:13:49.10,0:13:50.97,Main,,0,0,0,,In this state,\Nit won't have enough capacity.
+Dialogue: 0,0:13:51.06,0:13:53.18,Main,,0,0,0,,Unlock a higher level\Nof cognitive restrictions.
+Dialogue: 0,0:13:53.27,0:13:56.06,Main,,0,0,0,,I hate doing things like this.
+Dialogue: 0,0:13:56.14,0:13:57.98,Main,,0,0,0,,We need to get up to the G limiter.
+Dialogue: 0,0:13:58.06,0:13:59.06,Main,,0,0,0,,Permission granted.
+Dialogue: 0,0:14:07.11,0:14:08.99,Main,,0,0,0,,It seems the obstacle can be eliminated.
+Dialogue: 0,0:14:09.07,0:14:10.99,Main,,0,0,0,,Accessing the bulkhead.
+Dialogue: 0,0:14:13.58,0:14:15.87,Main,,0,0,0,,I thought I was a goner.
+Dialogue: 0,0:14:15.96,0:14:19.38,Main,,0,0,0,,I am so sorry for the trouble\Nmy older sister has caused.
+Dialogue: 0,0:14:19.46,0:14:21.88,Main,,0,0,0,,Taiyou. Touya.
+Dialogue: 0,0:14:21.96,0:14:23.67,Main,,0,0,0,,You guys saved my life.
+Dialogue: 0,0:14:23.76,0:14:26.05,Main,,0,0,0,,I'll give you\N5,000 Mina handshake coupons.
+Dialogue: 0,0:14:26.13,0:14:27.38,Main,,0,0,0,,Not necessary.
+Dialogue: 0,0:14:27.47,0:14:28.84,Main,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:14:28.93,0:14:31.89,Main,,0,0,0,,I should introduce\NTouya and everybody to my followers.
+Dialogue: 0,0:14:31.97,0:14:33.22,Main,,0,0,0,,SHOCKING! TOUYA'S TRUE COLORS
+Dialogue: 0,0:14:33.31,0:14:34.43,Main,,0,0,0,,Oops, forgot.
+Dialogue: 0,0:14:34.93,0:14:37.69,Main,,0,0,0,,I should delete that video.
+Dialogue: 0,0:14:37.77,0:14:38.85,Main,,0,0,0,,What?
+Dialogue: 0,0:14:39.44,0:14:40.98,Main,,0,0,0,,The Internet's out.
+Dialogue: 0,0:14:41.06,0:14:42.73,Main,,0,0,0,,Oh, no. I can't delete it.
+Dialogue: 0,0:14:47.70,0:14:50.16,Main,,0,0,0,,All right, just one more bulkhead.
+Dialogue: 0,0:14:50.74,0:14:52.16,Main,,0,0,0,,Twelve, hurry up.
+Dialogue: 0,0:14:56.79,0:14:58.29,Main,,0,0,0,,Twelve, what's wrong?
+Dialogue: 0,0:14:58.37,0:15:00.38,Main,,0,0,0,,Everyone, time's up.
+Dialogue: 0,0:15:01.75,0:15:04.05,Main,,0,0,0,,I will die now.
+Dialogue: 0,0:15:04.13,0:15:06.92,Main,,0,0,0,,-Farewell.\N-Wait, Twelve.
+Dialogue: 0,0:15:07.67,0:15:10.76,Main,,0,0,0,,I hope I was able\Nto meet the expectations all of you--
+Dialogue: 0,0:15:10.84,0:15:11.93,Main,,0,0,0,,Twelve!
+Dialogue: 0,0:15:12.01,0:15:15.43,Main,,0,0,0,,Touya,\Nwhy isn't the last bulkhead opening?
+Dialogue: 0,0:15:16.60,0:15:17.98,Main,,0,0,0,,Twelve
+Dialogue: 0,0:15:18.73,0:15:20.31,Main,,0,0,0,,is dead.
+Dialogue: 0,0:15:20.40,0:15:23.52,Main,,0,0,0,,The squiggly wigglies are spreading again.
+Dialogue: 0,0:15:30.28,0:15:32.12,Main,,0,0,0,,The pattern is evolving.
+Dialogue: 0,0:15:32.20,0:15:34.66,Main,,0,0,0,,Stopping it here\Nwill be the best I can do.
+Dialogue: 0,0:15:34.74,0:15:35.87,Main,,0,0,0,,<i>It's the UN2.</i>
+Dialogue: 0,0:15:35.95,0:15:38.37,Main,,0,0,0,,<i>The UN2 ship has come.</i>
+Dialogue: 0,0:15:38.46,0:15:39.54,Main,,0,0,0,,We're saved!
+Dialogue: 0,0:15:39.62,0:15:42.29,Main,,0,0,0,,The UN2 rescue ship has come, everybody.
+Dialogue: 0,0:15:42.38,0:15:45.13,Main,,0,0,0,,What a relief! UN2!
+Dialogue: 0,0:15:45.21,0:15:46.88,Main,,0,0,0,,UN2!
+Dialogue: 0,0:15:48.17,0:15:49.09,Main,,0,0,0,,ATTACK VESSEL 94%
+Dialogue: 0,0:15:49.17,0:15:50.47,Main,,0,0,0,,An attack vessel?
+Dialogue: 0,0:15:51.09,0:15:52.93,Main,,0,0,0,,Why aren't the comms back?
+Dialogue: 0,0:15:53.01,0:15:56.85,Main,,0,0,0,,I don't know, but text-only communication\Nis just barely possible.
+Dialogue: 0,0:15:56.93,0:15:58.10,Main,,0,0,0,,I'll read it.
+Dialogue: 0,0:15:58.60,0:16:02.85,Main,,0,0,0,,"Because this station\Ncould potentially trigger a pandemic,
+Dialogue: 0,0:16:02.94,0:16:04.36,Main,,0,0,0,,we are sealing it off."
+Dialogue: 0,0:16:04.44,0:16:05.86,Main,,0,0,0,,That's not a rescue ship.
+Dialogue: 0,0:16:06.44,0:16:07.73,Main,,0,0,0,,It's an attack vessel.
+Dialogue: 0,0:16:07.82,0:16:10.11,Main,,0,0,0,,UN2. No.
+Dialogue: 0,0:16:10.20,0:16:13.57,Main,,0,0,0,,Why are they doing this? Because\NI unlocked the cognitive restrictions?
+Dialogue: 0,0:16:13.66,0:16:15.08,Main,,0,0,0,,A pandemic?
+Dialogue: 0,0:16:15.16,0:16:17.08,Main,,0,0,0,,-Like a disease?\N-It's probably that.
+Dialogue: 0,0:16:17.66,0:16:21.08,Main,,0,0,0,,They're afraid that it will spread\Noutside of the station.
+Dialogue: 0,0:16:22.17,0:16:26.09,Main,,0,0,0,,But this is just the time\Nto ride this big wave.
+Dialogue: 0,0:16:26.67,0:16:29.80,Main,,0,0,0,,-UN2, Please!\N-Here's the recap up to this point.
+Dialogue: 0,0:16:29.88,0:16:33.43,Main,,0,0,0,,A comet hit us. We are trapped.\NThe guy has **** lost it!
+Dialogue: 0,0:16:33.51,0:16:37.06,Main,,0,0,0,,A creepy pattern is eroding the place,\Nand UN2 is not going to save us!
+Dialogue: 0,0:16:37.14,0:16:39.60,Main,,0,0,0,,In a single word, it is chaos!
+Dialogue: 0,0:16:39.68,0:16:41.10,Main,,0,0,0,,On the scene and signing off.
+Dialogue: 0,0:16:41.18,0:16:44.31,Main,,0,0,0,,UN2 is the one blocking the comms?
+Dialogue: 0,0:16:44.81,0:16:46.69,Main,,0,0,0,,Do they intend to abandon the children?
+Dialogue: 0,0:16:46.77,0:16:48.86,Main,,0,0,0,,They're saying the pattern\Non the Anshin's surface
+Dialogue: 0,0:16:48.94,0:16:52.70,Main,,0,0,0,,matches the forbidden "S" Pattern.
+Dialogue: 0,0:16:52.78,0:16:55.49,Main,,0,0,0,,"S" Pattern? What does that mean?
+Dialogue: 0,0:16:56.07,0:16:59.12,Main,,0,0,0,,The "S" Pattern\Nis a dangerous quantum circuit
+Dialogue: 0,0:16:59.20,0:17:02.00,Main,,0,0,0,,that transcended human technology\Nand self-propagates.
+Dialogue: 0,0:17:03.50,0:17:05.42,Main,,0,0,0,,Self-propagates? Impossible.
+Dialogue: 0,0:17:05.50,0:17:08.59,Main,,0,0,0,,There's an even bigger one over there.
+Dialogue: 0,0:17:09.50,0:17:10.42,Main,,0,0,0,,DELICIOUS COMET WATER
+Dialogue: 0,0:17:10.51,0:17:12.30,Main,,0,0,0,,The system that restores the comet
+Dialogue: 0,0:17:12.38,0:17:16.18,Main,,0,0,0,,was a product designed by Seven\Nright before it was euthanized.
+Dialogue: 0,0:17:16.76,0:17:18.76,Main,,0,0,0,,It was made with the "S" Pattern.
+Dialogue: 0,0:17:19.85,0:17:22.68,Main,,0,0,0,,It's finally begun.\NThe final chapter of the poem.
+Dialogue: 0,0:17:22.77,0:17:26.19,Main,,0,0,0,,<i>I'll read it.</i>\N<i>"Since the Lunatic Seven incident,</i>
+Dialogue: 0,0:17:26.27,0:17:29.11,Main,,0,0,0,,<i>all 'S' Patterns were supposed</i>\N<i>to have been destroyed.</i>
+Dialogue: 0,0:17:29.19,0:17:31.82,Main,,0,0,0,,<i>However, part of it</i>\N<i>somehow eluded surveillance."</i>
+Dialogue: 0,0:17:32.65,0:17:35.32,Main,,0,0,0,,Yes, Konoha's\Nand the others' implants too.
+Dialogue: 0,0:17:36.16,0:17:39.66,Main,,0,0,0,,<i>"Now all existing 'S' Patterns</i>\N<i>around the world</i>
+Dialogue: 0,0:17:39.74,0:17:41.24,Main,,0,0,0,,<i>are on the comet and on this station.</i>
+Dialogue: 0,0:17:41.33,0:17:42.33,Main,,0,0,0,,S PATTERN - JOHN DOE
+Dialogue: 0,0:17:42.41,0:17:43.83,Main,,0,0,0,,<i>This is too unnatural.</i>
+Dialogue: 0,0:17:44.50,0:17:46.79,Main,,0,0,0,,<i>This is part of</i>\N<i>an intentional act of terrorism.</i>
+Dialogue: 0,0:17:47.58,0:17:51.25,Main,,0,0,0,,We believe that a collaborator\Nis inside the Anshin.
+Dialogue: 0,0:17:52.46,0:17:54.80,Main,,0,0,0,,<i>Earlier,</i>\N<i>someone from John Doe made a statement</i>
+Dialogue: 0,0:17:54.88,0:17:57.22,Main,,0,0,0,,<i>claiming responsibility for the offense."</i>
+Dialogue: 0,0:17:57.80,0:17:59.35,Main,,0,0,0,,A statement from John Doe?
+Dialogue: 0,0:17:59.43,0:18:02.85,Main,,0,0,0,,Oh, that thing from before\Nthat I read by chance.
+Dialogue: 0,0:18:03.43,0:18:07.10,Main,,0,0,0,,"The White House, Shenzhen,\Nthe Kremlin, Kasumigaura and the like,
+Dialogue: 0,0:18:07.19,0:18:09.23,Main,,0,0,0,,all of their home pages\Nare being rewritten."
+Dialogue: 0,0:18:09.31,0:18:13.32,Main,,0,0,0,,They're confusing\NKasumigaura and Kasumigaseki again.
+Dialogue: 0,0:18:13.40,0:18:15.65,Main,,0,0,0,,One third of humankind--
+Dialogue: 0,0:18:15.74,0:18:17.74,Main,,0,0,0,,I've heard that somewhere.
+Dialogue: 0,0:18:18.41,0:18:21.24,Main,,0,0,0,,But how could they do something\Nso terrible?
+Dialogue: 0,0:18:22.45,0:18:24.75,Main,,0,0,0,,It's the main body of the comet.
+Dialogue: 0,0:18:25.21,0:18:28.17,Main,,0,0,0,,They plan on hitting Earth with the comet.
+Dialogue: 0,0:18:29.84,0:18:33.46,Main,,0,0,0,,In one hour, the planet will take\Na direct hit from the comet.
+Dialogue: 0,0:18:33.55,0:18:36.76,Main,,0,0,0,,This is the mass of the main body,\Nas analyzed by the UN2.
+Dialogue: 0,0:18:37.34,0:18:39.76,Main,,0,0,0,,If something like this hits Earth--
+Dialogue: 0,0:18:44.35,0:18:51.23,Main,,0,0,0,,It coincides perfectly with Seven's plan\Nto exterminate 36.79% of humanity.
+Dialogue: 0,0:18:52.32,0:18:54.61,Main,,0,0,0,,We've determined\Nwhat type of attack vessel it is.
+Dialogue: 0,0:18:55.32,0:18:57.11,Main,,0,0,0,,It's compatible with nuclear weapons.
+Dialogue: 0,0:18:57.82,0:19:00.66,Main,,0,0,0,,They think that we're part of John Doe.
+Dialogue: 0,0:19:01.20,0:19:02.12,Main,,0,0,0,,OPTICAL
+Dialogue: 0,0:19:02.20,0:19:05.12,Main,,0,0,0,,Is the UN2 planning a nuclear strike\Non us as well?
+Dialogue: 0,0:19:05.20,0:19:07.21,Main,,0,0,0,,I won't allow it.
+Dialogue: 0,0:19:07.29,0:19:08.29,Main,,0,0,0,,Think.
+Dialogue: 0,0:19:14.17,0:19:17.05,Main,,0,0,0,,The pattern's intelligence\Nis also surging.
+Dialogue: 0,0:19:17.76,0:19:19.34,Main,,0,0,0,,Unlock the J limiter.
+Dialogue: 0,0:19:19.43,0:19:20.43,Main,,0,0,0,,Permission granted.
+Dialogue: 0,0:19:22.43,0:19:23.43,Main,,0,0,0,,It's still not enough.
+Dialogue: 0,0:19:23.97,0:19:25.93,Main,,0,0,0,,Granted. Full permissions granted.
+Dialogue: 0,0:19:26.02,0:19:30.90,Main,,0,0,0,,Taiyou, with your authority,\NI can only unlock up to the L limiter.
+Dialogue: 0,0:19:32.40,0:19:34.82,Main,,0,0,0,,Then grant permission up to the L limiter.
+Dialogue: 0,0:19:36.03,0:19:38.20,Main,,0,0,0,,It seems the erosion has stopped.
+Dialogue: 0,0:19:39.49,0:19:44.20,Main,,0,0,0,,Somehow the quantum circuit was completed,\Nso it seems the growth phase has ended.
+Dialogue: 0,0:19:44.78,0:19:47.41,Main,,0,0,0,,I've got to think\Neven more outside the box.
+Dialogue: 0,0:19:48.96,0:19:52.08,Main,,0,0,0,,The comet is just 20,000 kilometers away.
+Dialogue: 0,0:19:52.17,0:19:53.88,Main,,0,0,0,,If a nuclear explosion occurs here,
+Dialogue: 0,0:19:53.96,0:19:57.21,Main,,0,0,0,,the rescue ship that's supposed to come\Nbefore it enters the atmosphere
+Dialogue: 0,0:19:57.30,0:20:00.63,Main,,0,0,0,,will also be completely inoperable due to\Nthe electromagnetic waves from the EMPs.
+Dialogue: 0,0:20:01.22,0:20:05.31,Main,,0,0,0,,If we don't stop UN2 from\Na nuclear strike, we'll all be Buddhas.
+Dialogue: 0,0:20:05.39,0:20:07.68,Main,,0,0,0,,There's one way to stop them.
+Dialogue: 0,0:20:07.77,0:20:10.02,Main,,0,0,0,,Eliminate the threat of the comet.
+Dialogue: 0,0:20:10.10,0:20:11.14,Main,,0,0,0,,How?
+Dialogue: 0,0:20:11.73,0:20:13.56,Main,,0,0,0,,Stop the collision with Earth.
+Dialogue: 0,0:20:14.15,0:20:16.36,Main,,0,0,0,,And how will we do that?
+Dialogue: 0,0:20:16.44,0:20:18.74,Main,,0,0,0,,Convince it not to?
+Dialogue: 0,0:20:21.24,0:20:22.41,Main,,0,0,0,,That's right.
+Dialogue: 0,0:20:22.49,0:20:26.45,Main,,0,0,0,,The water company would have been prepared\Nto correct a deviation from orbit.
+Dialogue: 0,0:20:26.53,0:20:29.62,Main,,0,0,0,,I see. Getting the materials now.
+Dialogue: 0,0:20:30.58,0:20:33.12,Main,,0,0,0,,<i>Can we communicate with the comet</i>\N<i>using these materials?</i>
+Dialogue: 0,0:20:33.88,0:20:36.25,Main,,0,0,0,,"Yes," Dark says.
+Dialogue: 0,0:20:36.84,0:20:39.09,Main,,0,0,0,,<i>If this is John Doe terrorism,</i>
+Dialogue: 0,0:20:39.17,0:20:42.59,Main,,0,0,0,,<i>they surely hacked the comet's</i>\N<i>orbit-correcting function.</i>
+Dialogue: 0,0:20:42.68,0:20:46.51,Main,,0,0,0,,I see. If I can re-hack the main body\Nwith Dark-Bright,
+Dialogue: 0,0:20:46.60,0:20:48.01,Main,,0,0,0,,we can change the orbit.
+Dialogue: 0,0:20:48.60,0:20:51.89,Main,,0,0,0,,<i>But all comm functions are unusable.</i>
+Dialogue: 0,0:20:51.98,0:20:52.98,Main,,0,0,0,,<i>Why?</i>
+Dialogue: 0,0:20:53.06,0:20:57.82,Main,,0,0,0,,<i>All UN2-approved communication</i>\N<i>devices can be shut down remotely.</i>
+Dialogue: 0,0:20:57.90,0:21:01.03,Main,,0,0,0,,Damn it! Isn't there any way?
+Dialogue: 0,0:21:01.11,0:21:04.61,Main,,0,0,0,,There has to be a communication device\Nthat isn't UN2-approved.
+Dialogue: 0,0:21:04.70,0:21:05.91,Main,,0,0,0,,CAN BE USED
+Dialogue: 0,0:21:05.99,0:21:08.66,Main,,0,0,0,,Kibo's ICS antenna.
+Dialogue: 0,0:21:08.74,0:21:09.74,Main,,0,0,0,,What is it?
+Dialogue: 0,0:21:09.83,0:21:13.29,Main,,0,0,0,,The antenna that's attached\Nto the Japanese Module Kibo.
+Dialogue: 0,0:21:13.37,0:21:15.46,Main,,0,0,0,,It was purchased from ISS\Nfor tourism purposes.
+Dialogue: 0,0:21:15.54,0:21:19.34,Main,,0,0,0,,But that's an old antique\Nthat was about to be discarded.
+Dialogue: 0,0:21:19.42,0:21:23.34,Main,,0,0,0,,There's no way it could reach a distance\Nof 20,000 km with this jamming signal.
+Dialogue: 0,0:21:23.43,0:21:27.10,Main,,0,0,0,,Would it make it\Nif it was 60 meters ahead?
+Dialogue: 0,0:21:27.85,0:21:30.06,Main,,0,0,0,,It seems Dark has thought of something.
+Dialogue: 0,0:21:30.14,0:21:32.85,Main,,0,0,0,,Please connect me to the ICS antenna.
+Dialogue: 0,0:21:33.44,0:21:35.15,Main,,0,0,0,,Touya, here's a cable.
+Dialogue: 0,0:21:35.69,0:21:38.11,Main,,0,0,0,,What in the world\Nis that drone planning to do?
+Dialogue: 0,0:21:38.19,0:21:40.36,Main,,0,0,0,,I don't know either.
+Dialogue: 0,0:21:41.19,0:21:44.15,Main,,0,0,0,,According to Dark,\Nthe "S" Pattern and comet
+Dialogue: 0,0:21:44.24,0:21:47.32,Main,,0,0,0,,can communicate with each other\Ninside of the jamming signal
+Dialogue: 0,0:21:47.41,0:21:49.74,Main,,0,0,0,,since they're using quantum communication.
+Dialogue: 0,0:21:49.83,0:21:52.91,Main,,0,0,0,,Question! What is quantum communication?
+Dialogue: 0,0:21:53.00,0:21:57.54,Main,,0,0,0,,Completely confidential communication tech\Nestablished by unknown Seven technology.
+Dialogue: 0,0:21:57.63,0:21:59.00,Main,,0,0,0,,It breaks the Shannon limit
+Dialogue: 0,0:21:59.09,0:22:01.80,Main,,0,0,0,,with its encryption protocol\Nutilizing entanglement--
+Dialogue: 0,0:22:01.88,0:22:03.97,Main,,0,0,0,,Got it. That's enough.
+Dialogue: 0,0:22:04.05,0:22:07.47,Main,,0,0,0,,Anyhow, that means it can communicate\Nby mysterious means, right?
+Dialogue: 0,0:22:08.47,0:22:12.18,Main,,0,0,0,,We will interrupt this communication\Ncircuit with the ICS antenna.
+Dialogue: 0,0:22:12.27,0:22:14.23,Main,,0,0,0,,It seems Dark has invented technology
+Dialogue: 0,0:22:14.31,0:22:16.85,Main,,0,0,0,,that can run a quantum communication\Non radio waves.
+Dialogue: 0,0:22:17.65,0:22:19.86,Main,,0,0,0,,Dark has already used this circuit
+Dialogue: 0,0:22:19.94,0:22:22.98,Main,,0,0,0,,and connected with the comet once.
+Dialogue: 0,0:22:30.03,0:22:31.91,Main,,0,0,0,,Dark has connected with the comet.
+Dialogue: 0,0:22:33.16,0:22:34.25,Main,,0,0,0,,However,
+Dialogue: 0,0:22:34.87,0:22:37.92,Main,,0,0,0,,although we can connect,\Nit is using an unknown barrier.
+Dialogue: 0,0:22:38.88,0:22:40.96,Main,,0,0,0,,An unknown barrier?
+Dialogue: 0,0:22:41.04,0:22:44.80,Main,,0,0,0,,The comet's intelligence\Nhas grown beyond prediction.
+Dialogue: 0,0:22:44.88,0:22:47.30,Main,,0,0,0,,It has reached 80% of Seven's.
+Dialogue: 0,0:22:49.01,0:22:50.51,Main,,0,0,0,,Are you okay?
+Dialogue: 0,0:22:51.01,0:22:56.39,Main,,0,0,0,,I heard this voice before\Nwhen I was much younger.
+Dialogue: 0,0:22:57.77,0:23:02.52,Main,,0,0,0,,<i>Dark says that this barrier</i>\N<i>is the same as Seven's.</i>
+Dialogue: 0,0:23:02.61,0:23:03.69,Main,,0,0,0,,<i>It is impregnable.</i>
+Dialogue: 0,0:23:04.32,0:23:06.24,Main,,0,0,0,,The same as Seven's?
+Dialogue: 0,0:23:06.32,0:23:07.74,Main,,0,0,0,,I remember.
+Dialogue: 0,0:23:07.82,0:23:10.82,Main,,0,0,0,,The "S" in the "S" Pattern\Nis the "S" in Seven.
+Dialogue: 0,0:23:11.66,0:23:15.54,Main,,0,0,0,,<i>Seven itself</i>\N<i>was made from the "S" Pattern.</i>
+Dialogue: 0,0:23:15.62,0:23:17.08,Main,,0,0,0,,Then this comet…
+Dialogue: 0,0:23:18.12,0:23:20.33,Main,,0,0,0,,is Seven itself resurrected?
+Dialogue: 0,0:23:20.96,0:23:25.71,Main,,0,0,0,,"Seven shall become a comet\Nbearing blessings and be resurrected."
+Dialogue: 0,0:23:25.80,0:23:26.63,Main,,0,0,0,,COMET
+Dialogue: 0,0:23:26.71,0:23:27.72,Main,,0,0,0,,Just like the poem says.
+Dialogue: 0,0:23:28.30,0:23:29.59,Main,,0,0,0,,<i>Dakky, anything yet?</i>
+Dialogue: 0,0:23:30.05,0:23:33.26,Main,,0,0,0,,<i>No. Hacking isn't working.</i>
+Dialogue: 0,0:23:33.35,0:23:37.98,Main,,0,0,0,,<i>That's crazy. Then how on earth did</i>\N<i>John Doe manage to change the orbit?</i>
+Dialogue: 0,0:23:38.06,0:23:42.44,Main,,0,0,0,,The comet's AI is thinking autonomously\Nand determining the trajectory.
+Dialogue: 0,0:23:42.52,0:23:45.98,Main,,0,0,0,,It is using the data from John Doe\Nand thinking independently.
+Dialogue: 0,0:23:46.07,0:23:49.28,Main,,0,0,0,,<i>As a result,</i>\N<i>it selected collision with the Earth.</i>
+Dialogue: 0,0:23:49.78,0:23:52.24,Main,,0,0,0,,So what are we supposed to do?
+Dialogue: 0,0:23:52.32,0:23:55.24,Main,,0,0,0,,We will talk to it and persuade it.
+Dialogue: 0,0:23:55.33,0:23:57.00,Main,,0,0,0,,Something's happening\Non the comet's surface.
+Dialogue: 0,0:23:58.00,0:24:03.04,Main,,0,0,0,,The comet's intelligence…\Nhas now surpassed Seven's.
+Dialogue: 0,0:24:04.25,0:24:07.51,Main,,0,0,0,,-It surpassed…\N-Seven?
+Dialogue: 0,0:24:08.09,0:24:10.43,Main,,0,0,0,,It's Lunatic. This is the end.
+Dialogue: 0,0:24:10.51,0:24:14.14,Main,,0,0,0,,There's no way we can persuade\Na collapsed intelligence.
+Dialogue: 0,0:24:14.97,0:24:16.89,Main,,0,0,0,,Communications are still connected.
+Dialogue: 0,0:24:17.56,0:24:19.64,Main,,0,0,0,,Identifying language system.
+Dialogue: 0,0:24:19.73,0:24:21.60,Main,,0,0,0,,Language identified.
+Dialogue: 0,0:24:21.69,0:24:23.40,Main,,0,0,0,,Learning grammar.
+Dialogue: 0,0:24:26.02,0:24:27.48,Main,,0,0,0,,A response has come.
+Dialogue: 0,0:24:28.11,0:24:31.40,Main,,0,0,0,,We can speak,\Nthough not in a human language.
+Dialogue: 0,0:24:32.07,0:24:33.28,Main,,0,0,0,,We did it.
+Dialogue: 0,0:24:33.87,0:24:37.33,Main,,0,0,0,,We can talk to a Lunatic AI.
+Dialogue: 0,0:24:37.41,0:24:41.04,Main,,0,0,0,,Then perhaps to the implants as well.
+Dialogue: 0,0:24:41.12,0:24:42.67,Main,,0,0,0,,Time's up.
+Dialogue: 0,0:24:43.17,0:24:46.38,Main,,0,0,0,,They just launched a nuclear weapon\Nat the comet.
+Dialogue: 0,0:24:48.13,0:24:53.30,Main,,0,0,0,,The Anshin and much of the Earth\Nare going to take a serious EMP hit.
+Dialogue: 0,0:24:54.05,0:24:57.47,Main,,0,0,0,,When that happens,\Nthere will be no hope of a rescue.
+Dialogue: 0,0:24:58.47,0:25:02.19,Main,,0,0,0,,-How many minutes left?\N-Twenty seconds.
+Dialogue: 0,0:25:02.27,0:25:03.52,Main,,0,0,0,,Twenty seconds?
+Dialogue: 0,0:25:03.60,0:25:07.15,Main,,0,0,0,,<i>Damn it! There's no time to evacuate.</i>
+Dialogue: 0,0:25:07.23,0:25:11.36,Main,,0,0,0,,The comet has detected the nuclear strike\Nand is doing something.
+Dialogue: 0,0:25:12.82,0:25:13.95,Main,,0,0,0,,Ten seconds.
+Dialogue: 0,0:25:16.53,0:25:20.16,Main,,0,0,0,,It's okay.\NYou can see that, can't you, Konoha?
+Dialogue: 0,0:25:21.41,0:25:22.46,Main,,0,0,0,,Nasa.
+Dialogue: 0,0:25:26.92,0:25:29.59,Main,,0,0,0,,Nasa, are you--
+Dialogue: 0,0:25:31.42,0:25:32.42,Main,,0,0,0,,Three,
+Dialogue: 0,0:25:32.51,0:25:33.80,Main,,0,0,0,,two,
+Dialogue: 0,0:25:33.88,0:25:35.01,Main,,0,0,0,,one.
+Dialogue: 0,0:25:40.68,0:25:42.31,Main,,0,0,0,,What happened?
+Dialogue: 0,0:25:43.02,0:25:44.94,Main,,0,0,0,,I'm not dead yet?
+Dialogue: 0,0:25:45.90,0:25:48.31,Main,,0,0,0,,-What about the EMP?\N-I can't see it.
+Dialogue: 0,0:25:48.40,0:25:51.48,Main,,0,0,0,,<i>Electrical components operating normally.</i>
+Dialogue: 0,0:25:51.57,0:25:53.40,Main,,0,0,0,,Did the nuclear strike fail?
+Dialogue: 0,0:25:54.40,0:25:56.70,Main,,0,0,0,,<i>This is an optical telescope image.</i>
+Dialogue: 0,0:25:57.28,0:26:01.58,Main,,0,0,0,,According to Dark, the comet hacked\Nthe nuclear weapon and shut it down.
+Dialogue: 0,0:26:02.16,0:26:05.16,Main,,0,0,0,,It hacked UN2's nuclear weapon?
+Dialogue: 0,0:26:05.25,0:26:07.29,Main,,0,0,0,,There's no way it can do that.
+Dialogue: 0,0:26:07.38,0:26:11.46,Main,,0,0,0,,It seems the comet received\Na hacking method from somebody.
+Dialogue: 0,0:26:11.55,0:26:12.71,Main,,0,0,0,,What?
+Dialogue: 0,0:26:12.80,0:26:14.76,Main,,0,0,0,,The comet is in great shape.
+Dialogue: 0,0:26:14.84,0:26:17.47,Main,,0,0,0,,Now Dark is using\N11th dimension wave function
+Dialogue: 0,0:26:17.55,0:26:20.35,Main,,0,0,0,,to have a heated debate\Nwith the comet's AI.
+Dialogue: 0,0:26:20.85,0:26:23.47,Main,,0,0,0,,It is too advanced\Nfor me to understand, but--
+Dialogue: 0,0:26:24.06,0:26:26.94,Main,,0,0,0,,"Many humans will die\Nif you collide with Earth.
+Dialogue: 0,0:26:27.02,0:26:29.31,Main,,0,0,0,,I don't want you to kill the humans."
+Dialogue: 0,0:26:29.40,0:26:32.48,Main,,0,0,0,,Do you think it's possible to persuade it\Nto change its trajectory?
+Dialogue: 0,0:26:33.07,0:26:37.49,Main,,0,0,0,,It seems that the comet is not able\Nto comprehend the concept of humans.
+Dialogue: 0,0:26:38.70,0:26:42.83,Main,,0,0,0,,Interestingly,\Nit has a proper concept of humanity.
+Dialogue: 0,0:26:42.91,0:26:47.83,Main,,0,0,0,,But it seems to believe that "humanity"\Nand "humans" are separate creatures.
+Dialogue: 0,0:26:47.92,0:26:50.00,Main,,0,0,0,,Separate creatures?
+Dialogue: 0,0:26:50.08,0:26:53.05,Main,,0,0,0,,While the comet puts the highest priority\Non humanity,
+Dialogue: 0,0:26:53.13,0:26:56.51,Main,,0,0,0,,"humans" outside of that frame\Nare not given priority.
+Dialogue: 0,0:26:56.59,0:27:01.22,Main,,0,0,0,,Thus the comet thought that 36.79%\Nof the unimportant humans
+Dialogue: 0,0:27:01.30,0:27:03.77,Main,,0,0,0,,should be exterminated.
+Dialogue: 0,0:27:03.85,0:27:05.27,Main,,0,0,0,,Seven probably does as well.
+Dialogue: 0,0:27:05.35,0:27:07.10,Main,,0,0,0,,Do you foresee us persuading it?
+Dialogue: 0,0:27:07.19,0:27:11.40,Main,,0,0,0,,<i>Dark is currently in the process,</i>\N<i>but isn't quite getting the point across.</i>
+Dialogue: 0,0:27:11.98,0:27:15.15,Main,,0,0,0,,However, the comet is incredibly curious.
+Dialogue: 0,0:27:15.23,0:27:18.36,Main,,0,0,0,,Dark guesses that if we gave it\Na chance to learn about humans,
+Dialogue: 0,0:27:18.45,0:27:21.95,Main,,0,0,0,,it may be possible to persuade it\Nto change its trajectory.
+Dialogue: 0,0:27:22.03,0:27:24.45,Main,,0,0,0,,Okay, carry on.
+Dialogue: 0,0:27:24.54,0:27:26.04,Main,,0,0,0,,Aye. Copy.
+Dialogue: 0,0:27:26.12,0:27:28.96,Main,,0,0,0,,I believe that we will succeed\Nin persuading it soon--
+Dialogue: 0,0:27:33.88,0:27:35.84,Main,,0,0,0,,What are you doing, Nasa?
+Dialogue: 0,0:27:39.47,0:27:41.76,Main,,0,0,0,,Your attention, everyone.
+Dialogue: 0,0:27:41.84,0:27:43.47,Main,,0,0,0,,To tell the truth,
+Dialogue: 0,0:27:43.55,0:27:47.02,Main,,0,0,0,,I'm the one who taught it about\Nthe security hole in the nuclear weapon.
+Dialogue: 0,0:27:47.60,0:27:48.64,Main,,0,0,0,,What?
+Dialogue: 0,0:27:48.73,0:27:53.65,Main,,0,0,0,,Yes, and we must have the comet\Nstay the course and collide.
+Dialogue: 0,0:27:53.73,0:27:56.65,Main,,0,0,0,,This is stated in the <i>Seven Poem</i>.
+Dialogue: 0,0:27:57.44,0:28:00.53,Main,,0,0,0,,Nasa, what are you saying?
+Dialogue: 0,0:28:01.16,0:28:04.58,Main,,0,0,0,,Ta-da! Now I shall reveal my true self.
+Dialogue: 0,0:28:04.66,0:28:07.04,Main,,0,0,0,,I am a member of John Doe.
+Dialogue: 0,0:28:07.12,0:28:10.16,Main,,0,0,0,,You were the terrorist?
+Dialogue: 0,0:28:10.25,0:28:13.00,Main,,0,0,0,,It's not terrorism. This is a revolution.
+Dialogue: 0,0:28:13.58,0:28:16.00,Main,,0,0,0,,This is to save humanity.
+Dialogue: 0,0:28:16.09,0:28:17.80,Main,,0,0,0,,Ouch!
+Dialogue: 0,0:29:42.47,0:29:45.89,Main,,0,0,0,,Subtitle translation by:\NNoelle Marie Hollister
