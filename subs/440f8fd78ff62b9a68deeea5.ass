@@ -1,0 +1,101 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:01.00,TopCenter,,0000,0000,0000,,{\c&H00000000&}Mr. Osomatsu the Movie{\c}\N{\c&H00000000&}Prologue Theater{\c}
+Dialogue: 0,0:00:01.08,0:00:05.00,TopCenter,,0000,0000,0000,,Mr. Osomatsu the Movie Prologue Theater!
+Dialogue: 0,0:00:06.35,0:00:07.74,BottomCenter,,0000,0000,0000,,The sixth Matsu:
+Dialogue: 0,0:00:07.82,0:00:09.20,BottomCenter,,0000,0000,0000,,"Thank You."
+Dialogue: 0,0:00:10.00,0:00:11.79,BottomCenter,,0000,0000,0000,,Man, Ichimatsu...
+Dialogue: 0,0:00:11.87,0:00:12.67,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,0:00:12.75,0:00:18.24,BottomCenter,,0000,0000,0000,,Did you know it's been six weeks\Nsince our movie opened in theaters?
+Dialogue: 0,0:00:18.32,0:00:19.93,BottomCenter,,0000,0000,0000,,What? Six weeks?
+Dialogue: 0,0:00:20.01,0:00:22.09,BottomCenter,,0000,0000,0000,,It's been in theaters that long?
+Dialogue: 0,0:00:22.17,0:00:26.94,BottomCenter,,0000,0000,0000,,Yeah, and there are still fans showing\Nup to see it. We should be grateful.
+Dialogue: 0,0:00:27.02,0:00:29.12,BottomCenter,,0000,0000,0000,,Thank you, Karamatsu girls!
+Dialogue: 0,0:00:30.92,0:00:32.64,BottomCenter,,0000,0000,0000,,Okay, Ichimatsu, now you say something.
+Dialogue: 0,0:00:32.72,0:00:33.45,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:33.53,0:00:36.72,BottomCenter,,0000,0000,0000,,You need to give everyone\Na word of thanks, too!
+Dialogue: 0,0:00:36.80,0:00:37.77,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,0:00:37.85,0:00:40.72,BottomCenter,,0000,0000,0000,,You've never said anything like\Nthat, have you?
+Dialogue: 0,0:00:40.80,0:00:43.20,BottomCenter,,0000,0000,0000,,Today's the perfect opportunity. Don't\Nwaste it.
+Dialogue: 0,0:00:43.96,0:00:45.24,BottomCenter,,0000,0000,0000,,Okay.
+Dialogue: 0,0:00:46.56,0:00:49.44,BottomCenter,,0000,0000,0000,,Uh... To everyone in the audience...
+Dialogue: 0,0:00:50.29,0:00:52.74,BottomCenter,,0000,0000,0000,,How clueless are all of you to\Nkeep seeing this crappy movie
+Dialogue: 0,0:00:52.82,0:00:54.40,BottomCenter,,0000,0000,0000,,over and over for six weeks?
+Dialogue: 0,0:00:54.48,0:00:55.53,BottomCenter,,0000,0000,0000,,Huh? What?!
+Dialogue: 0,0:00:55.61,0:00:56.09,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:56.17,0:00:57.17,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:00:57.25,0:00:57.77,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:57.85,0:00:59.23,BottomCenter,,0000,0000,0000,,Where'd that come from?!
+Dialogue: 0,0:00:59.31,0:01:02.55,BottomCenter,,0000,0000,0000,,Why'd you just diss the audience?!\NThat doesn't even make any sense!
+Dialogue: 0,0:01:02.63,0:01:04.40,BottomCenter,,0000,0000,0000,,Huh? Did I just say something?
+Dialogue: 0,0:01:04.48,0:01:07.83,BottomCenter,,0000,0000,0000,,You did! And it was the exact opposite\Nof what I asked you to say!
+Dialogue: 0,0:01:07.91,0:01:10.22,BottomCenter,,0000,0000,0000,,Seriously? My bad.\NI must've said it subconsciously.
+Dialogue: 0,0:01:10.30,0:01:11.53,BottomCenter,,0000,0000,0000,,Subconsciously?!
+Dialogue: 0,0:01:11.61,0:01:13.49,BottomCenter,,0000,0000,0000,,Don't subconsciously diss the audience!
+Dialogue: 0,0:01:13.57,0:01:14.75,BottomCenter,,0000,0000,0000,,Be more careful in the future!
+Dialogue: 0,0:01:14.83,0:01:16.41,BottomCenter,,0000,0000,0000,,Okay, I will.
+Dialogue: 0,0:01:16.49,0:01:18.55,BottomCenter,,0000,0000,0000,,I mean, think about it.
+Dialogue: 0,0:01:18.63,0:01:23.43,BottomCenter,,0000,0000,0000,,I know we're stars, but this is a movie!\NAnd it's in its sixth week!
+Dialogue: 0,0:01:23.51,0:01:24.70,BottomCenter,,0000,0000,0000,,We should be super grateful!
+Dialogue: 0,0:01:24.78,0:01:25.57,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:01:25.65,0:01:29.30,BottomCenter,,0000,0000,0000,,Right? Okay, now tell everyone\Nhow you really feel!
+Dialogue: 0,0:01:29.38,0:01:31.80,BottomCenter,,0000,0000,0000,,Thank you, Karamatsu girls!
+Dialogue: 0,0:01:34.12,0:01:36.44,BottomCenter,,0000,0000,0000,,Okay, now it's your turn, Ichimatsu!
+Dialogue: 0,0:01:38.89,0:01:41.93,BottomCenter,,0000,0000,0000,,Not that I care, but I bet these\NKaramatsu girls don't have boyfriends.
+Dialogue: 0,0:01:42.01,0:01:43.03,BottomCenter,,0000,0000,0000,,Huh?!
+Dialogue: 0,0:01:43.11,0:01:44.08,BottomCenter,,0000,0000,0000,,Your taste sucks.
+Dialogue: 0,0:01:44.16,0:01:46.23,BottomCenter,,0000,0000,0000,,What?!\NW-W-W-W-W-Wait!
+Dialogue: 0,0:01:46.31,0:01:48.14,BottomCenter,,0000,0000,0000,,They're, like, the worst group of people.
+Dialogue: 0,0:01:48.22,0:01:49.55,BottomCenter,,0000,0000,0000,,Hey, hey, hey, hey, hey!
+Dialogue: 0,0:01:49.63,0:01:50.19,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:50.27,0:01:51.94,BottomCenter,,0000,0000,0000,,Again, stop dissing the audience!
+Dialogue: 0,0:01:52.02,0:01:54.84,BottomCenter,,0000,0000,0000,,Sorry, my bad.\NI must've said it subconsciously.
+Dialogue: 0,0:01:54.92,0:01:59.23,BottomCenter,,0000,0000,0000,,Are you sure you don't just think you'll\Nget away with it if you say that?
+Dialogue: 0,0:01:59.31,0:02:00.38,BottomCenter,,0000,0000,0000,,I do.
+Dialogue: 0,0:02:00.46,0:02:02.81,BottomCenter,,0000,0000,0000,,Well, don't! Don't diss the audience!
+Dialogue: 0,0:02:02.89,0:02:05.05,BottomCenter,,0000,0000,0000,,Listen up! This is your last chance!
+Dialogue: 0,0:02:05.13,0:02:08.18,BottomCenter,,0000,0000,0000,,Say thank you to the audience!
+Dialogue: 0,0:02:08.26,0:02:09.04,BottomCenter,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:09.12,0:02:10.60,BottomCenter,,0000,0000,0000,,Yes, thank you.
+Dialogue: 0,0:02:10.68,0:02:11.62,BottomCenter,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:11.70,0:02:12.83,BottomCenter,,0000,0000,0000,,See? You can say it.
+Dialogue: 0,0:02:12.91,0:02:13.43,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:02:13.51,0:02:14.44,BottomCenter,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:14.52,0:02:15.28,BottomCenter,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:15.36,0:02:16.59,BottomCenter,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:16.67,0:02:17.49,BottomCenter,,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:17.57,0:02:18.37,BottomCenter,,0000,0000,0000,,Okay, you've got this.
+Dialogue: 0,0:02:18.45,0:02:19.35,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:02:19.76,0:02:20.82,BottomCenter,,0000,0000,0000,,Okay, go.
+Dialogue: 0,0:02:20.90,0:02:24.11,BottomCenter,,0000,0000,0000,,Uh... To everyone who\Ncame to see our movie...
+Dialogue: 0,0:02:25.39,0:02:27.60,BottomCenter,,0000,0000,0000,,You dumbasses!
+Dialogue: 0,0:02:27.68,0:02:29.16,BottomCenter,,0000,0000,0000,,Hey!
+Dialogue: 0,0:02:29.24,0:02:32.40,BottomCenter,,0000,0000,0000,,Ugh, why do you have to be like that?!
+Dialogue: 0,0:02:32.48,0:02:34.72,BottomCenter,,0000,0000,0000,,Why do I have to be like this?
+

@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:01.05,TopCenter,,0000,0000,0000,,{\c&H00000000&}Mr. Osomatsu the Movie{\c}\N{\c&H00000000&}Prologue Theater{\c}
+Dialogue: 0,0:00:01.13,0:00:05.00,TopCenter,,0000,0000,0000,,Mr. Osomatsu the Movie Prologue Theater!
+Dialogue: 0,0:00:05.69,0:00:07.49,BottomCenter,,0000,0000,0000,,The third Matsu:
+Dialogue: 0,0:00:08.43,0:00:09.99,BottomCenter,,0000,0000,0000,,"Limited-Edition Merch."
+Dialogue: 0,0:00:13.43,0:00:14.41,BottomCenter,,0000,0000,0000,,Jyushimatsu.
+Dialogue: 0,0:00:14.49,0:00:15.01,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:15.09,0:00:16.69,BottomCenter,,0000,0000,0000,,What the heck are you doing?
+Dialogue: 0,0:00:16.77,0:00:18.45,BottomCenter,,0000,0000,0000,,I'm making limited-edition merch.
+Dialogue: 0,0:00:18.53,0:00:19.84,BottomCenter,,0000,0000,0000,,Limited-edition merch?
+Dialogue: 0,0:00:19.92,0:00:20.31,BottomCenter,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:00:20.39,0:00:22.20,BottomCenter,,0000,0000,0000,,You know, whenever you\Ngo to the movie theater,
+Dialogue: 0,0:00:22.28,0:00:25.52,BottomCenter,,0000,0000,0000,,they sell all kinds of\Nlimited-edition merch.
+Dialogue: 0,0:00:25.60,0:00:27.67,BottomCenter,,0000,0000,0000,,I'm making some for us!
+Dialogue: 0,0:00:27.75,0:00:29.59,BottomCenter,,0000,0000,0000,,Oh. What'd you make?
+Dialogue: 0,0:00:29.67,0:00:30.96,BottomCenter,,0000,0000,0000,,Well...
+Dialogue: 0,0:00:31.49,0:00:34.66,BottomCenter,,0000,0000,0000,,Here's some limited-edition popcorn,\Nand a limited-edition beverage.
+Dialogue: 0,0:00:34.74,0:00:36.47,BottomCenter,,0000,0000,0000,,Hey, not bad.
+Dialogue: 0,0:00:36.55,0:00:39.66,BottomCenter,,0000,0000,0000,,This stuff's more decent than\NI expected, considering you made it.
+Dialogue: 0,0:00:39.74,0:00:42.35,BottomCenter,,0000,0000,0000,,I know, right? I'm being proper\Nsince it's for a movie.
+Dialogue: 0,0:00:42.43,0:00:44.99,BottomCenter,,0000,0000,0000,,Yeah, I guess you are being\Nproper since it's for a movie.
+Dialogue: 0,0:00:45.92,0:00:48.05,BottomCenter,,0000,0000,0000,,So, what flavors are they?
+Dialogue: 0,0:00:48.13,0:00:51.22,BottomCenter,,0000,0000,0000,,This one is NEET-flavored,\Nand this one is virgin-flavored.
+Dialogue: 0,0:00:51.30,0:00:52.02,BottomCenter,,0000,0000,0000,,I don't want them.
+Dialogue: 0,0:00:52.10,0:00:52.68,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:52.76,0:00:53.61,BottomCenter,,0000,0000,0000,,I don't want them.
+Dialogue: 0,0:00:53.69,0:00:54.43,BottomCenter,,0000,0000,0000,,You don't?
+Dialogue: 0,0:00:54.51,0:00:55.70,BottomCenter,,0000,0000,0000,,No one would buy them.
+Dialogue: 0,0:00:55.78,0:00:57.96,BottomCenter,,0000,0000,0000,,But they're super cheap!\NThey're only 20 yen each.
+Dialogue: 0,0:00:58.04,0:00:59.99,BottomCenter,,0000,0000,0000,,Even at 20 yen, they're not going to sell.
+Dialogue: 0,0:01:00.07,0:01:01.62,BottomCenter,,0000,0000,0000,,They won't, huh?
+Dialogue: 0,0:01:01.70,0:01:02.84,BottomCenter,,0000,0000,0000,,Well, forget those, then!
+Dialogue: 0,0:01:02.92,0:01:04.56,BottomCenter,,0000,0000,0000,,Oh, then how about this?
+Dialogue: 0,0:01:04.92,0:01:07.23,BottomCenter,,0000,0000,0000,,An extra-large poster\Nof you, Ichimatsu-niisan!
+Dialogue: 0,0:01:07.31,0:01:09.06,BottomCenter,,0000,0000,0000,,Wait, wait, wait, wait, wait...
+Dialogue: 0,0:01:09.14,0:01:10.28,BottomCenter,,0000,0000,0000,,This should work!
+Dialogue: 0,0:01:10.36,0:01:13.32,BottomCenter,,0000,0000,0000,,No, no. No one wants that.\NThat's the last thing anyone wants.
+Dialogue: 0,0:01:13.40,0:01:13.85,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:13.93,0:01:17.08,BottomCenter,,0000,0000,0000,,No. Who said you could make that, anyway?
+Dialogue: 0,0:01:17.16,0:01:19.17,BottomCenter,,0000,0000,0000,,Why not? Come on, let's sell them!
+Dialogue: 0,0:01:19.25,0:01:23.23,BottomCenter,,0000,0000,0000,,I can't. I can't deal with being\Non a poster. Put it away.
+Dialogue: 0,0:01:23.31,0:01:25.33,BottomCenter,,0000,0000,0000,,Aw... Then how about this?
+Dialogue: 0,0:01:25.41,0:01:26.31,BottomCenter,,0000,0000,0000,,Hm?
+Dialogue: 0,0:01:26.92,0:01:28.39,BottomCenter,,0000,0000,0000,,Conceptual beer!
+Dialogue: 0,0:01:28.83,0:01:30.35,BottomCenter,,0000,0000,0000,,What the heck is conceptual beer?
+Dialogue: 0,0:01:30.43,0:01:32.99,BottomCenter,,0000,0000,0000,,Well, you know, there'll probably be\Nsome people who have no money.
+Dialogue: 0,0:01:33.07,0:01:36.65,BottomCenter,,0000,0000,0000,,So we'll sell them this conceptual\Nbeer to cheer them up.
+Dialogue: 0,0:01:36.73,0:01:37.93,BottomCenter,,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:01:38.01,0:01:39.97,BottomCenter,,0000,0000,0000,,Also, some conceptual french fries!
+Dialogue: 0,0:01:40.37,0:01:41.85,BottomCenter,,0000,0000,0000,,A conceptual snack!
+Dialogue: 0,0:01:42.26,0:01:43.71,BottomCenter,,0000,0000,0000,,Conceptual ice cream!
+Dialogue: 0,0:01:43.79,0:01:44.69,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:45.64,0:01:49.23,BottomCenter,,0000,0000,0000,,That way, the audience won't have\Nto spend any money to have fun!
+Dialogue: 0,0:01:49.31,0:01:51.07,BottomCenter,,0000,0000,0000,,Hooray! Yay!\NHooray, hooray!
+Dialogue: 0,0:01:51.15,0:01:54.15,BottomCenter,,0000,0000,0000,,There's definitely something\Nwrong with you, Jyushimatsu.
+Dialogue: 0,0:01:54.23,0:01:57.13,BottomRight,,0000,0000,0000,,To be continued
+

@@ -1,0 +1,414 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title_Red,Trebuchet MS,24,&H002D00E9,&H000000FF,&H00F4F9F4,&H00000000,-1,0,0,0,100,100,0,8.693,1,4,0,2,0208,0322,0111,1
+Style: Show_Title,Arial,50,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0139,0139,0010,1
+Style: sign_4051_13_Episode_1__Step_,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H50000000,-1,0,0,0,100,100,0,0,1,0,1,1,0040,0010,0048,1
+Style: sign_39773_323_To_be_continued_,Times New Roman,50,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0116,0116,0090,1
+Style: sign_41389_326_Season_4_Episode,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0225,0225,0220,1
+Style: sign_41389_325_Ryo_Ohki,Trebuchet MS,16,&H002D00E9,&H000000FF,&H00F4F9F4,&H00000000,-1,0,0,0,100,100,0,8.693,1,4,0,2,0260,0306,0185,1
+Style: sign_41388_324_Tenchi_Muyo_,Arial,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0175,0175,0010,1
+Style: sign_41389_327_We_re_diligently,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0040,1
+Style: Ep_Title,Times New Roman,34,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0098,0418,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:10.06,0:00:13.17,Main,Nej,0000,0000,0000,,Have our house on Earth, huh?
+Dialogue: 0,0:00:13.64,0:00:16.10,Main,kir,0000,0000,0000,,Yes, first it's about keeping \NSeto-sama's side in check,
+Dialogue: 0,0:00:16.10,0:00:19.51,Main,kir,0000,0000,0000,,so that they don't go overboard \Nin their meddling with Kenshi-chan.
+Dialogue: 0,0:00:19.70,0:00:23.52,Main,kir,0000,0000,0000,,Aside from that, \Nthe Masaki family have also been
+Dialogue: 0,0:00:23.72,0:00:27.28,Main,kir,0000,0000,0000,,thinking about Seina-chan and our children.
+Dialogue: 0,0:00:27.63,0:00:33.18,Main,nei,0000,0000,0000,,Ah, you mean how and where \Nyou will be raising them.
+Dialogue: 0,0:00:33.18,0:00:36.98,Main,ama,0000,0000,0000,,I see. That topic could be an issue, indeed.
+Dialogue: 0,0:00:37.53,0:00:39.73,Main,ryo,0000,0000,0000,,I guess for Kiriko-san's \Nchildren that would be Jurai,
+Dialogue: 0,0:00:39.73,0:00:43.80,Main,ryo,0000,0000,0000,,for Amane-san the Academy, \Nfor myself the Balta Kingdom,
+Dialogue: 0,0:00:43.80,0:00:47.86,Main,ryo,0000,0000,0000,,and for Neju-sama \Nthe Academy like Amane-san.
+Dialogue: 0,0:00:47.86,0:00:50.45,Main,gyo,0000,0000,0000,,Since they will be Seina-sama's children,
+Dialogue: 0,0:00:50.45,0:00:55.47,Main,,0000,0000,0000,,having them be at the Academy \Nseems the easiest option.
+Dialogue: 0,0:00:55.68,0:00:59.70,Main,kar,0000,0000,0000,,However, considering his position and traits,
+Dialogue: 0,0:00:59.70,0:01:05.23,Main,kar,0000,0000,0000,,raising children at the Academy is\Nquite likely to cause problematic situations.
+Dialogue: 0,0:01:05.57,0:01:10.48,Main,ryo,0000,0000,0000,,There'd be people scheming to use those children.
+Dialogue: 0,0:01:10.60,0:01:12.76,Main,kar,0000,0000,0000,,Yes, at least in that regard,
+Dialogue: 0,0:01:12.76,0:01:16.16,Main,,0000,0000,0000,,those schemes could be \Nprevented completely on Earth.
+Dialogue: 0,0:01:18.47,0:01:21.04,Main,ama,0000,0000,0000,,An early-stage civilization \Nthat happens to be
+Dialogue: 0,0:01:21.04,0:01:23.89,Main,ama,0000,0000,0000,,the home of Jurai's first empress, Funaho-sama.
+Dialogue: 0,0:01:24.20,0:01:28.70,Main,ama,0000,0000,0000,,On top of that, there's even a very effective\N guard dog called Tenchi-kun there.
+Dialogue: 0,0:01:28.85,0:01:29.92,Main,kir,0000,0000,0000,,Amane!
+Dialogue: 0,0:01:30.57,0:01:35.07,Main,ama,0000,0000,0000,,I mean, isn't that why\NTenchi-kun reached out to you?
+Dialogue: 0,0:01:35.40,0:01:38.76,Main,kir,0000,0000,0000,,Well, that's true, but...
+Dialogue: 0,0:01:38.97,0:01:42.46,Main,ama,0000,0000,0000,,In some aspects, \Nit's the safest place in the universe.
+Dialogue: 0,0:01:42.46,0:01:44.98,Main,ama,0000,0000,0000,,We have the three goddesses of creation,
+Dialogue: 0,0:01:44.98,0:01:48.98,Main,,0000,0000,0000,,Ryo-Ohki, Ryoko-san, \NTenchi-san, and Mihoshi-san,
+Dialogue: 0,0:01:49.09,0:01:52.80,Main,ama,0000,0000,0000,,the Juraian second generation \Ntreeship, Ryu-Oh-sama,
+Dialogue: 0,0:01:52.80,0:01:55.99,Main,,0000,0000,0000,,and the enhanced third \Ngeneration treeship, Kyoko-chan.
+Dialogue: 0,0:01:56.14,0:01:59.55,Main,nej,0000,0000,0000,,There's also the first \Ngeneration treeship, Funaho-sama.
+Dialogue: 0,0:01:59.55,0:02:03.28,Main,,0000,0000,0000,,Tarant was easily beaten to a pulp,
+Dialogue: 0,0:02:03.28,0:02:07.91,Main,nej,0000,0000,0000,,and even if Daidaros came with a whole fleet, \Nit wouldn't even be a threat.
+Dialogue: 0,0:02:08.22,0:02:09.50,Main,kir,0000,0000,0000,,Yes.
+Dialogue: 0,0:02:09.50,0:02:15.19,Main,,0000,0000,0000,,Even if we were away on a mission, or if \Nsomething unforeseen happened, like with Renza,
+Dialogue: 0,0:02:15.19,0:02:18.26,Main,kir,0000,0000,0000,,Tenchi-kun said that they \Nwould take care of things.
+Dialogue: 0,0:02:18.45,0:02:21.23,Main,ama,0000,0000,0000,,Then I don't see any reason to say no.
+Dialogue: 0,0:02:21.51,0:02:22.59,Main,all,0000,0000,0000,,Yes.
+Dialogue: 0,0:02:22.59,0:02:24.01,Main,all,0000,0000,0000,,I agree.
+Dialogue: 0,0:02:24.43,0:02:26.10,Main,kir,0000,0000,0000,,And one more thing.
+Dialogue: 0,0:02:26.57,0:02:28.76,Main,,0000,0000,0000,,If we're going to raise \Nour children on Earth,
+Dialogue: 0,0:02:28.76,0:02:31.27,Main,,0000,0000,0000,,we will need to have a wedding there as well.
+Dialogue: 0,0:02:31.35,0:02:33.64,Main,ama,0000,0000,0000,,That makes sense.
+Dialogue: 0,0:02:33.97,0:02:37.17,Main,ama,0000,0000,0000,,But isn't monogamy the rule here?
+Dialogue: 0,0:02:37.17,0:02:41.28,Main,,0000,0000,0000,,That means it'd be you and Seina, I guess.
+Dialogue: 0,0:02:41.28,0:02:45.04,Main,kir,0000,0000,0000,,To be more precise, that's the case \Nfor current Japanese law.
+Dialogue: 0,0:02:45.23,0:02:49.87,Main,kir,0000,0000,0000,,Well, we talked about it and thought \Nthat all four of us could be at the reception.
+Dialogue: 0,0:02:49.87,0:02:53.04,Main,ryO,0000,0000,0000,,I don't think we need to do any of that.
+Dialogue: 0,0:02:53.63,0:02:56.64,Main,ryO,0000,0000,0000,,This is to create a \Nplausible story for the children.
+Dialogue: 0,0:02:56.64,0:03:01.82,Main,ryO,0000,0000,0000,,I think it would be sufficient if it were \Njust Seina-sama and you on Earth.
+Dialogue: 0,0:03:02.30,0:03:05.54,Main,ama,0000,0000,0000,,Yeah, as for our children,
+Dialogue: 0,0:03:05.54,0:03:10.18,Main,,0000,0000,0000,,I think it'd be fine if Seina acknowledges them\N and Kiriko treats them as adopted children.
+Dialogue: 0,0:03:10.30,0:03:15.69,Main,nej,0000,0000,0000,,Besides, wouldn't it be problematic for his \Nreputation if he had so many mistresses?
+Dialogue: 0,0:03:17.57,0:03:20.53,Main,kir,0000,0000,0000,,The ship for his reputation has long sailed.
+Dialogue: 0,0:03:20.53,0:03:23.33,Main,kir,0000,0000,0000,,Not to mention, the people who \Nwill be attending the ceremony
+Dialogue: 0,0:03:23.33,0:03:26.24,Main,kir,0000,0000,0000,,won't care if there are four brides.
+Dialogue: 0,0:03:27.98,0:03:32.58,Main,jov,0000,0000,0000,,"Tear him apart!" is probably all they'll say.
+Dialogue: 0,0:03:35.58,0:03:38.92,Main,jov,0000,0000,0000,,Come on, that was the cue \Nfor everyone to crack up!
+Dialogue: 0,0:03:38.92,0:03:41.70,Main,kir,0000,0000,0000,,You really do appear out \Nof nowhere quite often.
+Dialogue: 0,0:03:41.70,0:03:44.85,Main,kir,0000,0000,0000,,I have no intention of playing along \Nwith your pathetic jokes.
+Dialogue: 0,0:03:44.91,0:03:47.17,Main,jov,0000,0000,0000,,Don't be such a downer.
+Dialogue: 0,0:03:47.17,0:03:52.47,Main,,0000,0000,0000,,I'm just so happy to have seen\Na comedy troupe on stage after so long.
+Dialogue: 0,0:03:53.57,0:03:57.36,Main,kir,0000,0000,0000,,Then it's decided that we will all \Nparticipate in the reception on Earth.
+Dialogue: 0,0:03:57.57,0:04:01.11,Main,mik,0000,0000,0000,,So, who is going to \Nbe part of this whole thing?
+Dialogue: 0,0:04:01.31,0:04:03.76,Main,kir,0000,0000,0000,,We'll think about it when it's time,
+Dialogue: 0,0:04:03.76,0:04:06.81,Main,,0000,0000,0000,,but if we're going to do it in space,
+Dialogue: 0,0:04:06.81,0:04:09.37,Main,,0000,0000,0000,,we will have a proper wedding \Nthat includes you all, as well.
+Dialogue: 0,0:04:09.47,0:04:11.62,Main,mik,0000,0000,0000,,I didn't express myself correctly.
+Dialogue: 0,0:04:11.74,0:04:15.73,Main,,0000,0000,0000,,I was trying to ask who will be \Nliving in the house on Earth.
+Dialogue: 0,0:04:16.03,0:04:19.54,Main,kir,0000,0000,0000,,Oh, of course.
+Dialogue: 0,0:04:19.54,0:04:21.22,Main,,0000,0000,0000,,Of the people who are here now...
+Dialogue: 0,0:04:25.28,0:04:27.51,Main,kir,0000,0000,0000,,everyone will be eligible.
+Dialogue: 0,0:04:28.46,0:04:33.39,Main,,0000,0000,0000,,Acha-chan and Airen-san will need \Nto disguise themselves as humans,
+Dialogue: 0,0:04:33.39,0:04:36.90,Main,,0000,0000,0000,,but as long as you guys don't \Ntransform in front of Earthlings,
+Dialogue: 0,0:04:36.90,0:04:38.64,Main,,0000,0000,0000,,you should be fine, Miki-san.
+Dialogue: 0,0:04:38.95,0:04:40.90,Main,ama,0000,0000,0000,,How are you going to raise the children?
+Dialogue: 0,0:04:41.21,0:04:43.39,Main,ama,0000,0000,0000,,If you going to follow the Masaki tradition,
+Dialogue: 0,0:04:43.39,0:04:49.67,Main,,0000,0000,0000,,they would have to be raised as Earthlings, \Nbut that would be an issue for Wau, no?
+Dialogue: 0,0:04:49.91,0:04:54.16,Main,kir,0000,0000,0000,,There's nothing to worry about there, \Nas Washu-sama said she'd take care of it.
+Dialogue: 0,0:04:54.31,0:04:58.92,Main,kir,0000,0000,0000,,There have been people who didn't\Nlook Japanese in the Masaki Family,
+Dialogue: 0,0:04:59.29,0:05:02.71,Main,,0000,0000,0000,,so that's something that's already\Nbeen shown to not be a problem.
+Dialogue: 0,0:05:03.49,0:05:06.16,Main,jov,0000,0000,0000,,I know! I've heard about \Nthat Ceremony of Maturity!
+Dialogue: 0,0:05:06.16,0:05:09.17,Main,jov,0000,0000,0000,,It sounds fun, so put me on the list, please!
+Dialogue: 0,0:05:09.17,0:05:11.77,Main,kir,0000,0000,0000,,You'd come even if I said no, right?
+Dialogue: 0,0:05:14.83,0:05:16.93,Main,nej,0000,0000,0000,,That's the cunning of a prankster, all right.
+Dialogue: 0,0:05:17.20,0:05:21.65,Main,kir,0000,0000,0000,,Well, if we were up in space, Airi-sama and \Nthe others would unleash their fury on us,
+Dialogue: 0,0:05:21.65,0:05:26.94,Main,kir,0000,0000,0000,,so this level of pranking, along with Jovia,\Ncould be considered a rite of passage.
+Dialogue: 0,0:05:28.65,0:05:30.20,Main,jov,0000,0000,0000,,What do you mean by that?
+Dialogue: 0,0:05:30.47,0:05:33.06,Main,ama,0000,0000,0000,,So, what kind of house are we going to build?
+Dialogue: 0,0:05:33.40,0:05:35.45,Main,ama,0000,0000,0000,,You've discussed that too, right?
+Dialogue: 0,0:05:36.83,0:05:38.33,Main,jov,0000,0000,0000,,So you're just ignoring me?
+Dialogue: 0,0:05:40.52,0:05:44.68,Main,kir,0000,0000,0000,,We'll use the plot of land across from\NTenchi-kun's place, on the other side of the pond.
+Dialogue: 0,0:05:44.68,0:05:46.85,Main,kir,0000,0000,0000,,We should have a lot of space.
+Dialogue: 0,0:05:47.44,0:05:50.10,Main,kir,0000,0000,0000,,We're supposed to come up \Nwith a rough idea of the layout,
+Dialogue: 0,0:05:50.10,0:05:53.43,Main,,0000,0000,0000,,and then Nobuyuki-sama will \Ncreate the floor plans for us.
+Dialogue: 0,0:05:55.43,0:05:57.30,Main,ama,0000,0000,0000,,That sounds fun.
+Dialogue: 0,0:07:22.81,0:07:24.73,Show_Title,txt,0000,0000,0000,,Tenchi Muyo!
+Dialogue: 0,0:07:22.81,0:07:24.73,Show_Title_Red,txt,0000,0000,0000,,Ryo-Ohki
+Dialogue: 0,0:07:24.73,0:07:26.61,Show_Title,txt,0000,0000,0000,,{\c&HFFFFFF&\3c&HFFFFFF&}Tenchi Muyo!
+Dialogue: 0,0:07:24.73,0:07:26.61,Show_Title_Red,txt,0000,0000,0000,,{\c&HFFFFFF&\3c&H000000&}Ryo-Ohki
+Dialogue: 0,0:07:28.19,0:07:31.45,Ep_Title,titl,0000,0000,0000,,{\fad(1028,1)\fs18\an1\c&HF8F3EF&\pos(40,310)\q2}Episode 2 "Project Eden"
+Dialogue: 0,0:07:31.94,0:07:34.83,Main,set,0000,0000,0000,,Looks like you had a rather good time over there.
+Dialogue: 0,0:07:34.98,0:07:40.70,Main,qui,0000,0000,0000,,If you're unable to leave this place\Nand can't freely move in Renza,
+Dialogue: 0,0:07:40.70,0:07:42.71,Main,,0000,0000,0000,,what choice is there but for me to go?
+Dialogue: 0,0:07:42.87,0:07:46.06,Main,set,0000,0000,0000,,You had work here to do as well.
+Dialogue: 0,0:07:46.06,0:07:48.21,Main,,0000,0000,0000,,It was rough, covering for you.
+Dialogue: 0,0:07:48.60,0:07:51.44,Main,qui,0000,0000,0000,,If I hadn't gone, \Nyou would have gone, right?
+Dialogue: 0,0:07:51.44,0:07:55.22,Main,qui,0000,0000,0000,,Just so you know, this happened because\Nwe involved Seina-dono in this trouble.
+Dialogue: 0,0:07:56.02,0:07:58.78,Main,set,0000,0000,0000,,You were the one who was in charge of that!
+Dialogue: 0,0:07:58.78,0:08:02.47,Main,set,0000,0000,0000,,I never expected things \Nto move this quickly, either!
+Dialogue: 0,0:08:02.56,0:08:06.15,Main,qui,0000,0000,0000,,That's why I took responsibility\Nand went myself.
+Dialogue: 0,0:08:06.15,0:08:08.23,Main,qui,0000,0000,0000,,It really was a lot of work.
+Dialogue: 0,0:08:09.06,0:08:12.95,Main,,0000,0000,0000,,I think a little bit of praise \Nwouldn't hurt, you know?
+Dialogue: 0,0:08:14.54,0:08:15.94,Main,set,0000,0000,0000,,You did well.
+Dialogue: 0,0:08:15.94,0:08:19.15,Main,,0000,0000,0000,,But now that you're back, \Nprepare to be worked to the bone again!
+Dialogue: 0,0:08:21.28,0:08:24.60,Main,rin,0000,0000,0000,,You two are done talking, right?
+Dialogue: 0,0:08:27.04,0:08:29.44,Main,set,0000,0000,0000,,If we could have a touch more time...
+Dialogue: 0,0:08:29.73,0:08:32.17,Main,qui,0000,0000,0000,,At least until we settle this...
+Dialogue: 0,0:08:32.31,0:08:37.67,Main,rin,0000,0000,0000,,You're free to argue your hearts out\Nonce you've answered my questions.
+Dialogue: 0,0:08:39.68,0:08:44.18,Main,oto,0000,0000,0000,,First, we need to question you about about\N your reported expenses while you were away.
+Dialogue: 0,0:08:44.18,0:08:46.93,Main,qui,0000,0000,0000,,What? My report is accurate!
+Dialogue: 0,0:08:47.16,0:08:49.69,Main,rin,0000,0000,0000,,I will decide that after we finish.
+Dialogue: 0,0:08:57.76,0:08:59.28,Main,rin,0000,0000,0000,,Pleasure talking to you.
+Dialogue: 0,0:08:59.28,0:09:02.63,Main,,0000,0000,0000,,Should any more doubt arise, \NI will return for more questioning.
+Dialogue: 0,0:09:03.02,0:09:04.24,Main,ato,0000,0000,0000,,Excuse us.
+Dialogue: 0,0:09:09.74,0:09:11.63,Main,min,0000,0000,0000,,Good job hanging in there.
+Dialogue: 0,0:09:12.93,0:09:15.63,Main,min,0000,0000,0000,,We got approval.
+Dialogue: 0,0:09:16.14,0:09:17.43,Main,both,0000,0000,0000,,I see.
+Dialogue: 0,0:09:21.20,0:09:23.10,Main,both,0000,0000,0000,,You go!
+Dialogue: 0,0:09:26.21,0:09:28.95,Main,qui,0000,0000,0000,,Everyone, it's been a long time.
+Dialogue: 0,0:09:30.11,0:09:32.31,Main,sas,0000,0000,0000,,I guess that's true for you.
+Dialogue: 0,0:09:32.31,0:09:37.41,Main,sas,0000,0000,0000,,Ayeka-oneesama and I didn't feel it \Nbecause our time was frozen,
+Dialogue: 0,0:09:37.41,0:09:39.12,Main,,0000,0000,0000,,but it must have been a long time.
+Dialogue: 0,0:09:39.44,0:09:42.80,Main,qui,0000,0000,0000,,Sasami-sama, I am glad to see you well.
+Dialogue: 0,0:09:42.80,0:09:44.21,Main,,0000,0000,0000,,You too, Ayeka-sama.
+Dialogue: 0,0:09:44.34,0:09:48.83,Main,aye,0000,0000,0000,,R-Right, Kuis Pantama... Kuis-san.
+Dialogue: 0,0:09:48.83,0:09:53.34,Main,kui,0000,0000,0000,,Oh, you can just call me Kuis,\Nlike you used to.
+Dialogue: 0,0:09:53.53,0:09:56.59,Main,aye,0000,0000,0000,,Huh? U-Uh, right.
+Dialogue: 0,0:09:56.67,0:09:59.09,Main,kui,0000,0000,0000,,Noike-sama, it's been far too long.
+Dialogue: 0,0:09:59.27,0:10:01.97,Main,noi,0000,0000,0000,,I hear you had a hard time on Renza.
+Dialogue: 0,0:10:06.75,0:10:08.22,Main,kui,0000,0000,0000,,Sasami-sama?
+Dialogue: 0,0:10:09.48,0:10:12.48,Main,kui,0000,0000,0000,,Sasami-sama...?
+Dialogue: 0,0:10:12.48,0:10:15.00,Main,sas,0000,0000,0000,,Um, well, you know...
+Dialogue: 0,0:10:19.00,0:10:24.12,Main,kui,0000,0000,0000,,How come these two know \Nwho I am, Sasami-chan?
+Dialogue: 0,0:10:28.72,0:10:31.68,Main,kui,0000,0000,0000,,K-Kyoko-chan, please stay here for a second.
+Dialogue: 0,0:10:32.49,0:10:35.76,Main,kui,0000,0000,0000,,I guess Tenchi-dono has \Nascended Ryu-Oh-chan.
+Dialogue: 0,0:10:36.85,0:10:40.39,Main,sas,0000,0000,0000,,And that's how your identity was revealed...
+Dialogue: 0,0:10:41.76,0:10:44.01,Main,kui,0000,0000,0000,,Don't worry, Ryu-Oh-chan,
+Dialogue: 0,0:10:44.01,0:10:46.94,Main,,0000,0000,0000,,I won't yell at Ayeka-chan \Nand the others any more.
+Dialogue: 0,0:10:46.94,0:10:49.51,Main,kui,0000,0000,0000,,I was just a bit surprised.
+Dialogue: 0,0:10:53.43,0:10:58.78,Main,kui,0000,0000,0000,,So, should I be considering Kyoko-chan \Nas a first-generation class, then?
+Dialogue: 0,0:10:58.78,0:11:03.03,Main,aye,0000,0000,0000,,Kyoko seems to have taken \Nto Washu-sama's tuning...
+Dialogue: 0,0:11:03.36,0:11:06.37,Main,kui,0000,0000,0000,,So she's like a Ryo-Ohki type hybrid.
+Dialogue: 0,0:11:06.78,0:11:10.92,Main,kui,0000,0000,0000,,It's funny, seeing it succeed in such a fashion.
+Dialogue: 0,0:11:11.62,0:11:13.17,Main,noi,0000,0000,0000,,What's going to happen to Kyoko?
+Dialogue: 0,0:11:15.44,0:11:17.83,Main,kui,0000,0000,0000,,Well, considering how much I learned,
+Dialogue: 0,0:11:17.83,0:11:21.27,Main,,0000,0000,0000,,I have no choice but to report this \Nto the highest council.
+Dialogue: 0,0:11:21.27,0:11:24.30,Main,kui,0000,0000,0000,,I suppose the treatment will be \Nthe same as with Seina-dono.
+Dialogue: 0,0:11:24.64,0:11:26.83,Main,noi,0000,0000,0000,,So, tacit approval?
+Dialogue: 0,0:11:28.67,0:11:33.51,Main,kui,0000,0000,0000,,Of course, it hinges on Tenchi-dono's side \Nnot letting any information leak.
+Dialogue: 0,0:11:33.51,0:11:38.30,Main,kui,0000,0000,0000,,But be wary. Even the Juraian royal family\Ndoesn't agree on everything.
+Dialogue: 0,0:11:38.60,0:11:42.95,Main,kui,0000,0000,0000,,Especially you, Ayeka-chan.\NBe sure not to overdo it with Ryoko-chan.
+Dialogue: 0,0:11:44.69,0:11:45.95,Main,aye,0000,0000,0000,,I'll be careful.
+Dialogue: 0,0:11:46.15,0:11:47.57,Main,kui,0000,0000,0000,,Good.
+Dialogue: 0,0:11:48.61,0:11:51.84,Italics,kui,0000,0000,0000,,But Seina-dono and Tenchi-dono...
+Dialogue: 0,0:11:51.84,0:11:55.24,Italics,kui,0000,0000,0000,,It's becoming more and more crucial\Nthat we plan our moves carefully.
+Dialogue: 0,0:11:58.41,0:12:01.81,Main,nob,0000,0000,0000,,This is already a pretty good plan.
+Dialogue: 0,0:12:01.81,0:12:05.11,Main,nob,0000,0000,0000,,There's almost no need \Nfor me to do anything.
+Dialogue: 0,0:12:05.61,0:12:09.22,Main,kir,0000,0000,0000,,They're just the ideas of amateurs. \NIt's a bit embarrassing.
+Dialogue: 0,0:12:09.71,0:12:13.57,Main,nob,0000,0000,0000,,However, I feel like it's on the small side.
+Dialogue: 0,0:12:13.57,0:12:17.21,Main,nob,0000,0000,0000,,There are a lot more people \Non your side now, aren't there?
+Dialogue: 0,0:12:17.21,0:12:21.24,Main,rea,0000,0000,0000,,Yeah. There is more than \Nenough land available.
+Dialogue: 0,0:12:21.41,0:12:23.89,Main,kar,0000,0000,0000,,This is true,
+Dialogue: 0,0:12:23.89,0:12:29.25,Main,,0000,0000,0000,,but after discussing it, we realized \Nthat we don't have a need for private rooms.
+Dialogue: 0,0:12:29.86,0:12:35.25,Main,kir,0000,0000,0000,,We used our time together at Amane's house \Nduring the Academy as inspiration.
+Dialogue: 0,0:12:35.65,0:12:40.04,Main,kir,0000,0000,0000,,Eventually, we realized that everybody \Nspent the most time in the living room.
+Dialogue: 0,0:12:40.60,0:12:42.95,Main,rea,0000,0000,0000,,I know where you're coming from.
+Dialogue: 0,0:12:42.95,0:12:45.28,Main,,0000,0000,0000,,Tenchi-chan and the others \Nare like that, too.
+Dialogue: 0,0:12:46.23,0:12:48.35,Main,nob,0000,0000,0000,,I like that, too.
+Dialogue: 0,0:12:48.35,0:12:51.36,Main,nob,0000,0000,0000,,Well, if you ever need to, \Nyou can always just add an extension.
+Dialogue: 0,0:12:51.36,0:12:54.03,Main,,0000,0000,0000,,I'll make the floor plans accordingly.
+Dialogue: 0,0:12:54.32,0:12:57.27,Main,kir,0000,0000,0000,,Our apologies for giving you so much work.
+Dialogue: 0,0:12:57.42,0:13:00.11,Main,nob,0000,0000,0000,,That's really nothing to worry about.
+Dialogue: 0,0:13:00.74,0:13:04.74,Main,nob,0000,0000,0000,,I've known Seina-chan \Nsince he was a little boy,
+Dialogue: 0,0:13:04.74,0:13:08.29,Main,,0000,0000,0000,,so the thought of his house \Nbeing here is exciting.
+Dialogue: 0,0:13:09.27,0:13:13.06,Main,nob,0000,0000,0000,,I had a conversation about this \Nwith my father-in-law,
+Dialogue: 0,0:13:13.07,0:13:18.00,Main,nob,0000,0000,0000,,and we discussed connecting this house \Nand Seina-chan's house in the long run.
+Dialogue: 0,0:13:18.68,0:13:20.00,Main,kir,0000,0000,0000,,Connecting?
+Dialogue: 0,0:13:20.53,0:13:25.71,Main,nob,0000,0000,0000,,Something along the lines of making one \Nbig house, for the "Earth Masaki Family."
+Dialogue: 0,0:13:26.71,0:13:31.97,Main,kir,0000,0000,0000,,We have no objections, \Nbut what is the Earth Masaki Family?
+Dialogue: 0,0:13:32.60,0:13:36.23,Main,nob,0000,0000,0000,,I only heard this from my father-in-law,
+Dialogue: 0,0:13:36.23,0:13:40.28,Main,,0000,0000,0000,,but he's saying both Tenchi \Nand Seina-chan have gotten too powerful.
+Dialogue: 0,0:13:41.22,0:13:45.91,Main,kar,0000,0000,0000,,Ayeka-sama, Sasami-sama, \N and Mihoshi-sama should all be fine,
+Dialogue: 0,0:13:45.91,0:13:49.70,Main,,0000,0000,0000,,but Washu-sama, Ryoko-sama, \Nand Ryo-Ohki-sama are here, too.
+Dialogue: 0,0:13:50.33,0:13:55.50,Main,kar,0000,0000,0000,,Add to that the three goddesses of creation, \Nwho aren't supposed to meddle in our realm...
+Dialogue: 0,0:13:56.46,0:13:59.62,Main,kir,0000,0000,0000,,If Tenchi-chan were integrated \Ninto the Jurai Masaki family,
+Dialogue: 0,0:13:59.62,0:14:02.39,Main,,0000,0000,0000,,it would be an issue not just \Nfor this galaxy, but the entire universe.
+Dialogue: 0,0:14:02.39,0:14:03.50,Main,,0000,0000,0000,,Indeed.
+Dialogue: 0,0:14:03.72,0:14:09.06,Main,kir,0000,0000,0000,,Is that why you coined the term "Earth Masaki\NFamily" to bundle him and Seina-chan together?
+Dialogue: 0,0:14:09.06,0:14:10.26,Main,nob,0000,0000,0000,,That's right.
+Dialogue: 0,0:14:10.60,0:14:16.35,Main,kir,0000,0000,0000,,So this is a plan to tactfully base \NTenchi-chan and Seina-chan on Earth...
+Dialogue: 0,0:14:16.35,0:14:17.77,Main,kir,0000,0000,0000,,Seto-sama's plan.
+Dialogue: 0,0:14:17.77,0:14:22.03,Main,nob,0000,0000,0000,,Personally, I think \Nthe current situation is ideal.
+Dialogue: 0,0:14:22.03,0:14:24.64,Main,,0000,0000,0000,,Tenchi doesn't seem to have much \Nto say about this, either.
+Dialogue: 0,0:14:24.64,0:14:28.56,Main,nob,0000,0000,0000,,Though, I suppose he has a lot of things to protect now.
+Dialogue: 0,0:14:30.03,0:14:33.32,Main,nob,0000,0000,0000,,There was a notion of sealing off\N this entire area, concealing it,
+Dialogue: 0,0:14:33.32,0:14:38.30,Main,,0000,0000,0000,,and making it a private space \Ndevoid of any political affiliation.
+Dialogue: 0,0:14:38.95,0:14:42.29,Main,nob,0000,0000,0000,,All of that is part of the idea \Nbehind the combined houses.
+Dialogue: 0,0:14:42.73,0:14:44.14,Main,kir,0000,0000,0000,,I see.
+Dialogue: 0,0:14:44.14,0:14:46.19,Main,kui,0000,0000,0000,,It looks like you've finished talking.
+Dialogue: 0,0:14:49.94,0:14:52.35,Main,kui,0000,0000,0000,,Please relax.
+Dialogue: 0,0:14:52.35,0:14:56.04,Main,,0000,0000,0000,,As of late, you look really imposing, Kiriko-chan.
+Dialogue: 0,0:14:56.04,0:14:57.43,Main,kui,0000,0000,0000,,I nearly wet myself.
+Dialogue: 0,0:14:57.51,0:15:01.46,Main,kir,0000,0000,0000,,I did go through a lot thanks to you, after all.
+Dialogue: 0,0:15:01.46,0:15:04.94,Main,kir,0000,0000,0000,,I even got a vessel with an interesting name.
+Dialogue: 0,0:15:05.11,0:15:09.07,Main,kui,0000,0000,0000,,I apologize for all the trouble\NSeto-sama has caused you.
+Dialogue: 0,0:15:09.59,0:15:11.38,Main,kui,0000,0000,0000,,It got a bit out of hand.
+Dialogue: 0,0:15:19.78,0:15:22.62,Main,kui,0000,0000,0000,,It would have been different \Nif Seto-sama or Yosho-sama
+Dialogue: 0,0:15:22.62,0:15:25.71,Main,kui,0000,0000,0000,,had spoken to you directly about this,
+Dialogue: 0,0:15:25.71,0:15:27.93,Main,kui,0000,0000,0000,,so that's why we had Nobuyuki-dono do it.
+Dialogue: 0,0:15:28.30,0:15:30.97,Main,kir,0000,0000,0000,,Reason and emotion are two different things.
+Dialogue: 0,0:15:31.13,0:15:32.80,Main,kui,0000,0000,0000,,Don't be like this.
+Dialogue: 0,0:15:32.80,0:15:34.92,Main,kui,0000,0000,0000,,This is happening because we're trying
+Dialogue: 0,0:15:34.92,0:15:38.65,Main,,0000,0000,0000,,to come up with a good way to release \NSeina-dono from his current predicament.
+Dialogue: 0,0:15:39.10,0:15:41.98,Main,kir,0000,0000,0000,,Do you really intend to release him, though?
+Dialogue: 0,0:15:42.62,0:15:44.95,Main,kir,0000,0000,0000,,What are you planning to make him do now?
+Dialogue: 0,0:15:45.98,0:15:48.17,Main,kir,0000,0000,0000,,What are you planning to make him do?!
+Dialogue: 0,0:15:49.17,0:15:53.19,Main,kui,0000,0000,0000,,Just so you know, I was coerced\Ninto it by Seto-sama. too!
+Dialogue: 0,0:15:53.19,0:15:54.50,Main,kir,0000,0000,0000,,I understand.
+Dialogue: 0,0:15:54.50,0:15:56.74,Main,kir,0000,0000,0000,,So, what are you planning to make him do?
+Dialogue: 0,0:15:57.74,0:16:02.51,Main,kui,0000,0000,0000,,For starters, before the exchange \Nwith Renza is made official...
+Dialogue: 0,0:16:05.12,0:16:09.13,Main,kui,0000,0000,0000,,we'd like him to settle things \Nwith the remainder of the pirates.
+Dialogue: 0,0:16:18.30,0:16:22.98,Main,kir,0000,0000,0000,,You want to have a battle to unify\Nthe remainder of the pirates here on Earth?
+Dialogue: 0,0:16:23.17,0:16:28.48,Main,kui,0000,0000,0000,,Yes, a representative battle, \Nwhere each pirate guild sends one fighter.
+Dialogue: 0,0:16:28.75,0:16:31.49,Main,kui,0000,0000,0000,,They reject becoming part of any country.
+Dialogue: 0,0:16:31.49,0:16:35.10,Main,,0000,0000,0000,,But they don't want to be \Nassociated with Balta, either.
+Dialogue: 0,0:16:35.10,0:16:39.38,Main,kui,0000,0000,0000,,Our plan is to gather all of them \Nand unify them into one country.
+Dialogue: 0,0:16:39.38,0:16:43.50,Main,kui,0000,0000,0000,,The idea is to let them settle \Nthe pecking order by force.
+Dialogue: 0,0:16:43.57,0:16:48.00,Main,kar,0000,0000,0000,,But can these kinds of people really \Nbe united into one country?
+Dialogue: 0,0:16:48.08,0:16:52.11,Main,kuid,0000,0000,0000,,They are sweating the fact \Nthat they missed their chance to escape.
+Dialogue: 0,0:16:52.11,0:16:54.90,Main,kuid,0000,0000,0000,,That's why we're offering to recognize \Nthem as a country,
+Dialogue: 0,0:16:54.90,0:16:57.91,Main,kuid,0000,0000,0000,,and even help them with \Nestablishing their territory once they unite.
+Dialogue: 0,0:16:57.91,0:17:00.01,Main,kir,0000,0000,0000,,By why do this on Earth?
+Dialogue: 0,0:17:00.23,0:17:05.76,Main,kui,0000,0000,0000,,Not every pirate loves \Nthe idea of this unification battle.
+Dialogue: 0,0:17:06.12,0:17:09.52,Main,kui,0000,0000,0000,,We want to isolate the event \Nto rule out foul play.
+Dialogue: 0,0:17:11.23,0:17:16.51,Main,kar,0000,0000,0000,,And you want Seina-sama and us to \Nwatch over this war by proxy, then?
+Dialogue: 0,0:17:16.51,0:17:20.53,Main,kui,0000,0000,0000,,No, we will leave \Nthat to an advisor from Earth.
+Dialogue: 0,0:17:21.20,0:17:24.55,Main,kui,0000,0000,0000,,Kiriko-chan's team has to deal \Nwith the Federation and Renza, right?
+Dialogue: 0,0:17:25.36,0:17:28.23,Main,kra,0000,0000,0000,,But then Seina-dono's special trait...
+Dialogue: 0,0:17:28.23,0:17:31.28,Main,kui,0000,0000,0000,,We'll ask Fuku-chan \Nand the others to help with that.
+Dialogue: 0,0:17:31.28,0:17:36.99,Main,kui,0000,0000,0000,,They won't draw any attention to themselves,\Nand barely any of the pirates will know them.
+Dialogue: 0,0:17:37.99,0:17:42.51,Main,kir,0000,0000,0000,,I take it you're doing this in the Solar System\Nto get rid of anyone who's against this plan.
+Dialogue: 0,0:17:45.40,0:17:47.52,Main,kir,0000,0000,0000,,So we have to be the bait again, even here.
+Dialogue: 0,0:17:47.69,0:17:53.19,Main,kiu,0000,0000,0000,,Yes, but we'd like to ask Mihoshi-dono \Nand Tenchi-dono to take care of that.
+Dialogue: 0,0:17:54.54,0:17:55.94,Main,ten,0000,0000,0000,,Me?
+Dialogue: 0,0:17:55.94,0:18:01.32,Main,kui,0000,0000,0000,,We need to avoid having anyone find out \Nabout Ryoko-chan and Ayeka-chan at all costs,
+Dialogue: 0,0:18:01.32,0:18:04.70,Main,kui,0000,0000,0000,,and Mihoshi-chan by herself would \Nhave trouble in terms of firepower.
+Dialogue: 0,0:18:05.97,0:18:07.58,Main,kui,0000,0000,0000,,Which means...
+Dialogue: 0,0:18:07.72,0:18:11.08,Main,kir,0000,0000,0000,,Basically, you're also trying to figure out\Nhow powerful Tenchi-chan is.
+Dialogue: 0,0:18:11.08,0:18:15.44,Main,kui,0000,0000,0000,,We figured Tenchi-dono would be \Nthe most suitable candidate
+Dialogue: 0,0:18:15.44,0:18:18.34,Main,,0000,0000,0000,,for quietly disabling and \Ncapturing those people.
+Dialogue: 0,0:18:18.52,0:18:23.09,Main,kui,0000,0000,0000,,If the Solar System is to become\Nan independent country in the future,
+Dialogue: 0,0:18:23.09,0:18:25.94,Main,,0000,0000,0000,,that sort of work might \Nbe needed more often.
+Dialogue: 0,0:18:25.94,0:18:29.63,Main,ten,0000,0000,0000,,You're saying it's best \Nif I get used to it now.
+Dialogue: 0,0:18:29.63,0:18:30.85,Main,ten,0000,0000,0000,,All right.
+Dialogue: 0,0:18:30.97,0:18:33.58,Main,kui,0000,0000,0000,,Since the unification battle\Nwill be held on Earth,
+Dialogue: 0,0:18:33.58,0:18:38.15,Main,,0000,0000,0000,,the battle equipment will be rather \Nold gear made for terrestrial battles,
+Dialogue: 0,0:18:38.15,0:18:40.85,Main,kui,0000,0000,0000,,and there will be plenty of regulations as well.
+Dialogue: 0,0:18:41.15,0:18:42.87,Main,kui,0000,0000,0000,,And the battleground is going to be...
+Dialogue: 0,0:18:44.10,0:18:45.84,Main,kar,0000,0000,0000,,An artificial island?
+Dialogue: 0,0:18:45.84,0:18:48.85,Main,kui,0000,0000,0000,,An environmentally tuned ship\Nin hyperspace.
+Dialogue: 0,0:18:48.85,0:18:50.79,Main,kir,0000,0000,0000,,Is this a royal treeship?
+Dialogue: 0,0:18:50.79,0:18:52.37,Main,kui,0000,0000,0000,,A fourth-generation ship.
+Dialogue: 0,0:18:52.94,0:18:55.38,Main,,0000,0000,0000,,Code named "Tabletop Island."
+Dialogue: 0,0:18:58.23,0:19:01.79,Main,kui,0000,0000,0000,,Currently, we're adjusting\Nthe environment to match Earth.
+Dialogue: 0,0:19:01.79,0:19:06.89,Main,kui,0000,0000,0000,,After that, once the terraforming \Nis complete, it will be ready.
+Dialogue: 0,0:19:07.04,0:19:12.15,Main,kir,0000,0000,0000,,So Seina-chan will live on this island \Nand observe the proxy war?
+Dialogue: 0,0:19:12.26,0:19:16.86,Main,kui,0000,0000,0000,,He will be more of a safeguard \Nto prevent meddling from Earth.
+Dialogue: 0,0:19:17.43,0:19:21.49,Main,kir,0000,0000,0000,,What is the purpose of dangling \Nthe bait in front of them so provocatively?
+Dialogue: 0,0:19:21.86,0:19:25.95,Main,kui,0000,0000,0000,,There is going to be a parliamentary seat \Nfor Earth in the Galactic Federation.
+Dialogue: 0,0:19:25.95,0:19:27.24,Main,kui,0000,0000,0000,,This lays the groundwork for that.
+Dialogue: 0,0:19:27.64,0:19:30.78,Main,kui,0000,0000,0000,,Of course, this is separate from \Nthe government that the pirates will form.
+Dialogue: 0,0:19:31.49,0:19:34.40,Main,kir,0000,0000,0000,,Earth is still an early-stage civilization!
+Dialogue: 0,0:19:34.83,0:19:38.12,Main,kar,0000,0000,0000,,Two parliamentary seats in one solar system...
+Dialogue: 0,0:19:38.84,0:19:43.10,Main,kar,0000,0000,0000,,Is that the reason that the pirates \Nhave agreed to this proxy war?
+Dialogue: 0,0:19:44.97,0:19:49.91,Main,kui,0000,0000,0000,,Of course, Earth formally joining the \NGalactic Federation is a still a long ways away.
+Dialogue: 0,0:19:49.91,0:19:52.89,Main,kui,0000,0000,0000,,It might not even happen.
+Dialogue: 0,0:19:53.03,0:19:56.26,Main,kui,0000,0000,0000,,I don't mind if you think of it \Nas the Earth Masaki Family's seat.
+Dialogue: 0,0:19:56.27,0:19:57.57,Main,kar,0000,0000,0000,,I see.
+Dialogue: 0,0:19:57.57,0:20:02.32,Main,,0000,0000,0000,,That means Jurai has officially decided \Nto meddle with Earth's affairs.
+Dialogue: 0,0:20:02.32,0:20:04.72,Main,kui,0000,0000,0000,,The plan is not to interfere, though.
+Dialogue: 0,0:20:04.72,0:20:07.72,Main,kir,0000,0000,0000,,So you're increasing \Nthe surveillance of external systems.
+Dialogue: 0,0:20:14.55,0:20:17.63,Main,kir,0000,0000,0000,,Seina-chan, take care...
+Dialogue: 0,0:20:25.58,0:20:27.47,Main,sei,0000,0000,0000,,I just got back from Renza,
+Dialogue: 0,0:20:27.47,0:20:29.72,Main,,0000,0000,0000,,and now I have to live \Non an uninhabited island?
+Dialogue: 0,0:20:29.72,0:20:32.88,Main,mik,0000,0000,0000,,So he says, but I think you're liking it.
+Dialogue: 0,0:20:32.88,0:20:36.98,Main,kil,0000,0000,0000,,And it doesn't seem like you really deprived\Nyourself of any alien pleasures over there.
+Dialogue: 0,0:20:37.18,0:20:39.00,Main,sei,0000,0000,0000,,I'm sorry! I love it!
+Dialogue: 0,0:20:39.00,0:20:40.98,Main,sei,0000,0000,0000,,Life on the alien planet was fun, too!
+Dialogue: 0,0:20:42.52,0:20:44.27,Main,fuk,0000,0000,0000,,Seina, Seina.
+Dialogue: 0,0:20:44.27,0:20:46.86,Main,fuk,0000,0000,0000,,I like this sort of survival lifestyle.
+Dialogue: 0,0:20:47.65,0:20:49.03,Main,sei,0000,0000,0000,,Thanks.
+Dialogue: 0,0:20:49.32,0:20:51.36,Main,sei,0000,0000,0000,,Oh, we got one!
+Dialogue: 0,0:20:53.35,0:20:54.85,Main,fuk,0000,0000,0000,,Go, Seina!
+Dialogue: 0,0:20:54.85,0:20:57.51,Main,fuk,0000,0000,0000,,Go, you got this! Get it!
+Dialogue: 0,0:20:57.88,0:20:59.39,Main,fuk,0000,0000,0000,,Yeah!
+Dialogue: 0,0:20:59.56,0:21:02.23,Main,mik,0000,0000,0000,,Fish family, black porgy. It's edible.
+Dialogue: 0,0:21:02.23,0:21:04.32,Main,mik,0000,0000,0000,,Perfect for tonight's dinner.
+Dialogue: 0,0:21:04.32,0:21:08.38,Main,kil,0000,0000,0000,,Looks like the ecosystem around \Nthe island has stabilized quite a bit, too.
+Dialogue: 0,0:21:08.86,0:21:12.41,Main,kil,0000,0000,0000,,After another year of time \Nacceleration adjustments,
+Dialogue: 0,0:21:12.41,0:21:14.82,Main,,0000,0000,0000,,it should be ready for terraforming.
+Dialogue: 0,0:21:19.50,0:21:23.65,Main,sei,0000,0000,0000,,All right. Let's get some fruit \Nfor dessert and then head back.
+Dialogue: 0,0:21:25.07,0:21:29.08,Main,mik,0000,0000,0000,,I feel bad for Kiriko-san, \Nbut this life isn't too bad.
+Dialogue: 0,0:21:29.08,0:21:30.66,Main,fuk,0000,0000,0000,,Yeah, it's fun!
+Dialogue: 0,0:21:31.22,0:21:34.76,Main,fuk,0000,0000,0000,,But I wish Ryo-Ohki-oneechan \Nor Acha-chan could be here, too.
+Dialogue: 0,0:21:35.18,0:21:39.92,Main,sei,0000,0000,0000,,Yeah, but since time is sped up here, \Ngoing in and out is difficult.
+Dialogue: 0,0:21:39.92,0:21:43.03,Main,sei,0000,0000,0000,,We should invite them once the environment \Nhas been fully adjusted, though.
+Dialogue: 0,0:21:43.03,0:21:45.46,Main,all,0000,0000,0000,,Yeah, let's do that.
+Dialogue: 0,0:22:01.41,0:22:03.86,Main,tok,0000,0000,0000,,Looks like you're having some trouble today.
+Dialogue: 0,0:22:11.05,0:22:14.58,Main,tok,0000,0000,0000,,Sorry, Kenshi. Looks like they found you.
+Dialogue: 0,0:22:21.81,0:22:25.46,Main,sas,0000,0000,0000,,I think Kenshi-chan got caught again today.
+Dialogue: 0,0:22:25.46,0:22:28.92,Main,ake,0000,0000,0000,,Honestly, it's impossible to \Nnot be found by Ryo-Ohki
+Dialogue: 0,0:22:28.92,0:22:32.22,Main,ake,0000,0000,0000,,when she's a battleship's computer unit.
+Dialogue: 0,0:22:33.38,0:22:36.88,Main,sas,0000,0000,0000,,Seeing as he's able to stay \Nhidden longer every day,
+Dialogue: 0,0:22:36.88,0:22:38.73,Main,,0000,0000,0000,,there's some progress being made.
+Dialogue: 0,0:22:41.34,0:22:43.45,Main,noi,0000,0000,0000,,Good morning, Tenchi-sama.
+Dialogue: 0,0:22:43.63,0:22:45.86,Main,mih,0000,0000,0000,,Good morning, Tenchi-san.
+Dialogue: 0,0:22:46.04,0:22:47.35,Main,ten,0000,0000,0000,,Good morning.
+Dialogue: 0,0:22:54.28,0:22:55.89,Main,ten,0000,0000,0000,,We're off!
+Dialogue: 0,0:22:57.90,0:22:59.63,Main,sas,0000,0000,0000,,Good morning, Washu-oneechan.
+Dialogue: 0,0:22:59.97,0:23:00.85,Main,sas,0000,0000,0000,,Is tea good?
+Dialogue: 0,0:23:02.58,0:23:04.34,Main,tok,0000,0000,0000,,Nee-sama, the newspaper.
+Dialogue: 0,0:23:06.22,0:23:07.89,Main,ryo,0000,0000,0000,,Hey, Washu.
+Dialogue: 0,0:23:07.89,0:23:09.59,Main,was,0000,0000,0000,,Call me Mom.
+Dialogue: 0,0:23:09.59,0:23:10.71,Main,ryo,0000,0000,0000,,Yeah, yeah.
+Dialogue: 0,0:23:10.71,0:23:13.94,Main,ryo,0000,0000,0000,,Anyway, some small fry has snuck in.
+Dialogue: 0,0:23:13.94,0:23:15.51,Main,,0000,0000,0000,,Is it okay to leave them be?
+Dialogue: 0,0:23:15.98,0:23:19.02,Main,was,0000,0000,0000,,Ryo-Ohki hasn't noticed yet, huh?
+Dialogue: 0,0:23:19.71,0:23:23.08,Main,was,0000,0000,0000,,She's developing quite nicely\Nthanks to Kenshi-chan,
+Dialogue: 0,0:23:23.58,0:23:26.15,Main,,0000,0000,0000,,but you'll need to cover the gaps.
+Dialogue: 0,0:23:26.21,0:23:28.56,Main,was,0000,0000,0000,,You are her older sister, after all.
+Dialogue: 0,0:23:29.84,0:23:32.99,Main,ryo,0000,0000,0000,,You don't have to tell me that.
+Dialogue: 0,0:23:33.17,0:23:37.45,Main,was,0000,0000,0000,,Well, we can wait until Tenchi-dono \Ncomes back and we've had breakfast.
+Dialogue: 0,0:23:37.73,0:23:40.77,Main,was,0000,0000,0000,,Oh, looks like Tenchi-dono already noticed.
+Dialogue: 0,0:23:46.79,0:23:50.48,Main,ten,0000,0000,0000,,Ryo-Ohki, Kenshi, please take \Ncare of the work for a bit.
+Dialogue: 0,0:23:50.48,0:23:52.94,Main,ken,0000,0000,0000,,No problem, Tenchi-niichan.
+Dialogue: 0,0:24:05.63,0:24:06.53,Main,ten,0000,0000,0000,,There you are.
+Dialogue: 0,0:24:15.39,0:24:17.08,Main,ten,0000,0000,0000,,Uh, I think it was...
+Dialogue: 0,0:24:24.57,0:24:27.60,Main,ten,0000,0000,0000,,The last step is to hand them over...
+Dialogue: 0,0:24:30.09,0:24:33.63,Main,ten,0000,0000,0000,,But I wonder what this really means.
+Dialogue: 0,0:24:38.67,0:24:42.42,Italics,mih,0000,0000,0000,,All good, confirming the delivery.
+Dialogue: 0,0:24:42.42,0:24:45.22,Main,ten,0000,0000,0000,,Well, let's not dwell too much on this.
+Dialogue: 0,0:24:45.74,0:24:47.68,Main,,0000,0000,0000,,I really need to get back.
+Dialogue: 0,0:24:52.72,0:24:54.47,Main,ten,0000,0000,0000,,Sorry for taking so long.
+Dialogue: 0,0:24:56.51,0:24:58.36,Main,ken,0000,0000,0000,,Welcome back, Tenchi-niichan.
+Dialogue: 0,0:24:58.44,0:25:00.25,Main,ken,0000,0000,0000,,Did you finish your work?
+Dialogue: 0,0:25:00.94,0:25:02.51,Main,ten,0000,0000,0000,,Yeah, all done.
+Dialogue: 0,0:25:03.00,0:25:05.70,Main,ken,0000,0000,0000,,Ryo-Ohki-oneechan, race you to the house!
+Dialogue: 0,0:25:12.26,0:25:15.47,Main,ken,0000,0000,0000,,Come on, Ryo-Ohki-oneechan!
+Dialogue: 0,0:25:16.93,0:25:18.32,Main,,0000,0000,0000,,Over here!
+Dialogue: 0,0:25:18.93,0:25:21.41,Main,noi,0000,0000,0000,,It's almost like they're actual siblings.
+Dialogue: 0,0:25:22.15,0:25:24.09,Main,rea,0000,0000,0000,,I'm truly grateful.
+Dialogue: 0,0:25:25.33,0:25:27.60,Main,rea,0000,0000,0000,,While I'm grateful...
+Dialogue: 0,0:25:33.55,0:25:35.90,Main,ken,0000,0000,0000,,Wow, a ship!
+Dialogue: 0,0:25:35.90,0:25:38.09,Main,ken,0000,0000,0000,,That's amazing, Ryo-Ohki-oneechan!
+Dialogue: 0,0:25:45.00,0:25:46.43,Main,noi,0000,0000,0000,,That's...
+Dialogue: 0,0:25:46.43,0:25:48.99,Main,rea,0000,0000,0000,,While I'm truly grateful...
+Dialogue: 0,0:25:49.98,0:25:52.61,Main,rea,0000,0000,0000,,Washu-sama, what do you think?
+Dialogue: 0,0:25:52.61,0:25:55.08,Main,,0000,0000,0000,,Kenshi will be entering grade school soon.
+Dialogue: 0,0:25:55.58,0:25:59.39,Main,noi,0000,0000,0000,,He'll be attending school here, \Nso I don't think that'll be suitable.
+Dialogue: 0,0:25:59.80,0:26:02.81,Main,was,0000,0000,0000,,Don't worry, I already have a plan.
+Dialogue: 0,0:26:03.21,0:26:05.31,Main,rea,0000,0000,0000,,Memory modification?
+Dialogue: 0,0:26:15.24,0:26:17.58,Main,rea,0000,0000,0000,,Um, Washu-sama?
+Dialogue: 0,0:26:17.83,0:26:21.52,Main,was,0000,0000,0000,,If we can't use our technology \Nand have to keep things normal,
+Dialogue: 0,0:26:21.52,0:26:23.11,Main,,0000,0000,0000,,this is the best way.
+Dialogue: 0,0:26:23.11,0:26:25.33,Main,was,0000,0000,0000,,Don't worry, just watch.
+Dialogue: 0,0:26:28.54,0:26:31.94,Main,noi,0000,0000,0000,,Rea-okaasama, it looks \Nlike it's working all right.
+Dialogue: 0,0:26:32.07,0:26:33.69,Main,rea,0000,0000,0000,,Y-Yes.
+Dialogue: 0,0:26:34.21,0:26:40.69,Main,rea,0000,0000,0000,,I wonder if I should be grateful \Nor sad that my son is so simple.
+

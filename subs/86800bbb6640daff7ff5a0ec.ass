@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:01.01,TopCenter,,0000,0000,0000,,{\c&H00000000&}Mr. Osomatsu the Movie{\c}\N{\c&H00000000&}Prologue Theater{\c}
+Dialogue: 0,0:00:01.09,0:00:05.00,TopCenter,,0000,0000,0000,,Mr. Osomatsu the Movie Prologue Theater!
+Dialogue: 0,0:00:05.93,0:00:07.18,BottomCenter,,0000,0000,0000,,The second Matsu:
+Dialogue: 0,0:00:07.26,0:00:10.00,BottomCenter,,0000,0000,0000,,Heh. "Leave It to Me."
+Dialogue: 0,0:00:11.49,0:00:12.47,BottomCenter,,0000,0000,0000,,We're in a movie!
+Dialogue: 0,0:00:12.55,0:00:17.35,BottomCenter,,0000,0000,0000,,We've finally become big enough superstars\Nthat they made a movie about us!
+Dialogue: 0,0:00:17.43,0:00:21.93,BottomCenter,,0000,0000,0000,,Woo! Yeah! Nice movie!\NHuh?
+Dialogue: 0,0:00:22.01,0:00:23.72,BottomCenter,,0000,0000,0000,,You're way too excited about this.
+Dialogue: 0,0:00:23.80,0:00:26.00,BottomCenter,,0000,0000,0000,,Why are you so confident, anyway?
+Dialogue: 0,0:00:26.08,0:00:28.83,BottomCenter,,0000,0000,0000,,Choromatsu, don't tell me\Nyou're actually worried.
+Dialogue: 0,0:00:28.91,0:00:31.96,BottomCenter,,0000,0000,0000,,Of course I'm worried.\NWe're all just shitty NEETs, you know.
+Dialogue: 0,0:00:32.04,0:00:34.97,BottomCenter,,0000,0000,0000,,Is this going to be okay?\NWill anyone even show up to watch it?
+Dialogue: 0,0:00:35.42,0:00:37.67,BottomCenter,,0000,0000,0000,,No problem! Don't even worry.
+Dialogue: 0,0:00:37.75,0:00:39.83,BottomCenter,,0000,0000,0000,,Our movie is going to be a hit for sure.
+Dialogue: 0,0:00:39.91,0:00:40.83,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,0:00:41.18,0:00:43.39,BottomCenter,,0000,0000,0000,,I may be bold to say this,\Nbut I'm pretty sure
+Dialogue: 0,0:00:43.47,0:00:45.33,BottomCenter,,0000,0000,0000,,we'll make 50 billion at the box office.
+Dialogue: 0,0:00:45.76,0:00:47.28,BottomCenter,,0000,0000,0000,,Are you stupid?! Drop dead, seriously!
+Dialogue: 0,0:00:47.36,0:00:49.25,BottomCenter,,0000,0000,0000,,Don't underestimate the movie industry!
+Dialogue: 0,0:00:49.76,0:00:52.47,BottomCenter,,0000,0000,0000,,Why am I so confident, you ask?
+Dialogue: 0,0:00:52.55,0:00:56.43,BottomCenter,,0000,0000,0000,,Because there are—get ready for this—\Nthree reasons our movie will be a hit!
+Dialogue: 0,0:00:56.51,0:00:59.44,BottomCenter,,0000,0000,0000,,Three?! Wait,\Nwe really have that much appeal?
+Dialogue: 0,0:00:59.52,0:01:01.02,BottomCenter,,0000,0000,0000,,We do. So here we go!
+Dialogue: 0,0:01:01.10,0:01:02.20,TopCenter,,0000,0000,0000,,The reasons the Mr. Osomatsu Movie\Nwill be a huge hit
+Dialogue: 0,0:01:02.28,0:01:04.23,BottomCenter,,0000,0000,0000,,The reasons our movie is sure to be a hit.
+Dialogue: 0,0:01:04.31,0:01:05.94,BottomCenter,,0000,0000,0000,,Reason 1...
+Dialogue: 0,0:01:06.84,0:01:08.07,BottomCenter,,0000,0000,0000,,I'm starring in it!
+Dialogue: 0,0:01:08.15,0:01:11.20,BottomCenter,,0000,0000,0000,,Uh, we know you're in it.\NOf course you're in it.
+Dialogue: 0,0:01:11.28,0:01:15.07,BottomCenter,,0000,0000,0000,,If the movie started and you weren't\Nin it, it'd freak the audience out.
+Dialogue: 0,0:01:15.93,0:01:17.81,BottomCenter,,0000,0000,0000,,The reasons our movie is sure to be a hit.
+Dialogue: 0,0:01:17.89,0:01:19.28,BottomCenter,,0000,0000,0000,,Reason 2...
+Dialogue: 0,0:01:19.95,0:01:21.45,BottomCenter,,0000,0000,0000,,Because I'm super kewl!
+Dialogue: 0,0:01:21.53,0:01:23.69,BottomCenter,,0000,0000,0000,,It's all about you again?!\NJust go die already!
+Dialogue: 0,0:01:23.77,0:01:25.51,BottomCenter,,0000,0000,0000,,And you're not cool in the least!
+Dialogue: 0,0:01:25.59,0:01:27.96,BottomCenter,,0000,0000,0000,,You're just a virgin bastard\Nin shades who's all talk!
+Dialogue: 0,0:01:28.04,0:01:28.94,BottomCenter,,0000,0000,0000,,And then...
+Dialogue: 0,0:01:29.43,0:01:31.28,BottomCenter,,0000,0000,0000,,The reasons our movie is sure to be a hit.
+Dialogue: 0,0:01:31.36,0:01:32.88,BottomCenter,,0000,0000,0000,,Reason 3...
+Dialogue: 0,0:01:33.72,0:01:36.38,BottomCenter,,0000,0000,0000,,Because, Choromatsu, you're cute.
+Dialogue: 0,0:01:36.46,0:01:37.36,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:01:38.00,0:01:38.90,BottomCenter,,0000,0000,0000,,Huh?!
+Dialogue: 0,0:01:39.75,0:01:40.77,BottomCenter,,0000,0000,0000,,I'm cute?
+Dialogue: 0,0:01:40.85,0:01:44.72,BottomCenter,,0000,0000,0000,,Heh. That's actually the\Nbiggest reason, Choromatsu.
+Dialogue: 0,0:01:44.80,0:01:46.56,BottomCenter,,0000,0000,0000,,Seriously?! I'm cute?!
+Dialogue: 0,0:01:46.64,0:01:47.28,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:01:47.36,0:01:51.10,BottomCenter,,0000,0000,0000,,Like how? Come on,\NKaramatsu-niisan! Tell me how!
+Dialogue: 0,0:01:51.18,0:01:54.44,BottomCenter,,0000,0000,0000,,Very well! The reason you're\Nso cute, Choromatsu...
+Dialogue: 0,0:01:55.90,0:01:58.79,BottomCenter,,0000,0000,0000,,is because, even though you're\Nnot even popular like me,
+Dialogue: 0,0:01:58.87,0:02:01.80,BottomCenter,,0000,0000,0000,,you always have something\Nadmirably witty to say!
+Dialogue: 0,0:02:01.88,0:02:02.78,BottomCenter,,0000,0000,0000,,I think.
+Dialogue: 0,0:02:03.65,0:02:04.75,BottomCenter,,0000,0000,0000,,Die!
+Dialogue: 0,0:02:04.83,0:02:06.28,BottomCenter,,0000,0000,0000,,Oh, you're so adorable.
+Dialogue: 0,0:02:06.36,0:02:07.65,BottomCenter,,0000,0000,0000,,Go die right now!
+Dialogue: 0,0:02:08.64,0:02:09.68,BottomCenter,,0000,0000,0000,,Oh, you're so cute.
+Dialogue: 0,0:02:09.76,0:02:11.13,BottomCenter,,0000,0000,0000,,You piss me off so much!
+

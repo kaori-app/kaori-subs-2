@@ -1,0 +1,370 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title_Red,Trebuchet MS,24,&H002D00E9,&H000000FF,&H00F4F9F4,&H00000000,-1,0,0,0,100,100,0,8.693,1,4,0,2,0208,0322,0111,1
+Style: Show_Title,Arial,50,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0139,0139,0010,1
+Style: sign_4051_13_Episode_1__Step_,Times New Roman,18,&H00FFFFFF,&H000000FF,&H00000000,&H50000000,-1,0,0,0,100,100,0,0,1,0,1,1,0040,0010,0048,1
+Style: sign_39773_323_To_be_continued_,Times New Roman,50,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0116,0116,0090,1
+Style: sign_41389_326_Season_4_Episode,Arial,18,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0225,0225,0220,1
+Style: sign_41389_325_Ryo_Ohki,Trebuchet MS,16,&H002D00E9,&H000000FF,&H00F4F9F4,&H00000000,-1,0,0,0,100,100,0,8.693,1,4,0,2,0260,0306,0185,1
+Style: sign_41388_324_Tenchi_Muyo_,Arial,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0175,0175,0010,1
+Style: sign_41389_327_We_re_diligently,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0000,0000,0040,1
+Style: Ep_Title,Times New Roman,34,&H00000000,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0098,0418,0000,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:09.65,0:00:11.64,Main,girl,0000,0000,0000,,Speed, speed!
+Dialogue: 0,0:00:11.64,0:00:13.02,Main,girl,0000,0000,0000,,Faster, faster!
+Dialogue: 0,0:00:13.02,0:00:15.35,Main,girl,0000,0000,0000,,Let's do this!
+Dialogue: 0,0:00:17.19,0:00:22.02,Main,girl,0000,0000,0000,,If you don't do watch out, \NI'll finish 'em all!
+Dialogue: 0,0:00:22.11,0:00:24.34,Main,ten,0000,0000,0000,,This is an unexpected outcome.
+Dialogue: 0,0:00:24.34,0:00:27.90,Main,ten,0000,0000,0000,,A third Earthling after \NFunaho-sama and Seina-kun.
+Dialogue: 0,0:00:28.98,0:00:32.02,Main,was,0000,0000,0000,,If we're being precise, there's one more.
+Dialogue: 0,0:00:32.02,0:00:35.41,Main,ten,0000,0000,0000,,Even Seina-kun was bitching about it.
+Dialogue: 0,0:00:35.53,0:00:39.92,Main,,0000,0000,0000,,Just bringing her up\Nputs Kiriko-san in a bad mood.
+Dialogue: 0,0:00:39.92,0:00:43.06,Main,was,0000,0000,0000,,The dust has settled, \Nso I think it's okay now.
+Dialogue: 0,0:00:43.06,0:00:48.05,Main,ten,0000,0000,0000,,Seina-kun was bothered by all of this\Nbeing forced on an innocent boy.
+Dialogue: 0,0:00:48.21,0:00:52.58,Main,ten,0000,0000,0000,,But then he was like, "There was nothing \Nelse that could be done, right? Right?"
+Dialogue: 0,0:00:53.96,0:00:59.30,Main,was,0000,0000,0000,,I'd say Seina-dono's being burdened\Nwith far more troublesome things.
+Dialogue: 0,0:01:00.42,0:01:02.31,Main,was,0000,0000,0000,,Something's about to happen.
+Dialogue: 0,0:01:02.39,0:01:04.95,Main,ten,0000,0000,0000,,Roger. Marker check!
+Dialogue: 0,0:01:11.35,0:01:13.98,Italics,ten,0000,0000,0000,,I still can't get used to this feeling.
+Dialogue: 0,0:01:31.44,0:01:34.34,Italics,ten,0000,0000,0000,,This one only needs a marker.
+Dialogue: 0,0:01:37.13,0:01:39.53,Main,ten,0000,0000,0000,,Does that mean "okay"?
+Dialogue: 0,0:01:43.23,0:01:44.18,Main,ten,0000,0000,0000,,Found you.
+Dialogue: 0,0:01:45.70,0:01:47.35,Main,ten,0000,0000,0000,,Geez.
+Dialogue: 0,0:02:06.49,0:02:08.37,Main,ten,0000,0000,0000,,Washu-san, here you go.
+Dialogue: 0,0:02:08.50,0:02:10.58,Main,was,0000,0000,0000,,Good work.
+Dialogue: 0,0:02:11.10,0:02:17.38,Main,was,0000,0000,0000,,We need to make sure that folks who do \Nstuff like this really feel your rage.
+Dialogue: 0,0:02:19.64,0:02:22.89,Main,ten,0000,0000,0000,,I-I wasn't that angry.
+Dialogue: 0,0:02:22.89,0:02:27.23,Main,was,0000,0000,0000,,Oh, really? Then, I'll hit them with my anger.
+Dialogue: 0,0:02:28.41,0:02:31.51,Main,was,0000,0000,0000,,Anyway, looks like it's about to be settled.
+Dialogue: 0,0:02:31.51,0:02:37.36,Main,ten,0000,0000,0000,,Quite a few pirates are fleeing.\NShould we really let them go?
+Dialogue: 0,0:02:37.36,0:02:41.44,Main,was,0000,0000,0000,,Other than the ones you secured, \Nthey're all small fry.
+Dialogue: 0,0:02:41.44,0:02:44.42,Main,was,0000,0000,0000,,We have to leave some work for the GP.
+Dialogue: 0,0:04:10.62,0:04:12.54,Show_Title,txt,0000,0000,0000,,Tenchi Muyo!
+Dialogue: 0,0:04:10.62,0:04:12.54,Show_Title_Red,txt,0000,0000,0000,,Ryo-Ohki
+Dialogue: 0,0:04:12.54,0:04:14.42,Show_Title,txt,0000,0000,0000,,{\c&HFFFFFF&}Tenchi Muyo!
+Dialogue: 0,0:04:12.54,0:04:14.42,Show_Title_Red,txt,0000,0000,0000,,{\c&HFFFFFF&\3c&H000000&}Ryo-Ohki
+Dialogue: 0,0:04:16.04,0:04:19.25,sign_4051_13_Episode_1__Step_,titl,0000,0000,0000,,{\fad(986,1)}Episode 3 "Welcome to Tabletop Island"
+Dialogue: 0,0:04:20.77,0:04:23.22,Main,girl,0000,0000,0000,,Ryo-Ohki-oneechan!
+Dialogue: 0,0:04:26.37,0:04:28.50,Main,ken,0000,0000,0000,,Oh, it's Fuku-oneechan!
+Dialogue: 0,0:04:31.69,0:04:34.64,Main,rea,0000,0000,0000,,Oh, my, looks like they're playing already.
+Dialogue: 0,0:04:34.64,0:04:37.52,Main,ten,0000,0000,0000,,If you're okay with it, Rea-san...
+Dialogue: 0,0:04:37.52,0:04:41.15,Main,ten,0000,0000,0000,,I still can't figure out what \Nmakes these "games" fun...
+Dialogue: 0,0:04:42.77,0:04:45.79,Main,ten,0000,0000,0000,,I do see that they like him, though.
+Dialogue: 0,0:04:48.80,0:04:53.51,Main,miron,0000,0000,0000,,Even on the island, they do play games\Nwhere people get thrown in the ocean.
+Dialogue: 0,0:04:53.51,0:04:55.06,Main,jov,0000,0000,0000,,Listen to yourself.
+Dialogue: 0,0:04:55.06,0:04:58.81,Main,,0000,0000,0000,,This nympho here is the one who was getting \Nthrown into the ocean more than anyone else.
+Dialogue: 0,0:05:01.57,0:05:05.48,Main,miron,0000,0000,0000,,That kid threw me without hesitation, \Neven when there was a reef.
+Dialogue: 0,0:05:05.48,0:05:07.55,Main,miron,0000,0000,0000,,I lost count of how many \Ntimes I thought I'd die.
+Dialogue: 0,0:05:07.55,0:05:12.61,Main,jov,0000,0000,0000,,And yet you still managed to bring back \Nlobsters and turban shells from there.
+Dialogue: 0,0:05:12.61,0:05:16.08,Main,jov,0000,0000,0000,,Besides, how are you a teacher when \Nyou're always seducing youngsters?
+Dialogue: 0,0:05:16.34,0:05:19.31,Main,jov,0000,0000,0000,,Though that's kind of hot in its own right.
+Dialogue: 0,0:05:19.31,0:05:20.48,Main,miron,0000,0000,0000,,Can you make up your mind?
+Dialogue: 0,0:05:20.48,0:05:22.20,Main,miron,0000,0000,0000,,You second-rate bench warmer wife!
+Dialogue: 0,0:05:22.20,0:05:23.78,Main,jov,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:05:23.78,0:05:26.44,Main,,0000,0000,0000,,I'm a gorgeous woman, {\i1}and{\i0} I come\Nin a package deal with a young beauty!
+Dialogue: 0,0:05:26.44,0:05:29.09,Main,miron,0000,0000,0000,,Oh, I wonder which one's the plus one there.
+Dialogue: 0,0:05:29.09,0:05:32.26,Main,jov,0000,0000,0000,,That's me, clearly.
+Dialogue: 0,0:05:30.94,0:05:32.26,Main,miron,0000,0000,0000,,In what hell?!
+Dialogue: 0,0:05:35.20,0:05:37.30,Main,jov,0000,0000,0000,,Wait, that didn't get them?
+Dialogue: 0,0:05:37.30,0:05:38.68,Main,miron,0000,0000,0000,,That's weird.
+Dialogue: 0,0:05:38.68,0:05:43.97,Main,,0000,0000,0000,,With Airi-sama and Seto-sama, this bit \Nhad them doubled over from laughter.
+Dialogue: 0,0:05:44.10,0:05:47.69,Main,ten,0000,0000,0000,,Seina-kun and Kukoma-kun \Nsure have their hands full.
+Dialogue: 0,0:05:51.75,0:05:54.66,Main,ryo,0000,0000,0000,,Train another 1000 years \Nif you want to beat me!
+Dialogue: 0,0:05:56.19,0:05:58.44,Main,ken,0000,0000,0000,,Oh, Seina-oniichan!
+Dialogue: 0,0:05:58.59,0:06:01.81,Main,ryo,0000,0000,0000,,Seina? Seina! Seina! Seina! Seina's here?!
+Dialogue: 0,0:06:03.46,0:06:05.57,Main,ryo,0000,0000,0000,,O-Oh, crap!
+Dialogue: 0,0:06:12.29,0:06:14.10,Main,ryo,0000,0000,0000,,You got me.
+Dialogue: 0,0:06:14.53,0:06:16.70,Main,ryo,0000,0000,0000,,Shall we have a snack?
+Dialogue: 0,0:06:16.83,0:06:18.42,Main,ken,0000,0000,0000,,Yeah!
+Dialogue: 0,0:06:18.42,0:06:21.22,Main,ten,0000,0000,0000,,You want to anchor Tabletop Island?
+Dialogue: 0,0:06:21.37,0:06:25.72,Main,miron,0000,0000,0000,,Yes, it seems that everybody \Nhas taken a liking to it,
+Dialogue: 0,0:06:25.72,0:06:28.21,Main,,0000,0000,0000,,so the decision was unanimous.
+Dialogue: 0,0:06:28.32,0:06:29.44,Main,miron,0000,0000,0000,,For space travel,
+Dialogue: 0,0:06:29.44,0:06:37.36,Main,miron,0000,0000,0000,,Washu-sama is going to tweak Tabletop Island's \Nroyal treeship so that it can be split out.
+Dialogue: 0,0:06:37.36,0:06:43.23,Main,ten,0000,0000,0000,,I see. I was actually regretting \Nthat I never had a chance to go visit.
+Dialogue: 0,0:06:43.30,0:06:46.57,Main,miron,0000,0000,0000,,There are fewer and fewer \Noutstanding problems.
+Dialogue: 0,0:06:46.57,0:06:49.12,Main,miron,0000,0000,0000,,As the battle has been decided,
+Dialogue: 0,0:06:49.12,0:06:52.90,Main,,0000,0000,0000,,it was decided that this is a good \Nopportunity to invite the Masaki family.
+Dialogue: 0,0:06:52.90,0:06:54.99,Main,jov,0000,0000,0000,,It'll be great for Kenshi!
+Dialogue: 0,0:06:55.12,0:07:00.60,Main,jov,0000,0000,0000,,On Tabletop Island there are \Npeople who are strong,
+Dialogue: 0,0:07:00.60,0:07:02.85,Main,,0000,0000,0000,,but not absolute monsters like here.
+Dialogue: 0,0:07:02.85,0:07:04.44,Main,ten,0000,0000,0000,,Monsters?
+Dialogue: 0,0:07:04.44,0:07:06.50,Main,was,0000,0000,0000,,It's the perfect opportunity.
+Dialogue: 0,0:07:06.58,0:07:09.05,Main,ten,0000,0000,0000,,Oh, is it already time?
+Dialogue: 0,0:07:09.05,0:07:10.09,Main,was,0000,0000,0000,,Yup.
+Dialogue: 0,0:07:09.29,0:07:11.01,Main,miron,0000,0000,0000,,It's time for tea!
+Dialogue: 0,0:07:11.17,0:07:12.95,Main,ten,0000,0000,0000,,All right, let's get Kenshi and the others—
+Dialogue: 0,0:07:16.74,0:07:18.71,Main,girl,0000,0000,0000,,This smells good!
+Dialogue: 0,0:07:18.71,0:07:20.38,Main,girl,0000,0000,0000,,Fish from the ocean are great,
+Dialogue: 0,0:07:20.38,0:07:23.89,Main,,0000,0000,0000,,but the fish from your pond are good, too!
+Dialogue: 0,0:07:25.99,0:07:28.48,Main,girl,0000,0000,0000,,Kenshi, they're ready to eat.
+Dialogue: 0,0:07:28.48,0:07:30.66,Main,ken,0000,0000,0000,,Yay! Thank you!
+Dialogue: 0,0:07:31.60,0:07:32.38,Main,ken,0000,0000,0000,,Hot!
+Dialogue: 0,0:07:33.59,0:07:34.85,Main,girl,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:07:35.97,0:07:37.95,Main,ken,0000,0000,0000,,Yeah, I'm fine.
+Dialogue: 0,0:07:50.65,0:07:53.52,Main,miron,0000,0000,0000,,Yum! This is amazing.
+Dialogue: 0,0:07:53.64,0:07:57.28,Main,miron,0000,0000,0000,,Jovia did tell me that the food here \Nis to die for, but then again,
+Dialogue: 0,0:07:58.70,0:08:04.62,Main,miron,0000,0000,0000,,her sense of taste is so broken that she'd \Nsay the same about the crap Palty makes.
+Dialogue: 0,0:08:04.62,0:08:07.44,Main,miron,0000,0000,0000,,So I had expected it to be about\None percent of what she had claimed.
+Dialogue: 0,0:08:08.61,0:08:10.33,Main,jov,0000,0000,0000,,I bet you feel silly now!
+Dialogue: 0,0:08:10.33,0:08:14.17,Main,miron,0000,0000,0000,,Well, I still doubt that you know\Nhow great this pastry is.
+Dialogue: 0,0:08:14.75,0:08:16.34,Main,ten,0000,0000,0000,,By the way, Washu-san.
+Dialogue: 0,0:08:16.34,0:08:19.20,Main,,0000,0000,0000,,How's Kenshi's development going?
+Dialogue: 0,0:08:19.33,0:08:23.29,Main,ten,0000,0000,0000,,I'm happy that the kids \Non Tabletop Island will spar with him,
+Dialogue: 0,0:08:23.29,0:08:25.89,Main,,0000,0000,0000,,but they're on completely \Ndifferent levels, right?
+Dialogue: 0,0:08:26.13,0:08:30.61,Main,was,0000,0000,0000,,Since we're trying to reach his maximum potential \Nwithout any augmentations, it'll take time.
+Dialogue: 0,0:08:30.61,0:08:32.81,Main,was,0000,0000,0000,,Serious combat training will have to wait
+Dialogue: 0,0:08:32.81,0:08:37.59,Main,was,0000,0000,0000,,until we've broken through \Nthe first stage of development,
+Dialogue: 0,0:08:37.59,0:08:39.63,Main,was,0000,0000,0000,,otherwise the training \Nwon't have much effect.
+Dialogue: 0,0:08:39.76,0:08:44.33,Main,was,0000,0000,0000,,For now, having the kids over there \Nplay gently with him is enough.
+Dialogue: 0,0:08:44.33,0:08:46.42,Main,rea,0000,0000,0000,,Is that how that is?
+Dialogue: 0,0:08:46.42,0:08:50.82,Main,was,0000,0000,0000,,Kenshi's main task will be to control \Na sacred mechanoid with his operator skills.
+Dialogue: 0,0:08:51.02,0:08:54.56,Main,was,0000,0000,0000,,Having him internalize \Nthe experiences will be enough.
+Dialogue: 0,0:08:54.56,0:08:56.45,Main,was,0000,0000,0000,,Once his body is able to keep up,
+Dialogue: 0,0:08:56.45,0:09:00.82,Main,,0000,0000,0000,,his body and experiences will adjust to each \Nother, and his true powers will be unlocked.
+Dialogue: 0,0:09:01.15,0:09:04.04,Main,miron,0000,0000,0000,,They might be good opponents \Nfor him, Rea-sama.
+Dialogue: 0,0:09:04.04,0:09:06.00,Main,miron,0000,0000,0000,,An absolute combat novice, Shou,
+Dialogue: 0,0:09:06.00,0:09:10.30,Main,,0000,0000,0000,,has become a somewhat decent fighter\Njust by being around Fuku-chan and the others.
+Dialogue: 0,0:09:10.30,0:09:13.55,Main,jov,0000,0000,0000,,I think you guys are overthinking this.
+Dialogue: 0,0:09:13.55,0:09:16.55,Main,jov,0000,0000,0000,,Just let him enjoy that paradise island!
+Dialogue: 0,0:09:16.67,0:09:21.22,Main,jov,0000,0000,0000,,Dird in particular is just stupid enough \Nto make a perfect playmate.
+Dialogue: 0,0:09:22.10,0:09:23.47,Main,rea,0000,0000,0000,,You're right.
+Dialogue: 0,0:09:26.11,0:09:29.72,Main,miron,0000,0000,0000,,I've heard quite a bit from Jovia, but since \NI've become involved in space relations,
+Dialogue: 0,0:09:29.72,0:09:33.08,Main,miron,0000,0000,0000,,it's been one surprise after the other.
+Dialogue: 0,0:09:35.67,0:09:38.12,Main,miron,0000,0000,0000,,I'm so glad I got my certification!
+Dialogue: 0,0:09:38.12,0:09:39.30,Main,was,0000,0000,0000,,Nice energy.
+Dialogue: 0,0:09:39.30,0:09:43.14,Main,was,0000,0000,0000,,You couldn't be the prime minister \Nof the Earth government without it.
+Dialogue: 0,0:09:47.53,0:09:51.63,Main,was,0000,0000,0000,,Your political opponents will be Seto-dono, \NAiri-dono, and so on and so forth.
+Dialogue: 0,0:09:51.63,0:09:53.61,Main,was,0000,0000,0000,,No shortage of enemies for sure.
+Dialogue: 0,0:09:53.61,0:09:55.62,Main,was,0000,0000,0000,,Should be quite fun.
+Dialogue: 0,0:09:55.97,0:09:59.13,Main,miron,0000,0000,0000,,I'm very thankful for your advice and guidance.
+Dialogue: 0,0:10:00.88,0:10:04.14,Main,miron,0000,0000,0000,,By the way, Tenchi-sama, are you married?
+Dialogue: 0,0:10:06.53,0:10:10.18,Main,miron,0000,0000,0000,,There's a bit of an issue with \Nthe lodging situation on Tabletop Island.
+Dialogue: 0,0:10:11.22,0:10:12.76,Main,miron,0000,0000,0000,,Is something wrong?
+Dialogue: 0,0:10:13.22,0:10:17.76,Main,ten,0000,0000,0000,,Well, actually, I haven't made \Nany plans in that direction yet.
+Dialogue: 0,0:10:17.76,0:10:20.82,Main,ten,0000,0000,0000,,After all, I'm still an Earthling.
+Dialogue: 0,0:10:21.12,0:10:24.10,Main,miron,0000,0000,0000,,I see what you mean.
+Dialogue: 0,0:10:25.04,0:10:26.16,Main,miron,0000,0000,0000,,Not just by Kiriko-san,
+Dialogue: 0,0:10:26.16,0:10:29.63,Main,miron,0000,0000,0000,,but other unpleasant types have \Nattached themselves to Minamida, as well.
+Dialogue: 0,0:10:29.63,0:10:32.21,Main,miron,0000,0000,0000,,Things are all sorts of complicated, I see.
+Dialogue: 0,0:10:32.28,0:10:37.96,Main,ten,0000,0000,0000,,How do you feel about about \NShou-kun and the other girls?
+Dialogue: 0,0:10:38.61,0:10:45.47,Main,miro,0000,0000,0000,,Even just by my count, my grandfather \Nhad 30 lovers, so I'm used to it.
+Dialogue: 0,0:10:45.47,0:10:49.43,Main,ten,0000,0000,0000,,That's quite a special case.
+Dialogue: 0,0:10:49.43,0:10:54.42,Main,mir,0000,0000,0000,,Some of them lived with him, \Nand they treated me nicely.
+Dialogue: 0,0:10:55.14,0:11:00.86,Main,mir,0000,0000,0000,,It boils down to what you want to do, \Nand how the others are feeling.
+Dialogue: 0,0:11:00.98,0:11:05.44,Main,mir,0000,0000,0000,,Once you've figured that out, the best \Nthing to do is to have a face to face talk.
+Dialogue: 0,0:11:05.86,0:11:11.54,Main,mir,0000,0000,0000,,If this life is not a problem for you, \NI think there's no need to agonize too much.
+Dialogue: 0,0:11:15.25,0:11:19.17,Italics,ten,0000,0000,0000,,Kenshi asked me something \Nalong those lines, too.
+Dialogue: 0,0:11:19.17,0:11:23.09,Italics,ten,0000,0000,0000,,Yeah, I do have to\Nmake a decision at some point.
+Dialogue: 0,0:11:23.09,0:11:27.68,Main,rea,0000,0000,0000,,For that, maybe a change of scenery \Non Tabletop Island wouldn't be bad.
+Dialogue: 0,0:11:27.81,0:11:31.74,Main,rea,0000,0000,0000,,Nobuyuki-san and I will stay behind, \Nso will you take care of Kenshi?
+Dialogue: 0,0:11:32.18,0:11:34.20,Main,ten,0000,0000,0000,,But Rea-san...
+Dialogue: 0,0:11:34.32,0:11:37.12,Main,rea,0000,0000,0000,,It has to do with \NNobuyuki-san's work schedule, too.
+Dialogue: 0,0:11:37.12,0:11:40.15,Main,,0000,0000,0000,,We'll relax here instead.
+Dialogue: 0,0:11:48.16,0:11:52.62,Main,ryo,0000,0000,0000,,Even covering such \Na short distance takes ages?
+Dialogue: 0,0:11:52.62,0:11:56.20,Main,,0000,0000,0000,,Early-stage civilizations are so tiresome.
+Dialogue: 0,0:11:56.20,0:12:00.23,Main,wom,0000,0000,0000,,That's part of the fun of a trip.
+Dialogue: 0,0:12:00.23,0:12:06.48,Main,wom,0000,0000,0000,,Anyway, you seemed to have fun being \Nwith Kenshi-chan and Ryo-chan.
+Dialogue: 0,0:12:06.48,0:12:09.61,Main,ryo,0000,0000,0000,,I was just going along with them \Nbecause they wouldn't leave me alone.
+Dialogue: 0,0:12:19.14,0:12:20.86,Main,sei,0000,0000,0000,,The island is coming into view now.
+Dialogue: 0,0:12:46.35,0:12:47.38,Main,ken,0000,0000,0000,,It's so big!
+Dialogue: 0,0:12:47.38,0:12:49.74,Main,ken,0000,0000,0000,,Don't you just want to \Nclimb that, Ryo-Ohki-oneechan?
+Dialogue: 0,0:12:52.76,0:12:54.37,Main,ken,0000,0000,0000,,That's a huge hole!
+Dialogue: 0,0:12:54.37,0:12:56.86,Main,ken,0000,0000,0000,,Don't you just want to dive \Ninto that, Ryo-Ohki-oneechan?
+Dialogue: 0,0:12:58.23,0:13:02.03,Main,sei,0000,0000,0000,,Kenshi-kun still isn't \Nafraid of anything, is he?
+Dialogue: 0,0:13:02.18,0:13:05.74,Main,ten,0000,0000,0000,,Ryo-Ohki is holding back less \Nand less nowadays.
+Dialogue: 0,0:13:06.34,0:13:10.42,Main,ten,0000,0000,0000,,Washu-san deployed a guardian, \Nso nothing really bad can happen.
+Dialogue: 0,0:13:10.42,0:13:12.87,Main,ten,0000,0000,0000,,But it won't activate \Nuntil he's really about to die.
+Dialogue: 0,0:13:12.87,0:13:16.04,Main,ten,0000,0000,0000,,So he's always getting banged up,\Nbut for a different reason than Seina-kun.
+Dialogue: 0,0:13:17.15,0:13:19.67,Main,driu,0000,0000,0000,,Is Fuku not going overboard?
+Dialogue: 0,0:13:19.85,0:13:21.02,Main,ten,0000,0000,0000,,It's fine.
+Dialogue: 0,0:13:21.02,0:13:26.10,Main,ten,0000,0000,0000,,As always, she has trouble with nuance, \Nbut Kenshi's having fun.
+Dialogue: 0,0:13:26.10,0:13:30.72,Main,sei,0000,0000,0000,,I did talk to them, so Dird \Nand the others shouldn't be too wild.
+Dialogue: 0,0:13:31.19,0:13:33.50,Main,sei,0000,0000,0000,,But I can't say I'm not worried at all.
+Dialogue: 0,0:13:33.75,0:13:36.19,Main,ten,0000,0000,0000,,It'll be a good experience for Kenshi.
+Dialogue: 0,0:13:36.45,0:13:40.18,Main,ten,0000,0000,0000,,I think cutting loose a little is a good thing.
+Dialogue: 0,0:13:41.48,0:13:43.79,Main,ten,0000,0000,0000,,Tropical islands are nice, huh?
+Dialogue: 0,0:13:44.06,0:13:47.03,Main,ten,0000,0000,0000,,To be honest, I'm a little excited as well.
+Dialogue: 0,0:13:48.79,0:13:52.82,Main,sei,0000,0000,0000,,I was the same. I promise you \Nthat there's plenty to enjoy.
+Dialogue: 0,0:13:54.35,0:13:57.05,Main,girl,0000,0000,0000,,Hey! Hey!
+Dialogue: 0,0:13:58.00,0:14:02.80,Main,girl,0000,0000,0000,,Welcome! Over here! Here! Here!
+Dialogue: 0,0:14:09.20,0:14:10.84,Main,girl,0000,0000,0000,,That was so mean, Alea!
+Dialogue: 0,0:14:11.06,0:14:14.84,Main,ale,0000,0000,0000,,You're so annoying! \NStop embarrassing us from day one!
+Dialogue: 0,0:14:18.01,0:14:19.38,Main,ken,0000,0000,0000,,Yay!
+Dialogue: 0,0:14:20.26,0:14:23.41,Main,mir,0000,0000,0000,,Hold on. This is my island.
+Dialogue: 0,0:14:23.41,0:14:27.12,Main,mir,0000,0000,0000,,The rules say you need to undergo \Na physical examination before entering.
+Dialogue: 0,0:14:27.81,0:14:29.14,Main,ken,0000,0000,0000,,Rules?
+Dialogue: 0,0:14:30.44,0:14:32.10,Main,mir,0000,0000,0000,,Exactly.
+Dialogue: 0,0:14:37.45,0:14:42.12,Main,mir,0000,0000,0000,,Now, come here. I'm going to \Nexamine every inch of your bod—
+Dialogue: 0,0:14:47.45,0:14:49.90,Main,pal,0000,0000,0000,,Shou, clean that up please.
+Dialogue: 0,0:14:49.90,0:14:52.38,Main,sho,0000,0000,0000,,Yeah, I know.
+Dialogue: 0,0:14:53.63,0:14:57.74,Main,pal,0000,0000,0000,,Everyone, thank you \Nfor making the long journey here.
+Dialogue: 0,0:14:57.74,0:15:03.02,Main,pal,0000,0000,0000,,I am truly honored to be able to \Nwelcome members of the main Masaki family.
+Dialogue: 0,0:15:03.02,0:15:06.23,Main,pal,0000,0000,0000,,Let me show you to your quarters first.
+Dialogue: 0,0:15:06.23,0:15:08.07,Main,ten,0000,0000,0000,,That'd be great, thanks.
+Dialogue: 0,0:15:14.13,0:15:18.04,Main,mir,0000,0000,0000,,Shou, come on, do mouth to mouth.
+Dialogue: 0,0:15:21.44,0:15:24.25,Main,mir,0000,0000,0000,,Fishy?! Stupid devil fish!
+Dialogue: 0,0:15:24.87,0:15:27.05,Main,mir,0000,0000,0000,,Why are you guys here?
+Dialogue: 0,0:15:27.67,0:15:30.54,Main,mir,0000,0000,0000,,It was supposed to be Shou \Ngiving me deep mouth to mouth.
+Dialogue: 0,0:15:30.54,0:15:31.50,Main,mir,0000,0000,0000,,What?
+Dialogue: 0,0:15:32.30,0:15:35.44,Main,boy,0000,0000,0000,,Sensei, you threw my octopus.
+Dialogue: 0,0:15:35.44,0:15:37.78,Main,mir,0000,0000,0000,,Oh, fine.
+Dialogue: 0,0:15:42.26,0:15:44.31,Main,mir,0000,0000,0000,,There, happy now?!
+Dialogue: 0,0:15:44.71,0:15:46.68,Main,mir,0000,0000,0000,,Shou, where are you?!
+Dialogue: 0,0:15:46.68,0:15:48.98,Main,mir,0000,0000,0000,,Wait for me!
+Dialogue: 0,0:15:50.07,0:15:52.45,Main,boy,0000,0000,0000,,Shou-niichan doesn't have it easy, huh?
+Dialogue: 0,0:15:52.45,0:15:54.08,Main,both,0000,0000,0000,,Yeah...
+Dialogue: 0,0:15:56.08,0:15:59.58,Main,was,0000,0000,0000,,All right, we finished our \Nintroductions and room planning.
+Dialogue: 0,0:15:59.58,0:16:01.57,Main,was,0000,0000,0000,,As I explained beforehand,
+Dialogue: 0,0:16:01.57,0:16:05.05,Main,,0000,0000,0000,,I'd like Palty-dono \Nand the others to train Kenshi.
+Dialogue: 0,0:16:05.05,0:16:05.94,Main,pal,0000,0000,0000,,Right.
+Dialogue: 0,0:16:05.94,0:16:09.58,Main,pal,0000,0000,0000,,You said we should... play with him\Nwhere each of us are most versed?
+Dialogue: 0,0:16:09.84,0:16:10.84,Main,was,0000,0000,0000,,Yeah.
+Dialogue: 0,0:16:11.69,0:16:14.44,Main,ale,0000,0000,0000,,Then, I guess I'll do trap \Nconstruction and hide and seek.
+Dialogue: 0,0:16:14.44,0:16:15.64,Main,apu,0000,0000,0000,,I'll do video games.
+Dialogue: 0,0:16:15.64,0:16:17.75,Main,pal,0000,0000,0000,,Maybe it's tag for me?
+Dialogue: 0,0:16:18.26,0:16:20.06,Main,ale,0000,0000,0000,,Dird shou—
+Dialogue: 0,0:16:20.41,0:16:22.68,Main,pal,0000,0000,0000,,Is something like that okay?
+Dialogue: 0,0:16:22.68,0:16:24.76,Main,was,0000,0000,0000,,That's sufficient.
+Dialogue: 0,0:16:24.76,0:16:28.78,Main,was,0000,0000,0000,,Now, let's fully enjoy this island life!
+Dialogue: 0,0:17:21.12,0:17:24.02,Main,ten,0000,0000,0000,,Somehow, it's just like life back at home.
+Dialogue: 0,0:17:24.02,0:17:26.82,Main,sei,0000,0000,0000,,Tenchi-senpai, how about \Nwe take a longer trip?
+Dialogue: 0,0:17:27.14,0:17:28.20,Main,ten,0000,0000,0000,,A longer trip?
+Dialogue: 0,0:17:28.20,0:17:31.78,Main,sho,0000,0000,0000,,There's a good spot for free dive fishing.
+Dialogue: 0,0:17:36.23,0:17:38.22,Main,jov,0000,0000,0000,,I caught it!
+Dialogue: 0,0:17:42.74,0:17:44.60,Main,mir,0000,0000,0000,,Look what I got!
+Dialogue: 0,0:17:54.91,0:17:56.88,Main,all,0000,0000,0000,,This is amazing!
+Dialogue: 0,0:18:12.99,0:18:15.57,Main,ken,0000,0000,0000,,This is so much fun, Ryo-Ohki-oneechan.
+Dialogue: 0,0:18:17.22,0:18:19.35,Main,ken,0000,0000,0000,,The stars are so pretty.
+Dialogue: 0,0:18:23.22,0:18:25.67,Main,ten,0000,0000,0000,,Time for bed, huh, Kenshi?
+Dialogue: 0,0:18:25.67,0:18:27.18,Main,ken,0000,0000,0000,,Tenchi-oniichan.
+Dialogue: 0,0:18:27.18,0:18:30.57,Main,ten,0000,0000,0000,,Let's head back to our rooms, with everyone.
+Dialogue: 0,0:18:30.57,0:18:31.54,Main,ken,0000,0000,0000,,Yeah.
+Dialogue: 0,0:18:32.81,0:18:33.85,Main,ken,0000,0000,0000,,But...
+Dialogue: 0,0:18:37.23,0:18:39.98,Main,ken,0000,0000,0000,,I want to sleep \Nin Shou-oniichan's thing here.
+Dialogue: 0,0:18:41.91,0:18:45.99,Main,sho,0000,0000,0000,,And done. Here you go, Kenshi-kun.
+Dialogue: 0,0:18:45.99,0:18:47.79,Main,ken,0000,0000,0000,,Yay!
+Dialogue: 0,0:18:51.94,0:18:52.84,Main,sho,0000,0000,0000,,How is it?
+Dialogue: 0,0:18:52.84,0:18:54.03,Main,ken,0000,0000,0000,,Perfect!
+Dialogue: 0,0:18:54.03,0:18:55.88,Main,ken,0000,0000,0000,,Thank you, Shou-oniichan.
+Dialogue: 0,0:18:59.55,0:19:01.98,Main,ten,0000,0000,0000,,Sorry, we even took your tent.
+Dialogue: 0,0:19:01.98,0:19:05.21,Main,sho,0000,0000,0000,,Don't mention it. It's a leftover \None I got from Minamida-san.
+Dialogue: 0,0:19:05.54,0:19:08.73,Main,sho,0000,0000,0000,,And I can understand \NKenshi-kun's desire, too.
+Dialogue: 0,0:19:08.73,0:19:10.90,Main,ten,0000,0000,0000,,Yeah, it does look like fun.
+Dialogue: 0,0:19:10.90,0:19:13.05,Main,sho,0000,0000,0000,,Yes, I was like that, too.
+Dialogue: 0,0:19:41.04,0:19:41.85,Main,ken,0000,0000,0000,,Yup.
+Dialogue: 0,0:19:44.22,0:19:46.10,Main,ken,0000,0000,0000,,Good morning, Tenchi-oniichan.
+Dialogue: 0,0:19:46.28,0:19:47.67,Main,ten,0000,0000,0000,,Good morning, Kenshi.
+Dialogue: 0,0:19:47.67,0:19:50.11,Main,ten,0000,0000,0000,,Should we go look \Nfor some food for breakfast?
+Dialogue: 0,0:19:50.11,0:19:51.10,Main,ken,0000,0000,0000,,Yeah!
+Dialogue: 0,0:20:07.41,0:20:09.46,Main,ken,0000,0000,0000,,Tenchi-oneechan!
+Dialogue: 0,0:20:09.70,0:20:12.27,Main,ken,0000,0000,0000,,It's full of fruit!
+Dialogue: 0,0:20:30.75,0:20:33.45,Main,mih,0000,0000,0000,,Good morning, Tenchi-san and Kenshi-chan.
+Dialogue: 0,0:20:33.46,0:20:34.26,Main,ken,0000,0000,0000,,Morning!
+Dialogue: 0,0:20:34.26,0:20:35.64,Main,ten,0000,0000,0000,,Good morning.
+Dialogue: 0,0:20:35.64,0:20:36.59,Main,ten,0000,0000,0000,,You were fishing?
+Dialogue: 0,0:20:36.59,0:20:37.61,Main,mih,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:37.61,0:20:39.98,Main,dir,0000,0000,0000,,Look, we caught quite a few!
+Dialogue: 0,0:20:40.11,0:20:42.11,Main,dir,0000,0000,0000,,Let's go back and have breakfast!
+Dialogue: 0,0:20:42.11,0:20:43.71,Main,dir,0000,0000,0000,,Food, food!
+Dialogue: 0,0:20:45.28,0:20:47.48,Main,ken,0000,0000,0000,,Okay, let's race home!
+Dialogue: 0,0:20:47.56,0:20:49.59,Main,ten,0000,0000,0000,,We should head back as well.
+Dialogue: 0,0:20:49.59,0:20:50.66,Main,mih,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:52.12,0:20:53.93,Main,jov,0000,0000,0000,,Hey, Kenshi.
+Dialogue: 0,0:20:54.34,0:20:56.97,Main,jov,0000,0000,0000,,You're coming with me \Nafter you're done eating.
+Dialogue: 0,0:20:57.16,0:20:58.21,Main,ken,0000,0000,0000,,Sure.
+Dialogue: 0,0:21:00.51,0:21:02.96,Main,jov,0000,0000,0000,,You're all snot-nosed brats!
+Dialogue: 0,0:21:02.96,0:21:05.58,Main,jov,0000,0000,0000,,Today's the last day of your evil-doing!
+Dialogue: 0,0:21:06.62,0:21:11.65,Main,tak,0000,0000,0000,,Jovia-obachan, don't cause too \Nmuch trouble for Minamida-ojichan.
+Dialogue: 0,0:21:11.66,0:21:13.76,Main,girl,0000,0000,0000,,You're making your daughter cry.
+Dialogue: 0,0:21:13.76,0:21:16.14,Main,jov,0000,0000,0000,,Damn it! Don't call me obachan!
+Dialogue: 0,0:21:16.40,0:21:19.34,Main,jov,0000,0000,0000,,That's it! You're going to pay \Nfor everything today!
+Dialogue: 0,0:21:19.34,0:21:22.40,Main,jov,0000,0000,0000,,I'm going to have you \Nfight my ultimate weapon!
+Dialogue: 0,0:21:22.57,0:21:24.81,Main,boy,0000,0000,0000,,You're the kid who came \Nhere on the boat yesterday.
+Dialogue: 0,0:21:24.81,0:21:27.46,Main,ken,0000,0000,0000,,Yup, I'm Masaki Kenshi! Nice to meet you!
+Dialogue: 0,0:21:27.65,0:21:29.87,Main,tak,0000,0000,0000,,Nice to meet you, I'm Takashi.
+Dialogue: 0,0:21:29.87,0:21:31.06,Main,ama,0000,0000,0000,,I'm Amai!
+Dialogue: 0,0:21:32.84,0:21:34.34,Main,ama,0000,0000,0000,,You can have this shell!
+Dialogue: 0,0:21:34.34,0:21:35.66,Main,,0000,0000,0000,,Thank you!
+Dialogue: 0,0:21:36.13,0:21:37.26,Main,shou,0000,0000,0000,,I'm Shouta!
+Dialogue: 0,0:21:37.26,0:21:38.48,Main,shou,0000,0000,0000,,You want some dried fish?
+Dialogue: 0,0:21:38.48,0:21:39.75,Main,ken,0000,0000,0000,,Thank you!
+Dialogue: 0,0:21:39.84,0:21:42.42,Main,jov,0000,0000,0000,,This isn't the time for this!
+Dialogue: 0,0:21:42.42,0:21:44.13,Main,jov,0000,0000,0000,,Are you going to fight or not?!
+Dialogue: 0,0:21:44.13,0:21:45.19,Main,jov,0000,0000,0000,,If you're too scared,
+Dialogue: 0,0:21:45.19,0:21:47.37,Main,,0000,0000,0000,,I'm willing to consider it \Nif you get on your knees right now
+Dialogue: 0,0:21:47.37,0:21:51.48,Main,jov,0000,0000,0000,,and say: "Beautiful and kind Jovia-oneesama, \Nwe're sorry for all the bad things we did."
+Dialogue: 0,0:21:57.02,0:21:58.85,Main,fuk,0000,0000,0000,,Are you okay, Kenshi?
+Dialogue: 0,0:21:58.85,0:22:02.20,Main,fuk,0000,0000,0000,,When I heard that pervert took you, \NI immediately chased after you.
+Dialogue: 0,0:22:02.20,0:22:04.18,Main,ken,0000,0000,0000,,Yeah, it was nothing.
+Dialogue: 0,0:22:05.19,0:22:09.15,Main,mir,0000,0000,0000,,You little brats shouldn't be so full of \Nyourselves for having defeated Jovia.
+Dialogue: 0,0:22:09.15,0:22:11.65,Main,mir,0000,0000,0000,,Of the big four, she is by far the weakest—
+Dialogue: 0,0:22:13.04,0:22:14.44,Main,mir,0000,0000,0000,,You came chasing after me?!
+Dialogue: 0,0:22:14.44,0:22:16.46,Main,mir,0000,0000,0000,,Catch me!
+Dialogue: 0,0:22:28.04,0:22:32.10,Main,sas,0000,0000,0000,,Kenshi-chan said he's having lunch \Nwith the friends he made on the island.
+Dialogue: 0,0:22:33.29,0:22:37.11,Main,ryo,0000,0000,0000,,He immediately adjusted to them \Nand his wildness completely spiked, eh?
+Dialogue: 0,0:22:37.11,0:22:38.11,Main,sas,0000,0000,0000,,That goes for you, too.
+Dialogue: 0,0:22:38.11,0:22:39.76,Main,ryo,0000,0000,0000,,All according to plan.
+Dialogue: 0,0:22:39.76,0:22:43.11,Main,ryo,0000,0000,0000,,Every single experience from here\Nwill eventually prove useful.
+Dialogue: 0,0:23:22.22,0:23:24.75,Main,ten,0000,0000,0000,,Ryoko, what are you up to?
+Dialogue: 0,0:23:24.98,0:23:26.99,Main,ryo,0000,0000,0000,,I was looking at the stars.
+Dialogue: 0,0:23:26.99,0:23:28.13,Main,ten,0000,0000,0000,,The stars?
+Dialogue: 0,0:23:29.77,0:23:32.81,Main,ten,0000,0000,0000,,The night sky here really is something.
+Dialogue: 0,0:23:33.06,0:23:36.16,Main,ten,0000,0000,0000,,What we see back home \Nis nothing compared to this.
+Dialogue: 0,0:23:36.98,0:23:41.63,Main,ten,0000,0000,0000,,I wonder why the stars you see \Nfrom the surface are so pretty.
+Dialogue: 0,0:23:42.59,0:23:46.82,Main,ryo,0000,0000,0000,,Maybe it's because it's \Na place where people live.
+Dialogue: 0,0:23:46.82,0:23:48.96,Main,ten,0000,0000,0000,,A place where people live, huh?
+Dialogue: 0,0:23:49.35,0:23:52.43,Main,ten,0000,0000,0000,,I guess space is a void.
+Dialogue: 0,0:23:53.37,0:23:57.63,Main,ten,0000,0000,0000,,But you've seen plenty of\Nthese stars up close, right?
+Dialogue: 0,0:23:57.79,0:24:01.64,Main,ryo,0000,0000,0000,,Yeah, but I actually like it here, too.
+Dialogue: 0,0:24:01.64,0:24:04.55,Main,ryo,0000,0000,0000,,Even though I did get \Nsealed away by your grandpa.
+Dialogue: 0,0:24:05.13,0:24:06.87,Main,ryo,0000,0000,0000,,Looking back on that now,
+Dialogue: 0,0:24:06.87,0:24:10.90,Main,,0000,0000,0000,,I realize it was a good opportunity \Nto think about all kinds of things.
+Dialogue: 0,0:24:11.45,0:24:13.92,Main,ten,0000,0000,0000,,It was?
+Dialogue: 0,0:24:14.02,0:24:15.90,Main,ryo,0000,0000,0000,,It did make me mad.
+Dialogue: 0,0:24:16.39,0:24:23.04,Main,ryo,0000,0000,0000,,I might have been locked into\Na small world, but my heart was free.
+Dialogue: 0,0:24:23.38,0:24:29.71,Main,ryo,0000,0000,0000,,When I was Kagato's puppet, \Nmy body was free, but my heart wasn't.
+Dialogue: 0,0:24:30.34,0:24:35.19,Main,ryo,0000,0000,0000,,That small world... of the little shrine, \Nof the Masaki household...
+Dialogue: 0,0:24:35.19,0:24:38.84,Main,ryo,0000,0000,0000,,To me, that was worth so much more.
+Dialogue: 0,0:24:39.35,0:24:42.99,Main,ten,0000,0000,0000,,Do you... still feel that way?
+Dialogue: 0,0:24:46.64,0:24:48.94,Main,ryo,0000,0000,0000,,Good question.
+Dialogue: 0,0:24:49.33,0:24:50.77,Main,ryo,0000,0000,0000,,It's fun.
+Dialogue: 0,0:24:50.77,0:24:56.24,Main,,0000,0000,0000,,Though Ayeka nagging me like my sister-in-law \Nand Washu's touchy-feely stuff are annoying.
+Dialogue: 0,0:24:56.24,0:24:57.49,Main,aye,0000,0000,0000,,What are you talking about?!
+Dialogue: 0,0:24:58.64,0:25:02.00,Main,aye,0000,0000,0000,,That's only because you're so sloppy!
+Dialogue: 0,0:25:02.36,0:25:03.50,Main,ten,0000,0000,0000,,Ayeka-san...
+Dialogue: 0,0:25:05.96,0:25:09.71,Main,ryo,0000,0000,0000,,Well, I think everybody feels the same way.
+Dialogue: 0,0:25:10.65,0:25:11.99,Main,ten,0000,0000,0000,,You guys.
+Dialogue: 0,0:25:25.65,0:25:28.65,Italics,ten,0000,0000,0000,,I was unsure about so many things.
+Dialogue: 0,0:25:29.02,0:25:33.15,Italics,ten,0000,0000,0000,,I'm an Earthling, so I have to \Nadhere to certain customs.
+Dialogue: 0,0:25:33.35,0:25:38.19,Italics,ten,0000,0000,0000,,But I also really, really \Nlove where I am right now.
+Dialogue: 0,0:25:39.02,0:25:41.67,Italics,ten,0000,0000,0000,,I was envious of Seina-kun.
+Dialogue: 0,0:25:42.68,0:25:43.91,Main,ten,0000,0000,0000,,But...
+Dialogue: 0,0:25:50.75,0:25:52.01,Italics,ten,0000,0000,0000,,Can I...
+Dialogue: 0,0:25:53.65,0:25:54.61,Main,ten,0000,0000,0000,,Can I...
+Dialogue: 0,0:25:58.05,0:26:00.26,Main,ten,0000,0000,0000,,make a selfish wish?
+

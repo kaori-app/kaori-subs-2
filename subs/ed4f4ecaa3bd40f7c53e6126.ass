@@ -1,0 +1,86 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.09,0:00:04.92,TopCenter,,0000,0000,0000,,Mr. Osomatsu the Movie Prologue Theater!
+Dialogue: 0,0:00:05.00,0:00:07.64,TopCenter,,0000,0000,0000,,Fifth Matsu\NPromoting\NThe fifth Matsu:
+Dialogue: 0,0:00:07.72,0:00:08.80,BottomCenter,,0000,0000,0000,,"Promoting."
+Dialogue: 0,0:00:10.00,0:00:12.91,BottomCenter,,0000,0000,0000,,Man, this isn't good, Choromatsu.
+Dialogue: 0,0:00:12.99,0:00:15.10,BottomCenter,,0000,0000,0000,,Yeah, definitely not good,\NOsomatsu-niisan.
+Dialogue: 0,0:00:15.18,0:00:19.85,BottomCenter,,0000,0000,0000,,Our movie's in its fifth week.\NI'm sure the crowds have died down by now.
+Dialogue: 0,0:00:19.93,0:00:21.31,BottomCenter,,0000,0000,0000,,Of course they have.
+Dialogue: 0,0:00:21.39,0:00:23.12,BottomCenter,,0000,0000,0000,,We have to somehow keep going, though.
+Dialogue: 0,0:00:23.20,0:00:26.17,BottomCenter,,0000,0000,0000,,Otherwise, we won't hit our box office\Nearnings goal of 80 billion yen.
+Dialogue: 0,0:00:26.25,0:00:28.72,BottomCenter,,0000,0000,0000,,Damn. We're stuck at 20 billion.
+Dialogue: 0,0:00:28.80,0:00:30.15,BottomCenter,,0000,0000,0000,,Yeah, not good.
+Dialogue: 0,0:00:30.47,0:00:32.28,BottomCenter,,0000,0000,0000,,Okay, this calls for promotions!
+Dialogue: 0,0:00:32.36,0:00:34.28,BottomCenter,,0000,0000,0000,,Promotions? What are we going to do?
+Dialogue: 0,0:00:34.36,0:00:36.52,BottomCenter,,0000,0000,0000,,Want to come up with a new sales campaign?
+Dialogue: 0,0:00:36.60,0:00:37.59,BottomCenter,,0000,0000,0000,,You genius, you.
+Dialogue: 0,0:00:37.67,0:00:40.16,BottomCenter,,0000,0000,0000,,That sounds great. What should we do?
+Dialogue: 0,0:00:40.24,0:00:41.83,TopCenter,,0000,0000,0000,,{\c&H00000000&}will be 50 yen for virgins!!{\c}\N{\c&H00000000&}Virgin discount.{\c}
+Dialogue: 0,0:00:41.91,0:00:42.96,BottomCenter,,0000,0000,0000,,You genius, you.
+Dialogue: 0,0:00:43.04,0:00:43.91,BottomCenter,,0000,0000,0000,,I know, right?
+Dialogue: 0,0:00:43.99,0:00:45.01,BottomCenter,,0000,0000,0000,,Total genius!
+Dialogue: 0,0:00:45.09,0:00:47.37,BottomCenter,,0000,0000,0000,,We're pretty kind to virgins.
+Dialogue: 0,0:00:47.45,0:00:50.40,BottomCenter,,0000,0000,0000,,Yeah, because\Nthey're our precious comrades.
+Dialogue: 0,0:00:50.48,0:00:54.41,BottomCenter,,0000,0000,0000,,But giving them a discount is\Ngoing to affect our bottom line.
+Dialogue: 0,0:00:54.49,0:00:56.15,BottomCenter,,0000,0000,0000,,What should we do about that?
+Dialogue: 0,0:00:56.69,0:00:57.82,BottomCenter,,0000,0000,0000,,We could charge young,
+Dialogue: 0,0:00:57.90,0:00:59.60,BottomCenter,,0000,0000,0000,,happy-looking couples even more.
+Dialogue: 0,0:00:59.68,0:01:00.61,BottomCenter,,0000,0000,0000,,You genius, you.
+Dialogue: 0,0:01:00.69,0:01:01.55,BottomCenter,,0000,0000,0000,,I know, right?
+Dialogue: 0,0:01:01.63,0:01:02.63,BottomCenter,,0000,0000,0000,,Total genius!
+Dialogue: 0,0:01:02.71,0:01:06.27,BottomCenter,,0000,0000,0000,,We're pretty harsh on happy-looking\Ncouples around our age.
+Dialogue: 0,0:01:06.35,0:01:07.40,BottomCenter,,0000,0000,0000,,Well, they're our enemies.
+Dialogue: 0,0:01:07.48,0:01:09.29,BottomCenter,,0000,0000,0000,,We need to strike them down\Nwith our iron hammer of rage.
+Dialogue: 0,0:01:09.37,0:01:11.00,BottomCenter,,0000,0000,0000,,What else is there?
+Dialogue: 0,0:01:11.08,0:01:12.55,BottomCenter,,0000,0000,0000,,Hm...
+Dialogue: 0,0:01:12.63,0:01:14.72,BottomCenter,,0000,0000,0000,,We could give out bonus gifts to\Npeople who come see our movie.
+Dialogue: 0,0:01:14.80,0:01:16.22,BottomCenter,,0000,0000,0000,,Bonus gifts? Sounds good.
+Dialogue: 0,0:01:16.30,0:01:19.19,BottomCenter,,0000,0000,0000,,It's common to give people, like,\Nvolume 0 of a manga as a bonus.
+Dialogue: 0,0:01:19.27,0:01:22.00,BottomCenter,,0000,0000,0000,,Oh, yeah. So,\Nwhat are we going to give them?
+Dialogue: 0,0:01:22.08,0:01:24.00,TopCenter,,0000,0000,0000,,{\c&H00000000&}A gift for{\c}\N{\c&H00000000&}everyone who comes{\c}\N{\c&H00000000&}to see the movie!!{\c}
+Dialogue: 0,0:01:24.08,0:01:25.01,BottomCenter,,0000,0000,0000,,You genius, you.
+Dialogue: 0,0:01:25.09,0:01:25.96,BottomCenter,,0000,0000,0000,,I know, right?
+Dialogue: 0,0:01:26.04,0:01:26.95,BottomCenter,,0000,0000,0000,,Total genius!
+Dialogue: 0,0:01:27.03,0:01:28.64,BottomCenter,,0000,0000,0000,,That'd make people the happiest.
+Dialogue: 0,0:01:28.72,0:01:31.72,BottomCenter,,0000,0000,0000,,Yeah, and you can never have enough.
+Dialogue: 0,0:01:31.80,0:01:35.39,BottomCenter,,0000,0000,0000,,Also, why don't we change the main\Nstory of the movie starting this week?
+Dialogue: 0,0:01:35.47,0:01:36.45,BottomCenter,,0000,0000,0000,,Yeah, let's change it.
+Dialogue: 0,0:01:36.53,0:01:40.00,BottomCenter,,0000,0000,0000,,How about we add something on\Nafter the main story's done?
+Dialogue: 0,0:01:40.08,0:01:42.64,BottomCenter,,0000,0000,0000,,Sounds good. I bet the\Naudience would like that.
+Dialogue: 0,0:01:42.72,0:01:44.10,BottomCenter,,0000,0000,0000,,Oh, but you know...
+Dialogue: 0,0:01:44.55,0:01:47.98,BottomCenter,,0000,0000,0000,,It'd cost more money to make another one.
+Dialogue: 0,0:01:48.72,0:01:51.03,BottomCenter,,0000,0000,0000,,I mean, we could just play\Nthe same movie twice.
+Dialogue: 0,0:01:51.11,0:01:51.95,BottomCenter,,0000,0000,0000,,You genius, you.
+Dialogue: 0,0:01:52.03,0:01:53.95,BottomCenter,,0000,0000,0000,,The same movie, but twice!
+Dialogue: 0,0:01:54.03,0:01:55.17,BottomCenter,,0000,0000,0000,,Total genius!
+Dialogue: 0,0:01:58.31,0:02:00.53,BottomCenter,,0000,0000,0000,,Man, we're geniuses!
+Dialogue: 0,0:02:00.61,0:02:04.57,BottomRight,,0000,0000,0000,,To be continued\NNo, but seriously,\Nlet's do the virgin discount.
+Dialogue: 0,0:02:04.65,0:02:06.56,BottomCenter,,0000,0000,0000,,Yeah, for real.
+
