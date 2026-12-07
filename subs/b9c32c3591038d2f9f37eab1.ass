@@ -1,0 +1,1383 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,65,1
+Style: Flashback,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00492E3D,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,65,1
+Style: Episode Title,Open Sans Semibold,81,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,30,30,62,0
+Style: Signs,Arial,68,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,15,15,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 50,0:00:05.80,0:00:09.38,Default,Subaru,0,0,0,,This is bad. This is really bad!
+Dialogue: 50,0:00:09.38,0:00:11.64,Default,Emilia,0,0,0,,Subaru? Did something happen?
+Dialogue: 50,0:00:20.81,0:00:23.27,Default,Subaru,0,0,0,,Oh, I see. This is where they suck you in.
+Dialogue: 50,0:00:23.52,0:00:25.86,Default,Subaru,0,0,0,,No… Run away, now!
+Dialogue: 50,0:00:44.09,0:00:45.42,Default,Subaru,0,0,0,,Nah, not natto.
+Dialogue: 50,0:00:47.76,0:00:48.97,Default,Subaru,0,0,0,,Just wait…
+Dialogue: 50,0:00:49.51,0:00:51.51,Default,Clerk,0,0,0,,That’ll be 363 yen.
+Dialogue: 50,0:00:54.76,0:00:56.81,Default,Subaru,0,0,0,,{\i1}Oh, a ridged 10-yen coin.{\i0}
+Dialogue: 50,0:01:05.57,0:01:06.57,Default,Subaru,0,0,0,,I…
+Dialogue: 50,0:01:07.78,0:01:08.94,Default,Subaru,0,0,0,,will…
+Dialogue: 50,0:01:15.66,0:01:17.37,Default,Subaru,0,0,0,,definitely save you!
+Dialogue: 50,0:01:29.80,0:01:32.88,Default,Subaru,0,0,0,,I guess after spending all day \Nholed up in their room gaming,
+Dialogue: 50,0:01:32.88,0:01:34.97,Default,Subaru,0,0,0,,anyone would start seeing things.
+Dialogue: 50,0:01:56.20,0:01:57.95,Default,Subaru,0,0,0,,What’s going on?
+Dialogue: 50,0:02:03.58,0:02:06.63,Default,Subaru,0,0,0,,This stuff obviously isn’t fake.
+Dialogue: 50,0:02:07.34,0:02:09.05,Default,Subaru,0,0,0,,Wait…
+Dialogue: 50,0:02:12.01,0:02:13.13,Default,Subaru,0,0,0,,Does this mean that…
+Dialogue: 50,0:02:13.13,0:02:19.31,Default,Subaru,0,0,0,,{\fad(0,1360)}Could this be? I’ve been \Nsummoned into a different world?!
+Dialogue: 50,0:02:51.96,0:02:54.17,Default,Subaru,0,0,0,,It’s safe to assume that this is a fantasy world
+Dialogue: 50,0:02:54.17,0:02:57.09,Default,Subaru,0,0,0,,complete with the typical medieval culture.
+Dialogue: 50,0:02:57.84,0:02:59.72,Default,Subaru,0,0,0,,A realm where demihumans are commonplace,
+Dialogue: 50,0:02:59.72,0:03:02.64,Default,Subaru,0,0,0,,and probably stuff like wars \Nand adventures too.
+Dialogue: 50,0:03:02.64,0:03:04.98,Default,Subaru,0,0,0,,And in this world, I’m…
+Dialogue: 50,0:03:04.98,0:03:05.89,Default,Voice,0,0,0,,Hey!
+Dialogue: 50,0:03:06.14,0:03:07.19,Default,Voice,0,0,0,,Watch out!
+Dialogue: 50,0:03:08.23,0:03:11.11,Default,Subaru,0,0,0,,All right! It’s my time to shine!
+Dialogue: 50,0:03:11.11,0:03:14.07,Default,Subaru,0,0,0,,This must be the event \Nwhere I cast my first spell!
+Dialogue: 50,0:03:16.82,0:03:17.61,Default,Knight,0,0,0,,Look out!
+Dialogue: 50,0:03:22.41,0:03:23.87,Default,Voice,0,0,0,,Way to go!
+Dialogue: 50,0:03:25.41,0:03:26.71,Default,Voice,0,0,0,,Well done!
+Dialogue: 50,0:03:27.46,0:03:30.63,Default,Subaru,0,0,0,,I guess I’m not ready to use magic yet.
+Dialogue: 50,0:03:35.17,0:03:36.76,Default,Subaru,0,0,0,,{\i1}I can’t read a thing.{\i0}
+Dialogue: 50,0:03:36.76,0:03:37.80,Default,Kadomon,0,0,0,,Hey, buddy.
+Dialogue: 50,0:03:37.80,0:03:39.51,Default,Kadomon,0,0,0,,Those are some weird clothes.
+Dialogue: 50,0:03:39.51,0:03:40.97,Default,Kadomon,0,0,0,,Are you a traveler?
+Dialogue: 50,0:03:41.68,0:03:42.72,Default,Subaru,0,0,0,,What are these?
+Dialogue: 50,0:03:42.72,0:03:44.39,Default,Kadomon,0,0,0,,They’re appas.
+Dialogue: 50,0:03:44.89,0:03:46.98,Default,Subaru,0,0,0,,{\i1}They understand me, though.{\i0}
+Dialogue: 50,0:03:46.98,0:03:48.27,Default,Subaru,0,0,0,,{\i1}So the question is…{\i0}
+Dialogue: 50,0:03:48.27,0:03:50.69,Default,Kadomon,0,0,0,,Huh? What kind of money is that?
+Dialogue: 50,0:03:50.69,0:03:53.11,Default,Kadomon,0,0,0,,You can’t use that junk in Lugunica.
+Dialogue: 50,0:03:53.11,0:03:55.36,Default,Kadomon,0,0,0,,So that means you’re flat broke?
+Dialogue: 50,0:03:55.36,0:03:56.24,Default,Kadomon,0,0,0,,Scram!
+Dialogue: 50,0:03:56.24,0:03:58.28,Default,Kadomon,0,0,0,,Quit interferin’ with my business!
+Dialogue: 50,0:03:59.24,0:04:00.87,Default,Subaru,0,0,0,,Whatever.
+Dialogue: 50,0:04:01.32,0:04:04.41,Default,Subaru,0,0,0,,{\i1}I’ll just try to gather some information for now.{\i0}
+Dialogue: 50,0:04:13.59,0:04:15.55,Default,Lizard,0,0,0,,This place is for demihumans only.
+Dialogue: 50,0:04:18.84,0:04:21.47,Default,Subaru,0,0,0,,Ow! My… eyes…
+Dialogue: 50,0:04:29.94,0:04:31.56,Default,Subaru,0,0,0,,Isn’t this the wrong script?
+Dialogue: 50,0:04:31.56,0:04:34.11,Default,Subaru,0,0,0,,Wasn’t I summoned into a different world?!
+Dialogue: 50,0:04:34.11,0:04:37.44,Default,Subaru,0,0,0,,Where’d my protagonist status go?!
+Dialogue: 50,0:04:37.44,0:04:38.32,Default,Subaru,0,0,0,,Damn it.
+Dialogue: 50,0:04:46.87,0:04:48.37,Default,Subaru,0,0,0,,My cell phone still works.
+Dialogue: 50,0:04:49.75,0:04:52.42,Default,Subaru,0,0,0,,Not that it’s good for anything!
+Dialogue: 50,0:04:52.42,0:04:55.34,Default,Subaru,0,0,0,,And what kind of low-level starting gear is this?
+Dialogue: 50,0:04:55.34,0:04:57.63,Default,Subaru,0,0,0,,Unless things are a bit more fair,
+Dialogue: 50,0:04:57.63,0:05:00.34,Default,Subaru,0,0,0,,you’ll never satisfy pressure-free \Ngeneration kids like me!
+Dialogue: 50,0:05:00.34,0:05:03.26,Default,Subaru,0,0,0,,I don’t even have an Excalibur or anything!
+Dialogue: 50,0:05:05.72,0:05:10.23,Default,Subaru,0,0,0,,And besides, if I was summoned here, \Nwhere’s the cute girl who summoned me?
+Dialogue: 50,0:05:10.23,0:05:12.52,Default,Subaru,0,0,0,,Did she summon me just to abandon me?
+Dialogue: 50,0:05:12.98,0:05:14.27,Default,Subaru,0,0,0,,Oh, is she finally here?!
+Dialogue: 50,0:05:14.27,0:05:16.77,Default,Subaru,0,0,0,,The cute girl who summoned… me…
+Dialogue: 50,0:05:19.61,0:05:21.74,Default,Kan,0,0,0,,What are you rambling about?
+Dialogue: 50,0:05:21.74,0:05:24.66,Default,Chin,0,0,0,,If you don’t wanna get hurt, \Ncough up whatever you’ve got!
+Dialogue: 50,0:05:24.66,0:05:27.66,Default,Subaru,0,0,0,,Crap, it’s a coercion event…
+Dialogue: 50,0:05:27.66,0:05:29.75,Default,Felt,0,0,0,,Move it, move it!
+Dialogue: 50,0:05:29.75,0:05:31.25,Default,Felt,0,0,0,,All of you!
+Dialogue: 50,0:05:31.25,0:05:33.04,Default,Felt,0,0,0,,Outta my way!
+Dialogue: 50,0:05:33.79,0:05:34.92,Default,Subaru,0,0,0,,Here we go!
+Dialogue: 50,0:05:34.92,0:05:37.92,Default,Subaru,0,0,0,,Is {\i1}that{\i0} the cute girl who summoned me?!
+Dialogue: 50,0:05:40.26,0:05:41.30,Default,Felt,0,0,0,,Summoned?
+Dialogue: 50,0:05:41.30,0:05:43.68,Default,Felt,0,0,0,,I dunno what you’re talkin’ about, but I’m busy!
+Dialogue: 50,0:05:43.68,0:05:46.30,Default,Felt,0,0,0,,Sorry! Live strong!
+Dialogue: 50,0:05:49.22,0:05:50.31,Default,Subaru,0,0,0,,Wait, what?
+Dialogue: 50,0:05:50.31,0:05:51.48,Default,Subaru,0,0,0,,What?!
+Dialogue: 50,0:05:53.56,0:05:57.11,Default,Subaru,0,0,0,,Hey, that didn’t happen to make you \Nchange your minds about this, did it?
+Dialogue: 50,0:05:57.11,0:05:59.28,Default,Ton,0,0,0,,All it did was piss us off more.
+Dialogue: 50,0:05:59.28,0:06:00.61,Default,Subaru,0,0,0,,Yeah, thought so.
+Dialogue: 50,0:06:00.99,0:06:03.03,Default,Subaru,0,0,0,,{\i1}Stay calm, Natsuki Subaru.{\i0}
+Dialogue: 50,0:06:03.03,0:06:04.82,Default,Subaru,0,0,0,,{\i1}Since ancient times, \Nit’s been a rule that anyone{\i0}
+Dialogue: 50,0:06:04.82,0:06:07.58,Default,Subaru,0,0,0,,{\i1}summoned into a different world \Nwill awaken to supernatural powers!{\i0}
+Dialogue: 50,0:06:07.58,0:06:12.25,Default,Subaru,0,0,0,,{\i1}I’ll mow these guys down and use them \Nas stepping stones to my shining future!{\i0}
+Dialogue: 50,0:06:12.25,0:06:14.33,Default,Subaru,0,0,0,,You lumps of EXP!
+Dialogue: 50,0:06:20.42,0:06:22.38,Default,Subaru,0,0,0,,That’s the first time I’ve ever hit someone!
+Dialogue: 50,0:06:22.38,0:06:24.26,Default,Subaru,0,0,0,,I didn’t expect it to hurt {\i1}me{\i0} that much.
+Dialogue: 50,0:06:24.26,0:06:27.43,Default,Subaru,0,0,0,,But this world really is set up \Nso that I’ll be strong!
+Dialogue: 50,0:06:27.93,0:06:31.18,Default,Subaru,0,0,0,,My adrenaline is surging! I’ve got this!
+Dialogue: 50,0:06:32.77,0:06:35.27,Default,Subaru,0,0,0,,I’m sorry! It was all my fault! \NForgive me! Spare me!
+Dialogue: 50,0:06:43.69,0:06:46.57,Default,Kan,0,0,0,,So you wanna be funny, huh?! Die!
+Dialogue: 50,0:06:51.37,0:06:53.75,Default,Chin,0,0,0,,You’re in for a world of pain!
+Dialogue: 50,0:07:01.80,0:07:02.84,Default,Emilia,0,0,0,,That’s enough.
+Dialogue: 50,0:07:16.35,0:07:18.19,Default,Chin,0,0,0,,Who the hell are you?!
+Dialogue: 50,0:07:18.19,0:07:20.11,Default,Emilia,0,0,0,,If you do it now, I’ll let it slide.
+Dialogue: 50,0:07:20.11,0:07:22.94,Default,Emilia,0,0,0,,So kindly return what you stole from me.
+Dialogue: 50,0:07:28.95,0:07:30.32,Default,Ton,0,0,0,,What we stole?
+Dialogue: 50,0:07:30.32,0:07:32.49,Default,Emilia,0,0,0,,Now, please. It’s important to me.
+Dialogue: 50,0:07:32.49,0:07:36.00,Default,Emilia,0,0,0,,If it was anything else, I wouldn’t mind \Ngiving it up, but I can’t let you have that.
+Dialogue: 50,0:07:36.00,0:07:38.29,Default,Emilia,0,0,0,,So be good and hand it over.
+Dialogue: 50,0:07:38.29,0:07:40.71,Default,Ton,0,0,0,,You didn’t come to save this kid?
+Dialogue: 50,0:07:41.25,0:07:42.96,Default,Emilia,0,0,0,,He’s wearing strange clothes.
+Dialogue: 50,0:07:42.96,0:07:46.51,Default,Emilia,0,0,0,,If you asked me if I had any connection to him, then I’d have to say no.
+Dialogue: 50,0:07:47.26,0:07:49.22,Default,Ton,0,0,0,,Then you’ve got no business with us!
+Dialogue: 50,0:07:49.22,0:07:51.72,Default,Ton,0,0,0,,If anyone stole from you, \Nit was that brat who just ran by!
+Dialogue: 50,0:07:51.72,0:07:54.10,Default,Kan,0,0,0,,Yeah! That way! \NShe ran that way!
+Dialogue: 50,0:07:55.85,0:07:57.77,Default,Emilia,0,0,0,,It doesn’t seem like they’re lying.
+Dialogue: 50,0:07:57.77,0:07:58.98,Default,Emilia,0,0,0,,I have to hurry!
+Dialogue: 50,0:08:03.48,0:08:05.69,Default,Emilia,0,0,0,,But regardless of that…
+Dialogue: 50,0:08:06.07,0:08:07.99,Default,Emilia,0,0,0,,This isn’t a situation I can ignore.
+Dialogue: 50,0:08:14.24,0:08:15.66,Default,Subaru,0,0,0,,Magic?
+Dialogue: 50,0:08:15.66,0:08:18.29,Default,Chin,0,0,0,,You little brat…
+Dialogue: 50,0:08:18.29,0:08:21.00,Default,Chin,0,0,0,,I don’t care if you can use \Nmagic or whatever! I’ll kill you!
+Dialogue: 50,0:08:21.00,0:08:23.63,Default,Chin,0,0,0,,You think you can win \Nagainst the both of us?!
+Dialogue: 50,0:08:23.92,0:08:26.96,Default,Emilia,0,0,0,,You’re right. Two against one may be unfair.
+Dialogue: 50,0:08:26.96,0:08:30.26,Default,Puck,0,0,0,,How about we even the odds, then?
+Dialogue: 50,0:08:36.14,0:08:38.39,Default,Ton,0,0,0,,Y-You’re a spirit-arts user?
+Dialogue: 50,0:08:38.39,0:08:41.44,Default,Emilia,0,0,0,,Correct. Back off now and I won’t go after you.
+Dialogue: 50,0:08:41.44,0:08:43.40,Default,Emilia,0,0,0,,Decide quickly. I’m in a hurry.
+Dialogue: 50,0:08:43.40,0:08:44.52,Default,Chin,0,0,0,,You dirty bitch!
+Dialogue: 50,0:08:44.52,0:08:46.53,Default,Chin,0,0,0,,Next time I see you, \NI’ll make you regret this!
+Dialogue: 50,0:08:46.90,0:08:49.82,Default,Puck,0,0,0,,Do anything to her and I’ll haunt \Nyou and your bloodline for eternity.
+Dialogue: 50,0:08:49.82,0:08:52.24,Default,Puck,0,0,0,,But in that case you’d be \Nthe last of your bloodline.
+Dialogue: 50,0:08:57.79,0:08:59.50,Default,Subaru,0,0,0,,You’re a lifesaver. Thanks.
+Dialogue: 50,0:08:59.50,0:09:00.66,Default,Emilia,0,0,0,,Don’t move.
+Dialogue: 50,0:09:06.00,0:09:08.96,Default,Emilia,0,0,0,,See? You averted your eyes because \Nyou have a guilty conscience!
+Dialogue: 50,0:09:08.96,0:09:11.26,Default,Emilia,0,0,0,,Looks like my judgment was spot-on.
+Dialogue: 50,0:09:11.26,0:09:12.68,Default,Puck,0,0,0,,Are you sure?
+Dialogue: 50,0:09:12.68,0:09:15.60,Default,Puck,0,0,0,,I think that’s how any male would’ve reacted.
+Dialogue: 50,0:09:15.60,0:09:17.81,Default,Puck,0,0,0,,I didn’t sense any malice behind it at all.
+Dialogue: 50,0:09:17.81,0:09:19.77,Default,Emilia,0,0,0,,You be quiet, Puck.
+Dialogue: 50,0:09:19.77,0:09:23.31,Default,Emilia,0,0,0,,You know the girl who stole \Nmy insignia, don’t you?
+Dialogue: 50,0:09:23.31,0:09:27.07,Default,Subaru,0,0,0,,Sorry, but I really don’t have the slightest idea.
+Dialogue: 50,0:09:31.36,0:09:33.03,Default,Emilia,0,0,0,,What? Wait, really?
+Dialogue: 50,0:09:33.57,0:09:36.49,Default,Emilia,0,0,0,,Did I really just take a detour for nothing?
+Dialogue: 50,0:09:37.28,0:09:39.91,Default,Subaru,0,0,0,,You should probably hurry after her, little missy.
+Dialogue: 50,0:09:40.45,0:09:41.62,Default,Subaru,0,0,0,,If you want, I could—
+Dialogue: 50,0:09:42.25,0:09:44.79,Default,Puck,0,0,0,,Aww, you shouldn’t have tried to get up.
+Dialogue: 50,0:09:44.79,0:09:45.96,Default,Puck,0,0,0,,What should we do?
+Dialogue: 50,0:09:45.96,0:09:47.17,Default,Emilia,0,0,0,,It’s none of our business.
+Dialogue: 50,0:09:47.17,0:09:49.51,Default,Emilia,0,0,0,,It’s not bad enough to kill him. \NWe’ll just leave him.
+Dialogue: 50,0:09:49.51,0:09:50.26,Default,Puck,0,0,0,,Really?
+Dialogue: 50,0:09:50.26,0:09:50.88,Default,Emilia,0,0,0,,Yes, really.
+Dialogue: 50,0:09:51.26,0:09:53.55,Default,Puck,0,0,0,,You say that, but I bet you’ll still help him.
+Dialogue: 50,0:09:53.55,0:09:54.59,Default,Emilia,0,0,0,,I will not!
+Dialogue: 50,0:09:54.59,0:09:55.93,Default,Puck,0,0,0,,There you go again…
+Dialogue: 50,0:09:55.93,0:09:58.97,Default,Emilia,0,0,0,,Absolutely not! I am {\i1}not{\i0} going to save him!
+Dialogue: 50,0:09:59.68,0:10:02.81,Default,Subaru,0,0,0,,{\i1}She’s super cute even when she’s mad.{\i0}
+Dialogue: 50,0:10:03.39,0:10:05.94,Default,Subaru,0,0,0,,{\i1}That’s a fantasy world for you.{\i0}
+Dialogue: 50,0:10:13.07,0:10:15.74,Default,Subaru,0,0,0,,Is this someone’s lap?
+Dialogue: 50,0:10:15.74,0:10:16.87,Default,Emilia,0,0,0,,You’re awake?
+Dialogue: 50,0:10:16.87,0:10:20.08,Default,Subaru,0,0,0,,I didn’t know cute girls were this hairy.
+Dialogue: 50,0:10:20.08,0:10:21.95,Default,Subaru,0,0,0,,Wait, that can’t be right!
+Dialogue: 50,0:10:24.46,0:10:29.59,Default,Puck,0,0,0,,It’s just a little something we did for you \Nso that you’d be comfortable until you woke up.
+Dialogue: 50,0:10:29.59,0:10:31.76,Default,Subaru,0,0,0,,For now, please stop talking like that.
+Dialogue: 50,0:10:31.76,0:10:34.30,Default,Subaru,0,0,0,,No sane guy confuses a cat for the main heroine!
+Dialogue: 50,0:10:34.30,0:10:38.60,Default,Puck,0,0,0,,Aww, making myself bigger was worth it to see you so happy.
+Dialogue: 50,0:10:38.60,0:10:40.93,Default,Subaru,0,0,0,,I’m not happy!
+Dialogue: 50,0:10:43.56,0:10:45.35,Default,Subaru,0,0,0,,Um, sorry about all this.
+Dialogue: 50,0:10:45.35,0:10:48.27,Default,Subaru,0,0,0,,In the end, you even stayed \Nwith me until I woke up.
+Dialogue: 50,0:10:48.27,0:10:49.57,Default,Emilia,0,0,0,,Don’t get the wrong idea.
+Dialogue: 50,0:10:49.57,0:10:52.40,Default,Emilia,0,0,0,,I only stayed because I needed \Nto ask you a few things.
+Dialogue: 50,0:10:52.78,0:10:57.66,Default,Emilia,0,0,0,,Both healing your wounds and having \NPuck be your pillow until you woke up
+Dialogue: 50,0:10:57.66,0:10:59.12,Default,Emilia,0,0,0,,were done for my own benefit.
+Dialogue: 50,0:10:59.12,0:11:01.16,Default,Emilia,0,0,0,,So I need you to repay me in kind.
+Dialogue: 50,0:11:01.16,0:11:04.75,Default,Subaru,0,0,0,,You’re making a big deal \Nout of such a normal favor.
+Dialogue: 50,0:11:05.00,0:11:06.42,Default,Emilia,0,0,0,,That’s not true.
+Dialogue: 50,0:11:06.42,0:11:09.71,Default,Emilia,0,0,0,,You have some idea \Nwho stole my insignia, right?
+Dialogue: 50,0:11:09.71,0:11:10.92,Default,Subaru,0,0,0,,Insignia?
+Dialogue: 50,0:11:10.92,0:11:14.59,Default,Subaru,0,0,0,,You mean one of those badge things \Nthat shows your allegiance?
+Dialogue: 50,0:11:14.59,0:11:16.68,Default,Emilia,0,0,0,,It has a jewel in the center,
+Dialogue: 50,0:11:17.34,0:11:19.39,Default,Emilia,0,0,0,,and it’s about this big.
+Dialogue: 50,0:11:19.64,0:11:23.14,Default,Subaru,0,0,0,,Sorry, but no matter how many \Ntimes you ask me, I have no idea.
+Dialogue: 50,0:11:23.14,0:11:25.60,Default,Emilia,0,0,0,,I see. Then it can’t be helped.
+Dialogue: 50,0:11:25.60,0:11:29.44,Default,Emilia,0,0,0,,But you gave me the information \Nthat you know nothing
+Dialogue: 50,0:11:29.44,0:11:32.11,Default,Emilia,0,0,0,,in return for healing you, \Nso your debt’s paid off.
+Dialogue: 50,0:11:32.11,0:11:32.86,Default,Subaru,0,0,0,,Huh?
+Dialogue: 50,0:11:32.86,0:11:35.19,Default,Emilia,0,0,0,,Well, I’m in a hurry, so I’m going now.
+Dialogue: 50,0:11:35.19,0:11:36.99,Default,Emilia,0,0,0,,Your wounds should be better now,
+Dialogue: 50,0:11:36.99,0:11:41.16,Default,Emilia,0,0,0,,but next time, don’t do something as dangerous as wandering into a deserted alley alone.
+Dialogue: 50,0:11:41.16,0:11:42.87,Default,Emilia,0,0,0,,And I’m not concerned, I’m just warning you.
+Dialogue: 50,0:11:42.87,0:11:46.87,Default,Emilia,0,0,0,,If that happens to you again, \Nsaving you won’t be of any benefit to me,
+Dialogue: 50,0:11:46.87,0:11:48.58,Default,Emilia,0,0,0,,so don’t expect me to help.
+Dialogue: 50,0:11:50.54,0:11:53.42,Default,Puck,0,0,0,,Sorry. She’s so insincere.
+Dialogue: 50,0:11:53.42,0:11:55.30,Default,Puck,0,0,0,,Don’t take it the wrong way.
+Dialogue: 50,0:11:59.84,0:12:01.97,Default,Subaru,0,0,0,,Insincere?
+Dialogue: 50,0:12:01.97,0:12:04.10,Default,Subaru,0,0,0,,That’s an understatement.
+Dialogue: 50,0:12:04.10,0:12:06.64,Default,Subaru,0,0,0,,She’s in such a hurry to find \Nwhat was stolen from her,
+Dialogue: 50,0:12:06.64,0:12:08.52,Default,Subaru,0,0,0,,yet she stopped to help me.
+Dialogue: 50,0:12:08.52,0:12:11.98,Default,Subaru,0,0,0,,And she even came up with that lame \Nexcuse so I didn’t feel like I owed her.
+Dialogue: 50,0:12:11.98,0:12:14.23,Default,Subaru,0,0,0,,All for a total stranger.
+Dialogue: 50,0:12:14.23,0:12:15.82,Default,Subaru,0,0,0,,Anyone who lives like that…
+Dialogue: 50,0:12:19.41,0:12:21.82,Default,Subaru,0,0,0,,is gonna end up wasting their whole life!
+Dialogue: 50,0:12:23.12,0:12:24.87,Default,Subaru,0,0,0,,Hey! Wait up!
+Dialogue: 50,0:12:26.83,0:12:31.33,Default,Emilia,0,0,0,,What? Just so you know, I can only \Nspend a little more time with you.
+Dialogue: 50,0:12:31.33,0:12:33.13,Default,Subaru,0,0,0,,I think you’re being a little lenient…
+Dialogue: 50,0:12:33.13,0:12:35.34,Default,Subaru,0,0,0,,Forget that. You lost \Nsomething important, right?
+Dialogue: 50,0:12:35.34,0:12:37.01,Default,Subaru,0,0,0,,Let me help you.
+Dialogue: 50,0:12:37.01,0:12:38.76,Default,Emilia,0,0,0,,But you said you don’t know anything—
+Dialogue: 50,0:12:38.76,0:12:40.63,Default,Subaru,0,0,0,,I remember her face at the very least!
+Dialogue: 50,0:12:40.63,0:12:41.97,Default,Subaru,0,0,0,,I’ll know if I see her again!
+Dialogue: 50,0:12:45.97,0:12:47.73,Default,Emilia,0,0,0,,What a strange person.
+Dialogue: 50,0:12:47.73,0:12:49.98,Default,Emilia,0,0,0,,Just so you know, \NI can’t do anything to thank you.
+Dialogue: 50,0:12:49.98,0:12:51.73,Default,Subaru,0,0,0,,I don’t need you to.
+Dialogue: 50,0:12:51.73,0:12:54.73,Default,Subaru,0,0,0,,I want to thank you, that’s why I want to help.
+Dialogue: 50,0:12:54.73,0:12:56.82,Default,Emilia,0,0,0,,I didn’t do anything to earn your thanks.
+Dialogue: 50,0:12:56.82,0:13:00.61,Default,Emilia,0,0,0,,I told you that you’ve already paid me back for healing your wounds.
+Dialogue: 50,0:13:01.16,0:13:02.28,Default,Subaru,0,0,0,,In that case…
+Dialogue: 50,0:13:02.70,0:13:05.08,Default,Subaru,0,0,0,,I’m going to help you for my own sake.
+Dialogue: 50,0:13:05.08,0:13:07.75,Default,Subaru,0,0,0,,My objective is… Let’s see…
+Dialogue: 50,0:13:07.75,0:13:10.41,Default,Subaru,0,0,0,,Yeah! One good deed per day!
+Dialogue: 50,0:13:13.75,0:13:17.09,Default,Puck,0,0,0,,I don’t sense any malice. \NI think you should accept his offer.
+Dialogue: 50,0:13:17.71,0:13:20.67,Default,Puck,0,0,0,,The more shields between yourself \Nand ruffians, the better, after all.
+Dialogue: 50,0:13:20.67,0:13:23.26,Default,Subaru,0,0,0,,That’s the kind of role you \Nwant me around for?!
+Dialogue: 50,0:13:23.26,0:13:24.35,Default,Emilia,0,0,0,,I mean it, though.
+Dialogue: 50,0:13:24.35,0:13:26.18,Default,Emilia,0,0,0,,I can’t do anything to thank you.
+Dialogue: 50,0:13:26.18,0:13:29.22,Default,Subaru,0,0,0,,No problem. Just leave it to me!
+Dialogue: 50,0:13:45.53,0:13:50.62,Default,Subaru,0,0,0,,I talked big, but isn’t this city \Ntoo huge to find one little thing in?
+Dialogue: 50,0:13:50.87,0:13:52.96,Default,Emilia,0,0,0,,It’s the capital of Lugunica, after all.
+Dialogue: 50,0:13:52.96,0:13:55.75,Default,Emilia,0,0,0,,You didn’t even know that, um…
+Dialogue: 50,0:13:55.75,0:13:58.92,Default,Puck,0,0,0,,That’s right. We haven’t exchanged names yet.
+Dialogue: 50,0:13:58.92,0:14:00.38,Default,Puck,0,0,0,,Should we all introduce ourselves?
+Dialogue: 50,0:14:00.38,0:14:02.05,Default,Subaru,0,0,0,,Oh, yeah, you’re right.
+Dialogue: 50,0:14:02.05,0:14:04.59,Default,Subaru,0,0,0,,I’ll go ahead and introduce myself first, then.
+Dialogue: 50,0:14:05.43,0:14:07.64,Default,Subaru,0,0,0,,My name is Natsuki Subaru.
+Dialogue: 50,0:14:07.64,0:14:10.56,Default,Subaru,0,0,0,,Not only am I clueless, \NI’m also broke beyond compare!
+Dialogue: 50,0:14:10.56,0:14:11.43,Default,Subaru,0,0,0,,Nice to meet ya!
+Dialogue: 50,0:14:11.43,0:14:14.31,Default,Puck,0,0,0,,When that’s all you say, \Nyou really do sound hopeless.
+Dialogue: 50,0:14:15.06,0:14:19.48,Default,Puck,0,0,0,,And I’m Puck! Nice to meet you!
+Dialogue: 50,0:14:20.36,0:14:24.45,Default,Emilia,0,0,0,,It’s very unusual to see someone \Ninteract with a spirit so casually.
+Dialogue: 50,0:14:24.45,0:14:26.03,Default,Emilia,0,0,0,,Where are you from?
+Dialogue: 50,0:14:26.03,0:14:29.95,Default,Subaru,0,0,0,,Well, if I were following the premise, \Nit would be a small island nation to the east.
+Dialogue: 50,0:14:29.95,0:14:34.08,Default,Emilia,0,0,0,,Lugunica is the easternmost \Nnation on our continental map, so…
+Dialogue: 50,0:14:34.08,0:14:36.04,Default,Emilia,0,0,0,,There’s no nation east of here.
+Dialogue: 50,0:14:36.04,0:14:37.25,Default,Subaru,0,0,0,,Wait, for real?
+Dialogue: 50,0:14:37.25,0:14:38.71,Default,Subaru,0,0,0,,There’s nothing east of here?
+Dialogue: 50,0:14:38.71,0:14:42.84,Default,Emilia,0,0,0,,Right now, you have no idea where \Nyou are, you have no money,
+Dialogue: 50,0:14:42.84,0:14:45.59,Default,Emilia,0,0,0,,you can’t read, and you \Nhave no one you can rely on.
+Dialogue: 50,0:14:45.59,0:14:49.85,Default,Emilia,0,0,0,,You might be in an even more \Nprecarious position than me, um…
+Dialogue: 50,0:14:49.85,0:14:51.18,Default,Emilia,0,0,0,,Subaru, was it?
+Dialogue: 50,0:14:53.06,0:14:54.77,Default,Subaru,0,0,0,,Yes, that’s my name.
+Dialogue: 50,0:14:55.27,0:14:58.56,Default,Puck,0,0,0,,You know, now that I take a closer look, \Nyou’re pretty well-built.
+Dialogue: 50,0:14:58.56,0:15:00.65,Default,Subaru,0,0,0,,I {\i1}do{\i0} work out every day.
+Dialogue: 50,0:15:00.65,0:15:05.15,Default,Subaru,0,0,0,,When you’re a shut-in who’s gotta guard \Nhis house, that’s the least you can do.
+Dialogue: 50,0:15:05.15,0:15:08.16,Default,Emilia,0,0,0,,I’m not sure I understand what a “shut-in” is,
+Dialogue: 50,0:15:08.16,0:15:10.45,Default,Emilia,0,0,0,,but Subaru, you’re from \Na respectable family, right?
+Dialogue: 50,0:15:11.24,0:15:12.41,Default,Subaru,0,0,0,,H-Hey—
+Dialogue: 50,0:15:12.41,0:15:15.12,Default,Emilia,0,0,0,,It shows in your fingers, too. \NThey’re very pretty.
+Dialogue: 50,0:15:15.12,0:15:17.46,Default,Emilia,0,0,0,,They’re evidence that you don’t \Nlive like a peasant at all.
+Dialogue: 50,0:15:17.92,0:15:21.17,Default,Emilia,0,0,0,,And your muscles don’t look like \Nthe kind you gain from working.
+Dialogue: 50,0:15:22.30,0:15:25.26,Default,Subaru,0,0,0,,Uh, come to think of it, \NI know your pet cat’s name now,
+Dialogue: 50,0:15:25.26,0:15:27.13,Default,Subaru,0,0,0,,but I haven’t heard yours yet.
+Dialogue: 50,0:15:27.13,0:15:28.09,Default,Emilia,0,0,0,,My name?
+Dialogue: 50,0:15:28.09,0:15:29.18,Default,Subaru,0,0,0,,Yeah.
+Dialogue: 50,0:15:29.85,0:15:31.10,Default,Emilia,0,0,0,,I’m…
+Dialogue: 50,0:15:33.35,0:15:34.35,Default,Emilia,0,0,0,,Satella.
+Dialogue: 50,0:15:35.31,0:15:36.64,Default,Emilia,0,0,0,,I have no family name.
+Dialogue: 50,0:15:36.64,0:15:38.94,Default,Emilia,0,0,0,,Satella. You can just call me that.
+Dialogue: 50,0:15:39.35,0:15:40.94,Default,Subaru,0,0,0,,I see.
+Dialogue: 50,0:15:40.94,0:15:42.23,Default,Subaru,0,0,0,,Satella, huh?
+Dialogue: 50,0:15:43.36,0:15:44.61,Default,Subaru,0,0,0,,That’s a nice name.
+Dialogue: 50,0:15:49.07,0:15:50.66,Default,Puck,0,0,0,,You have terrible taste.
+Dialogue: 50,0:15:52.33,0:15:55.54,Default,Subaru,0,0,0,,Okay, time to get back to asking around!
+Dialogue: 50,0:15:57.41,0:15:58.50,Default,Emilia,0,0,0,,Hey, Subaru…
+Dialogue: 50,0:15:59.25,0:16:01.79,Default,Emilia,0,0,0,,Don’t you get the feeling that she’s lost?
+Dialogue: 50,0:16:06.26,0:16:08.43,Default,Subaru,0,0,0,,I mean, yeah, but what about our questioning?
+Dialogue: 50,0:16:08.43,0:16:11.72,Default,Emilia,0,0,0,,That’s important too, but if she’s lost, \Nwe have to do something.
+Dialogue: 50,0:16:14.77,0:16:17.10,Default,Subaru,0,0,0,,I’m in no place to talk after you saved me,
+Dialogue: 50,0:16:17.10,0:16:20.06,Default,Subaru,0,0,0,,but do you understand the position we’re in?
+Dialogue: 50,0:16:20.06,0:16:20.98,Default,Emilia,0,0,0,,But…
+Dialogue: 50,0:16:22.06,0:16:23.61,Default,Emilia,0,0,0,,That girl is crying right now!
+Dialogue: 50,0:16:23.61,0:16:25.36,Default,Emilia,0,0,0,,Isn’t that right, Subaru?
+Dialogue: 50,0:16:26.65,0:16:29.03,Default,Emilia,0,0,0,,If you can’t do this with me, that’s fine.
+Dialogue: 50,0:16:29.03,0:16:31.03,Default,Emilia,0,0,0,,Thanks for all your help until now, Subaru.
+Dialogue: 50,0:16:31.45,0:16:33.45,Default,Emilia,0,0,0,,I’ll handle it on my own from here on out.
+Dialogue: 50,0:16:33.45,0:16:35.79,Default,Emilia,0,0,0,,{\i1}After{\i0} I help that little girl.
+Dialogue: 50,0:16:41.17,0:16:43.75,Default,Emilia,0,0,0,,I’m sorry I’m not who you were looking for.
+Dialogue: 50,0:16:43.75,0:16:45.42,Default,Emilia,0,0,0,,Hey, what’s the matter?
+Dialogue: 50,0:16:45.42,0:16:47.92,Default,Emilia,0,0,0,,Aren’t your mom and dad with you?
+Dialogue: 50,0:16:52.55,0:16:55.26,Default,Emilia,0,0,0,,H-Hey… Don’t cry.
+Dialogue: 50,0:16:55.26,0:16:57.85,Default,Emilia,0,0,0,,I won’t do anything to you, okay?
+Dialogue: 50,0:16:57.85,0:17:02.06,Default,Subaru,0,0,0,,What I have here is one ridged 10-yen coin.
+Dialogue: 50,0:17:02.73,0:17:06.15,Default,Subaru,0,0,0,,I will now clutch it tightly in my hand.
+Dialogue: 50,0:17:06.15,0:17:08.69,Default,Subaru,0,0,0,,One, two, three, and…
+Dialogue: 50,0:17:08.69,0:17:10.57,Default,Subaru,0,0,0,,Wow, imagine that!
+Dialogue: 50,0:17:15.12,0:17:18.83,Default,Subaru,0,0,0,,Now let’s see where that coin was hiding.
+Dialogue: 50,0:17:21.67,0:17:23.17,Default,Subaru,0,0,0,,You can keep it.
+Dialogue: 50,0:17:23.17,0:17:25.25,Default,Subaru,0,0,0,,It’s rare, so don’t lose it.
+Dialogue: 50,0:17:28.13,0:17:29.38,Default,Girl,0,0,0,,Thank you!
+Dialogue: 50,0:17:30.13,0:17:33.01,Default,Subaru,0,0,0,,I see. You got separated from your mom, huh?
+Dialogue: 50,0:17:33.01,0:17:34.80,Default,Subaru,0,0,0,,Hey, it’ll be fine.
+Dialogue: 50,0:17:35.51,0:17:37.89,Default,Subaru,0,0,0,,Just leave it to the two of us.
+Dialogue: 50,0:17:37.89,0:17:40.18,Default,Subaru,0,0,0,,We’ll find her for you in no time.
+Dialogue: 50,0:17:41.60,0:17:43.02,Default,Subaru,0,0,0,,When we do this,
+Dialogue: 50,0:17:43.10,0:17:47.90,Default,Subaru,0,0,0,,{\fad(525,0)\3c&HFFFFFF&\4c&HFFFFFF&\t(0,525,1,\3c&H000000&\4c&H000000&)}people who don’t know us probably think we’re a young family of three, huh?
+Dialogue: 50,0:17:47.90,0:17:48.69,Default,Subaru,0,0,0,,How embarrassing.
+Dialogue: 50,0:17:48.69,0:17:52.65,Default,Emilia,0,0,0,,{\fad(0,726)\t(3234,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}At the very best, I can only \Nsee you as her older brother.
+Dialogue: 50,0:17:52.65,0:17:54.99,Default,Subaru,0,0,0,,What makes you think \NI’m so much younger than you?!
+Dialogue: 50,0:17:54.99,0:17:57.37,Default,Girl,0,0,0,,Oh, mommy!
+Dialogue: 50,0:17:59.37,0:18:00.83,Default,Girl,0,0,0,,Mommy!
+Dialogue: 50,0:18:01.33,0:18:03.08,Default,Subaru,0,0,0,,Looks like she found her.
+Dialogue: 50,0:18:03.08,0:18:05.04,Default,Emilia,0,0,0,,Yeah. I’m glad.
+Dialogue: 50,0:18:05.96,0:18:07.00,Default,Subaru,0,0,0,,So…
+Dialogue: 50,0:18:07.29,0:18:09.92,Default,Subaru,0,0,0,,I think we just wasted a bunch of time,
+Dialogue: 50,0:18:09.92,0:18:14.34,Default,Subaru,0,0,0,,but what benefit will you \Ninsist we got out of this?
+Dialogue: 50,0:18:14.34,0:18:19.18,Default,Emilia,0,0,0,,That’s easy. Now we can continue \Nour search with our minds at ease, right?
+Dialogue: 50,0:18:19.64,0:18:22.31,Default,Emilia,0,0,0,,Anyway, why did you help me?
+Dialogue: 50,0:18:22.31,0:18:23.69,Default,Emilia,0,0,0,,You were against the idea.
+Dialogue: 50,0:18:23.89,0:18:25.94,Default,Subaru,0,0,0,,I could say I just wanted to \Nshow off my magic trick,
+Dialogue: 50,0:18:25.94,0:18:27.52,Default,Subaru,0,0,0,,but that’d be a lie.
+Dialogue: 50,0:18:27.52,0:18:31.82,Default,Subaru,0,0,0,,Remember? I’m helping you find your \Ninsignia as my good deed of the day.
+Dialogue: 50,0:18:31.82,0:18:35.82,Default,Emilia,0,0,0,,But since you helped that little girl, \Nisn’t your one good deed over with?
+Dialogue: 50,0:18:35.82,0:18:37.99,Default,Subaru,0,0,0,,There’s no holes in that comeback!
+Dialogue: 50,0:18:37.99,0:18:40.99,Default,Subaru,0,0,0,,But come on, it doesn’t hurt to do more than \None nice thing in a day, right?
+Dialogue: 50,0:18:40.99,0:18:42.62,Default,Subaru,0,0,0,,I just got tomorrow’s quota{portion} out of the way.
+Dialogue: 50,0:18:42.62,0:18:45.67,Default,Subaru,0,0,0,,My plan is to get a week’s worth \Nof good deeds taken care of early!
+Dialogue: 50,0:18:46.46,0:18:49.75,Default,Emilia,0,0,0,,Subaru, you’re the type that basically \Nwastes your whole life, aren’t you?
+Dialogue: 50,0:18:49.75,0:18:53.30,Default,Subaru,0,0,0,,You’re the last person I want to hear that from.
+Dialogue: 50,0:18:53.30,0:18:54.88,Default,Emilia,0,0,0,,You’re not a bad kid, though.
+Dialogue: 50,0:18:54.88,0:18:57.47,Default,Subaru,0,0,0,,Why are you treating me like \NI’m younger than you again?
+Dialogue: 50,0:18:57.47,0:18:59.89,Default,Subaru,0,0,0,,I doubt there’s too many years between us.
+Dialogue: 50,0:19:00.26,0:19:02.93,Default,Emilia,0,0,0,,I don’t think you’ll get anywhere guessing that.
+Dialogue: 50,0:19:03.64,0:19:05.89,Default,Emilia,0,0,0,,I’m a half-elf.
+Dialogue: 50,0:19:10.90,0:19:12.90,Default,Subaru,0,0,0,,Now I get it.
+Dialogue: 50,0:19:13.40,0:19:16.32,Default,Subaru,0,0,0,,No wonder I thought you were so cute!
+Dialogue: 50,0:19:16.32,0:19:19.07,Default,Subaru,0,0,0,,It’s a given that Elves are always beautiful, right?
+Dialogue: 50,0:19:21.41,0:19:22.33,Default,Subaru,0,0,0,,What’s wrong?
+Dialogue: 50,0:19:22.33,0:19:23.83,Default,Emilia,0,0,0,,Didn’t you hear me?
+Dialogue: 50,0:19:23.83,0:19:26.37,Default,Emilia,0,0,0,,I said I’m a half-elf.
+Dialogue: 50,0:19:26.37,0:19:27.42,Default,Subaru,0,0,0,,Yeah, I heard you.
+Dialogue: 50,0:19:37.47,0:19:39.05,Default,Subaru,0,0,0,,What’d you do that for?
+Dialogue: 50,0:19:39.05,0:19:42.35,Default,Puck,0,0,0,,I just had to do something about \Nthis unbearable tingle I’m feeling!
+Dialogue: 50,0:19:42.35,0:19:45.60,Default,Subaru,0,0,0,,I can’t accept being hit for a reason like that.
+Dialogue: 50,0:19:45.60,0:19:46.94,Default,Subaru,0,0,0,,But I’ll forgive you because you’re so soft.
+Dialogue: 50,0:19:46.94,0:19:49.60,Default,Puck,0,0,0,,I didn’t hit you out of anger or anything.
+Dialogue: 50,0:19:49.60,0:19:51.23,Default,Puck,0,0,0,,The opposite, in fact.
+Dialogue: 50,0:19:51.82,0:19:54.03,Default,Emilia,0,0,0,,Subaru, you’re such a dunderhead!
+Dialogue: 50,0:19:54.03,0:19:55.40,Default,Subaru,0,0,0,,Dunderhead?
+Dialogue: 50,0:19:55.40,0:19:56.70,Default,Subaru,0,0,0,,Who says that nowadays?
+Dialogue: 50,0:19:56.70,0:19:58.91,Default,Subaru,0,0,0,,And why am I being insulted?
+Dialogue: 50,0:19:58.91,0:20:00.53,Default,Emilia,0,0,0,,Hmph! Whatever!
+Dialogue: 50,0:20:00.53,0:20:03.74,Default,Emilia,0,0,0,,More importantly, we have to \Nget back to the search.
+Dialogue: 50,0:20:05.00,0:20:06.41,Default,Subaru,0,0,0,,Hey, hang on!
+Dialogue: 50,0:20:06.41,0:20:09.29,Default,Subaru,0,0,0,,Running around aimlessly never ends well.
+Dialogue: 50,0:20:09.29,0:20:10.88,Default,Subaru,0,0,0,,There’s a basic rule of searches.
+Dialogue: 50,0:20:10.88,0:20:12.21,Default,Emilia,0,0,0,,A basic rule of searches?
+Dialogue: 50,0:20:12.21,0:20:14.50,Default,Subaru,0,0,0,,Yep. You revisit the crime \Nscene a hundred times.
+Dialogue: 50,0:20:14.50,0:20:16.38,Default,Subaru,0,0,0,,Where was your insignia stolen?
+Dialogue: 50,0:20:16.55,0:20:20.01,Default,Subaru,0,0,0,,So you see, it seems the crime \Nhappened right around here,
+Dialogue: 50,0:20:20.01,0:20:23.60,Default,Subaru,0,0,0,,so I came back to this fruit stand \Nafter valiantly telling her to leave it all to me.
+Dialogue: 50,0:20:23.60,0:20:24.51,Default,Kadomon,0,0,0,,What’s this?
+Dialogue: 50,0:20:24.51,0:20:27.10,Default,Kadomon,0,0,0,,I thought I had a customer, \Nbut it’s just you again, broke kid.
+Dialogue: 50,0:20:27.43,0:20:29.39,Default,Subaru,0,0,0,,I’d watch my tone if I were you.
+Dialogue: 50,0:20:29.39,0:20:32.15,Default,Subaru,0,0,0,,Notice anything different from last time?
+Dialogue: 50,0:20:32.15,0:20:33.40,Default,Kadomon,0,0,0,,What?
+Dialogue: 50,0:20:33.40,0:20:35.23,Default,Subaru,0,0,0,,Look who I brought with me!
+Dialogue: 50,0:20:35.23,0:20:37.82,Default,Subaru,0,0,0,,I brought someone who just \Nmight become a regular!
+Dialogue: 50,0:20:38.57,0:20:40.28,Default,Emilia,0,0,0,,Um, Subaru…
+Dialogue: 50,0:20:40.28,0:20:42.45,Default,Emilia,0,0,0,,You seem to have some \Nweird expectations of me,
+Dialogue: 50,0:20:42.74,0:20:44.99,Default,Emilia,0,0,0,,but I don’t have any money either.
+Dialogue: 50,0:20:44.99,0:20:47.16,Default,Subaru,0,0,0,,Huh?! Seriously?
+Dialogue: 50,0:20:47.16,0:20:50.02,Default,Kadomon,0,0,0,,So, now that I’ve got two \Nbroke people instead of one,
+Dialogue: 50,0:20:50.02,0:20:52.67,Default,Kadomon,0,0,0,,what did you want to say to me, bud?
+Dialogue: 50,0:20:52.67,0:20:55.09,Default,Subaru,0,0,0,,We’re actually looking for someone,
+Dialogue: 50,0:20:55.09,0:20:57.67,Default,Subaru,0,0,0,,and we were hoping you could \Nanswer a few questions…
+Dialogue: 50,0:20:57.67,0:21:01.05,Default,Kadomon,0,0,0,,It’s called sarcasm! \NI have no time for dirt-poor losers!
+Dialogue: 50,0:21:01.05,0:21:02.55,Default,Kadomon,0,0,0,,Get outta here!
+Dialogue: 50,0:21:02.55,0:21:03.85,Default,Girl,0,0,0,,Mister!
+Dialogue: 50,0:21:04.68,0:21:06.43,Default,Mom,0,0,0,,Thanks for your help earlier.
+Dialogue: 50,0:21:06.43,0:21:08.39,Default,Subaru,0,0,0,,What brings you here again?
+Dialogue: 50,0:21:08.39,0:21:11.56,Default,Mom,0,0,0,,It’s my husband’s shop, \Nso we were just stopping by.
+Dialogue: 50,0:21:12.56,0:21:13.40,Default,Subaru,0,0,0,,Husband?
+Dialogue: 50,0:21:18.19,0:21:20.28,Default,Kadomon,0,0,0,,Hey, attagirl.
+Dialogue: 50,0:21:20.78,0:21:24.66,Default,Kadomon,0,0,0,,Wait, you know these broke losers?
+Dialogue: 50,0:21:24.66,0:21:27.95,Default,Mom,0,0,0,,Our little girl got lost \Nand they helped her find me.
+Dialogue: 50,0:21:30.21,0:21:32.21,Default,Girl,0,0,0,,Pretty lady, here!
+Dialogue: 50,0:21:34.79,0:21:36.55,Default,Mom,0,0,0,,Please accept it.
+Dialogue: 50,0:21:36.55,0:21:39.76,Default,Mom,0,0,0,,She’s trying to thank you in her own way.
+Dialogue: 50,0:21:42.43,0:21:43.97,Default,Emilia,0,0,0,,Thank you.
+Dialogue: 50,0:21:51.94,0:21:53.81,Default,Kadomon,0,0,0,,Sorry about that.
+Dialogue: 50,0:21:53.81,0:21:56.57,Default,Kadomon,0,0,0,,You helped my daughter, so as thanks,
+Dialogue: 50,0:21:56.57,0:21:57.94,Default,Kadomon,0,0,0,,you can ask me anything.
+Dialogue: 50,0:22:01.03,0:22:02.15,Default,Emilia,0,0,0,,There, you see?
+Dialogue: 50,0:22:02.15,0:22:05.82,Default,Emilia,0,0,0,,It came back around \Nand worked in our favor!
+Dialogue: 50,0:22:23.01,0:22:24.76,Default,Subaru,0,0,0,,The air, the atmosphere,
+Dialogue: 50,0:22:24.76,0:22:27.97,Default,Subaru,0,0,0,,and most likely the attitudes of the people living here are awful.
+Dialogue: 50,0:22:27.97,0:22:30.14,Default,Subaru,0,0,0,,Is she really here?
+Dialogue: 50,0:22:30.72,0:22:33.44,Flashback,Kadomon,0,0,0,,It might be that Felt girl.
+Dialogue: 50,0:22:33.44,0:22:35.60,Flashback,Kadomon,0,0,0,,You said a nimble little blond girl, right?
+Dialogue: 50,0:22:36.02,0:22:37.61,Flashback,Kadomon,0,0,0,,She’s well-known in the slums.
+Dialogue: 50,0:22:37.61,0:22:40.28,Flashback,Kadomon,0,0,0,,{\fad(0,525)\t(2145,0,1,\3c&HFFFFFF&\4c&HFFFFFF&)}Dunno where she lives, though.
+Dialogue: 50,0:22:40.94,0:22:43.24,Default,Emilia,0,0,0,,Maybe someone will tell us if we ask.
+Dialogue: 50,0:22:43.24,0:22:48.16,Default,Puck,0,0,0,,No one wants to sell out one of their own, \Nso I don’t think that would work.
+Dialogue: 50,0:22:48.16,0:22:50.49,Default,Subaru,0,0,0,,Maybe we should come back later.
+Dialogue: 50,0:22:50.49,0:22:54.08,Default,Puck,0,0,0,,Whether you stay or leave, \Nyou should decide quickly.
+Dialogue: 50,0:22:54.08,0:22:56.17,Default,Puck,0,0,0,,I’m almost out of time.
+Dialogue: 50,0:22:56.17,0:22:57.92,Default,Subaru,0,0,0,,Out of time? What’s that mean?
+Dialogue: 50,0:22:57.92,0:23:01.00,Default,Puck,0,0,0,,As cute as I look, I’m still a spirit.
+Dialogue: 50,0:23:01.55,0:23:05.18,Default,Puck,0,0,0,,It takes a lot of mana just to \Nmaintain this physical form outside.
+Dialogue: 50,0:23:05.18,0:23:07.76,Default,Puck,0,0,0,,So at night, I return to the crystal \NI was summoned from,
+Dialogue: 50,0:23:07.76,0:23:10.81,Default,Puck,0,0,0,,and prepare for the emergence of the sun.
+Dialogue: 50,0:23:11.43,0:23:14.94,Default,Puck,0,0,0,,I usually try to keep myself here \Nfrom about nine to five.
+Dialogue: 50,0:23:14.94,0:23:17.52,Default,Subaru,0,0,0,,Nine to five? You sound like a civil servant.
+Dialogue: 50,0:23:17.52,0:23:20.73,Default,Subaru,0,0,0,,Employment terms for spirits \Nare harsher than I thought.
+Dialogue: 50,0:23:20.73,0:23:22.48,Default,Emilia,0,0,0,,We’ll be fine without Puck.
+Dialogue: 50,0:23:22.48,0:23:23.94,Default,Emilia,0,0,0,,We have to keep going.
+Dialogue: 50,0:23:23.94,0:23:25.15,Default,Puck,0,0,0,,I thought you’d say that.
+Dialogue: 50,0:23:25.15,0:23:27.86,Default,Puck,0,0,0,,But sorry. I’m at my limit.
+Dialogue: 50,0:23:28.49,0:23:30.78,Default,Subaru,0,0,0,,It almost looks like he’s dying.
+Dialogue: 50,0:23:30.99,0:23:33.12,Default,Emilia,0,0,0,,Sorry to work you so hard, Puck.
+Dialogue: 50,0:23:33.12,0:23:36.08,Default,Emilia,0,0,0,,We’ll take it from here, so get some rest.
+Dialogue: 50,0:23:39.04,0:23:41.34,Default,Puck,0,0,0,,Take care not to do anything reckless.
+Dialogue: 50,0:23:41.34,0:23:44.51,Default,Puck,0,0,0,,If it comes down to it, use your \NOd to summon me again.
+Dialogue: 50,0:23:45.34,0:23:48.13,Default,Puck,0,0,0,,Okay, take care of the rest, Subaru.
+Dialogue: 50,0:23:58.06,0:24:03.11,Default,Subaru,0,0,0,,Come to think of it, I haven’t been alone with a girl since I was in grade school!
+Dialogue: 50,0:24:03.11,0:24:05.32,Default,Emilia,0,0,0,,Don’t get any weird ideas.
+Dialogue: 50,0:24:05.32,0:24:06.78,Default,Emilia,0,0,0,,I can use magic.
+Dialogue: 50,0:24:06.78,0:24:08.49,Default,Subaru,0,0,0,,I won’t!
+Dialogue: 50,0:24:08.49,0:24:12.12,Default,Subaru,0,0,0,,The bigger issue is how we should find Felt now.
+Dialogue: 50,0:24:12.12,0:24:13.79,Default,Emilia,0,0,0,,I’ll ask the lesser spirits.
+Dialogue: 50,0:24:14.41,0:24:15.79,Default,Subaru,0,0,0,,Lesser spirits?
+Dialogue: 50,0:24:15.79,0:24:20.13,Default,Emilia,0,0,0,,Lesser spirits are beings \Nthat haven’t become spirits yet.
+Dialogue: 50,0:24:20.13,0:24:23.71,Default,Emilia,0,0,0,,They grow over time, and when they gain \Nthe strength and self-awareness,
+Dialogue: 50,0:24:23.71,0:24:26.05,Default,Emilia,0,0,0,,they become full spirits, like Puck.
+Dialogue: 50,0:25:09.17,0:25:11.26,Default,Emilia,0,0,0,,It’s getting more and more desolate.
+Dialogue: 50,0:25:11.72,0:25:14.22,Default,Subaru,0,0,0,,Does she really live in a place like this?
+Dialogue: 50,0:25:14.22,0:25:19.31,Default,Emilia,0,0,0,,The lesser spirits said they saw someone \Nwho looked like Felt going in this direction.
+Dialogue: 50,0:25:24.15,0:25:25.65,Default,Subaru,0,0,0,,Hey, bro!
+Dialogue: 50,0:25:25.65,0:25:27.98,Default,Subaru,0,0,0,,Does a girl named Felt live up this way?
+Dialogue: 50,0:25:29.15,0:25:30.24,Default,Guy,0,0,0,,Felt?
+Dialogue: 50,0:25:31.11,0:25:33.57,Default,Guy,0,0,0,,Nothing that way but Old Man Rom’s loot house.
+Dialogue: 50,0:25:35.45,0:25:38.75,Default,Guy,0,0,0,,Did Felt steal something from you guys?
+Dialogue: 50,0:25:38.75,0:25:41.33,Default,Guy,0,0,0,,Well, good luck trying to negotiate it back.
+Dialogue: 50,0:25:41.33,0:25:42.33,Default,Guy,0,0,0,,Live strong.
+Dialogue: 50,0:25:48.67,0:25:53.05,Default,Emilia,0,0,0,,Why do I have to pay to get back \Nsomething that was stolen from me?
+Dialogue: 50,0:25:53.97,0:25:56.81,Default,Subaru,0,0,0,,Well, anyway, let me handle this.
+Dialogue: 50,0:25:57.26,0:25:59.06,Default,Subaru,0,0,0,,I’ll try negotiating somehow.
+Dialogue: 50,0:26:00.35,0:26:03.23,Default,Emilia,0,0,0,,Okay. I’ll let you handle it.
+Dialogue: 50,0:26:03.23,0:26:04.94,Default,Subaru,0,0,0,,I thought you’d be against the idea.
+Dialogue: 50,0:26:05.48,0:26:07.02,Default,Subaru,0,0,0,,Going off the flow so far,
+Dialogue: 50,0:26:07.02,0:26:09.07,Default,Subaru,0,0,0,,“Leave this to someone as useless as {\i1}you{\i0}?”
+Dialogue: 50,0:26:09.07,0:26:11.49,Default,Subaru,0,0,0,,“That’s too funny! I can’t feel my sides!”
+Dialogue: 50,0:26:11.49,0:26:15.16,Default,Subaru,0,0,0,,And I’d be hurt, but still make up \Nmy mind to help you anyway.
+Dialogue: 50,0:26:15.16,0:26:17.62,Default,Emilia,0,0,0,,I wouldn’t say something that mean.
+Dialogue: 50,0:26:17.62,0:26:21.75,Default,Emilia,0,0,0,,Of course, I’d be lying if I said \Nyou haven’t been holding me back…
+Dialogue: 50,0:26:21.75,0:26:23.37,Default,Subaru,0,0,0,,It would be a lie!
+Dialogue: 50,0:26:23.37,0:26:24.17,Default,Emilia,0,0,0,,But…
+Dialogue: 50,0:26:24.79,0:26:26.54,Default,Emilia,0,0,0,,I’ll try believing in you.
+Dialogue: 50,0:26:28.38,0:26:31.05,Default,Emilia,0,0,0,,It’ll be a bonus if it actually goes well.
+Dialogue: 50,0:26:31.05,0:26:32.88,Default,Subaru,0,0,0,,If you looked up at me and said,
+Dialogue: 50,0:26:32.88,0:26:34.26,Default,Subaru,0,0,0,,“Do your best for me!”
+Dialogue: 50,0:26:34.26,0:26:36.80,Default,Subaru,0,0,0,,I’d feel a lot more motivated.
+Dialogue: 50,0:26:36.80,0:26:38.76,Default,Emilia,0,0,0,,I can’t force myself \Nto say something like that.
+Dialogue: 50,0:26:39.68,0:26:40.97,Default,Emilia,0,0,0,,But still…
+Dialogue: 50,0:26:40.97,0:26:42.10,Default,Emilia,0,0,0,,Good luck.
+Dialogue: 50,0:26:44.27,0:26:45.81,Default,Subaru,0,0,0,,Yeah, thanks.
+Dialogue: 50,0:26:46.27,0:26:48.94,Default,Subaru,0,0,0,,I’ll go in first. \NYou stay outside and keep watch.
+Dialogue: 50,0:26:48.94,0:26:52.15,Default,Subaru,0,0,0,,I won’t be out too late, \Nbut you can have dinner without me.
+Dialogue: 50,0:26:52.15,0:26:53.74,Default,Emilia,0,0,0,,Stop fooling around!
+Dialogue: 50,0:26:53.74,0:26:54.95,Default,Emilia,0,0,0,,Be careful.
+Dialogue: 50,0:26:54.95,0:26:56.45,Default,Subaru,0,0,0,,Sure, sure.
+Dialogue: 50,0:26:56.45,0:26:59.49,Default,Subaru,0,0,0,,Don’t come in until I say it’s safe, Satella.
+Dialogue: 50,0:27:02.29,0:27:03.00,Default,Subaru,0,0,0,,What?
+Dialogue: 50,0:27:03.00,0:27:05.37,Default,Emilia,0,0,0,,N-No. It’s nothing.
+Dialogue: 50,0:27:05.92,0:27:09.13,Default,Emilia,0,0,0,,I’ll apologize if you get my insignia back.
+Dialogue: 50,0:27:12.42,0:27:14.76,Default,Subaru,0,0,0,,Excuse me…
+Dialogue: 50,0:27:20.26,0:27:23.56,Default,Subaru,0,0,0,,Now, am I walking into \Nan oni nest or a snake pit?
+Dialogue: 50,0:27:23.56,0:27:26.69,Default,Subaru,0,0,0,,In a fantasy world, \Neither one is totally plausible…
+Dialogue: 50,0:27:27.31,0:27:29.23,Default,Subaru,0,0,0,,This is all stolen loot?
+Dialogue: 50,0:27:29.23,0:27:31.57,Default,Subaru,0,0,0,,And why isn’t there anyone here?
+Dialogue: 50,0:27:31.57,0:27:34.32,Default,Subaru,0,0,0,,A place that deals with stolen \Ngoods can only be so careless.
+Dialogue: 50,0:27:59.51,0:28:01.93,Default,Elsa,0,0,0,,Oh, dear, you found that?
+Dialogue: 50,0:28:01.93,0:28:03.93,Default,Elsa,0,0,0,,Well, wrong place, wrong time.
+Dialogue: 50,0:28:03.93,0:28:06.51,Default,Elsa,0,0,0,,Yes, just the wrong place at the wrong time.
+Dialogue: 50,0:28:14.11,0:28:15.65,Default,Subaru,0,0,0,,Ow, that burns…
+Dialogue: 50,0:28:22.28,0:28:25.45,Default,Subaru,0,0,0,,{\i1}Oh, crap… Is all of this my blood?{\i0}
+Dialogue: 50,0:28:28.08,0:28:31.08,Default,Subaru,0,0,0,,{\i1}I’m in deep shit. Seriously deep shit!{\i0}
+Dialogue: 50,0:28:33.54,0:28:36.05,Default,Emilia,0,0,0,,Subaru? What’s wrong?
+Dialogue: 50,0:28:36.05,0:28:36.67,Default,Emilia,0,0,0,,Subaru?
+Dialogue: 50,0:28:37.01,0:28:40.43,Default,Subaru,0,0,0,,No… Run away, now!
+Dialogue: 50,0:29:01.41,0:29:02.78,Default,Subaru,0,0,0,,Just wait…
+Dialogue: 50,0:29:03.78,0:29:05.29,Default,Subaru,0,0,0,,I…
+Dialogue: 50,0:29:05.29,0:29:06.37,Default,Subaru,0,0,0,,will…
+Dialogue: 50,0:29:07.62,0:29:10.37,Default,Subaru,0,0,0,,definitely save you!
+Dialogue: 50,0:29:15.04,0:29:16.80,Default,Kadomon,0,0,0,,{\blur3\alpha&HFE&\4a&H00&\shad0.15\4c&H000000&}What’s the matter, bud?
+Dialogue: 51,0:29:15.04,0:29:16.80,Default,Kadomon,0,0,0,,{\blur2.25\bord0}What’s the matter, bud?
+Dialogue: 50,0:29:16.80,0:29:18.17,Default,Kadomon,0,0,0,,{\blur3\alpha&HFE&\4a&H00&\shad0.15\4c&H000000&}You look like you saw a ghost.
+Dialogue: 51,0:29:16.80,0:29:18.17,Default,Kadomon,0,0,0,,{\blur2.25\bord0}You look like you saw a ghost.
+Dialogue: 50,0:29:19.88,0:29:20.63,Default,Subaru,0,0,0,,What?
+Dialogue: 50,0:29:21.34,0:29:23.93,Default,Kadomon,0,0,0,,{\blur3.75\alpha&HFE&\4a&H00&\shad0.15\4c&H000000&\t(20,311,1,\blur0.6)\t(600,1150,1,\blur3.75)\t(1500,2323,1,\blur0.6)}I asked you about the appa. The appa!
+Dialogue: 51,0:29:21.34,0:29:23.93,Default,Kadomon,0,0,0,,{\blur3\bord0\t(20,311,1,\blur0.6)\t(600,1150,1,\blur3.75)\t(1500,2323,1,\blur0.6)}I asked you about the appa. The appa!
+Dialogue: 50,0:29:23.93,0:29:25.60,Default,Kadomon,0,0,0,,{\blur3\alpha&HFE&\4a&H00&\shad0.15\4c&H000000&\t(25,525,1,\blur5.25)\t(525,1650,1,\blur2.25)}Do you even have money?
+Dialogue: 51,0:29:23.93,0:29:25.60,Default,Kadomon,0,0,0,,{\blur1.5\bord0\t(25,525,1,\blur5.25)\t(525,1650,1,\blur2.25)}Do you even have money?
+Dialogue: 50,0:29:26.60,0:29:27.35,Default,Subaru,0,0,0,,What?
+Dialogue: 50,0:29:27.35,0:29:29.85,Default,Kadomon,0,0,0,,Don’t “what” me! The appa!
+Dialogue: 50,0:29:29.85,0:29:31.69,Default,Kadomon,0,0,0,,Are you buying it or not?
+Dialogue: 50,0:29:31.69,0:29:33.35,Default,Subaru,0,0,0,,Oh, no, like I said,
+Dialogue: 50,0:29:33.35,0:29:35.57,Default,Subaru,0,0,0,,I’m broke beyond compare.
+Dialogue: 50,0:29:35.57,0:29:38.11,Default,Kadomon,0,0,0,,The hell? If you’re just \Nbrowsing, then move along.
+Dialogue: 50,0:29:38.53,0:29:40.19,Default,Kadomon,0,0,0,,I’m running a business here!
+Dialogue: 50,0:29:40.19,0:29:41.82,Default,Kadomon,0,0,0,,I have no time for window-shoppers!
+Dialogue: 50,0:29:55.34,0:29:56.59,Default,Subaru,0,0,0,,What’s going on?
+Dialogue: 50,0:29:57.09,0:29:59.55,Default,Subaru,0,0,0,,Wasn’t it dark just a few minutes ago?
+Dialogue: 50,0:30:01.13,0:30:02.43,Default,Subaru,0,0,0,,The wound on my belly…
+Dialogue: 50,0:30:02.43,0:30:03.38,Default,Subaru,0,0,0,,Isn’t there.
+Dialogue: 50,0:30:06.05,0:30:07.72,Default,Subaru,0,0,0,,Oh, right! Satella!
+Dialogue: 50,0:30:07.72,0:30:11.23,Default,Subaru,0,0,0,,Man, wasn’t Puck counting on me \Nto take care of her?
+Dialogue: 50,0:30:11.23,0:30:13.19,Default,Subaru,0,0,0,,Anyway, I have to get back to that shop!
+Dialogue: 50,0:30:24.07,0:30:26.82,Default,Kan,0,0,0,,Hey, why do you look so spooked?
+Dialogue: 50,0:30:26.82,0:30:29.91,Default,Chin,0,0,0,,If you don’t wanna get hurt, \Ncough up whatever you’ve got!
+Dialogue: 50,0:30:29.91,0:30:33.04,Default,Subaru,0,0,0,,You guys again? Did you see I was alone and decide to get revenge?
+Dialogue: 50,0:30:33.04,0:30:34.12,Default,Chin,0,0,0,,Huh?
+Dialogue: 50,0:30:34.12,0:30:35.50,Default,Chin,0,0,0,,The hell are you on about?
+Dialogue: 50,0:30:35.50,0:30:37.21,Default,Kan,0,0,0,,Are you nuts?
+Dialogue: 50,0:30:37.21,0:30:38.63,Default,Ton,0,0,0,,Don’t worry about it, bro.
+Dialogue: 50,0:30:38.63,0:30:42.01,Default,Ton,0,0,0,,Just leave everything you’ve got \Nand we’ll let you go.
+Dialogue: 50,0:30:42.34,0:30:45.05,Default,Subaru,0,0,0,,Okay, fine. Everything I’ve got, huh?
+Dialogue: 50,0:30:45.05,0:30:47.01,Default,Subaru,0,0,0,,I’m in a rush so I’m fine with that, really.
+Dialogue: 50,0:30:47.01,0:30:48.60,Default,Kan,0,0,0,,Now act like a dog.
+Dialogue: 50,0:30:48.60,0:30:51.81,Default,Kan,0,0,0,,Get on all fours like a dog \Nand howl, “Help me!”
+Dialogue: 50,0:30:52.31,0:30:55.52,Default,Subaru,0,0,0,,Don’t get ahead of yourselves, assholes!
+Dialogue: 50,0:31:03.19,0:31:04.40,Default,Subaru,0,0,0,,Whoa, there.
+Dialogue: 50,0:31:07.32,0:31:10.24,Default,Subaru,0,0,0,,Don’t underestimate a truant \Nkid with too much free time.
+Dialogue: 50,0:31:10.24,0:31:13.96,Default,Subaru,0,0,0,,After swinging a wooden sword \Naround all the time for no reason,
+Dialogue: 50,0:31:13.96,0:31:16.75,Default,Subaru,0,0,0,,my grip strength is over 70 kilograms!
+Dialogue: 50,0:31:22.05,0:31:23.76,Default,Subaru,0,0,0,,I’m in a rush!
+Dialogue: 50,0:31:23.76,0:31:26.59,Default,Subaru,0,0,0,,{\fad(0,1180)}Don’t get in my way again!
+Dialogue: 50,0:31:28.85,0:31:31.64,Default,Subaru,0,0,0,,Don’t be scared. \NJust stay calm, you can do this!
+Dialogue: 50,0:31:39.56,0:31:41.02,Default,Subaru,0,0,0,,{\i1}Am I stupid?{\i0}
+Dialogue: 50,0:31:41.02,0:31:43.90,Default,Subaru,0,0,0,,{\i1}After coming this far, \NI can’t just leave without answers!{\i0}
+Dialogue: 50,0:31:46.36,0:31:48.20,Default,Subaru,0,0,0,,Is anyone there?
+Dialogue: 50,0:31:48.78,0:31:51.08,Default,Subaru,0,0,0,,Hello? Someone’s in there, right?!
+Dialogue: 50,0:31:51.08,0:31:53.37,Default,Subaru,0,0,0,,Please, answer me! Please!
+Dialogue: 50,0:31:53.37,0:31:55.33,Default,Rom,0,0,0,,Shut yer trap!
+Dialogue: 50,0:31:55.33,0:31:59.46,Default,Rom,0,0,0,,You tryin’ to bust my door down when you don’t even know the signal or password?!
+Dialogue: 50,0:32:05.47,0:32:06.38,Default,Subaru,0,0,0,,You’re…
+Dialogue: 50,0:32:12.64,0:32:15.64,Default,Rom,0,0,0,,What’re you all fidgety for?
+Dialogue: 50,0:32:15.64,0:32:17.81,Default,Rom,0,0,0,,Are your balls chafin’ ya that much?
+Dialogue: 50,0:32:17.81,0:32:20.48,Default,Subaru,0,0,0,,I’m not worried about \Nthe position of my privates!
+Dialogue: 50,0:32:20.48,0:32:22.36,Default,Subaru,0,0,0,,And don’t start a conversation with a dirty joke!
+Dialogue: 50,0:32:22.36,0:32:25.32,Default,Rom,0,0,0,,You’re already interrupting my evening booze.
+Dialogue: 50,0:32:27.45,0:32:29.86,Default,Rom,0,0,0,,You’ll kill me if you start talkin’ \Nabout boring stuff now.
+Dialogue: 50,0:32:29.86,0:32:33.33,Default,Subaru,0,0,0,,Don’t drink while the sun’s \Nstill up. You’ll die young.
+Dialogue: 50,0:32:33.33,0:32:36.70,Default,Subaru,0,0,0,,Actually, this is a dumb question, but…
+Dialogue: 50,0:32:37.75,0:32:40.29,Default,Subaru,0,0,0,,Old man, have you died recently?
+Dialogue: 50,0:32:45.63,0:32:48.76,Default,Rom,0,0,0,,Well, I admit I’m an old man at death’s door,
+Dialogue: 50,0:32:48.76,0:32:50.97,Default,Rom,0,0,0,,but I can’t say I’ve experienced death yet.
+Dialogue: 50,0:32:51.26,0:32:53.68,Default,Subaru,0,0,0,,Okay, then have you seen \Na girl with silver hair?
+Dialogue: 50,0:32:54.01,0:32:55.64,Default,Rom,0,0,0,,Silver hair?
+Dialogue: 50,0:32:55.64,0:32:58.43,Default,Rom,0,0,0,,I ain’t seen anyone that eye-catching.
+Dialogue: 50,0:33:00.60,0:33:02.98,Default,Subaru,0,0,0,,{\i1}Was it all a dream then?{\i0}
+Dialogue: 50,0:33:02.98,0:33:05.23,Default,Subaru,0,0,0,,{\i1}Then exactly how much of it was a dream,{\i0}
+Dialogue: 50,0:33:05.23,0:33:07.65,Default,Subaru,0,0,0,,{\i1}and why am I in this world?{\i0}
+Dialogue: 50,0:33:07.65,0:33:10.82,Default,Rom,0,0,0,,So what are you doin’ here anyway?
+Dialogue: 50,0:33:11.16,0:33:14.08,Default,Subaru,0,0,0,,Oh, I’m looking for an insignia.
+Dialogue: 50,0:33:14.08,0:33:16.91,Default,Subaru,0,0,0,,It belongs to a cute silver-haired \Ngirl who helped me out.
+Dialogue: 50,0:33:16.91,0:33:19.66,Default,Subaru,0,0,0,,I don’t know why, but it’s important to her.
+Dialogue: 50,0:33:19.66,0:33:23.46,Default,Subaru,0,0,0,,I think she said it had a jewel in the center.
+Dialogue: 50,0:33:23.46,0:33:25.88,Default,Rom,0,0,0,,An insignia with a jewel…
+Dialogue: 50,0:33:26.38,0:33:29.09,Default,Rom,0,0,0,,Sorry, but I ain’t got anything like that.
+Dialogue: 50,0:33:29.09,0:33:31.93,Default,Subaru,0,0,0,,Are you sure? Think hard!
+Dialogue: 50,0:33:31.93,0:33:33.55,Default,Subaru,0,0,0,,Maybe you’re just old and senile?
+Dialogue: 50,0:33:33.55,0:33:36.56,Default,Rom,0,0,0,,If I can’t remember when \NI’m at my best, with booze in me,
+Dialogue: 50,0:33:36.56,0:33:39.14,Default,Rom,0,0,0,,the only explanation is that I don’t know.
+Dialogue: 50,0:33:39.14,0:33:40.35,Default,Rom,0,0,0,,But…
+Dialogue: 50,0:33:40.64,0:33:43.69,Default,Rom,0,0,0,,I’ve got someone bringing in some goods later.
+Dialogue: 50,0:33:43.69,0:33:46.27,Default,Rom,0,0,0,,I’m told it’s some fine loot.
+Dialogue: 50,0:33:46.27,0:33:50.19,Default,Rom,0,0,0,,There’s a good chance it could \Nbe what you’re lookin’ fer.
+Dialogue: 50,0:33:50.19,0:33:52.32,Default,Subaru,0,0,0,,Is a girl named Felt bringing it in?
+Dialogue: 50,0:33:52.32,0:33:55.83,Default,Rom,0,0,0,,What, you even know who swiped it?
+Dialogue: 50,0:33:55.83,0:34:01.08,Default,Rom,0,0,0,,Of course, whether you’ll be able to \Nafford it is another matter.
+Dialogue: 50,0:34:01.08,0:34:03.92,Default,Subaru,0,0,0,,It’s no use trying to size me up.
+Dialogue: 50,0:34:03.92,0:34:06.67,Default,Subaru,0,0,0,,I’m as broke as they come, after all.
+Dialogue: 50,0:34:06.67,0:34:08.84,Default,Rom,0,0,0,,Ain’t no use talkin’ about it, then.
+Dialogue: 50,0:34:08.84,0:34:12.51,Default,Subaru,0,0,0,,That’s not true. \NI can always try trading something.
+Dialogue: 50,0:34:13.05,0:34:17.05,Default,Rom,0,0,0,,Now that you say it, \Nyou’ve got some unusual stuff there.
+Dialogue: 50,0:34:17.05,0:34:18.10,Default,Subaru,0,0,0,,That’s right.
+Dialogue: 50,0:34:18.10,0:34:20.85,Default,Subaru,0,0,0,,For example, this is a corn potage snack.
+Dialogue: 50,0:34:20.85,0:34:22.27,Default,Subaru,0,0,0,,It’s super tasty!
+Dialogue: 50,0:34:22.27,0:34:24.02,Default,Rom,0,0,0,,That’s food?
+Dialogue: 50,0:34:31.40,0:34:33.86,Default,Rom,0,0,0,,I see! What an odd flavor!
+Dialogue: 50,0:34:33.86,0:34:35.78,Default,Rom,0,0,0,,These would go great with booze!
+Dialogue: 50,0:34:35.78,0:34:37.45,Default,Subaru,0,0,0,,Right? Right?
+Dialogue: 50,0:34:37.45,0:34:39.04,Default,Subaru,0,0,0,,Hey! Don’t just start eating them!
+Dialogue: 50,0:34:39.49,0:34:42.29,Default,Rom,0,0,0,,Well, I dunno what you plan to trade,
+Dialogue: 50,0:34:42.29,0:34:45.17,Default,Rom,0,0,0,,but you’ll have to come back \Nafter Felt gets here.
+Dialogue: 50,0:34:45.17,0:34:48.09,Default,Rom,0,0,0,,Mm, that’s good!
+Dialogue: 50,0:34:59.43,0:35:03.77,Default,Subaru,0,0,0,,I guess there’re those with money \Nand those without it in any world.
+Dialogue: 50,0:35:03.77,0:35:07.06,Default,Subaru,0,0,0,,Still, the difference here is clear as day.
+Dialogue: 50,0:35:12.86,0:35:14.61,Default,Felt,0,0,0,,Hey, what’re you doing there?
+Dialogue: 50,0:35:14.61,0:35:15.78,Default,Felt,0,0,0,,You’re in my way.
+Dialogue: 50,0:35:17.37,0:35:18.45,Default,Subaru,0,0,0,,Felt!
+Dialogue: 50,0:35:18.45,0:35:20.20,Default,Felt,0,0,0,,You know me?
+Dialogue: 50,0:35:20.20,0:35:22.45,Default,Subaru,0,0,0,,Of course I do! I’ve been waiting for you!
+Dialogue: 50,0:35:23.04,0:35:24.41,Default,Felt,0,0,0,,What for?
+Dialogue: 50,0:35:24.91,0:35:28.63,Default,Subaru,0,0,0,,Wait, are you saying you don’t remember me?
+Dialogue: 50,0:35:29.34,0:35:30.50,Default,Felt,0,0,0,,Have we met somewhere?
+Dialogue: 50,0:35:30.50,0:35:33.26,Default,Felt,0,0,0,,You know, I’m a busy girl, \Nso I don’t remember most people
+Dialogue: 50,0:35:33.26,0:35:35.47,Default,Felt,0,0,0,,I meet unless they leave a huge impression.
+Dialogue: 50,0:35:35.47,0:35:38.05,Default,Subaru,0,0,0,,It was pretty huge if you ask me, but…
+Dialogue: 50,0:35:38.05,0:35:39.60,Default,Subaru,0,0,0,,Well, forget it.
+Dialogue: 50,0:35:39.60,0:35:42.06,Default,Subaru,0,0,0,,I want to negotiate for the insignia you have.
+Dialogue: 50,0:35:44.89,0:35:46.73,Default,Felt,0,0,0,,Oh, so that’s it, huh?
+Dialogue: 50,0:35:46.73,0:35:48.77,Default,Felt,0,0,0,,All right, I’ll hear you out.
+Dialogue: 50,0:35:50.15,0:35:51.23,Default,Rom,0,0,0,,For a rat…
+Dialogue: 50,0:35:51.23,0:35:51.77,Default,Felt,0,0,0,,Poison.
+Dialogue: 50,0:35:51.77,0:35:52.48,Default,Rom,0,0,0,,For the White Whale…
+Dialogue: 50,0:35:52.48,0:35:53.23,Default,Felt,0,0,0,,A harpoon.
+Dialogue: 50,0:35:53.23,0:35:54.90,Default,Rom,0,0,0,,To the noble dragon, we are…
+Dialogue: 50,0:35:54.90,0:35:56.11,Default,Felt,0,0,0,,Shitbags.
+Dialogue: 50,0:35:57.70,0:35:59.57,Default,Felt,0,0,0,,Sorry it took so long, Old Man Rom.
+Dialogue: 50,0:35:59.57,0:36:01.16,Default,Felt,0,0,0,,My target was pretty stubborn.
+Dialogue: 50,0:36:01.16,0:36:02.91,Default,Felt,0,0,0,,It took awhile to shake them off.
+Dialogue: 50,0:36:07.42,0:36:11.46,Default,Felt,0,0,0,,Hey, Old Man Rom, \Ndid you water down this milk?
+Dialogue: 50,0:36:11.46,0:36:12.34,Default,Felt,0,0,0,,It’s nasty.
+Dialogue: 50,0:36:12.34,0:36:16.38,Default,Rom,0,0,0,,C’mon, I give you something outta \Nthe goodness of my heart, and you call it gross?
+Dialogue: 50,0:36:16.80,0:36:19.76,Default,Subaru,0,0,0,,You two are closer than \NI had either hoped or expected.
+Dialogue: 50,0:36:19.76,0:36:21.64,Default,Subaru,0,0,0,,I’m feeling left out over here.
+Dialogue: 50,0:36:21.64,0:36:25.93,Default,Felt,0,0,0,,Don’t talk like a wuss when you’ve got \Na face almost as scary as Old Man Rom’s.
+Dialogue: 50,0:36:25.93,0:36:27.98,Default,Subaru,0,0,0,,People have said a lot of things about me,
+Dialogue: 50,0:36:27.98,0:36:29.69,Default,Subaru,0,0,0,,but you think I can compete \Nwith that ugly mug?!
+Dialogue: 50,0:36:29.69,0:36:32.40,Default,Felt,0,0,0,,Okay, I went too far that time.
+Dialogue: 50,0:36:32.40,0:36:33.36,Default,Felt,0,0,0,,Sorry, bro.
+Dialogue: 50,0:36:33.69,0:36:38.11,Default,Rom,0,0,0,,You two aren’t banding together to try and piss me off, are you?
+Dialogue: 50,0:36:39.28,0:36:42.03,Default,Felt,0,0,0,,Okay, well, how about we \Nget down to business?
+Dialogue: 50,0:36:42.03,0:36:43.66,Default,Felt,0,0,0,,What are you willing to pay?
+Dialogue: 50,0:36:43.66,0:36:45.33,Default,Subaru,0,0,0,,You don’t waste any time.
+Dialogue: 50,0:36:45.33,0:36:47.79,Default,Subaru,0,0,0,,Before I answer that, \Nyou {\i1}do{\i0} have the insignia, right?
+Dialogue: 50,0:36:47.79,0:36:49.46,Default,Felt,0,0,0,,Of course I do.
+Dialogue: 50,0:36:50.42,0:36:50.96,Default,Felt,0,0,0,,See?
+Dialogue: 50,0:36:56.46,0:36:58.67,Default,Felt,0,0,0,,This one’s got a jewel in it,
+Dialogue: 50,0:36:58.67,0:37:01.18,Default,Felt,0,0,0,,so I had to work pretty hard to get it.
+Dialogue: 50,0:37:01.18,0:37:04.35,Default,Felt,0,0,0,,If you can pay enough to match \Nmy effort, we’ll both be happy.
+Dialogue: 50,0:37:04.35,0:37:05.60,Default,Subaru,0,0,0,,I have no money.
+Dialogue: 50,0:37:06.27,0:37:08.68,Default,Felt,0,0,0,,Then we have nothing to discuss!
+Dialogue: 50,0:37:10.06,0:37:13.65,Default,Subaru,0,0,0,,Sure, I don’t have money, \Nbut I {\i1}do{\i0} have things worth money.
+Dialogue: 50,0:37:15.57,0:37:20.45,Default,Subaru,0,0,0,,What I have here is a magical device \Nthat can stop time for everyone, everywhere:
+Dialogue: 50,0:37:20.45,0:37:22.16,Default,Subaru,0,0,0,,a cell phone!
+Dialogue: 50,0:37:22.16,0:37:23.16,Default,Felt,0,0,0,,What’s that?
+Dialogue: 50,0:37:23.16,0:37:24.95,Default,Rom,0,0,0,,Never seen one of those before.
+Dialogue: 50,0:37:26.33,0:37:27.04,Default,Subaru,0,0,0,,Take this!
+Dialogue: 50,0:37:27.04,0:37:29.25,Default,Subaru,0,0,0,,Nine shots per second: Continuous Shot!
+Dialogue: 50,0:37:29.62,0:37:32.92,Default,Felt,0,0,0,,Whoa! Hey! What’s that sound?! And that’s way too bright!
+Dialogue: 50,0:37:32.92,0:37:35.25,Default,Rom,0,0,0,,Are you tryin’ to kill me?!
+Dialogue: 50,0:37:35.25,0:37:37.88,Default,Rom,0,0,0,,Don’t you go makin’ light of this old man \Nwith dodgy tricks like that!
+Dialogue: 50,0:37:37.88,0:37:39.42,Default,Subaru,0,0,0,,Now hold on.
+Dialogue: 50,0:37:39.42,0:37:40.67,Default,Felt,0,0,0,,Is this…
+Dialogue: 50,0:37:41.47,0:37:43.89,Default,Rom,0,0,0,,Them’s me and Felt’s faces.
+Dialogue: 50,0:37:43.89,0:37:45.43,Default,Rom,0,0,0,,What sort of magic trick is that?
+Dialogue: 50,0:37:45.43,0:37:46.51,Default,Subaru,0,0,0,,I told you.
+Dialogue: 50,0:37:46.51,0:37:49.64,Default,Subaru,0,0,0,,This is a mystical item that \Ncan freeze a moment in time.
+Dialogue: 50,0:37:50.35,0:37:54.94,Default,Subaru,0,0,0,,With this, you can capture moments in time and store them forever.
+Dialogue: 50,0:37:54.94,0:37:57.02,Default,Felt,0,0,0,,I see! That is amazing!
+Dialogue: 50,0:37:57.02,0:37:58.57,Default,Rom,0,0,0,,First time seein’ the like.
+Dialogue: 50,0:37:58.57,0:38:01.03,Default,Rom,0,0,0,,Is that one of them meteors \NI’ve been hearing about lately?
+Dialogue: 50,0:38:01.03,0:38:01.90,Default,Subaru,0,0,0,,“Meteor”?
+Dialogue: 50,0:38:01.90,0:38:08.87,Default,Rom,0,0,0,,They’re devices that allow people who don’t have open gates to use magic like real magic users.
+Dialogue: 50,0:38:09.37,0:38:11.21,Default,Felt,0,0,0,,More importantly, tell me what it’s worth.
+Dialogue: 50,0:38:11.21,0:38:13.46,Default,Felt,0,0,0,,What can I get selling this meteor thing?
+Dialogue: 50,0:38:13.83,0:38:17.75,Default,Rom,0,0,0,,Well, it’s my first time dealing with a meteor too,
+Dialogue: 50,0:38:17.75,0:38:21.47,Default,Rom,0,0,0,,but I’d say there’s no doubt \Nthat it’ll fetch more than that insignia.
+Dialogue: 50,0:38:21.72,0:38:23.13,Default,Subaru,0,0,0,,Then that settles it!
+Dialogue: 50,0:38:23.13,0:38:24.80,Default,Subaru,0,0,0,,This cell phone for the insignia!
+Dialogue: 50,0:38:24.80,0:38:27.10,Default,Subaru,0,0,0,,Negotiations complete!
+Dialogue: 50,0:38:27.10,0:38:27.68,Default,Subaru,0,0,0,,Hey!
+Dialogue: 50,0:38:28.47,0:38:29.60,Default,Felt,0,0,0,,Nope. Not yet.
+Dialogue: 50,0:38:29.60,0:38:30.64,Default,Subaru,0,0,0,,Why not?!
+Dialogue: 50,0:38:30.64,0:38:33.60,Default,Felt,0,0,0,,You’re not the only one \NI’m negotiating with for this.
+Dialogue: 50,0:38:33.60,0:38:34.65,Default,Subaru,0,0,0,,Huh?
+Dialogue: 50,0:38:34.65,0:38:38.82,Default,Felt,0,0,0,,Besides, I only nabbed this insignia \Nbecause I was asked to.
+Dialogue: 50,0:38:38.82,0:38:41.69,Default,Felt,0,0,0,,My client told me I could \Nget ten holy coins for it.
+Dialogue: 50,0:38:41.69,0:38:44.28,Default,Subaru,0,0,0,,You already had a deal when you stole it?
+Dialogue: 50,0:38:44.28,0:38:47.28,Default,Subaru,0,0,0,,I don’t know what the value \Nof ten holy coins is, but…
+Dialogue: 50,0:38:47.28,0:38:51.91,Default,Rom,0,0,0,,That meteor you’ve got is worth \Nat least twenty holy coins.
+Dialogue: 50,0:38:51.91,0:38:55.62,Default,Rom,0,0,0,,No, there are probably fanciers out there who’d pay more for a thing like that.
+Dialogue: 50,0:38:55.62,0:38:59.04,Default,Felt,0,0,0,,Really?! That means I can get away \Nwith overcharging for it!
+Dialogue: 50,0:38:59.04,0:39:01.84,Default,Subaru,0,0,0,,So when and where \Nare you meeting your client?
+Dialogue: 50,0:39:01.84,0:39:04.55,Default,Felt,0,0,0,,Don’t worry. Negotiations will be held here.
+Dialogue: 50,0:39:04.55,0:39:07.09,Default,Felt,0,0,0,,If a little thing like me dealt with them alone,
+Dialogue: 50,0:39:07.09,0:39:09.05,Default,Felt,0,0,0,,I’d be sunk if a client decided to bilk on me.
+Dialogue: 50,0:39:09.05,0:39:11.85,Default,Felt,0,0,0,,But I don’t have to worry \Nwith Old Man Rom here.
+Dialogue: 50,0:39:15.60,0:39:16.65,Default,Rom,0,0,0,,Do they know the password?
+Dialogue: 50,0:39:16.65,0:39:18.31,Default,Felt,0,0,0,,Oh, I didn’t mention it.
+Dialogue: 50,0:39:18.31,0:39:20.69,Default,Felt,0,0,0,,That’s probably for me. I’ll go check.
+Dialogue: 50,0:39:23.82,0:39:26.32,Default,Subaru,0,0,0,,You’re okay with letting \Nher use you like that?
+Dialogue: 50,0:39:26.32,0:39:28.70,Default,Rom,0,0,0,,Well, it ain’t like we’re total strangers.
+Dialogue: 50,0:39:28.70,0:39:32.66,Default,Rom,0,0,0,,I’ve known her a long time, \Nso I don’t mind helpin’ her out.
+Dialogue: 50,0:39:34.20,0:39:37.17,Default,Subaru,0,0,0,,You know, even I have to \Ngive a wry chuckle at the sight
+Dialogue: 50,0:39:37.17,0:39:39.59,Default,Subaru,0,0,0,,of someone looking like such a barbarian.
+Dialogue: 50,0:39:39.59,0:39:41.09,Default,Rom,0,0,0,,Look where we are.
+Dialogue: 50,0:39:41.09,0:39:44.13,Default,Rom,0,0,0,,Everyone around here \Nis desperate just to survive.
+Dialogue: 50,0:39:44.13,0:39:46.93,Default,Rom,0,0,0,,It’s common for youngsters \Nto join forces with others
+Dialogue: 50,0:39:46.93,0:39:49.43,Default,Rom,0,0,0,,in similar situations to \Nkeep themselves alive.
+Dialogue: 50,0:39:49.43,0:39:51.47,Default,Rom,0,0,0,,But Felt ain’t cut out for that.
+Dialogue: 50,0:39:51.47,0:39:54.68,Default,Rom,0,0,0,,That’s why I gotta look out for her.
+Dialogue: 50,0:39:56.48,0:39:59.15,Default,Felt,0,0,0,,I was right. It was for me.
+Dialogue: 50,0:39:59.52,0:40:01.32,Default,Felt,0,0,0,,Over here. Care to sit down?
+Dialogue: 50,0:40:01.32,0:40:03.73,Default,Elsa,0,0,0,,There seem to be several outsiders here.
+Dialogue: 50,0:40:03.73,0:40:05.95,Default,Felt,0,0,0,,Well, I’d be in trouble if you bilked on me.
+Dialogue: 50,0:40:05.95,0:40:07.86,Default,Felt,0,0,0,,We weaklings have our own brand of smarts.
+Dialogue: 50,0:40:08.20,0:40:12.16,Default,Elsa,0,0,0,,I know this older fellow, \Nbut who’s the young man?
+Dialogue: 50,0:40:12.16,0:40:13.87,Default,Felt,0,0,0,,This guy’s your rival.
+Dialogue: 50,0:40:14.62,0:40:17.29,Default,Felt,0,0,0,,He’s the other person negotiating with me.
+Dialogue: 50,0:40:27.72,0:40:28.55,Default,Elsa,0,0,0,,I see.
+Dialogue: 50,0:40:29.05,0:40:30.64,Default,Elsa,0,0,0,,I understand the situation now.
+Dialogue: 50,0:40:30.64,0:40:34.47,Default,Felt,0,0,0,,So that means you two will be \Nbidding against each other.
+Dialogue: 50,0:40:34.47,0:40:37.73,Default,Felt,0,0,0,,I don’t really care who gets the insignia,
+Dialogue: 50,0:40:37.73,0:40:40.19,Default,Felt,0,0,0,,so I’ll sell it to the highest bidder.
+Dialogue: 50,0:40:40.19,0:40:42.86,Default,Elsa,0,0,0,,That’s a fine personality you’ve \Ngot. I don’t dislike it.
+Dialogue: 50,0:40:42.86,0:40:45.61,Default,Elsa,0,0,0,,So how much did this young man bid?
+Dialogue: 50,0:40:45.61,0:40:47.95,Default,Subaru,0,0,0,,I’m putting up this meteor.
+Dialogue: 50,0:40:47.95,0:40:50.36,Default,Subaru,0,0,0,,It’s a rare item, probably the only \None of its kind in this world.
+Dialogue: 50,0:40:50.36,0:40:55.83,Default,Subaru,0,0,0,,That buff old man tells me it’s worth \Nno less than twenty holy coins.
+Dialogue: 50,0:40:57.62,0:40:58.91,Default,Elsa,0,0,0,,A meteor…
+Dialogue: 50,0:41:01.00,0:41:05.67,Default,Elsa,0,0,0,,As it so happens, my client sent me \Nwith some extra funds,
+Dialogue: 50,0:41:05.67,0:41:07.80,Default,Elsa,0,0,0,,just so I’d be ready to sweeten the deal.
+Dialogue: 50,0:41:07.80,0:41:11.84,Default,Subaru,0,0,0,,Your client? So you’re here as a proxy, {*}Miss Elsa{*Elsa-san}?
+Dialogue: 50,0:41:11.84,0:41:15.14,Default,Elsa,0,0,0,,That’s right. My client is the one who wants it.
+Dialogue: 50,0:41:15.14,0:41:16.93,Default,Elsa,0,0,0,,Would you happen to be in the same business?
+Dialogue: 50,0:41:16.93,0:41:19.77,Default,Subaru,0,0,0,,Being in the same business as me would mean being unemployed!
+Dialogue: 50,0:41:21.27,0:41:25.19,Default,Felt,0,0,0,,So this unemployed guy has named a price \Nthat puts him far in the lead.
+Dialogue: 50,0:41:25.19,0:41:28.36,Default,Felt,0,0,0,,How much is your master putting up?
+Dialogue: 50,0:41:41.00,0:41:42.67,Default,Rom,0,0,0,,Twenty exactly.
+Dialogue: 50,0:41:42.96,0:41:46.96,Default,Elsa,0,0,0,,These are all the holy coins \Nmy employer sent me with.
+Dialogue: 50,0:41:46.96,0:41:48.67,Default,Else,0,0,0,,Is it not quite enough?
+Dialogue: 50,0:41:49.51,0:41:52.68,Default,Rom,0,0,0,,You’re a man! \NDon’t make such a pathetic face!
+Dialogue: 50,0:41:52.68,0:41:56.89,Default,Rom,0,0,0,,And I told you that your meteor is worth no less than twenty.
+Dialogue: 50,0:41:57.89,0:42:01.77,Default,Rom,0,0,0,,As I see it, victory in this \Ndeal is leaning toward the boy.
+Dialogue: 50,0:42:01.77,0:42:06.86,Default,Rom,0,0,0,,Sorry for you and your employer, \Nbut you’d better bag up those coins and leave.
+Dialogue: 50,0:42:10.64,0:42:12.63,Default,Subaru,0,0,0,,Hell yeah!
+Dialogue: 50,0:42:14.07,0:42:18.74,Default,Subaru,0,0,0,,Wh-What? What’s wrong with \Na little victory pose? I’m psyched!
+Dialogue: 50,0:42:18.74,0:42:20.70,Default,Felt,0,0,0,,No one said anything.
+Dialogue: 50,0:42:20.70,0:42:24.58,Default,Felt,0,0,0,,Go as crazy as you want. \NI don’t care as long as I get my profit.
+Dialogue: 50,0:42:24.58,0:42:29.05,Default,Subaru,0,0,0,,Sorry, {*}Miss Elsa{*Elsa-san}. \NYou’ll probably get in trouble, huh?
+Dialogue: 50,0:42:29.05,0:42:31.01,Default,Elsa,0,0,0,,It can’t be helped.
+Dialogue: 50,0:42:31.01,0:42:35.14,Default,Elsa,0,0,0,,It’s my employer’s fault for trying to underpay.
+Dialogue: 50,0:42:38.64,0:42:41.48,Default,Elsa,0,0,0,,Well, this deal ended in \Ndisappointment for me,
+Dialogue: 50,0:42:41.48,0:42:43.56,Default,Elsa,0,0,0,,but I’ll be taking my leave now.
+Dialogue: 50,0:42:45.77,0:42:49.73,Default,Elsa,0,0,0,,By the way, what do you intend \Nto do with that insignia?
+Dialogue: 50,0:42:49.73,0:42:52.69,Default,Subaru,0,0,0,,Oh, I’m going to find its \Nowner and return it to her.
+Dialogue: 50,0:43:00.41,0:43:01.41,Default,Elsa,0,0,0,,Oh…
+Dialogue: 50,0:43:01.87,0:43:03.96,Default,Elsa,0,0,0,,So you’re involved, then.
+Dialogue: 50,0:43:06.46,0:43:07.38,Default,Subaru,0,0,0,,Wh-What?
+Dialogue: 50,0:43:07.38,0:43:08.92,Default,Felt,0,0,0,,Do you want to die, moron?!
+Dialogue: 50,0:43:08.92,0:43:11.88,Default,Elsa,0,0,0,,Oh, my. You dodged my strike.
+Dialogue: 50,0:43:21.39,0:43:23.64,Default,Elsa,0,0,0,,This is my first battle to the death with a giant!
+Dialogue: 50,0:43:23.64,0:43:27.44,Default,Rom,0,0,0,,Quiet, little girl! I’ll grind you up \Nand feed you to the rats!
+Dialogue: 50,0:43:41.95,0:43:42.74,Default,Subaru,0,0,0,,This isn’t good!
+Dialogue: 50,0:43:42.74,0:43:45.08,Default,Felt,0,0,0,,Don’t worry. There’s no way \NOld Man Rom will lose.
+Dialogue: 50,0:43:45.08,0:43:47.71,Default,Rom,0,0,0,,Take this!
+Dialogue: 50,0:43:52.71,0:43:53.92,Default,Felt,0,0,0,,Old Man Rom!
+Dialogue: 50,0:43:55.97,0:43:59.01,Default,Rom,0,0,0,,Damn it!
+Dialogue: 50,0:43:59.01,0:44:00.01,Default,Elsa,0,0,0,,Oh, I almost forgot.
+Dialogue: 50,0:44:00.01,0:44:02.01,Default,Rom,0,0,0,,I can at least take you with me!
+Dialogue: 50,0:44:05.93,0:44:08.56,Default,Elsa,0,0,0,,Thank you for the milk.
+Dialogue: 50,0:44:16.32,0:44:18.24,Default,Elsa,0,0,0,,I’ll return this to you.
+Dialogue: 50,0:44:20.87,0:44:24.58,Default,Felt,0,0,0,,You bitch… How dare you?
+Dialogue: 50,0:44:25.00,0:44:28.29,Default,Elsa,0,0,0,,Oh? It seems you have more courage \Nthan your friend there.
+Dialogue: 50,0:44:28.29,0:44:31.46,Default,Elsa,0,0,0,,But if you resist, \Nyou might very well get hurt.
+Dialogue: 50,0:44:31.92,0:44:35.01,Default,Felt,0,0,0,,You’ll kill me even if I don’t fight back,
+Dialogue: 50,0:44:35.01,0:44:36.51,Default,Felt,0,0,0,,you psychopath!
+Dialogue: 50,0:44:36.88,0:44:39.64,Default,Elsa,0,0,0,,If you move around, my hands might slip.
+Dialogue: 50,0:44:39.64,0:44:42.01,Default,Elsa,0,0,0,,I’m quite rough at handling blades, you see.
+Dialogue: 50,0:44:42.51,0:44:44.97,Default,Felt,0,0,0,,Sorry you got caught up in this.
+Dialogue: 50,0:44:44.97,0:44:46.10,Default,Subaru,0,0,0,,I-I…
+Dialogue: 50,0:44:47.39,0:44:48.73,Default,Elsa,0,0,0,,{\i1}The Divine Protection of the Wind?{\i0}
+Dialogue: 50,0:44:50.81,0:44:53.44,Default,Elsa,0,0,0,,How wonderful. \NI see you are loved by the world.
+Dialogue: 50,0:44:53.44,0:44:55.57,Default,Elsa,0,0,0,,I envy you!
+Dialogue: 50,0:45:08.08,0:45:12.08,Default,Elsa,0,0,0,,The old man and girl have fallen, \Nyet you remain still.
+Dialogue: 50,0:45:12.08,0:45:13.75,Default,Elsa,0,0,0,,Have you given up?
+Dialogue: 50,0:45:14.96,0:45:16.71,Default,Subaru,0,0,0,,D-Damn it…
+Dialogue: 50,0:45:18.84,0:45:21.05,Default,Elsa,0,0,0,,Oh, you finally stood up.
+Dialogue: 50,0:45:21.05,0:45:24.64,Default,Elsa,0,0,0,,It’s less fun since you took \Nso long, but still, not bad.
+Dialogue: 50,0:45:35.69,0:45:37.07,Default,Elsa,0,0,0,,It’s meaningless, though.
+Dialogue: 50,0:45:37.07,0:45:39.36,Default,Elsa,0,0,0,,You’re clearly a novice, \Nand your movements are rough.
+Dialogue: 50,0:45:39.36,0:45:41.03,Default,Elsa,0,0,0,,You have no divine protections or techniques.
+Dialogue: 50,0:45:41.03,0:45:44.12,Default,Elsa,0,0,0,,I was hoping I could squeeze some wisdom out of you, but you lack even that.
+Dialogue: 50,0:45:44.12,0:45:47.12,Default,Subaru,0,0,0,,Shut up! I still have my pride!
+Dialogue: 50,0:45:47.12,0:45:49.96,Default,Subaru,0,0,0,,After you put me through all this…
+Dialogue: 50,0:45:50.66,0:45:53.33,Default,Elsa,0,0,0,,I will acknowledge that you have extraordinary determination.
+Dialogue: 50,0:45:53.33,0:45:55.29,Default,Elsa,0,0,0,,If only you could’ve shown that sooner,
+Dialogue: 50,0:45:55.29,0:45:58.09,Default,Elsa,0,0,0,,things might have gone differently for these two.
+Dialogue: 50,0:46:08.77,0:46:10.81,Default,Elsa,0,0,0,,I think it’s time to end this.
+Dialogue: 50,0:46:10.81,0:46:12.39,Default,Elsa,0,0,0,,I’ll send you to meet the angels.
+Dialogue: 50,0:46:30.29,0:46:34.54,Default,Elsa,0,0,0,,Oh, my. I certainly felt that one.
+Dialogue: 50,0:46:42.09,0:46:43.59,Default,Elsa,0,0,0,,Are you surprised?
+Dialogue: 50,0:46:43.59,0:46:46.76,Default,Elsa,0,0,0,,I opened up your belly \Nwhen we passed by one another.
+Dialogue: 50,0:46:46.76,0:46:49.06,Default,Elsa,0,0,0,,This is the one thing I excel at.
+Dialogue: 50,0:46:54.39,0:46:56.23,Default,Elsa,0,0,0,,I knew it…
+Dialogue: 50,0:46:56.65,0:47:00.73,Default,Elsa,0,0,0,,Your guts have such a lovely color!
+Dialogue: 50,0:47:00.98,0:47:03.95,Default,Subaru,0,0,0,,{\i1}It hurts… It hurts… It hurts…{\i0}
+Dialogue: 50,0:47:03.95,0:47:07.16,Default,Elsa,0,0,0,,{\an8}Does it hurt? Are you suffering? In pain?
+Dialogue: 50,0:47:03.95,0:47:06.66,Default,Subaru,0,0,0,,{\i1}It hurts… It hurts… It…{\i0}
+Dialogue: 50,0:47:06.66,0:47:08.16,Default,Subaru,0,0,0,,{\i1}It doesn’t hurt?{\i0}
+Dialogue: 50,0:47:07.16,0:47:09.28,Default,Elsa,0,0,0,,{\an8}Sad? Do you want to die?
+Dialogue: 50,0:47:09.28,0:47:10.66,Default,Subaru,0,0,0,,{\i1}Die?{\i0}
+Dialogue: 50,0:47:10.66,0:47:12.08,Default,Subaru,0,0,0,,{\i1}Am I dead?{\i0}
+Dialogue: 50,0:47:12.08,0:47:13.08,Default,Subaru,0,0,0,,{\i1}I’m still alive?{\i0}
+Dialogue: 50,0:47:13.08,0:47:14.04,Default,Subaru,0,0,0,,{\i1}When will I die?{\i0}
+Dialogue: 50,0:47:14.04,0:47:14.92,Default,Subaru,0,0,0,,{\i1}When will I die?!{\i0}
+Dialogue: 50,0:47:14.92,0:47:21.63,Default,Elsa,0,0,0,,{\an8}Slowly, slowly, slowly, slowly…
+Dialogue: 50,0:47:14.92,0:47:17.33,Default,Subaru,0,0,0,,{\i1}I’m scared. I’m scared. I’m scared.{\i0}
+Dialogue: 50,0:47:17.33,0:47:21.63,Default,Subaru,0,0,0,,{\i1}I’m scared! I’m scared! I’m scared!{\i0}
+Dialogue: 50,0:47:21.63,0:47:23.76,Default,Subaru,0,0,0,,{\i1}I’m gonna die! I’m gonna die! I’m gonna die!{\i0}
+Dialogue: 50,0:47:23.76,0:47:26.09,Default,Elsa,0,0,0,,{\an8}Yes, you’re slowly losing body heat…
+Dialogue: 50,0:47:23.76,0:47:26.09,Default,Subaru,0,0,0,,{\i1}I’m gonna die! I’m gonna die! I’m gonna die!{\i0}
+Dialogue: 50,0:47:26.09,0:47:27.84,Default,Subaru,0,0,0,,{\i1}I’m gonna die!{\i0}
+Dialogue: 50,0:47:27.84,0:47:30.72,Default,Elsa,0,0,0,,{\an8}You’re slowly growing cold…
+Dialogue: 50,0:47:30.72,0:47:33.27,Default,Subaru,0,0,0,,{\i1}Oh, I’m dead.{\i0}
+Dialogue: 50,0:47:36.19,0:47:37.94,Default,Kadomon,0,0,0,,What’s the matter, bud?
+Dialogue: 50,0:47:37.94,0:47:39.48,Default,Kadomon,0,0,0,,You look like you saw a ghost.
+Dialogue: 50,0:47:40.11,0:47:42.11,Default,Kadomon,0,0,0,,Hey, buddy. You okay?
+Dialogue: 50,0:47:43.53,0:47:45.70,Default,Subaru,0,0,0,,I have no idea what’s going on anymore…
+Dialogue: 50,0:47:53.91,0:47:55.62,Default,Kadomon,0,0,0,,You okay there, bud?
+Dialogue: 50,0:47:55.62,0:47:57.17,Default,Kadomon,0,0,0,,Forget about the money.
+Dialogue: 50,0:47:57.17,0:47:58.71,Default,Kadomon,0,0,0,,Here, just take these.
+Dialogue: 50,0:48:08.39,0:48:10.39,Default,Subaru,0,0,0,,Hey, wait…
+Dialogue: 50,0:48:10.39,0:48:13.31,Default,Subaru,0,0,0,,Wait! Please, wait!
+Dialogue: 50,0:48:13.81,0:48:14.89,Default,Subaru,0,0,0,,Wait!
+Dialogue: 50,0:48:14.89,0:48:16.64,Default,Subaru,0,0,0,,Satella!
+Dialogue: 50,0:48:19.31,0:48:20.77,Default,Subaru,750,15,0,,Please don’t ignore me!
+Dialogue: 50,0:48:20.77,0:48:24.61,Default,Subaru,750,15,0,,I guess it’s my fault for going off on my own and not listening to you!
+Dialogue: 50,0:48:24.61,0:48:26.90,Default,Subaru,750,15,0,,But I was desperate!
+Dialogue: 50,0:48:27.45,0:48:31.37,Default,Subaru,750,15,0,,I went back to the loot house after that, \Nbut I couldn’t find you…
+Dialogue: 50,0:48:34.87,0:48:37.25,Default,Subaru,0,0,0,,I’m sorry for only thinking of myself.
+Dialogue: 50,0:48:37.25,0:48:40.13,Default,Subaru,0,0,0,,But I’m glad you’re all right, Satella.
+Dialogue: 50,0:48:42.25,0:48:44.34,Default,Emilia,0,0,0,,What’s your problem?
+Dialogue: 50,0:48:46.13,0:48:47.84,Default,Emilia,0,0,5,,I don’t know who you are,
+Dialogue: 50,0:48:47.84,0:48:50.26,Default,Emilia,0,0,5,,but calling me by the name of the Witch of Envy…
+Dialogue: 50,0:48:50.26,0:48:51.34,Default,Emilia,0,0,5,,What is your problem?!
+Dialogue: 0,0:49:05.03,0:49:05.07,Episode Title,Title,0,0,0,,{=5=10}{\fscy100\fscx100\fnAdobe Caslon Pro Bold\bord0\pos(929.46,148.095)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.03,0:49:05.07,Episode Title,Title,0,0,0,,{=5}{\fscy100\fscx100\fnAdobe Caslon Pro Bold\bord0\pos(917.46,992.595)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.07,0:49:05.11,Episode Title,Title,0,0,0,,{=5}{\fscy99.96\fscx99.96\fnAdobe Caslon Pro Bold\bord0\pos(929.475,148.245)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.07,0:49:05.11,Episode Title,Title,0,0,0,,{=5}{\fscy99.96\fscx99.96\fnAdobe Caslon Pro Bold\bord0\pos(917.475,992.415)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.11,0:49:05.15,Episode Title,Title,0,0,0,,{=5}{\fscy99.92\fscx99.92\fnAdobe Caslon Pro Bold\bord0\pos(929.49,148.41)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.11,0:49:05.15,Episode Title,Title,0,0,0,,{=5}{\fscy99.92\fscx99.92\fnAdobe Caslon Pro Bold\bord0\pos(917.505,992.235)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.15,0:49:05.19,Episode Title,Title,0,0,0,,{=5}{\fscy99.88\fscx99.88\fnAdobe Caslon Pro Bold\bord0\pos(929.505,148.575)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.15,0:49:05.19,Episode Title,Title,0,0,0,,{=5}{\fscy99.88\fscx99.88\fnAdobe Caslon Pro Bold\bord0\pos(917.52,992.055)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.19,0:49:05.23,Episode Title,Title,0,0,0,,{=5}{\fscy99.84\fscx99.84\fnAdobe Caslon Pro Bold\bord0\pos(929.52,148.725)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.19,0:49:05.23,Episode Title,Title,0,0,0,,{=5}{\fscy99.84\fscx99.84\fnAdobe Caslon Pro Bold\bord0\pos(917.535,991.86)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.23,0:49:05.28,Episode Title,Title,0,0,0,,{=5}{\fscy99.8\fscx99.8\fnAdobe Caslon Pro Bold\bord0\pos(929.52,148.89)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.23,0:49:05.28,Episode Title,Title,0,0,0,,{=5}{\fscy99.8\fscx99.8\fnAdobe Caslon Pro Bold\bord0\pos(917.55,991.665)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.28,0:49:05.32,Episode Title,Title,0,0,0,,{=5}{\fscy99.76\fscx99.76\fnAdobe Caslon Pro Bold\bord0\pos(929.565,149.04)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.28,0:49:05.32,Episode Title,Title,0,0,0,,{=5}{\fscy99.76\fscx99.76\fnAdobe Caslon Pro Bold\bord0\pos(917.595,991.5)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.32,0:49:05.36,Episode Title,Title,0,0,0,,{=5}{\fscy99.72\fscx99.72\fnAdobe Caslon Pro Bold\bord0\pos(929.565,149.205)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.32,0:49:05.36,Episode Title,Title,0,0,0,,{=5}{\fscy99.72\fscx99.72\fnAdobe Caslon Pro Bold\bord0\pos(917.595,991.32)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.36,0:49:05.40,Episode Title,Title,0,0,0,,{=5}{\fscy99.68\fscx99.68\fnAdobe Caslon Pro Bold\bord0\pos(929.565,149.37)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.36,0:49:05.40,Episode Title,Title,0,0,0,,{=5}{\fscy99.68\fscx99.68\fnAdobe Caslon Pro Bold\bord0\pos(917.61,991.125)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.40,0:49:05.44,Episode Title,Title,0,0,0,,{=5}{\fscy99.63\fscx99.63\fnAdobe Caslon Pro Bold\bord0\pos(929.58,149.535)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.40,0:49:05.44,Episode Title,Title,0,0,0,,{=5}{\fscy99.63\fscx99.63\fnAdobe Caslon Pro Bold\bord0\pos(917.625,990.93)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.44,0:49:05.48,Episode Title,Title,0,0,0,,{=5}{\fscy99.59\fscx99.59\fnAdobe Caslon Pro Bold\bord0\pos(929.595,149.7)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.44,0:49:05.48,Episode Title,Title,0,0,0,,{=5}{\fscy99.59\fscx99.59\fnAdobe Caslon Pro Bold\bord0\pos(917.64,990.75)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.48,0:49:05.53,Episode Title,Title,0,0,0,,{=5}{\fscy99.55\fscx99.55\fnAdobe Caslon Pro Bold\bord0\pos(929.61,149.85)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.48,0:49:05.53,Episode Title,Title,0,0,0,,{=5}{\fscy99.55\fscx99.55\fnAdobe Caslon Pro Bold\bord0\pos(917.67,990.57)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.53,0:49:05.57,Episode Title,Title,0,0,0,,{=5}{\fscy99.51\fscx99.51\fnAdobe Caslon Pro Bold\bord0\pos(929.64,150.015)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.53,0:49:05.57,Episode Title,Title,0,0,0,,{=5}{\fscy99.51\fscx99.51\fnAdobe Caslon Pro Bold\bord0\pos(917.685,990.375)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.57,0:49:05.61,Episode Title,Title,0,0,0,,{=5}{\fscy99.47\fscx99.47\fnAdobe Caslon Pro Bold\bord0\pos(929.64,150.165)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.57,0:49:05.61,Episode Title,Title,0,0,0,,{=5}{\fscy99.47\fscx99.47\fnAdobe Caslon Pro Bold\bord0\pos(917.7,990.195)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.61,0:49:05.65,Episode Title,Title,0,0,0,,{=5}{\fscy99.43\fscx99.43\fnAdobe Caslon Pro Bold\bord0\pos(929.64,150.33)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.61,0:49:05.65,Episode Title,Title,0,0,0,,{=5}{\fscy99.43\fscx99.43\fnAdobe Caslon Pro Bold\bord0\pos(917.715,990)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.65,0:49:05.69,Episode Title,Title,0,0,0,,{=5}{\fscy99.39\fscx99.39\fnAdobe Caslon Pro Bold\bord0\pos(929.655,150.495)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.65,0:49:05.69,Episode Title,Title,0,0,0,,{=5}{\fscy99.39\fscx99.39\fnAdobe Caslon Pro Bold\bord0\pos(917.73,989.82)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.69,0:49:05.73,Episode Title,Title,0,0,0,,{=5}{\fscy99.35\fscx99.35\fnAdobe Caslon Pro Bold\bord0\pos(929.685,150.63)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.69,0:49:05.73,Episode Title,Title,0,0,0,,{=5}{\fscy99.35\fscx99.35\fnAdobe Caslon Pro Bold\bord0\pos(917.775,989.64)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.73,0:49:05.78,Episode Title,Title,0,0,0,,{=5}{\fscy99.31\fscx99.31\fnAdobe Caslon Pro Bold\bord0\pos(929.7,150.795)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.73,0:49:05.78,Episode Title,Title,0,0,0,,{=5}{\fscy99.31\fscx99.31\fnAdobe Caslon Pro Bold\bord0\pos(917.775,989.46)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.78,0:49:05.82,Episode Title,Title,0,0,0,,{=5}{\fscy99.27\fscx99.27\fnAdobe Caslon Pro Bold\bord0\pos(929.7,150.96)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.78,0:49:05.82,Episode Title,Title,0,0,0,,{=5}{\fscy99.27\fscx99.27\fnAdobe Caslon Pro Bold\bord0\pos(917.79,989.28)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.82,0:49:05.86,Episode Title,Title,0,0,0,,{=5}{\fscy99.22\fscx99.22\fnAdobe Caslon Pro Bold\bord0\pos(929.7,151.125)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.82,0:49:05.86,Episode Title,Title,0,0,0,,{=5}{\fscy99.22\fscx99.22\fnAdobe Caslon Pro Bold\bord0\pos(917.805,989.085)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.86,0:49:05.90,Episode Title,Title,0,0,0,,{=5}{\fscy99.18\fscx99.18\fnAdobe Caslon Pro Bold\bord0\pos(929.715,151.29)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.86,0:49:05.90,Episode Title,Title,0,0,0,,{=5}{\fscy99.18\fscx99.18\fnAdobe Caslon Pro Bold\bord0\pos(917.805,988.89)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.90,0:49:05.94,Episode Title,Title,0,0,0,,{=5}{\fscy99.14\fscx99.14\fnAdobe Caslon Pro Bold\bord0\pos(929.73,151.455)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.90,0:49:05.94,Episode Title,Title,0,0,0,,{=5}{\fscy99.14\fscx99.14\fnAdobe Caslon Pro Bold\bord0\pos(917.82,988.71)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.94,0:49:05.98,Episode Title,Title,0,0,0,,{=5}{\fscy99.1\fscx99.1\fnAdobe Caslon Pro Bold\bord0\pos(929.73,151.62)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.94,0:49:05.98,Episode Title,Title,0,0,0,,{=5}{\fscy99.1\fscx99.1\fnAdobe Caslon Pro Bold\bord0\pos(917.835,988.515)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:05.98,0:49:06.03,Episode Title,Title,0,0,0,,{=5}{\fscy99.06\fscx99.06\fnAdobe Caslon Pro Bold\bord0\pos(929.76,151.77)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:05.98,0:49:06.03,Episode Title,Title,0,0,0,,{=5}{\fscy99.06\fscx99.06\fnAdobe Caslon Pro Bold\bord0\pos(917.88,988.335)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.03,0:49:06.07,Episode Title,Title,0,0,0,,{=5}{\fscy99.02\fscx99.02\fnAdobe Caslon Pro Bold\bord0\pos(929.76,151.92)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.03,0:49:06.07,Episode Title,Title,0,0,0,,{=5}{\fscy99.02\fscx99.02\fnAdobe Caslon Pro Bold\bord0\pos(917.88,988.155)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.07,0:49:06.11,Episode Title,Title,0,0,0,,{=5}{\fscy98.98\fscx98.98\fnAdobe Caslon Pro Bold\bord0\pos(929.775,152.085)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.07,0:49:06.11,Episode Title,Title,0,0,0,,{=5}{\fscy98.98\fscx98.98\fnAdobe Caslon Pro Bold\bord0\pos(917.895,987.975)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.11,0:49:06.15,Episode Title,Title,0,0,0,,{=5}{\fscy98.94\fscx98.94\fnAdobe Caslon Pro Bold\bord0\pos(929.79,152.25)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.11,0:49:06.15,Episode Title,Title,0,0,0,,{=5}{\fscy98.94\fscx98.94\fnAdobe Caslon Pro Bold\bord0\pos(917.925,987.78)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.15,0:49:06.19,Episode Title,Title,0,0,0,,{=5}{\fscy98.9\fscx98.9\fnAdobe Caslon Pro Bold\bord0\pos(929.805,152.4)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.15,0:49:06.19,Episode Title,Title,0,0,0,,{=5}{\fscy98.9\fscx98.9\fnAdobe Caslon Pro Bold\bord0\pos(917.94,987.6)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.19,0:49:06.23,Episode Title,Title,0,0,0,,{=5}{\fscy98.86\fscx98.86\fnAdobe Caslon Pro Bold\bord0\pos(929.82,152.565)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.19,0:49:06.23,Episode Title,Title,0,0,0,,{=5}{\fscy98.86\fscx98.86\fnAdobe Caslon Pro Bold\bord0\pos(917.955,987.42)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.23,0:49:06.28,Episode Title,Title,0,0,0,,{=5}{\fscy98.82\fscx98.82\fnAdobe Caslon Pro Bold\bord0\pos(929.835,152.715)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.23,0:49:06.28,Episode Title,Title,0,0,0,,{=5}{\fscy98.82\fscx98.82\fnAdobe Caslon Pro Bold\bord0\pos(917.97,987.225)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.28,0:49:06.32,Episode Title,Title,0,0,0,,{=5}{\fscy98.78\fscx98.78\fnAdobe Caslon Pro Bold\bord0\pos(929.85,152.88)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.28,0:49:06.32,Episode Title,Title,0,0,0,,{=5}{\fscy98.78\fscx98.78\fnAdobe Caslon Pro Bold\bord0\pos(917.985,987.045)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.32,0:49:06.36,Episode Title,Title,0,0,0,,{=5}{\fscy98.73\fscx98.73\fnAdobe Caslon Pro Bold\bord0\pos(929.865,153.045)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.32,0:49:06.36,Episode Title,Title,0,0,0,,{=5}{\fscy98.73\fscx98.73\fnAdobe Caslon Pro Bold\bord0\pos(918.015,986.85)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.36,0:49:06.40,Episode Title,Title,0,0,0,,{=5}{\fscy98.69\fscx98.69\fnAdobe Caslon Pro Bold\bord0\pos(929.865,153.195)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.36,0:49:06.40,Episode Title,Title,0,0,0,,{=5}{\fscy98.69\fscx98.69\fnAdobe Caslon Pro Bold\bord0\pos(918.03,986.67)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.40,0:49:06.44,Episode Title,Title,0,0,0,,{=5}{\fscy98.65\fscx98.65\fnAdobe Caslon Pro Bold\bord0\pos(929.88,153.36)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.40,0:49:06.44,Episode Title,Title,0,0,0,,{=5}{\fscy98.65\fscx98.65\fnAdobe Caslon Pro Bold\bord0\pos(918.045,986.49)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.44,0:49:06.49,Episode Title,Title,0,0,0,,{=5}{\fscy98.61\fscx98.61\fnAdobe Caslon Pro Bold\bord0\pos(929.895,153.525)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.44,0:49:06.49,Episode Title,Title,0,0,0,,{=5}{\fscy98.61\fscx98.61\fnAdobe Caslon Pro Bold\bord0\pos(918.06,986.31)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.49,0:49:06.53,Episode Title,Title,0,0,0,,{=5}{\fscy98.57\fscx98.57\fnAdobe Caslon Pro Bold\bord0\pos(929.91,153.69)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.49,0:49:06.53,Episode Title,Title,0,0,0,,{=5}{\fscy98.57\fscx98.57\fnAdobe Caslon Pro Bold\bord0\pos(918.075,986.115)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.53,0:49:06.57,Episode Title,Title,0,0,0,,{=5}{\fscy98.53\fscx98.53\fnAdobe Caslon Pro Bold\bord0\pos(929.91,153.84)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.53,0:49:06.57,Episode Title,Title,0,0,0,,{=5}{\fscy98.53\fscx98.53\fnAdobe Caslon Pro Bold\bord0\pos(918.09,985.935)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.57,0:49:06.61,Episode Title,Title,0,0,0,,{=5}{\fscy98.49\fscx98.49\fnAdobe Caslon Pro Bold\bord0\pos(929.925,154.005)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.57,0:49:06.61,Episode Title,Title,0,0,0,,{=5}{\fscy98.49\fscx98.49\fnAdobe Caslon Pro Bold\bord0\pos(918.105,985.755)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.61,0:49:06.65,Episode Title,Title,0,0,0,,{=5}{\fscy98.45\fscx98.45\fnAdobe Caslon Pro Bold\bord0\pos(929.94,154.155)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.61,0:49:06.65,Episode Title,Title,0,0,0,,{=5}{\fscy98.45\fscx98.45\fnAdobe Caslon Pro Bold\bord0\pos(918.135,985.56)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.65,0:49:06.69,Episode Title,Title,0,0,0,,{=5}{\fscy98.41\fscx98.41\fnAdobe Caslon Pro Bold\bord0\pos(929.955,154.32)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.65,0:49:06.69,Episode Title,Title,0,0,0,,{=5}{\fscy98.41\fscx98.41\fnAdobe Caslon Pro Bold\bord0\pos(918.15,985.38)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.69,0:49:06.74,Episode Title,Title,0,0,0,,{=5}{\fscy98.37\fscx98.37\fnAdobe Caslon Pro Bold\bord0\pos(929.97,154.485)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.69,0:49:06.74,Episode Title,Title,0,0,0,,{=5}{\fscy98.37\fscx98.37\fnAdobe Caslon Pro Bold\bord0\pos(918.165,985.2)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.74,0:49:06.78,Episode Title,Title,0,0,0,,{=5}{\fscy98.33\fscx98.33\fnAdobe Caslon Pro Bold\bord0\pos(929.985,154.635)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.74,0:49:06.78,Episode Title,Title,0,0,0,,{=5}{\fscy98.33\fscx98.33\fnAdobe Caslon Pro Bold\bord0\pos(918.18,985.005)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.78,0:49:06.82,Episode Title,Title,0,0,0,,{=5}{\fscy98.29\fscx98.29\fnAdobe Caslon Pro Bold\bord0\pos(930,154.8)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.78,0:49:06.82,Episode Title,Title,0,0,0,,{=5}{\fscy98.29\fscx98.29\fnAdobe Caslon Pro Bold\bord0\pos(918.195,984.825)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.82,0:49:06.86,Episode Title,Title,0,0,0,,{=5}{\fscy98.24\fscx98.24\fnAdobe Caslon Pro Bold\bord0\pos(930,154.965)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.82,0:49:06.86,Episode Title,Title,0,0,0,,{=5}{\fscy98.24\fscx98.24\fnAdobe Caslon Pro Bold\bord0\pos(918.21,984.63)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.86,0:49:06.90,Episode Title,Title,0,0,0,,{=5}{\fscy98.2\fscx98.2\fnAdobe Caslon Pro Bold\bord0\pos(930.015,155.115)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.86,0:49:06.90,Episode Title,Title,0,0,0,,{=5}{\fscy98.2\fscx98.2\fnAdobe Caslon Pro Bold\bord0\pos(918.24,984.45)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.90,0:49:06.94,Episode Title,Title,0,0,0,,{=5}{\fscy98.16\fscx98.16\fnAdobe Caslon Pro Bold\bord0\pos(930.03,155.28)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.90,0:49:06.94,Episode Title,Title,0,0,0,,{=5}{\fscy98.16\fscx98.16\fnAdobe Caslon Pro Bold\bord0\pos(918.255,984.27)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.94,0:49:06.99,Episode Title,Title,0,0,0,,{=5}{\fscy98.12\fscx98.12\fnAdobe Caslon Pro Bold\bord0\pos(930.045,155.445)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.94,0:49:06.99,Episode Title,Title,0,0,0,,{=5}{\fscy98.12\fscx98.12\fnAdobe Caslon Pro Bold\bord0\pos(918.27,984.09)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:06.99,0:49:07.03,Episode Title,Title,0,0,0,,{=5}{\fscy98.08\fscx98.08\fnAdobe Caslon Pro Bold\bord0\pos(930.06,155.595)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:06.99,0:49:07.03,Episode Title,Title,0,0,0,,{=5}{\fscy98.08\fscx98.08\fnAdobe Caslon Pro Bold\bord0\pos(918.285,983.895)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.03,0:49:07.07,Episode Title,Title,0,0,0,,{=5}{\fscy98.04\fscx98.04\fnAdobe Caslon Pro Bold\bord0\pos(930.075,155.76)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.03,0:49:07.07,Episode Title,Title,0,0,0,,{=5}{\fscy98.04\fscx98.04\fnAdobe Caslon Pro Bold\bord0\pos(918.3,983.715)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.07,0:49:07.11,Episode Title,Title,0,0,0,,{=5}{\fscy98\fscx98\fnAdobe Caslon Pro Bold\bord0\pos(930.075,155.91)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.07,0:49:07.11,Episode Title,Title,0,0,0,,{=5}{\fscy98\fscx98\fnAdobe Caslon Pro Bold\bord0\pos(918.315,983.535)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.11,0:49:07.15,Episode Title,Title,0,0,0,,{=5}{\fscy97.96\fscx97.96\fnAdobe Caslon Pro Bold\bord0\pos(930.09,156.075)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.11,0:49:07.15,Episode Title,Title,0,0,0,,{=5}{\fscy97.96\fscx97.96\fnAdobe Caslon Pro Bold\bord0\pos(918.345,983.34)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.15,0:49:07.19,Episode Title,Title,0,0,0,,{=5}{\fscy97.92\fscx97.92\fnAdobe Caslon Pro Bold\bord0\pos(930.105,156.24)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.15,0:49:07.19,Episode Title,Title,0,0,0,,{=5}{\fscy97.92\fscx97.92\fnAdobe Caslon Pro Bold\bord0\pos(918.36,983.16)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.19,0:49:07.24,Episode Title,Title,0,0,0,,{=5}{\fscy97.88\fscx97.88\fnAdobe Caslon Pro Bold\bord0\pos(930.12,156.405)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.19,0:49:07.24,Episode Title,Title,0,0,0,,{=5}{\fscy97.88\fscx97.88\fnAdobe Caslon Pro Bold\bord0\pos(918.375,982.98)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.24,0:49:07.28,Episode Title,Title,0,0,0,,{=5}{\fscy97.84\fscx97.84\fnAdobe Caslon Pro Bold\bord0\pos(930.135,156.555)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.24,0:49:07.28,Episode Title,Title,0,0,0,,{=5}{\fscy97.84\fscx97.84\fnAdobe Caslon Pro Bold\bord0\pos(918.39,982.785)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.28,0:49:07.32,Episode Title,Title,0,0,0,,{=5}{\fscy97.8\fscx97.8\fnAdobe Caslon Pro Bold\bord0\pos(930.135,156.72)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.28,0:49:07.32,Episode Title,Title,0,0,0,,{=5}{\fscy97.8\fscx97.8\fnAdobe Caslon Pro Bold\bord0\pos(918.405,982.605)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.32,0:49:07.36,Episode Title,Title,0,0,0,,{=5}{\fscy97.76\fscx97.76\fnAdobe Caslon Pro Bold\bord0\pos(930.15,156.87)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.32,0:49:07.36,Episode Title,Title,0,0,0,,{=5}{\fscy97.76\fscx97.76\fnAdobe Caslon Pro Bold\bord0\pos(918.42,982.425)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.36,0:49:07.40,Episode Title,Title,0,0,0,,{=5}{\fscy97.71\fscx97.71\fnAdobe Caslon Pro Bold\bord0\pos(930.165,157.035)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.36,0:49:07.40,Episode Title,Title,0,0,0,,{=5}{\fscy97.71\fscx97.71\fnAdobe Caslon Pro Bold\bord0\pos(918.435,982.23)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.40,0:49:07.44,Episode Title,Title,0,0,0,,{=5}{\fscy97.67\fscx97.67\fnAdobe Caslon Pro Bold\bord0\pos(930.18,157.2)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.40,0:49:07.44,Episode Title,Title,0,0,0,,{=5}{\fscy97.67\fscx97.67\fnAdobe Caslon Pro Bold\bord0\pos(918.45,982.05)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.44,0:49:07.49,Episode Title,Title,0,0,0,,{=5}{\fscy97.63\fscx97.63\fnAdobe Caslon Pro Bold\bord0\pos(930.195,157.35)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.44,0:49:07.49,Episode Title,Title,0,0,0,,{=5}{\fscy97.63\fscx97.63\fnAdobe Caslon Pro Bold\bord0\pos(918.48,981.87)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.49,0:49:07.53,Episode Title,Title,0,0,0,,{=5}{\fscy97.59\fscx97.59\fnAdobe Caslon Pro Bold\bord0\pos(930.21,157.515)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.49,0:49:07.53,Episode Title,Title,0,0,0,,{=5}{\fscy97.59\fscx97.59\fnAdobe Caslon Pro Bold\bord0\pos(918.495,981.675)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.53,0:49:07.57,Episode Title,Title,0,0,0,,{=5}{\fscy97.55\fscx97.55\fnAdobe Caslon Pro Bold\bord0\pos(930.21,157.68)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.53,0:49:07.57,Episode Title,Title,0,0,0,,{=5}{\fscy97.55\fscx97.55\fnAdobe Caslon Pro Bold\bord0\pos(918.51,981.495)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.57,0:49:07.61,Episode Title,Title,0,0,0,,{=5}{\fscy97.51\fscx97.51\fnAdobe Caslon Pro Bold\bord0\pos(930.225,157.83)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.57,0:49:07.61,Episode Title,Title,0,0,0,,{=5}{\fscy97.51\fscx97.51\fnAdobe Caslon Pro Bold\bord0\pos(918.525,981.315)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.61,0:49:07.65,Episode Title,Title,0,0,0,,{=5}{\fscy97.47\fscx97.47\fnAdobe Caslon Pro Bold\bord0\pos(930.24,157.995)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.61,0:49:07.65,Episode Title,Title,0,0,0,,{=5}{\fscy97.47\fscx97.47\fnAdobe Caslon Pro Bold\bord0\pos(918.54,981.12)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.65,0:49:07.69,Episode Title,Title,0,0,0,,{=5}{\fscy97.43\fscx97.43\fnAdobe Caslon Pro Bold\bord0\pos(930.255,158.16)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.65,0:49:07.69,Episode Title,Title,0,0,0,,{=5}{\fscy97.43\fscx97.43\fnAdobe Caslon Pro Bold\bord0\pos(918.57,980.94)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.69,0:49:07.74,Episode Title,Title,0,0,0,,{=5}{\fscy97.39\fscx97.39\fnAdobe Caslon Pro Bold\bord0\pos(930.27,158.31)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.69,0:49:07.74,Episode Title,Title,0,0,0,,{=5}{\fscy97.39\fscx97.39\fnAdobe Caslon Pro Bold\bord0\pos(918.585,980.745)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.74,0:49:07.78,Episode Title,Title,0,0,0,,{=5}{\fscy97.35\fscx97.35\fnAdobe Caslon Pro Bold\bord0\pos(930.285,158.475)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.74,0:49:07.78,Episode Title,Title,0,0,0,,{=5}{\fscy97.35\fscx97.35\fnAdobe Caslon Pro Bold\bord0\pos(918.6,980.565)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.78,0:49:07.82,Episode Title,Title,0,0,0,,{=5}{\fscy97.31\fscx97.31\fnAdobe Caslon Pro Bold\bord0\pos(930.285,158.64)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.78,0:49:07.82,Episode Title,Title,0,0,0,,{=5}{\fscy97.31\fscx97.31\fnAdobe Caslon Pro Bold\bord0\pos(918.615,980.385)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.82,0:49:07.86,Episode Title,Title,0,0,0,,{=5}{\fscy97.26\fscx97.26\fnAdobe Caslon Pro Bold\bord0\pos(930.3,158.79)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.82,0:49:07.86,Episode Title,Title,0,0,0,,{=5}{\fscy97.26\fscx97.26\fnAdobe Caslon Pro Bold\bord0\pos(918.63,980.19)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.86,0:49:07.90,Episode Title,Title,0,0,0,,{=5}{\fscy97.22\fscx97.22\fnAdobe Caslon Pro Bold\bord0\pos(930.315,158.955)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.86,0:49:07.90,Episode Title,Title,0,0,0,,{=5}{\fscy97.22\fscx97.22\fnAdobe Caslon Pro Bold\bord0\pos(918.645,980.01)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.90,0:49:07.94,Episode Title,Title,0,0,0,,{=5}{\fscy97.18\fscx97.18\fnAdobe Caslon Pro Bold\bord0\pos(930.33,159.12)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.90,0:49:07.94,Episode Title,Title,0,0,0,,{=5}{\fscy97.18\fscx97.18\fnAdobe Caslon Pro Bold\bord0\pos(918.675,979.83)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.94,0:49:07.99,Episode Title,Title,0,0,0,,{=5}{\fscy97.14\fscx97.14\fnAdobe Caslon Pro Bold\bord0\pos(930.345,159.27)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.94,0:49:07.99,Episode Title,Title,0,0,0,,{=5}{\fscy97.14\fscx97.14\fnAdobe Caslon Pro Bold\bord0\pos(918.69,979.635)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:07.99,0:49:08.03,Episode Title,Title,0,0,0,,{=5}{\fscy97.1\fscx97.1\fnAdobe Caslon Pro Bold\bord0\pos(930.36,159.435)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:07.99,0:49:08.03,Episode Title,Title,0,0,0,,{=5}{\fscy97.1\fscx97.1\fnAdobe Caslon Pro Bold\bord0\pos(918.705,979.455)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.03,0:49:08.07,Episode Title,Title,0,0,0,,{=5}{\fscy97.06\fscx97.06\fnAdobe Caslon Pro Bold\bord0\pos(930.36,159.585)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.03,0:49:08.07,Episode Title,Title,0,0,0,,{=5}{\fscy97.06\fscx97.06\fnAdobe Caslon Pro Bold\bord0\pos(918.72,979.275)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.07,0:49:08.11,Episode Title,Title,0,0,0,,{=5}{\fscy97.02\fscx97.02\fnAdobe Caslon Pro Bold\bord0\pos(930.375,159.75)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.07,0:49:08.11,Episode Title,Title,0,0,0,,{=5}{\fscy97.02\fscx97.02\fnAdobe Caslon Pro Bold\bord0\pos(918.735,979.095)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.11,0:49:08.15,Episode Title,Title,0,0,0,,{=5}{\fscy96.98\fscx96.98\fnAdobe Caslon Pro Bold\bord0\pos(930.39,159.915)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.11,0:49:08.15,Episode Title,Title,0,0,0,,{=5}{\fscy96.98\fscx96.98\fnAdobe Caslon Pro Bold\bord0\pos(918.75,978.9)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.15,0:49:08.20,Episode Title,Title,0,0,0,,{=5}{\fscy96.94\fscx96.94\fnAdobe Caslon Pro Bold\bord0\pos(930.405,160.065)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.15,0:49:08.20,Episode Title,Title,0,0,0,,{=5}{\fscy96.94\fscx96.94\fnAdobe Caslon Pro Bold\bord0\pos(918.765,978.72)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.20,0:49:08.24,Episode Title,Title,0,0,0,,{=5}{\fscy96.9\fscx96.9\fnAdobe Caslon Pro Bold\bord0\pos(930.42,160.23)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.20,0:49:08.24,Episode Title,Title,0,0,0,,{=5}{\fscy96.9\fscx96.9\fnAdobe Caslon Pro Bold\bord0\pos(918.78,978.525)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.24,0:49:08.28,Episode Title,Title,0,0,0,,{=5}{\fscy96.86\fscx96.86\fnAdobe Caslon Pro Bold\bord0\pos(930.435,160.395)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.24,0:49:08.28,Episode Title,Title,0,0,0,,{=5}{\fscy96.86\fscx96.86\fnAdobe Caslon Pro Bold\bord0\pos(918.81,978.345)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.28,0:49:08.32,Episode Title,Title,0,0,0,,{=5}{\fscy96.82\fscx96.82\fnAdobe Caslon Pro Bold\bord0\pos(930.45,160.545)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.28,0:49:08.32,Episode Title,Title,0,0,0,,{=5}{\fscy96.82\fscx96.82\fnAdobe Caslon Pro Bold\bord0\pos(918.825,978.165)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.32,0:49:08.36,Episode Title,Title,0,0,0,,{=5}{\fscy96.77\fscx96.77\fnAdobe Caslon Pro Bold\bord0\pos(930.45,160.71)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.32,0:49:08.36,Episode Title,Title,0,0,0,,{=5}{\fscy96.77\fscx96.77\fnAdobe Caslon Pro Bold\bord0\pos(918.84,977.97)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.36,0:49:08.40,Episode Title,Title,0,0,0,,{=5}{\fscy96.73\fscx96.73\fnAdobe Caslon Pro Bold\bord0\pos(930.465,160.875)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.36,0:49:08.40,Episode Title,Title,0,0,0,,{=5}{\fscy96.73\fscx96.73\fnAdobe Caslon Pro Bold\bord0\pos(918.855,977.79)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.40,0:49:08.45,Episode Title,Title,0,0,0,,{=5}{\fscy96.69\fscx96.69\fnAdobe Caslon Pro Bold\bord0\pos(930.48,161.025)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.40,0:49:08.45,Episode Title,Title,0,0,0,,{=5}{\fscy96.69\fscx96.69\fnAdobe Caslon Pro Bold\bord0\pos(918.87,977.61)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.45,0:49:08.49,Episode Title,Title,0,0,0,,{=5}{\fscy96.65\fscx96.65\fnAdobe Caslon Pro Bold\bord0\pos(930.495,161.19)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.45,0:49:08.49,Episode Title,Title,0,0,0,,{=5}{\fscy96.65\fscx96.65\fnAdobe Caslon Pro Bold\bord0\pos(918.885,977.415)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.49,0:49:08.53,Episode Title,Title,0,0,0,,{=5}{\fscy96.61\fscx96.61\fnAdobe Caslon Pro Bold\bord0\pos(930.495,161.355)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.49,0:49:08.53,Episode Title,Title,0,0,0,,{=5}{\fscy96.61\fscx96.61\fnAdobe Caslon Pro Bold\bord0\pos(918.9,977.235)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.53,0:49:08.57,Episode Title,Title,0,0,0,,{=5}{\fscy96.57\fscx96.57\fnAdobe Caslon Pro Bold\bord0\pos(930.51,161.52)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.53,0:49:08.57,Episode Title,Title,0,0,0,,{=5}{\fscy96.57\fscx96.57\fnAdobe Caslon Pro Bold\bord0\pos(918.93,977.055)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.57,0:49:08.61,Episode Title,Title,0,0,0,,{=5}{\fscy96.53\fscx96.53\fnAdobe Caslon Pro Bold\bord0\pos(930.525,161.67)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.57,0:49:08.61,Episode Title,Title,0,0,0,,{=5}{\fscy96.53\fscx96.53\fnAdobe Caslon Pro Bold\bord0\pos(918.945,976.86)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.61,0:49:08.65,Episode Title,Title,0,0,0,,{=5}{\fscy96.49\fscx96.49\fnAdobe Caslon Pro Bold\bord0\pos(930.54,161.835)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.61,0:49:08.65,Episode Title,Title,0,0,0,,{=5}{\fscy96.49\fscx96.49\fnAdobe Caslon Pro Bold\bord0\pos(918.96,976.68)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.65,0:49:08.70,Episode Title,Title,0,0,0,,{=5}{\fscy96.45\fscx96.45\fnAdobe Caslon Pro Bold\bord0\pos(930.555,161.985)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.65,0:49:08.70,Episode Title,Title,0,0,0,,{=5}{\fscy96.45\fscx96.45\fnAdobe Caslon Pro Bold\bord0\pos(918.975,976.5)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.70,0:49:08.74,Episode Title,Title,0,0,0,,{=5}{\fscy96.41\fscx96.41\fnAdobe Caslon Pro Bold\bord0\pos(930.57,162.15)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.70,0:49:08.74,Episode Title,Title,0,0,0,,{=5}{\fscy96.41\fscx96.41\fnAdobe Caslon Pro Bold\bord0\pos(918.99,976.305)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.74,0:49:08.78,Episode Title,Title,0,0,0,,{=5}{\fscy96.37\fscx96.37\fnAdobe Caslon Pro Bold\bord0\pos(930.57,162.3)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.74,0:49:08.78,Episode Title,Title,0,0,0,,{=5}{\fscy96.37\fscx96.37\fnAdobe Caslon Pro Bold\bord0\pos(919.02,976.125)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.78,0:49:08.82,Episode Title,Title,0,0,0,,{=5}{\fscy96.33\fscx96.33\fnAdobe Caslon Pro Bold\bord0\pos(930.585,162.465)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.78,0:49:08.82,Episode Title,Title,0,0,0,,{=5}{\fscy96.33\fscx96.33\fnAdobe Caslon Pro Bold\bord0\pos(919.035,975.945)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.82,0:49:08.86,Episode Title,Title,0,0,0,,{=5}{\fscy96.29\fscx96.29\fnAdobe Caslon Pro Bold\bord0\pos(930.6,162.63)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.82,0:49:08.86,Episode Title,Title,0,0,0,,{=5}{\fscy96.29\fscx96.29\fnAdobe Caslon Pro Bold\bord0\pos(919.05,975.75)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.86,0:49:08.90,Episode Title,Title,0,0,0,,{=5}{\fscy96.24\fscx96.24\fnAdobe Caslon Pro Bold\bord0\pos(930.615,162.78)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.86,0:49:08.90,Episode Title,Title,0,0,0,,{=5}{\fscy96.24\fscx96.24\fnAdobe Caslon Pro Bold\bord0\pos(919.065,975.57)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.90,0:49:08.95,Episode Title,Title,0,0,0,,{=5}{\fscy96.2\fscx96.2\fnAdobe Caslon Pro Bold\bord0\pos(930.63,162.945)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.90,0:49:08.95,Episode Title,Title,0,0,0,,{=5}{\fscy96.2\fscx96.2\fnAdobe Caslon Pro Bold\bord0\pos(919.08,975.39)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.95,0:49:08.99,Episode Title,Title,0,0,0,,{=5}{\fscy96.16\fscx96.16\fnAdobe Caslon Pro Bold\bord0\pos(930.645,163.11)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.95,0:49:08.99,Episode Title,Title,0,0,0,,{=5}{\fscy96.16\fscx96.16\fnAdobe Caslon Pro Bold\bord0\pos(919.095,975.195)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:08.99,0:49:09.03,Episode Title,Title,0,0,0,,{=5}{\fscy96.12\fscx96.12\fnAdobe Caslon Pro Bold\bord0\pos(930.645,163.26)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:08.99,0:49:09.03,Episode Title,Title,0,0,0,,{=5}{\fscy96.12\fscx96.12\fnAdobe Caslon Pro Bold\bord0\pos(919.11,975.015)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.03,0:49:09.07,Episode Title,Title,0,0,0,,{=5}{\fscy96.08\fscx96.08\fnAdobe Caslon Pro Bold\bord0\pos(930.66,163.425)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.03,0:49:09.07,Episode Title,Title,0,0,0,,{=5}{\fscy96.08\fscx96.08\fnAdobe Caslon Pro Bold\bord0\pos(919.125,974.835)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.07,0:49:09.11,Episode Title,Title,0,0,0,,{=5}{\fscy96.04\fscx96.04\fnAdobe Caslon Pro Bold\bord0\pos(930.675,163.59)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.07,0:49:09.11,Episode Title,Title,0,0,0,,{=5}{\fscy96.04\fscx96.04\fnAdobe Caslon Pro Bold\bord0\pos(919.155,974.64)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.11,0:49:09.15,Episode Title,Title,0,0,0,,{=5}{\fscy96\fscx96\fnAdobe Caslon Pro Bold\bord0\pos(930.69,163.74)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.11,0:49:09.15,Episode Title,Title,0,0,0,,{=5}{\fscy96\fscx96\fnAdobe Caslon Pro Bold\bord0\pos(919.17,974.46)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.15,0:49:09.20,Episode Title,Title,0,0,0,,{=5}{\fscy95.96\fscx95.96\fnAdobe Caslon Pro Bold\bord0\pos(930.705,163.905)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.15,0:49:09.20,Episode Title,Title,0,0,0,,{=5}{\fscy95.96\fscx95.96\fnAdobe Caslon Pro Bold\bord0\pos(919.185,974.265)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.20,0:49:09.24,Episode Title,Title,0,0,0,,{=5}{\fscy95.92\fscx95.92\fnAdobe Caslon Pro Bold\bord0\pos(930.72,164.07)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.20,0:49:09.24,Episode Title,Title,0,0,0,,{=5}{\fscy95.92\fscx95.92\fnAdobe Caslon Pro Bold\bord0\pos(919.2,974.085)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.24,0:49:09.28,Episode Title,Title,0,0,0,,{=5}{\fscy95.88\fscx95.88\fnAdobe Caslon Pro Bold\bord0\pos(930.72,164.22)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.24,0:49:09.28,Episode Title,Title,0,0,0,,{=5}{\fscy95.88\fscx95.88\fnAdobe Caslon Pro Bold\bord0\pos(919.215,973.905)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.28,0:49:09.32,Episode Title,Title,0,0,0,,{=5}{\fscy95.84\fscx95.84\fnAdobe Caslon Pro Bold\bord0\pos(930.735,164.385)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.28,0:49:09.32,Episode Title,Title,0,0,0,,{=5}{\fscy95.84\fscx95.84\fnAdobe Caslon Pro Bold\bord0\pos(919.245,973.725)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.32,0:49:09.36,Episode Title,Title,0,0,0,,{=5}{\fscy95.79\fscx95.79\fnAdobe Caslon Pro Bold\bord0\pos(930.75,164.55)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.32,0:49:09.36,Episode Title,Title,0,0,0,,{=5}{\fscy95.79\fscx95.79\fnAdobe Caslon Pro Bold\bord0\pos(919.26,973.53)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.36,0:49:09.40,Episode Title,Title,0,0,0,,{=5}{\fscy95.75\fscx95.75\fnAdobe Caslon Pro Bold\bord0\pos(930.765,164.7)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.36,0:49:09.40,Episode Title,Title,0,0,0,,{=5}{\fscy95.75\fscx95.75\fnAdobe Caslon Pro Bold\bord0\pos(919.275,973.35)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.40,0:49:09.45,Episode Title,Title,0,0,0,,{=5}{\fscy95.71\fscx95.71\fnAdobe Caslon Pro Bold\bord0\pos(930.78,164.865)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.40,0:49:09.45,Episode Title,Title,0,0,0,,{=5}{\fscy95.71\fscx95.71\fnAdobe Caslon Pro Bold\bord0\pos(919.29,973.17)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.45,0:49:09.49,Episode Title,Title,0,0,0,,{=5}{\fscy95.67\fscx95.67\fnAdobe Caslon Pro Bold\bord0\pos(930.78,165.015)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.45,0:49:09.49,Episode Title,Title,0,0,0,,{=5}{\fscy95.67\fscx95.67\fnAdobe Caslon Pro Bold\bord0\pos(919.305,972.975)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.49,0:49:09.53,Episode Title,Title,0,0,0,,{=5}{\fscy95.63\fscx95.63\fnAdobe Caslon Pro Bold\bord0\pos(930.795,165.18)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.49,0:49:09.53,Episode Title,Title,0,0,0,,{=5}{\fscy95.63\fscx95.63\fnAdobe Caslon Pro Bold\bord0\pos(919.32,972.795)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.53,0:49:09.57,Episode Title,Title,0,0,0,,{=5}{\fscy95.59\fscx95.59\fnAdobe Caslon Pro Bold\bord0\pos(930.81,165.345)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.53,0:49:09.57,Episode Title,Title,0,0,0,,{=5}{\fscy95.59\fscx95.59\fnAdobe Caslon Pro Bold\bord0\pos(919.335,972.6)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.57,0:49:09.61,Episode Title,Title,0,0,0,,{=5}{\fscy95.55\fscx95.55\fnAdobe Caslon Pro Bold\bord0\pos(930.825,165.495)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.57,0:49:09.61,Episode Title,Title,0,0,0,,{=5}{\fscy95.55\fscx95.55\fnAdobe Caslon Pro Bold\bord0\pos(919.35,972.42)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.61,0:49:09.65,Episode Title,Title,0,0,0,,{=5}{\fscy95.51\fscx95.51\fnAdobe Caslon Pro Bold\bord0\pos(930.84,165.66)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.61,0:49:09.65,Episode Title,Title,0,0,0,,{=5}{\fscy95.51\fscx95.51\fnAdobe Caslon Pro Bold\bord0\pos(919.38,972.24)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.65,0:49:09.70,Episode Title,Title,0,0,0,,{=5}{\fscy95.47\fscx95.47\fnAdobe Caslon Pro Bold\bord0\pos(930.855,165.825)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.65,0:49:09.70,Episode Title,Title,0,0,0,,{=5}{\fscy95.47\fscx95.47\fnAdobe Caslon Pro Bold\bord0\pos(919.395,972.06)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.70,0:49:09.74,Episode Title,Title,0,0,0,,{=5}{\fscy95.43\fscx95.43\fnAdobe Caslon Pro Bold\bord0\pos(930.87,165.975)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.70,0:49:09.74,Episode Title,Title,0,0,0,,{=5}{\fscy95.43\fscx95.43\fnAdobe Caslon Pro Bold\bord0\pos(919.41,971.865)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.74,0:49:09.78,Episode Title,Title,0,0,0,,{=5}{\fscy95.39\fscx95.39\fnAdobe Caslon Pro Bold\bord0\pos(930.87,166.14)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.74,0:49:09.78,Episode Title,Title,0,0,0,,{=5}{\fscy95.39\fscx95.39\fnAdobe Caslon Pro Bold\bord0\pos(919.425,971.685)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.78,0:49:09.82,Episode Title,Title,0,0,0,,{=5}{\fscy95.35\fscx95.35\fnAdobe Caslon Pro Bold\bord0\pos(930.885,166.29)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.78,0:49:09.82,Episode Title,Title,0,0,0,,{=5}{\fscy95.35\fscx95.35\fnAdobe Caslon Pro Bold\bord0\pos(919.44,971.49)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.82,0:49:09.86,Episode Title,Title,0,0,0,,{=5}{\fscy95.31\fscx95.31\fnAdobe Caslon Pro Bold\bord0\pos(930.9,166.455)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.82,0:49:09.86,Episode Title,Title,0,0,0,,{=5}{\fscy95.31\fscx95.31\fnAdobe Caslon Pro Bold\bord0\pos(919.47,971.31)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.86,0:49:09.91,Episode Title,Title,0,0,0,,{=5}{\fscy95.27\fscx95.27\fnAdobe Caslon Pro Bold\bord0\pos(930.915,166.605)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.86,0:49:09.91,Episode Title,Title,0,0,0,,{=5}{\fscy95.27\fscx95.27\fnAdobe Caslon Pro Bold\bord0\pos(919.485,971.13)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.91,0:49:09.95,Episode Title,Title,0,0,0,,{=5}{\fscy95.22\fscx95.22\fnAdobe Caslon Pro Bold\bord0\pos(930.93,166.77)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.91,0:49:09.95,Episode Title,Title,0,0,0,,{=5}{\fscy95.22\fscx95.22\fnAdobe Caslon Pro Bold\bord0\pos(919.5,970.95)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.95,0:49:09.99,Episode Title,Title,0,0,0,,{=5}{\fscy95.18\fscx95.18\fnAdobe Caslon Pro Bold\bord0\pos(930.93,166.935)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.95,0:49:09.99,Episode Title,Title,0,0,0,,{=5}{\fscy95.18\fscx95.18\fnAdobe Caslon Pro Bold\bord0\pos(919.515,970.755)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:49:09.99,0:49:10.03,Episode Title,Title,0,0,0,,{=5}{\fscy95.14\fscx95.14\fnAdobe Caslon Pro Bold\bord0\pos(930.945,167.1)\blur0.50}{\fs129\i1\fax0.3}The  {\i0\fax0\fs165\c&HFDFDFD&}End {\fs129\i1\fax0.3}of the   {\c&H8B7587&\i0\fax0\fs195}Begin{\i0\fax0\fs165\c&HFDFDFD&}ning {\fs129\i1\fax0.3}and
+Dialogue: 0,0:49:09.99,0:49:10.03,Episode Title,Title,0,0,0,,{=5=11}{\fscy95.14\fscx95.14\fnAdobe Caslon Pro Bold\bord0\pos(919.53,970.575)\blur0.50}{\fs129\i1\fax0.3}the  {\i0\fax0\fs165\c&HFDFDFD&}Beginning {\fs129\i1\fax0.3}of the   {\i0\fax0\fs165\c&HFDFDFD&}End
+Dialogue: 0,0:04:45.16,0:04:45.41,Signs,Text,0,0,0,,{=12}{\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(794.109,271.346)}Phone Menu
+Dialogue: 0,0:04:45.16,0:04:45.41,Signs,Text,0,0,0,,{\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(765.177,522.282)}Contacts
+Dialogue: 0,0:04:45.16,0:04:45.41,Signs,Text,0,0,0,,{\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(803.799,561.201)}Group Search
+Dialogue: 0,0:04:45.16,0:04:45.41,Signs,Text,0,0,0,,{\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.05\blur0.9\pos(803.599,601.399)}Abbreviations
+Dialogue: 0,0:04:45.16,0:04:45.41,Signs,Text,0,0,0,,{\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.06\blur0.9\pos(804.2,642.4)}New Contacts
+Dialogue: 0,0:04:45.41,0:04:45.49,Signs,Text,0,0,0,,{=9}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.435,286.02)}Contacts
+Dialogue: 0,0:04:45.41,0:04:45.49,Signs,Text,0,0,0,,{=8}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.4,450.405)}City Hall
+Dialogue: 0,0:04:45.41,0:04:45.54,Signs,Text,0,0,0,,{=7}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(781.995,495)}Dad
+Dialogue: 0,0:04:45.41,0:04:45.54,Signs,Text,0,0,0,,{=6}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(793.995,580.995)}Mom
+Dialogue: 0,0:04:45.41,0:04:45.45,Signs,Text,0,0,0,,{=5}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(873,622.005)}Pizza
+Dialogue: 0,0:04:45.41,0:04:45.45,Signs,Text,0,0,0,,{=9}{\fscy83.37\fscx83.37\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.475,299.085)}No
+Dialogue: 0,0:04:45.41,0:04:45.45,Signs,Text,0,0,0,,{=9}{\fscx100.1\fscy83.37\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.445,316.71)}{\fscx58.68\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.45,0:04:45.54,Signs,Text,0,0,0,,{=5}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(873,621.99)}Pizza
+Dialogue: 0,0:04:45.45,0:04:45.49,Signs,Text,0,0,0,,{=9}{\fscy83.36\fscx83.36\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.46,299.1)}No
+Dialogue: 0,0:04:45.45,0:04:45.49,Signs,Text,0,0,0,,{=9}{\fscx100.1\fscy83.36\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.43,316.725)}{\fscx58.68\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.49,0:04:45.54,Signs,Text,0,0,0,,{=9}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.435,286.005)}Contacts
+Dialogue: 0,0:04:45.49,0:04:45.54,Signs,Text,0,0,0,,{=8}{\fscy100\fscx100\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.4,450.39)}City Hall
+Dialogue: 0,0:04:45.49,0:04:45.54,Signs,Text,0,0,0,,{=9}{\fscy83.36\fscx83.36\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.46,299.085)}No
+Dialogue: 0,0:04:45.49,0:04:45.54,Signs,Text,0,0,0,,{=9}{\fscx100.1\fscy83.36\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.43,316.71)}{\fscx58.68\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.54,0:04:45.58,Signs,Text,0,0,0,,{=9}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.5,275.97)}Contacts
+Dialogue: 0,0:04:45.54,0:04:45.58,Signs,Text,0,0,0,,{=8}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.45,440.34)}City Hall
+Dialogue: 0,0:04:45.54,0:04:45.58,Signs,Text,0,0,0,,{=7}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.06,484.935)}Dad
+Dialogue: 0,0:04:45.54,0:04:45.58,Signs,Text,0,0,0,,{=6}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.06,570.93)}Mom
+Dialogue: 0,0:04:45.54,0:04:45.58,Signs,Text,0,0,0,,{=5}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.05,611.925)}Pizza
+Dialogue: 0,0:04:45.54,0:04:45.58,Signs,Text,0,0,0,,{=9}{\fscy83.36\fscx83.36\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.51,289.05)}No
+Dialogue: 0,0:04:45.54,0:04:45.58,Signs,Text,0,0,0,,{=9}{\fscx100.09\fscy83.36\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.495,306.675)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.58,0:04:45.62,Signs,Text,0,0,0,,{=9}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.515,275.955)}Contacts
+Dialogue: 0,0:04:45.58,0:04:45.62,Signs,Text,0,0,0,,{=8}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.465,440.31)}City Hall
+Dialogue: 0,0:04:45.58,0:04:45.62,Signs,Text,0,0,0,,{=7}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.09,484.89)}Dad
+Dialogue: 0,0:04:45.58,0:04:45.62,Signs,Text,0,0,0,,{=6}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.075,570.87)}Mom
+Dialogue: 0,0:04:45.58,0:04:45.62,Signs,Text,0,0,0,,{=5}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.065,611.865)}Pizza
+Dialogue: 0,0:04:45.58,0:04:45.62,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.51,289.035)}No
+Dialogue: 0,0:04:45.58,0:04:45.62,Signs,Text,0,0,0,,{=9}{\fscx100.08\fscy83.35\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.495,306.66)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.62,0:04:45.70,Signs,Text,0,0,0,,{=9}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.495,271.005)}Contacts
+Dialogue: 0,0:04:45.62,0:04:45.70,Signs,Text,0,0,0,,{=8}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.43,435.36)}City Hall
+Dialogue: 0,0:04:45.62,0:04:45.70,Signs,Text,0,0,0,,{=7}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.055,479.955)}Dad
+Dialogue: 0,0:04:45.62,0:04:45.70,Signs,Text,0,0,0,,{=6}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.055,565.935)}Mom
+Dialogue: 0,0:04:45.62,0:04:45.70,Signs,Text,0,0,0,,{=5}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.03,606.93)}Pizza
+Dialogue: 0,0:04:45.62,0:04:45.70,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.49,284.085)}No
+Dialogue: 0,0:04:45.62,0:04:45.66,Signs,Text,0,0,0,,{=9}{\fscx100.09\fscy83.35\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.46,301.71)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.66,0:04:45.70,Signs,Text,0,0,0,,{=9}{\fscx100.08\fscy83.35\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.46,301.71)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.70,0:04:45.74,Signs,Text,0,0,0,,{=9}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.495,270.99)}Contacts
+Dialogue: 0,0:04:45.70,0:04:45.74,Signs,Text,0,0,0,,{=8}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.445,435.36)}City Hall
+Dialogue: 0,0:04:45.70,0:04:45.74,Signs,Text,0,0,0,,{=7}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.055,479.955)}Dad
+Dialogue: 0,0:04:45.70,0:04:45.74,Signs,Text,0,0,0,,{=6}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.055,565.935)}Mom
+Dialogue: 0,0:04:45.70,0:04:45.74,Signs,Text,0,0,0,,{=5}{\fscy99.99\fscx99.99\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.045,606.93)}Pizza
+Dialogue: 0,0:04:45.70,0:04:45.74,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.505,284.085)}No
+Dialogue: 0,0:04:45.70,0:04:45.74,Signs,Text,0,0,0,,{=9}{\fscx100.09\fscy83.35\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.475,301.695)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.74,0:04:45.79,Signs,Text,0,0,0,,{=9}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.45,286.02)}Contacts
+Dialogue: 0,0:04:45.74,0:04:45.87,Signs,Text,0,0,0,,{=8}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.385,450.375)}City Hall
+Dialogue: 0,0:04:45.74,0:04:45.79,Signs,Text,0,0,0,,{=7}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.01,494.97)}Dad
+Dialogue: 0,0:04:45.74,0:04:45.79,Signs,Text,0,0,0,,{=6}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(794.01,580.95)}Mom
+Dialogue: 0,0:04:45.74,0:04:45.79,Signs,Text,0,0,0,,{=5}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(873,621.945)}Pizza
+Dialogue: 0,0:04:45.74,0:04:45.79,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.445,299.1)}No
+Dialogue: 0,0:04:45.74,0:04:45.79,Signs,Text,0,0,0,,{=9}{\fscx100.09\fscy83.35\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.415,316.725)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.79,0:04:45.87,Signs,Text,0,0,0,,{=9}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.435,286.02)}Contacts
+Dialogue: 0,0:04:45.79,0:04:45.87,Signs,Text,0,0,0,,{=7}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(781.995,494.97)}Dad
+Dialogue: 0,0:04:45.79,0:04:45.87,Signs,Text,0,0,0,,{=6}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(793.995,580.965)}Mom
+Dialogue: 0,0:04:45.79,0:04:45.83,Signs,Text,0,0,0,,{=5}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(872.985,621.96)}Pizza
+Dialogue: 0,0:04:45.79,0:04:45.83,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.445,299.115)}No
+Dialogue: 0,0:04:45.79,0:04:45.87,Signs,Text,0,0,0,,{=9}{\fscx100.08\fscy83.35\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.415,316.74)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.83,0:04:45.87,Signs,Text,0,0,0,,{=5}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(872.985,621.945)}Pizza
+Dialogue: 0,0:04:45.83,0:04:45.87,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.43,299.115)}No
+Dialogue: 0,0:04:45.87,0:04:45.91,Signs,Text,0,0,0,,{=9}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.515,275.97)}Contacts
+Dialogue: 0,0:04:45.87,0:04:45.91,Signs,Text,0,0,0,,{=8}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.435,440.31)}City Hall
+Dialogue: 0,0:04:45.87,0:04:45.91,Signs,Text,0,0,0,,{=7}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.075,484.89)}Dad
+Dialogue: 0,0:04:45.87,0:04:45.91,Signs,Text,0,0,0,,{=6}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.075,570.87)}Mom
+Dialogue: 0,0:04:45.87,0:04:45.91,Signs,Text,0,0,0,,{=5}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.05,611.85)}Pizza
+Dialogue: 0,0:04:45.87,0:04:45.91,Signs,Text,0,0,0,,{=9}{\fscy83.34\fscx83.34\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.48,289.065)}No
+Dialogue: 0,0:04:45.87,0:04:45.91,Signs,Text,0,0,0,,{=9}{\fscx100.07\fscy83.34\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.465,306.69)}{\fscx58.66\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.91,0:04:45.95,Signs,Text,0,0,0,,{=9}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.53,275.955)}Contacts
+Dialogue: 0,0:04:45.91,0:04:45.95,Signs,Text,0,0,0,,{=8}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.465,440.295)}City Hall
+Dialogue: 0,0:04:45.91,0:04:45.95,Signs,Text,0,0,0,,{=7}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.09,484.875)}Dad
+Dialogue: 0,0:04:45.91,0:04:45.95,Signs,Text,0,0,0,,{=6}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.09,570.855)}Mom
+Dialogue: 0,0:04:45.91,0:04:45.95,Signs,Text,0,0,0,,{=5}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.065,611.835)}Pizza
+Dialogue: 0,0:04:45.91,0:04:45.95,Signs,Text,0,0,0,,{=9}{\fscy83.34\fscx83.34\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.51,289.05)}No
+Dialogue: 0,0:04:45.91,0:04:45.95,Signs,Text,0,0,0,,{=9}{\fscx100.07\fscy83.34\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.48,306.66)}{\fscx58.66\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.95,0:04:46.08,Signs,Text,0,0,0,,{=9}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.495,270.99)}Contacts
+Dialogue: 0,0:04:45.95,0:04:46.08,Signs,Text,0,0,0,,{=8}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.43,435.345)}City Hall
+Dialogue: 0,0:04:45.95,0:04:45.99,Signs,Text,0,0,0,,{=7}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.055,479.94)}Dad
+Dialogue: 0,0:04:45.95,0:04:45.99,Signs,Text,0,0,0,,{=6}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.055,565.92)}Mom
+Dialogue: 0,0:04:45.95,0:04:46.08,Signs,Text,0,0,0,,{=5}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.03,606.9)}Pizza
+Dialogue: 0,0:04:45.95,0:04:45.99,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.49,284.1)}No
+Dialogue: 0,0:04:45.95,0:04:46.04,Signs,Text,0,0,0,,{=9}{\fscx100.08\fscy83.35\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.46,301.71)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:45.99,0:04:46.08,Signs,Text,0,0,0,,{=7}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.055,479.925)}Dad
+Dialogue: 0,0:04:45.99,0:04:46.08,Signs,Text,0,0,0,,{=6}{\fscy99.98\fscx99.98\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.055,565.905)}Mom
+Dialogue: 0,0:04:45.99,0:04:46.04,Signs,Text,0,0,0,,{=9}{\fscy83.35\fscx83.35\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.475,284.1)}No
+Dialogue: 0,0:04:46.04,0:04:46.08,Signs,Text,0,0,0,,{=9}{\fscy83.34\fscx83.34\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.475,284.1)}No
+Dialogue: 0,0:04:46.04,0:04:46.08,Signs,Text,0,0,0,,{=9}{\fscx100.08\fscy83.34\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.46,301.71)}{\fscx58.67\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.08,0:04:46.12,Signs,Text,0,0,0,,{=9}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.45,286.02)}Contacts
+Dialogue: 0,0:04:46.08,0:04:46.20,Signs,Text,0,0,0,,{=8}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.385,450.36)}City Hall
+Dialogue: 0,0:04:46.08,0:04:46.12,Signs,Text,0,0,0,,{=7}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.025,494.94)}Dad
+Dialogue: 0,0:04:46.08,0:04:46.20,Signs,Text,0,0,0,,{=6}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(794.01,580.92)}Mom
+Dialogue: 0,0:04:46.08,0:04:46.20,Signs,Text,0,0,0,,{=5}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(872.985,621.9)}Pizza
+Dialogue: 0,0:04:46.08,0:04:46.12,Signs,Text,0,0,0,,{=9}{\fscy83.34\fscx83.34\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.43,299.13)}No
+Dialogue: 0,0:04:46.08,0:04:46.12,Signs,Text,0,0,0,,{=9}{\fscx100.07\fscy83.34\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.415,316.74)}{\fscx58.66\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.12,0:04:46.20,Signs,Text,0,0,0,,{=9}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.45,286.035)}Contacts
+Dialogue: 0,0:04:46.12,0:04:46.16,Signs,Text,0,0,0,,{=7}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.01,494.955)}Dad
+Dialogue: 0,0:04:46.12,0:04:46.20,Signs,Text,0,0,0,,{=9}{\fscy83.34\fscx83.34\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.415,299.145)}No
+Dialogue: 0,0:04:46.12,0:04:46.20,Signs,Text,0,0,0,,{=9}{\fscx100.07\fscy83.34\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.4,316.755)}{\fscx58.66\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.16,0:04:46.20,Signs,Text,0,0,0,,{=7}{\fscy99.97\fscx99.97\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.01,494.94)}Dad
+Dialogue: 0,0:04:46.20,0:04:46.24,Signs,Text,0,0,0,,{=9}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.515,275.97)}Contacts
+Dialogue: 0,0:04:46.20,0:04:46.29,Signs,Text,0,0,0,,{=8}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.45,440.28)}City Hall
+Dialogue: 0,0:04:46.20,0:04:46.29,Signs,Text,0,0,0,,{=7}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.09,484.86)}Dad
+Dialogue: 0,0:04:46.20,0:04:46.24,Signs,Text,0,0,0,,{=6}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.075,570.825)}Mom
+Dialogue: 0,0:04:46.20,0:04:46.29,Signs,Text,0,0,0,,{=5}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.05,611.805)}Pizza
+Dialogue: 0,0:04:46.20,0:04:46.29,Signs,Text,0,0,0,,{=9}{\fscy83.33\fscx83.33\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.48,289.08)}No
+Dialogue: 0,0:04:46.20,0:04:46.29,Signs,Text,0,0,0,,{=9}{\fscx100.06\fscy83.33\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.465,306.69)}{\fscx58.65\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.24,0:04:46.29,Signs,Text,0,0,0,,{=9}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.53,275.97)}Contacts
+Dialogue: 0,0:04:46.24,0:04:46.29,Signs,Text,0,0,0,,{=6}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.09,570.825)}Mom
+Dialogue: 0,0:04:46.29,0:04:46.37,Signs,Text,0,0,0,,{=9}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.495,271.005)}Contacts
+Dialogue: 0,0:04:46.29,0:04:46.37,Signs,Text,0,0,0,,{=8}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.415,435.315)}City Hall
+Dialogue: 0,0:04:46.29,0:04:46.37,Signs,Text,0,0,0,,{=7}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.055,479.895)}Dad
+Dialogue: 0,0:04:46.29,0:04:46.37,Signs,Text,0,0,0,,{=6}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.055,565.86)}Mom
+Dialogue: 0,0:04:46.29,0:04:46.37,Signs,Text,0,0,0,,{=5}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.015,606.84)}Pizza
+Dialogue: 0,0:04:46.29,0:04:46.41,Signs,Text,0,0,0,,{=9}{\fscy83.33\fscx83.33\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.46,284.115)}No
+Dialogue: 0,0:04:46.29,0:04:46.37,Signs,Text,0,0,0,,{=9}{\fscx100.06\fscy83.33\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.43,301.725)}{\fscx58.65\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.37,0:04:46.41,Signs,Text,0,0,0,,{=9}{\fscy99.96\fscx99.96\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.495,271.005)}Contacts
+Dialogue: 0,0:04:46.37,0:04:46.41,Signs,Text,0,0,0,,{=8}{\fscy99.96\fscx99.96\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.415,435.315)}City Hall
+Dialogue: 0,0:04:46.37,0:04:46.41,Signs,Text,0,0,0,,{=7}{\fscy99.96\fscx99.96\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.07,479.895)}Dad
+Dialogue: 0,0:04:46.37,0:04:46.41,Signs,Text,0,0,0,,{=6}{\fscy99.96\fscx99.96\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.055,565.86)}Mom
+Dialogue: 0,0:04:46.37,0:04:46.41,Signs,Text,0,0,0,,{=5}{\fscy99.96\fscx99.96\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.03,606.84)}Pizza
+Dialogue: 0,0:04:46.37,0:04:46.41,Signs,Text,0,0,0,,{=9}{\fscx100.06\fscy83.33\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.43,301.725)}{\fscx58.66\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.41,0:04:46.54,Signs,Text,0,0,0,,{=9}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.45,286.035)}Contacts
+Dialogue: 0,0:04:46.41,0:04:46.54,Signs,Text,0,0,0,,{=8}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.37,450.345)}City Hall
+Dialogue: 0,0:04:46.41,0:04:46.49,Signs,Text,0,0,0,,{=7}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.01,494.925)}Dad
+Dialogue: 0,0:04:46.41,0:04:46.54,Signs,Text,0,0,0,,{=6}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(794.01,580.875)}Mom
+Dialogue: 0,0:04:46.41,0:04:46.54,Signs,Text,0,0,0,,{=5}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(872.97,621.855)}Pizza
+Dialogue: 0,0:04:46.41,0:04:46.54,Signs,Text,0,0,0,,{=9}{\fscy83.33\fscx83.33\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.4,299.145)}No
+Dialogue: 0,0:04:46.41,0:04:46.45,Signs,Text,0,0,0,,{=9}{\fscx100.06\fscy83.33\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.385,316.755)}{\fscx58.65\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.45,0:04:46.54,Signs,Text,0,0,0,,{=9}{\fscx100.06\fscy83.33\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.37,316.77)}{\fscx58.65\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.49,0:04:46.54,Signs,Text,0,0,0,,{=7}{\fscy99.95\fscx99.95\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.01,494.91)}Dad
+Dialogue: 0,0:04:46.54,0:04:46.58,Signs,Text,0,0,0,,{=9}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.5,276.015)}Contacts
+Dialogue: 0,0:04:46.54,0:04:46.58,Signs,Text,0,0,0,,{=8}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.405,440.28)}City Hall
+Dialogue: 0,0:04:46.54,0:04:46.58,Signs,Text,0,0,0,,{=7}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.075,484.845)}Dad
+Dialogue: 0,0:04:46.54,0:04:46.58,Signs,Text,0,0,0,,{=6}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.06,570.78)}Mom
+Dialogue: 0,0:04:46.54,0:04:46.58,Signs,Text,0,0,0,,{=5}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.005,611.76)}Pizza
+Dialogue: 0,0:04:46.54,0:04:46.58,Signs,Text,0,0,0,,{=9}{\fscy83.31\fscx83.31\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.42,289.125)}No
+Dialogue: 0,0:04:46.54,0:04:46.58,Signs,Text,0,0,0,,{=9}{\fscx100.04\fscy83.31\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.39,306.75)}{\fscx58.64\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.58,0:04:46.62,Signs,Text,0,0,0,,{=9}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.515,275.985)}Contacts
+Dialogue: 0,0:04:46.58,0:04:46.62,Signs,Text,0,0,0,,{=8}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.42,440.25)}City Hall
+Dialogue: 0,0:04:46.58,0:04:46.62,Signs,Text,0,0,0,,{=7}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.09,484.815)}Dad
+Dialogue: 0,0:04:46.58,0:04:46.62,Signs,Text,0,0,0,,{=6}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.09,570.75)}Mom
+Dialogue: 0,0:04:46.58,0:04:46.62,Signs,Text,0,0,0,,{=5}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.035,611.73)}Pizza
+Dialogue: 0,0:04:46.58,0:04:46.62,Signs,Text,0,0,0,,{=9}{\fscy83.31\fscx83.31\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.45,289.095)}No
+Dialogue: 0,0:04:46.58,0:04:46.62,Signs,Text,0,0,0,,{=9}{\fscx100.04\fscy83.31\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.42,306.705)}{\fscx58.64\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.62,0:04:46.74,Signs,Text,0,0,0,,{=9}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.495,271.035)}Contacts
+Dialogue: 0,0:04:46.62,0:04:46.70,Signs,Text,0,0,0,,{=8}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.4,435.315)}City Hall
+Dialogue: 0,0:04:46.62,0:04:46.74,Signs,Text,0,0,0,,{=7}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.07,479.88)}Dad
+Dialogue: 0,0:04:46.62,0:04:46.74,Signs,Text,0,0,0,,{=6}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.055,565.815)}Mom
+Dialogue: 0,0:04:46.62,0:04:46.74,Signs,Text,0,0,0,,{=5}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888,606.795)}Pizza
+Dialogue: 0,0:04:46.62,0:04:46.74,Signs,Text,0,0,0,,{=9}{\fscy83.32\fscx83.32\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.43,284.145)}No
+Dialogue: 0,0:04:46.62,0:04:46.66,Signs,Text,0,0,0,,{=9}{\fscx100.04\fscy83.32\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.4,301.755)}{\fscx58.65\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.66,0:04:46.70,Signs,Text,0,0,0,,{=9}{\fscx100.04\fscy83.32\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.4,301.77)}{\fscx58.64\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.70,0:04:46.74,Signs,Text,0,0,0,,{=8}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.4,435.3)}City Hall
+Dialogue: 0,0:04:46.70,0:04:46.74,Signs,Text,0,0,0,,{=9}{\fscx100.04\fscy83.32\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.4,301.755)}{\fscx58.64\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.74,0:04:46.79,Signs,Text,0,0,0,,{=9}{\fscy99.94\fscx99.94\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.465,286.035)}Contacts
+Dialogue: 0,0:04:46.74,0:04:46.79,Signs,Text,0,0,0,,{=8}{\fscy99.94\fscx99.94\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.37,450.315)}City Hall
+Dialogue: 0,0:04:46.74,0:04:46.79,Signs,Text,0,0,0,,{=7}{\fscy99.94\fscx99.94\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.025,494.895)}Dad
+Dialogue: 0,0:04:46.74,0:04:46.79,Signs,Text,0,0,0,,{=6}{\fscy99.94\fscx99.94\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(794.025,580.83)}Mom
+Dialogue: 0,0:04:46.74,0:04:46.79,Signs,Text,0,0,0,,{=5}{\fscy99.94\fscx99.94\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(872.97,621.81)}Pizza
+Dialogue: 0,0:04:46.74,0:04:46.79,Signs,Text,0,0,0,,{=9}{\fscy83.32\fscx83.32\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.4,299.16)}No
+Dialogue: 0,0:04:46.74,0:04:46.79,Signs,Text,0,0,0,,{=9}{\fscx100.05\fscy83.32\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.37,316.77)}{\fscx58.65\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.79,0:04:46.87,Signs,Text,0,0,0,,{=9}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(807.45,286.035)}Contacts
+Dialogue: 0,0:04:46.79,0:04:46.83,Signs,Text,0,0,0,,{=8}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.37,450.315)}City Hall
+Dialogue: 0,0:04:46.79,0:04:46.87,Signs,Text,0,0,0,,{=7}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(782.025,494.895)}Dad
+Dialogue: 0,0:04:46.79,0:04:46.83,Signs,Text,0,0,0,,{=6}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(794.025,580.83)}Mom
+Dialogue: 0,0:04:46.79,0:04:46.83,Signs,Text,0,0,0,,{=5}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(872.97,621.81)}Pizza
+Dialogue: 0,0:04:46.79,0:04:46.83,Signs,Text,0,0,0,,{=9}{\fscy83.32\fscx83.32\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.385,299.175)}No
+Dialogue: 0,0:04:46.79,0:04:46.83,Signs,Text,0,0,0,,{=9}{\fscx100.04\fscy83.32\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.355,316.785)}{\fscx58.64\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.83,0:04:46.87,Signs,Text,0,0,0,,{=8}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(878.355,450.315)}City Hall
+Dialogue: 0,0:04:46.83,0:04:46.87,Signs,Text,0,0,0,,{=6}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(794.01,580.83)}Mom
+Dialogue: 0,0:04:46.83,0:04:46.87,Signs,Text,0,0,0,,{=5}{\fscy99.93\fscx99.93\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(872.955,621.81)}Pizza
+Dialogue: 0,0:04:46.83,0:04:46.87,Signs,Text,0,0,0,,{=9}{\fscy83.31\fscx83.31\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(962.385,299.175)}No
+Dialogue: 0,0:04:46.83,0:04:46.87,Signs,Text,0,0,0,,{=9}{\fscx100.04\fscy83.31\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(962.355,316.785)}{\fscx58.64\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.87,0:04:46.91,Signs,Text,0,0,0,,{=9}{\fscy99.92\fscx99.92\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.5,276)}Contacts
+Dialogue: 0,0:04:46.87,0:04:46.91,Signs,Text,0,0,0,,{=8}{\fscy99.92\fscx99.92\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.405,440.265)}City Hall
+Dialogue: 0,0:04:46.87,0:04:46.91,Signs,Text,0,0,0,,{=7}{\fscy99.92\fscx99.92\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.09,484.83)}Dad
+Dialogue: 0,0:04:46.87,0:04:46.91,Signs,Text,0,0,0,,{=6}{\fscy99.92\fscx99.92\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.075,570.75)}Mom
+Dialogue: 0,0:04:46.87,0:04:46.91,Signs,Text,0,0,0,,{=5}{\fscy99.92\fscx99.92\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.005,611.715)}Pizza
+Dialogue: 0,0:04:46.87,0:04:46.91,Signs,Text,0,0,0,,{=9}{\fscy83.31\fscx83.31\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.42,289.14)}No
+Dialogue: 0,0:04:46.87,0:04:46.91,Signs,Text,0,0,0,,{=9}{\fscx100.03\fscy83.31\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.39,306.75)}{\fscx58.64\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.91,0:04:47.12,Signs,Text,0,0,0,,{=9}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(817.515,276)}Contacts
+Dialogue: 0,0:04:46.91,0:04:47.12,Signs,Text,0,0,0,,{=8}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(888.405,440.25)}City Hall
+Dialogue: 0,0:04:46.91,0:04:46.99,Signs,Text,0,0,0,,{=7}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.09,484.815)}Dad
+Dialogue: 0,0:04:46.91,0:04:47.12,Signs,Text,0,0,0,,{=6}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(804.075,570.735)}Mom
+Dialogue: 0,0:04:46.91,0:04:47.12,Signs,Text,0,0,0,,{=5}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(883.005,611.7)}Pizza
+Dialogue: 0,0:04:46.91,0:04:47.04,Signs,Text,0,0,0,,{=9}{\fscy83.3\fscx83.3\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.42,289.125)}No
+Dialogue: 0,0:04:46.91,0:04:46.99,Signs,Text,0,0,0,,{=9}{\fscx100.03\fscy83.3\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.39,306.735)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:46.99,0:04:47.12,Signs,Text,0,0,0,,{=7}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(792.09,484.8)}Dad
+Dialogue: 0,0:04:46.99,0:04:47.04,Signs,Text,0,0,0,,{=9}{\fscx100.02\fscy83.3\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.39,306.735)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.04,0:04:47.08,Signs,Text,0,0,0,,{=9}{\fscy83.3\fscx83.3\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.42,289.14)}No
+Dialogue: 0,0:04:47.04,0:04:47.12,Signs,Text,0,0,0,,{=9}{\fscx100.02\fscy83.3\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(972.39,306.75)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.08,0:04:47.12,Signs,Text,0,0,0,,{=9}{\fscy83.3\fscx83.3\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(972.405,289.14)}No
+Dialogue: 0,0:04:47.12,0:04:47.41,Signs,Text,0,0,0,,{=9}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.525,271.02)}Contacts
+Dialogue: 0,0:04:47.12,0:04:47.20,Signs,Text,0,0,0,,{=8}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.43,435.255)}City Hall
+Dialogue: 0,0:04:47.12,0:04:47.25,Signs,Text,0,0,0,,{=7}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.115,479.82)}Dad
+Dialogue: 0,0:04:47.12,0:04:47.37,Signs,Text,0,0,0,,{=6}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.1,565.74)}Mom
+Dialogue: 0,0:04:47.12,0:04:47.37,Signs,Text,0,0,0,,{=5}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.03,606.705)}Pizza
+Dialogue: 0,0:04:47.12,0:04:47.20,Signs,Text,0,0,0,,{=9}{\fscy83.3\fscx83.3\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.43,284.145)}No
+Dialogue: 0,0:04:47.12,0:04:47.20,Signs,Text,0,0,0,,{=9}{\fscx100.02\fscy83.3\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.415,301.755)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.20,0:04:47.54,Signs,Text,0,0,0,,{=8}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.415,435.255)}City Hall
+Dialogue: 0,0:04:47.20,0:04:47.25,Signs,Text,0,0,0,,{=9}{\fscy83.3\fscx83.3\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.43,284.16)}No
+Dialogue: 0,0:04:47.20,0:04:47.29,Signs,Text,0,0,0,,{=9}{\fscx100.02\fscy83.3\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.4,301.755)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.25,0:04:47.29,Signs,Text,0,0,0,,{=7}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.1,479.82)}Dad
+Dialogue: 0,0:04:47.25,0:04:47.29,Signs,Text,0,0,0,,{=9}{\fscy83.3\fscx83.3\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.43,284.145)}No
+Dialogue: 0,0:04:47.29,0:04:47.37,Signs,Text,0,0,0,,{=7}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.115,479.82)}Dad
+Dialogue: 0,0:04:47.29,0:04:47.45,Signs,Text,0,0,0,,{=9}{\fscy83.3\fscx83.3\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.43,284.16)}No
+Dialogue: 0,0:04:47.29,0:04:47.45,Signs,Text,0,0,0,,{=9}{\fscx100.02\fscy83.3\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.4,301.77)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.37,0:04:47.79,Signs,Text,0,0,0,,{=7}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.115,479.805)}Dad
+Dialogue: 0,0:04:47.37,0:04:47.75,Signs,Text,0,0,0,,{=6}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.1,565.725)}Mom
+Dialogue: 0,0:04:47.37,0:04:47.66,Signs,Text,0,0,0,,{=5}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.03,606.69)}Pizza
+Dialogue: 0,0:04:47.41,0:04:47.79,Signs,Text,0,0,0,,{=9}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.525,271.005)}Contacts
+Dialogue: 0,0:04:47.45,0:04:47.87,Signs,Text,0,0,0,,{=9}{\fscy83.29\fscx83.29\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.415,284.16)}No
+Dialogue: 0,0:04:47.45,0:04:47.54,Signs,Text,0,0,0,,{=9}{\fscx100.02\fscy83.29\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.4,301.77)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.54,0:04:47.79,Signs,Text,0,0,0,,{=8}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.415,435.24)}City Hall
+Dialogue: 0,0:04:47.54,0:04:47.66,Signs,Text,0,0,0,,{=9}{\fscx100.01\fscy83.29\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.4,301.77)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.66,0:04:47.79,Signs,Text,0,0,0,,{=5}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.03,606.675)}Pizza
+Dialogue: 0,0:04:47.66,0:04:47.91,Signs,Text,0,0,0,,{=9}{\fscx100.01\fscy83.29\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.385,301.77)}{\fscx58.63\c&H6D6D42&}Signal
+Dialogue: 0,0:04:47.75,0:04:47.79,Signs,Text,0,0,0,,{=6}{\fscy99.91\fscx99.91\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.1,565.71)}Mom
+Dialogue: 0,0:04:47.79,0:04:48.41,Signs,Text,0,0,0,,{=9}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur0.9\pos(822.525,271.005)}Contacts
+Dialogue: 0,0:04:47.79,0:04:48.20,Signs,Text,0,0,0,,{=8}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.415,435.24)}City Hall
+Dialogue: 0,0:04:47.79,0:04:47.83,Signs,Text,0,0,0,,{=7}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.115,479.805)}Dad
+Dialogue: 0,0:04:47.79,0:04:48.20,Signs,Text,0,0,0,,{=6}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.1,565.71)}Mom
+Dialogue: 0,0:04:47.79,0:04:47.87,Signs,Text,0,0,0,,{=5}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.03,606.675)}Pizza
+Dialogue: 0,0:04:47.83,0:04:48.16,Signs,Text,0,0,0,,{=7}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.115,479.79)}Dad
+Dialogue: 0,0:04:47.87,0:04:48.04,Signs,Text,0,0,0,,{=5}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.015,606.675)}Pizza
+Dialogue: 0,0:04:47.87,0:04:48.04,Signs,Text,0,0,0,,{=9}{\fscy83.29\fscx83.29\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.415,284.175)}No
+Dialogue: 0,0:04:47.91,0:04:48.00,Signs,Text,0,0,0,,{=9}{\fscx100.01\fscy83.29\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.385,301.77)}{\fscx58.62\c&H6D6D42&}Signal
+Dialogue: 0,0:04:48.00,0:04:48.04,Signs,Text,0,0,0,,{=9}{\fscx100.01\fscy83.29\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.385,301.785)}{\fscx58.62\c&H6D6D42&}Signal
+Dialogue: 0,0:04:48.04,0:04:48.41,Signs,Text,0,0,0,,{=5}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(888.015,606.66)}Pizza
+Dialogue: 0,0:04:48.04,0:04:48.08,Signs,Text,0,0,0,,{=9}{\fscy83.28\fscx83.28\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.4,284.175)}No
+Dialogue: 0,0:04:48.04,0:04:48.12,Signs,Text,0,0,0,,{=9}{\fscx100.01\fscy83.28\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.385,301.785)}{\fscx58.62\c&H6D6D42&}Signal
+Dialogue: 0,0:04:48.08,0:04:48.12,Signs,Text,0,0,0,,{=9}{\fscy83.28\fscx83.28\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.415,284.175)}No
+Dialogue: 0,0:04:48.12,0:04:48.37,Signs,Text,0,0,0,,{=9}{\fscy83.28\fscx83.28\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.4,284.175)}No
+Dialogue: 0,0:04:48.12,0:04:48.20,Signs,Text,0,0,0,,{=9}{\fscx100\fscy83.28\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.385,301.785)}{\fscx58.62\c&H6D6D42&}Signal
+Dialogue: 0,0:04:48.16,0:04:48.41,Signs,Text,0,0,0,,{=7}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(797.1,479.79)}Dad
+Dialogue: 0,0:04:48.20,0:04:48.41,Signs,Text,0,0,0,,{=8}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur0.9\pos(893.415,435.225)}City Hall
+Dialogue: 0,0:04:48.20,0:04:48.41,Signs,Text,0,0,0,,{=6}{\fscy99.9\fscx99.9\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur0.9\pos(809.1,565.695)}Mom
+Dialogue: 0,0:04:48.20,0:04:48.41,Signs,Text,0,0,0,,{=9}{\fscx100\fscy83.28\fnC&C Red Alert [INET]\fs34.5\fax0.08\fay-0.03\blur1.05\pos(977.37,301.785)}{\fscx58.62\c&H6D6D42&}Signal
+Dialogue: 0,0:04:48.37,0:04:48.41,Signs,Text,0,0,0,,{=9}{\fscy83.28\fscx83.28\fnC&C Red Alert [INET]\c&H6D6D42&\fs34.5\fax0.08\fay-0.04\blur1.05\pos(977.4,284.19)}No
+Dialogue: 0,0:04:48.41,0:04:48.45,Signs,Text,0,0,0,,{=9}{\fscy152.16\fscx152.16\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.365\pos(751.71,362.475)}Contacts
+Dialogue: 0,0:04:48.41,0:04:48.45,Signs,Text,0,0,0,,{=8}{\fscy152.16\fscx152.16\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur1.365\pos(859.68,612.6)}City Hall
+Dialogue: 0,0:04:48.41,0:04:48.45,Signs,Text,0,0,0,,{=7}{\fscy152.16\fscx152.16\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur1.365\pos(712.995,680.475)}Dad
+Dialogue: 0,0:04:48.41,0:04:48.45,Signs,Text,0,0,0,,{=6}{\fscy152.16\fscx152.16\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur1.365\pos(731.25,811.335)}Mom
+Dialogue: 0,0:04:48.41,0:04:48.45,Signs,Text,0,0,0,,{=5}{\fscy152.16\fscx152.16\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur1.365\pos(851.46,873.72)}Pizza
+Dialogue: 0,0:04:48.41,0:04:48.45,Signs,Text,0,0,0,,{=9}{\fscy123.28\fscx123.28\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.41\pos(989.835,382.8)}No
+Dialogue: 0,0:04:48.41,0:04:48.45,Signs,Text,0,0,0,,{=9}{\fscx61.64\fscy123.28\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.41\pos(989.01,413.205)}{\fscx98.62}Signal
+Dialogue: 0,0:04:48.45,0:04:48.50,Signs,Text,0,0,0,,{=9}{\fscy189.79\fscx189.79\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.71\pos(706.2,428.88)}Contacts
+Dialogue: 0,0:04:48.45,0:04:48.50,Signs,Text,0,0,0,,{=8}{\fscy189.79\fscx189.79\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur1.71\pos(840.87,727.547)}City Hall
+Dialogue: 0,0:04:48.45,0:04:48.50,Signs,Text,0,0,0,,{=7}{\fscy189.79\fscx189.79\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur1.71\pos(657.915,812.192)}Dad
+Dialogue: 0,0:04:48.45,0:04:48.50,Signs,Text,0,0,0,,{=6}{\fscy189.79\fscx189.79\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur1.71\pos(680.685,972.74)}Mom
+Dialogue: 0,0:04:48.45,0:04:48.50,Signs,Text,0,0,0,,{=5}{\fscy189.79\fscx189.79\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur1.71\pos(830.625,1045.227)}Pizza
+Dialogue: 0,0:04:48.45,0:04:48.50,Signs,Text,0,0,0,,{=9}{\fscy150.52\fscx150.52\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.725\pos(997.41,446.985)}No
+Dialogue: 0,0:04:48.45,0:04:48.50,Signs,Text,0,0,0,,{=9}{\fscx75.26\fscy150.52\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.725\pos(996.405,484.11)}{\fscx120.42}Signal
+Dialogue: 0,0:04:48.50,0:04:48.54,Signs,Text,0,0,0,,{=9}{\fscy219.42\fscx219.42\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.98\pos(670.41,475.211)}Contacts
+Dialogue: 0,0:04:48.50,0:04:48.54,Signs,Text,0,0,0,,{=8}{\fscy219.42\fscx219.42\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur1.98\pos(826.095,821.234)}City Hall
+Dialogue: 0,0:04:48.50,0:04:48.54,Signs,Text,0,0,0,,{=7}{\fscy219.42\fscx219.42\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur1.98\pos(614.58,919.094)}Dad
+Dialogue: 0,0:04:48.50,0:04:48.54,Signs,Text,0,0,0,,{=6}{\fscy219.42\fscx219.42\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur1.98\pos(640.92,1107.793)}Mom
+Dialogue: 0,0:04:48.50,0:04:48.54,Signs,Text,0,0,0,,{=5}{\fscy219.42\fscx219.42\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur1.98\pos(814.245,1197.749)}Pizza
+Dialogue: 0,0:04:48.50,0:04:48.54,Signs,Text,0,0,0,,{=9}{\fscy172.22\fscx172.22\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.98\pos(1003.425,498.135)}No
+Dialogue: 0,0:04:48.50,0:04:48.54,Signs,Text,0,0,0,,{=9}{\fscx86.11\fscy172.22\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur1.98\pos(1002.285,540.615)}{\fscx137.78}Signal
+Dialogue: 0,0:04:48.54,0:04:48.58,Signs,Text,0,0,0,,{=9}{\fscy239.41\fscx239.41\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.16\pos(644.445,509.487)}Contacts
+Dialogue: 0,0:04:48.54,0:04:48.58,Signs,Text,0,0,0,,{=8}{\fscy239.41\fscx239.41\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur2.16\pos(814.32,891.057)}City Hall
+Dialogue: 0,0:04:48.54,0:04:48.58,Signs,Text,0,0,0,,{=7}{\fscy239.41\fscx239.41\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur2.16\pos(583.53,997.827)}Dad
+Dialogue: 0,0:04:48.54,0:04:48.58,Signs,Text,0,0,0,,{=6}{\fscy239.41\fscx239.41\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur2.16\pos(612.255,1203.717)}Mom
+Dialogue: 0,0:04:48.54,0:04:48.58,Signs,Text,0,0,0,,{=5}{\fscy239.41\fscx239.41\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur2.16\pos(801.39,1301.877)}Pizza
+Dialogue: 0,0:04:48.54,0:04:48.58,Signs,Text,0,0,0,,{=9}{\fscy187.91\fscx187.91\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.16\pos(1007.79,535.11)}No
+Dialogue: 0,0:04:48.54,0:04:48.58,Signs,Text,0,0,0,,{=9}{\fscx93.96\fscy187.91\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.16\pos(1006.53,581.46)}{\fscx150.33}Signal
+Dialogue: 0,0:04:48.58,0:04:48.62,Signs,Text,0,0,0,,{=9}{\fscy251.14\fscx251.14\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.265\pos(629.235,527.67)}Contacts
+Dialogue: 0,0:04:48.58,0:04:48.62,Signs,Text,0,0,0,,{=8}{\fscy251.14\fscx251.14\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur2.265\pos(807.435,925.848)}City Hall
+Dialogue: 0,0:04:48.58,0:04:48.62,Signs,Text,0,0,0,,{=7}{\fscy251.14\fscx251.14\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur2.265\pos(565.335,1037.853)}Dad
+Dialogue: 0,0:04:48.58,0:04:48.62,Signs,Text,0,0,0,,{=6}{\fscy251.14\fscx251.14\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur2.265\pos(595.47,1253.823)}Mom
+Dialogue: 0,0:04:48.58,0:04:48.62,Signs,Text,0,0,0,,{=5}{\fscy251.14\fscx251.14\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur2.265\pos(793.875,1356.798)}Pizza
+Dialogue: 0,0:04:48.58,0:04:48.62,Signs,Text,0,0,0,,{=9}{\fscy197.1\fscx197.1\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.265\pos(1010.34,556.785)}No
+Dialogue: 0,0:04:48.58,0:04:48.62,Signs,Text,0,0,0,,{=9}{\fscx98.55\fscy197.1\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.265\pos(1009.02,605.4)}{\fscx157.68}Signal
+Dialogue: 0,0:04:48.62,0:04:49.33,Signs,Text,0,0,0,,{=9}{\fscy254.82\fscx254.82\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.295\pos(624.45,534.225)}Contacts
+Dialogue: 0,0:04:48.62,0:04:49.33,Signs,Text,0,0,0,,{=8}{\fscy254.82\fscx254.82\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur2.295\pos(805.275,939.796)}City Hall
+Dialogue: 0,0:04:48.62,0:04:49.33,Signs,Text,0,0,0,,{=7}{\fscy254.82\fscx254.82\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.08\fay-0.04\blur2.295\pos(559.62,1053.452)}Dad
+Dialogue: 0,0:04:48.62,0:04:49.33,Signs,Text,0,0,0,,{=6}{\fscy254.82\fscx254.82\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur2.295\pos(590.205,1272.586)}Mom
+Dialogue: 0,0:04:48.62,0:04:49.33,Signs,Text,0,0,0,,{=5}{\fscy254.82\fscx254.82\fnC&C Red Alert [INET]\c&H8C8B8B&\fs45\fax0.09\fay-0.04\blur2.295\pos(791.505,1377.077)}Pizza
+Dialogue: 0,0:04:48.62,0:04:49.29,Signs,Text,0,0,0,,{=9}{\fscy200\fscx200\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.295\pos(1011.15,563.61)}No
+Dialogue: 0,0:04:48.62,0:04:49.33,Signs,Text,0,0,0,,{=9}{\fscx100\fscy200\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.295\pos(1009.815,612.945)}{\fscx160}Signal
+Dialogue: 0,0:04:49.29,0:04:49.33,Signs,Text,0,0,0,,{=9=13}{\fscy200\fscx200\fnC&C Red Alert [INET]\c&H7B7B4A&\fs34.5\fax0.08\fay-0.04\blur2.295\pos(1011.15,563.625)}No
+
+[Aegisub Extradata]
+Data: 5,a-mo,e{"uuid"#3A"88a27679-2711-4bcf-8892-d461ba81c9e8"#2C"originalText"#3A"{\\fnC&C Red Alert [INET]\\c&H8C8B8B&\\fs30\\fax0.09\\fay-0.04\\blur0.6\\pos(582#2C414.667)}Pizza"}
+Data: 6,a-mo,e{"uuid"#3A"731a1ec8-3c87-48a4-9c67-f628ff70264f"#2C"originalText"#3A"{\\fnC&C Red Alert [INET]\\c&H8C8B8B&\\fs30\\fax0.09\\fay-0.04\\blur0.6\\pos(529.333#2C387.333)}Mom"}
+Data: 7,a-mo,e{"uuid"#3A"37903c44-0056-4e34-8658-439a6c6ba52b"#2C"originalText"#3A"{\\fnC&C Red Alert [INET]\\c&H8C8B8B&\\fs30\\fax0.08\\fay-0.04\\blur0.6\\pos(521.333#2C330)}Dad"}
+Data: 8,a-mo,e{"uuid"#3A"95a14f9b-e491-4966-b7c8-19846794dc63"#2C"originalText"#3A"{\\fnC&C Red Alert [INET]\\c&H8C8B8B&\\fs30\\fax0.08\\fay-0.04\\blur0.6\\pos(585.6#2C300.267)}City Hall"}
+Data: 9,a-mo,e{"uuid"#3A"2fdd1dde-b407-4b0f-9a36-6bb1081356e4"#2C"originalText"#3A"{\\fnC&C Red Alert [INET]\\c&H7B7B4A&\\fs23\\fax0.08\\fay-0.04\\blur0.6\\pos(538.295#2C190.675)}Contacts"}
+Data: 10,_aegi_folddata,e0;1;1
+Data: 11,_aegi_folddata,e1;1;1
+Data: 12,_aegi_folddata,e0;1;2
+Data: 13,_aegi_folddata,e1;1;2
+
