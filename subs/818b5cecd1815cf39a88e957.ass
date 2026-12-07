@@ -1,0 +1,324 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Default - Isekai,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00505050,&H00161617,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics - Isekai,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00505050,&H00161617,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.99,0:00:07.42,Default - Isekai,Zago Soldier 3,0,0,0,,Someone is coming!
+Dialogue: 0,0:00:10.59,0:00:14.74,Default - Isekai,Captain,0,0,0,,You there! You must be the intruders \Ntargeting the Awakening!
+Dialogue: 0,0:00:14.74,0:00:16.58,Default - Isekai,Captain,0,0,0,,Where is the Awakening?!
+Dialogue: 0,0:00:16.58,0:00:18.55,Default - Isekai,Agol,0,0,0,,They aren't in our hands!
+Dialogue: 0,0:00:18.55,0:00:20.63,Default - Isekai,Agol,0,0,0,,It seems someone has \Nalready taken them away!
+Dialogue: 0,0:00:21.00,0:00:24.64,Default - Isekai,Captain,0,0,0,,Don't lie! This is the only \Nexit of the great forest!
+Dialogue: 0,0:00:24.88,0:00:26.17,Default - Isekai,Agol,0,0,0,,It's the truth!
+Dialogue: 0,0:00:26.17,0:00:29.16,Default - Isekai,Agol,0,0,0,,There were many flower insects \Nfound dead inside the forest!
+Dialogue: 0,0:00:29.16,0:00:30.14,Default - Isekai,Soldiers,0,0,0,,The flower insects?
+Dialogue: 0,0:00:30.14,0:00:31.13,Default - Isekai,Soldiers,0,0,0,,No way...
+Dialogue: 0,0:00:31.13,0:00:32.41,Default - Isekai,Captain,0,0,0,,Don't panic!
+Dialogue: 0,0:00:32.78,0:00:34.91,Default - Isekai,Captain,0,0,0,,Either way, we'll be taking \Nall of you as prisoners!
+Dialogue: 0,0:00:34.91,0:00:36.28,Default - Isekai,Captain,0,0,0,,Don't try to resist...
+Dialogue: 0,0:00:39.33,0:00:42.61,Default - Isekai,Agol,0,0,0,,Stop, Keimos!\NYou don't need to kill them!
+Dialogue: 0,0:00:42.89,0:00:45.09,Default - Isekai,Keimos,0,0,0,,I won't follow your orders!
+Dialogue: 0,0:00:45.33,0:00:49.25,Default - Isekai,Keimos,0,0,0,,I'll find the one who took \Nthe Awakening in my own way!
+Dialogue: 0,0:00:50.51,0:00:54.49,Default - Isekai,Keimos,0,0,0,,Then, I'll make them crawl at my feet!
+Dialogue: 0,0:00:57.11,0:00:58.48,Default - Isekai,Mercenary F,0,0,0,,That bastard!
+Dialogue: 0,0:00:58.48,0:01:00.39,Default - Isekai,Agol,0,0,0,,That's enough! Retreat!
+Dialogue: 0,0:01:00.39,0:01:01.26,Default - Isekai,Mercenary F,0,0,0,,Yes!
+Dialogue: 0,0:01:26.83,0:01:28.83,Default - Isekai,Izark,0,0,0,,I'm here. You can trust me!
+Dialogue: 0,0:01:58.15,0:02:04.41,top,Text,0,0,0,,FROM FAR AWAY
+Dialogue: 0,0:03:21.03,0:03:25.41,top,Text,0,0,0,,EPISODE 2:\NLANGUAGE BARRIER
+Dialogue: 0,0:03:28.45,0:03:30.60,Default - Isekai,Izark,0,0,0,,Damn it. Why me?
+Dialogue: 0,0:03:35.27,0:03:36.87,Default,Noriko (J),0,0,0,,I'm alive...
+Dialogue: 0,0:03:37.23,0:03:38.01,Default,Noriko (J),0,0,0,,Oh!
+Dialogue: 0,0:03:39.33,0:03:42.00,italics,Noriko; Internal (J),0,0,0,,We fell from such a high place...
+Dialogue: 0,0:03:42.58,0:03:44.01,italics,Noriko; Internal (J),0,0,0,,Such a...
+Dialogue: 0,0:03:45.30,0:03:46.57,Default,Noriko (J),0,0,0,,I'm sorry!
+Dialogue: 0,0:03:48.45,0:03:50.26,Default,Noriko (J),0,0,0,,Ouch...
+Dialogue: 0,0:03:51.96,0:03:53.35,Default,Noriko (J),0,0,0,,Izark.
+Dialogue: 0,0:03:53.76,0:03:56.45,Default,Noriko (J),0,0,0,,There's something on the ground. \NIt looks like a wheel.
+Dialogue: 0,0:03:59.89,0:04:01.26,italics,Noriko; Internal (J),0,0,0,,He looks ragged.
+Dialogue: 0,0:04:01.77,0:04:04.52,italics,Noriko; Internal (J),0,0,0,,Even his clothes and his bag are a mess.
+Dialogue: 0,0:04:06.32,0:04:08.26,italics,Noriko; Internal (J),0,0,0,,It's because he protected me!
+Dialogue: 0,0:04:10.64,0:04:12.82,Default,Noriko (J),0,0,0,,Izark! Izark! I'm sorry.
+Dialogue: 0,0:04:12.82,0:04:15.67,Default,Noriko (J),0,0,0,,I'm not particularly afraid of \Nheights, but I'm really not used
+Dialogue: 0,0:04:15.67,0:04:18.88,Default,Noriko (J),0,0,0,,to places like that where there's \Nbarely any space to cross.
+Dialogue: 0,0:04:19.38,0:04:21.18,Default - Isekai,Izark,0,0,0,,I don't understand what you're saying.
+Dialogue: 0,0:04:21.39,0:04:22.41,Default,Noriko (J),0,0,0,,Oh...
+Dialogue: 0,0:04:28.86,0:04:30.03,italics,Noriko; Internal (J),0,0,0,,A person...
+Dialogue: 0,0:04:31.28,0:04:33.31,italics,Noriko; Internal (J),0,0,0,,Someone other than Izark...
+Dialogue: 0,0:04:36.92,0:04:39.19,Default - Isekai,Izark,0,0,0,,He's not bleeding too badly, but...
+Dialogue: 0,0:04:39.50,0:04:41.20,Default - Isekai,Izark,0,0,0,,I'll go look for some medicinal herbs.
+Dialogue: 0,0:04:41.20,0:04:42.20,Default,Noriko (J),0,0,0,,Huh?
+Dialogue: 0,0:04:42.20,0:04:43.76,Default - Isekai,Izark,0,0,0,,Stay put.
+Dialogue: 0,0:04:48.12,0:04:51.16,Default,Noriko (J),0,0,0,,Did he tell me to wait for him here?
+Dialogue: 0,0:04:53.28,0:04:55.47,italics,Noriko; Internal (J),0,0,0,,Is this person okay?
+Dialogue: 0,0:04:58.01,0:05:00.49,italics,Noriko; Internal (J),0,0,0,,I really can't do anything...
+Dialogue: 0,0:05:01.21,0:05:05.55,italics,Noriko; Internal (J),0,0,0,,I get so anxious when\NI lose sight of Izark...
+Dialogue: 0,0:05:07.03,0:05:08.27,italics,Noriko; Internal (J),0,0,0,,I'm scared.
+Dialogue: 0,0:05:08.27,0:05:11.48,italics,Noriko; Internal (J),0,0,0,,I want to go back home to my own world,
+Dialogue: 0,0:05:12.15,0:05:15.49,italics,Noriko; Internal (J),0,0,0,,but I don't know how...
+Dialogue: 0,0:05:19.74,0:05:23.09,Default,Noriko (J),0,0,0,,Huh? "Koko"? As in "here"?!\NAre you asking where you are?!
+Dialogue: 0,0:05:28.03,0:05:30.63,italics,Noriko; Internal (J),0,0,0,,What should I do? Is he in pain?!
+Dialogue: 0,0:05:32.11,0:05:33.36,Default,Noriko (J),0,0,0,,Izark!
+Dialogue: 0,0:05:33.86,0:05:36.52,Default,Noriko (J),0,0,0,,Where are you, Izark?
+Dialogue: 0,0:05:36.52,0:05:39.21,Default,Noriko (J),0,0,0,,This person is saying something!
+Dialogue: 0,0:05:41.62,0:05:42.59,Default,Noriko (J),0,0,0,,Huh?
+Dialogue: 0,0:05:43.24,0:05:46.06,Default - Isekai,Bandit Leader,0,0,0,,So, you were lying around \Nhere all this time.
+Dialogue: 0,0:05:46.06,0:05:47.96,Default - Isekai,Bandit Leader,0,0,0,,I had a hard time finding you.
+Dialogue: 0,0:05:50.43,0:05:52.24,Default - Isekai,Merchant,0,0,0,,Y-You're...
+Dialogue: 0,0:05:52.24,0:05:55.10,Default - Isekai,Bandit Leader,0,0,0,,Oh, you can't move?
+Dialogue: 0,0:05:55.71,0:05:58.21,Default - Isekai,Bandit Leader,0,0,0,,Looks like you're injured.
+Dialogue: 0,0:05:58.21,0:06:00.35,Default - Isekai,Bandit Leader,0,0,0,,That's really too bad!
+Dialogue: 0,0:06:00.96,0:06:03.06,Default - Isekai,Bandit Leader,0,0,0,,I'll take care of you later.
+Dialogue: 0,0:06:07.32,0:06:08.58,Default - Isekai,Bandit Leader,0,0,0,,Die!
+Dialogue: 0,0:06:08.58,0:06:10.66,Default,Noriko; Internal (J),0,0,0,,Izark!
+Dialogue: 0,0:06:17.81,0:06:18.37,Default,Noriko; Internal (J),0,0,0,,Huh?
+Dialogue: 0,0:06:18.98,0:06:20.08,Default - Isekai,Bandit Leader,0,0,0,,Bastard...
+Dialogue: 0,0:06:20.60,0:06:24.03,Default - Isekai,Bandit Leader,0,0,0,,Judging by that sword you're carrying, \Nyou must be a wandering warrior.
+Dialogue: 0,0:06:25.09,0:06:27.33,italics,Noriko; Internal (J),0,0,0,,Just now... No way...
+Dialogue: 0,0:06:27.33,0:06:29.60,Default - Isekai,Merchant,0,0,0,,He's a leader of bandits...
+Dialogue: 0,0:06:29.81,0:06:32.40,Default - Isekai,Merchant,0,0,0,,I ran into him last night...
+Dialogue: 0,0:06:32.40,0:06:34.22,Default - Isekai,Merchant,0,0,0,,I ran for it, but the wheels...
+Dialogue: 0,0:06:35.68,0:06:39.91,Default - Isekai,Bandit Leader,0,0,0,,What? Is a wandering warrior trying \Nto act like a champion of justice?
+Dialogue: 0,0:06:39.91,0:06:42.31,Default - Isekai,Bandit Leader,0,0,0,,You want to lose your life here?
+Dialogue: 0,0:06:43.30,0:06:45.60,Default - Isekai,Izark,0,0,0,,Looks like my luck is really terrible...
+Dialogue: 0,0:06:45.87,0:06:49.87,Default - Isekai,Izark,0,0,0,,Why do troublesome things keep \Nhappening one after another?
+Dialogue: 0,0:06:51.42,0:06:53.37,Default - Isekai,Bandit Leader,0,0,0,,Oh? Looks like you wanna fight.
+Dialogue: 0,0:06:53.37,0:06:56.36,Default - Isekai,Bandit Leader,0,0,0,,Well, I had no intention of \Nletting you live anyways...
+Dialogue: 0,0:07:05.07,0:07:06.62,Default - Isekai,Bandit Leader,0,0,0,,You're pretty good...
+Dialogue: 0,0:07:07.54,0:07:09.13,italics,Noriko; Internal (J),0,0,0,,It's just like I thought!
+Dialogue: 0,0:07:10.59,0:07:12.27,Default - Isekai,Bandit Leader,0,0,0,,But, too bad for you.
+Dialogue: 0,0:07:12.27,0:07:15.51,Default - Isekai,Bandit Leader,0,0,0,,No one has ever beaten my flying sword.
+Dialogue: 0,0:07:15.72,0:07:19.36,Default - Isekai,Bandit Leader,0,0,0,,You can't escape an attack that \Ncomes at any time from anywhere!
+Dialogue: 0,0:07:19.36,0:07:21.01,italics,Noriko; Internal (J),0,0,0,,Teleportation!
+Dialogue: 0,0:07:46.20,0:07:47.55,Default - Isekai,Bandit Leader,0,0,0,,Impossible...
+Dialogue: 0,0:07:47.55,0:07:49.71,Default - Isekai,Bandit Leader,0,0,0,,To think anyone could cut me...
+Dialogue: 0,0:07:52.71,0:07:54.84,Default - Isekai,Bandit Leader,0,0,0,,I won't forget this!
+Dialogue: 0,0:08:04.86,0:08:07.73,italics,Noriko; Internal (J),0,0,0,,Amazing! Izark is amazing!
+Dialogue: 0,0:08:07.73,0:08:10.73,italics,Noriko; Internal (J),0,0,0,,Yeah! So cool! Amazing!
+Dialogue: 0,0:08:24.35,0:08:27.75,italics,Noriko; Internal (J),0,0,0,,So "koko" means water.
+Dialogue: 0,0:08:28.13,0:08:32.29,italics,Noriko; Internal (J),0,0,0,,If I knew he wanted water, I could \Nhave given him some right away.
+Dialogue: 0,0:08:33.18,0:08:35.40,italics,Noriko; Internal (J),0,0,0,,I could've been useful...
+Dialogue: 0,0:08:37.10,0:08:41.13,Default - Isekai,Izark,0,0,0,,I've given you some first aid,\Nbut you should see a proper doctor.
+Dialogue: 0,0:08:41.89,0:08:45.55,Default - Isekai,Izark,0,0,0,,I'll repair the carriage for you,\Nbut you're on your own after that.
+Dialogue: 0,0:08:45.55,0:08:47.15,Default - Isekai,Merchant,0,0,0,,Y-Yeah.
+Dialogue: 0,0:08:49.85,0:08:51.51,Default - Isekai,Merchant,0,0,0,,Ouch!
+Dialogue: 0,0:08:58.64,0:09:02.65,Default - Isekai,Merchan,0,0,0,,Hey, you're from an island, aren't \Nyou? That foreign language of yours.
+Dialogue: 0,0:09:03.02,0:09:04.81,Default,Noriko (J),0,0,0,,Ah... Ah?
+Dialogue: 0,0:09:05.47,0:09:08.91,Default - Isekai,Merchant,0,0,0,,There are a lot of islands \Naround the mainland.
+Dialogue: 0,0:09:08.91,0:09:11.48,Default - Isekai,Merchant,0,0,0,,I can't understand \Nanything you're saying.
+Dialogue: 0,0:09:18.12,0:09:19.73,Default,Noriko (J),0,0,0,,Is this what you want?
+Dialogue: 0,0:09:21.55,0:09:23.90,italics,Noriko; Internal (J),0,0,0,,I can understand he wants water!
+Dialogue: 0,0:09:28.09,0:09:31.69,italics,Noriko; Internal (J),0,0,0,,That's right! I can just \Nlearn the language!
+Dialogue: 0,0:09:31.69,0:09:35.54,italics,Noriko; Internal (J),0,0,0,,Then, I'll be able to \Nbe of some use, too!
+Dialogue: 0,0:09:36.24,0:09:41.35,italics,Noriko; Internal (J),0,0,0,,If I have time to feel sorry for myself,\NI have time to learn a word or two.
+Dialogue: 0,0:09:41.94,0:09:46.22,italics,Noriko; Internal (J),0,0,0,,That's what I need to be doing right now!
+Dialogue: 0,0:09:48.52,0:09:50.09,Default,Merchant,0,0,0,,What do you think of these?
+Dialogue: 0,0:09:50.30,0:09:53.90,Default,Merchant,0,0,0,,I'm actually a peddler of clothes.
+Dialogue: 0,0:09:53.90,0:09:56.84,Default,Merchant,0,0,0,,The clothes she's wearing are no good.
+Dialogue: 0,0:09:56.84,0:10:00.59,Default,Merchant,0,0,0,,And the back of your outer \Ngarments is a mess.
+Dialogue: 0,0:10:01.45,0:10:02.50,Default,Merchant,0,0,0,,How about it?
+Dialogue: 0,0:10:02.50,0:10:04.71,Default,Merchant,0,0,0,,One hundred and fifty \Nzol for a complete set!
+Dialogue: 0,0:10:06.72,0:10:09.01,Default,Izark,0,0,0,,That's too expensive. One hundred zol.
+Dialogue: 0,0:10:09.01,0:10:12.68,Default,Merchant,0,0,0,,What?! Don't haggle with an injured guy!
+Dialogue: 0,0:10:12.68,0:10:16.35,Default,Izark,0,0,0,,Don't try to rip off someone\Nwho just saved your life.
+Dialogue: 0,0:10:18.91,0:10:21.24,Default,Izark,0,0,0,,Noriko, change into this.
+Dialogue: 0,0:10:21.51,0:10:23.16,Default,Izark,0,0,0,,Change clothes. Got it?
+Dialogue: 0,0:10:26.36,0:10:29.18,Italics - Isekai,Noriko; Internal (J),0,0,0,,He's asking me \Nto change clothes, right?
+Dialogue: 0,0:10:32.12,0:10:35.12,Default,Merchant,0,0,0,,Hey, one hundred zol is way too cruel.
+Dialogue: 0,0:10:35.12,0:10:39.02,Default,Izark,0,0,0,,Here. This'll probably \Nget you around fifty zol.
+Dialogue: 0,0:10:39.78,0:10:41.88,Default,Merchant,0,0,0,,Huh? You sure?
+Dialogue: 0,0:10:42.85,0:10:45.08,Default,Izark,0,0,0,,It's fine since I'll be taking this one.
+Dialogue: 0,0:10:45.08,0:10:47.45,Default,Merchant,0,0,0,,That's the sword that bandit left behind.
+Dialogue: 0,0:10:49.63,0:10:51.05,Default,Izark,0,0,0,,It's a good sword.
+Dialogue: 0,0:10:51.99,0:10:54.52,Default,Merchant,0,0,0,,He probably stole it from someone.
+Dialogue: 0,0:10:54.52,0:10:56.89,Default,Merchant,0,0,0,,Are you still planning \Nto use it, knowing that?
+Dialogue: 0,0:10:57.77,0:11:02.12,Default,Merchant,0,0,0,,You got a lot of guts. It sure\Ndoesn't suit your pretty face.
+Dialogue: 0,0:11:02.12,0:11:04.16,Default,Izark,0,0,0,,My looks don't matter.
+Dialogue: 0,0:11:04.16,0:11:07.90,Default,Izark,0,0,0,,I'm pretty desperate, too.\NI suddenly have another mouth to feed.
+Dialogue: 0,0:11:07.90,0:11:08.90,Default,Noriko,0,0,0,,Izark.
+Dialogue: 0,0:11:16.60,0:11:18.24,Default,Izark,0,0,0,,Don't tie the belt.
+Dialogue: 0,0:11:18.24,0:11:21.88,Default,Izark,0,0,0,,Fold it like this, wrap it \Naround, then tuck it inside.
+Dialogue: 0,0:11:22.56,0:11:24.42,Default,Noriko,0,0,0,,Tyuck itinside.
+Dialogue: 0,0:11:24.42,0:11:27.17,Default,Merchant,0,0,0,,Oh, she's trying to learn our language!
+Dialogue: 0,0:11:27.89,0:11:29.68,Default,Noriko,0,0,0,,Tyuck itinside!
+Dialogue: 0,0:11:39.17,0:11:40.03,Default,Merchant,0,0,0,,Bow.
+Dialogue: 0,0:11:40.36,0:11:41.42,Default,Noriko,0,0,0,,Bow.
+Dialogue: 0,0:11:41.69,0:11:44.20,Default,Merchant,0,0,0,,That's right. This is a \Nmemento of my grandfather.
+Dialogue: 0,0:11:44.56,0:11:49.30,Default,Merchant,0,0,0,,I was able to escape because of \Nthis, but then the carriage...
+Dialogue: 0,0:11:49.30,0:11:50.20,Default,Noriko,0,0,0,,Carriage.
+Dialogue: 0,0:11:50.20,0:11:54.93,Default,Merchant,0,0,0,,That's right. The carriage wheel came \Noff and tumbling down the cliff I went.
+Dialogue: 0,0:11:54.93,0:11:56.72,Default,Noriko,0,0,0,,Humbling down.
+Dialogue: 0,0:11:56.72,0:11:57.88,Default,Merchant,0,0,0,,Tumbling.
+Dialogue: 0,0:11:57.88,0:11:59.28,Default,Noriko,0,0,0,,Mumbling.
+Dialogue: 0,0:12:09.10,0:12:10.47,Default,Bandit Leader,0,0,0,,I see...
+Dialogue: 0,0:12:11.97,0:12:14.99,Default,Bandit Leader,0,0,0,,So, they're heading to Calco City...
+Dialogue: 0,0:12:26.11,0:12:28.25,Italics - Isekai,Noriko; Internal (J),0,0,0,,People! Buildings!
+Dialogue: 0,0:12:28.84,0:12:30.24,Italics - Isekai,Noriko; Internal (J),0,0,0,,It's a city!
+Dialogue: 0,0:12:38.86,0:12:41.58,Default,Izark,0,0,0,,Is there a doctor here?
+Dialogue: 0,0:12:42.01,0:12:44.28,Default,Izark,0,0,0,,We have an injured person\Nwho'd like to be treated.
+Dialogue: 0,0:12:44.63,0:12:48.95,Default,Townsman 1,0,0,0,,There's a doctor, but he's busy \Nand probably has no time for you.
+Dialogue: 0,0:12:49.79,0:12:53.52,Default,Doctor,0,0,0,,No, it's okay. Come on in.
+Dialogue: 0,0:12:53.94,0:12:58.77,Default,Doctor,0,0,0,,They don't need me anymore.\NIt's the undertaker's job now.
+Dialogue: 0,0:12:58.77,0:13:01.44,Default,Merchant,0,0,0,,They're soldiers of this country!
+Dialogue: 0,0:13:02.19,0:13:03.35,Default,Doctor,0,0,0,,This way.
+Dialogue: 0,0:13:05.31,0:13:06.77,Default,Merchant,0,0,0,,What happened?
+Dialogue: 0,0:13:07.06,0:13:12.17,Default,Townsman 1,0,0,0,,Yesterday, there were rumors that soldiers \Nwere gathering by the great forest.
+Dialogue: 0,0:13:12.17,0:13:15.79,Default,Townsman 1,0,0,0,,Then this morning, they made a huge \Nracket and brought a lot of them here.
+Dialogue: 0,0:13:15.79,0:13:16.98,Default,Izark,0,0,0,,The great forest...
+Dialogue: 0,0:13:19.92,0:13:22.30,Default,Captain,0,0,0,,Are the coffins ready?!
+Dialogue: 0,0:13:22.30,0:13:24.55,Default,Captain,0,0,0,,Who are these people?
+Dialogue: 0,0:13:25.13,0:13:28.80,Default,Doctor,0,0,0,,They're travelers who brought \Nin this injured man just now.
+Dialogue: 0,0:13:28.80,0:13:33.13,Default,Captain,0,0,0,,A merchant, a wandering warrior, and...
+Dialogue: 0,0:13:33.13,0:13:34.55,Default,Merchant,0,0,0,,She's an island girl.
+Dialogue: 0,0:13:35.18,0:13:37.30,Default,Captain,0,0,0,,What a strange combination.
+Dialogue: 0,0:13:37.30,0:13:40.05,Default,Captain,0,0,0,,Very suspicious! Check their belongings!
+Dialogue: 0,0:13:40.05,0:13:40.81,Default,Soldiers 1/2,0,0,0,,Yes!
+Dialogue: 0,0:13:40.81,0:13:42.92,Default,Doctor,0,0,0,,P-Please wait.
+Dialogue: 0,0:13:42.92,0:13:47.20,Default,Doctor,0,0,0,,Ever since you came to this city, you've \Nbeen jumping at every outsider you see.
+Dialogue: 0,0:13:47.20,0:13:49.57,Default,Doctor,0,0,0,,Please act a little more calmly.
+Dialogue: 0,0:13:49.57,0:13:52.67,Default,Captain,0,0,0,,What are you saying, you bastard?!\NHow dare you go against the army!
+Dialogue: 0,0:13:52.67,0:13:55.33,Default,Captain,0,0,0,,You're just a quack who can't even \Nsave the lives of my soldiers!
+Dialogue: 0,0:13:57.53,0:13:59.46,Default,Izark,0,0,0,,Can you please be quiet?
+Dialogue: 0,0:13:59.46,0:14:00.90,Default,Soldier 1,0,0,0,,You!
+Dialogue: 0,0:14:00.90,0:14:02.58,Default,Izark,0,0,0,,Aren't these your comrades?
+Dialogue: 0,0:14:03.26,0:14:05.64,Default,Izark,0,0,0,,Why don't you send them off quietly?
+Dialogue: 0,0:14:07.28,0:14:09.47,Default,Izark,0,0,0,,We have no intention of defying you.
+Dialogue: 0,0:14:09.47,0:14:13.08,Default,Izark,0,0,0,,Our things are outside.\NYou can examine them all you like.
+Dialogue: 0,0:14:14.36,0:14:15.96,Default,Captain,0,0,0,,W-Wait, you bastard!
+Dialogue: 0,0:14:21.70,0:14:25.41,Default,Merchant,0,0,0,,What in the world happened? \NThose corpses...
+Dialogue: 0,0:14:25.41,0:14:29.49,Default,Doctor,0,0,0,,I don't know the details, but it seems the\N Awakening appeared in the great forest.
+Dialogue: 0,0:14:29.49,0:14:30.49,Default,Merchant,0,0,0,,The...?!
+Dialogue: 0,0:14:30.88,0:14:34.36,Default,Doctor,0,0,0,,They must have fought with another \Ncountry in pursuit of them.
+Dialogue: 0,0:14:34.70,0:14:36.75,Default,Merchant,0,0,0,,What happened to the Awakening?
+Dialogue: 0,0:14:37.39,0:14:39.36,Default,Doctor,0,0,0,,It seems they haven't been found.
+Dialogue: 0,0:14:39.78,0:14:44.95,Default,Doctor,0,0,0,,What the fortune tellers have been \Npredicting for years has finally happened.
+Dialogue: 0,0:14:45.54,0:14:47.49,Default,Doctor,0,0,0,,What a difficult situation.
+Dialogue: 0,0:14:49.43,0:14:53.61,Default,Doctor,0,0,0,,The Awakening that will awaken \Nthe Sky Demon has finally...
+Dialogue: 0,0:14:59.86,0:15:01.39,Default,Gorya,0,0,0,,So, Agol.
+Dialogue: 0,0:15:01.63,0:15:06.89,Default,Gorya,0,0,0,,Why have you returned without \Npursuing the one who took the Awakening?
+Dialogue: 0,0:15:07.20,0:15:11.64,Default,Agol,0,0,0,,By the time we arrived, \Nthere was no trace left.
+Dialogue: 0,0:15:12.55,0:15:18.14,Default,Agol,0,0,0,,On top of that, Keimos began to fight \Nwith the Zago soldiers that approached.
+Dialogue: 0,0:15:18.14,0:15:21.10,Default,Agol,0,0,0,,We had no choice but to retreat before \Ntheir reinforcements arrived...
+Dialogue: 0,0:15:21.92,0:15:24.53,Default,Gorya,0,0,0,,We don't mind sacrificing \Nany number of soldiers
+Dialogue: 0,0:15:24.53,0:15:27.18,Default,Gorya,0,0,0,,from other countries for \Nthe sake of the Awakening.
+Dialogue: 0,0:15:27.53,0:15:30.36,Default,Agol,0,0,0,,With all due respect, if a major \Nconflict were to break out,
+Dialogue: 0,0:15:30.36,0:15:32.67,Default,Agol,0,0,0,,it would risk the lives of \Nmy subordinates as well!
+Dialogue: 0,0:15:32.98,0:15:34.48,Default,Rachef,0,0,0,,That's enough.
+Dialogue: 0,0:15:35.17,0:15:38.13,Default,Rachef,0,0,0,,More importantly, what about the \Nwhereabouts of the Awakening?
+Dialogue: 0,0:15:38.44,0:15:40.58,Default,Agol,0,0,0,,Their whereabouts are currently unknown.
+Dialogue: 0,0:15:40.58,0:15:43.43,Default,Agol,0,0,0,,We are currently searching the \Nvicinity of the great forest.
+Dialogue: 0,0:15:47.44,0:15:50.45,Default,Rachef,0,0,0,,This little girl is Geena Haas?
+Dialogue: 0,0:15:51.31,0:15:53.37,Default,Rachef,0,0,0,,I hear you are blind
+Dialogue: 0,0:15:53.37,0:15:56.28,Default,Rachef,0,0,0,,but possess an extraordinary talent as \Na fortune teller at such a young age.
+Dialogue: 0,0:15:56.70,0:16:00.33,Default,Rachef,0,0,0,,Yet even you cannot see where \Nthe Awakening has gone?
+Dialogue: 0,0:16:00.62,0:16:02.09,Default,Geena,0,0,0,,Y-Yeah.
+Dialogue: 0,0:16:02.09,0:16:07.83,Default,Geena,0,0,0,,A lot of colors are all jumbled together, \Nso I can't tell what's what.
+Dialogue: 0,0:16:08.18,0:16:12.07,Default,Geena,0,0,0,,But I can tell that no \Ncountry has them yet...
+Dialogue: 0,0:16:13.47,0:16:15.74,Default,Rachef,0,0,0,,You say the same thing as Gorya.
+Dialogue: 0,0:16:16.91,0:16:21.18,Default,Rachef,0,0,0,,I wonder who snatched them away \Nbefore we even had the chance.
+Dialogue: 0,0:16:21.18,0:16:24.10,Default,Agol,0,0,0,,I have no idea. However...
+Dialogue: 0,0:16:24.36,0:16:27.58,Default,Agol,0,0,0,,A great number of flower \Ninsects were slashed in half.
+Dialogue: 0,0:16:28.08,0:16:30.11,Default,Agol,0,0,0,,Their skin is so tough that it's normally
+Dialogue: 0,0:16:30.11,0:16:32.92,Default,Agol,0,0,0,,extremely difficult to\N cut them with a blade...
+Dialogue: 0,0:16:33.93,0:16:38.86,Default,Agol,0,0,0,,After Keimos saw that, he suddenly \Nwent berserk against the Zago army.
+Dialogue: 0,0:16:39.35,0:16:44.63,Default,Agol,0,0,0,,He seems to be overly obsessed \Nwith the concept of strength.
+Dialogue: 0,0:16:45.06,0:16:47.00,flashback,Keimos,0,0,0,,Who the hell was it?! Come out!
+Dialogue: 0,0:16:47.52,0:16:49.33,flashback,Keimos,0,0,0,,Come out and fight me!
+Dialogue: 0,0:16:50.46,0:16:56.62,Default,Agol,0,0,0,,To be honest, I'm relieved \Nhe left our unit.
+Dialogue: 0,0:16:58.94,0:17:00.70,Default,Rachef,0,0,0,,Thank you for your hard work.
+Dialogue: 0,0:17:07.35,0:17:11.13,Default,Rachef,0,0,0,,The one called Keimos seems \Nto be an interesting fellow.
+Dialogue: 0,0:17:12.30,0:17:13.23,Default,Gorya,0,0,0,,Yes.
+Dialogue: 0,0:17:13.23,0:17:16.14,Default,Gorya,0,0,0,,I sense an unknown, hidden power.
+Dialogue: 0,0:17:17.45,0:17:20.61,Default,Rachef,0,0,0,,I would love to meet him myself...
+Dialogue: 0,0:17:24.59,0:17:27.44,Default,Geena,0,0,0,,I'm not good around Lord Rachef.
+Dialogue: 0,0:17:29.18,0:17:31.53,Default,Geena,0,0,0,,When he comes close, I start trembling.
+Dialogue: 0,0:17:31.53,0:17:33.12,Default,Agol,0,0,0,,I see.
+Dialogue: 0,0:17:33.12,0:17:37.29,Default,Agol,0,0,0,,Despite his youth, he could be \Nconsidered the true ruler of Rienka.
+Dialogue: 0,0:17:37.29,0:17:39.70,Default,Agol,0,0,0,,Maybe you were intimidated \Nby his presence.
+Dialogue: 0,0:17:40.36,0:17:41.80,Default,Geena,0,0,0,,I'm not sure.
+Dialogue: 0,0:17:42.09,0:17:45.85,Default,Agol,0,0,0,,Sorry. You had to feel\Nuncomfortable all because of Dad.
+Dialogue: 0,0:17:45.85,0:17:49.20,Default,Geena,0,0,0,,No, I'm happy I got to come with you.
+Dialogue: 0,0:17:49.84,0:17:52.06,Default,Agol,0,0,0,,Stop clinging to my leg.
+Dialogue: 0,0:17:52.06,0:17:53.59,Default,Agol,0,0,0,,Dad can't walk.
+Dialogue: 0,0:17:53.59,0:17:54.69,Default,Geena,0,0,0,,No!
+Dialogue: 0,0:17:57.57,0:17:58.89,Default,Agol,0,0,0,,Take that!
+Dialogue: 0,0:18:00.02,0:18:02.08,italics,Agol; Internal,0,0,0,,To heal this child's eyes,
+Dialogue: 0,0:18:02.08,0:18:03.88,italics,Agol; Internal,0,0,0,,I need as much money as possible.
+Dialogue: 0,0:18:04.50,0:18:06.41,italics,Agol; Internal,0,0,0,,That's why I became a mercenary.
+Dialogue: 0,0:18:07.83,0:18:11.08,italics,Agol; Internal,0,0,0,,But I'm not too keen \Non this assignment...
+Dialogue: 0,0:18:11.60,0:18:16.50,italics,Agol; Internal,0,0,0,,What'll happen to this world if the \NAwakening truly resurrects the Sky Demon?
+Dialogue: 0,0:18:17.73,0:18:22.64,italics,Agol; Internal,0,0,0,,If such an evil monster, the amalgamation \Nof all darkness, truly resurrects...
+Dialogue: 0,0:18:28.24,0:18:29.30,Default,Townsperson 2,0,0,0,,What's going on?!
+Dialogue: 0,0:18:29.30,0:18:31.04,Default,Townsperson 3,0,0,0,,The soldiers are fighting.
+Dialogue: 0,0:18:31.04,0:18:32.56,Default,Townsperson 4,0,0,0,,Someone stop them!
+Dialogue: 0,0:18:32.56,0:18:33.86,Default,Townsperson 5,0,0,0,,Don't ask for the impossible.
+Dialogue: 0,0:18:33.86,0:18:36.41,Default,Townsperson 5,0,0,0,,They're leaving in the morning.\NJust bear with it.
+Dialogue: 0,0:18:41.53,0:18:42.79,Default,Townsperson 2,0,0,0,,Oh, the lights...
+Dialogue: 0,0:18:42.79,0:18:45.17,Default,Townsperson 3,0,0,0,,Oh! It's gotten quiet.
+Dialogue: 0,0:18:45.17,0:18:47.62,Default,Townsperson 4,0,0,0,,Well, they can't very well \Nkeep fighting in the dark.
+Dialogue: 0,0:18:51.59,0:18:53.04,Default - Isekai,Noriko (J),0,0,0,,Just like last time...
+Dialogue: 0,0:18:58.47,0:19:01.80,Default - Isekai,Noriko (J),0,0,0,,Did you do that just now, Izark?
+Dialogue: 0,0:19:01.80,0:19:05.48,Default - Isekai,Noriko (J),0,0,0,,It's amazing that you can light \Nfires and snuff them out, too!
+Dialogue: 0,0:19:06.96,0:19:09.13,Default,Izark,0,0,0,,I don't understand what you're saying.
+Dialogue: 0,0:19:10.00,0:19:11.90,Italics - Isekai,Noriko; Internal (J),0,0,0,,He says that a lot!
+Dialogue: 0,0:19:12.55,0:19:14.80,Default,Noriko,0,0,0,,I... I...
+Dialogue: 0,0:19:14.80,0:19:18.22,Default,Noriko,0,0,0,,I dun unnerstand yoor langage...
+Dialogue: 0,0:19:19.10,0:19:21.72,Default,Izark,0,0,0,,I don't understand what you're saying.
+Dialogue: 0,0:19:22.12,0:19:25.13,Default,Noriko,0,0,0,,I dun unnerstand...
+Dialogue: 0,0:19:25.13,0:19:26.36,Default,Izark,0,0,0,,Understand.
+Dialogue: 0,0:19:26.36,0:19:27.89,Default,Noriko,0,0,0,,Understand...
+Dialogue: 0,0:19:27.89,0:19:29.25,Default,Izark,0,0,0,,What you're...
+Dialogue: 0,0:19:29.25,0:19:30.75,Default,Noriko,0,0,0,,Wh-What you're...
+Dialogue: 0,0:19:30.75,0:19:31.67,Default,Izark,0,0,0,,Saying.
+Dialogue: 0,0:19:31.67,0:19:32.62,Default,Noriko,0,0,0,,Taying!
+Dialogue: 0,0:19:34.04,0:19:34.98,Default,Izark,0,0,0,,Good.
+Dialogue: 0,0:19:39.68,0:19:42.65,italics,Izark; Internal,0,0,0,,Damn it. How did things \Nturn out this way?
+Dialogue: 0,0:19:51.54,0:19:53.26,Default,Izark,0,0,0,,We're staying at this inn tonight.
+Dialogue: 0,0:19:57.57,0:20:01.21,Italics - Isekai,Noriko; Internal (J),0,0,0,,Huh? Izark looks kind of exhausted?
+Dialogue: 0,0:20:06.70,0:20:09.52,Italics - Isekai,Noriko; Internal (J),0,0,0,,Back then, right before \Nhe tossed my bag away,
+Dialogue: 0,0:20:09.52,0:20:11.85,Italics - Isekai,Noriko; Internal (J),0,0,0,,he motioned for me to take something out.
+Dialogue: 0,0:20:12.62,0:20:16.46,Italics - Isekai,Noriko; Internal (J),0,0,0,,So, I kept a notebook and pen.
+Dialogue: 0,0:20:20.09,0:20:21.50,Default,Noriko,0,0,0,,Change...
+Dialogue: 0,0:20:21.50,0:20:22.79,Italics - Isekai,Noriko; Internal (J),0,0,0,,It's a change of clothes!
+Dialogue: 0,0:20:23.82,0:20:24.79,Italics - Isekai,Noriko; Internal (J),0,0,0,,Huh?!
+Dialogue: 0,0:20:25.12,0:20:28.34,Italics - Isekai,Noriko; Internal (J),0,0,0,,Are we sleeping in the same room?
+Dialogue: 0,0:20:31.31,0:20:34.51,Italics - Isekai,Noriko; Internal (J),0,0,0,,Sure, I'd be in trouble if he \Nleft me alone in a room, but...
+Dialogue: 0,0:20:42.82,0:20:46.68,Italics - Isekai,Noriko; Internal (J),0,0,0,,I was thinking about starting a \Ndiary when I bought this notebook.
+Dialogue: 0,0:20:48.20,0:20:50.28,Italics - Isekai,Noriko; Internal (J),0,0,0,,A lot of things have happened.
+Dialogue: 0,0:20:50.69,0:20:53.22,Italics - Isekai,Noriko; Internal (J),0,0,0,,No wonder Izark is so tired.
+Dialogue: 0,0:20:54.64,0:20:55.74,Italics - Isekai,Noriko; Internal (J),0,0,0,,Someday...
+Dialogue: 0,0:20:56.97,0:21:01.35,Italics - Isekai,Noriko; Internal (J),0,0,0,,I wonder if I'll return \Nto my own world someday.
+Dialogue: 0,0:21:02.33,0:21:07.34,Italics - Isekai,Noriko; Internal (J),0,0,0,,If such a day ever comes,\NI'll have others read my diary.
+Dialogue: 0,0:21:12.65,0:21:13.81,Default - Isekai,Noriko (J),0,0,0,,Hey, Izark.
+Dialogue: 0,0:21:13.81,0:21:17.36,Default - Isekai,Noriko (J),0,0,0,,Doesn't this look like \Nthat noisy old man?
+Dialogue: 0,0:21:15.35,0:21:17.35,top,Text,0,0,0,,A SOLDIER I MET IN THE CITY OF CALCO!
+Dialogue: 0,0:21:20.53,0:21:22.09,Default - Isekai,Noriko (J),0,0,0,,Guess he's already asleep...
+Dialogue: 0,0:21:22.75,0:21:24.07,Default - Isekai,Noriko (J),0,0,0,,Good night.
+Dialogue: 0,0:21:40.86,0:21:42.78,italics,Izark; Internal,0,0,0,,My body feels heavy...
+Dialogue: 0,0:21:42.78,0:21:44.36,italics,Izark; Internal,0,0,0,,As I thought, this is...
+Dialogue: 0,0:21:45.20,0:21:46.62,Default,Noriko,0,0,0,,Izark?
+Dialogue: 0,0:21:47.00,0:21:49.26,Default,Izark,0,0,0,,Oh, you're awake.
+Dialogue: 0,0:21:53.77,0:21:55.00,Default,Noriko,0,0,0,,Izark?
+Dialogue: 0,0:21:59.03,0:22:00.49,Default,Noriko,0,0,0,,Izark?!
+Dialogue: 0,0:22:01.89,0:22:04.64,Default,Izark,0,0,0,,D-Don't touch me!
+Dialogue: 0,0:22:10.04,0:22:13.46,top,credits,0,0,0,,Translator: Angela Tamae Liu
+Dialogue: 0,0:22:19.05,0:22:22.47,top,credits,0,0,0,,Editor: Salem Alabanza
+Dialogue: 0,0:22:30.22,0:22:32.89,top,credits,0,0,0,,Quality Control: Gabriella Alabanza
+Dialogue: 0,0:22:33.56,0:22:36.56,top,credits,0,0,0,,Final Quality Control: Michelle Tymon
+
