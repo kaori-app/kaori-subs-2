@@ -1,0 +1,397 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.11,0:00:03.88,Default,Charlotte,0,0,0,,U-Um... Lady Knight?
+Dialogue: 0,0:00:06.72,0:00:08.24,Default,Fia,0,0,0,,Who are you?
+Dialogue: 0,0:00:11.75,0:00:14.15,Default,Fia,0,0,0,,Hello, Lady Saint.
+Dialogue: 0,0:00:14.15,0:00:15.92,Default,Charlotte,0,0,0,,U-Um...
+Dialogue: 0,0:00:15.92,0:00:18.85,Default,Charlotte,0,0,0,,I-I was surprised,
+Dialogue: 0,0:00:18.85,0:00:20.66,Default,Charlotte,0,0,0,,that you could get the monsters
+Dialogue: 0,0:00:20.66,0:00:23.64,Default,Charlotte,0,0,0,,to take their potions even though \Nthey aren't your familiars.
+Dialogue: 0,0:00:23.65,0:00:25.94,Default,Fia,0,0,0,,My name is Fia.
+Dialogue: 0,0:00:25.94,0:00:28.15,Default,Fia,0,0,0,,Please call me by my name if you'd like.
+Dialogue: 0,0:00:30.32,0:00:32.62,Default,Charlotte,0,0,0,,My name's Charlotte.
+Dialogue: 0,0:00:32.62,0:00:36.90,Default,Charlotte,0,0,0,,Please call me Charlotte.
+Dialogue: 0,0:00:36.90,0:00:38.22,Default,Fia,0,0,0,,Miss Charlotte?
+Dialogue: 0,0:00:38.22,0:00:40.10,Default,Charlotte,0,0,0,,No, just Charlotte, please.
+Dialogue: 0,0:00:40.10,0:00:42.93,Default,Charlotte,0,0,0,,And please don't be so formal with me.
+Dialogue: 0,0:00:42.93,0:00:46.42,Default,Charlotte,0,0,0,,Um... Talk to me as if we're family!
+Dialogue: 0,0:00:46.42,0:00:47.94,Default,Fia,0,0,0,,Family?
+Dialogue: 0,0:00:48.40,0:00:51.56,italics,Fia (M),0,0,0,,She's a saint. \NI don't know if that'll fly...
+Dialogue: 0,0:00:54.55,0:00:56.73,main,Fia,0,0,0,,Wh-What's wrong?
+Dialogue: 0,0:00:56.73,0:01:02.14,Default,Charlotte,0,0,0,,I have a name, Charlotte, \Nbut no one ever calls me by it.
+Dialogue: 0,0:01:02.14,0:01:04.30,Default,Charlotte,0,0,0,,They all call me Lady Saint.
+Dialogue: 0,0:01:04.30,0:01:06.94,Default,Charlotte,0,0,0,,That isn't even my name.
+Dialogue: 0,0:01:08.43,0:01:14.31,Default,Charlotte,0,0,0,,I was deemed a saint when I was three, \Nand they took me to the church.
+Dialogue: 0,0:01:14.31,0:01:18.86,Default,Charlotte,0,0,0,,They told me that I could see my mother \Nif I became a good saint.
+Dialogue: 0,0:01:19.31,0:01:22.31,Default,Charlotte,0,0,0,,But I'm a failure.
+Dialogue: 0,0:01:22.31,0:01:26.96,Default,Charlotte,0,0,0,,I don't have much power as a saint. \N I can't even make healing potions.
+Dialogue: 0,0:01:26.96,0:01:28.20,Default,Fia,0,0,0,,I see.
+Dialogue: 0,0:01:28.48,0:01:29.83,Default,Fia,0,0,0,,In that case...
+Dialogue: 0,0:01:32.75,0:01:35.50,Default,Fia,0,0,0,,I'll call you Charlotte, then.
+Dialogue: 0,0:01:37.81,0:01:39.11,Default,Charlotte,0,0,0,,A blue bird!
+Dialogue: 0,0:01:39.11,0:01:41.94,Default,Charlotte,0,0,0,,Mom said those bring happiness!
+Dialogue: 0,0:01:41.94,0:01:43.24,Default,Fia,0,0,0,,True.
+Dialogue: 0,0:01:43.24,0:01:46.27,Default,Fia,0,0,0,,I've had so many good times \Nsince he's showed up.
+Dialogue: 0,0:01:46.27,0:01:48.94,Default,Fia,0,0,0,,I'm sure good things are around the \Ncorner for you, too, Charlotte.
+Dialogue: 0,0:03:22.03,0:03:26.99,top,Text,0,0,0,,EPISODE 5\N CALAMITOUS MONSTERS
+Dialogue: 0,0:03:33.91,0:03:35.42,Default,Fia,0,0,0,,I'm sorry.
+Dialogue: 0,0:03:35.42,0:03:37.25,italics,Fia (M),0,0,0,,That must hurt.
+Dialogue: 0,0:03:38.76,0:03:40.70,Default,Charlotte,0,0,0,,Poor thing.
+Dialogue: 0,0:03:40.70,0:03:44.88,italics,Fia (M),0,0,0,,I think she's cut out to be a saint \Nif she can think that way.
+Dialogue: 0,0:03:45.15,0:03:47.14,italics,Fia (M),0,0,0,,And the color of her hair...
+Dialogue: 0,0:03:47.14,0:03:50.51,italics,Fia (M),0,0,0,,It's said that spirits are drawn \Nto the blood of saints.
+Dialogue: 0,0:03:50.51,0:03:52.77,italics,Fia (M),0,0,0,,So redheads, whose hair \Nis the color of blood,
+Dialogue: 0,0:03:52.77,0:03:54.90,italics,Fia (M),0,0,0,,makes them worthy as saints.
+Dialogue: 0,0:03:54.90,0:03:57.99,italics,Fia (M),0,0,0,,Orange is close enough to red \Nthat she ought to be regarded highly.
+Dialogue: 0,0:03:59.27,0:04:00.78,Default,Fia,0,0,0,,Hey, Charlotte.
+Dialogue: 0,0:04:00.78,0:04:03.78,Default,Fia,0,0,0,,Why don't we try practicing\Nmaking healing potions together?
+Dialogue: 0,0:04:09.54,0:04:11.62,Default,Fia,0,0,0,,This is nice and small.
+Dialogue: 0,0:04:11.62,0:04:14.48,Default,Charlotte,0,0,0,,Fia, I don't know if I can.
+Dialogue: 0,0:04:14.48,0:04:15.82,Default,Fia,0,0,0,,It'll be fine.
+Dialogue: 0,0:04:15.82,0:04:18.24,Default,Fia,0,0,0,,I can't use healing magic.
+Dialogue: 0,0:04:18.24,0:04:21.05,Default,Fia,0,0,0,,I won't have any way to tell \Nif you're doing a good job anyway.
+Dialogue: 0,0:04:21.05,0:04:25.25,Default,Fia,0,0,0,,Besides, practice \Nis all about messing up.
+Dialogue: 0,0:04:25.25,0:04:27.72,Default,Fia,0,0,0,,Think of it as getting \Ngood at messing up.
+Dialogue: 0,0:04:39.07,0:04:42.22,Default,Fia,0,0,0,,Well, try using your healing magic.
+Dialogue: 0,0:04:42.61,0:04:49.02,Default,Charlotte,0,0,0,,But I saw the other saints put \Ntheir healing potions in jars first.
+Dialogue: 0,0:04:49.93,0:04:51.79,Default,Fia,0,0,0,,Just give it a try.
+Dialogue: 0,0:04:54.50,0:04:57.06,Default,Fia,0,0,0,,Now, let it flow through you.
+Dialogue: 0,0:05:02.32,0:05:05.45,italics,Fia (M),0,0,0,,Her magic flow is definitely lacking.
+Dialogue: 0,0:05:05.45,0:05:07.39,italics,Fia (M),0,0,0,,I'll use just a little bit of my magic.
+Dialogue: 0,0:05:13.16,0:05:14.58,Default,Fia,0,0,0,,You're doing great.
+Dialogue: 0,0:05:14.58,0:05:18.30,Default,Fia,0,0,0,,Now let that magic into the spring. Ready?
+Dialogue: 0,0:05:23.65,0:05:25.09,Default,Fia,0,0,0,,Just picture it in your mind.
+Dialogue: 0,0:05:25.09,0:05:28.00,Default,Fia,0,0,0,,The water here is imbued \Nwith the power of the earth
+Dialogue: 0,0:05:28.00,0:05:31.03,Default,Fia,0,0,0,,and healing herbs granted \Nto us by Mother Nature.
+Dialogue: 0,0:05:31.03,0:05:33.74,Default,Fia,0,0,0,,Think about how happy \Nthe monsters would be
+Dialogue: 0,0:05:33.75,0:05:36.82,Default,Fia,0,0,0,,to be healed by a healing \Npotion made of this water.
+Dialogue: 0,0:05:37.56,0:05:39.02,italics,Fia (M),0,0,0,,She's doing well.
+Dialogue: 0,0:05:39.02,0:05:42.05,italics,Fia (M),0,0,0,,Now I just need to finish \Nit off with my magic.
+Dialogue: 0,0:05:53.43,0:05:55.33,Default,Fia,0,0,0,,It's pretty, huh?
+Dialogue: 0,0:05:56.40,0:06:00.56,Default,Charlotte,0,0,0,,F-Fia, there's something \Nwrong with my body.
+Dialogue: 0,0:06:00.56,0:06:06.40,Default,Charlotte,0,0,0,,I feel warm, and like \NI'm brimming with strength.
+Dialogue: 0,0:06:06.40,0:06:08.54,Default,Fia,0,0,0,,You got it, Charlotte.
+Dialogue: 0,0:06:08.54,0:06:11.47,Default,Fia,0,0,0,,That's what it means \Nto use healing magic.
+Dialogue: 0,0:06:12.18,0:06:14.03,Default,Fia,0,0,0,,And look at what you've done.
+Dialogue: 0,0:06:14.03,0:06:18.16,Default,Fia,0,0,0,,You turned the whole spring \Ninto a healing potion!
+Dialogue: 0,0:06:18.16,0:06:21.37,Default,Charlotte,0,0,0,,The whole spring? A healing potion?
+Dialogue: 0,0:06:21.37,0:06:22.97,Default,Charlotte,0,0,0,,Err...
+Dialogue: 0,0:06:22.97,0:06:27.02,Default,Charlotte,0,0,0,,Fia, you know that healing potions \Nare transparent, right?
+Dialogue: 0,0:06:27.02,0:06:29.71,Default,Charlotte,0,0,0,,This spring turned green.
+Dialogue: 0,0:06:29.71,0:06:31.94,Default,Charlotte,0,0,0,,I don't think it's a healing potion.
+Dialogue: 0,0:06:32.93,0:06:35.84,Default,Fia,0,0,0,,Transparent healing potions \Nare botched potions.
+Dialogue: 0,0:06:35.84,0:06:37.55,Default,Fia,0,0,0,,This is the real deal.
+Dialogue: 0,0:06:37.55,0:06:39.26,Default,Charlotte,0,0,0,,What?!
+Dialogue: 0,0:06:43.70,0:06:45.42,Default,Fia,0,0,0,,Huh? What's going on?
+Dialogue: 0,0:06:45.42,0:06:47.20,Default,Charlotte,0,0,0,,I-I don't know.
+Dialogue: 0,0:06:47.20,0:06:49.82,Default,Charlotte,0,0,0,,I've never seen the monsters like this.
+Dialogue: 0,0:06:50.10,0:06:51.69,Default,Fia,0,0,0,,Well, anyway...
+Dialogue: 0,0:06:56.83,0:06:58.65,Default,Fia,0,0,0,,Huh? Why...
+Dialogue: 0,0:06:58.65,0:07:00.70,italics,Zavilia,0,0,0,,You used your healing \Nmagic earlier, right?
+Dialogue: 0,0:07:00.70,0:07:02.92,italics,Zavilia,0,0,0,,The mana coursed through you and
+Dialogue: 0,0:07:02.92,0:07:06.62,italics,Zavilia,0,0,0,,the scent came through \Nwhere you were hurt earlier.
+Dialogue: 0,0:07:07.56,0:07:11.88,italics,Zavilia,0,0,0,,Saint blood is exquisite for a monster.
+Dialogue: 0,0:07:11.88,0:07:15.59,italics,Zavilia,0,0,0,,Any ordinary monster \Nwould try to eat you.
+Dialogue: 0,0:07:15.59,0:07:21.10,italics,Zavilia,0,0,0,,But since they have human masters, they \Nseem to want to just get close to you.
+Dialogue: 0,0:07:21.10,0:07:23.06,Default,Fia,0,0,0,,H-Huh...
+Dialogue: 0,0:07:23.06,0:07:28.86,Default,Fia,0,0,0,,I don't remember monsters being drawn \Nto my blood in my past life, though.
+Dialogue: 0,0:07:28.86,0:07:32.26,italics,Zavilia,0,0,0,,You had a contract with \Na spirit in your past life, didn't you?
+Dialogue: 0,0:07:32.26,0:07:35.43,italics,Zavilia,0,0,0,,I think the spirit was aiding you.
+Dialogue: 0,0:07:35.43,0:07:37.10,Default,Fia,0,0,0,,That makes sense.
+Dialogue: 0,0:07:37.10,0:07:41.46,Default,Charlotte,0,0,0,,I still don't think this \Ngreen water is a healing potion.
+Dialogue: 0,0:07:41.46,0:07:44.13,Default,Charlotte,0,0,0,,That must be why it doesn't hurt either.
+Dialogue: 0,0:07:44.98,0:07:47.49,Default,Fia,0,0,0,,Let's just wait for a night \Nand see what happens.
+Dialogue: 0,0:07:47.49,0:07:48.88,Default,Charlotte,0,0,0,,Okay.
+Dialogue: 0,0:07:55.38,0:07:56.95,Default,Desmond,0,0,0,,Good grief.
+Dialogue: 0,0:07:56.95,0:08:00.30,Default,Desmond,0,0,0,,Being such a heavyweight \Nisn't exactly great either.
+Dialogue: 0,0:08:00.30,0:08:02.88,Default,Cyril,0,0,0,,Would you mind being \Na little more gentle with me?
+Dialogue: 0,0:08:02.88,0:08:05.78,Default,Cyril,0,0,0,,I'm very hurt right now.
+Dialogue: 0,0:08:06.02,0:08:10.53,Default,Cyril,0,0,0,,My direct subordinate \Njust cursed me, after all.
+Dialogue: 0,0:08:10.53,0:08:13.17,Default,Desmond,0,0,0,,Yeah, well...
+Dialogue: 0,0:08:13.17,0:08:15.53,Default,Desmond,0,0,0,,That wasn't really directed at you.
+Dialogue: 0,0:08:15.53,0:08:17.16,Default,Cyril,0,0,0,,I suppose you're right.
+Dialogue: 0,0:08:17.16,0:08:21.54,Default,Cyril,0,0,0,,Still, that sort of thing does \Na number on you.
+Dialogue: 0,0:08:22.56,0:08:25.66,flashback,Fia,0,0,0,,What do you intend to do with the saints?
+Dialogue: 0,0:08:26.12,0:08:29.55,flashback,Fia,0,0,0,,Are you going to revere them \Nas goddesses or something?
+Dialogue: 0,0:08:29.55,0:08:31.39,Default,Cyril,0,0,0,,Grand Master...
+Dialogue: 0,0:08:31.39,0:08:33.93,Default,Cyril,0,0,0,,No, never mind.
+Dialogue: 0,0:08:35.68,0:08:38.21,Default,Desmond,0,0,0,,All right, Cyril! Let's drink!
+Dialogue: 0,0:08:38.80,0:08:41.56,Default,Cyril,0,0,0,,Bring it on, Desmond.
+Dialogue: 0,0:08:55.30,0:08:56.65,Default,Cyril,0,0,0,,Now, then...
+Dialogue: 0,0:08:57.86,0:08:59.49,Default,Fia,0,0,0,,And so...
+Dialogue: 0,0:08:59.49,0:09:02.58,Default,Fia,0,0,0,,Now that the familiars have been \Ngiven their healing potions,
+Dialogue: 0,0:09:02.58,0:09:04.50,Default,Fia,0,0,0,,I'm here to report.
+Dialogue: 0,0:09:04.50,0:09:06.69,Default,Patty,0,0,0,,That's fantastic.
+Dialogue: 0,0:09:06.69,0:09:10.29,Default,Patty,0,0,0,,No wonder you were recommended by\N the captain of the First Knight Brigade.
+Dialogue: 0,0:09:10.81,0:09:14.58,Default,Gideon,0,0,0,,I wish I would have praise \Nheaped on me for doing that much.
+Dialogue: 0,0:09:14.58,0:09:17.72,Default,Gideon,0,0,0,,I'm here sleep deprived \Nbecause of unexpected situations.
+Dialogue: 0,0:09:17.72,0:09:21.10,Default,Fia,0,0,0,,Vice-Captain Gideon, \Nwith all due respect,
+Dialogue: 0,0:09:21.10,0:09:22.98,Default,Fia,0,0,0,,I'm sleep deprived today as well.
+Dialogue: 0,0:09:23.19,0:09:24.48,Default,Fia,0,0,0,,The reason being...
+Dialogue: 0,0:09:25.20,0:09:26.54,Default,Fia,0,0,0,,Ta-da!
+Dialogue: 0,0:09:26.54,0:09:31.90,Default,Fia,0,0,0,,I've been making a coat for my beloved \Nfamiliar so that he doesn't catch a cold!
+Dialogue: 0,0:09:31.90,0:09:34.89,Default,Fia,0,0,0,,Put your hand through the hole \Nat the tail, and what's this?
+Dialogue: 0,0:09:34.89,0:09:36.61,Default,Fia,0,0,0,,It turns into a puppet, too!
+Dialogue: 0,0:09:39.05,0:09:41.71,Default,Fia,0,0,0,,I suspect the vice-captain \Nof the Monster Tamer
+Dialogue: 0,0:09:41.71,0:09:44.89,Default,Fia,0,0,0,,Knight Brigade will \Nappreciate my love for familiars!
+Dialogue: 0,0:09:44.89,0:09:49.93,Default,Gideon,0,0,0,,I'm well aware that your familiar \Nis attached to you!
+Dialogue: 0,0:09:49.93,0:09:53.82,Default,Gideon,0,0,0,,I hate the way you try to suck up to me!
+Dialogue: 0,0:09:54.30,0:09:55.63,Default,Gideon,0,0,0,,Enter!
+Dialogue: 0,0:09:56.59,0:09:58.01,Default,Fia,0,0,0,,Captain!
+Dialogue: 0,0:09:58.23,0:10:01.31,Default,Cyril,0,0,0,,I apologize for making \Nan appearance so early in the morning.
+Dialogue: 0,0:10:01.31,0:10:05.02,Default,Cyril,0,0,0,,I'm visiting to check on my knight.
+Dialogue: 0,0:10:05.64,0:10:08.14,Default,Cyril,0,0,0,,How goes your work?
+Dialogue: 0,0:10:08.14,0:10:09.59,Default,Fia,0,0,0,,Well...
+Dialogue: 0,0:10:09.59,0:10:12.71,Default,Fia,0,0,0,,The injured familiars \Nhave been given healing potions.
+Dialogue: 0,0:10:12.71,0:10:14.90,Default,Fia,0,0,0,,They should be better by tomorrow.
+Dialogue: 0,0:10:14.90,0:10:17.12,Default,Cyril,0,0,0,,What are you talking about?
+Dialogue: 0,0:10:17.12,0:10:21.53,Default,Cyril,0,0,0,,I sent you here to quantify \Nthe monsters' health.
+Dialogue: 0,0:10:22.21,0:10:24.70,Default,Fia,0,0,0,,Right, that was the whole point.
+Dialogue: 0,0:10:24.70,0:10:26.41,Default,Fia,0,0,0,,Umm...
+Dialogue: 0,0:10:26.41,0:10:29.94,Default,Cyril,0,0,0,,Fia, I'll hear from you later.
+Dialogue: 0,0:10:29.94,0:10:32.63,Default,Cyril,0,0,0,,Unfortunately, my \Nsubordinate seems not to
+Dialogue: 0,0:10:32.63,0:10:36.10,Default,Cyril,0,0,0,,have even started on the work \Nthat I ordered of her.
+Dialogue: 0,0:10:36.10,0:10:38.17,Default,Cyril,0,0,0,,Do you know why that might be?
+Dialogue: 0,0:10:39.17,0:10:41.09,Default,Cyril,0,0,0,,Please tell me, Gideon.
+Dialogue: 0,0:10:41.09,0:10:44.22,Default,Cyril,0,0,0,,Is she neglecting her duties
+Dialogue: 0,0:10:44.22,0:10:49.61,Default,Cyril,0,0,0,,or is someone from the Fourth Monster \NTamer Knight Brigade obstructing her?
+Dialogue: 0,0:10:49.61,0:10:50.56,Default,Gideon,0,0,0,,No...
+Dialogue: 0,0:10:50.56,0:10:56.25,Default,Cyril,0,0,0,,Oh, I happened to hear you roaring \Nfrom the hallway earlier.
+Dialogue: 0,0:10:56.25,0:10:58.07,Default,Cyril,0,0,0,,Who were you shouting at?
+Dialogue: 0,0:10:59.60,0:11:03.61,Default,Cyril,0,0,0,,Was it at your assistant here?
+Dialogue: 0,0:11:03.61,0:11:09.45,Default,Cyril,0,0,0,,Or were you, perhaps, \Nintimidating my subordinate?
+Dialogue: 0,0:11:15.20,0:11:17.40,Default,Cyril,0,0,0,,Remember that I am captain\Nof the First Knight Brigade.
+Dialogue: 0,0:11:17.40,0:11:21.52,Default,Cyril,0,0,0,,Are you abusing the knight \Nthat I personally ordered to be here?
+Dialogue: 0,0:11:21.52,0:11:24.27,Default,Cyril,0,0,0,,Shall I have you disciplined \Nfor failing to carry out your duties?
+Dialogue: 0,0:11:24.27,0:11:27.59,Default,Cyril,0,0,0,,Or would you rather \NI crush you here and now?
+Dialogue: 0,0:11:27.59,0:11:29.14,Default,Fia,0,0,0,,Umm...
+Dialogue: 0,0:11:34.24,0:11:36.99,Default,Gideon,0,0,0,,C-Captain Quentin!
+Dialogue: 0,0:11:37.27,0:11:39.78,top,Text,0,0,0,,FOURTH MONSTER TAMER KNIGHT BRIGADE\NCAPTAIN QUENTIN AGUTTER
+Dialogue: 0,0:11:42.24,0:11:43.86,Default,Quentin,0,0,0,,Give me a break...
+Dialogue: 0,0:11:43.86,0:11:45.92,Default,Quentin,0,0,0,,I wasn't even gone for that long.
+Dialogue: 0,0:11:45.92,0:11:49.91,Default,Quentin,0,0,0,,Why are there {\i1}two{\i0} calamitous \Nmonsters in my room?
+Dialogue: 0,0:11:54.16,0:11:58.25,italics,Quentin (M),0,0,0,,I've always had the ability to sense, \Nvaguely, the energy emanating from others.
+Dialogue: 0,0:11:58.25,0:12:02.27,italics,Quentin (M),0,0,0,,But I've never seen such \Npowerful energy before.
+Dialogue: 0,0:12:02.27,0:12:04.82,italics,Quentin (M),0,0,0,,The blue monster perched \Non the girl knight's
+Dialogue: 0,0:12:04.82,0:12:07.63,italics,Quentin (M),0,0,0,,shoulder is one of those calamities...
+Dialogue: 0,0:12:08.06,0:12:10.14,italics,Quentin (M),0,0,0,,But what the hell?!
+Dialogue: 0,0:12:10.14,0:12:13.61,italics,Quentin (M),0,0,0,,It isn't very big,\Nbut it has unbelievable intensity.
+Dialogue: 0,0:12:13.61,0:12:16.55,italics,Quentin (M),0,0,0,,It's packed to the brim with energy.
+Dialogue: 0,0:12:16.55,0:12:18.27,italics,Quentin (M),0,0,0,,It must be an SS-ranked monster...
+Dialogue: 0,0:12:18.27,0:12:18.78,italics,Quentin (M),0,0,0,,No...
+Dialogue: 0,0:12:18.78,0:12:21.65,italics,Quentin (M),0,0,0,,It must be the black dragon itself!
+Dialogue: 0,0:12:22.26,0:12:24.08,italics,Quentin (M),0,0,0,,I've been searching for
+Dialogue: 0,0:12:24.08,0:12:28.45,italics,Quentin (M),0,0,0,,the legendary Black King for six months\Nby the grand master's command.
+Dialogue: 0,0:12:28.45,0:12:30.94,italics,Quentin (M),0,0,0,,The black dragon, who \Nmust be in its infant stage
+Dialogue: 0,0:12:30.94,0:12:32.96,italics,Quentin (M),0,0,0,,for the first time in a millennium!
+Dialogue: 0,0:12:32.96,0:12:35.10,italics,Quentin (M),0,0,0,,And it's in my office of all places?
+Dialogue: 0,0:12:35.10,0:12:38.26,italics,Quentin (M),0,0,0,,Dressed up like a blue bird of happiness?!
+Dialogue: 0,0:12:38.83,0:12:41.01,italics,Quentin (M),0,0,0,,That's a hell of a morbid joke.
+Dialogue: 0,0:12:41.01,0:12:42.47,italics,Quentin (M),0,0,0,,And...
+Dialogue: 0,0:12:44.26,0:12:47.15,italics,Quentin (M),0,0,0,,Her energy is so vast, \NI don't even know where it ends.
+Dialogue: 0,0:12:47.15,0:12:50.86,italics,Quentin (M),0,0,0,,How is everyone okay being \Nin the same space as her?
+Dialogue: 0,0:12:50.86,0:12:53.00,Default,Fia,0,0,0,,Pleased to meet you, Captain Quentin.
+Dialogue: 0,0:12:53.00,0:12:55.34,Default,Fia,0,0,0,,I'm Fia Ruud of the First Knight Brigade.
+Dialogue: 0,0:12:56.13,0:12:58.72,Default,Fia,0,0,0,,You said two monsters \Nearlier, but actually,
+Dialogue: 0,0:12:58.72,0:13:01.93,Default,Fia,0,0,0,,one of them is this puppet that I made.
+Dialogue: 0,0:13:01.93,0:13:03.21,italics,Quentin (M),0,0,0,,Is this a trap?
+Dialogue: 0,0:13:03.21,0:13:07.99,italics,Quentin (M),0,0,0,,Am I going to be melted into a puddle of \Nflesh the moment I respond incorrectly?
+Dialogue: 0,0:13:07.99,0:13:12.99,Default,Fia,0,0,0,,Oh, this puppet doubles \Nas a jacket for the blue dove.
+Dialogue: 0,0:13:14.30,0:13:18.23,Default,Quentin,0,0,0,,It's like it's alive! \NWhat magnificent craftsmanship!
+Dialogue: 0,0:13:18.23,0:13:21.46,Default,Quentin,0,0,0,,And making it in the shape \Nof a blue bird is a stroke of genius!
+Dialogue: 0,0:13:21.46,0:13:23.07,Default,Quentin,0,0,0,,Pure art!
+Dialogue: 0,0:13:23.07,0:13:25.90,Default,Quentin,0,0,0,,The juxtaposition of blue \Nand black is simply divine!
+Dialogue: 0,0:13:25.90,0:13:27.43,Default,Gideon,0,0,0,,C-Captain!
+Dialogue: 0,0:13:27.43,0:13:29.58,Default,Gideon,0,0,0,,Why are you so proper with her?
+Dialogue: 0,0:13:29.58,0:13:31.18,Default,Gideon,0,0,0,,She's just a low-level—
+Dialogue: 0,0:13:32.93,0:13:35.08,Default,Cyril,0,0,0,,What's the matter with you, Quentin?
+Dialogue: 0,0:13:35.08,0:13:37.56,Default,Cyril,0,0,0,,I never see you kiss ass.
+Dialogue: 0,0:13:37.56,0:13:40.30,Default,Quentin,0,0,0,,Cyril, I need to talk to you!
+Dialogue: 0,0:13:40.81,0:13:43.65,Default,Quentin,0,0,0,,Listen, no one here is better \Nat dealing with monsters.
+Dialogue: 0,0:13:43.65,0:13:46.06,Default,Quentin,0,0,0,,Leave this to me if you value your life.
+Dialogue: 0,0:13:46.06,0:13:49.87,Default,Cyril,0,0,0,,You aren't mistaking the blue dove for\Nsome kind of powerful monster, are you?
+Dialogue: 0,0:13:49.87,0:13:51.70,Default,Quentin,0,0,0,,Just keep your mouth shut!
+Dialogue: 0,0:13:51.70,0:13:53.39,Default,Quentin,0,0,0,,There's no telling \Nwhat will set them off!
+Dialogue: 0,0:13:53.39,0:13:55.38,Default,Quentin,0,0,0,,Don't say anything you don't need to!
+Dialogue: 0,0:13:57.12,0:13:58.90,Default,Quentin,0,0,0,,My sincerest apologies.
+Dialogue: 0,0:13:58.90,0:14:00.88,Default,Quentin,0,0,0,,Cyril may look well put together,
+Dialogue: 0,0:14:00.88,0:14:05.26,Default,Quentin,0,0,0,,but he has no conception of how proud \Nand powerful that monster is.
+Dialogue: 0,0:14:05.26,0:14:07.66,Default,Quentin,0,0,0,,You must be tired from standing.
+Dialogue: 0,0:14:07.66,0:14:10.14,Default,Quentin,0,0,0,,Please, have a seat.
+Dialogue: 0,0:14:10.14,0:14:11.22,Default,Quentin,0,0,0,,Hang on, what?!
+Dialogue: 0,0:14:11.22,0:14:13.64,Default,Quentin,0,0,0,,Why is the table split in two?
+Dialogue: 0,0:14:13.64,0:14:14.50,Default,Quentin,0,0,0,,Was it you, Cyril?!
+Dialogue: 0,0:14:14.50,0:14:15.68,Default,Cyril,0,0,0,,I'm offended.
+Dialogue: 0,0:14:15.68,0:14:19.26,Default,Cyril,0,0,0,,You ought not accuse someone \Nof a crime without evidence.
+Dialogue: 0,0:14:19.26,0:14:20.83,Default,Quentin,0,0,0,,No, this thing is sturdy as hell!
+Dialogue: 0,0:14:20.83,0:14:23.10,Default,Quentin,0,0,0,,Gideon and Patty could \Nnever have destroyed it!
+Dialogue: 0,0:14:23.10,0:14:24.57,Default,Quentin,0,0,0,,Who else would it be?!
+Dialogue: 0,0:14:26.16,0:14:27.56,Default,Quentin,0,0,0,,Wait a minute...
+Dialogue: 0,0:14:27.56,0:14:28.81,Default,Quentin,0,0,0,,Was it you?
+Dialogue: 0,0:14:29.19,0:14:31.70,Default,Fia,0,0,0,,Huh? M-Me?
+Dialogue: 0,0:14:31.70,0:14:33.31,Default,Quentin,0,0,0,,Well, this is fantastic!
+Dialogue: 0,0:14:33.31,0:14:35.76,Default,Quentin,0,0,0,,This table is was big, \NI didn't know what to do with it.
+Dialogue: 0,0:14:35.76,0:14:38.58,Default,Quentin,0,0,0,,I always thought it would be \Nmore convenient half its size!
+Dialogue: 0,0:14:38.58,0:14:43.21,Default,Cyril,0,0,0,,Quentin, you {\i1}must{\i0} have \Neaten something that was off.
+Dialogue: 0,0:14:44.26,0:14:49.22,italics,Fia (M),0,0,0,,I get that the captains are buddies, \Nbut I wish they'd let me go already.
+Dialogue: 0,0:14:49.22,0:14:51.11,Default,Cyril,0,0,0,,What's the matter, Fia?
+Dialogue: 0,0:14:51.11,0:14:52.29,Default,Fia,0,0,0,,Er...
+Dialogue: 0,0:14:52.29,0:14:55.30,Default,Fia,0,0,0,,I'm supposed to be meeting \Nwith Charlotte soon,
+Dialogue: 0,0:14:55.30,0:14:58.02,Default,Fia,0,0,0,,so I'd like to be excused, if I may.
+Dialogue: 0,0:14:58.02,0:15:00.35,Default,Cyril,0,0,0,,Who might Charlotte be?
+Dialogue: 0,0:15:00.35,0:15:03.08,Default,Fia,0,0,0,,A saint living in the castle.
+Dialogue: 0,0:15:03.08,0:15:06.24,Default,Fia,0,0,0,,We promised to give the familiars \Ntheir healing potions together.
+Dialogue: 0,0:15:06.24,0:15:10.11,Default,Cyril,0,0,0,,You've been given permission \Nto call a saint by her name?!
+Dialogue: 0,0:15:10.47,0:15:15.39,Default,Fia,0,0,0,,I suppose so. Charlotte seems \Nto be feeling lonely away from her family.
+Dialogue: 0,0:15:15.39,0:15:19.15,Default,Fia,0,0,0,,I think she looks at me like her mother.
+Dialogue: 0,0:15:20.00,0:15:22.50,Default,Fia,0,0,0,,Allow me to introduce you, Captain Cyril.
+Dialogue: 0,0:15:22.50,0:15:25.52,Default,Fia,0,0,0,,This is my dear familiar, Zavilia.
+Dialogue: 0,0:15:25.52,0:15:28.09,Default,Fia,0,0,0,,He became my familiar \Nless than a year after he was born.
+Dialogue: 0,0:15:28.09,0:15:31.01,Default,Fia,0,0,0,,I'm practically his mother, too.
+Dialogue: 0,0:15:31.01,0:15:36.64,Default,Quentin,0,0,0,,Lady F-F-Fia, how about we call \Nyour f-familiar by his initials?
+Dialogue: 0,0:15:36.64,0:15:38.94,Default,Quentin,0,0,0,,Calling him by his name \Nmight cause someone
+Dialogue: 0,0:15:38.94,0:15:41.54,Default,Quentin,0,0,0,,who overhears you \Nto accidentally do the same.
+Dialogue: 0,0:15:41.54,0:15:43.44,Default,Quentin,0,0,0,,Familiars don't like \Nto be called by their name
+Dialogue: 0,0:15:43.44,0:15:45.39,Default,Quentin,0,0,0,,by anyone other than \Ntheir masters, after all.
+Dialogue: 0,0:15:45.39,0:15:46.85,Default,Gideon,0,0,0,,Captain!
+Dialogue: 0,0:15:46.85,0:15:49.61,Default,Gideon,0,0,0,,What's the big deal, calling \Na bottom-tier monster by its name?
+Dialogue: 0,0:15:49.61,0:15:51.50,Default,Gideon,0,0,0,,Are you afraid it'll peck at you?
+Dialogue: 0,0:15:51.50,0:15:52.16,Default,Gideon,0,0,0,,Right, Zav—
+Dialogue: 0,0:15:54.38,0:15:56.32,Default,Gideon,0,0,0,,C-Captain...
+Dialogue: 0,0:15:56.32,0:15:57.96,Default,Quentin,0,0,0,,How are you all so dense?!
+Dialogue: 0,0:15:57.96,0:16:00.16,Default,Quentin,0,0,0,,None of you ever open your mouths!
+Dialogue: 0,0:16:00.16,0:16:01.41,Default,Quentin,0,0,0,,Do you want to be melted?!
+Dialogue: 0,0:16:01.41,0:16:05.10,Default,Fia,0,0,0,,Well, uh, it looks \Nlike you're busy, so...
+Dialogue: 0,0:16:05.10,0:16:07.30,Default,Fia,0,0,0,,Fia Ruud, out!
+Dialogue: 0,0:16:10.98,0:16:14.34,Default,Fia,0,0,0,,Speaking of which, \Nwhat {\i1}do{\i0} you want to be called?
+Dialogue: 0,0:16:15.62,0:16:19.02,italics,Zavilia,0,0,0,,I haven't had anyone say \Nmy name in a long time,
+Dialogue: 0,0:16:19.02,0:16:21.39,italics,Zavilia,0,0,0,,so it makes me happy when I hear my name.
+Dialogue: 0,0:16:21.39,0:16:24.18,Default,Fia,0,0,0,,You're Zavilia then, Zavilia.
+Dialogue: 0,0:16:26.56,0:16:29.18,Default,Charlotte,0,0,0,,The monsters' wounds healed.
+Dialogue: 0,0:16:29.18,0:16:33.16,Default,Charlotte,0,0,0,,All of those injuries would have taken \Nat least a few days to heal.
+Dialogue: 0,0:16:33.16,0:16:37.66,Default,Fia,0,0,0,,Green healing potions heighten \Nthe user's innate ability to heal.
+Dialogue: 0,0:16:38.01,0:16:42.30,Default,Charlotte,0,0,0,,Is this green water \Nreally a healing potion?
+Dialogue: 0,0:16:42.30,0:16:44.30,Default,Fia,0,0,0,,Yes, it is.
+Dialogue: 0,0:16:47.44,0:16:48.99,Default,Fia,0,0,0,,Ch-Charlotte?
+Dialogue: 0,0:16:48.99,0:16:50.46,Default,Fia,0,0,0,,What's the matter?
+Dialogue: 0,0:16:50.46,0:16:51.90,Default,Charlotte,0,0,0,,Wow...
+Dialogue: 0,0:16:51.90,0:16:53.99,Default,Charlotte,0,0,0,,No one suffered.
+Dialogue: 0,0:16:53.99,0:16:55.88,Default,Charlotte,0,0,0,,And their wounds healed so fast.
+Dialogue: 0,0:16:56.17,0:17:00.31,Default,Charlotte,0,0,0,,I've always wanted \Na healing potion like this.
+Dialogue: 0,0:17:02.02,0:17:05.34,Default,Fia,0,0,0,,Then, once I go back \Nto the First Knight Brigade,
+Dialogue: 0,0:17:05.34,0:17:07.86,Default,Fia,0,0,0,,you'll have to tell everyone \Nin the Monster Tamer
+Dialogue: 0,0:17:07.86,0:17:11.10,Default,Fia,0,0,0,,Knight Brigade about \Nthe green healing potion.
+Dialogue: 0,0:17:11.10,0:17:12.07,Default,Charlotte,0,0,0,,Okay.
+Dialogue: 0,0:17:12.07,0:17:16.48,Default,Fia,0,0,0,,My captain just came to check up on me.
+Dialogue: 0,0:17:16.48,0:17:19.57,Default,Fia,0,0,0,,I think I'll be sent back pretty soon.
+Dialogue: 0,0:17:19.57,0:17:22.07,Default,Charlotte,0,0,0,,Are you leaving, Fia?
+Dialogue: 0,0:17:22.07,0:17:24.70,Default,Fia,0,0,0,,I'm just going back to my own brigade.
+Dialogue: 0,0:17:24.70,0:17:27.96,Default,Fia,0,0,0,,We can always meet again.
+Dialogue: 0,0:17:28.60,0:17:30.93,Default,Fia,0,0,0,,I have a request, Charlotte.
+Dialogue: 0,0:17:31.78,0:17:35.53,Default,Fia,0,0,0,,There's always new water \Ncoming out of that spring.
+Dialogue: 0,0:17:35.53,0:17:38.39,Default,Fia,0,0,0,,So the healing potion \Nwill get thinner with time.
+Dialogue: 0,0:17:38.70,0:17:43.39,Default,Fia,0,0,0,,Can I ask you to add your \Nhealing magic to it once a day?
+Dialogue: 0,0:17:43.78,0:17:44.76,Default,Fia,0,0,0,,No?
+Dialogue: 0,0:17:44.76,0:17:47.36,Default,Charlotte,0,0,0,,No, I just mean...
+Dialogue: 0,0:17:47.36,0:17:50.74,Default,Charlotte,0,0,0,,Fia... Are you a saint?
+Dialogue: 0,0:17:51.74,0:17:54.64,Default,Charlotte,0,0,0,,When we were practicing making \Nthe healing potion,
+Dialogue: 0,0:17:54.64,0:17:58.36,Default,Charlotte,0,0,0,,I felt mana flowing through \Nmy body for the first time.
+Dialogue: 0,0:17:58.36,0:18:00.78,Default,Charlotte,0,0,0,,I didn't think about it at the time,
+Dialogue: 0,0:18:00.78,0:18:03.99,Default,Charlotte,0,0,0,,but even with ten \Nsaints working together,
+Dialogue: 0,0:18:03.99,0:18:07.95,Default,Charlotte,0,0,0,,you couldn't turn an entire spring \Ninto healing potion.
+Dialogue: 0,0:18:07.95,0:18:08.79,Default,Charlotte,0,0,0,,And...
+Dialogue: 0,0:18:09.46,0:18:12.92,Default,Charlotte,0,0,0,,There's a portrait \Nof the Great Saint at the church.
+Dialogue: 0,0:18:12.92,0:18:16.05,Default,Charlotte,0,0,0,,She has vibrant red hair and golden eyes.
+Dialogue: 0,0:18:16.52,0:18:19.22,Default,Charlotte,0,0,0,,Just like you.
+Dialogue: 0,0:18:20.26,0:18:22.58,Default,Charlotte,0,0,0,,You must be a saint, Fia.
+Dialogue: 0,0:18:22.58,0:18:26.59,Default,Charlotte,0,0,0,,One that's way more powerful \Nthan I've ever seen.
+Dialogue: 0,0:18:28.22,0:18:31.28,Default,Fia,0,0,0,,Oh, Charlotte, that's...
+Dialogue: 0,0:18:31.28,0:18:32.69,Default,Charlotte,0,0,0,,It's all right.
+Dialogue: 0,0:18:32.69,0:18:34.90,Default,Charlotte,0,0,0,,I'm on your side, Fia.
+Dialogue: 0,0:18:34.90,0:18:37.78,Default,Charlotte,0,0,0,,I won't do anything you don't want me to.
+Dialogue: 0,0:18:38.02,0:18:43.81,Default,Charlotte,0,0,0,,I'm sure there's a reason \Nthat you're hiding that you're a saint.
+Dialogue: 0,0:18:44.07,0:18:46.57,Default,Charlotte,0,0,0,,So I won't tell anyone.
+Dialogue: 0,0:18:46.57,0:18:50.94,Default,Charlotte,0,0,0,,I'll keep that green healing potion \N going for the monsters there.
+Dialogue: 0,0:18:50.94,0:18:52.66,Default,Fia,0,0,0,,Charlotte...
+Dialogue: 0,0:18:52.66,0:18:55.28,Default,Charlotte,0,0,0,,Please let me thank you, Fia.
+Dialogue: 0,0:18:55.28,0:18:58.30,Default,Charlotte,0,0,0,,Thank you for making me into a saint.
+Dialogue: 0,0:18:58.30,0:19:00.85,Default,Fia,0,0,0,,You're welcome, Charlotte.
+Dialogue: 0,0:19:00.85,0:19:03.83,Default,Fia,0,0,0,,Thanks for honoring my wishes.
+Dialogue: 0,0:19:03.83,0:19:05.03,Default,Fia,0,0,0,,And...
+Dialogue: 0,0:19:05.48,0:19:08.66,Default,Fia,0,0,0,,Congratulations on becoming \Na fantastic saint.
+Dialogue: 0,0:19:11.69,0:19:14.12,italics,Zavilia (M),0,0,0,,Wise choice, Little Saint.
+Dialogue: 0,0:19:14.12,0:19:19.63,italics,Zavilia (M),0,0,0,,I would've dealt with you \Nif you'd gone against Fia's wishes.
+Dialogue: 0,0:19:28.70,0:19:30.74,Default,Quentin,0,0,0,,L-Lady Fia!
+Dialogue: 0,0:19:30.74,0:19:32.42,Default,Fia,0,0,0,,Captain Quentin.
+Dialogue: 0,0:19:32.42,0:19:34.08,Default,Fia,0,0,0,,Where are you off to?
+Dialogue: 0,0:19:34.08,0:19:37.62,Default,Quentin,0,0,0,,Oh, I haven't had \Na proper meal in a while.
+Dialogue: 0,0:19:37.62,0:19:39.62,Default,Quentin,0,0,0,,I'm getting a bit peckish...
+Dialogue: 0,0:19:39.62,0:19:40.96,Default,Quentin,0,0,0,,So to the dining hall.
+Dialogue: 0,0:19:40.96,0:19:43.10,Default,Fia,0,0,0,,Oh, what a coincidence!
+Dialogue: 0,0:19:43.10,0:19:45.55,Default,Fia,0,0,0,,I'm about to have lunch as well.
+Dialogue: 0,0:19:45.55,0:19:47.35,Default,Fia,0,0,0,,May I join you?
+Dialogue: 0,0:19:47.35,0:19:49.38,Default,Quentin,0,0,0,,J-Join me?!
+Dialogue: 0,0:19:52.46,0:19:54.81,Default,Fia,0,0,0,,This looks delicious!
+Dialogue: 0,0:19:54.81,0:19:56.75,Default,Fia,0,0,0,,Huh? Are you only having water?
+Dialogue: 0,0:19:56.75,0:19:59.16,Default,Fia,0,0,0,,You'd just said you were peckish.
+Dialogue: 0,0:19:59.78,0:20:02.45,Default,Quentin,0,0,0,,To be honest, \NI'm quite nervous right now.
+Dialogue: 0,0:20:02.45,0:20:04.82,Default,Quentin,0,0,0,,I've entirely lost my appetite.
+Dialogue: 0,0:20:04.82,0:20:06.64,Default,Fia,0,0,0,,I know what that's like.
+Dialogue: 0,0:20:06.64,0:20:09.74,Default,Fia,0,0,0,,It's hard to eat when you're nervous.
+Dialogue: 0,0:20:12.10,0:20:14.70,Default,Fia,0,0,0,,Are you curious about my wrist?
+Dialogue: 0,0:20:14.70,0:20:16.70,Default,Fia,0,0,0,,I do have a mark from my pact.
+Dialogue: 0,0:20:16.70,0:20:17.94,Default,Quentin,0,0,0,,Impressive!
+Dialogue: 0,0:20:17.94,0:20:21.34,Default,Quentin,0,0,0,,I've never seen such a splendid mark.
+Dialogue: 0,0:20:23.06,0:20:24.45,Default,Quentin,0,0,0,,This is mine.
+Dialogue: 0,0:20:24.45,0:20:26.59,Default,Quentin,0,0,0,,I received it when I made a pact with
+Dialogue: 0,0:20:26.59,0:20:29.77,Default,Quentin,0,0,0,,an A-rank monster following a \Nbattle with eighty of my knights.
+Dialogue: 0,0:20:29.77,0:20:33.70,Default,Quentin,0,0,0,,Yours is a perfect, unbroken line.
+Dialogue: 0,0:20:33.70,0:20:36.40,Default,Quentin,0,0,0,,Just one line, one millimeter thick!
+Dialogue: 0,0:20:36.40,0:20:39.09,Default,Quentin,0,0,0,,An absolute subdual.
+Dialogue: 0,0:20:42.44,0:20:43.79,Default,Quentin,0,0,0,,Teach me, please!
+Dialogue: 0,0:20:43.79,0:20:47.20,Default,Quentin,0,0,0,,How attuned does a familiar become \Nfor it to leave such a perfect mark?!
+Dialogue: 0,0:20:47.20,0:20:51.96,Default,Fia,0,0,0,,Well, he only became my \Nfamiliar by sheer chance.
+Dialogue: 0,0:20:51.96,0:20:54.27,Default,Fia,0,0,0,,He happened to be dying, \Nso I treated him,
+Dialogue: 0,0:20:54.27,0:20:57.33,Default,Fia,0,0,0,,and he offered to become my familiar.
+Dialogue: 0,0:20:57.33,0:20:58.04,Default,Quentin,0,0,0,,What?!
+Dialogue: 0,0:20:58.04,0:21:01.62,Default,Quentin,0,0,0,,I can't fathom what could bring \Nyour great familiar to near death,
+Dialogue: 0,0:21:01.62,0:21:03.33,Default,Quentin,0,0,0,,even in its infant state!
+Dialogue: 0,0:21:03.33,0:21:06.09,Default,Quentin,0,0,0,,And you managed \Nto heal it as a bystander?!
+Dialogue: 0,0:21:06.09,0:21:06.70,Default,Quentin,0,0,0,,I can't!
+Dialogue: 0,0:21:06.70,0:21:08.82,Default,Quentin,0,0,0,,None of this is compatible \Nwith my world view!
+Dialogue: 0,0:21:08.82,0:21:11.10,Default,Quentin,0,0,0,,Well? How attuned is he?
+Dialogue: 0,0:21:11.10,0:21:12.81,Default,Fia,0,0,0,,How attuned?
+Dialogue: 0,0:21:12.81,0:21:15.66,Default,Fia,0,0,0,,He'll come to me \Nfrom any distance when I call.
+Dialogue: 0,0:21:15.66,0:21:17.86,Default,Fia,0,0,0,,He does everything I ask,
+Dialogue: 0,0:21:17.86,0:21:21.53,Default,Fia,0,0,0,,and he'll act on my behalf, \Nas though he's reading my mind.
+Dialogue: 0,0:21:21.53,0:21:22.50,Default,Quentin,0,0,0,,Of course!
+Dialogue: 0,0:21:22.50,0:21:24.10,Default,Quentin,0,0,0,,When he appeared \Nin the forest out of the blue...
+Dialogue: 0,0:21:24.10,0:21:25.86,Default,Quentin,0,0,0,,That was because you summoned him!
+Dialogue: 0,0:21:26.88,0:21:32.50,Default,Quentin,0,0,0,,Lady Fia, may I ask a question \Ndirectly to your familiar?
+Dialogue: 0,0:21:32.50,0:21:33.34,Default,Fia,0,0,0,,Huh?
+Dialogue: 0,0:21:33.34,0:21:36.18,Default,Fia,0,0,0,,Oh, let me ask.
+Dialogue: 0,0:21:36.18,0:21:37.33,Default,Fia,0,0,0,,Zavilia?
+Dialogue: 0,0:21:46.09,0:21:51.35,Default,Quentin,0,0,0,,I understand that your\Ncalls can sound like human speech.
+Dialogue: 0,0:21:51.35,0:21:53.76,Default,Quentin,0,0,0,,May I ask you to speak?
+Dialogue: 0,0:21:53.76,0:21:56.36,italics,Fia,0,0,0,,Wait, something's up.
+Dialogue: 0,0:21:56.36,0:22:03.39,italics,Fia,0,0,0,,Has Captain Quentin figured out \Nthat Zavilia is the black dragon?!
+Dialogue: 0,0:23:34.99,0:23:40.00,top,Text,0,0,0,,EPISODE 6\NA PLAN TO CAPTURE THE BLACK KING
+
