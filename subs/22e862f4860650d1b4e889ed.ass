@@ -1,0 +1,413 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Ep Title,Trebuchet MS,24,&H00F7FCFD,&H000000FF,&H00070805,&H000D1728,-1,0,0,0,100,100,0,0,1,2,0,8,0030,0030,0075,1
+Style: sign_34238_338_Page_2_The_Boys_,Trebuchet MS,14,&H00FFFFF8,&H000000FF,&H002D2F36,&H000D1728,0,0,0,0,100,100,0,0,1,1,1,2,0030,0030,0210,1
+Style: sign_33083_276_Petit_Clover_,Verdana,30,&H000E42D4,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_33188_278_The_Mystery_of_t,Verdana,30,&H000E42D4,&H000000FF,&H00FFFFFF,&H001900B0,-1,0,0,0,100,100,0,0,1,3,3,5,0030,0030,0018,1
+Style: sign_4194_20_C_Team_The_Coral,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0110,1
+Style: sign_6730_49_Captain_of_the_A,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0110,1
+Style: sign_7061_51_A_Team_Coral_Pea,Times New Roman,20,&H00FFFFFD,&H000000FF,&H320C0A05,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0150,1
+Style: sign_9194_75_Yay____Yay____,Times New Roman,24,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_10224_102_Sol___Kirsch___M,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0375,0070,0205,1
+Style: sign_10224_104_Cesc___Adrian___,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0055,0385,0205,1
+Style: sign_10224_103_C_Team,Times New Roman,24,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0425,0135,0060,1
+Style: sign_10224_105_D_Team,Times New Roman,24,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0130,0420,0060,1
+Style: sign_10482_94_Green_Praying_Ma,Times New Roman,20,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0115,1
+Style: sign_10657_102_Roland,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0050,0520,0205,1
+Style: sign_10657_103_Nix,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0235,0370,0205,1
+Style: sign_10657_104_Wainsley,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0105,0445,0225,1
+Style: sign_14555_151_4_years_ago,Times New Roman,28,&H00FFFFFD,&H000000FF,&H322E312E,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0085,1
+Style: sign_15736_152_Sandler,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0060,0505,0205,1
+Style: sign_15736_154_Solid,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0135,0455,0225,1
+Style: sign_15736_155_O_Team,Times New Roman,24,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0110,0440,0060,1
+Style: sign_15736_156_En___Noelle___Yu,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0395,0070,0205,1
+Style: sign_15736_157_P_Team,Times New Roman,24,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0435,0115,0060,1
+Style: sign_16988_180_Cherry_Blossom_M,Trebuchet MS,22,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0140,1
+Style: sign_28966_288_The_Blue_Rose_Kn,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32241D26,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0115,1
+Style: sign_29885_315_C_Team_The_Coral,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32424340,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0150,1
+Style: sign_30215_308_Rob,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0040,0560,0200,1
+Style: sign_30215_309_Francis,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0105,0465,0220,1
+Style: sign_30215_310_Winston,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0210,0345,0200,1
+Style: sign_30215_312_Puli,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0395,0210,0200,1
+Style: sign_30215_313_Klaus,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0460,0125,0220,1
+Style: sign_30215_314_Luck,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0550,0040,0200,1
+Style: sign_30215_315_K_Team,Times New Roman,24,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0415,0135,0060,1
+Style: sign_33322_360_Bathroom_,Verdana,28,&H007F9096,&H000000FF,&H32233248,&H0087C2CE,-1,0,0,0,100,100,0,0,1,2,3,2,0110,0030,0270,1
+Style: sign_33436_362_Bathroom,Verdana,10,&H0045403D,&H000000FF,&H3256ADB3,&H0087C2CE,-1,0,0,0,100,100,0,-8,1,3,0,2,0210,0260,0315,1
+Style: sign_33402_326_Noms_,Comic Sans MS,20,&H00393B47,&H000000FF,&H32D1C9CF,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0080,1
+Style: sign_33615_332_Noms,Comic Sans MS,28,&H001D1C1F,&H000000FF,&H3261919A,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0020,1
+Style: sign_9784_85_Xerx,Times New Roman,28,&H00FFFFFD,&H000000FF,&H327F7F81,&H00E9EAEE,-1,0,0,0,100,100,0,3,1,3,0,2,0113,0461,0254,1
+Style: sign_9784_86_Mimosa,Times New Roman,28,&H00FFFFFD,&H000000FF,&H327F7F81,&H00E9EAEE,-1,0,0,0,100,100,0,3,1,3,0,2,0072,0460,0186,1
+Style: sign_9784_87_Asta,Times New Roman,28,&H00FFFFFD,&H000000FF,&H327F7F81,&H00E9EAEE,-1,0,0,0,100,100,0,3,1,3,0,2,0114,0464,0113,1
+Style: sign_9784_88_Kirsch,Times New Roman,28,&H00FFFFFD,&H000000FF,&H327F7F81,&H00E9EAEE,-1,0,0,0,100,100,0,3,1,3,0,2,0442,0106,0282,1
+Style: sign_9784_89_Sol,Times New Roman,28,&H00FFFFFD,&H000000FF,&H327F7F81,&H00E9EAEE,-1,0,0,0,100,100,0,3,1,3,0,2,0423,0175,0217,1
+Style: sign_9784_90_Magna,Times New Roman,28,&H00FFFFFD,&H000000FF,&H327F7F81,&H00E9EAEE,-1,0,0,0,100,100,0,3,1,3,0,2,0424,0122,0132,1
+Style: sign_11341_108_Four_Years_Ago,Times New Roman,28,&H00FDFDFD,&H000000FF,&H322E312E,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0220,1
+Style: sign_11640_111_Sol_Marron,Times New Roman,30,&H00FFFFFD,&H000000FF,&H32343232,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0075,1
+Style: sign_9718_95_Langris,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0130,0435,0220,1
+Style: sign_9718_98_Leopold,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0345,0215,0205,1
+Style: sign_9718_100_Hamon,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0530,0040,0205,1
+Style: sign_9718_99_Finral,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,8,0455,0125,0220,1
+Style: sign_12339_133_Finnes_Calmreich,Times New Roman,30,&H00FFFFFD,&H000000FF,&H3220221D,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0075,1
+Style: sign_17843_174_Sekke___Langris_,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0040,0370,0175,1
+Style: sign_17843_176_Xerx___Asta___Mi,Times New Roman,20,&H00FFFFFD,&H000000FF,&H32292119,&H00E9EAEE,-1,0,0,0,100,100,0,0,1,3,0,2,0370,0065,0175,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.59,0:00:06.69,italics,Nar,0000,0000,0000,,It appeared as though humanity \Nwould be destroyed by the demons.
+Dialogue: 0,0:00:10.95,0:00:15.23,italics,Nar,0000,0000,0000,,But a single mage saved them all.
+Dialogue: 0,0:00:22.38,0:00:27.53,italics,Nar,0000,0000,0000,,He was called the Wizard King,\Nand he became a legend.
+Dialogue: 0,0:00:56.20,0:01:01.94,Ep Title,Sign,0000,0000,0000,,The Life of a Certain Man
+Dialogue: 0,0:02:00.91,0:02:03.17,italics,Nar,0000,0000,0000,,In the second stage of the \NRoyal Knights Selection Exam,
+Dialogue: 0,0:02:03.17,0:02:07.46,italics,Nar,0000,0000,0000,,the battle between E Team and \NG Team was growing intense.
+Dialogue: 0,0:02:08.21,0:02:11.30,italics,Nar,0000,0000,0000,,Leopold from E Team approached \NG Team's crystal,
+Dialogue: 0,0:02:11.30,0:02:16.60,italics,Nar,0000,0000,0000,,and Langris from G Team was also \Ngetting closer to E Team's crystal.
+Dialogue: 0,0:02:18.60,0:02:20.93,main,Langris,0000,0000,0000,,It's over, Brother!
+Dialogue: 0,0:02:20.93,0:02:22.31,main,Finral,0000,0000,0000,,Langris!
+Dialogue: 0,0:02:23.27,0:02:26.02,main,Finral,0000,0000,0000,,I'll stop you!
+Dialogue: 0,0:02:35.80,0:02:37.99,main,Hamon,0000,0000,0000,,What a nice cold dessert.
+Dialogue: 0,0:02:40.83,0:02:43.08,main,Leo,0000,0000,0000,,Flame Magic: Spiral Flames!
+Dialogue: 0,0:02:43.08,0:02:45.88,main,Fragil,0000,0000,0000,,Snow Magic: Unclimbed Ice Wall!
+Dialogue: 0,0:02:55.50,0:02:56.59,main,Leo,0000,0000,0000,,Yes! We did i—
+Dialogue: 0,0:02:56.59,0:02:57.74,main,Guy,0000,0000,0000,,G Team wins!
+Dialogue: 0,0:02:59.51,0:03:04.39,main,Guy,0000,0000,0000,,G Team's crystal was also destroyed, \Nbut E Team's crystal was destroyed first.
+Dialogue: 0,0:03:05.49,0:03:09.40,main,Fragil,0000,0000,0000,,Thank goodness. Langris must've\N gotten to it first.
+Dialogue: 0,0:03:11.44,0:03:13.61,main,Hamon,0000,0000,0000,,Oh, dear. What happened?
+Dialogue: 0,0:03:14.53,0:03:18.48,main,Leo,0000,0000,0000,,Damn it! We lost! I wasn't \Nconcentrating enough!
+Dialogue: 0,0:03:18.48,0:03:21.65,main,Leo,0000,0000,0000,,Does this mean I'm still nowhere \Nnear my brother's level?
+Dialogue: 0,0:03:26.88,0:03:29.00,main,Fragil,0000,0000,0000,,This ominous magic...
+Dialogue: 0,0:03:29.00,0:03:31.34,main,Hamon,0000,0000,0000,,It's coming from where Finral is.
+Dialogue: 0,0:03:31.34,0:03:33.20,main,Leo,0000,0000,0000,,What in the world is happening?
+Dialogue: 0,0:03:41.45,0:03:46.23,main,Langris,0000,0000,0000,,How do you like that? \NThere's nothing you can beat me at!
+Dialogue: 0,0:03:49.13,0:03:50.19,main,Yuno,0000,0000,0000,,What?
+Dialogue: 0,0:03:52.00,0:03:52.90,main,Asta,0000,0000,0000,,Miz Charmy!
+Dialogue: 0,0:03:54.00,0:03:57.78,main,Charmy,0000,0000,0000,,Cotton Creation Magic: Fluffy Sheep Cushion!
+Dialogue: 0,0:04:09.18,0:04:10.25,main,Langris,0000,0000,0000,,Disappear.
+Dialogue: 0,0:04:18.04,0:04:18.93,main,Asta,0000,0000,0000,,Hey!
+Dialogue: 0,0:04:19.27,0:04:21.64,main,Magna,0000,0000,0000,,Just try and do something else.
+Dialogue: 0,0:04:21.99,0:04:25.48,main,Luck,0000,0000,0000,,Forget the match. We'll kill you.
+Dialogue: 0,0:04:27.49,0:04:29.84,main,Asta,0000,0000,0000,,There's something wrong with you!
+Dialogue: 0,0:04:29.84,0:04:32.44,main,Asta,0000,0000,0000,,The match was already over!
+Dialogue: 0,0:04:35.89,0:04:40.64,main,Langris,0000,0000,0000,,Maybe you've been on a roll lately, \Nbut you're still Black Bulls flunkies.
+Dialogue: 0,0:04:40.64,0:04:43.70,main,Langris,0000,0000,0000,,What do you think you'll do against \Nthe Vice Captain of the Golden Dawn?
+Dialogue: 0,0:04:44.01,0:04:48.71,main,Asta,0000,0000,0000,,Who the hell cares about status when we're \Ntrying to protect our precious friend?!
+Dialogue: 0,0:04:48.71,0:04:50.97,main,Langris,0000,0000,0000,,Precious friend?
+Dialogue: 0,0:04:51.44,0:04:53.21,main,Julius,0000,0000,0000,,That's enough.
+Dialogue: 0,0:05:00.51,0:05:05.03,main,Julius,0000,0000,0000,,Those who go easy on their companions \Nin a fight can't be trusted.
+Dialogue: 0,0:05:05.03,0:05:08.08,main,Jullius,0000,0000,0000,,But those who try to kill their \Ncompanions have problems
+Dialogue: 0,0:05:08.08,0:05:10.27,main,Jullius,0000,0000,0000,,that run much deeper than trust.
+Dialogue: 0,0:05:12.53,0:05:14.59,main,Owen,0000,0000,0000,,He's in bad shape. Leave him to me.
+Dialogue: 0,0:05:14.59,0:05:15.89,main,Noelle,0000,0000,0000,,Dr. Owen!
+Dialogue: 0,0:05:15.89,0:05:17.99,main,Owen,0000,0000,0000,,Water Recovery Magic:
+Dialogue: 0,0:05:18.75,0:05:20.47,main,Owen,0000,0000,0000,,Qualle Operation.
+Dialogue: 0,0:05:23.92,0:05:24.95,main,Noelle,0000,0000,0000,,Will he be okay?
+Dialogue: 0,0:05:25.43,0:05:27.25,main,Owen,0000,0000,0000,,I'll do everything I can.
+Dialogue: 0,0:05:27.25,0:05:33.00,main,Langris,0000,0000,0000,,Companion? That useless fool brings \Nshame upon the Magic Knights.
+Dialogue: 0,0:05:33.00,0:05:34.29,main,Magna,0000,0000,0000,,You little...
+Dialogue: 0,0:05:34.29,0:05:36.25,main,Luck,0000,0000,0000,,Let's kill him after all.
+Dialogue: 0,0:05:36.25,0:05:41.13,main,Asta,0000,0000,0000,,Finral's nicer than anybody! \NThat's what makes him a true Magic Knight!
+Dialogue: 0,0:05:41.13,0:05:45.51,main,Asta,0000,0000,0000,,No matter how tough you are, \Nyou're no Magic Knight!
+Dialogue: 0,0:05:46.63,0:05:49.77,main,Langris,0000,0000,0000,,I'm not a Magic Knight? What?
+Dialogue: 0,0:05:51.63,0:05:54.58,main,Langris,0000,0000,0000,,I guess making it this far \Nhas gone to your head.
+Dialogue: 0,0:05:54.58,0:05:59.15,main,Langris,0000,0000,0000,,You sure talk big for a Black Bulls newbie.
+Dialogue: 0,0:05:59.15,0:06:02.41,main,Langris,0000,0000,0000,,Wizard King, before the next \Nteams conduct their match,
+Dialogue: 0,0:06:02.41,0:06:05.31,main,Langris,0000,0000,0000,,would you let me battle them?
+Dialogue: 0,0:06:06.95,0:06:10.04,main,Langris,0000,0000,0000,,Actually... Let's just start.
+Dialogue: 0,0:06:10.04,0:06:10.96,main,Magna,0000,0000,0000,,Why, you—
+Dialogue: 0,0:06:10.04,0:06:10.96,main,Luck,0000,0000,0000,,Asta!
+Dialogue: 0,0:06:10.96,0:06:14.29,main,Langris,0000,0000,0000,,Let the semi-finals begin!
+Dialogue: 0,0:06:18.76,0:06:19.88,main,Langris,0000,0000,0000,,You little—
+Dialogue: 0,0:06:21.17,0:06:22.14,main,Noelle,0000,0000,0000,,Asta!
+Dialogue: 0,0:06:22.57,0:06:26.37,main,Klaus,0000,0000,0000,,Vice Captain Langris has always \Nbeen a bit belligerent,
+Dialogue: 0,0:06:26.37,0:06:28.56,main,Klaus,0000,0000,0000,,but it's not normal for him to act like this!
+Dialogue: 0,0:06:28.56,0:06:31.27,main,Yuno,0000,0000,0000,,Yes. Something definitely isn't right.
+Dialogue: 0,0:06:34.56,0:06:37.08,main,Marx,0000,0000,0000,,Sir, aren't you going to stop them?
+Dialogue: 0,0:06:37.77,0:06:42.15,main,Julius,0000,0000,0000,,In actual combat,\N no one says "stop" or "start."
+Dialogue: 0,0:06:43.15,0:06:44.55,main,Julius,0000,0000,0000,,So keep going.
+Dialogue: 0,0:06:45.16,0:06:47.45,main,Langris,0000,0000,0000,,You were with him then...
+Dialogue: 0,0:06:47.45,0:06:50.64,main,Langris,0000,0000,0000,,I disliked you from the first time we met.
+Dialogue: 0,0:06:50.64,0:06:53.29,main,Langris,0000,0000,0000,,You belong to the worst \Npossible Magic Knight squad,
+Dialogue: 0,0:06:53.29,0:06:56.61,main,Langris,0000,0000,0000,,Asta of the Black Bulls!
+Dialogue: 0,0:06:56.61,0:06:59.43,main,Asta,0000,0000,0000,,That's my line, you jerk...
+Dialogue: 0,0:06:59.43,0:07:02.80,main,Asta,0000,0000,0000,,Vice Captain Langris Vaude\N of the Golden Dawn!
+Dialogue: 0,0:07:18.43,0:07:21.69,main,Julius,0000,0000,0000,,Time Binding Magic: Chrono Stasis.
+Dialogue: 0,0:07:22.41,0:07:24.70,main,Julius,0000,0000,0000,,You two can hear me, yes?
+Dialogue: 0,0:07:25.51,0:07:30.27,main,Julius,0000,0000,0000,,Although I'd like for you two to fight as if \Nthis were real combat, it is still a match.
+Dialogue: 0,0:07:30.27,0:07:31.62,main,Julius,0000,0000,0000,,Sit tight for a long second,
+Dialogue: 0,0:07:31.96,0:07:34.76,main,Julius,0000,0000,0000,,until preparations for the \Nmatch are completed.
+Dialogue: 0,0:07:34.76,0:07:40.29,main,Julius,0000,0000,0000,,Don't worry. I'll have everything \Nready before your enthusiasm cools.
+Dialogue: 0,0:07:40.95,0:07:44.70,main,Julius,0000,0000,0000,,Prepare for the semi-finals. \NGet the crystals ready.
+Dialogue: 0,0:07:44.70,0:07:45.82,main,Guy,0000,0000,0000,,Y-Yes, sir!
+Dialogue: 0,0:07:46.41,0:07:50.12,main,Guy,0000,0000,0000,,Also, bring the other members \Nof B Team and G Team here.
+Dialogue: 0,0:07:50.12,0:07:54.31,main,Cob,0000,0000,0000,,Roger-dodger-roger! Um...
+Dialogue: 0,0:07:54.78,0:07:58.71,main,Marx,0000,0000,0000,,B Team has Xerx Lügner \Nand Mimosa Vermillion.
+Dialogue: 0,0:07:58.71,0:08:00.84,main,Marx,0000,0000,0000,,G Team has Fragil Tormenta
+Dialogue: 0,0:08:00.84,0:08:02.57,main,Marx,0000,0000,0000,,and Sekke Bronzazza.
+Dialogue: 0,0:08:05.27,0:08:06.57,main,Yami,0000,0000,0000,,Now, then...
+Dialogue: 0,0:08:06.88,0:08:11.17,main,Yami,0000,0000,0000,,I need to make sure to thank you \Nfor interrupting my golden time.
+Dialogue: 0,0:08:11.17,0:08:14.08,main,Sekke,0000,0000,0000,,Y-You don't need to thank me-ha.
+Dialogue: 0,0:08:14.08,0:08:15.95,main,Yami,0000,0000,0000,,Now, there's no need to be shy.
+Dialogue: 0,0:08:18.16,0:08:19.73,main,Cob,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:08:19.73,0:08:21.02,main,Yami,0000,0000,0000,,Dark Magic...
+Dialogue: 0,0:08:22.57,0:08:24.09,main,Yami,0000,0000,0000,,Dimension Slash!
+Dialogue: 0,0:08:24.83,0:08:27.09,main,Cob,0000,0000,0000,,What in the world?!
+Dialogue: 0,0:08:28.31,0:08:30.09,main,Owen,0000,0000,0000,,His heartbeat is getting weaker.
+Dialogue: 0,0:08:30.41,0:08:31.65,main,Noelle,0000,0000,0000,,Finral!
+Dialogue: 0,0:08:31.65,0:08:33.56,main,Vanessa,0000,0000,0000,,I'll never forgive you if you die!
+Dialogue: 0,0:08:33.56,0:08:37.07,main,Luck,0000,0000,0000,,Yeah! If you're going to die, \NI need to kill you first!
+Dialogue: 0,0:08:37.07,0:08:39.35,main,Magna,0000,0000,0000,,Wake up! Don't make me set you on fire!
+Dialogue: 0,0:08:40.17,0:08:43.42,sign_9194_75_Yay____Yay____,Gordon,0000,0000,0000,,{\blur3}It'll be okay. I know that \Nhe's really strong deep down!
+Dialogue: 0,0:08:43.54,0:08:45.84,sign_9194_75_Yay____Yay____,Gordon,0000,0000,0000,,{\blur3}Today won't be the last entry in \Nmy observation journal for you!
+Dialogue: 0,0:08:45.96,0:08:46.84,sign_9194_75_Yay____Yay____,Gordon,0000,0000,0000,,{\blur3}That's a long way off!
+Dialogue: 0,0:08:47.46,0:08:50.17,main,Charmy,0000,0000,0000,,If you die, you won't be able \Nto eat delicious noms, la!
+Dialogue: 0,0:08:50.17,0:08:51.45,main,Charmy,0000,0000,0000,,You can make it through, la!
+Dialogue: 0,0:08:51.45,0:08:53.75,main,Leo,0000,0000,0000,,To think that's what was going on...
+Dialogue: 0,0:08:53.75,0:08:55.45,main,Hamon,0000,0000,0000,,Must've been rough.
+Dialogue: 0,0:08:55.45,0:08:59.08,main,Leo,0000,0000,0000,,My eternal rival, Asta! Don't lose!
+Dialogue: 0,0:09:01.93,0:09:04.37,main,Cob,0000,0000,0000,,Have fun!
+Dialogue: 0,0:09:08.15,0:09:10.37,main,Mimosa,0000,0000,0000,,I thought we won.
+Dialogue: 0,0:09:11.28,0:09:12.42,main,Mimosa,0000,0000,0000,,Asta...
+Dialogue: 0,0:09:12.42,0:09:13.22,main,Fragil,0000,0000,0000,,What's going on?
+Dialogue: 0,0:09:16.65,0:09:18.73,main,Sekke,0000,0000,0000,,Huh? What's Asta doing here?
+Dialogue: 0,0:09:19.10,0:09:21.96,main,Julius,0000,0000,0000,,The semi-final round \Nbetween B Team and G Team.
+Dialogue: 0,0:09:21.96,0:09:24.73,main,Julius,0000,0000,0000,,We've already set up your crystals \Nat your starting positions.
+Dialogue: 0,0:09:24.73,0:09:26.61,main,Fragil,0000,0000,0000,,What? We're starting the semi-finals already?
+Dialogue: 0,0:09:26.61,0:09:30.77,main,Julius,0000,0000,0000,,Let me just remind you that this is a match.
+Dialogue: 0,0:09:30.77,0:09:32.32,main,Julius,0000,0000,0000,,Whichever team can destroy
+Dialogue: 0,0:09:32.32,0:09:35.96,main,Julius,0000,0000,0000,,the other team's crystal first wins. \NIt's not about killing your opponent.
+Dialogue: 0,0:09:41.12,0:09:42.88,main,Julius,0000,0000,0000,,I wish you luck.
+Dialogue: 0,0:09:46.38,0:09:48.91,main,Asta,0000,0000,0000,,Mimosa, Xerx, I'm sorry about this.
+Dialogue: 0,0:09:48.91,0:09:53.63,main,Asta,0000,0000,0000,,I didn't mean for this to happen, \Nbut I want to beat him!
+Dialogue: 0,0:09:53.63,0:09:55.01,main,Asta,0000,0000,0000,,Please, help me!
+Dialogue: 0,0:09:55.01,0:09:56.01,main,Mimosa,0000,0000,0000,,Of course!
+Dialogue: 0,0:09:56.56,0:09:59.83,italics,Mimosa,0000,0000,0000,,There's something wrong with Langris.
+Dialogue: 0,0:10:02.20,0:10:03.45,main,Mimosa,0000,0000,0000,,Xerx?
+Dialogue: 0,0:10:06.36,0:10:10.67,main,Zora,0000,0000,0000,,Magic Knights clashing over personal stuff \Nand doing whatever the hell they want...
+Dialogue: 0,0:10:10.67,0:10:12.86,main,Zora,0000,0000,0000,,Are you all stupid?!
+Dialogue: 0,0:10:12.86,0:10:14.03,main,Asta,0000,0000,0000,,Hey!
+Dialogue: 0,0:10:14.03,0:10:15.49,main,Zora,0000,0000,0000,,But fine, whatever.
+Dialogue: 0,0:10:15.49,0:10:19.25,main,Zora,0000,0000,0000,,For now, he's much worse than you.
+Dialogue: 0,0:10:19.25,0:10:21.50,main,Zora,0000,0000,0000,,Let's do this, you little shit!
+Dialogue: 0,0:10:23.80,0:10:24.88,main,Fragil,0000,0000,0000,,Langris...
+Dialogue: 0,0:10:24.88,0:10:26.65,main,Fragil,0000,0000,0000,,What's going on?
+Dialogue: 0,0:10:26.65,0:10:28.24,main,Sekke,0000,0000,0000,,Kindly explain, bah-ha.
+Dialogue: 0,0:10:28.24,0:10:29.42,main,Langris,0000,0000,0000,,Shut your mouths.
+Dialogue: 0,0:10:30.72,0:10:32.75,main,,0000,0000,0000,,Bah-ha! Ha-bah, ha-bah...
+Dialogue: 0,0:10:32.75,0:10:35.44,main,Sekke,0000,0000,0000,,You shouldn't talk to us \Nlike that. Don't worry-ha.
+Dialogue: 0,0:10:35.44,0:10:36.74,main,Sekke,0000,0000,0000,,Next time, I'll use my magic to—
+Dialogue: 0,0:10:36.74,0:10:37.60,main,Langris,0000,0000,0000,,There's no need.
+Dialogue: 0,0:10:37.60,0:10:38.59,main,Sekke,0000,0000,0000,,Bah-ha?
+Dialogue: 0,0:10:39.39,0:10:41.93,main,Langris,0000,0000,0000,,All of you are absolutely worthless.
+Dialogue: 0,0:10:42.25,0:10:46.81,main,Langris,0000,0000,0000,,I'll show you all that I'm special!
+Dialogue: 0,0:10:57.61,0:10:59.24,flashback,Marx,0000,0000,0000,,Unconscious betrayal?
+Dialogue: 0,0:10:59.24,0:11:02.52,flashback,Julius,0000,0000,0000,,Yes. Based on the circumstances \Nup to this point,
+Dialogue: 0,0:11:02.52,0:11:04.13,flashback,Julius,0000,0000,0000,,it seems someone \Namong the Magic Knights
+Dialogue: 0,0:11:04.13,0:11:07.30,flashback,Julius,0000,0000,0000,,is unwittingly cooperating with \Nthe Eye of the Midnight Sun.
+Dialogue: 0,0:11:07.30,0:11:10.67,flashback,Julius,0000,0000,0000,,I can't help but feel like \Nthere's someone like that.
+Dialogue: 0,0:11:10.66,0:11:14.25,flashback,Marx,0000,0000,0000,,So they're being controlled \Nby some kind of spell?
+Dialogue: 0,0:11:14.25,0:11:17.41,flashback,Julius,0000,0000,0000,,No... It's not a spell.
+Dialogue: 0,0:11:18.40,0:11:19.79,flashback,Julius,0000,0000,0000,,I wonder...
+Dialogue: 0,0:11:20.24,0:11:22.77,flashback,Julius,0000,0000,0000,,Maybe it is a spell.
+Dialogue: 0,0:11:23.19,0:11:27.79,flashbackitalics,Marx,0000,0000,0000,,He always leaves work undone to go \Non his little trips to observe magic,
+Dialogue: 0,0:11:27.79,0:11:29.50,flashbackitalics,Marx,0000,0000,0000,,but his intuition is sharp.
+Dialogue: 0,0:11:29.93,0:11:33.72,flashbackitalics,Marx,0000,0000,0000,,There must be something going \Non with the Magic Knights.
+Dialogue: 0,0:11:35.32,0:11:38.20,flashback,Julius,0000,0000,0000,,My other goal with this \NRoyal Knights Selection Exam
+Dialogue: 0,0:11:38.20,0:11:42.33,flashback,Julius,0000,0000,0000,,is to bring this unconscious \Ntraitor to light.
+Dialogue: 0,0:11:42.33,0:11:43.28,flashback,Marx,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:43.28,0:11:46.34,flashback,Julius,0000,0000,0000,,When they expend their \Nmana on the battlefield
+Dialogue: 0,0:11:46.34,0:11:48.83,flashback,Julius,0000,0000,0000,,or when they're confronted by powerful mana,
+Dialogue: 0,0:11:48.83,0:11:51.49,flashback,Julius,0000,0000,0000,,people tend to show their true colors.
+Dialogue: 0,0:11:51.49,0:11:53.34,flashback,Marx,0000,0000,0000,,But won't that be dangerous?
+Dialogue: 0,0:11:53.33,0:11:54.60,flashback,Julius,0000,0000,0000,,No.
+Dialogue: 0,0:11:56.34,0:11:57.41,flashback,Julius,0000,0000,0000,,We're doing this.
+Dialogue: 0,0:12:00.54,0:12:04.35,italics,Marx,0000,0000,0000,,Does this mean that Langris \Nis the unconscious traitor,
+Dialogue: 0,0:12:05.24,0:12:06.32,italics,Marx,0000,0000,0000,,Wizard King?
+Dialogue: 0,0:12:07.37,0:12:09.03,main,Asta,0000,0000,0000,,Let's go after the enemy's crystal
+Dialogue: 0,0:12:09.03,0:12:12.02,main,Asta,0000,0000,0000,,while protecting our own,\N like we did in the first stage!
+Dialogue: 0,0:12:12.02,0:12:14.27,main,Asta,0000,0000,0000,,Mimosa, could you pull the crystal?
+Dialogue: 0,0:12:14.27,0:12:15.18,main,Mimosa,0000,0000,0000,,Right!
+Dialogue: 0,0:12:15.18,0:12:16.80,main,Asta,0000,0000,0000,,I need you to back me up, Xerx!
+Dialogue: 0,0:12:17.78,0:12:20.12,main,Guy,0000,0000,0000,,There has been a change of plans.
+Dialogue: 0,0:12:20.14,0:12:27.90,sign_17843_174_Sekke___Langris_,Sign,0000,0000,0000,,{\fad(960,1)\blur3}Sekke   Langris   Fragil
+Dialogue: 0,0:12:20.14,0:12:27.90,sign_10224_105_D_Team,Sign,0000,0000,0000,,{\fad(960,1)\blur3}G Team
+Dialogue: 0,0:12:20.14,0:12:27.90,sign_17843_176_Xerx___Asta___Mi,Sign,0000,0000,0000,,{\fad(960,1)\blur3}Xerx   Asta   Mimosa
+Dialogue: 0,0:12:20.14,0:12:27.90,sign_10224_103_C_Team,Sign,0000,0000,0000,,{\fad(960,1)\blur3}B Team
+Dialogue: 0,0:12:20.49,0:12:22.14,top,Guy,0000,0000,0000,,We will now begin round \None of the semi-finals.
+Dialogue: 0,0:12:22.14,0:12:27.90,top,Guy,0000,0000,0000,,B Team: Xerx, Mimosa, Asta versus \NG Team: Langris, Fragil, and Sekke.
+Dialogue: 0,0:12:27.90,0:12:29.15,main,Guy,0000,0000,0000,,Begin!
+Dialogue: 0,0:12:32.13,0:12:34.51,italics,Marx,0000,0000,0000,,They handled that quickly.
+Dialogue: 0,0:12:36.55,0:12:42.05,italics,Langris,0000,0000,0000,,His anti-magic sword can cut the \Ncrystal in two with a single slash.
+Dialogue: 0,0:12:42.05,0:12:43.37,italics,Langris,0000,0000,0000,,Which means...
+Dialogue: 0,0:12:45.57,0:12:48.60,italics,Langris,0000,0000,0000,,I just have to break you and your crystal
+Dialogue: 0,0:12:48.60,0:12:51.93,italics,Langris,0000,0000,0000,,before you can get to ours!
+Dialogue: 0,0:12:55.67,0:12:59.68,italics,Asta,0000,0000,0000,,These don't suddenly change like \NMagna's attack, so I can cut these.
+Dialogue: 0,0:12:59.68,0:13:02.47,italics,Asta,0000,0000,0000,,But there are so many of them!
+Dialogue: 0,0:13:05.20,0:13:07.79,main,Mimosa,0000,0000,0000,,Recovery Magic: Princess-Healing Flower Robe!
+Dialogue: 0,0:13:07.79,0:13:09.42,main,Asta,0000,0000,0000,,Thanks, Mimosa!
+Dialogue: 0,0:13:09.96,0:13:13.17,main,Langris,0000,0000,0000,,It's only a matter of time before your \Nrecovery spells aren't fast enough!
+Dialogue: 0,0:13:15.00,0:13:17.42,main,Langris,0000,0000,0000,,Before that happens, take back what you said!
+Dialogue: 0,0:13:17.84,0:13:20.22,main,Vanessa,0000,0000,0000,,Come on! Asta's doing his best out there!
+Dialogue: 0,0:13:20.22,0:13:22.64,main,Vanessa,0000,0000,0000,,You need to keep fighting \Nso you don't get laughed at!
+Dialogue: 0,0:13:22.64,0:13:26.89,main,Langris,0000,0000,0000,,That cowardly loser isn't a Magic Knight!
+Dialogue: 0,0:13:26.89,0:13:30.06,main,Langris,0000,0000,0000,,I won! That makes me the true Magic Knight!
+Dialogue: 0,0:13:31.27,0:13:34.52,main,Asta,0000,0000,0000,,You didn't even hesitate \Nto abandon the people!
+Dialogue: 0,0:13:35.40,0:13:39.49,flashback,Langris,0000,0000,0000,,Oh, well. They'll just have to be noble \Nsacrifices for the sake of our country.
+Dialogue: 0,0:13:39.49,0:13:40.91,main,Asta,0000,0000,0000,,Give me a break!
+Dialogue: 0,0:13:40.91,0:13:45.91,main,Asta,0000,0000,0000,,Finral has always used \Nhis magic to help others!
+Dialogue: 0,0:13:45.91,0:13:50.61,main,Langris,0000,0000,0000,,So what, you naïve little brat?!\N That's all he can do!
+Dialogue: 0,0:13:50.61,0:13:53.60,main,Langris,0000,0000,0000,,He was never strong enough \Nto defeat his enemies!
+Dialogue: 0,0:13:59.07,0:14:00.42,main,Mimosa,0000,0000,0000,,Asta!
+Dialogue: 0,0:14:00.42,0:14:01.22,italics,Mimosa,0000,0000,0000,,I can't...
+Dialogue: 0,0:14:01.22,0:14:06.22,main,Langris,0000,0000,0000,,The one who wins in the end is the \None who's right about everything!
+Dialogue: 0,0:14:07.60,0:14:11.85,main,Asta,0000,0000,0000,,Is that so? In that case,\NI'm right about everything!
+Dialogue: 0,0:14:12.17,0:14:13.10,main,Langris,0000,0000,0000,,What?
+Dialogue: 0,0:14:13.10,0:14:16.36,main,Asta,0000,0000,0000,,Because I'm going to win \Nfor Finral's sake, too!
+Dialogue: 0,0:14:16.36,0:14:18.44,main,Langris,0000,0000,0000,,Oh, please.
+Dialogue: 0,0:14:18.44,0:14:19.99,main,Noelle,0000,0000,0000,,Asta!
+Dialogue: 0,0:14:21.35,0:14:23.78,main,Klaus,0000,0000,0000,,Don't give up, no matter what!
+Dialogue: 0,0:14:25.07,0:14:26.53,main,Leo,0000,0000,0000,,Asta!
+Dialogue: 0,0:14:26.53,0:14:29.44,italics,Marx,0000,0000,0000,,This is no longer a match.
+Dialogue: 0,0:14:29.91,0:14:33.48,italics,Marx,0000,0000,0000,,What's going to happen in \Nthis battle, Wizard King?
+Dialogue: 0,0:14:40.42,0:14:42.64,italics,Mimosa,0000,0000,0000,,My recovery magic can't keep up!
+Dialogue: 0,0:14:42.64,0:14:47.19,main,Mimosa,0000,0000,0000,,Asta! Any more of this and your body \Nwill break down before the crystal does!
+Dialogue: 0,0:14:47.19,0:14:48.19,main,Mimosa,0000,0000,0000,,We—
+Dialogue: 0,0:14:47.65,0:14:49.10,main,Asta,0000,0000,0000,,Not yet!
+Dialogue: 0,0:14:53.27,0:14:55.45,italics,Asta,0000,0000,0000,,The side effects of my black form...
+Dialogue: 0,0:14:55.45,0:14:57.67,italics,Asta,0000,0000,0000,,The intense pain in my muscles and bones...
+Dialogue: 0,0:14:58.32,0:15:00.57,italics,Asta,0000,0000,0000,,My cool-down period is over.
+Dialogue: 0,0:15:01.09,0:15:05.07,italics,Asta,0000,0000,0000,,Right now, I'm only able to go \Ninto that state twice a day.
+Dialogue: 0,0:15:05.59,0:15:08.49,italics,Asta,0000,0000,0000,,I was planning to save it for \Nwhen I fight Yuno in the finals,
+Dialogue: 0,0:15:08.49,0:15:10.83,italics,Asta,0000,0000,0000,,but I can't afford to think like that now!
+Dialogue: 0,0:15:10.83,0:15:13.36,italics,Asta,0000,0000,0000,,Still, in order to go into that state,
+Dialogue: 0,0:15:13.36,0:15:15.71,italics,Asta,0000,0000,0000,,I need to concentrate and \Nmake my ki circulate.
+Dialogue: 0,0:15:15.71,0:15:18.34,italics,Asta,0000,0000,0000,,In these circumstances, \Nthat's going to be impossible.
+Dialogue: 0,0:15:21.20,0:15:22.32,italics,Asta,0000,0000,0000,,So...
+Dialogue: 0,0:15:23.98,0:15:25.51,main,Asta,0000,0000,0000,,It's all you, Xerx!
+Dialogue: 0,0:15:26.51,0:15:28.05,main,Xerx,0000,0000,0000,,You dumbass!
+Dialogue: 0,0:15:28.05,0:15:29.51,main,Xerx,0000,0000,0000,,Like I'd take orders from you.
+Dialogue: 0,0:15:31.18,0:15:32.27,main,Mimosa,0000,0000,0000,,Xerx!
+Dialogue: 0,0:15:33.60,0:15:37.10,italics,Xerx,0000,0000,0000,,I'm only doing this because \NI don't like that guy.
+Dialogue: 0,0:15:37.10,0:15:40.60,italics,Xerx,0000,0000,0000,,Yet this dumbass is actually \Nputting all his trust in me.
+Dialogue: 0,0:15:43.03,0:15:44.11,italics,Xerx,0000,0000,0000,,Damn it.
+Dialogue: 0,0:15:46.57,0:15:48.12,flashbackitalics,Zara,0000,0000,0000,,Zora! Zora!
+Dialogue: 0,0:15:48.39,0:15:51.99,sign_12339_133_Finnes_Calmreich,Sign,0000,0000,0000,,{\fad(501,1)\blur3}Zara Ideale
+Dialogue: 0,0:15:50.28,0:15:51.99,flashbacktop,Zara,0000,0000,0000,,I'm home, Zora.
+Dialogue: 0,0:15:52.49,0:15:54.29,flashback,Zora,0000,0000,0000,,Welcome home, Dad.
+Dialogue: 0,0:15:55.91,0:16:00.13,flashback,Zara,0000,0000,0000,,Did you behave—Whoa! You did \Nall the housework perfectly again!
+Dialogue: 0,0:16:02.12,0:16:04.22,flashback,Zara,0000,0000,0000,,Thanks for everything you do, Zora.
+Dialogue: 0,0:16:04.22,0:16:06.47,italics,Zora,0000,0000,0000,,My father was a very cheerful person.
+Dialogue: 0,0:16:08.04,0:16:08.84,flashback,Zora,0000,0000,0000,,You stink!
+Dialogue: 0,0:16:13.80,0:16:16.06,italics,Zora,0000,0000,0000,,My father loved practical jokes.
+Dialogue: 0,0:16:18.89,0:16:20.83,flashback,Zara,0000,0000,0000,,You fell for it, Zora.
+Dialogue: 0,0:16:20.83,0:16:23.65,italics,Zora,0000,0000,0000,,And he always laughed like a child.
+Dialogue: 0,0:16:24.39,0:16:28.41,flashback,Zara,0000,0000,0000,,Boom! The envoy of justice, \Nthe Super Magic Knight Zora!
+Dialogue: 0,0:16:30.13,0:16:31.32,flashback,Zora,0000,0000,0000,,What is this?
+Dialogue: 0,0:16:32.64,0:16:34.60,flashback,Zara,0000,0000,0000,,It's a doll I made.
+Dialogue: 0,0:16:34.60,0:16:36.23,flashback,Zora,0000,0000,0000,,You made this?
+Dialogue: 0,0:16:36.23,0:16:41.02,flashback,Zara,0000,0000,0000,,Super Magic Knight Zora has a mouth \Non him, but he's as good as his word.
+Dialogue: 0,0:16:41.02,0:16:43.33,flashback,Zara,0000,0000,0000,,He's a warrior who protects \Nthe country behind the scenes!
+Dialogue: 0,0:16:43.33,0:16:45.80,flashback,Zara,0000,0000,0000,,Well? Isn't he cool?
+Dialogue: 0,0:16:45.80,0:16:48.62,flashback,Zora,0000,0000,0000,,I'm twelve years old, you know...
+Dialogue: 0,0:16:48.62,0:16:50.66,flashback,Zara,0000,0000,0000,,I'm not saying you have to match this.
+Dialogue: 0,0:16:50.66,0:16:55.53,flashback,Zara,0000,0000,0000,,I just think you should learn to \Ncommunicate with others more, Zora.
+Dialogue: 0,0:16:55.53,0:16:56.35,flashback,Zora,0000,0000,0000,,Right...
+Dialogue: 0,0:16:56.73,0:16:57.85,flashback,Zara,0000,0000,0000,,All right, then.
+Dialogue: 0,0:16:59.01,0:17:01.56,flashback,Zara,0000,0000,0000,,I'm gonna go protect the peace again.
+Dialogue: 0,0:17:09.85,0:17:12.60,italics,Nar,0000,0000,0000,,Zara was the first peasant \Nto become a Magic Knight.
+Dialogue: 0,0:17:12.60,0:17:14.40,italics,Nar,0000,0000,0000,,From the age of fifteen,
+Dialogue: 0,0:17:14.40,0:17:17.00,italics,Nar,0000,0000,0000,,he failed the Magic Knights \NEntrance Exam over and over.
+Dialogue: 0,0:17:17.00,0:17:20.86,italics,Nar,0000,0000,0000,,But despite getting older and \Nbecoming a father, he never gave up
+Dialogue: 0,0:17:20.85,0:17:23.59,italics,Nar,0000,0000,0000,,and worked harder than anyone.
+Dialogue: 0,0:17:23.59,0:17:27.00,italics,Nar,0000,0000,0000,,All of Zara's hard work \Nshone in Zora's eyes.
+Dialogue: 0,0:17:27.00,0:17:31.79,italics,Nar,0000,0000,0000,,And he was prouder than anyone when \Nhis father became a Magic Knight.
+Dialogue: 0,0:17:35.75,0:17:39.16,flashback,Zara,0000,0000,0000,,I ended up alongside this amazing \Nguy on the battlefield today.
+Dialogue: 0,0:17:39.16,0:17:42.25,flashback,Zara,0000,0000,0000,,He could use time magic.
+Dialogue: 0,0:17:42.25,0:17:44.69,flashback,Zara,0000,0000,0000,,He's the kind of guy who's gonna succeed.
+Dialogue: 0,0:17:45.08,0:17:48.43,flashback,Zara,0000,0000,0000,,I get to protect the country with a \Nbunch of amazing people like that.
+Dialogue: 0,0:17:48.43,0:17:51.97,flashback,Zara,0000,0000,0000,,Man, being a Magic Knight is awesome!
+Dialogue: 0,0:17:51.97,0:17:55.70,flashback,Zara,0000,0000,0000,,We all believe in each other and get \Nthrough life-or-death situations!
+Dialogue: 0,0:17:56.27,0:18:00.52,flashback,Zara,0000,0000,0000,,I'm going to continue protecting everything \NI can with all the power that I have.
+Dialogue: 0,0:18:00.52,0:18:02.45,flashback,Zara,0000,0000,0000,,That's what makes a Magic Knight!
+Dialogue: 0,0:18:12.30,0:18:18.17,flashbackitalics,Zora,0000,0000,0000,,How are you going to protect \Nanything if you're dead, Dad?
+Dialogue: 0,0:18:24.69,0:18:28.25,flashbackitalics,Zora,0000,0000,0000,,Those are... Magic Knights \Nfrom the Purple Orcas.
+Dialogue: 0,0:18:28.25,0:18:29.68,flashbackitalics,Zora,0000,0000,0000,,They're Dad's companions.
+Dialogue: 0,0:18:30.20,0:18:32.08,flashbackitalics,Zora,0000,0000,0000,,They must've come to pay their respects.
+Dialogue: 0,0:18:32.70,0:18:35.36,flashback,Guy,0000,0000,0000,,Too bad, Zara Ideale.
+Dialogue: 0,0:18:35.36,0:18:37.43,flashback,Guy 2,0000,0000,0000,,A peasant trying to pass himself off
+Dialogue: 0,0:18:37.43,0:18:39.56,flashback,Guy 2,0000,0000,0000,,as a Magic Knight on the battlefield?
+Dialogue: 0,0:18:39.56,0:18:41.91,flashback,Guy,0000,0000,0000,,That's why you got nailed in \Nthe back by one of your own.
+Dialogue: 0,0:18:43.29,0:18:47.47,flashback,Guy,0000,0000,0000,,I mean, the insolence of a mere peasant \Nthinking he could get along
+Dialogue: 0,0:18:47.47,0:18:48.57,flashback,Guy,0000,0000,0000,,with nobles like us...
+Dialogue: 0,0:18:48.57,0:18:51.35,flashback,Guy 2,0000,0000,0000,,Buzzing around saving civilians \Non the brink of death...
+Dialogue: 0,0:18:51.35,0:18:53.43,flashback,Guy 2,0000,0000,0000,,You were an eyesore, you piece of trash.
+Dialogue: 0,0:18:54.59,0:18:57.98,flashback,Guy,0000,0000,0000,,No one wants a filthy Magic Knight like you.
+Dialogue: 0,0:19:06.65,0:19:09.37,flashbackitalics,Zora,0000,0000,0000,,Y-You people...
+Dialogue: 0,0:19:11.67,0:19:14.49,flashback,Guy,0000,0000,0000,,You call this a VIP room?
+Dialogue: 0,0:19:15.79,0:19:18.16,flashback,Guy,0000,0000,0000,,We're Magic Knights here!
+Dialogue: 0,0:19:18.16,0:19:20.70,flashback,Guy,0000,0000,0000,,Bring us your best alcohol!
+Dialogue: 0,0:19:21.57,0:19:23.00,flashback,Girl,0000,0000,0000,,B-But...
+Dialogue: 0,0:19:23.00,0:19:27.31,flashback,Guy 2,0000,0000,0000,,What? You don't want to pour me a drink?
+Dialogue: 0,0:19:27.31,0:19:28.46,flashback,Girl,0000,0000,0000,,Th-That's not...
+Dialogue: 0,0:19:28.94,0:19:31.95,flashback,Guy,0000,0000,0000,,I guess I'll have to punish you \Nfor that attitude of yours.
+Dialogue: 0,0:19:32.46,0:19:35.28,flashback,Girl,0000,0000,0000,,Sir... Please forgive me!
+Dialogue: 0,0:19:37.00,0:19:40.47,flashback,Guy,0000,0000,0000,,Good job. This is making the \Nalcohol taste a little better.
+Dialogue: 0,0:19:40.47,0:19:43.60,flashback,Zora,0000,0000,0000,,Well, hello there, Magic Knights.
+Dialogue: 0,0:19:43.60,0:19:46.44,flashback,Zora,0000,0000,0000,,I'm about to get in your way.
+Dialogue: 0,0:19:46.44,0:19:47.37,flashback,Guy,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:47.37,0:19:48.94,flashback,Guy 2,0000,0000,0000,,Who the hell are you?
+Dialogue: 0,0:19:49.56,0:19:53.03,flashback,Zora,0000,0000,0000,,Just try and arrest me for \Nobstructing public duties!
+Dialogue: 0,0:20:01.20,0:20:03.07,flashbackitalics,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:20:05.96,0:20:07.68,flashbackitalics,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:20:09.37,0:20:11.32,flashbackitalics,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:20:13.60,0:20:15.22,flashbackitalics,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:20:17.50,0:20:19.56,flashbackitalics,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:20:22.22,0:20:25.56,flashback,Old,0000,0000,0000,,They said my granddaughter \Nwho lives in the town of Poe
+Dialogue: 0,0:20:25.56,0:20:29.28,flashback,Old,0000,0000,0000,,was taken away by you and hasn't been back.
+Dialogue: 0,0:20:29.89,0:20:33.86,flashback,Old,0000,0000,0000,,Please... Please give me \Nback my granddaughter.
+Dialogue: 0,0:20:33.86,0:20:38.91,flashback,Guy,0000,0000,0000,,Lord Xerx is exhausted after a long \Nexpedition! Stay back, you old hag!
+Dialogue: 0,0:20:38.91,0:20:42.33,flashback,Old,0000,0000,0000,,Please... Please, Sir Magic Knight!
+Dialogue: 0,0:20:42.33,0:20:44.37,flashbackitalics,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:20:46.41,0:20:51.11,flashback,Old,0000,0000,0000,,Would you like to beautifully lose what \Nlittle life you have left with my magic?
+Dialogue: 0,0:20:51.52,0:20:55.34,flashback,Zora,0000,0000,0000,,Don't you dare defy the Vice Captain of the \NPurple Orcas! He's the Saint of Pure Ice!
+Dialogue: 0,0:21:02.28,0:21:03.60,flashback,Xerx,0000,0000,0000,,Who are you?
+Dialogue: 0,0:21:08.31,0:21:10.11,flashbackitalics,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:21:16.28,0:21:18.45,main,Zora,0000,0000,0000,,You people...
+Dialogue: 0,0:21:19.37,0:21:25.37,main,Zora,0000,0000,0000,,are not the Magic Knights \Nthat my father dreamed of!
+Dialogue: 0,0:22:57.92,0:23:02.42,sign_33083_276_Petit_Clover_,Sign,0000,0000,0000,,{\fad(1,520)}Pe{\c&H3BC020&}t{\c&HE2AF0F&}i{\c&H3BC020&}t C{\c&HE2AF0F&}l{\c&H3BC020&}o{\c&H0E42D4&}ve{\c&H3BC020&}r
+Dialogue: 0,0:22:58.70,0:23:01.40,main,All,0000,0000,0000,,Petit Clover!
+Dialogue: 0,0:23:01.92,0:23:05.93,sign_33188_278_The_Mystery_of_t,Sign,0000,0000,0000,,{\fad(520,1)}Golden Time
+Dialogue: 0,0:23:02.59,0:23:04.87,main,Yami,0000,0000,0000,,Golden Time.
+Dialogue: 0,0:23:07.99,0:23:09.64,main,Yami,0000,0000,0000,,Golden time.
+Dialogue: 0,0:23:11.64,0:23:13.64,main,Yami,0000,0000,0000,,Golden time.
+Dialogue: 0,0:23:15.75,0:23:17.48,main,Yami,0000,0000,0000,,Golden time.
+Dialogue: 0,0:23:18.13,0:23:19.29,main,Yami,0000,0000,0000,,Golden time.
+Dialogue: 0,0:23:19.29,0:23:22.75,main,Yami,0000,0000,0000,,That's my very precious \Nand irreplaceable time.
+Dialogue: 0,0:23:22.75,0:23:25.41,main,Yami,0000,0000,0000,,If someone is stupid enough to disturb it...
+Dialogue: 0,0:23:27.03,0:23:28.53,main,Yami,0000,0000,0000,,This is what happens.
+Dialogue: 0,0:23:28.53,0:23:33.19,main,Sekke,0000,0000,0000,,You should all be careful. Bah-ha...
+Dialogue: 0,0:23:35.64,0:23:36.95,main,Charmy,0000,0000,0000,,Lalala-di-la!
+Dialogue: 0,0:23:36.95,0:23:37.75,main,Charmy,0000,0000,0000,,Next week,
+Dialogue: 0,0:23:37.75,0:23:41.64,main,Charmy,0000,0000,0000,,we're going to make sure you stuff \Nyourself full of extra yummy goodness!
+Dialogue: 0,0:23:41.64,0:23:46.22,main,king,0000,0000,0000,,Next time on {\i1}Black Clover{\i0}, Page 82: \N"Petit Clover! The Nightmarish Charmy SP."
+Dialogue: 0,0:23:42.51,0:23:50.19,sign_34238_338_Page_2_The_Boys_,Sign,0000,0000,0000,,{\fad(234,1)}Page 82\N\N{\fs18} Petit Clover! The Nightmarish Charmy SP!
+Dialogue: 0,0:23:46.22,0:23:50.19,main,Charmy,0000,0000,0000,,My never-ending appetite is my magic, la!
+
