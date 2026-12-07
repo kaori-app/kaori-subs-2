@@ -1,0 +1,471 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,65,1
+Style: Flashback,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00492E3D,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,65,1
+Style: Signs,Arial,102,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,23,23,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.12,0:00:02.50,Default,Subaru,0,0,0,,Okay, finally…
+Dialogue: 0,0:00:03.03,0:00:04.45,Default,Subaru,0,0,0,,Victory!
+Dialogue: 0,0:00:04.45,0:00:06.21,Default,All,0,0,0,,Victory!
+Dialogue: 0,0:00:08.67,0:00:10.56,Default,Subaru,0,0,0,,All right, line up!
+Dialogue: 0,0:00:11.68,0:00:12.18,Default,Kid,0,0,0,,Yay!
+Dialogue: 0,0:00:12.18,0:00:13.26,Default,Subaru,0,0,0,,Time for your stamps!
+Dialogue: 0,0:00:13.57,0:00:15.35,Default,Subaru,0,0,0,,Okay, who’s first?
+Dialogue: 0,0:00:18.38,0:00:19.63,Default,Petra,0,0,0,,The kitty’s so cute!
+Dialogue: 0,0:00:19.63,0:00:20.77,Default,Lucas,0,0,0,,The kitty’s awesome!
+Dialogue: 0,0:00:20.77,0:00:22.52,Default,Mildo,0,0,0,,The kitty’s so sad!
+Dialogue: 0,0:00:23.98,0:00:27.14,Default,Emilia,0,0,0,,Looks like the villagers are full of life again.
+Dialogue: 0,0:00:27.14,0:00:28.48,Default,Emilia,0,0,0,,Thanks to you, Subaru.
+Dialogue: 0,0:00:29.53,0:00:33.91,Default,Subaru,0,0,0,,Well, I {\i1}did{\i0} put my life on the line to save them.
+Dialogue: 0,0:00:34.35,0:00:37.46,Default,Subaru,0,0,0,,I went into the forest and got \Nchewed on by dogs to save the kids,
+Dialogue: 0,0:00:37.46,0:00:40.30,Default,Subaru,0,0,0,,got chewed on some more when I tried to \Nsave Rem after she turned into an oni,
+Dialogue: 0,0:00:40.30,0:00:45.05,Default,Subaru,0,0,0,,then Roswaal saved me right as I was \Nabout to become a giant dog’s chew toy…
+Dialogue: 0,0:00:45.92,0:00:46.67,Default,Subaru,0,0,0,,Wait…
+Dialogue: 0,0:00:47.17,0:00:49.57,Default,Subaru,0,0,0,,Did I actually do anything?
+Dialogue: 0,0:00:49.57,0:00:52.68,Default,Emilia,0,0,0,,Honestly, there’s no need to \Nfuss over the small details!
+Dialogue: 0,0:00:53.07,0:00:55.92,Default,Emilia,0,0,0,,There are people who know the full truth.
+Dialogue: 0,0:00:55.92,0:00:58.01,Default,Emilia,0,0,0,,That includes Roswaal and Ram.
+Dialogue: 0,0:00:58.01,0:00:59.43,Default,Emilia,0,0,0,,And especially Rem.
+Dialogue: 0,0:00:59.94,0:01:01.47,Default,Emilia,0,0,0,,And of course,
+Dialogue: 0,0:01:01.47,0:01:03.38,Default,Emilia,0,0,0,,I do too.
+Dialogue: 0,0:01:06.49,0:01:07.85,Default,Subaru,0,0,0,,A dragon carriage?
+Dialogue: 0,0:01:07.85,0:01:09.43,Default,Wilhelm,0,0,0,,Welcome home.
+Dialogue: 0,0:01:09.99,0:01:13.45,Default,Wilhelm,0,0,0,,Please forgive me for parking \Nin front of your mansion.
+Dialogue: 0,0:01:21.51,0:01:24.16,Default,Ram,0,0,0,,An emissary is visiting from the capital.
+Dialogue: 0,0:01:24.73,0:01:27.17,Default,Ram,0,0,0,,{*}Master Roswaal{*Roswaal-sama} is attending to them now.
+Dialogue: 0,0:01:27.17,0:01:29.27,Default,Ram,0,0,0,,Please join him, {*}Lady Emilia{*Emilia-sama}.
+Dialogue: 0,0:01:29.27,0:01:30.67,Default,Emilia,0,0,0,,An emissary?
+Dialogue: 0,0:01:31.20,0:01:32.92,Default,Ram,0,0,0,,I believe it concerns the royal selection.
+Dialogue: 0,0:01:35.38,0:01:36.55,Default,Subaru,0,0,0,,All right.
+Dialogue: 0,0:01:36.55,0:01:40.27,Default,Subaru,0,0,0,,Given the circumstances, \NI’ll try not to do anything stupid.
+Dialogue: 0,0:01:40.27,0:01:43.14,Default,Emilia,0,0,0,,Um, I’m really sorry, Subaru,
+Dialogue: 0,0:01:43.66,0:01:46.85,Default,Emilia,0,0,0,,but this will be a very important discussion.
+Dialogue: 0,0:01:58.90,0:02:02.55,Default,Subaru,0,0,0,,Aren’t you bored waiting out here?
+Dialogue: 0,0:02:07.49,0:02:09.21,Default,Wilhelm,0,0,0,,It tastes lovely.
+Dialogue: 0,0:02:09.21,0:02:11.83,Default,Wilhelm,0,0,0,,I feel as though I’m indulging in a great luxury.
+Dialogue: 0,0:02:11.83,0:02:14.46,Default,Subaru,0,0,0,,No kidding. It’s the most \Nexpensive tea in the mansion.
+Dialogue: 0,0:02:14.85,0:02:19.05,Default,Subaru,0,0,0,,If the pink-haired maid finds out \Nwe drank it without permission, she’ll flip.
+Dialogue: 0,0:02:19.55,0:02:22.43,Default,Wilhelm,0,0,0,,And what is it you hope to gain
+Dialogue: 0,0:02:22.43,0:02:25.47,Default,Wilhelm,0,0,0,,from buttering up this old man \Nwith such precious bait?
+Dialogue: 0,0:02:25.47,0:02:28.21,Default,Subaru,0,0,0,,I only want to know the reason for this visit.
+Dialogue: 0,0:02:28.21,0:02:30.97,Default,Subaru,0,0,0,,If you could just pass me a tiny little hint…
+Dialogue: 0,0:02:30.97,0:02:34.93,Default,Wilhelm,0,0,0,,As I have no idea what your \Nstanding is in this mansion,
+Dialogue: 0,0:02:34.93,0:02:38.25,Default,Wilhelm,0,0,0,,I cannot afford to speak carelessly.
+Dialogue: 0,0:02:38.25,0:02:39.41,Default,Wilhelm,0,0,0,,I beg your understanding.
+Dialogue: 0,0:02:40.62,0:02:44.87,Default,Wilhelm,0,0,0,,However, I did see that you \Nare quite close to {*}Lady Emilia{*Emilia-sama}.
+Dialogue: 0,0:02:45.17,0:02:48.37,Default,Subaru,0,0,0,,Did it look like things were serious \Nbetween Emilia-tan and me?!
+Dialogue: 0,0:02:49.24,0:02:50.04,Default,Wilhelm,0,0,0,,“Tan”?
+Dialogue: 0,0:02:51.44,0:02:54.22,Default,Wilhelm,0,0,0,,It is a steep path you climb.
+Dialogue: 0,0:02:54.22,0:02:58.13,Default,Wilhelm,0,0,0,,You are chasing after someone who may \Nvery well be Lugunica’s future queen.
+Dialogue: 0,0:02:58.13,0:03:03.48,Default,Subaru,0,0,0,,Right now, we’re just a super cute girl \Nand a useless servant boy.
+Dialogue: 0,0:03:03.48,0:03:07.27,Default,Subaru,0,0,0,,I bet your wife was the prettiest \Ngirl in the world to you.
+Dialogue: 0,0:03:07.27,0:03:11.02,Default,Subaru,0,0,0,,Isn’t that what you thought \Nwhen you proposed to her?
+Dialogue: 0,0:03:11.02,0:03:12.31,Default,Wilhelm,0,0,0,,My wife…
+Dialogue: 0,0:03:14.07,0:03:17.01,Default,Wilhelm,0,0,0,,I understand. You are very correct.
+Dialogue: 0,0:03:17.72,0:03:21.48,Default,Wilhelm,0,0,0,,I believed my wife the most \Nbeautiful lady in the world.
+Dialogue: 0,0:03:21.48,0:03:22.99,Default,Ferris,0,0,0,,I’m back, Old Man Wil!
+Dialogue: 0,0:03:23.35,0:03:25.27,Default,Felix,0,0,0,,Sorry you had to wait out here.
+Dialogue: 0,0:03:25.27,0:03:26.84,Default,Felix,0,0,0,,I bet you were bored, huh?
+Dialogue: 0,0:03:26.84,0:03:28.37,Default,Wilhelm,0,0,0,,Not at all.
+Dialogue: 0,0:03:28.37,0:03:32.50,Default,Wilhelm,0,0,0,,This young man here has been \Nkeeping me company.
+Dialogue: 0,0:03:38.05,0:03:40.82,Default,Felix,0,0,0,,Ah, {\i1}nyow{\i0} I see. That makes sense.
+Dialogue: 0,0:03:40.82,0:03:43.84,Default,Felix,0,0,0,,You must be the boy {*}Lady Emilia{*Emilia-sama} mentioned.
+Dialogue: 0,0:03:43.84,0:03:45.35,Default,Subaru,0,0,0,,Emilia did?
+Dialogue: 0,0:03:45.35,0:03:48.36,Default,Felix,0,0,0,,I guess you know {\i1}nyothing{\i0} at all, huh?
+Dialogue: 0,0:03:48.36,0:03:49.64,Default,Felix,0,0,0,,Let’s go, Old Man Wil.
+Dialogue: 0,0:03:50.69,0:03:52.77,Default,Felix,0,0,0,,See you in the capital.
+Dialogue: 0,0:03:54.18,0:03:56.83,Default,Emilia,0,0,0,,Just so you know, we aren’t going for fun.
+Dialogue: 0,0:03:56.83,0:03:57.98,Default,Emilia,0,0,0,,I received an important summons—
+Dialogue: 0,0:03:57.98,0:03:59.65,Default,Subaru,0,0,0,,If it’s important, all the more reason!
+Dialogue: 0,0:04:00.11,0:04:04.29,Default,Subaru,0,0,0,,It’s related to the royal selection, right? \NI want to be there for you!
+Dialogue: 0,0:04:04.29,0:04:05.03,Default,Subaru,0,0,0,,Please!
+Dialogue: 0,0:04:07.29,0:04:11.45,Default,Rem,0,0,0,,It seems there are people in \Nthe capital who helped {*}Subaru{*Subaru-kun}.
+Dialogue: 0,0:04:11.94,0:04:14.43,Default,Rem,0,0,0,,This may be a good opportunity \Nfor him to thank them.
+Dialogue: 0,0:04:14.43,0:04:15.96,Default,Subaru,0,0,0,,Nice assist, Rem!
+Dialogue: 0,0:04:16.71,0:04:17.92,Default,Subaru,0,0,0,,That’s right!
+Dialogue: 0,0:04:18.43,0:04:20.63,Default,Subaru,0,0,0,,Some people in the capital helped me.
+Dialogue: 0,0:04:20.63,0:04:23.76,Default,Subaru,0,0,0,,I need to let them know I’m okay.
+Dialogue: 0,0:04:23.76,0:04:25.83,Default,Roswaal,0,0,0,,I don’t see why not.
+Dialogue: 0,0:04:25.83,0:04:28.89,Default,Roswaal,0,0,0,,That can be kept separate from \Nour royal selection business.
+Dialogue: 0,0:04:29.20,0:04:33.47,Default,Roswaal,0,0,0,,{*}Subaru{*Subaru-kun} should go to \Nthe capital to thank everyone,
+Dialogue: 0,0:04:33.47,0:04:35.87,Default,Roswaal,0,0,0,,as well as to receive treatment.
+Dialogue: 0,0:04:35.87,0:04:37.61,Default,Subaru,0,0,0,,Huh? Treatment?
+Dialogue: 0,0:04:38.05,0:04:42.44,Default,Roswaal,0,0,0,,You overused your already-exhausted gate in the witchbeast battle.
+Dialogue: 0,0:04:42.44,0:04:44.33,Default,Roswaal,0,0,0,,It requires treatment.
+Dialogue: 0,0:04:44.33,0:04:46.86,Default,Roswaal,0,0,0,,You met the emissary earlier, did you not?
+Dialogue: 0,0:04:47.46,0:04:49.45,Default,Subaru,0,0,0,,The cutesy-face with the cat ears?
+Dialogue: 0,0:04:49.74,0:04:53.32,Default,Roswaal,0,0,0,,That was one of the capital’s most \Nbrilliant users of water magic,
+Dialogue: 0,0:04:53.32,0:04:55.08,Default,Roswaal,0,0,0,,as well as healing magic!
+Dialogue: 0,0:04:56.09,0:04:58.59,Default,Roswaal,0,0,0,,But that comes with its share of eccentricities.
+Dialogue: 0,0:04:58.59,0:05:02.13,Default,Roswaal,0,0,0,,Even {*}Lady Emilia{*Emilia-sama} had difficulty \Nwinning over that brilliance.
+Dialogue: 0,0:05:02.13,0:05:02.83,Default,Roswaal,0,0,0,,Hey…
+Dialogue: 0,0:05:02.83,0:05:04.09,Default,Subaru,0,0,0,,Really, Emilia-tan?
+Dialogue: 0,0:05:04.09,0:05:05.34,Default,Subaru,0,0,0,,You did that for me?
+Dialogue: 0,0:05:05.34,0:05:09.76,Default,Emilia,0,0,0,,W-Well, it’s partly my fault \Nthat you haven’t healed yet.
+Dialogue: 0,0:05:09.76,0:05:12.07,Default,Emilia,0,0,0,,So you could say I’m repaying a debt.
+Dialogue: 0,0:05:12.07,0:05:14.59,Default,Emilia,0,0,0,,It’s compensation for what you sacrificed!
+Dialogue: 0,0:05:17.59,0:05:21.02,Default,Felix,0,0,0,,I’m surprised you were talking with that boy.
+Dialogue: 0,0:05:21.52,0:05:24.79,Default,Felix,0,0,0,,I figured you’d rather split someone \Nin two than hold a conversation.
+Dialogue: 0,0:05:24.79,0:05:27.08,Default,Wilhelm,0,0,0,,That is a grave misunderstanding.
+Dialogue: 0,0:05:27.08,0:05:30.28,Default,Wilhelm,0,0,0,,I merely took a bit of a liking \Nto that young man’s eyes.
+Dialogue: 0,0:05:32.31,0:05:37.02,Default,Wilhelm,0,0,0,,Those are the eyes of a man \Nwell-versed with death.
+Dialogue: 0,0:05:37.75,0:05:40.76,Default,Felix,0,0,0,,Hmm, you’ve lost me {\i1}nyow{\i0}.
+Dialogue: 0,0:05:40.76,0:05:45.61,Default,Felix,0,0,0,,But if Wilhelm van Astrea, \Nthe Sword Demon, says it,
+Dialogue: 0,0:05:45.61,0:05:49.42,Default,Felix,0,0,0,,I’m sure that boy travels quite a bumpy road.
+Dialogue: 0,0:05:53.32,0:05:55.56,Default,Subaru,0,0,0,,You know, Emilia-tan…
+Dialogue: 0,0:05:55.99,0:05:57.77,Default,Subaru,0,0,0,,Maybe we should stop this?
+Dialogue: 0,0:05:57.77,0:05:59.60,Default,Emilia,0,0,0,,Absolutely not!
+Dialogue: 0,0:05:59.60,0:06:00.95,Default,Emilia,0,0,0,,I know you.
+Dialogue: 0,0:06:00.95,0:06:03.82,Default,Emilia,0,0,0,,The moment I look away, \Nyou’ll be doing something crazy.
+Dialogue: 0,0:06:05.28,0:06:09.16,Flashback,Subaru,0,0,0,,Oh, man! I’m seriously moved!
+Dialogue: 0,0:06:09.16,0:06:12.03,Flashback,Subaru,0,0,0,,I’m totally fantasying right now, baby!
+Dialogue: 0,0:06:12.03,0:06:13.91,Flashback,Rem,0,0,0,,{*}Subaru{*Subaru-kun} is cute.
+Dialogue: 0,0:06:13.91,0:06:16.37,Flashback,Subaru,0,0,0,,Fantasy worlds rul—
+Dialogue: 0,0:06:17.60,0:06:19.29,Flashback,Emilia,0,0,0,,Subaru!
+Dialogue: 0,0:06:19.29,0:06:21.63,Default,Subaru,0,0,0,,I’m really sorry for that.
+Dialogue: 0,0:06:21.63,0:06:24.15,Default,Subaru,0,0,0,,But you're treating me like a kid!
+Dialogue: 0,0:06:24.15,0:06:27.42,Default,Emilia,0,0,0,,Even though you wanted to hold \Nhands on our date in the village?
+Dialogue: 0,0:06:27.42,0:06:30.39,Default,Subaru,0,0,0,,I was physically and mentally prepared for that.
+Dialogue: 0,0:06:30.39,0:06:31.82,Default,Subaru,0,0,0,,This time, I’m not!
+Dialogue: 0,0:06:31.82,0:06:33.24,Default,Subaru,0,0,0,,My hand’s sweating like crazy!
+Dialogue: 0,0:06:33.24,0:06:36.14,Default,Kadomon,0,0,0,,Would you two quit it with the flirting already?
+Dialogue: 0,0:06:36.69,0:06:39.23,Default,Kadomon,0,0,0,,You’re gonna drive away my customers.
+Dialogue: 0,0:06:39.23,0:06:41.63,Default,Subaru,0,0,0,,That’s what I get for coming \Nto make good on my promise?
+Dialogue: 0,0:06:41.63,0:06:42.86,Default,Subaru,0,0,0,,That’s cold, man…
+Dialogue: 0,0:06:43.31,0:06:48.24,Default,Kadomon,0,0,0,,Well, I appreciate that you felt obliged to shop, \Nnow that you’re not broke anymore.
+Dialogue: 0,0:06:48.77,0:06:51.09,Default,Kadomon,0,0,0,,Here are the appas I promised.
+Dialogue: 0,0:06:52.79,0:06:54.70,Default,Subaru,0,0,0,,Next, it’s Felt and Old Man Rom.
+Dialogue: 0,0:06:55.11,0:06:59.32,Default,Emilia,0,0,0,,I thought we’d wrapped things \Nup cleanly the first time.
+Dialogue: 0,0:06:59.32,0:07:01.83,Default,Emilia,0,0,0,,But then Reinhard’s expression went dark,
+Dialogue: 0,0:07:01.83,0:07:03.58,Default,Emilia,0,0,0,,and he took the girl away.
+Dialogue: 0,0:07:04.07,0:07:08.23,Default,Subaru,0,0,0,,That makes it sound like kidnapping, \Nor an abduction and confinement.
+Dialogue: 0,0:07:08.23,0:07:10.22,Default,Subaru,0,0,0,,Hot guys sure get special treatment…
+Dialogue: 0,0:07:10.22,0:07:12.68,Default,Emilia,0,0,0,,If we want to contact Reinhard,
+Dialogue: 0,0:07:12.68,0:07:16.81,Default,Emilia,0,0,0,,we should probably go to the guard station \Nin front of the Nobles’ Quarter.
+Dialogue: 0,0:07:17.19,0:07:21.04,Default,Subaru,0,0,0,,Emilia-tan, about the royal selection \Nthat begins tomorrow…
+Dialogue: 0,0:07:21.04,0:07:21.81,Default,Emilia,0,0,0,,Subaru,
+Dialogue: 0,0:07:21.81,0:07:22.99,Default,Emilia,0,0,0,,what did I tell you?
+Dialogue: 0,0:07:22.99,0:07:29.82,Default,Emilia,0,0,0,,I brought you here to fulfill your \Npromises and to get you healed.
+Dialogue: 0,0:07:29.82,0:07:32.11,Default,Emilia,0,0,0,,You don’t have to worry about me.
+Dialogue: 0,0:07:39.64,0:07:41.54,Default,Julius,0,0,0,,Well, if it isn’t {*}Lady Emilia{*Emilia-sama}.
+Dialogue: 0,0:07:43.19,0:07:44.64,Default,Julius,0,0,0,,It’s good to see you again.
+Dialogue: 0,0:07:44.64,0:07:47.34,Default,Julius,0,0,0,,Have you been well since we last met?
+Dialogue: 0,0:07:47.34,0:07:50.14,Default,Emilia,0,0,0,,Yes, everything is basically the same.
+Dialogue: 0,0:07:50.14,0:07:51.93,Default,Emilia,0,0,0,,You also seem well, Julius.
+Dialogue: 0,0:07:51.93,0:07:54.80,Default,Julius,0,0,0,,The mere fact that you \Nremember me is an honor.
+Dialogue: 0,0:07:54.80,0:07:58.89,Default,Julius,0,0,0,,You have only grown more \Nbeautiful, {*}Lady Emilia{*Emilia-sama}.
+Dialogue: 0,0:08:02.31,0:08:03.79,Default,Emilia,0,0,0,,Thank you.
+Dialogue: 0,0:08:03.79,0:08:05.59,Default,Emilia,0,0,0,,Forgive me for asking so abruptly,
+Dialogue: 0,0:08:05.59,0:08:09.20,Default,Emilia,0,0,0,,but I have business here, and I’d like you \Nto act as my agent in the castle.
+Dialogue: 0,0:08:09.20,0:08:11.69,Default,Julius,0,0,0,,Does your business involve this young man?
+Dialogue: 0,0:08:14.99,0:08:18.28,Default,Julius,0,0,0,,His character and attitude poorly suit his attire.
+Dialogue: 0,0:08:18.28,0:08:20.66,Default,Julius,0,0,0,,That’s no way to act before one you’ve just met.
+Dialogue: 0,0:08:20.66,0:08:22.83,Default,Subaru,0,0,0,,Thanks for the warning!
+Dialogue: 0,0:08:22.83,0:08:26.38,Default,Subaru,0,0,0,,I’ve got a warning of my own for you.
+Dialogue: 0,0:08:26.38,0:08:29.08,Default,Subaru,0,0,0,,You shouldn’t eat curry udon in that suit.
+Dialogue: 0,0:08:29.08,0:08:31.76,Default,Subaru,0,0,0,,If the soup splatters, \Nthe stains will really stand out.
+Dialogue: 0,0:08:32.48,0:08:35.43,Default,Julius,0,0,0,,I don’t know what “curry udon” is,
+Dialogue: 0,0:08:35.43,0:08:37.27,Default,Julius,0,0,0,,but I shall keep that in mind.
+Dialogue: 0,0:08:37.27,0:08:39.68,Default,Julius,0,0,0,,Now, allow me to show you \Nto the conference mirrors.
+Dialogue: 0,0:08:41.58,0:08:42.52,Default,Subaru,0,0,0,,Conference mirrors?
+Dialogue: 0,0:08:42.88,0:08:47.77,Default,Emilia,0,0,0,,A meteor that facilitates talking with someone, \Nusing two mirrors facing one another.
+Dialogue: 0,0:08:47.77,0:08:50.35,Default,Subaru,0,0,0,,Ah, mirrors… How very magical.
+Dialogue: 0,0:08:50.35,0:08:51.71,Default,Emilia,0,0,0,,Subaru, wait here.
+Dialogue: 0,0:08:51.71,0:08:52.40,Default,Subaru,0,0,0,,Huh?
+Dialogue: 0,0:08:53.99,0:08:57.36,Default,Emilia,0,0,0,,I don’t think it would be \Na pleasant experience for you.
+Dialogue: 0,0:08:57.36,0:09:00.70,Default,Subaru,0,0,0,,I’ve already had an experience \Nas unpleasant as it gets.
+Dialogue: 0,0:09:00.70,0:09:05.18,Default,Subaru,0,0,0,,That bastard, licking all over your cute, \Nlittle hand, as if he owned it…
+Dialogue: 0,0:09:05.18,0:09:08.01,Default,Emilia,0,0,0,,I’ll try not to let things drag on too long.
+Dialogue: 0,0:09:08.01,0:09:09.08,Default,Emilia,0,0,0,,Be good and wait, okay?
+Dialogue: 0,0:09:10.31,0:09:11.40,Default,Emilia,0,0,0,,Please?
+Dialogue: 0,0:09:16.09,0:09:18.80,Default,Subaru,0,0,0,,I look so pathetic.
+Dialogue: 0,0:09:20.26,0:09:23.42,Default,Subaru,0,0,0,,Right in front of the guard station? \NNow that’s bold.
+Dialogue: 0,0:09:23.42,0:09:25.85,Default,Subaru,0,0,0,,“The darkest place is under the candlestick,” I guess.
+Dialogue: 0,0:09:25.85,0:09:27.06,Default,Ton,0,0,0,,You little…
+Dialogue: 0,0:09:27.06,0:09:28.73,Default,Chin,0,0,0,,Don’t screw around with us!
+Dialogue: 0,0:09:28.73,0:09:31.94,Default,Kan,0,0,0,,Want us to mess up that pretty face of yours?
+Dialogue: 0,0:09:31.94,0:09:34.92,Default,Priscilla,0,0,0,,Don’t make such a racket, commoners.
+Dialogue: 0,0:09:34.92,0:09:38.67,Default,Priscilla,0,0,0,,Fools with no character pick fights \Nfor the most foolish of reasons…
+Dialogue: 0,0:09:38.67,0:09:40.45,Default,Subaru,0,0,0,,Sorry I’m late, honey!
+Dialogue: 0,0:09:40.85,0:09:42.91,Default,Subaru,0,0,0,,It appears there’s been a bit of trouble.
+Dialogue: 0,0:09:42.91,0:09:46.12,Default,Subaru,0,0,0,,But I’m here now, \Nso please cut me some slack.
+Dialogue: 0,0:09:46.12,0:09:47.79,Default,Subaru,0,0,0,,Now, let’s go.
+Dialogue: 0,0:09:47.79,0:09:50.00,Default,Priscilla,0,0,0,,Do not touch me so familiarly!
+Dialogue: 0,0:09:51.25,0:09:53.09,Default,Subaru,0,0,0,,Cliffhanger…
+Dialogue: 0,0:09:53.39,0:09:57.13,Default,Priscilla,0,0,0,,I don’t want drooling commoners \Nto follow me around.
+Dialogue: 0,0:09:57.13,0:09:59.39,Default,Subaru,0,0,0,,Read between the lines a bit, will you?!
+Dialogue: 0,0:09:59.39,0:10:03.56,Default,Subaru,0,0,0,,It was supposed to be a classic scenario \Nwhere I save a girl from hoodlums!
+Dialogue: 0,0:10:05.44,0:10:06.56,Default,Subaru,0,0,0,,Wait, no way.
+Dialogue: 0,0:10:06.56,0:10:09.06,Default,Subaru,0,0,0,,Are you three the capital’s only hoodlums?
+Dialogue: 0,0:10:09.06,0:10:11.52,Default,Ton,0,0,0,,We met this guy in the alley \Nbehind the shopping district.
+Dialogue: 0,0:10:11.52,0:10:12.86,Default,Chin,0,0,0,,It’s the brat from back then?
+Dialogue: 0,0:10:13.19,0:10:15.63,Default,Subaru,0,0,0,,So, for my sake, could you just let us—
+Dialogue: 0,0:10:15.63,0:10:17.15,Default,Kan,0,0,0,,Are you dumb?
+Dialogue: 0,0:10:17.15,0:10:20.71,Default,Kan,0,0,0,,This just makes it three on two, \Ninstead of three on one.
+Dialogue: 0,0:10:20.71,0:10:22.01,Default,Priscilla,0,0,0,,You should correct that.
+Dialogue: 0,0:10:22.01,0:10:24.97,Default,Priscilla,0,0,0,,It isn’t three on two, \Nbut three on one on one.
+Dialogue: 0,0:10:24.97,0:10:26.66,Default,Subaru,0,0,0,,Would you be quiet for a second?!
+Dialogue: 0,0:10:26.99,0:10:28.45,Default,Subaru,0,0,0,,{\i1}Looks like I have no choice.{\i0}
+Dialogue: 0,0:10:28.45,0:10:31.63,Default,Subaru,0,0,0,,{\i1}This is the last trick I wanted to use, but…{\i0}
+Dialogue: 0,0:10:32.47,0:10:36.53,Default,Subaru,0,0,0,,Just sayin’, me and {*}Reinhard{*Reinhard-san} \Nare pretty close, y’know?
+Dialogue: 0,0:10:36.53,0:10:40.18,Default,Subaru,0,0,0,,One small word from me, \Nand he’ll be here in a flash.
+Dialogue: 0,0:10:41.83,0:10:45.22,Default,Subaru,0,0,0,,{\i1}Secret Technique: Fox in Tiger’s Clothing.{\i0}
+Dialogue: 0,0:10:50.59,0:10:52.96,Default,Rom,0,0,0,,Been a while since I’ve seen you.
+Dialogue: 0,0:10:52.96,0:10:56.00,Default,Rom,0,0,0,,What’re ya doing here?
+Dialogue: 0,0:10:56.00,0:10:57.53,Default,Subaru,0,0,0,,Old Man Rom!
+Dialogue: 0,0:10:58.51,0:11:00.15,Default,Three,0,0,0,,Damn you!
+Dialogue: 0,0:11:00.15,0:11:01.91,Default,Three,0,0,0,,We’ll make you regret this!
+Dialogue: 0,0:11:03.37,0:11:05.47,Default,Subaru,0,0,0,,Nice save, Old Man Rom.
+Dialogue: 0,0:11:05.47,0:11:08.96,Default,Subaru,0,0,0,,I doubt this girl and I could’ve handled that alone.
+Dialogue: 0,0:11:08.96,0:11:10.63,Default,Priscilla,0,0,0,,Make no mistake.
+Dialogue: 0,0:11:10.63,0:11:14.74,Default,Priscilla,0,0,0,,Even without you two, I was in no trouble.
+Dialogue: 0,0:11:14.74,0:11:15.50,Default,Subaru,0,0,0,,Say what?
+Dialogue: 0,0:11:16.07,0:11:21.51,Default,Subaru,0,0,0,,“I didn’t need your help. \NI’m super strong! I was doing just fine!”
+Dialogue: 0,0:11:21.51,0:11:22.73,Default,Subaru,0,0,0,,Something like that?
+Dialogue: 0,0:11:22.73,0:11:23.75,Default,Priscilla,0,0,0,,No.
+Dialogue: 0,0:11:23.75,0:11:26.99,Default,Priscilla,0,0,0,,Everything in this world \Nis made for my convenience,
+Dialogue: 0,0:11:26.99,0:11:29.10,Default,Priscilla,0,0,0,,so I am never at a disadvantage.
+Dialogue: 0,0:11:29.64,0:11:31.70,Default,Subaru,0,0,0,,R-Really?
+Dialogue: 0,0:11:31.70,0:11:33.91,Default,Subaru,0,0,0,,Well, I shouldn’t have butted in, then.
+Dialogue: 0,0:11:33.91,0:11:35.68,Default,Subaru,0,0,0,,Sorry to interfere!
+Dialogue: 0,0:11:35.68,0:11:37.32,Default,Rom,0,0,0,,By the way, boy,
+Dialogue: 0,0:11:37.32,0:11:39.74,Default,Rom,0,0,0,,you know where Felt went off to?
+Dialogue: 0,0:11:39.74,0:11:41.02,Default,Subaru,0,0,0,,You didn’t hear?
+Dialogue: 0,0:11:41.02,0:11:44.00,Default,Subaru,0,0,0,,Apparently, Reinhard took her away.
+Dialogue: 0,0:11:44.00,0:11:45.74,Default,Rom,0,0,0,,Reinhard…
+Dialogue: 0,0:11:46.33,0:11:50.79,Default,Rom,0,0,0,,It had to be an Astrea, eh?
+Dialogue: 0,0:11:51.23,0:11:52.59,Default,Subaru,0,0,0,,Something wrong?
+Dialogue: 0,0:11:52.59,0:11:55.15,Default,Rom,0,0,0,,Nah, just talkin’ to myself.
+Dialogue: 0,0:11:55.15,0:11:58.45,Default,Rom,0,0,0,,You try not to cause any more trouble, ya hear?
+Dialogue: 0,0:11:58.45,0:12:00.01,Default,Subaru,0,0,0,,S-Sure.
+Dialogue: 0,0:12:02.89,0:12:04.68,Default,Emilia,0,0,0,,I finally found you!
+Dialogue: 0,0:12:04.97,0:12:06.43,Default,Subaru,0,0,0,,Oh, Emili—
+Dialogue: 0,0:12:06.43,0:12:08.26,Default,Subaru,0,0,0,,Wait, wait, wait!
+Dialogue: 0,0:12:08.26,0:12:11.95,Default,Subaru,0,0,0,,You can’t just pick up \NEmilia-tan while I’m away!
+Dialogue: 0,0:12:11.95,0:12:14.87,Default,Al,0,0,0,,Seems your buddy’s got \Na screw loose, little lady.
+Dialogue: 0,0:12:14.87,0:12:18.03,Default,Al,0,0,0,,More worried about losing you \Nto another man than happy to see you.
+Dialogue: 0,0:12:18.03,0:12:21.40,Default,Al,0,0,0,,A man’s heart is so complex, \Nit’s a thrill to watch.
+Dialogue: 0,0:12:21.40,0:12:24.53,Default,Subaru,0,0,0,,You’ve got a pretty messed-up \Nfashion sense of your own!
+Dialogue: 0,0:12:24.86,0:12:27.35,Default,Al,0,0,0,,Now, that’s no way to talk to someone.
+Dialogue: 0,0:12:27.35,0:12:30.11,Default,Al,0,0,0,,As I’m a cool, good-natured man, I’ll overlook it.
+Dialogue: 0,0:12:30.11,0:12:32.68,Default,Al,0,0,0,,But some might lop off your head for that.
+Dialogue: 0,0:12:32.68,0:12:37.74,Default,Emilia,0,0,0,,Relax, Subaru. His outfit surprised me too.
+Dialogue: 0,0:12:37.74,0:12:39.25,Default,Al,0,0,0,,Yeah, well…
+Dialogue: 0,0:12:39.25,0:12:44.42,Default,Al,0,0,0,,I was surprised when she offered to help me \Nwhile I was looking for a lost child too.
+Dialogue: 0,0:12:44.42,0:12:46.74,Default,Subaru,0,0,0,,Emilia-tan, you’re too soft-hearted.
+Dialogue: 0,0:12:46.74,0:12:51.55,Default,Subaru,0,0,0,,Dressed like that, most people would think \Nhe’s trying to kidnap a child, not find one.
+Dialogue: 0,0:12:51.55,0:12:55.48,Default,Priscilla,0,0,0,,My, how diligent you are to wait \Nwhere you knew I would end up.
+Dialogue: 0,0:12:55.86,0:12:58.26,Default,Priscilla,0,0,0,,I commend your dedication, Al.
+Dialogue: 0,0:12:58.26,0:12:59.61,Default,Subaru,0,0,0,,You were the lost child?
+Dialogue: 0,0:13:04.40,0:13:08.27,Default,Subaru,0,0,0,,Well, it looks like we both found \Nwho we were looking for. See ya.
+Dialogue: 0,0:13:08.27,0:13:09.16,Default,Priscilla,0,0,0,,Wait.
+Dialogue: 0,0:13:09.55,0:13:12.21,Default,Priscilla,0,0,0,,What is in that bag?
+Dialogue: 0,0:13:12.21,0:13:13.71,Default,Subaru,0,0,0,,They’re appas.
+Dialogue: 0,0:13:13.71,0:13:14.90,Default,Subaru,0,0,0,,You’ve never seen one?
+Dialogue: 0,0:13:14.90,0:13:16.44,Default,Priscilla,0,0,0,,Don’t make me laugh.
+Dialogue: 0,0:13:16.44,0:13:18.17,Default,Priscilla,0,0,0,,Appas have white flesh.
+Dialogue: 0,0:13:18.50,0:13:21.04,Default,Subaru,0,0,0,,Well, yeah, the insides are white…
+Dialogue: 0,0:13:21.04,0:13:24.05,Default,Subaru,0,0,0,,W-Wait, so you’ve never \Nseen an unpeeled appa?
+Dialogue: 0,0:13:30.80,0:13:32.34,Default,Subaru,0,0,0,,For you.
+Dialogue: 0,0:13:32.34,0:13:35.81,Default,Subaru,0,0,0,,Don’t skip off after any bad guys again, okay?
+Dialogue: 0,0:13:37.05,0:13:37.77,Default,Emilia,0,0,0,,Subaru…
+Dialogue: 0,0:13:38.52,0:13:40.50,Default,Emilia,0,0,0,,That girl from before…
+Dialogue: 0,0:13:40.50,0:13:41.36,Default,Subaru,0,0,0,,Huh?
+Dialogue: 0,0:13:41.83,0:13:43.98,Default,Emilia,0,0,0,,Where did you meet that girl?
+Dialogue: 0,0:13:44.68,0:13:46.14,Default,Emilia,0,0,0,,And how?
+Dialogue: 0,0:13:46.14,0:13:48.63,Default,Subaru,0,0,0,,What’s this, Emilia-tan? Are you jealous?
+Dialogue: 0,0:13:48.63,0:13:52.36,Default,Subaru,0,0,0,,Are you actually getting jealous over me?
+Dialogue: 0,0:13:52.36,0:13:53.45,Default,Emilia,0,0,0,,Subaru…
+Dialogue: 0,0:13:55.41,0:13:59.58,Default,Subaru,0,0,0,,H-Huh? Emilia-tan, why the serious face?
+Dialogue: 0,0:14:00.18,0:14:03.55,Default,Emilia,0,0,0,,N-Nothing… If you don’t know, it’s fine.
+Dialogue: 0,0:14:03.55,0:14:04.55,Default,Emilia,0,0,0,,Forget it.
+Dialogue: 0,0:14:13.95,0:14:16.43,Default,Priscilla,0,0,0,,Oh! It really is an appa!
+Dialogue: 0,0:14:17.99,0:14:20.15,Default,Subaru,0,0,0,,Huh? I have to stay here tomorrow?
+Dialogue: 0,0:14:20.15,0:14:22.09,Default,Emilia,0,0,0,,Of course you do.
+Dialogue: 0,0:14:22.09,0:14:24.02,Default,Emilia,0,0,0,,That was our agreement all along.
+Dialogue: 0,0:14:24.02,0:14:27.82,Default,Subaru,0,0,0,,Yeah, but we never reached Reinhard, right?
+Dialogue: 0,0:14:27.82,0:14:30.29,Default,Subaru,0,0,0,,So if we go to the castle \Ntomorrow, we might see him…
+Dialogue: 0,0:14:30.29,0:14:33.11,Default,Emilia,0,0,0,,I’ll be sure to ask about Felt.
+Dialogue: 0,0:14:33.11,0:14:35.01,Default,Subaru,0,0,0,,But I should go in person to—
+Dialogue: 0,0:14:35.01,0:14:37.41,Default,Emilia,0,0,0,,This is exactly why I can’t take you with me.
+Dialogue: 0,0:14:37.41,0:14:41.27,Default,Emilia,0,0,0,,If I do, you’ll push yourself too hard again.
+Dialogue: 0,0:14:41.27,0:14:43.54,Default,Emilia,0,0,0,,I don’t want to let you do that. Understand?
+Dialogue: 0,0:14:43.54,0:14:46.20,Default,Subaru,0,0,0,,You’re the one who doesn’t understand…
+Dialogue: 0,0:14:46.20,0:14:49.55,Default,Subaru,0,0,0,,If that’s what it takes to help you, so be it!
+Dialogue: 0,0:14:49.55,0:14:51.57,Default,Subaru,0,0,0,,I {\i1}want{\i0} to push myself!
+Dialogue: 0,0:14:53.77,0:14:55.53,Default,Emilia,0,0,0,,Absolutely not.
+Dialogue: 0,0:14:55.53,0:14:57.10,Default,Emilia,0,0,0,,Until your body is fully healed,
+Dialogue: 0,0:14:57.10,0:14:59.60,Default,Emilia,0,0,0,,no using magic or pushing yourself!
+Dialogue: 0,0:14:59.60,0:15:01.35,Default,Emilia,0,0,0,,Promise me, Subaru.
+Dialogue: 0,0:15:03.03,0:15:05.44,Default,Subaru,0,0,0,,All right. I promise.
+Dialogue: 0,0:15:05.44,0:15:07.37,Default,Subaru,0,0,0,,I won’t use magic.
+Dialogue: 0,0:15:07.95,0:15:10.03,Default,Subaru,0,0,0,,So let me go with you!
+Dialogue: 0,0:15:10.36,0:15:12.53,Default,Emilia,0,0,0,,I can’t bring an outsider into this.
+Dialogue: 0,0:15:12.53,0:15:17.12,Default,Emilia,0,0,0,,So please wait here with Rem, all right?
+Dialogue: 0,0:15:24.48,0:15:26.55,Default,Emilia,0,0,0,,Please, Subaru…
+Dialogue: 0,0:15:26.55,0:15:28.76,Default,Emilia,0,0,0,,Give me reason to trust you.
+Dialogue: 0,0:15:33.51,0:15:37.89,Default,Subaru,0,0,0,,{\i1}I know there are those in the capital \Nwho consider Emilia an enemy.{\i0}
+Dialogue: 0,0:15:38.81,0:15:41.69,Default,Subaru,0,0,0,,{\i1}That’s why I have to stay close to her.{\i0}
+Dialogue: 0,0:15:42.91,0:15:44.35,Default,Rem,0,0,0,,What’s the matter?
+Dialogue: 0,0:15:45.51,0:15:47.04,Default,Subaru,0,0,0,,I’m going to help Emilia.
+Dialogue: 0,0:15:47.75,0:15:49.57,Default,Subaru,0,0,0,,And to do that…
+Dialogue: 0,0:15:51.03,0:15:52.99,Default,Subaru,0,0,0,,{\i1}Stare…{\i0}
+Dialogue: 0,0:15:52.99,0:15:55.24,Default,Rem,0,0,0,,Wh-What is it, {*}Subaru{*Subaru-kun}?
+Dialogue: 0,0:15:55.24,0:15:58.62,Default,Rem,0,0,0,,When you stare at me so intensely, \Nit makes me uncomfortable.
+Dialogue: 0,0:15:58.62,0:15:59.83,Default,Subaru,0,0,0,,{\i1}Stare…{\i0}
+Dialogue: 0,0:16:07.30,0:16:08.98,Default,Rem,0,0,0,,It’s at the castle.
+Dialogue: 0,0:16:08.98,0:16:11.21,Default,Rem,0,0,0,,I would imagine security will be very heavy.
+Dialogue: 0,0:16:11.21,0:16:13.22,Default,Subaru,0,0,0,,Security isn’t the problem.
+Dialogue: 0,0:16:13.72,0:16:16.80,Default,Subaru,0,0,0,,I can’t stand not being involved \Nin Emilia’s important affairs.
+Dialogue: 0,0:16:16.80,0:16:18.20,Default,Rem,0,0,0,,{*}Subaru{*Subaru-kun}…
+Dialogue: 0,0:16:18.20,0:16:21.60,Default,Subaru,0,0,0,,I’m only of any use when something happens.
+Dialogue: 0,0:16:22.10,0:16:25.44,Default,Subaru,0,0,0,,So I want to be with her when \Nimportant things are going on!
+Dialogue: 0,0:16:28.47,0:16:33.82,Default,Rem,0,0,0,,Now, I shall set about preparing \Na new appa recipe I just thought up.
+Dialogue: 0,0:16:34.15,0:16:36.67,Default,Rem,0,0,0,,It will require intense concentration,
+Dialogue: 0,0:16:36.67,0:16:39.08,Default,Rem,0,0,0,,so if one were to leave his room,
+Dialogue: 0,0:16:39.08,0:16:41.45,Default,Rem,0,0,0,,I likely would not notice.
+Dialogue: 0,0:16:43.61,0:16:46.78,Default,Subaru,0,0,0,,{\i1}I’m such a scumbag for relying \Non Rem all the time…{\i0}
+Dialogue: 0,0:16:51.20,0:16:54.80,Default,Subaru,0,0,0,,But the real problem is how \NI’m gonna get into the castle.
+Dialogue: 0,0:16:55.93,0:16:58.41,Default,Subaru,0,0,0,,I guess times like this call for {\i1}that{\i0}…
+Dialogue: 0,0:16:58.41,0:16:59.71,Default,Subaru,0,0,0,,Hitchhiking!
+Dialogue: 0,0:17:03.91,0:17:06.99,Default,Al,0,0,0,,You sure are lucky. \NBe grateful that the stars aligned.
+Dialogue: 0,0:17:06.99,0:17:09.52,Default,Al,0,0,0,,It just so happens we were \Non our way to the castle too.
+Dialogue: 0,0:17:09.94,0:17:12.73,Default,Subaru,0,0,0,,The castle? What for?
+Dialogue: 0,0:17:12.73,0:17:16.32,Default,Priscilla,0,0,0,,There is only one reason \Nto head to the castle today.
+Dialogue: 0,0:17:17.23,0:17:19.43,Default,Al,0,0,0,,Oh, you didn’t know?
+Dialogue: 0,0:17:19.43,0:17:21.08,Default,Al,0,0,0,,This young lady here
+Dialogue: 0,0:17:21.65,0:17:25.14,Default,Al,0,0,0,,is one of the candidates \Nto succeed the throne of Lugunica,
+Dialogue: 0,0:17:25.14,0:17:27.54,Default,Al,0,0,0,,{*}Lady Priscilla Barielle{*Priscilla Barielle-sama} herself.
+Dialogue: 0,0:17:27.54,0:17:30.78,Default,Subaru,0,0,0,,For real? Then why did you pick me up?
+Dialogue: 0,0:17:30.78,0:17:33.38,Default,Priscilla,0,0,0,,For no other reason than it seemed amusing.
+Dialogue: 0,0:17:33.89,0:17:35.85,Default,Priscilla,0,0,0,,A mere lark.
+Dialogue: 0,0:17:35.85,0:17:40.10,Default,Priscilla,0,0,0,,Taking you to the castle \Nwill make things interesting.
+Dialogue: 0,0:17:40.10,0:17:41.92,Default,Subaru,0,0,0,,Interesting?
+Dialogue: 0,0:17:41.92,0:17:45.95,Default,Priscilla,0,0,0,,Everything in this world \Nis made for my convenience,
+Dialogue: 0,0:17:45.95,0:17:51.06,Default,Priscilla,0,0,0,,so it is a given that all \Nthings work in my favor.
+Dialogue: 0,0:17:51.58,0:17:56.03,Default,Priscilla,0,0,0,,It is only a matter of choosing \Nwhether something amuses me or not.
+Dialogue: 0,0:17:57.23,0:18:01.27,Default,Priscilla,0,0,0,,However, if I had to name \Na reason other than amusement…
+Dialogue: 0,0:18:04.50,0:18:07.04,Default,Marcos,0,0,0,,Your appa handler?
+Dialogue: 0,0:18:07.04,0:18:11.59,Default,Priscilla,0,0,0,,Indeed. He is something of a wretched clown,
+Dialogue: 0,0:18:11.59,0:18:15.46,Default,Priscilla,0,0,0,,whose sole priority is to bring me \Nbittersweet red appas.
+Dialogue: 0,0:18:19.55,0:18:21.72,Default,Marcos,0,0,0,,Everyone is waiting inside.
+Dialogue: 0,0:18:21.72,0:18:22.85,Default,Marcos,0,0,0,,Make haste, please.
+Dialogue: 0,0:18:22.85,0:18:26.56,Default,Priscilla,0,0,0,,As their superior, it is my privilege \Nto keep the masses waiting.
+Dialogue: 0,0:18:43.83,0:18:45.37,Default,Emilia,0,0,0,,Subaru?
+Dialogue: 0,0:18:46.11,0:18:49.25,Default,Subaru,0,0,0,,Um… Emilia, I…
+Dialogue: 0,0:18:50.51,0:18:54.63,Default,Priscilla,0,0,0,,Is there a reason you stare \Nat my manservant, half-wit?
+Dialogue: 0,0:18:54.63,0:18:57.53,Default,Subaru,0,0,0,,Get off! You’ll give Emilia-tan the wrong idea!
+Dialogue: 0,0:18:57.53,0:19:00.09,Default,Roswaal,0,0,0,,My, how nice to see you, {*}Lady Priscilla{*Priscilla-sama}!
+Dialogue: 0,0:19:00.09,0:19:03.60,Default,Roswaal,0,0,0,,Do forgive my servant for troubling you so.
+Dialogue: 0,0:19:08.80,0:19:11.14,Default,Emilia,0,0,0,,Why are you here, Subaru?
+Dialogue: 0,0:19:11.57,0:19:15.15,Default,Emilia,0,0,0,,Didn’t I tell you to be good and wait for me?
+Dialogue: 0,0:19:15.71,0:19:17.28,Default,Emilia,0,0,0,,Don’t you remember?
+Dialogue: 0,0:19:18.42,0:19:21.99,Default,Marcos,0,0,0,,The Council of Wise Men will now enter.
+Dialogue: 0,0:19:27.70,0:19:29.68,Default,Subaru,0,0,0,,The Wise Men…
+Dialogue: 0,0:19:29.68,0:19:34.13,Default,Subaru,0,0,0,,They’re the people managing \Nthe country in place of the king, right?
+Dialogue: 0,0:19:34.13,0:19:37.05,Default,Al,0,0,0,,Hey. That’s where we’re supposed to stand.
+Dialogue: 0,0:19:37.05,0:19:38.46,Default,Subaru,0,0,0,,I can stand there too?
+Dialogue: 0,0:19:38.46,0:19:40.68,Default,Roswaal,0,0,0,,Well, now…
+Dialogue: 0,0:19:40.68,0:19:43.47,Default,Roswaal,0,0,0,,It sounds entertaining, \Nso you may accompany him.
+Dialogue: 0,0:19:43.47,0:19:45.07,Default,Emilia,0,0,0,,Wait, Roswaal!
+Dialogue: 0,0:19:45.07,0:19:47.18,Default,Emilia,0,0,0,,If Subaru is allowed to stay, he’ll—
+Dialogue: 0,0:19:47.18,0:19:50.37,Default,Roswaal,0,0,0,,{*}Lady Emilia{*Emilia-sama}, the conference is beginning.
+Dialogue: 0,0:19:50.37,0:19:51.27,Default,Roswaal,0,0,0,,To the center.
+Dialogue: 0,0:19:58.86,0:20:01.61,Default,Emilia,0,0,0,,You’ll explain this to me later!
+Dialogue: 0,0:20:03.91,0:20:07.41,Default,Subaru,0,0,0,,Then, those are the participants \Nin the royal selection.
+Dialogue: 0,0:20:07.74,0:20:10.62,Default,Subaru,0,0,0,,The candidates for the future ruler?
+Dialogue: 0,0:20:10.62,0:20:12.54,Default,Reinhard,0,0,0,,You came after all, Subaru.
+Dialogue: 0,0:20:13.56,0:20:16.07,Default,Reinhard,0,0,0,,When I heard {*}Lady Emilia{*Emilia-sama} would be here,
+Dialogue: 0,0:20:16.07,0:20:18.29,Default,Reinhard,0,0,0,,I suspected you’d be here, as well.
+Dialogue: 0,0:20:18.29,0:20:20.73,Default,Subaru,0,0,0,,Reinhard, I’ve been looking for you!
+Dialogue: 0,0:20:20.73,0:20:22.17,Default,Felix,0,0,0,,Hiya, {*}Subaru{*Subaru-kyun}!
+Dialogue: 0,0:20:22.17,0:20:23.73,Default,Subaru,0,0,0,,You…
+Dialogue: 0,0:20:23.73,0:20:26.22,Default,Reinhard,0,0,0,,Oh, Subaru, you know him?
+Dialogue: 0,0:20:26.22,0:20:27.51,Default,Subaru,0,0,0,,Huh? “Him”?
+Dialogue: 0,0:20:27.51,0:20:31.33,Default,Reinhard,0,0,0,,Yes. He is a knight, Felix Argyle.
+Dialogue: 0,0:20:31.33,0:20:32.90,Default,Reinhard,0,0,0,,Despite appearances, he is male.
+Dialogue: 0,0:20:33.21,0:20:37.71,Default,Subaru,0,0,0,,If you’re a guy, what’s the point \Nin having those looks and even cat ears?
+Dialogue: 0,0:20:37.71,0:20:39.42,Default,Felix,0,0,0,,I don’t know what to say.
+Dialogue: 0,0:20:39.42,0:20:42.79,Default,Felix,0,0,0,,You’re the one who made \Nthe wrong assumption, {*}Subaru{*Subaru-kyun!}
+Dialogue: 0,0:20:49.82,0:20:51.67,Default,Reinhard,0,0,0,,Subaru, what’s the matter?
+Dialogue: 0,0:20:51.67,0:20:56.56,Default,Subaru,0,0,0,,Where I’m from, this is the expression \Nyou make when facing a romantic rival!
+Dialogue: 0,0:20:57.36,0:20:59.11,Default,Marcos,0,0,0,,Now, if I may be so forward,
+Dialogue: 0,0:20:59.11,0:21:02.01,Default,Marcos,0,0,0,,I, Marcos, leader of the Royal Guard,
+Dialogue: 0,0:21:02.01,0:21:04.38,Default,Marcos,0,0,0,,will direct today’s proceedings.
+Dialogue: 0,0:21:05.58,0:21:07.95,Default,Marcos,0,0,0,,It all happened about half a year ago,
+Dialogue: 0,0:21:07.95,0:21:10.91,Default,Marcos,0,0,0,,when members of the royal family, \Nstarting with the king,
+Dialogue: 0,0:21:10.91,0:21:12.76,Default,Marcos,0,0,0,,passed away, one by one, causing—
+Dialogue: 0,0:21:12.76,0:21:13.67,Default,Anastasia,0,0,0,,Listen…
+Dialogue: 0,0:21:13.67,0:21:19.44,Default,Anastasia,0,0,0,,I get that you wanna talk up a good \Nshow here, but I’m busy, you know.
+Dialogue: 0,0:21:19.75,0:21:23.53,Default,Anastasia,0,0,0,,As we say in Kararagi, “Time is money.”
+Dialogue: 0,0:21:23.53,0:21:26.34,Default,Subaru,0,0,0,,Wait, a Kansai dialect? Are you kidding me?
+Dialogue: 0,0:21:23.79,0:21:26.34,Default,Anastasia,0,0,0,,{\an8}If you’re just repeating \Nwhat we already know,
+Dialogue: 0,0:21:26.34,0:21:30.28,Default,Al,0,0,0,,Evidently, everyone out \Nwest in Kararagi talks like that.
+Dialogue: 0,0:21:26.34,0:21:29.73,Default,Anastasia,0,0,0,,{\an8}then why did y’all even gather us?
+Dialogue: 0,0:21:30.28,0:21:31.61,Default,Crusch,0,0,0,,I agree.
+Dialogue: 0,0:21:31.61,0:21:35.07,Default,Marcos,0,0,0,,{*}Lady Crusch{*Crusch-sama}, should the Karsten \Nfamily head say something like that?
+Dialogue: 0,0:21:35.07,0:21:38.18,Default,Crusch,0,0,0,,Observing formality is important,
+Dialogue: 0,0:21:38.18,0:21:40.50,Default,Crusch,0,0,0,,but it is also a fact that our time is limited.
+Dialogue: 0,0:21:40.91,0:21:43.96,Default,Crusch,0,0,0,,It would be wise to inform \Nus why we are here at once.
+Dialogue: 0,0:21:44.94,0:21:47.92,Default,Crusch,0,0,0,,Naturally, I do have a general idea.
+Dialogue: 0,0:21:47.92,0:21:51.39,Default,Miklotov,0,0,0,,You already know the purpose of this meeting?
+Dialogue: 0,0:21:51.39,0:21:53.97,Default,Crusch,0,0,0,,Yes, Lord Miklotov.
+Dialogue: 0,0:21:53.97,0:21:55.49,Default,Crusch,0,0,0,,For a drinking party, correct?
+Dialogue: 0,0:21:55.49,0:21:57.86,Default,Crusch,0,0,0,,One day, we will face each other as rivals.
+Dialogue: 0,0:21:57.86,0:22:00.85,Default,Crusch,0,0,0,,But by sharing the same table and drinks,
+Dialogue: 0,0:22:00.85,0:22:03.15,Default,Crusch,0,0,0,,we will come to better know one another.
+Dialogue: 0,0:22:04.35,0:22:06.99,Default,Miklotov,0,0,0,,No, that is not correct.
+Dialogue: 0,0:22:08.03,0:22:10.74,Default,Crusch,0,0,0,,Ferris, this isn’t what you told me.
+Dialogue: 0,0:22:10.74,0:22:12.40,Default,Felix,0,0,0,,Oh, come on…
+Dialogue: 0,0:22:12.40,0:22:17.00,Default,Felix,0,0,0,,All I said was, “Maybe it’ll be a drinking party.”
+Dialogue: 0,0:22:17.00,0:22:19.58,Default,Crusch,0,0,0,,I see. I jumped to conclusions.
+Dialogue: 0,0:22:19.93,0:22:23.07,Default,Crusch,0,0,0,,Forgive me. Allow me to retract what I just said.
+Dialogue: 0,0:22:23.07,0:22:24.53,Default,Anastasia,0,0,0,,Hey, now!
+Dialogue: 0,0:22:24.53,0:22:27.71,Default,Anastasia,0,0,0,,Even if she backs down, \Nmy opinion isn’t gonna change.
+Dialogue: 0,0:22:27.71,0:22:30.52,Default,Anastasia,0,0,0,,No need to explain the royal selection now.
+Dialogue: 0,0:22:30.52,0:22:32.16,Default,Anastasia,0,0,0,,We already know.
+Dialogue: 0,0:22:32.16,0:22:32.85,Default,Anastasia,0,0,0,,Right?
+Dialogue: 0,0:22:33.59,0:22:35.47,Default,Emilia,0,0,0,,I think we should hear the—
+Dialogue: 0,0:22:35.47,0:22:38.98,Default,Anastasia,0,0,0,,Sorry, but I wasn’t askin’ your opinion.
+Dialogue: 0,0:22:38.98,0:22:40.36,Default,Subaru,0,0,0,,Why, you—
+Dialogue: 0,0:22:40.36,0:22:42.02,Default,Al,0,0,0,,Hey!
+Dialogue: 0,0:22:42.02,0:22:45.86,Default,Al,0,0,0,,I don’t know what’s up with the selection, \Nso I’d kinda like to hear the rest.
+Dialogue: 0,0:22:46.15,0:22:50.95,Default,Miklotov,0,0,0,,{*}Lady Priscilla{*Priscilla-sama}, I’m told this man is your knight.
+Dialogue: 0,0:22:51.36,0:22:53.32,Default,Miklotov,0,0,0,,Have you explained the selection to him?
+Dialogue: 0,0:22:53.32,0:22:58.04,Default,Priscilla,0,0,0,,Either way, you men will prattle on about it, yes?
+Dialogue: 0,0:22:58.04,0:22:59.29,Default,Priscilla,0,0,0,,Continue, Marcos.
+Dialogue: 0,0:23:00.41,0:23:01.67,Default,Marcos,0,0,0,,Then…
+Dialogue: 0,0:23:02.33,0:23:06.13,Default,Marcos,0,0,0,,We’ve gathered you, who are qualified \Nto be the Dragon’s priestess,
+Dialogue: 0,0:23:06.68,0:23:10.79,Default,Marcos,0,0,0,,because a new prophecy has been \Nengraved in the Dragon Stone.
+Dialogue: 0,0:23:10.79,0:23:14.71,Default,Marcos,0,0,0,,It says, “From the five capable \Nof becoming the nation’s new leader,
+Dialogue: 0,0:23:14.71,0:23:19.10,Default,Marcos,0,0,0,,choose one priestess to enter \Ninto a covenant with the Dragon.”
+Dialogue: 0,0:23:19.71,0:23:20.56,Default,Subaru,0,0,0,,Five?
+Dialogue: 0,0:23:20.56,0:23:22.06,Default,Reinhard,0,0,0,,Yes, five.
+Dialogue: 0,0:23:22.64,0:23:25.90,Default,Reinhard,0,0,0,,Currently, there are only four candidates.
+Dialogue: 0,0:23:25.90,0:23:28.76,Default,Reinhard,0,0,0,,The royal selection hadn’t even begun.
+Dialogue: 0,0:23:30.12,0:23:31.28,Default,Reinhard,0,0,0,,But today,
+Dialogue: 0,0:23:31.87,0:23:33.74,Default,Reinhard,0,0,0,,history is set in motion.
+Dialogue: 0,0:23:34.36,0:23:37.58,Default,Marcos,0,0,0,,Knight Reinhard van Astrea, come forward.
+Dialogue: 0,0:23:37.58,0:23:38.40,Default,Reinhard,0,0,0,,Yes, sir!
+Dialogue: 0,0:23:43.21,0:23:45.91,Default,Reinhard,0,0,0,,Honored members of the Council of Wise Men,
+Dialogue: 0,0:23:45.91,0:23:49.63,Default,Reinhard,0,0,0,,I, Reinhard van Astrea, of the Royal Guard,
+Dialogue: 0,0:23:49.63,0:23:52.51,Default,Reinhard,0,0,0,,would like to announce my mission’s completion.
+Dialogue: 0,0:23:52.98,0:23:57.51,Default,Reinhard,0,0,0,,The Dragon’s priestess, the fifth \Nand final candidate for the throne,
+Dialogue: 0,0:23:58.65,0:24:00.73,Default,Reinhard,0,0,0,,has been located.
+Dialogue: 0,0:24:12.02,0:24:14.20,Default,Reinhard,0,0,0,,The one I, myself, revere as queen.
+Dialogue: 0,0:24:16.20,0:24:16.91,Default,Reinhard,0,0,0,,Her name…
+Dialogue: 0,0:24:18.18,0:24:20.04,Default,Reinhard,0,0,0,,is {*}Lady Felt{*Felt-sama}.
+Dialogue: 0,0:24:21.87,0:24:24.87,Signs,Title,0,0,0,,{\fscy100\fscx100\fnAdobe Caslon Pro Bold\blur0.4\pos(954.67,335.87)}{\c&H89D3FF&\i0\fax0\fs292.5}Re{\i0\fax0\fs247.5\c&HFDFDFD&}turn{\fs193.5\i1\fax0.3\c&HFDFDFD&}to the  {\i0\fax0\fs247.5\c&HFDFDFD&}Capital
+
