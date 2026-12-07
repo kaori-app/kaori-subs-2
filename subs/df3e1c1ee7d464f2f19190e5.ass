@@ -1,0 +1,599 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,65,1
+Style: Signs,Arial,102,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,23,23,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.59,0:00:13.43,Default,Reinhard,0,0,0,,{*}Lady Felt{*Felt-sama}, thank you for gracing us \Nwith your presence.
+Dialogue: 0,0:00:14.57,0:00:16.08,Default,Felt,0,0,0,,Reinhard…
+Dialogue: 0,0:00:22.88,0:00:23.91,Default,Felt,0,0,0,,You bastard!
+Dialogue: 0,0:00:23.91,0:00:27.57,Default,Felt,0,0,0,,You dragged me here with no explanation! \NWhat even is all this?!
+Dialogue: 0,0:00:27.57,0:00:29.74,Default,Reinhard,0,0,0,,You surprised me.
+Dialogue: 0,0:00:29.74,0:00:31.82,Default,Reinhard,0,0,0,,What’s brought on such behavior?
+Dialogue: 0,0:00:31.82,0:00:34.99,Default,Felt,0,0,0,,Don’t block my kick and ask that \Nlike nothing's happened!
+Dialogue: 0,0:00:34.99,0:00:37.33,Default,Felt,0,0,0,,I’ve had just about all I can take!
+Dialogue: 0,0:00:37.33,0:00:40.03,Default,Reinhard,0,0,0,,Is the dress not to your liking?
+Dialogue: 0,0:00:40.03,0:00:41.72,Default,Reinhard,0,0,0,,It looks lovely on you.
+Dialogue: 0,0:00:41.72,0:00:44.54,Default,Felt,0,0,0,,I’m not talking about the dress, \Nand I’m not embarrassed!
+Dialogue: 0,0:00:44.79,0:00:47.05,Default,Emilia,0,0,0,,That’s the girl from…
+Dialogue: 0,0:00:47.05,0:00:50.80,Default,Subaru,0,0,0,,I guess it isn’t that easy \Nto change someone at their core…
+Dialogue: 0,0:00:50.80,0:00:52.21,Default,Subaru,0,0,0,,including me as well.
+Dialogue: 0,0:00:53.17,0:00:55.68,Default,Felt,0,0,0,,What the hell are you doing here?
+Dialogue: 0,0:00:55.68,0:00:57.52,Default,Subaru,0,0,0,,Hey! It’s been a while.
+Dialogue: 0,0:00:57.52,0:00:58.31,Default,Subaru,0,0,0,,How have you be—
+Dialogue: 0,0:00:58.31,0:00:59.56,Default,Subaru,0,0,0,,Randaba!
+Dialogue: 0,0:01:00.14,0:01:02.83,Default,Felt,0,0,0,,Looks like the hole in your gut \Nisn’t bothering you anymore.
+Dialogue: 0,0:01:02.83,0:01:04.85,Default,Subaru,0,0,0,,If you were worried about that, try showing it!
+Dialogue: 0,0:01:05.20,0:01:08.78,Default,Marcos,0,0,0,,{*}Lady Felt{*Felt-sama}, if you have finished \Nrekindling old friendships,
+Dialogue: 0,0:01:08.78,0:01:10.40,Default,Marcos,0,0,0,,please step over here.
+Dialogue: 0,0:01:12.11,0:01:14.99,Default,Felt,0,0,0,,So, what is it you want me to do?
+Dialogue: 0,0:01:14.99,0:01:18.48,Default,Reinhard,0,0,0,,I would like to say, “To act more like a lady,”
+Dialogue: 0,0:01:18.48,0:01:19.71,Default,Reinhard,0,0,0,,but this comes first.
+Dialogue: 0,0:01:30.99,0:01:32.00,Default,Reinhard,0,0,0,,As you can see,
+Dialogue: 0,0:01:32.31,0:01:36.37,Default,Reinhard,0,0,0,,the Dragon Gem has recognized \N{*}Lady Felt{*Felt-sama} as a priestess.
+Dialogue: 0,0:01:36.37,0:01:38.64,Default,Reinhard,0,0,0,,With her participation approved,
+Dialogue: 0,0:01:38.64,0:01:43.01,Default,Reinhard,0,0,0,,I believe it is time to begin \Nthe royal selection in earnest.
+Dialogue: 0,0:01:47.54,0:01:50.03,Default,Rickert,0,0,0,,Even if the Dragon Stone has recognized her,
+Dialogue: 0,0:01:50.03,0:01:52.99,Default,Rickert,0,0,0,,isn’t her selection a bit problematic?
+Dialogue: 0,0:01:52.99,0:01:55.28,Default,Marcos,0,0,0,,You believe we, the Royal Guard, \Nhave made an error?
+Dialogue: 0,0:01:58.64,0:02:01.39,Default,Subaru,0,0,0,,The atmosphere’s getting kind of dicey.
+Dialogue: 0,0:02:01.39,0:02:04.13,Default,Al,0,0,0,,Yeah, but it doesn’t bother me.
+Dialogue: 0,0:02:04.13,0:02:06.94,Default,Felix,0,0,0,,It’s {\i1}nyo{\i0} big deal to me either.
+Dialogue: 0,0:02:06.94,0:02:11.96,Default,Felix,0,0,0,,After all, I’ve already pledged my \Nloyalty in its entirety to one lady!
+Dialogue: 0,0:02:12.37,0:02:14.42,Default,Julius,0,0,0,,I feel the same.
+Dialogue: 0,0:02:14.78,0:02:17.88,Default,Julius,0,0,0,,My sword already belongs to {*}Lady Anastasia{*Anastasia-sama}.
+Dialogue: 0,0:02:20.08,0:02:24.56,Default,Subaru,0,0,0,,{\i1}Well, my feelings for Emilia \Nwon’t come in second to anyone!{\i0}
+Dialogue: 0,0:02:24.56,0:02:28.53,Default,Guy1,0,0,0,,She doesn’t have the self-awareness \Nto become a ruler.
+Dialogue: 0,0:02:25.73,0:02:28.53,Default,Guy2,0,0,0,,{\an8}You can dress her up, \Nbut you can’t give her grace.
+Dialogue: 0,0:02:28.53,0:02:30.02,Default,Guy2,0,0,0,,She’s uneducated as well.
+Dialogue: 0,0:02:30.35,0:02:31.79,Default,Miklotov,0,0,0,,Silence.
+Dialogue: 0,0:02:33.49,0:02:35.07,Default,Miklotov,0,0,0,,Knight Reinhard,
+Dialogue: 0,0:02:35.56,0:02:41.12,Default,Miklotov,0,0,0,,would you begin by explaining to us \Nwhat led you to her discovery?
+Dialogue: 0,0:02:42.93,0:02:47.87,Default,Reinhard,0,0,0,,I took custody of {*}Lady Felt{*Felt-sama} in the slums, \Nabout one month ago.
+Dialogue: 0,0:02:48.11,0:02:50.37,Default,Rickert,0,0,0,,She’s a gutter rat from the slums?!
+Dialogue: 0,0:02:52.37,0:02:54.19,Default,Felt,0,0,0,,Well, sorry for being a gutter rat!
+Dialogue: 0,0:02:54.19,0:02:56.34,Default,Felt,0,0,0,,You were the ones who \Ndragged me here against my will!
+Dialogue: 0,0:02:56.66,0:03:00.96,Default,Priscilla,0,0,0,,All of this long-winded blather \Ncould not be more tedious.
+Dialogue: 0,0:03:00.96,0:03:03.58,Default,Priscilla,0,0,0,,Of course, I suppose you lived as a gutter rat
+Dialogue: 0,0:03:03.58,0:03:06.68,Default,Priscilla,0,0,0,,because you could only \Nmanage shallow conversation.
+Dialogue: 0,0:03:06.92,0:03:09.39,Default,Felt,0,0,0,,Oh? If you want a fight, you’ve got one.
+Dialogue: 0,0:03:09.73,0:03:10.97,Default,Priscilla,0,0,0,,What insolence.
+Dialogue: 0,0:03:10.97,0:03:13.52,Default,Priscilla,0,0,0,,Who do you think I am?
+Dialogue: 0,0:03:13.52,0:03:15.54,Default,Al,0,0,0,,Princess, that isn’t…
+Dialogue: 0,0:03:17.78,0:03:20.07,Default,Reinhard,0,0,0,,Many pardons, {*}Lady Priscilla{*Priscilla-sama}.
+Dialogue: 0,0:03:20.07,0:03:22.70,Default,Emilia,0,0,0,,What are you thinking, \Nin a hallowed place like this?
+Dialogue: 0,0:03:23.19,0:03:28.12,Default,Priscilla,0,0,0,,I was only trying to teach \Nan untrained little bitch her place.
+Dialogue: 0,0:03:28.12,0:03:29.87,Default,Emilia,0,0,0,,You won’t even apologize?
+Dialogue: 0,0:03:29.87,0:03:35.63,Default,Priscilla,0,0,0,,Then, will you also apologize for being born?
+Dialogue: 0,0:03:36.00,0:03:38.08,Default,Priscilla,0,0,0,,You silver-haired half-elf.
+Dialogue: 0,0:03:38.08,0:03:41.18,Default,Emilia,0,0,0,,I have no connection to the Witch…
+Dialogue: 0,0:03:42.11,0:03:44.65,Default,Al,0,0,0,,Princess, could you drop it now?
+Dialogue: 0,0:03:44.65,0:03:47.39,Default,Al,0,0,0,,I’ll be the one to suffer if you \Nmake too many enemies, seriously.
+Dialogue: 0,0:03:48.56,0:03:51.62,Default,Miklotov,0,0,0,,Are all of you finished?
+Dialogue: 0,0:03:51.62,0:03:55.06,Default,Marcos,0,0,0,,Then, royal selection candidates, \Nplease come forth.
+Dialogue: 0,0:03:56.03,0:03:59.35,Default,Marcos,0,0,0,,{*}Lady Priscilla Barielle{*Priscilla Barielle-sama} \Nand her attendant, Al.
+Dialogue: 0,0:03:59.35,0:04:01.41,Default,Priscilla,0,0,0,,This selection is pointless.
+Dialogue: 0,0:04:01.41,0:04:04.32,Default,Priscilla,0,0,0,,I am the one fit to rule this nation!
+Dialogue: 0,0:04:04.68,0:04:08.54,Default,Priscilla,0,0,0,,All you must do is grovel \Nat my feet and serve me.
+Dialogue: 0,0:04:09.24,0:04:12.35,Default,Marcos,0,0,0,,The head of House Karsten, \N{*}Lady Crusch Karsten{*Crusch Karsten-sama},
+Dialogue: 0,0:04:12.35,0:04:15.76,Default,Marcos,0,0,0,,and her attendant, \Nthe knight Felix Argyle.
+Dialogue: 0,0:04:16.32,0:04:18.89,Default,Crusch,0,0,0,,Should I become the new ruler,
+Dialogue: 0,0:04:18.89,0:04:21.51,Default,Crusch,0,0,0,,I will make the dragon forget \Nthe covenant it demanded.
+Dialogue: 0,0:04:22.05,0:04:24.86,Default,Crusch,0,0,0,,The Dragon Kingdom of Lugunica \Nbelongs not to the Dragon,
+Dialogue: 0,0:04:24.86,0:04:26.47,Default,Crusch,0,0,0,,but to us, the people.
+Dialogue: 0,0:04:26.92,0:04:29.70,Default,Marcos,0,0,0,,{*}Lady Anastasia Hoshin{*Anastasia Hoshin-sama}, \Nof the Hoshin Company,
+Dialogue: 0,0:04:29.70,0:04:33.35,Default,Marcos,0,0,0,,and her attendant, \Nthe knight Julius Juukulius.
+Dialogue: 0,0:04:34.19,0:04:37.15,Default,Anastasia,0,0,0,,I’m a greedy gal, so I want \Nanything and everything.
+Dialogue: 0,0:04:37.15,0:04:39.73,Default,Anastasia,0,0,0,,No amount of commercial \Nsuccess can satisfy me.
+Dialogue: 0,0:04:40.11,0:04:42.62,Default,Anastasia,0,0,0,,I want my very own nation!
+Dialogue: 0,0:04:43.43,0:04:46.30,Default,Marcos,0,0,0,,{*}Lady Emilia{*Emilia-sama} and the man endorsing her,
+Dialogue: 0,0:04:46.30,0:04:48.78,Default,Marcos,0,0,0,,Margrave Roswaal L. Mathers.
+Dialogue: 0,0:04:49.17,0:04:51.22,Default,Emilia,0,0,0,,I have but one wish.
+Dialogue: 0,0:04:51.22,0:04:53.48,Default,Emilia,0,0,0,,For all to be equal.
+Dialogue: 0,0:04:53.48,0:04:56.72,Default,Emilia,0,0,0,,I desire to create a nation \Nwhere all citizens are equal!
+Dialogue: 0,0:04:58.27,0:05:02.87,Default,Roswaal,0,0,0,,Still, after the introduction \Nof all those knightly attendants,
+Dialogue: 0,0:05:02.87,0:05:06.80,Default,Roswaal,0,0,0,,I feel terribly out of place here!
+Dialogue: 0,0:05:07.04,0:05:09.57,Default,Marcos,0,0,0,,Finally, {*}Lady Felt{*Felt-sama} and her attendant,
+Dialogue: 0,0:05:09.57,0:05:11.67,Default,Marcos,0,0,0,,the knight Reinhard van Astrea.
+Dialogue: 0,0:05:11.67,0:05:14.15,Default,Felt,0,0,0,,Hang on! Don’t get the wrong idea!
+Dialogue: 0,0:05:14.15,0:05:17.61,Default,Felt,0,0,0,,I never said I’d be the next ruler!
+Dialogue: 0,0:05:17.61,0:05:19.52,Default,Felt,0,0,0,,Who’d want to be in a royal selection?!
+Dialogue: 0,0:05:19.92,0:05:23.23,Default,Marcos,0,0,0,,Are you saying you withdraw \Nfrom the selection?
+Dialogue: 0,0:05:23.23,0:05:24.24,Default,Felt,0,0,0,,Damn right I am!
+Dialogue: 0,0:05:24.24,0:05:25.89,Default,Rickert,0,0,0,,This is a mockery!
+Dialogue: 0,0:05:25.89,0:05:28.58,Default,Rickert,0,0,0,,I’ve overlooked this because the situation is dire,
+Dialogue: 0,0:05:28.58,0:05:30.87,Default,Rickert,0,0,0,,but to drag it out this long is senseless!
+Dialogue: 0,0:05:31.09,0:05:32.26,Default,Bordeaux,0,0,0,,He’s right.
+Dialogue: 0,0:05:32.26,0:05:35.29,Default,Miklotov,0,0,0,,The House Astrea offers \Na gutter rat to rule us,
+Dialogue: 0,0:05:35.29,0:05:38.54,Default,Bordeaux,0,0,0,,while Margrave Mathers endorses \Na half-devil? Utter foolishness!
+Dialogue: 0,0:05:38.83,0:05:42.88,Default,Roswaal,0,0,0,,It isn’t at all nice to call \Na half-elf a “half-devil.”
+Dialogue: 0,0:05:43.38,0:05:45.59,Default,Bordeaux,0,0,0,,That silver-haired half-devil
+Dialogue: 0,0:05:45.59,0:05:49.47,Default,Bordeaux,0,0,0,,matches the Witch of Envy’s appearance, \Nas described for generations!
+Dialogue: 0,0:05:49.74,0:05:53.56,Default,Bordeaux,0,0,0,,Why do you not realize that even allowing her \Ninto the throne room is disastrous?
+Dialogue: 0,0:05:53.92,0:05:55.20,Default,Bordeaux,0,0,0,,Filthy woman!
+Dialogue: 0,0:05:56.52,0:05:59.44,Default,Subaru,0,0,0,,Enough of your crap!
+Dialogue: 0,0:06:05.23,0:06:07.47,Default,Emilia,0,0,0,,Subaru, it’s all right! Stop this!
+Dialogue: 0,0:06:07.47,0:06:09.07,Default,Subaru,0,0,0,,I will not stop!
+Dialogue: 0,0:06:09.38,0:06:11.22,Default,Subaru,0,0,0,,You people are full of crap!
+Dialogue: 0,0:06:11.22,0:06:12.52,Default,Subaru,0,0,0,,Apologize to Emilia—
+Dialogue: 0,0:06:12.52,0:06:13.45,Default,Emilia,0,0,0,,Subaru!
+Dialogue: 0,0:06:15.75,0:06:20.01,Default,Emilia,0,0,0,,Allow me to formally introduce myself \Nto the honored Council of Wise Men.
+Dialogue: 0,0:06:20.01,0:06:22.15,Default,Emilia,0,0,0,,My name is Emilia.
+Dialogue: 0,0:06:22.15,0:06:25.96,Default,Emilia,0,0,0,,I am accompanied by Puck, \Na great spirit who controls fire,
+Dialogue: 0,0:06:25.96,0:06:27.76,Default,Emilia,0,0,0,,and I am a silver-haired half-elf.
+Dialogue: 0,0:06:27.76,0:06:30.20,Default,All,0,0,0,,A great spirit?
+Dialogue: 0,0:06:31.90,0:06:33.71,Default,Emilia,0,0,0,,I understand that my half-elf lineage,
+Dialogue: 0,0:06:33.71,0:06:37.79,Default,Emilia,0,0,0,,and other similarities to the Witch, \Nsubject me to prejudice.
+Dialogue: 0,0:06:37.79,0:06:38.52,Default,Emilia,0,0,0,,However…
+Dialogue: 0,0:06:39.59,0:06:45.78,Default,Emilia,0,0,0,,I adamantly refuse to let all my potential \Nbe plucked out simply for that reason.
+Dialogue: 0,0:06:46.46,0:06:47.99,Default,Subaru,0,0,0,,Emilia…
+Dialogue: 0,0:06:48.95,0:06:49.70,Default,Miklotov,0,0,0,,By the way…
+Dialogue: 0,0:06:50.19,0:06:54.13,Default,Miklotov,0,0,0,,What, exactly, is that young man’s position?
+Dialogue: 0,0:06:54.13,0:06:54.83,Default,Emilia,0,0,0,,Huh?
+Dialogue: 0,0:06:54.83,0:06:56.68,Default,Emilia,0,0,0,,Um, well, he’s…
+Dialogue: 0,0:06:56.68,0:06:58.39,Default,Subaru,0,0,0,,It’s okay, Emilia.
+Dialogue: 0,0:06:58.39,0:07:00.54,Default,Subaru,0,0,0,,I’ve made up my mind too.
+Dialogue: 0,0:07:00.54,0:07:02.61,Default,Emilia,0,0,0,,Made up your mind? To do what?
+Dialogue: 0,0:07:02.61,0:07:04.88,Default,Emilia,0,0,0,,Hey, Subaru, what are you going to do?
+Dialogue: 0,0:07:05.15,0:07:06.34,Default,Emilia,0,0,0,,Wait!
+Dialogue: 0,0:07:07.80,0:07:11.34,Default,Subaru,0,0,0,,Nice to meet you, members \Nof the Council of Wise Men.
+Dialogue: 0,0:07:11.34,0:07:13.48,Default,Subaru,0,0,0,,My name is Natsuki Subaru.
+Dialogue: 0,0:07:13.48,0:07:17.14,Default,Subaru,0,0,0,,I am a manservant in Roswaal’s manor, \Nand I serve as this candidate’s…
+Dialogue: 0,0:07:17.89,0:07:20.02,Default,Subaru,0,0,0,,{*}Lady Emilia{*Emilia-sama}’s number one knight!
+Dialogue: 0,0:07:23.92,0:07:26.89,Default,Miklotov,0,0,0,,Hmm, a knight, is he?
+Dialogue: 0,0:07:26.89,0:07:30.15,Default,Roswaal,0,0,0,,Ah, he knows little of our world…
+Dialogue: 0,0:07:30.67,0:07:33.05,Default,Julius,0,0,0,,Forgive me for interrupting,
+Dialogue: 0,0:07:33.05,0:07:36.99,Default,Julius,0,0,0,,but there is something I must ask him.
+Dialogue: 0,0:07:36.99,0:07:41.36,Default,Julius,0,0,0,,I wish to know if you truly proclaim yourself \Nto be {*}Lady Emilia{*Emilia-sama}’s knight.
+Dialogue: 0,0:07:42.22,0:07:44.21,Default,Subaru,0,0,0,,What do you mean by that?
+Dialogue: 0,0:07:44.77,0:07:49.09,Default,Julius,0,0,0,,You just declared that you are a knight.
+Dialogue: 0,0:07:49.09,0:07:54.22,Default,Julius,0,0,0,,And you did so here, audaciously, \Nbefore the Royal Guard of Lugunica!
+Dialogue: 0,0:07:57.47,0:07:59.81,Default,Subaru,0,0,0,,That was pretty well-coordinated!
+Dialogue: 0,0:07:59.81,0:08:02.38,Default,Subaru,0,0,0,,Did you guys practice that for this meeting?
+Dialogue: 0,0:08:02.38,0:08:03.84,Default,Julius,0,0,0,,Of course.
+Dialogue: 0,0:08:03.84,0:08:06.03,Default,Julius,0,0,0,,To make known to all \Nthe dignity of our empire,
+Dialogue: 0,0:08:06.03,0:08:08.40,Default,Julius,0,0,0,,we are highly conscious \Nof our identities every day.
+Dialogue: 0,0:08:08.99,0:08:12.37,Default,Julius,0,0,0,,Do you have the resolve to match that?
+Dialogue: 0,0:08:14.40,0:08:17.48,Default,Subaru,0,0,0,,I want to make {*}Lady Emilia{*Emilia-sama} the ruler…
+Dialogue: 0,0:08:17.48,0:08:18.74,Default,Subaru,0,0,0,,No, I will make her the ruler!
+Dialogue: 0,0:08:18.74,0:08:23.04,Default,Julius,0,0,0,,And you believe you have the resolve \Nand strength to follow that through?
+Dialogue: 0,0:08:23.04,0:08:25.83,Default,Subaru,0,0,0,,I don’t have anything as grand as resolve,
+Dialogue: 0,0:08:25.83,0:08:27.87,Default,Subaru,0,0,0,,and I’m well aware that I lack strength.
+Dialogue: 0,0:08:27.87,0:08:30.97,Default,Subaru,0,0,0,,But I’m going to make Emilia the ruler!
+Dialogue: 0,0:08:31.51,0:08:34.52,Default,Subaru,0,0,0,,I’m going to make her wish come true!
+Dialogue: 0,0:08:34.52,0:08:39.25,Default,Julius,0,0,0,,Do you not feel that your answer \Nis far too arrogant?
+Dialogue: 0,0:08:39.25,0:08:42.94,Default,Julius,0,0,0,,Weakness is something \Nto feel shame, not pride, about.
+Dialogue: 0,0:08:43.52,0:08:47.23,Default,Julius,0,0,0,,To earn the right to stand here, \Nhave you worked hard?
+Dialogue: 0,0:08:47.23,0:08:50.75,Default,Julius,0,0,0,,Have you done enough service to shame us,
+Dialogue: 0,0:08:50.75,0:08:52.22,Default,Julius,0,0,0,,the Royal Guard?
+Dialogue: 0,0:08:53.85,0:08:57.12,Default,Subaru,0,0,0,,I’m still going to make Emilia the ruler!
+Dialogue: 0,0:08:57.40,0:08:59.31,Default,Julius,0,0,0,,I fail to understand…
+Dialogue: 0,0:08:59.31,0:09:01.05,Default,Julius,0,0,0,,After being denied our respect,
+Dialogue: 0,0:09:01.05,0:09:04.16,Default,Julius,0,0,0,,why do you continue to stand here?
+Dialogue: 0,0:09:08.94,0:09:10.80,Default,Subaru,0,0,0,,Because…
+Dialogue: 0,0:09:10.80,0:09:12.67,Default,Subaru,0,0,0,,she’s special!
+Dialogue: 0,0:09:14.56,0:09:17.72,Default,Julius,0,0,0,,I understand and accept your \Nreason for standing there.
+Dialogue: 0,0:09:17.72,0:09:22.83,Default,Julius,0,0,0,,But I do not think I can \Nacknowledge you as a knight.
+Dialogue: 0,0:09:22.83,0:09:23.68,Default,Subaru,0,0,0,,What are you…
+Dialogue: 0,0:09:25.55,0:09:28.23,Default,Julius,0,0,0,,Anyone who inspires such an expression
+Dialogue: 0,0:09:28.23,0:09:31.23,Default,Julius,0,0,0,,on the face of one they wish \Nto stand beside, cannot be a knight.
+Dialogue: 0,0:09:35.81,0:09:38.45,Default,Subaru,0,0,0,,I-Is being a knight that big a deal?
+Dialogue: 0,0:09:39.01,0:09:41.74,Default,Subaru,0,0,0,,You just happened to be born into the job!
+Dialogue: 0,0:09:41.74,0:09:43.89,Default,Subaru,0,0,0,,Don’t act like a big-shot \Nwith your daddy’s name!
+Dialogue: 0,0:09:43.89,0:09:44.91,Default,Julius,0,0,0,,Natsuki Subaru,
+Dialogue: 0,0:09:45.55,0:09:47.55,Default,Julius,0,0,0,,do not further disgrace yourself.
+Dialogue: 0,0:09:53.27,0:09:55.82,Default,Emilia,0,0,0,,That’s enough, Subaru.
+Dialogue: 0,0:09:58.27,0:10:00.88,Default,Emilia,0,0,0,,I am deeply sorry to waste your time.
+Dialogue: 0,0:10:00.88,0:10:02.51,Default,Emilia,0,0,0,,I will make him stand down.
+Dialogue: 0,0:10:05.24,0:10:06.69,Default,Miklotov,0,0,0,,{*}Lady Emilia{*Emilia-sama},
+Dialogue: 0,0:10:06.69,0:10:13.33,Default,Miklotov,0,0,0,,if nothing else, he has shown us all \Nthat you are not one to be feared.
+Dialogue: 0,0:10:13.33,0:10:15.77,Default,Miklotov,0,0,0,,You have a fine attendant.
+Dialogue: 0,0:10:15.77,0:10:16.90,Default,Emilia,0,0,0,,Subaru is
+Dialogue: 0,0:10:17.79,0:10:21.02,Default,Emilia,0,0,0,,not my attendant.
+Dialogue: 0,0:10:24.08,0:10:26.79,Default,Marcos,0,0,0,,{*}Mr. Natsuki Subaru{*Natsuki Subaru-dono}, please leave the room.
+Dialogue: 0,0:10:34.68,0:10:39.01,Default,Marcos,0,0,0,,Now, let us discuss how \Nthe royal selection will proceed.
+Dialogue: 0,0:10:40.72,0:10:42.03,Default,Marcos,0,0,0,,What’s going on?!
+Dialogue: 0,0:10:46.93,0:10:48.44,Default,Felt,0,0,0,,What are you doing?
+Dialogue: 0,0:10:53.14,0:10:54.11,Default,Felt,0,0,0,,Old Man Rom!
+Dialogue: 0,0:11:00.90,0:11:02.73,Default,Marcos,0,0,0,,I don’t know who you are,
+Dialogue: 0,0:11:02.73,0:11:05.49,Default,Marcos,0,0,0,,but for stealing into the \Ncastle, you must die.
+Dialogue: 0,0:11:05.49,0:11:07.82,Default,Felt,0,0,0,,Stop! Let him go!
+Dialogue: 0,0:11:07.82,0:11:09.71,Default,Marcos,0,0,0,,Unfortunately, I cannot comply.
+Dialogue: 0,0:11:10.39,0:11:11.80,Default,Marcos,0,0,0,,You have publicly declared that
+Dialogue: 0,0:11:11.80,0:11:15.30,Default,Marcos,0,0,0,,you have no intention \Nof participating in the royal selection.
+Dialogue: 0,0:11:16.29,0:11:19.74,Default,Marcos,0,0,0,,I am not obligated to obey your orders.
+Dialogue: 0,0:11:27.54,0:11:28.64,Default,Felt,0,0,0,,Fine…
+Dialogue: 0,0:11:29.44,0:11:31.71,Default,Felt,0,0,0,,I’ll do your stupid royal selection!
+Dialogue: 0,0:11:31.71,0:11:34.40,Default,Felt,0,0,0,,You want me to try \Nand be the next ruler, right?
+Dialogue: 0,0:11:35.13,0:11:37.97,Default,Rom,0,0,0,,Wh-What’re you sayin’, Felt?
+Dialogue: 0,0:11:37.97,0:11:40.53,Default,Felt,0,0,0,,That old man is my family,
+Dialogue: 0,0:11:40.53,0:11:42.23,Default,Felt,0,0,0,,so release him now.
+Dialogue: 0,0:11:42.23,0:11:43.95,Default,Felt,0,0,0,,Treat him with care!
+Dialogue: 0,0:11:43.95,0:11:44.87,Default,Marcos,0,0,0,,Very well.
+Dialogue: 0,0:11:45.76,0:11:48.16,Default,Rom,0,0,0,,Felt… I…
+Dialogue: 0,0:11:48.70,0:11:51.62,Default,Felt,0,0,0,,We’ll talk later, Old Man Rom.
+Dialogue: 0,0:11:55.87,0:11:57.36,Default,Felt,0,0,0,,Hey, Reinhard,
+Dialogue: 0,0:11:57.36,0:12:00.48,Default,Felt,0,0,0,,was this all part of your plan too?
+Dialogue: 0,0:12:00.48,0:12:02.20,Default,Reinhard,0,0,0,,Certainly not.
+Dialogue: 0,0:12:02.20,0:12:04.60,Default,Reinhard,0,0,0,,This was something far greater, guided by fate.
+Dialogue: 0,0:12:06.12,0:12:08.47,Default,Felt,0,0,0,,Are you a slave to fate or something?
+Dialogue: 0,0:12:09.09,0:12:10.14,Default,Reinhard,0,0,0,,No.
+Dialogue: 0,0:12:10.85,0:12:13.98,Default,Reinhard,0,0,0,,From now on, I am your knight.
+Dialogue: 0,0:12:14.26,0:12:15.36,Default,Felt,0,0,0,,Fine, then.
+Dialogue: 0,0:12:15.72,0:12:17.50,Default,Felt,0,0,0,,I’ll work you to death.
+Dialogue: 0,0:12:19.01,0:12:22.41,Default,Miklotov,0,0,0,,Anyway, {*}Lady Felt{*Felt-sama} and her knight, Reinhard,
+Dialogue: 0,0:12:22.41,0:12:27.24,Default,Miklotov,0,0,0,,may we conclude that you both intend \Nto participate in the royal selection?
+Dialogue: 0,0:12:27.68,0:12:29.00,Default,Felt,0,0,0,,Sure, I’m in.
+Dialogue: 0,0:12:29.00,0:12:31.33,Default,Felt,0,0,0,,But let me just say one thing.
+Dialogue: 0,0:12:32.08,0:12:33.79,Default,Felt,0,0,0,,I hate the nobility!
+Dialogue: 0,0:12:34.63,0:12:36.59,Default,Felt,0,0,0,,I hate knights!
+Dialogue: 0,0:12:37.21,0:12:39.05,Default,Felt,0,0,0,,I hate this kingdom!
+Dialogue: 0,0:12:39.68,0:12:41.67,Default,Felt,0,0,0,,I hate every last thing about it!
+Dialogue: 0,0:12:42.30,0:12:45.89,Default,Felt,0,0,0,,So I’m planning to tear it all down!
+Dialogue: 0,0:12:46.72,0:12:47.63,Default,Felt,0,0,0,,How about that?
+Dialogue: 0,0:12:48.60,0:12:50.97,Default,Rickert,0,0,0,,Wh-What are you saying?
+Dialogue: 0,0:12:52.17,0:12:54.01,Default,Felt,0,0,0,,If I become the next ruler,
+Dialogue: 0,0:12:54.01,0:12:55.94,Default,Felt,0,0,0,,I’ll destroy everything!
+Dialogue: 0,0:12:55.94,0:12:57.69,Default,Felt,0,0,0,,I’ll take down every last one of you,
+Dialogue: 0,0:12:58.13,0:13:02.28,Default,Felt,0,0,0,,and bring a little fresh air \Ninto this country!
+Dialogue: 0,0:13:02.85,0:13:06.17,Default,Miklotov,0,0,0,,Your mistress is quite an intense lady.
+Dialogue: 0,0:13:06.17,0:13:10.71,Default,Reinhard,0,0,0,,One day, {*}Lady Felt{*Felt-sama}’s words \Nwill reach everyone’s ears.
+Dialogue: 0,0:13:12.29,0:13:13.37,Default,Miklotov,0,0,0,,In any case,
+Dialogue: 0,0:13:13.37,0:13:17.33,Default,Miklotov,0,0,0,,all of the candidates are finally here.
+Dialogue: 0,0:13:19.30,0:13:23.14,Default,Miklotov,0,0,0,,The royal selection will now commence!
+Dialogue: 0,0:13:25.66,0:13:29.80,Default,Reinhard,0,0,0,,And so, the royal selection \Nhas finally begun, Subaru.
+Dialogue: 0,0:13:29.80,0:13:32.97,Default,Felix,0,0,0,,{*}Subaru{*Subaru-kyun}, you’re {*}Lady Emilia{*Emilia-sama}’s \Nknight {\i1}nyow{\i0}, aren’t you?
+Dialogue: 0,0:13:32.97,0:13:35.79,Default,Felix,0,0,0,,Let’s both do our best.
+Dialogue: 0,0:13:35.79,0:13:38.19,Default,Julius,0,0,0,,Forgive me for interrupting.
+Dialogue: 0,0:13:38.99,0:13:41.06,Default,Subaru,0,0,0,,Why the hell are you here?!
+Dialogue: 0,0:13:41.60,0:13:44.95,Default,Julius,0,0,0,,I wish you would not make \Nsuch an unpleasant face.
+Dialogue: 0,0:13:44.95,0:13:47.71,Default,Julius,0,0,0,,I didn’t expect you to warmly welcome me,
+Dialogue: 0,0:13:47.71,0:13:49.40,Default,Julius,0,0,0,,but if you take that attitude—
+Dialogue: 0,0:13:49.40,0:13:51.74,Default,Subaru,0,0,0,,If I do, then what?
+Dialogue: 0,0:13:52.03,0:13:55.50,Default,Julius,0,0,0,,It will call into question the respectability \Nof those in your company.
+Dialogue: 0,0:13:55.50,0:13:57.00,Default,Julius,0,0,0,,Do be careful.
+Dialogue: 0,0:13:58.99,0:14:03.99,Default,Julius,0,0,0,,Now, you asked me why \NI was here, did you not?
+Dialogue: 0,0:14:03.99,0:14:05.34,Default,Julius,0,0,0,,I came to see you, of course.
+Dialogue: 0,0:14:06.21,0:14:09.10,Default,Julius,0,0,0,,I would like you to come with me for a bit.
+Dialogue: 0,0:14:14.11,0:14:16.63,Default,Reinhard,0,0,0,,Julius, you shouldn’t do this.
+Dialogue: 0,0:14:16.63,0:14:17.60,Default,Reinhard,0,0,0,,It isn’t like you.
+Dialogue: 0,0:14:17.86,0:14:22.28,Default,Julius,0,0,0,,He insulted us, the knights, before \Nthe candidates to be our future ruler.
+Dialogue: 0,0:14:22.28,0:14:25.72,Default,Julius,0,0,0,,And he mocked the chivalry we practice.
+Dialogue: 0,0:14:25.72,0:14:29.23,Default,Reinhard,0,0,0,,I admit that he said some \Nthings that went too far.
+Dialogue: 0,0:14:29.23,0:14:33.12,Default,Reinhard,0,0,0,,But for such a matter, he need only \Nbe warned and corrected.
+Dialogue: 0,0:14:33.12,0:14:36.64,Default,Julius,0,0,0,,No, this is not only my problem.
+Dialogue: 0,0:14:37.72,0:14:38.72,Default,Julius,0,0,0,,I hereby administer
+Dialogue: 0,0:14:38.72,0:14:42.17,Default,Julius,0,0,0,,the death penalty to this insubordinate man, \Nwho sullied the knighthood’s honor!
+Dialogue: 0,0:14:44.50,0:14:48.46,Default,Julius,0,0,0,,Normally, it wouldn’t be unusual \Nfor you to be slain for insolence.
+Dialogue: 0,0:14:48.72,0:14:52.73,Default,Julius,0,0,0,,However, much to my dismay, \Nyou are {*}Lady Emilia{*Emilia-sama}’s attendant.
+Dialogue: 0,0:14:52.73,0:14:55.93,Default,Julius,0,0,0,,Therefore, we will fight using wooden swords.
+Dialogue: 0,0:14:57.71,0:14:59.68,Default,Julius,0,0,0,,Shall we begin?
+Dialogue: 0,0:15:00.05,0:15:02.64,Default,Subaru,0,0,0,,Sure, I’m not gonna hold back!
+Dialogue: 0,0:15:12.77,0:15:16.34,Default,Julius,0,0,0,,It appears you truly have no pride.
+Dialogue: 0,0:15:16.34,0:15:18.49,Default,Julius,0,0,0,,What a simple, vulgar way to live.
+Dialogue: 0,0:15:25.68,0:15:26.29,Default,Knight,0,0,0,,Reporting!
+Dialogue: 0,0:15:27.12,0:15:30.45,Default,Knight,0,0,0,,{*}Sir Julius{*Knight Julius} and {*}Mr. Natsuki Subaru{*Natsuki Subaru-dono} \Nare having a mock battle
+Dialogue: 0,0:15:30.45,0:15:32.72,Default,Knight,0,0,0,,with wooden swords in the training ring!
+Dialogue: 0,0:15:33.63,0:15:35.37,Default,Emilia,0,0,0,,How did that happen?
+Dialogue: 0,0:15:35.37,0:15:36.24,Default,Emilia,0,0,0,,I have to—
+Dialogue: 0,0:15:36.24,0:15:37.97,Default,Anastasia,0,0,0,,Lemme make sure of one thing.
+Dialogue: 0,0:15:38.29,0:15:41.67,Default,Anastasia,0,0,0,,Which one of ’em issued the challenge?
+Dialogue: 0,0:15:41.67,0:15:43.95,Default,Knight,0,0,0,,I’m told it was the knight Julius.
+Dialogue: 0,0:15:43.95,0:15:46.29,Default,Knight,0,0,0,,{*}Mr. Natsuki Subaru{*Natsuki Subaru-dono} accepted,
+Dialogue: 0,0:15:46.29,0:15:47.73,Default,Knight,0,0,0,,leading to this fight.
+Dialogue: 0,0:15:47.73,0:15:50.69,Default,Anastasia,0,0,0,,Well, I’m against stopping them, then.
+Dialogue: 0,0:15:50.69,0:15:53.35,Default,Emilia,0,0,0,,But your knight and my, um…
+Dialogue: 0,0:15:53.35,0:15:55.04,Default,Emilia,0,0,0,,friend are fighting.
+Dialogue: 0,0:15:55.04,0:15:56.72,Default,Emilia,0,0,0,,Aren’t you worried?
+Dialogue: 0,0:15:56.72,0:15:58.56,Default,Anastasia,0,0,0,,Worried? About what?
+Dialogue: 0,0:15:58.56,0:16:00.12,Default,Anastasia,0,0,0,,That Julius will go too far,
+Dialogue: 0,0:16:00.12,0:16:03.15,Default,Anastasia,0,0,0,,and I’ll have to pay for \Nyour boy’s treatment?
+Dialogue: 0,0:16:03.15,0:16:05.50,Default,Crusch,0,0,0,,If it is a question of the mock battle,
+Dialogue: 0,0:16:05.50,0:16:07.96,Default,Crusch,0,0,0,,I cannot agree with stopping it \Nbefore they finish either.
+Dialogue: 0,0:16:07.96,0:16:10.21,Default,Felt,0,0,0,,If they’re just duking it out,
+Dialogue: 0,0:16:10.21,0:16:12.57,Default,Felt,0,0,0,,you could’ve waited until it ended \Nand told us who won.
+Dialogue: 0,0:16:12.57,0:16:13.49,Default,Knight,0,0,0,,Yes, ma’am!
+Dialogue: 0,0:16:13.49,0:16:15.30,Default,Knight,0,0,0,,But the fight was, well…
+Dialogue: 0,0:16:15.92,0:16:18.48,Default,Knight,0,0,0,,It was just so one-sided, I…
+Dialogue: 0,0:16:18.48,0:16:19.55,Default,Emilia,0,0,0,,I have to stop it!
+Dialogue: 0,0:16:20.50,0:16:21.95,Default,Al,0,0,0,,We should go too.
+Dialogue: 0,0:16:21.95,0:16:26.90,Default,Al,0,0,0,,You like to watch vicious beasts \Ntorment weak creatures, don’t you?
+Dialogue: 0,0:16:26.90,0:16:30.40,Default,Al,0,0,0,,Don’t misjudge me with your \Nunfounded fancies, Al.
+Dialogue: 0,0:16:30.88,0:16:32.87,Default,Priscilla,0,0,0,,But yes, I do love that.
+Dialogue: 0,0:16:35.80,0:16:38.91,Default,Julius,0,0,0,,Why don’t you admit that \Nyou have reached your limit?
+Dialogue: 0,0:16:39.20,0:16:42.27,Default,Julius,0,0,0,,I’m sure you have now realized, \Nto a painful extent,
+Dialogue: 0,0:16:42.27,0:16:47.92,Default,Julius,0,0,0,,just what the knights that you insulted, \Nand made light of, really are!
+Dialogue: 0,0:16:51.42,0:16:54.01,Default,Julius,0,0,0,,I believe continuing would endanger your life.
+Dialogue: 0,0:16:54.44,0:16:55.51,Default,Subaru,0,0,0,,{\i1}Damn it.{\i0}
+Dialogue: 0,0:16:55.87,0:16:57.72,Default,Subaru,0,0,0,,{\i1}I’ll break…{\i0}
+Dialogue: 0,0:16:58.80,0:17:00.67,Default,Subaru,0,0,0,,{\i1}that nose of yours.{\i0}
+Dialogue: 0,0:17:00.67,0:17:02.68,Default,Subaru,0,0,0,,{\i1}I’ll crush you.{\i0}
+Dialogue: 0,0:17:06.27,0:17:07.67,Default,Emilia,0,0,0,,Subaru!
+Dialogue: 0,0:17:10.15,0:17:10.95,Default,Emilia,0,0,0,,Don’t, Subaru!
+Dialogue: 0,0:17:10.95,0:17:12.87,Default,Subaru,0,0,0,,{\i1}Shamak!{\i0}
+Dialogue: 0,0:17:18.24,0:17:21.41,Default,Julius,0,0,0,,This was the ace up your sleeve?
+Dialogue: 0,0:17:22.71,0:17:24.67,Default,Julius,0,0,0,,Your skill level is far too low.
+Dialogue: 0,0:17:24.67,0:17:26.45,Default,Julius,0,0,0,,Such low-level magic
+Dialogue: 0,0:17:26.45,0:17:29.29,Default,Julius,0,0,0,,will only work on unintelligent beasts!
+Dialogue: 0,0:17:31.28,0:17:33.88,Default,Julius,0,0,0,,You are irredeemably powerless.
+Dialogue: 0,0:17:34.96,0:17:37.59,Default,Julius,0,0,0,,You are not worthy to stand at her side.
+Dialogue: 0,0:17:37.97,0:17:39.53,Default,Emilia,0,0,0,,Subaru!
+Dialogue: 0,0:17:51.79,0:17:54.62,Default,Subaru,0,0,0,,So I didn’t die…
+Dialogue: 0,0:17:57.90,0:17:58.56,Default,Emilia,0,0,0,,Subaru.
+Dialogue: 0,0:17:58.56,0:18:00.60,Default,Subaru,0,0,0,,That talk with the royal candidates…
+Dialogue: 0,0:18:00.60,0:18:02.24,Default,Emilia,0,0,0,,Subaru.
+Dialogue: 0,0:18:02.24,0:18:03.78,Default,Subaru,0,0,0,,I see.
+Dialogue: 0,0:18:03.78,0:18:05.79,Default,Subaru,0,0,0,,Then let’s head straight back.
+Dialogue: 0,0:18:05.79,0:18:07.41,Default,Subaru,0,0,0,,We need to work out a plan for the selec—
+Dialogue: 0,0:18:07.41,0:18:08.35,Default,Emilia,0,0,0,,Subaru.
+Dialogue: 0,0:18:09.83,0:18:12.43,Default,Emilia,0,0,0,,Let’s talk, okay?
+Dialogue: 0,0:18:12.43,0:18:14.60,Default,Emilia,0,0,0,,I have some things I want to ask you.
+Dialogue: 0,0:18:15.33,0:18:17.30,Default,Emilia,0,0,0,,A lot of things.
+Dialogue: 0,0:18:18.38,0:18:20.01,Default,Subaru,0,0,0,,Yeah, I guess you do…
+Dialogue: 0,0:18:20.59,0:18:24.88,Default,Emilia,0,0,0,,Why did you end up, well, fighting Julius?
+Dialogue: 0,0:18:24.88,0:18:27.20,Default,Emilia,0,0,0,,There must have been a reason, right?
+Dialogue: 0,0:18:27.20,0:18:28.93,Default,Emilia,0,0,0,,Knowing you, it must’ve been important—
+Dialogue: 0,0:18:28.93,0:18:30.94,Default,Subaru,0,0,0,,I wanted to get back at him!
+Dialogue: 0,0:18:31.75,0:18:32.66,Default,Emilia,0,0,0,,Huh?
+Dialogue: 0,0:18:32.66,0:18:34.81,Default,Subaru,0,0,0,,I was being stubborn.
+Dialogue: 0,0:18:34.81,0:18:37.98,Default,Subaru,0,0,0,,He said I was pathetic, powerless, \Nand unworthy of you.
+Dialogue: 0,0:18:38.68,0:18:42.45,Default,Subaru,0,0,0,,He was trying to distance \Nme from you, and I hated it.
+Dialogue: 0,0:18:42.45,0:18:44.63,Default,Subaru,0,0,0,,That’s why I fought him.
+Dialogue: 0,0:18:44.63,0:18:47.12,Default,Emilia,0,0,0,,Just for that?
+Dialogue: 0,0:18:48.68,0:18:50.54,Default,Subaru,0,0,0,,Emilia-tan…
+Dialogue: 0,0:18:51.57,0:18:54.38,Default,Subaru,0,0,0,,Emilia, you wouldn’t understand.
+Dialogue: 0,0:18:55.28,0:18:56.69,Default,Emilia,0,0,0,,I see.
+Dialogue: 0,0:18:56.69,0:19:00.86,Default,Emilia,0,0,0,,Roswaal and I will return \Nto the mansion tomorrow.
+Dialogue: 0,0:19:00.86,0:19:04.43,Default,Emilia,0,0,0,,You will stay in the capital to recover.
+Dialogue: 0,0:19:03.09,0:19:04.43,Default,Subaru,0,0,0,,{\an8}Wait a minute.
+Dialogue: 0,0:19:04.61,0:19:05.18,Default,Subaru,0,0,0,,Huh?
+Dialogue: 0,0:19:05.18,0:19:07.02,Default,Emilia,0,0,0,,Wasn’t that our agreement?
+Dialogue: 0,0:19:07.02,0:19:08.05,Default,Subaru,0,0,0,,But wait a—
+Dialogue: 0,0:19:08.05,0:19:12.59,Default,Emilia,0,0,0,,You came to the capital so Ferris \Ncould treat your exhausted gate.
+Dialogue: 0,0:19:12.59,0:19:14.31,Default,Subaru,0,0,0,,No, wait a minute!
+Dialogue: 0,0:19:14.31,0:19:15.71,Default,Subaru,0,0,0,,How can you suddenly…
+Dialogue: 0,0:19:15.71,0:19:16.50,Default,Subaru,0,0,0,,I…
+Dialogue: 0,0:19:16.50,0:19:17.42,Default,Emilia,0,0,0,,Because…
+Dialogue: 0,0:19:19.34,0:19:22.61,Default,Emilia,0,0,0,,When I’m with you, you always push \Nyourself to unreasonable extents.
+Dialogue: 0,0:19:23.27,0:19:26.06,Default,Subaru,0,0,0,,That’s not what I’m saying…
+Dialogue: 0,0:19:26.06,0:19:26.93,Default,Subaru,0,0,0,,I just—
+Dialogue: 0,0:19:26.93,0:19:28.10,Default,Emilia,0,0,0,,“Just”?
+Dialogue: 0,0:19:28.10,0:19:32.45,Default,Subaru,0,0,0,,I just wanted to do something for you, so I…
+Dialogue: 0,0:19:32.45,0:19:34.87,Default,Emilia,0,0,0,,For me?
+Dialogue: 0,0:19:37.18,0:19:39.66,Default,Emilia,0,0,0,,It was for you, wasn’t it?
+Dialogue: 0,0:19:40.34,0:19:43.51,Default,Subaru,0,0,0,,No… I just wanted to do something for you—
+Dialogue: 0,0:19:47.60,0:19:49.79,Default,Emilia,0,0,0,,Enough lying already.
+Dialogue: 0,0:19:49.79,0:19:52.39,Default,Emilia,0,0,0,,Stop saying everything was for my sake!
+Dialogue: 0,0:19:53.63,0:19:57.90,Default,Emilia,0,0,0,,Coming to the castle, \Nfighting Julius, using magic…
+Dialogue: 0,0:19:57.90,0:20:00.15,Default,Emilia,0,0,0,,Are you saying that was all for me?
+Dialogue: 0,0:20:00.51,0:20:03.15,Default,Emilia,0,0,0,,I never asked you to do {\i1}any{\i0} of that!
+Dialogue: 0,0:20:03.95,0:20:07.87,Default,Emilia,0,0,0,,Hey, do you remember \Nwhat I asked you to do?
+Dialogue: 0,0:20:07.87,0:20:09.03,Default,Subaru,0,0,0,,I-I…
+Dialogue: 0,0:20:09.42,0:20:13.16,Default,Emilia,0,0,0,,I asked you to wait at the lodging with Rem.
+Dialogue: 0,0:20:13.85,0:20:18.22,Default,Emilia,0,0,0,,I asked you not to use magic \Nbecause using more would endanger you.
+Dialogue: 0,0:20:18.22,0:20:21.10,Default,Subaru,0,0,0,,I’m sorry I didn’t do as you asked.
+Dialogue: 0,0:20:21.10,0:20:22.96,Default,Subaru,0,0,0,,B-But you’re wrong. You’re wrong!
+Dialogue: 0,0:20:22.96,0:20:25.97,Default,Subaru,0,0,0,,I… I didn’t do it for myself.
+Dialogue: 0,0:20:28.45,0:20:33.02,Default,Subaru,0,0,0,,You won’t believe me, Emilia?
+Dialogue: 0,0:20:33.02,0:20:35.09,Default,Emilia,0,0,0,,I want to.
+Dialogue: 0,0:20:35.09,0:20:36.90,Default,Emilia,0,0,0,,I want to believe you, Subaru.
+Dialogue: 0,0:20:37.52,0:20:39.23,Default,Emilia,0,0,0,,I want to…
+Dialogue: 0,0:20:39.73,0:20:43.82,Default,Emilia,0,0,0,,But you’re the one who \Nwon’t give me a reason to!
+Dialogue: 0,0:20:46.65,0:20:49.07,Default,Emilia,0,0,0,,You promised me…
+Dialogue: 0,0:20:49.07,0:20:54.29,Default,Emilia,0,0,0,,But just like that, you threw it away, \Nand came all the way here!
+Dialogue: 0,0:20:54.72,0:20:57.04,Default,Emilia,0,0,0,,You can’t keep your promise to me,
+Dialogue: 0,0:20:57.04,0:20:59.79,Default,Emilia,0,0,0,,and yet you expect me to believe you?
+Dialogue: 0,0:20:59.79,0:21:03.92,Default,Emilia,0,0,0,,I can’t do that! I can’t!
+Dialogue: 0,0:21:07.04,0:21:08.96,Default,Emilia,0,0,0,,Hey, Subaru…
+Dialogue: 0,0:21:08.96,0:21:13.92,Default,Emilia,0,0,0,,Why do you keep trying \Nto help me like this?
+Dialogue: 0,0:21:13.92,0:21:17.18,Default,Subaru,0,0,0,,Because you helped me…
+Dialogue: 0,0:21:17.18,0:21:20.56,Default,Emilia,0,0,0,,I… helped you?
+Dialogue: 0,0:21:20.56,0:21:21.94,Default,Subaru,0,0,0,,Yes.
+Dialogue: 0,0:21:23.20,0:21:25.49,Default,Subaru,0,0,0,,You don’t even realize
+Dialogue: 0,0:21:25.49,0:21:28.72,Default,Subaru,0,0,0,,how the things you’ve done \Nfor me have saved me.
+Dialogue: 0,0:21:29.73,0:21:32.08,Default,Emilia,0,0,0,,No, I don’t, Subaru.
+Dialogue: 0,0:21:32.08,0:21:34.34,Default,Subaru,0,0,0,,I don’t expect you to…
+Dialogue: 0,0:21:34.34,0:21:37.51,Default,Subaru,0,0,0,,But it’s true! You saved me!
+Dialogue: 0,0:21:37.51,0:21:40.70,Default,Subaru,0,0,0,,So everything I’ve done has been to repay you.
+Dialogue: 0,0:21:40.70,0:21:43.17,Default,Emilia,0,0,0,,I told you, I don’t understand!
+Dialogue: 0,0:21:43.44,0:21:47.15,Default,Subaru,0,0,0,,Maybe you don’t, but please listen to me!
+Dialogue: 0,0:21:47.15,0:21:49.11,Default,Subaru,0,0,0,,It’s the truth!
+Dialogue: 0,0:21:49.11,0:21:50.14,Default,Subaru,0,0,0,,You were the…
+Dialogue: 0,0:21:50.14,0:21:52.60,Default,Subaru,0,0,0,,When I first came to this world, you were—
+Dialogue: 0,0:21:56.87,0:21:59.84,Default,Emilia,0,0,0,,Once again, you won’t tell me anything.
+Dialogue: 0,0:22:00.69,0:22:04.11,Default,Subaru,0,0,0,,Why won’t you understand?
+Dialogue: 0,0:22:04.11,0:22:06.40,Default,Subaru,0,0,0,,I thought if anyone could understand…
+Dialogue: 0,0:22:06.40,0:22:10.12,Default,Subaru,0,0,0,,it’d be you.
+Dialogue: 0,0:22:10.90,0:22:14.42,Default,Emilia,0,0,0,,The version of me that lives \Nwithin you must be amazing.
+Dialogue: 0,0:22:15.15,0:22:18.03,Default,Emilia,0,0,0,,She can understand everything,
+Dialogue: 0,0:22:18.03,0:22:20.92,Default,Emilia,0,0,0,,even if you don’t explain it to her.
+Dialogue: 0,0:22:20.92,0:22:26.66,Default,Emilia,0,0,0,,She can feel all your pain, \Nsadness, and anger as her own.
+Dialogue: 0,0:22:28.99,0:22:31.80,Default,Emilia,0,0,0,,I can’t understand if you don’t tell me, Subaru.
+Dialogue: 0,0:22:35.23,0:22:36.47,Default,Subaru,0,0,0,,I’ve…
+Dialogue: 0,0:22:38.56,0:22:40.56,Default,Subaru,0,0,0,,All this time,
+Dialogue: 0,0:22:41.81,0:22:45.15,Default,Subaru,0,0,0,,haven’t I made everything work out all right?!
+Dialogue: 0,0:22:45.68,0:22:49.99,Default,Subaru,0,0,0,,When your insignia was stolen, I saved you \Nfrom an insane killer at the loot house!
+Dialogue: 0,0:22:49.99,0:22:51.24,Default,Subaru,0,0,0,,I risked my life!
+Dialogue: 0,0:22:51.68,0:22:53.83,Default,Subaru,0,0,0,,All because you were important to me!
+Dialogue: 0,0:22:53.83,0:22:55.28,Default,Subaru,0,0,0,,At the mansion too!
+Dialogue: 0,0:22:55.28,0:22:56.88,Default,Subaru,0,0,0,,Things worked out because of me!
+Dialogue: 0,0:22:56.88,0:22:59.29,Default,Subaru,0,0,0,,Without me, it would’ve been a lot worse!
+Dialogue: 0,0:22:59.29,0:23:01.29,Default,Subaru,0,0,0,,All of it, all of it, all of it!
+Dialogue: 0,0:23:01.29,0:23:04.44,Default,Subaru,0,0,0,,All of it was because I was there!
+Dialogue: 0,0:23:04.44,0:23:08.74,Default,Subaru,0,0,0,,You should have a greater debt to me \Nthan you could ever repay!
+Dialogue: 0,0:23:10.76,0:23:12.30,Default,Emilia,0,0,0,,You’re right.
+Dialogue: 0,0:23:13.03,0:23:17.64,Default,Emilia,0,0,0,,I owe you so many debts, Subaru.
+Dialogue: 0,0:23:18.77,0:23:21.60,Default,Subaru,0,0,0,,Yeah, that’s right! That’s why I…
+Dialogue: 0,0:23:22.43,0:23:24.75,Default,Emilia,0,0,0,,So I’ll repay all of them now.
+Dialogue: 0,0:23:26.51,0:23:28.03,Default,Emilia,0,0,0,,And end this once and for all.
+Dialogue: 0,0:23:31.47,0:23:34.58,Default,Emilia,0,0,0,,You’ve done enough, Natsuki Subaru.
+Dialogue: 0,0:23:35.97,0:23:38.91,Default,Emilia,0,0,0,,You know, I had hopes for you.
+Dialogue: 0,0:23:40.08,0:23:42.77,Default,Emilia,0,0,0,,I thought maybe you…
+Dialogue: 0,0:23:42.77,0:23:46.98,Default,Emilia,0,0,0,,That only you wouldn’t \Ngive me special treatment.
+Dialogue: 0,0:23:46.98,0:23:48.16,Default,Emilia,0,0,0,,That you’d look at me
+Dialogue: 0,0:23:48.16,0:23:52.38,Default,Emilia,0,0,0,,in the same, exact way \Nyou look at everyone else.
+Dialogue: 0,0:23:53.28,0:23:55.45,Default,Subaru,0,0,0,,I can’t do that.
+Dialogue: 0,0:23:56.41,0:24:00.31,Default,Subaru,0,0,0,,I can’t look at you the way I look at others.
+Dialogue: 0,0:24:01.25,0:24:02.68,Default,Subaru,0,0,0,,It’s impossible.
+Dialogue: 0,0:24:21.95,0:24:22.00,Signs,Title,0,0,0,,{=1=2}{\fscy100\fscx100\fnAdobe Caslon Pro Bold\bord0\pos(594.5,321.65)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:21.95,0:24:22.00,Signs,Title,0,0,0,,{=0}{\fscy100\fscx100\fnAdobe Caslon Pro Bold\bord0\pos(1464.5,584.15)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.00,0:24:22.04,Signs,Title,0,0,0,,{=1}{\fscy99.98\fscx99.98\fnAdobe Caslon Pro Bold\bord0\pos(594.59,321.69)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.00,0:24:22.04,Signs,Title,0,0,0,,{=0}{\fscy99.98\fscx99.98\fnAdobe Caslon Pro Bold\bord0\pos(1464.38,584.13)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.04,0:24:22.08,Signs,Title,0,0,0,,{=1}{\fscy99.95\fscx99.95\fnAdobe Caslon Pro Bold\bord0\pos(594.7,321.75)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.04,0:24:22.08,Signs,Title,0,0,0,,{=0}{\fscy99.95\fscx99.95\fnAdobe Caslon Pro Bold\bord0\pos(1464.26,584.13)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.08,0:24:22.12,Signs,Title,0,0,0,,{=1}{\fscy99.92\fscx99.92\fnAdobe Caslon Pro Bold\bord0\pos(594.8,321.81)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.08,0:24:22.12,Signs,Title,0,0,0,,{=0}{\fscy99.92\fscx99.92\fnAdobe Caslon Pro Bold\bord0\pos(1464.14,584.12)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.12,0:24:22.16,Signs,Title,0,0,0,,{=1}{\fscy99.9\fscx99.9\fnAdobe Caslon Pro Bold\bord0\pos(594.89,321.87)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.12,0:24:22.16,Signs,Title,0,0,0,,{=0}{\fscy99.9\fscx99.9\fnAdobe Caslon Pro Bold\bord0\pos(1464.01,584.1)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.16,0:24:22.20,Signs,Title,0,0,0,,{=1}{\fscy99.87\fscx99.87\fnAdobe Caslon Pro Bold\bord0\pos(595,321.93)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.16,0:24:22.20,Signs,Title,0,0,0,,{=0}{\fscy99.87\fscx99.87\fnAdobe Caslon Pro Bold\bord0\pos(1463.87,584.09)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.20,0:24:22.25,Signs,Title,0,0,0,,{=1}{\fscy99.84\fscx99.84\fnAdobe Caslon Pro Bold\bord0\pos(595.1,321.99)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.20,0:24:22.25,Signs,Title,0,0,0,,{=0}{\fscy99.84\fscx99.84\fnAdobe Caslon Pro Bold\bord0\pos(1463.72,584.07)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.25,0:24:22.29,Signs,Title,0,0,0,,{=1}{\fscy99.81\fscx99.81\fnAdobe Caslon Pro Bold\bord0\pos(595.21,322.05)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.25,0:24:22.29,Signs,Title,0,0,0,,{=0}{\fscy99.81\fscx99.81\fnAdobe Caslon Pro Bold\bord0\pos(1463.57,584.05)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.29,0:24:22.33,Signs,Title,0,0,0,,{=1}{\fscy99.78\fscx99.78\fnAdobe Caslon Pro Bold\bord0\pos(595.31,322.11)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.29,0:24:22.33,Signs,Title,0,0,0,,{=0}{\fscy99.78\fscx99.78\fnAdobe Caslon Pro Bold\bord0\pos(1463.44,584.05)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.33,0:24:22.37,Signs,Title,0,0,0,,{=1}{\fscy99.76\fscx99.76\fnAdobe Caslon Pro Bold\bord0\pos(595.4,322.17)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.33,0:24:22.37,Signs,Title,0,0,0,,{=0}{\fscy99.76\fscx99.76\fnAdobe Caslon Pro Bold\bord0\pos(1463.3,584.04)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.37,0:24:22.41,Signs,Title,0,0,0,,{=1}{\fscy99.73\fscx99.73\fnAdobe Caslon Pro Bold\bord0\pos(595.51,322.23)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.37,0:24:22.41,Signs,Title,0,0,0,,{=0}{\fscy99.73\fscx99.73\fnAdobe Caslon Pro Bold\bord0\pos(1463.15,584.03)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.41,0:24:22.45,Signs,Title,0,0,0,,{=1}{\fscy99.7\fscx99.7\fnAdobe Caslon Pro Bold\bord0\pos(595.6,322.29)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.41,0:24:22.45,Signs,Title,0,0,0,,{=0}{\fscy99.7\fscx99.7\fnAdobe Caslon Pro Bold\bord0\pos(1463,584.01)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.45,0:24:22.50,Signs,Title,0,0,0,,{=1}{\fscy99.67\fscx99.67\fnAdobe Caslon Pro Bold\bord0\pos(595.7,322.35)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.45,0:24:22.50,Signs,Title,0,0,0,,{=0}{\fscy99.67\fscx99.67\fnAdobe Caslon Pro Bold\bord0\pos(1462.87,584)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.50,0:24:22.54,Signs,Title,0,0,0,,{=1}{\fscy99.65\fscx99.65\fnAdobe Caslon Pro Bold\bord0\pos(595.8,322.41)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.50,0:24:22.54,Signs,Title,0,0,0,,{=0}{\fscy99.65\fscx99.65\fnAdobe Caslon Pro Bold\bord0\pos(1462.73,583.98)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.54,0:24:22.58,Signs,Title,0,0,0,,{=1}{\fscy99.62\fscx99.62\fnAdobe Caslon Pro Bold\bord0\pos(595.91,322.47)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.54,0:24:22.58,Signs,Title,0,0,0,,{=0}{\fscy99.62\fscx99.62\fnAdobe Caslon Pro Bold\bord0\pos(1462.58,583.97)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.58,0:24:22.62,Signs,Title,0,0,0,,{=1}{\fscy99.59\fscx99.59\fnAdobe Caslon Pro Bold\bord0\pos(596.02,322.53)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.58,0:24:22.62,Signs,Title,0,0,0,,{=0}{\fscy99.59\fscx99.59\fnAdobe Caslon Pro Bold\bord0\pos(1462.45,583.97)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.62,0:24:22.66,Signs,Title,0,0,0,,{=1}{\fscy99.56\fscx99.56\fnAdobe Caslon Pro Bold\bord0\pos(596.11,322.61)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.62,0:24:22.66,Signs,Title,0,0,0,,{=0}{\fscy99.56\fscx99.56\fnAdobe Caslon Pro Bold\bord0\pos(1462.3,583.95)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.66,0:24:22.70,Signs,Title,0,0,0,,{=1}{\fscy99.54\fscx99.54\fnAdobe Caslon Pro Bold\bord0\pos(596.21,322.67)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.66,0:24:22.70,Signs,Title,0,0,0,,{=0}{\fscy99.54\fscx99.54\fnAdobe Caslon Pro Bold\bord0\pos(1462.16,583.93)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.70,0:24:22.75,Signs,Title,0,0,0,,{=1}{\fscy99.51\fscx99.51\fnAdobe Caslon Pro Bold\bord0\pos(596.3,322.73)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.70,0:24:22.75,Signs,Title,0,0,0,,{=0}{\fscy99.51\fscx99.51\fnAdobe Caslon Pro Bold\bord0\pos(1462.03,583.93)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.75,0:24:22.79,Signs,Title,0,0,0,,{=1}{\fscy99.48\fscx99.48\fnAdobe Caslon Pro Bold\bord0\pos(596.41,322.79)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.75,0:24:22.79,Signs,Title,0,0,0,,{=0}{\fscy99.48\fscx99.48\fnAdobe Caslon Pro Bold\bord0\pos(1461.88,583.92)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.79,0:24:22.83,Signs,Title,0,0,0,,{=1}{\fscy99.45\fscx99.45\fnAdobe Caslon Pro Bold\bord0\pos(596.5,322.85)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.79,0:24:22.83,Signs,Title,0,0,0,,{=0}{\fscy99.45\fscx99.45\fnAdobe Caslon Pro Bold\bord0\pos(1461.74,583.91)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.83,0:24:22.87,Signs,Title,0,0,0,,{=1}{\fscy99.42\fscx99.42\fnAdobe Caslon Pro Bold\bord0\pos(596.6,322.9)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.83,0:24:22.87,Signs,Title,0,0,0,,{=0}{\fscy99.42\fscx99.42\fnAdobe Caslon Pro Bold\bord0\pos(1461.59,583.89)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.87,0:24:22.91,Signs,Title,0,0,0,,{=1}{\fscy99.4\fscx99.4\fnAdobe Caslon Pro Bold\bord0\pos(596.71,322.96)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.87,0:24:22.91,Signs,Title,0,0,0,,{=0}{\fscy99.4\fscx99.4\fnAdobe Caslon Pro Bold\bord0\pos(1461.46,583.89)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.91,0:24:22.95,Signs,Title,0,0,0,,{=1}{\fscy99.37\fscx99.37\fnAdobe Caslon Pro Bold\bord0\pos(596.81,323.02)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.91,0:24:22.95,Signs,Title,0,0,0,,{=0}{\fscy99.37\fscx99.37\fnAdobe Caslon Pro Bold\bord0\pos(1461.32,583.88)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:22.95,0:24:23.00,Signs,Title,0,0,0,,{=1}{\fscy99.34\fscx99.34\fnAdobe Caslon Pro Bold\bord0\pos(596.92,323.1)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:22.95,0:24:23.00,Signs,Title,0,0,0,,{=0}{\fscy99.34\fscx99.34\fnAdobe Caslon Pro Bold\bord0\pos(1461.17,583.86)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.00,0:24:23.04,Signs,Title,0,0,0,,{=1}{\fscy99.31\fscx99.31\fnAdobe Caslon Pro Bold\bord0\pos(597.01,323.16)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.00,0:24:23.04,Signs,Title,0,0,0,,{=0}{\fscy99.31\fscx99.31\fnAdobe Caslon Pro Bold\bord0\pos(1461.02,583.85)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.04,0:24:23.08,Signs,Title,0,0,0,,{=1}{\fscy99.28\fscx99.28\fnAdobe Caslon Pro Bold\bord0\pos(597.11,323.22)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.04,0:24:23.08,Signs,Title,0,0,0,,{=0}{\fscy99.28\fscx99.28\fnAdobe Caslon Pro Bold\bord0\pos(1460.89,583.85)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.08,0:24:23.12,Signs,Title,0,0,0,,{=1}{\fscy99.26\fscx99.26\fnAdobe Caslon Pro Bold\bord0\pos(597.2,323.28)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.08,0:24:23.12,Signs,Title,0,0,0,,{=0}{\fscy99.26\fscx99.26\fnAdobe Caslon Pro Bold\bord0\pos(1460.74,583.83)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.12,0:24:23.16,Signs,Title,0,0,0,,{=1}{\fscy99.23\fscx99.23\fnAdobe Caslon Pro Bold\bord0\pos(597.3,323.34)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.12,0:24:23.16,Signs,Title,0,0,0,,{=0}{\fscy99.23\fscx99.23\fnAdobe Caslon Pro Bold\bord0\pos(1460.6,583.82)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.16,0:24:23.20,Signs,Title,0,0,0,,{=1}{\fscy99.2\fscx99.2\fnAdobe Caslon Pro Bold\bord0\pos(597.4,323.4)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.16,0:24:23.20,Signs,Title,0,0,0,,{=0}{\fscy99.2\fscx99.2\fnAdobe Caslon Pro Bold\bord0\pos(1460.47,583.82)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.20,0:24:23.25,Signs,Title,0,0,0,,{=1}{\fscy99.17\fscx99.17\fnAdobe Caslon Pro Bold\bord0\pos(597.5,323.46)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.20,0:24:23.25,Signs,Title,0,0,0,,{=0}{\fscy99.17\fscx99.17\fnAdobe Caslon Pro Bold\bord0\pos(1460.32,583.8)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.25,0:24:23.29,Signs,Title,0,0,0,,{=1}{\fscy99.15\fscx99.15\fnAdobe Caslon Pro Bold\bord0\pos(597.61,323.52)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.25,0:24:23.29,Signs,Title,0,0,0,,{=0}{\fscy99.15\fscx99.15\fnAdobe Caslon Pro Bold\bord0\pos(1460.18,583.79)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.29,0:24:23.33,Signs,Title,0,0,0,,{=1}{\fscy99.12\fscx99.12\fnAdobe Caslon Pro Bold\bord0\pos(597.71,323.6)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.29,0:24:23.33,Signs,Title,0,0,0,,{=0}{\fscy99.12\fscx99.12\fnAdobe Caslon Pro Bold\bord0\pos(1460.05,583.77)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.33,0:24:23.37,Signs,Title,0,0,0,,{=1}{\fscy99.09\fscx99.09\fnAdobe Caslon Pro Bold\bord0\pos(597.82,323.65)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.33,0:24:23.37,Signs,Title,0,0,0,,{=0}{\fscy99.09\fscx99.09\fnAdobe Caslon Pro Bold\bord0\pos(1459.9,583.77)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.37,0:24:23.41,Signs,Title,0,0,0,,{=1}{\fscy99.06\fscx99.06\fnAdobe Caslon Pro Bold\bord0\pos(597.91,323.71)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.37,0:24:23.41,Signs,Title,0,0,0,,{=0}{\fscy99.06\fscx99.06\fnAdobe Caslon Pro Bold\bord0\pos(1459.75,583.76)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.41,0:24:23.45,Signs,Title,0,0,0,,{=1}{\fscy99.03\fscx99.03\fnAdobe Caslon Pro Bold\bord0\pos(598.01,323.77)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.41,0:24:23.45,Signs,Title,0,0,0,,{=0}{\fscy99.03\fscx99.03\fnAdobe Caslon Pro Bold\bord0\pos(1459.6,583.74)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.45,0:24:23.50,Signs,Title,0,0,0,,{=1}{\fscy99.01\fscx99.01\fnAdobe Caslon Pro Bold\bord0\pos(598.12,323.83)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.45,0:24:23.50,Signs,Title,0,0,0,,{=0}{\fscy99.01\fscx99.01\fnAdobe Caslon Pro Bold\bord0\pos(1459.46,583.73)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.50,0:24:23.54,Signs,Title,0,0,0,,{=1}{\fscy98.98\fscx98.98\fnAdobe Caslon Pro Bold\bord0\pos(598.21,323.9)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.50,0:24:23.54,Signs,Title,0,0,0,,{=0}{\fscy98.98\fscx98.98\fnAdobe Caslon Pro Bold\bord0\pos(1459.31,583.71)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.54,0:24:23.58,Signs,Title,0,0,0,,{=1}{\fscy98.95\fscx98.95\fnAdobe Caslon Pro Bold\bord0\pos(598.31,323.96)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.54,0:24:23.58,Signs,Title,0,0,0,,{=0}{\fscy98.95\fscx98.95\fnAdobe Caslon Pro Bold\bord0\pos(1459.16,583.7)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.58,0:24:23.62,Signs,Title,0,0,0,,{=1}{\fscy98.92\fscx98.92\fnAdobe Caslon Pro Bold\bord0\pos(598.42,324.02)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.58,0:24:23.62,Signs,Title,0,0,0,,{=0}{\fscy98.92\fscx98.92\fnAdobe Caslon Pro Bold\bord0\pos(1459.03,583.68)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.62,0:24:23.66,Signs,Title,0,0,0,,{=1}{\fscy98.89\fscx98.89\fnAdobe Caslon Pro Bold\bord0\pos(598.51,324.08)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.62,0:24:23.66,Signs,Title,0,0,0,,{=0}{\fscy98.89\fscx98.89\fnAdobe Caslon Pro Bold\bord0\pos(1458.88,583.68)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.66,0:24:23.71,Signs,Title,0,0,0,,{=1}{\fscy98.87\fscx98.87\fnAdobe Caslon Pro Bold\bord0\pos(598.6,324.15)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.66,0:24:23.71,Signs,Title,0,0,0,,{=0}{\fscy98.87\fscx98.87\fnAdobe Caslon Pro Bold\bord0\pos(1458.74,583.67)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.71,0:24:23.75,Signs,Title,0,0,0,,{=1}{\fscy98.84\fscx98.84\fnAdobe Caslon Pro Bold\bord0\pos(598.7,324.2)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.71,0:24:23.75,Signs,Title,0,0,0,,{=0}{\fscy98.84\fscx98.84\fnAdobe Caslon Pro Bold\bord0\pos(1458.59,583.65)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.75,0:24:23.79,Signs,Title,0,0,0,,{=1}{\fscy98.81\fscx98.81\fnAdobe Caslon Pro Bold\bord0\pos(598.8,324.26)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.75,0:24:23.79,Signs,Title,0,0,0,,{=0}{\fscy98.81\fscx98.81\fnAdobe Caslon Pro Bold\bord0\pos(1458.46,583.64)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.79,0:24:23.83,Signs,Title,0,0,0,,{=1}{\fscy98.78\fscx98.78\fnAdobe Caslon Pro Bold\bord0\pos(598.91,324.32)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.79,0:24:23.83,Signs,Title,0,0,0,,{=0}{\fscy98.78\fscx98.78\fnAdobe Caslon Pro Bold\bord0\pos(1458.32,583.64)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.83,0:24:23.87,Signs,Title,0,0,0,,{=1}{\fscy98.76\fscx98.76\fnAdobe Caslon Pro Bold\bord0\pos(599,324.39)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.83,0:24:23.87,Signs,Title,0,0,0,,{=0}{\fscy98.76\fscx98.76\fnAdobe Caslon Pro Bold\bord0\pos(1458.17,583.62)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.87,0:24:23.91,Signs,Title,0,0,0,,{=1}{\fscy98.73\fscx98.73\fnAdobe Caslon Pro Bold\bord0\pos(599.11,324.45)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.87,0:24:23.91,Signs,Title,0,0,0,,{=0}{\fscy98.73\fscx98.73\fnAdobe Caslon Pro Bold\bord0\pos(1458.02,583.61)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.91,0:24:23.96,Signs,Title,0,0,0,,{=1}{\fscy98.7\fscx98.7\fnAdobe Caslon Pro Bold\bord0\pos(599.21,324.51)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.91,0:24:23.96,Signs,Title,0,0,0,,{=0}{\fscy98.7\fscx98.7\fnAdobe Caslon Pro Bold\bord0\pos(1457.89,583.59)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:23.96,0:24:24.00,Signs,Title,0,0,0,,{=1}{\fscy98.67\fscx98.67\fnAdobe Caslon Pro Bold\bord0\pos(599.3,324.57)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:23.96,0:24:24.00,Signs,Title,0,0,0,,{=0}{\fscy98.67\fscx98.67\fnAdobe Caslon Pro Bold\bord0\pos(1457.74,583.59)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.00,0:24:24.04,Signs,Title,0,0,0,,{=1}{\fscy98.64\fscx98.64\fnAdobe Caslon Pro Bold\bord0\pos(599.41,324.63)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.00,0:24:24.04,Signs,Title,0,0,0,,{=0}{\fscy98.64\fscx98.64\fnAdobe Caslon Pro Bold\bord0\pos(1457.6,583.58)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.04,0:24:24.08,Signs,Title,0,0,0,,{=1}{\fscy98.62\fscx98.62\fnAdobe Caslon Pro Bold\bord0\pos(599.51,324.69)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.04,0:24:24.08,Signs,Title,0,0,0,,{=0}{\fscy98.62\fscx98.62\fnAdobe Caslon Pro Bold\bord0\pos(1457.47,583.56)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.08,0:24:24.12,Signs,Title,0,0,0,,{=1}{\fscy98.59\fscx98.59\fnAdobe Caslon Pro Bold\bord0\pos(599.6,324.75)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.08,0:24:24.12,Signs,Title,0,0,0,,{=0}{\fscy98.59\fscx98.59\fnAdobe Caslon Pro Bold\bord0\pos(1457.33,583.54)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.12,0:24:24.16,Signs,Title,0,0,0,,{=1}{\fscy98.56\fscx98.56\fnAdobe Caslon Pro Bold\bord0\pos(599.71,324.81)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.12,0:24:24.16,Signs,Title,0,0,0,,{=0}{\fscy98.56\fscx98.56\fnAdobe Caslon Pro Bold\bord0\pos(1457.18,583.54)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.16,0:24:24.21,Signs,Title,0,0,0,,{=1}{\fscy98.53\fscx98.53\fnAdobe Caslon Pro Bold\bord0\pos(599.79,324.87)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.16,0:24:24.21,Signs,Title,0,0,0,,{=0}{\fscy98.53\fscx98.53\fnAdobe Caslon Pro Bold\bord0\pos(1457.05,583.53)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.21,0:24:24.25,Signs,Title,0,0,0,,{=1}{\fscy98.51\fscx98.51\fnAdobe Caslon Pro Bold\bord0\pos(599.89,324.95)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.21,0:24:24.25,Signs,Title,0,0,0,,{=0}{\fscy98.51\fscx98.51\fnAdobe Caslon Pro Bold\bord0\pos(1456.9,583.52)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.25,0:24:24.29,Signs,Title,0,0,0,,{=1}{\fscy98.48\fscx98.48\fnAdobe Caslon Pro Bold\bord0\pos(599.99,325.01)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.25,0:24:24.29,Signs,Title,0,0,0,,{=0}{\fscy98.48\fscx98.48\fnAdobe Caslon Pro Bold\bord0\pos(1456.75,583.5)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.29,0:24:24.33,Signs,Title,0,0,0,,{=1}{\fscy98.45\fscx98.45\fnAdobe Caslon Pro Bold\bord0\pos(600.1,325.07)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.29,0:24:24.33,Signs,Title,0,0,0,,{=0}{\fscy98.45\fscx98.45\fnAdobe Caslon Pro Bold\bord0\pos(1456.61,583.5)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.33,0:24:24.37,Signs,Title,0,0,0,,{=1}{\fscy98.42\fscx98.42\fnAdobe Caslon Pro Bold\bord0\pos(600.2,325.13)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.33,0:24:24.37,Signs,Title,0,0,0,,{=0}{\fscy98.42\fscx98.42\fnAdobe Caslon Pro Bold\bord0\pos(1456.48,583.49)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.37,0:24:24.41,Signs,Title,0,0,0,,{=1}{\fscy98.39\fscx98.39\fnAdobe Caslon Pro Bold\bord0\pos(600.3,325.19)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.37,0:24:24.41,Signs,Title,0,0,0,,{=0}{\fscy98.39\fscx98.39\fnAdobe Caslon Pro Bold\bord0\pos(1456.33,583.47)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.41,0:24:24.46,Signs,Title,0,0,0,,{=1}{\fscy98.37\fscx98.37\fnAdobe Caslon Pro Bold\bord0\pos(600.4,325.25)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.41,0:24:24.46,Signs,Title,0,0,0,,{=0}{\fscy98.37\fscx98.37\fnAdobe Caslon Pro Bold\bord0\pos(1456.18,583.46)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.46,0:24:24.50,Signs,Title,0,0,0,,{=1}{\fscy98.34\fscx98.34\fnAdobe Caslon Pro Bold\bord0\pos(600.5,325.31)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.46,0:24:24.50,Signs,Title,0,0,0,,{=0}{\fscy98.34\fscx98.34\fnAdobe Caslon Pro Bold\bord0\pos(1456.03,583.44)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.50,0:24:24.54,Signs,Title,0,0,0,,{=1}{\fscy98.31\fscx98.31\fnAdobe Caslon Pro Bold\bord0\pos(600.59,325.37)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.50,0:24:24.54,Signs,Title,0,0,0,,{=0}{\fscy98.31\fscx98.31\fnAdobe Caslon Pro Bold\bord0\pos(1455.89,583.44)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.54,0:24:24.58,Signs,Title,0,0,0,,{=1}{\fscy98.28\fscx98.28\fnAdobe Caslon Pro Bold\bord0\pos(600.7,325.43)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.54,0:24:24.58,Signs,Title,0,0,0,,{=0}{\fscy98.28\fscx98.28\fnAdobe Caslon Pro Bold\bord0\pos(1455.74,583.42)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.58,0:24:24.62,Signs,Title,0,0,0,,{=1}{\fscy98.25\fscx98.25\fnAdobe Caslon Pro Bold\bord0\pos(600.79,325.49)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.58,0:24:24.62,Signs,Title,0,0,0,,{=0}{\fscy98.25\fscx98.25\fnAdobe Caslon Pro Bold\bord0\pos(1455.61,583.41)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.62,0:24:24.66,Signs,Title,0,0,0,,{=1}{\fscy98.23\fscx98.23\fnAdobe Caslon Pro Bold\bord0\pos(600.89,325.56)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.62,0:24:24.66,Signs,Title,0,0,0,,{=0}{\fscy98.23\fscx98.23\fnAdobe Caslon Pro Bold\bord0\pos(1455.46,583.4)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.66,0:24:24.71,Signs,Title,0,0,0,,{=1}{\fscy98.2\fscx98.2\fnAdobe Caslon Pro Bold\bord0\pos(601,325.62)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.66,0:24:24.71,Signs,Title,0,0,0,,{=0}{\fscy98.2\fscx98.2\fnAdobe Caslon Pro Bold\bord0\pos(1455.31,583.38)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.71,0:24:24.75,Signs,Title,0,0,0,,{=1}{\fscy98.17\fscx98.17\fnAdobe Caslon Pro Bold\bord0\pos(601.09,325.68)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.71,0:24:24.75,Signs,Title,0,0,0,,{=0}{\fscy98.17\fscx98.17\fnAdobe Caslon Pro Bold\bord0\pos(1455.17,583.37)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.75,0:24:24.79,Signs,Title,0,0,0,,{=1}{\fscy98.14\fscx98.14\fnAdobe Caslon Pro Bold\bord0\pos(601.19,325.74)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.75,0:24:24.79,Signs,Title,0,0,0,,{=0}{\fscy98.14\fscx98.14\fnAdobe Caslon Pro Bold\bord0\pos(1455.04,583.37)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.79,0:24:24.83,Signs,Title,0,0,0,,{=1}{\fscy98.12\fscx98.12\fnAdobe Caslon Pro Bold\bord0\pos(601.29,325.8)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.79,0:24:24.83,Signs,Title,0,0,0,,{=0}{\fscy98.12\fscx98.12\fnAdobe Caslon Pro Bold\bord0\pos(1454.9,583.35)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.83,0:24:24.87,Signs,Title,0,0,0,,{=1}{\fscy98.09\fscx98.09\fnAdobe Caslon Pro Bold\bord0\pos(601.39,325.86)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.83,0:24:24.87,Signs,Title,0,0,0,,{=0}{\fscy98.09\fscx98.09\fnAdobe Caslon Pro Bold\bord0\pos(1454.75,583.34)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.87,0:24:24.91,Signs,Title,0,0,0,,{=1}{\fscy98.06\fscx98.06\fnAdobe Caslon Pro Bold\bord0\pos(601.48,325.9)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.87,0:24:24.91,Signs,Title,0,0,0,,{=0}{\fscy98.06\fscx98.06\fnAdobe Caslon Pro Bold\bord0\pos(1454.62,583.32)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+Dialogue: 0,0:24:24.91,0:24:24.96,Signs,Title,0,0,0,,{=1}{\fscy98.03\fscx98.03\fnAdobe Caslon Pro Bold\bord0\pos(601.58,325.98)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Self-Proclaimed Knight
+Dialogue: 0,0:24:24.91,0:24:24.96,Signs,Title,0,0,0,,{=0}{\fscy98.03\fscx98.03\fnAdobe Caslon Pro Bold\bord0\pos(1454.47,583.3)\blur0.50}{\i0\fax0\fs165\c&HFDFDFD&}Natsuki {\c&H6B6E6D&\i0\fax0\fs195}Su{\i0\fax0\fs165\c&HFDFDFD&}baru
+
+[Aegisub Extradata]
+Data: 0,a-mo,e{"uuid"#3A"0955d955-31a0-4722-adc9-76681b016d97"#2C"originalText"#3A"{\\fscy100\\fscx100\\fnAdobe Caslon Pro Bold\\bord0\\pos(983#2C389.43)\\blur0.5}{\\i0\\fax0\\fs110\\c&HFDFDFD&}Natsuki {\\c&H6B6E6D&\\i0\\fax0\\fs130}Su{\\i0\\fax0\\fs110\\c&HFDFDFD&}baru"}
+Data: 1,a-mo,e{"uuid"#3A"98ade1ba-068b-4aa6-a319-107c24474029"#2C"originalText"#3A"{\\fscy100\\fscx100\\fnAdobe Caslon Pro Bold\\bord0\\pos(403#2C214.43)\\blur0.5}{\\i0\\fax0\\fs110\\c&HFDFDFD&}Self-Proclaimed Knight"}
+Data: 2,_aegi_folddata,e0;1;1
+Data: 3,_aegi_folddata,e1;1;1
+
